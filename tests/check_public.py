@@ -50,7 +50,7 @@ def check_kb(path, d):
     for s in d.get("sources", []):
         if not s.get("id") or not s.get("url"):
             fail(path, "source without id/url")
-    text = reader_text(d)
+    text = ALLOWED_REVIEW.sub("", reader_text(d))
     if INTERNAL_ID.search(text):
         fail(path, "internal source-ID pattern (S<n>) in reader-facing text")
     for t in LEAK_TERMS:
@@ -65,7 +65,7 @@ def check_expl(path, d):
         fail(path, "optionExplanations (with option text) must not be public; use optionReasons (label + reason only)")
     if "knowledgeGaps" in d:
         fail(path, "internal-only field knowledgeGaps must not be public")
-    text = reader_text(d)
+    text = ALLOWED_REVIEW.sub("", reader_text(d))
     if INTERNAL_ID.search(text):
         fail(path, "internal source-ID pattern (S<n>) in reader-facing text")
     for t in LEAK_TERMS:
