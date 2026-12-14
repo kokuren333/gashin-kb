@@ -1,0 +1,530 @@
+{
+  "conceptId": "lung-cancer-diagnostic-workup",
+  "nameJa": "肺癌を疑う所見と診断検査",
+  "nameEn": "Lung Cancer Diagnostic Workup",
+  "questionIds": [
+    "medical-111-G-015",
+    "medical-113-A-040",
+    "medical-115-A-071",
+    "medical-115-B-038",
+    "medical-116-E-001",
+    "medical-117-F-050",
+    "medical-117-F-056",
+    "medical-114-C-048"
+  ],
+  "sections": [
+    {
+      "type": "suggestive_signs",
+      "title": "肺癌を疑う身体所見・症状",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "ばち指は手指・足趾末節の球状腫大と爪の隆起を呈し、爪床の結合組織増生による。単独でも、長管骨骨膜症と関節痛を伴う肥大性骨関節症（hypertrophic osteoarthropathy）の一徴候としても出現する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "成人で新たに出現したばち指・肥大性骨関節症の最多の原因は原発性肺癌であり、傍腫瘍症候群として胸部症状に先行しうる。急速に進行する手指・足趾末節腫脹と疼痛では、まず肺癌を精査する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "肥大性骨関節症は腺癌・扁平上皮癌など非小細胞癌に多く、小細胞癌では比較的少ないとされる。組織型を身体所見だけで確定はできない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "ばち指の鑑別には気管支拡張症・肺膿瘍・膿胸・間質性肺炎などの肺疾患、チアノーゼ性先天性心疾患・感染性心内膜炎、肝硬変・炎症性腸疾患などの消化器疾患、悪性中皮腫や消化管癌などがある。子宮癌・腎癌・乳癌・卵巣癌は代表的な原因ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "血痰は下気道からの出血の喀出であり、気管支炎・肺炎・結核などの感染・炎症、気管支拡張症、肺癌・転移性腫瘍、肺血管病変、凝固異常・抗凝固薬などが原因になる。高齢・長期喫煙者で持続・増悪する血痰は肺癌を強く疑う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "嗄声が持続する喫煙者では喉頭癌そのものに加え、肺癌・縦隔リンパ節転移による反回神経麻痺を考える。左反回神経は大動脈弓下を回る長い胸腔内走行のため、肺・縦隔病変で障害されやすい。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "非喉頭悪性腫瘍による片側声帯麻痺の多くは肺・縦隔病変に由来する。嗄声と胸部異常陰影があれば、声帯だけを見て終わらせず胸部CTで肺・縦隔を評価する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "initial_evaluation",
+      "title": "初期評価と画像検査の順序",
+      "statements": [
+        {
+          "id": "C8",
+          "text": "肺癌診療ガイドライン2025年版は、最初に行うべき検査は胸部X線であり、異常があれば胸部CTを行うとする。胸部X線は病変部位や読影者により見落としがあり、正常でも肺癌を否定できない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "胸部CTは肺癌を検出する形態診断として最も有力な検査で、病変の部位・大きさ・気管支や血管との関係、肺門・縦隔リンパ節を評価し、その後の生検経路を決める。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "血痰では胸部X線が初期画像検査であり、非大量血痰でも造影胸部CT（またはCTA）が通常適応になる。高齢・喫煙などの悪性腫瘍リスクが高い場合は、X線正常でもCTと気管支鏡による精査が重要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "血痰の原因検索では内服薬（抗凝固薬・抗血小板薬など）の確認、喀痰細胞診、喀痰抗酸菌検査、胸部X線の優先度が高い。呼吸機能検査は閉塞性・拘束性障害や手術適応の評価には有用だが、出血源・原因の同定には直接寄与せず優先度は低い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "PET/CTは肺癌の「検出」目的の第一選択ではなく、肺癌診療ガイドライン2025年版CQ3では検出目的に行わないことが弱く推奨されている。一方、診断後の病期診断・遠隔転移検索・根治治療適応の判定には有用である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "胸部MRIは縦隔・胸壁・大血管浸潤や脳転移評価など特定の疑問に用いる検査で、血痰や肺癌疑いの初期精査でCT・気管支鏡に優先しない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "腫瘍マーカーは偽陽性・偽陰性があり、単独で肺癌検出率を上げるものではない。質的診断の補助、治療効果・再発のモニタリングに位置づけられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cytology",
+      "title": "喀痰細胞診と細胞形態",
+      "statements": [
+        {
+          "id": "C15",
+          "text": "喀痰細胞診は喀出痰中の剥離細胞をPapanicolaou染色などで観察する非侵襲的検査で、肺門部（中枢型）肺癌、とくに扁平上皮癌・小細胞癌の検出に有用である。肺癌診療ガイドラインはハイリスク群の肺門部肺癌検出における有用性をCQとして扱っている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "喀痰細胞診の感度は腫瘍の部位・組織型・検体数に依存し、末梢型・腺癌では低く、陰性でも肺癌を否定できない。複数回検体で感度は上がる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "喀痰中に癌細胞が証明されても、病変の局在は分からない。胸部CTで異常がなくても、次に気管支鏡検査で気管支内病変を直接観察し、擦過・洗浄・生検で局在と組織型を確定する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "扁平上皮癌の細胞診では、角化を示す好オレンジ性（orangeophilic）の細胞質、濃縮した核、細胞の多形性・紡錘形・オタマジャクシ様形態などが特徴である。早期扁平上皮癌でも小型円形〜大型多角形の好オレンジ性細胞が主体になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "喀痰中の扁平上皮癌細胞は、肺癌だけでなく喉頭癌など上気道の扁平上皮癌から剥離して混入することもある。血痰＋嗄声＋喀痰中扁平上皮癌細胞では、肺癌と喉頭癌の両方を考えて局在を精査する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "腺癌は腺腔形成・粘液産生を示し、末梢発生が多い。小細胞癌は小型で核/細胞質比が高く核の鋳型様圧排（molding）を示す神経内分泌癌で、大細胞癌は分化傾向の乏しい大型細胞、カルチノイドは比較的均一な神経内分泌腫瘍である。角化・好オレンジ性細胞は扁平上皮癌を指す。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "invasive_diagnosis_staging",
+      "title": "確定診断・病期診断の侵襲的検査",
+      "statements": [
+        {
+          "id": "C21",
+          "text": "気管支鏡検査は気管支内病変の直接観察に加え、擦過細胞診・気管支洗浄・経気管支生検・針生検で確定診断を得る中心的手技である。CTで病変が見えなくても、喀痰細胞診陽性・持続血痰では中枢気道病変の検索に用いる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "縦隔鏡検査は胸骨上切開から縦隔リンパ節を生検する病期診断の手技であり、喀痰細胞診陽性で局在不明の段階や、画像異常のない血痰の初期検査としては適応にならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "胸腔鏡検査（VATS・局所麻酔下胸腔鏡）は胸膜病変・胸水・末梢肺病変の生検に用いる。気管支内病変が疑われる血痰・喀痰細胞診陽性例で、気管支鏡に優先しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "縦隔リンパ節の組織学的病期診断では、現在はEBUS-TBNA（±EUS-FNA）などの超音波内視鏡下針生検が縦隔鏡より優先される。縦隔鏡は内視鏡下生検で結論が得られない場合などに選択的に用いる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "肺動脈造影は肺動脈病変・出血源の血管評価や塞栓術の文脈で用いる検査で、通常の血痰精査では胸部X線・CT・喀痰検査・気管支鏡が先行する。大量血痰の止血では気管支動脈塞栓術が中心になる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "冠動脈造影カテーテル検査は冠動脈疾患の評価・治療のための検査であり、嗄声や肺癌疑いの精査には用いない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "確定診断では組織型だけでなく、非小細胞癌では遺伝子変異・PD-L1などのバイオマーカー検査に足る検体確保が重要であり、病理・細胞診断の検体処理がガイドラインの独立した章として扱われている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "risk_histology_differential",
+      "title": "危険因子・組織型・鑑別疾患",
+      "statements": [
+        {
+          "id": "C28",
+          "text": "喫煙は肺癌の最大の危険因子で、とくに扁平上皮癌・小細胞癌との関連が強い。20本/日を数十年という喫煙歴は、血痰・嗄声・異常陰影の解釈で肺癌の事前確率を大きく上げる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "結核腫は結核による肉芽腫性結節で肺癌と画像上鑑別を要するが、ばち指・肥大性骨関節症の代表的原因ではない。血痰では抗酸菌検査で結核を除外する意義がある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "胸腺腫は前縦隔腫瘍で重症筋無力症などを合併しうるが、ばち指を呈する代表的疾患ではない。肺分画症は異常血管を持つ先天性肺病変、自然気胸は胸腔内空気による肺虚脱で、いずれもばち指の原因として典型的ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "咽頭炎・気管支炎は咳嗽・嗄声・少量血痰の原因になりうるが、喀痰中に癌細胞を認める所見は説明できない。唾液腺癌は頭頸部の腫瘤として現れることが多く、血痰＋嗄声＋喀痰中癌細胞の説明としては肺癌・喉頭癌に劣る。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7",
+            "SRC8"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "ばち指は末節腫大と爪隆起そのもの。長管骨骨膜症・関節痛・末節疼痛を伴えば肥大性骨関節症で、肺癌など胸腔内悪性腫瘍の傍腫瘍症候群として精査を急ぐ。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "ばち指 vs 肥大性骨関節症"
+    },
+    {
+      "points": "成人の新規ばち指の最多原因は原発性肺癌。結核腫は肉芽腫結節、胸腺腫は前縦隔腫瘍、肺分画症は先天性病変、自然気胸は肺虚脱であり、ばち指の代表的原因ではない。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "肺癌 vs 結核腫・胸腺腫・肺分画症・自然気胸（ばち指）"
+    },
+    {
+      "points": "急速進行する手指・足趾末節腫脹と疼痛は肥大性骨関節症を考え、まず肺癌を精査する。他の婦人科・泌尿器・乳腺癌はこの症候の代表的原因ではない。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "肺癌 vs 子宮癌・腎癌・乳癌・卵巣癌（急速な末節腫脹）"
+    },
+    {
+      "points": "X線が最初の検査だが見落としがあり正常でも否定できない。異常時・高リスク血痰・嗄声の精査ではCTで病変とリンパ節を評価し生検経路を決める。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ],
+      "topic": "胸部X線 vs 胸部CT"
+    },
+    {
+      "points": "細胞診は癌の存在を示しても局在を示さない。PET/CT・胸腔鏡・縦隔鏡・MRIではなく、気管支鏡で中枢気道を観察し擦過・生検する。",
+      "sourceIds": [
+        "SRC2",
+        "SRC10"
+      ],
+      "topic": "喀痰細胞診陽性・CT正常 vs 次の検査"
+    },
+    {
+      "points": "検出目的のPET/CTはガイドラインで弱く非推奨。診断後の病期診断・転移検索・根治適応判定では有用で、目的により位置づけが逆転する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "PET/CTの検出 vs 病期診断"
+    },
+    {
+      "points": "気管支鏡は気管支内病変の観察・生検、胸腔鏡は胸膜・末梢肺病変、縦隔鏡は縦隔リンパ節の病期診断。血痰・喀痰細胞診陽性の局在検索は気管支鏡が先。",
+      "sourceIds": [
+        "SRC2",
+        "SRC12"
+      ],
+      "topic": "気管支鏡 vs 胸腔鏡 vs 縦隔鏡"
+    },
+    {
+      "points": "どちらも喫煙関連の扁平上皮癌で、喀痰中癌細胞は肺からも喉頭からも剥離しうる。嗄声は喉頭癌自体でも、肺癌の反回神経麻痺でも起こるため両方を精査する。",
+      "sourceIds": [
+        "SRC8",
+        "SRC9"
+      ],
+      "topic": "肺癌 vs 喉頭癌（血痰＋嗄声＋喀痰中癌細胞）"
+    },
+    {
+      "points": "炎症は血痰・嗄声を起こしうるが癌細胞の出現は説明できない。細胞診陽性があれば炎症で片づけず悪性腫瘍の局在を探す。",
+      "sourceIds": [
+        "SRC7",
+        "SRC8"
+      ],
+      "topic": "咽頭炎・気管支炎 vs 癌（喀痰中癌細胞）"
+    },
+    {
+      "points": "喀痰細胞診・抗酸菌検査、胸部X線、抗凝固薬などの内服確認は原因検索に直結する。呼吸機能検査は機能・手術適応評価で、原因同定の優先度は低い。",
+      "sourceIds": [
+        "SRC5",
+        "SRC7"
+      ],
+      "topic": "血痰精査の優先度：喀痰検査・X線・内服確認 vs 呼吸機能検査"
+    },
+    {
+      "points": "まず胸部CTで肺・縦隔病変とリンパ節を評価する。病変の局在が分からない段階で胸腔鏡・気管支鏡へ進まず、呼吸機能・冠動脈造影は精査にならない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "嗄声＋X線異常 vs 次の検査"
+    },
+    {
+      "points": "喀痰細胞診と気管支鏡検査を行う。縦隔鏡・胸腔鏡下肺生検・肺動脈造影は、局在不明・画像正常の段階では侵襲と目的が合わない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC5"
+      ],
+      "topic": "X線・CT正常の持続血痰 vs 次の検査"
+    },
+    {
+      "points": "角化・好オレンジ性細胞質は扁平上皮癌。腺癌は腺腔・粘液、小細胞癌は小型高N/C比と核molding、大細胞癌は未分化大型細胞、カルチノイドは均一な神経内分泌腫瘍。",
+      "sourceIds": [
+        "SRC3",
+        "SRC8"
+      ],
+      "topic": "扁平上皮癌 vs 腺癌・小細胞癌・大細胞癌・カルチノイド（細胞診）"
+    },
+    {
+      "points": "縦隔リンパ節の組織学的病期診断は現在EBUS-TBNA±EUS-FNAが優先され、縦隔鏡は結論が得られない場合の選択肢。出題年代では縦隔鏡が標準として扱われることもある。",
+      "sourceIds": [
+        "SRC12"
+      ],
+      "topic": "EBUS-TBNA vs 縦隔鏡（現代の病期診断）"
+    }
+  ],
+  "eraConsiderations": [
+    "対象は第111回（2017年）〜第117回（2023年）の出題で、この間、肺癌診療ガイドラインは2018年版・2020年版・2022年版と改訂され、現在は2025年版が公開されている。胸部X線→CT、喀痰細胞診陽性では気管支鏡で局在を確定するという骨格は期間を通じて変わっていない。",
+    "2025年版ガイドラインはTNM分類第9版に準じている。出題期間の多くは第8版の時代であり、病期分類の細部は現行と異なる場合があるが、本概念の診断手順の正誤には影響しない。",
+    "縦隔リンパ節の病期診断は、出題期間を通じてEBUS-TBNAが普及し、現在は超音波内視鏡下針生検が縦隔鏡より優先される。縦隔鏡を「病期診断の標準」とする古い記述は、初期検査として不適という本概念の結論とは矛盾しない。",
+    "PET/CTは検出目的では弱く非推奨、病期診断では有用という位置づけが現行ガイドラインで明示されている。第113回でPET/CTが誤答になるのは、喀痰細胞診陽性・CT正常例の局在確定が目的だからである。",
+    "喀痰細胞診は肺癌検診としては低線量CTに取って代わられたが、ハイリスク群の肺門部肺癌検出と、血痰精査における非侵襲的検査としての意義は残っている。",
+    "非小細胞癌のバイオマーカー検査（遺伝子変異・PD-L1）の重要性は出題期間中に増大し、現在は確定診断時の検体確保量・処理が診断手順の一部になっている。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "肺癌診療ガイドライン2025年版 第1部 肺癌の診断 1.検出方法（CQ1〜CQ4）",
+      "url": "https://www.haigan.gr.jp/publication/guideline/examination/2025/1/1/250101010100.html",
+      "publisher": "日本肺癌学会",
+      "kind": "guideline",
+      "points": "最初は胸部X線、異常あれば胸部CT、X線の見落とし19％、CTが形態診断として最も有力、ハイリスク群肺門部肺癌の喀痰細胞診CQ2、PET/CT検出は弱く非推奨CQ3、腫瘍マーカーは検出目的でないCQ4"
+    },
+    {
+      "id": "SRC2",
+      "title": "肺癌診療ガイドライン2025年版 第1部 肺癌の診断 3.確定診断",
+      "url": "https://www.haigan.gr.jp/publication/guideline/examination/2025/1/1/250101030100.html",
+      "publisher": "日本肺癌学会",
+      "kind": "guideline",
+      "points": "気管支鏡・経皮針生検・外科的肺生検（胸腔鏡）・クライオ生検による確定診断のCQ群"
+    },
+    {
+      "id": "SRC3",
+      "title": "肺癌診療ガイドライン2025年版 第1部 肺癌の診断 4.病理・細胞診断",
+      "url": "https://www.haigan.gr.jp/publication/guideline/examination/2025/1/1/250101040100.html",
+      "publisher": "日本肺癌学会",
+      "kind": "guideline",
+      "points": "病理・細胞診断、検体処理、バイオマーカー（EGFR/ALK/ROS1/PD-L1）、免疫染色による組織型分類のCQ16〜CQ22"
+    },
+    {
+      "id": "SRC4",
+      "title": "Silvestri GA et al. Methods for Staging Non-small Cell Lung Cancer: ACCP Evidence-Based Clinical Practice Guidelines, 3rd ed. Chest 2013",
+      "url": "https://journal.chestnet.org/article/S0012-3692(13)60296-2/fulltext",
+      "publisher": "American College of Chest Physicians / CHEST",
+      "kind": "guideline",
+      "points": "既知・疑いの肺癌では造影胸部CT推奨、PETは病期診断・転移検索に推奨、CTの縦隔リンパ節感度約55％・PET約77％で組織確認が必要、EBUS/EUS針生検の感度約89〜91％"
+    },
+    {
+      "id": "SRC5",
+      "title": "Expert Panel on Thoracic Imaging. ACR Appropriateness Criteria: Hemoptysis. J Am Coll Radiol 2020;17:S148-S159",
+      "url": "https://pubmed.ncbi.nlm.nih.gov:443/32370959/",
+      "publisher": "American College of Radiology / PubMed",
+      "kind": "guideline",
+      "points": "非大量・大量血痰とも胸部X線と造影CT/CTAが推奨、大量血痰では気管支動脈塞栓術、再発血痰はX線とCT/CTAで再評価"
+    },
+    {
+      "id": "SRC6",
+      "title": "Hypertrophic pulmonary osteoarthropathy due to carcinoma of the right lung (PMC6074337)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6074337/",
+      "publisher": "PMC",
+      "kind": "review",
+      "points": "肥大性骨関節症はばち指と管状骨骨膜症、二次性は胸腔内悪性腫瘍・感染が主、肺癌では扁平上皮癌・腺癌に多く小細胞癌に少ない、肺外原因（心・消化器・肝胆道など）"
+    },
+    {
+      "id": "SRC7",
+      "title": "The Diagnosis and Treatment of Hemoptysis. Dtsch Arztebl Int 2017;114:371-381 (PMC5478790)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5478790/",
+      "publisher": "PMC",
+      "kind": "review",
+      "points": "血痰の原因は気道感染・炎症（気管支炎・肺炎・結核）と悪性腫瘍が中心、気管支動脈塞栓術は大量・再発血痰の止血第一選択"
+    },
+    {
+      "id": "SRC8",
+      "title": "気管支原発早期扁平上皮がんの細胞診断学的検討. 日本臨床細胞学会雑誌 1985;24:686-698",
+      "url": "https://cir.nii.ac.jp/crid/1390001204691862912",
+      "publisher": "CiNii Research",
+      "kind": "primary",
+      "points": "早期扁平上皮癌の喀痰細胞診は角化が主体で、小型円形〜大型多角形の好オレンジ性細胞、多核化、X線で写らない肺門部病変でも検出される"
+    },
+    {
+      "id": "SRC9",
+      "title": "Recurrent Laryngeal Nerve Injury. StatPearls (NBK560832)",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK560832/",
+      "publisher": "NCBI Bookshelf",
+      "kind": "review",
+      "points": "左反回神経は大動脈弓下を回り右は鎖骨下動脈下を回る、非喉頭悪性腫瘍による片側声帯麻痺の約80％は肺・縦隔病変、腫瘍は反回神経障害の主要原因"
+    },
+    {
+      "id": "SRC10",
+      "title": "Non-Small Cell Lung Cancer Treatment (PDQ) - Patient Information",
+      "url": "https://www.cancer.gov/types/lung/patient/non-small-cell-lung-treatment-pdq",
+      "publisher": "National Cancer Institute",
+      "kind": "official",
+      "points": "肺癌疑いでは生検による確定診断、喀痰・気管支洗浄中癌細胞のみで画像・気管支鏡で見えないoccult stage、診断と病期診断の検査群"
+    },
+    {
+      "id": "SRC11",
+      "title": "Diagnostic Sensitivity of Sputum and Bronchial Washing Cytology in Bronchogenic Carcinomas",
+      "url": "https://koreascience.kr/article/JAKO200119137559064.do",
+      "publisher": "Korean Journal of Cytopathology / KoreaScience",
+      "kind": "primary",
+      "points": "喀痰細胞診感度0.52、扁平上皮癌で0.59と高く、3検体で感度上昇、気管支洗浄との併用で0.83、細胞型判定精度約94％"
+    },
+    {
+      "id": "SRC12",
+      "title": "ERS/ESGE/ESTS Clinical Practice Guidelines on Endobronchial and Oesophageal Endosonography for Diagnosis and Staging of Lung Cancer",
+      "url": "https://publications.ersnet.org/content/erj/68/2/2600097",
+      "publisher": "European Respiratory Society",
+      "kind": "guideline",
+      "points": "縦隔リンパ節の組織学的病期診断はEBUS-TBNA/EUS-FNAが縦隔鏡より推奨、陰性後の縦隔鏡追加は非推奨、中枢型腫瘍の診断にも推奨"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

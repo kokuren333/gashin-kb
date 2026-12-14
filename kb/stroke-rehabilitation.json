@@ -1,0 +1,539 @@
+{
+  "conceptId": "stroke-rehabilitation",
+  "nameJa": "脳卒中リハビリテーション",
+  "nameEn": "Stroke Rehabilitation",
+  "questionIds": [
+    "medical-111-B-005",
+    "medical-111-B-040",
+    "medical-111-H-031",
+    "medical-111-H-032",
+    "medical-112-C-034",
+    "medical-115-D-048",
+    "medical-116-A-075",
+    "medical-117-D-042"
+  ],
+  "sections": [
+    {
+      "type": "early_rehabilitation",
+      "title": "早期リハビリテーションと廃用予防",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "脳卒中治療ガイドライン2021では、発症後24〜48時間以内に病態に合わせたリハビリテーション計画を立てることが勧められる（推奨度A、エビデンスレベル高）。長期臥床による静脈血栓症、誤嚥性肺炎、褥瘡を予防し、運動機能と生活能力を回復させることが目的である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "早期リハビリテーションで予防できる代表的合併症は関節拘縮である。麻痺肢を動かさず同一肢位で放置すると筋・腱・関節包が短縮し、痙縮と相まって肘屈曲・手指屈曲・足関節底屈内反などの拘縮が固定化するため、早期からの関節可動域訓練、良肢位保持、離床が重要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC6",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "廃用症候群には関節拘縮のほか筋萎縮・筋力低下、起立性低血圧、深部静脈血栓症、誤嚥性肺炎、褥瘡、骨萎縮、意欲低下が含まれる。早期離床と運動はこれら不動に伴う合併症の予防を狙う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "「早期」は「発症24時間以内に高用量で離床させる」ことと同義ではない。AVERT試験（2,104例）では24時間以内の頻回・高用量の超早期離床は通常ケアより3か月後の良好な転帰（mRS 0〜2）が少なく（46％対50％、調整OR 0.73）、不動合併症も減らなかった。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "急性期の開始・進行は呼吸循環動態、神経徴候、血圧の安定性を確認しながら段階的に行う。背もたれ90度の座位で血圧低下や神経徴候の変化がなければ、重度麻痺でも座位訓練から開始できる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "日本脳卒中学会の脳卒中急性期リハビリテーション診療の指針（2023年）は、頭部挙上、ベッド上関節可動域訓練、離床の開始時期、出血性脳卒中や再開通療法後の扱い、合併症時の対応をCQ形式で整理した国内初の急性期リハビリテーション指針である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "assessment_goal_setting",
+      "title": "評価と目標設定",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "リハビリテーション評価は心身機能（筋力、筋緊張、感覚、言語・認知）、活動（ADL、歩行）、参加（復職、家庭・社会生活）と環境・個人因子を合わせて行う。退院後の生活を左右するのは起き上がり、移乗、歩行、更衣などの動作能力であり、その基盤となる筋力・麻痺の回復が経過評価の中心になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "筋力は徒手筋力テスト（MMT 0〜5）で経時的に追い、ADLはBarthel IndexやFIM、全体の障害はmodified Rankin Scaleで評価する。しびれ感の強さは主観的で機能回復と並行せず、DダイマーやPT-INR、頭部CTは血栓・抗凝固・脳病変の評価であって生活機能の回復指標ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "リハビリテーション計画で最も大切なのは患者が望む生活像である。目標は本人の希望（屋外歩行、復職、通勤など）を起点に、活動・参加に焦点を当て、挑戦的だが達成可能で、短期・長期を組み合わせて多職種チームと本人・家族で共有する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "服用薬、再発リスク、画像所見、感覚障害はいずれも計画立案に必要な情報だが、それ自体が目標にはならない。医学的情報を、本人が望む生活を実現するための手段と制約として位置づける。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "目標は現在の能力から一段上の現実的な水準に設定する。すでに可能な動作を介助付きで繰り返す目標や、感覚脱失下の閉眼片足立ちのような危険で非現実的な目標は適切でない。復職希望者では通勤手段を含めた移動能力が具体的な目標になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "gait_orthosis",
+      "title": "歩行と下肢装具",
+      "statements": [
+        {
+          "id": "C12",
+          "text": "内反尖足がある患者に歩行改善のため短下肢装具（AFO）を用いることは脳卒中治療ガイドライン2015でグレードB、2021でも推奨が継続している。AFOは足関節の底屈・内反を制御し、遊脚期のつま先の引っかかりと立脚期の不安定さを減らす。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "AFO使用はメタ解析で歩行速度、歩調、歩幅、Timed Up and Go、Functional Ambulation Categoryの改善と関連し、初期接地時の足関節角度や離地時の膝関節角度も改善する。ただし多くは即時・短期効果の研究である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "装具選択は近位筋力で決める。股関節・膝関節の筋力がMMT 4程度あり膝折れなく立脚できる場合は膝を固定する必要がなく、足関節のみを制御する短下肢装具が適する。長下肢装具（KAFO）は膝伸展が保てず立位・歩行が困難な重度麻痺で用いる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "足関節背屈筋（前脛骨筋）がMMT 0〜2と弱く、クローヌスや内反を伴う場合は、短下肢装具にT字杖を組み合わせた歩行訓練が屋外歩行・通勤に向けた現実的な目標になる。杖は非麻痺側で持ち、支持基底面を広げてバランスを補う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "下肢筋力が腸腰筋・大腿四頭筋・前脛骨筋ともMMT 4で座位・立位が安定していれば、長下肢装具での歩行訓練は過剰であり、装具なし、または必要最小限の補助での歩行・ADL訓練へ進む。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "感覚脱失・位置覚重度低下があると視覚代償に依存し、閉眼でのバランス課題は転倒リスクが高い。感覚障害は装具と杖による安定化、視覚確認の指導、環境調整で補う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "upper_limb_spasticity_adl",
+      "title": "上肢・痙縮・ADL訓練",
+      "statements": [
+        {
+          "id": "C18",
+          "text": "上肢筋力がMMT 4で手指を1本ずつ順に屈曲・伸展できる患者では、日常生活で麻痺手を使う指導が重要である。使える手を使わないと学習性不使用が進み、機能回復の機会を失う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "三角巾による上肢固定は、肩亜脱臼や疼痛への配慮として短期間用いることはあっても、随意運動が可能な上肢を固定し続けることは拘縮と学習性不使用を助長するため、必要な対応ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "痙縮で肘屈曲90度・手指屈曲位となり手指の随意運動がない場合は、書字のような巧緻動作訓練ではなく、他動的関節可動域訓練とストレッチ、良肢位保持で拘縮を予防し、非麻痺側を使った更衣などのADL訓練で自立度を上げる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "痙縮の評価では局所性か全身性かを分け、目標指向的にストレッチ、装具・スプリント、増悪因子の管理を行い、局所痙縮ではボツリヌス毒素治療など専門的治療を検討する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "更衣動作訓練は片麻痺ADL訓練の基本であり、麻痺側から袖を通すなどの手順と自助具で、重度上肢麻痺でも自立を目指せる。端座位と手すりでの立ち上がり・立位保持ができる患者にリクライニング車椅子での座位訓練は段階が逆行する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "発症5日目で右上下肢がMMT 0〜1の重度麻痺では、書字、歩行器歩行、階段昇降は時期尚早であり、座位訓練と麻痺側の他動可動域訓練、良肢位保持が現時点の課題である。健側（左）上肢の他動可動域訓練は不要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "communication",
+      "title": "言語・コミュニケーション",
+      "statements": [
+        {
+          "id": "C24",
+          "text": "言語理解が良好で表出が単語レベル、構音障害がない場合は運動性失語（ブローカ失語）が考えられ、言語聴覚療法による表出訓練とコミュニケーション支援の対象になる。失語への言語療法は推奨され、量と頻度を確保し本人の生活に即して個別化する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "文字盤などの拡大・代替コミュニケーションは、発話が著しく困難で意思伝達ができない場合にニーズ・目標・希望に応じて評価して導入する。単語レベルの表出ができ理解が良好な患者で、麻痺手の使用指導より優先される必須事項ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "環境制御装置によるナースコールは、四肢麻痺などで通常のナースコールや発声ができない場合の手段である。片麻痺で健側上肢が使え単語表出ができる患者には必要性が低い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "complication_discriminators",
+      "title": "合併症・再発予防との区別",
+      "statements": [
+        {
+          "id": "C27",
+          "text": "不整脈、特に心房細動は脳梗塞の原因・再発因子であり、心電図モニタリングで検出して抗凝固療法につなげることが予防の中心で、早期リハビリテーション自体が不整脈を予防するわけではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "消化性潰瘍は抗血小板薬・抗凝固薬やストレス、NSAIDsなどと関連し、薬剤調整や胃粘膜保護で予防するもので、早期リハビリテーションの直接の予防対象ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC11",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "脳卒中再発予防の中心は原因に応じた抗血小板薬または抗凝固薬、血圧管理（多くで130/80mmHg未満が目標）、スタチン、糖尿病管理、禁煙などの二次予防である。運動・身体活動はその一要素だが、早期リハビリテーション単独で再発を予防するとはいえない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "大腿骨頸部骨折は転倒と骨粗鬆症が主因であり、バランス訓練や環境調整、骨粗鬆症治療でリスクを下げることはできても、早期リハビリテーションで直接予防できる合併症として関節拘縮より優先されない。むしろ離床初期は転倒に注意する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "回復期リハビリテーション病棟への転院は、急性期治療目標を達成した後に集中的な多職種リハビリテーションを継続する段階であり、転院時の計画は本人の望む生活像を軸に、機能・活動・参加の評価に基づいて立てる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "関節拘縮 vs 不整脈・消化性潰瘍",
+      "points": "拘縮は不動と痙縮で生じ早期の可動域訓練・離床で予防できる。不整脈はモニタリングと抗凝固、潰瘍は薬剤調整と胃粘膜保護が予防の中心である。",
+      "sourceIds": [
+        "SRC4",
+        "SRC11"
+      ]
+    },
+    {
+      "topic": "早期リハビリテーション vs 超早期高用量離床",
+      "points": "24〜48時間以内に計画を立て病態に合わせて開始するのが推奨。24時間以内の頻回高用量離床はAVERTで転帰を悪化させた。",
+      "sourceIds": [
+        "SRC3",
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "筋力・ADL評価 vs 血液検査・画像",
+      "points": "生活機能の回復は筋力、MMT、Barthel Index、FIMで追う。Dダイマー、PT-INR、頭部CTは病態管理の指標で回復評価にはならない。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "患者が望む生活像 vs 医学的情報",
+      "points": "薬、再発リスク、MRI所見、感覚障害は手段と制約の情報。本人が望む生活像が目標設定の軸である。",
+      "sourceIds": [
+        "SRC5",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "短下肢装具 vs 長下肢装具",
+      "points": "股・膝筋力MMT 4で膝が保てれば足関節のみ制御する短下肢装具。膝伸展が保てない重度麻痺では長下肢装具を検討する。",
+      "sourceIds": [
+        "SRC9",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "内反尖足・クローヌス vs 近位筋力低下",
+      "points": "足関節の内反・底屈とクローヌスはAFOで制御する。近位筋力が保たれていれば膝固定は不要で、歩行の自立度を落とさない。",
+      "sourceIds": [
+        "SRC9",
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "麻痺手の使用指導 vs 三角巾固定",
+      "points": "手指の分離運動ができる手は日常生活で使わせて学習性不使用を防ぐ。固定し続けると拘縮と不使用が進む。",
+      "sourceIds": [
+        "SRC6",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "他動可動域訓練 vs 書字訓練",
+      "points": "手指随意運動がない痙縮上肢では拘縮予防の他動可動域訓練と更衣ADL訓練。書字は分離運動が戻ってからの巧緻訓練である。",
+      "sourceIds": [
+        "SRC5",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "座位訓練 vs 歩行器・階段訓練",
+      "points": "発症5日目・MMT 0〜1では座位耐性と良肢位が課題。歩行器歩行や階段は立位・歩行能力が得られてからである。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "運動性失語 vs 構音障害",
+      "points": "理解良好・表出単語レベル・構音障害なしは運動性失語。文字盤や環境制御装置は意思伝達ができない場合の代替手段で、優先順位は症例ごとに評価する。",
+      "sourceIds": [
+        "SRC10",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "感覚脱失下の目標設定",
+      "points": "位置覚重度低下では閉眼片足立ちや見ないでのキーボード入力は非現実的で危険。視覚代償と装具・杖で移動の自立を目指す。",
+      "sourceIds": [
+        "SRC4",
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "再発予防 vs 廃用予防",
+      "points": "再発予防は抗血栓療法、血圧、スタチン、禁煙などの二次予防。早期リハビリテーションの主目的は拘縮などの廃用予防と機能回復である。",
+      "sourceIds": [
+        "SRC11",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "現実的な一段上の目標 vs すでに可能な介助動作",
+      "points": "介助付きズボン上げ下げのような既到達水準の目標は不適切。通勤を見据えたAFOと杖での歩行のように参加につながる目標を設定する。",
+      "sourceIds": [
+        "SRC5",
+        "SRC6"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第111回（2017年）・第112回（2018年）出題時点の国内標準は脳卒中治療ガイドライン2015であり、内反尖足への短下肢装具はグレードBで推奨されていた。早期リハビリテーションによる拘縮・廃用予防の考え方は当時から一貫している。",
+    "AVERT試験は2015年に公表され、第111回出題時点で既に「24時間以内の高用量超早期離床は有益でない」ことが知られていた。早期開始と過剰な早期離床を区別する点は出題期間を通じて重要である。",
+    "AHA/ASAの成人脳卒中リハビリテーションガイドラインは2016年に公表され、早期リハビリテーション、拘縮・皮膚障害・深部静脈血栓症の予防、多職種チーム、目標設定を体系化した。",
+    "脳卒中治療ガイドラインは2021年に全面改訂され（第115回は2021年、第116回は2022年）、24〜48時間以内のリハビリテーション計画立案が推奨度Aとなった。2023年に改訂2023版が公表され、亜急性期以後のリハビリテーション診療は第7章に99の推奨がまとめられた。",
+    "第117回（2023年）と同年に日本脳卒中学会の脳卒中急性期リハビリテーション診療の指針が公表され、頭部挙上・離床・可動域訓練の開始時期がCQ形式で整理された。",
+    "NICE NG236（脳卒中リハビリテーション）は2013年初版が2023年10月に更新され、目標は本人の意味づけ・活動と参加・達成可能性を重視し、リハビリテーション量は週5日以上・1日3時間以上が目安となった。",
+    "脳卒中治療ガイドライン2021は改訂2025版（2025年8月発行、140項目中52項目を差し替え）が最新である。本KBの装具・拘縮予防・目標設定の骨格は2015年版から改訂2025版まで大きく変わっていない。",
+    "ESOの失語リハビリテーションガイドラインは2025年に公表され、言語療法は総量20時間以上が推奨された。第115回（2021年）出題時点には存在しなかったが、失語への言語療法を推奨する方向は従来と一致する。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "脳卒中急性期リハビリテーションの指針（2023年5月1日）",
+      "url": "https://www.jsts.gr.jp/img/acute_rehabilitation.pdf",
+      "publisher": "日本脳卒中学会「脳卒中急性期リハビリテーションの均てん化および標準化を目指すプロジェクトチーム」",
+      "kind": "guideline",
+      "points": "頭部挙上、ベッド上関節可動域訓練、離床の開始時期、出血性脳卒中・再開通療法後の扱い、合併症時の対応をCQ形式で提示した国内初の急性期リハビリテーション指針"
+    },
+    {
+      "id": "SRC2",
+      "title": "脳卒中治療ガイドライン2021（改訂2023）におけるリハビリテーション診療の動向. Jpn J Rehabil Med 2024;61:84-90",
+      "url": "https://www.jstage.jst.go.jp/article/jjrmc/61/2/61_61.84/_article/-char/ja",
+      "publisher": "日本リハビリテーション医学会 / J-STAGE",
+      "kind": "review",
+      "points": "改訂2023ではリハビリテーション診療は主に第7章に99の推奨、新規6介入の推奨と4介入の推奨度引き上げ、2023年に急性期リハビリテーション指針が発表されたこと"
+    },
+    {
+      "id": "SRC3",
+      "title": "榎本陽介. 脳卒中急性期のリハビリテーション ─脳卒中治療ガイドラインを中心に─. 専門リハビリ 2022;21:15-20",
+      "url": "https://www.jstage.jst.go.jp/article/senmonreha/21/1/21_15/_pdf/-char/ja",
+      "publisher": "J-STAGE",
+      "kind": "review",
+      "points": "ガイドライン2021は24〜48時間以内のリハビリテーション計画立案を推奨度Aとし、長期臥床による静脈血栓症・誤嚥性肺炎・褥瘡の予防と運動機能・生活能力の回復を目的とする"
+    },
+    {
+      "id": "SRC4",
+      "title": "Winstein CJ et al. Guidelines for Adult Stroke Rehabilitation and Recovery. Stroke 2016;47:e98-e169",
+      "url": "https://doi.org/10.1161/STR.0000000000000098",
+      "publisher": "American Heart Association / American Stroke Association",
+      "kind": "guideline",
+      "points": "組織化された多職種ケア、早期リハビリテーション、24時間以内の高用量超早期離床は非推奨、皮膚障害・拘縮・深部静脈血栓症の予防、評価と目標設定、失語への言語療法"
+    },
+    {
+      "id": "SRC5",
+      "title": "Stroke rehabilitation in adults. NICE guideline NG236 (2023)",
+      "url": "https://www.nice.org.uk/guidance/ng236/chapter/Recommendations",
+      "publisher": "National Institute for Health and Care Excellence",
+      "kind": "guideline",
+      "points": "目標は本人の意味づけ・活動と参加・挑戦的だが達成可能、週5日以上1日3時間以上のリハビリテーション、肩痛予防、痙縮へのストレッチ・スプリント・ボツリヌス毒素"
+    },
+    {
+      "id": "SRC6",
+      "title": "Hebert D et al. Canadian stroke best practice recommendations: Stroke rehabilitation practice guidelines, update 2015. Int J Stroke 2016;11:459-484",
+      "url": "https://journals.sagepub.com/doi/10.1177/1747493016643553",
+      "publisher": "Canadian Stroke Best Practices / SAGE",
+      "kind": "guideline",
+      "points": "目標指向的多職種リハビリテーション、上肢の可動域訓練、適格者へのCI療法、下肢・移動・バランス、コミュニケーション、生活役割への支援"
+    },
+    {
+      "id": "SRC7",
+      "title": "AVERT Trial Collaboration. Efficacy and safety of very early mobilisation within 24 h of stroke onset (AVERT). Lancet 2015;386:46-55",
+      "url": "https://eprints.gla.ac.uk/135579/",
+      "publisher": "The Lancet / University of Glasgow eprints",
+      "kind": "primary",
+      "points": "2,104例RCT。24時間以内の頻回高用量離床は3か月後mRS 0〜2が46％対50％（調整OR 0.73）で、不動合併症も減らなかった"
+    },
+    {
+      "id": "SRC8",
+      "title": "Effectiveness of an ankle-foot orthosis on walking in patients with stroke: a systematic review and meta-analysis. Sci Rep 2021;11:15879",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34354172/",
+      "publisher": "PubMed / Scientific Reports",
+      "kind": "review",
+      "points": "19研究434例。AFOで歩行速度、歩調、歩幅、Timed Up and Go、FAC、接地時足関節角度が改善。多くは即時・短期効果"
+    },
+    {
+      "id": "SRC9",
+      "title": "宍戸健一郎. 短下肢装具の特性と選定に必要な知識と視点. 理学療法の臨床と研究 2026;36:8-13",
+      "url": "https://www.jstage.jst.go.jp/article/jptpr/36/1/36_8/_pdf/-char/ja",
+      "publisher": "J-STAGE",
+      "kind": "review",
+      "points": "脳卒中治療ガイドライン2021でも内反尖足への短下肢装具が推奨されること、金属支柱付き・shoehorn brace・タマラック・Gait Solutionなど種類と選定の視点"
+    },
+    {
+      "id": "SRC10",
+      "title": "European Stroke Organisation (ESO) guideline on aphasia rehabilitation. Eur Stroke J 2025;10:1189-1220",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40401776/",
+      "publisher": "PubMed / European Stroke Organisation",
+      "kind": "guideline",
+      "points": "失語への言語療法は総量20時間以上を推奨、週4日以上・週3時間以上を提案、個別化と機能的に意味のある訓練"
+    },
+    {
+      "id": "SRC11",
+      "title": "2021 Guideline for the Prevention of Stroke in Patients With Stroke and TIA: Key Points",
+      "url": "https://www.acc.org/Latest-in-Cardiology/ten-points-to-remember/2021/06/02/18/08/2021-Guideline-for-the-Prevention-of-Stroke",
+      "publisher": "American College of Cardiology (AHA/ASA guideline summary)",
+      "kind": "guideline",
+      "points": "心房細動の検出と抗凝固、血圧目標130/80mmHg未満、アトルバスタチン、非心原性では抗血小板薬、禁煙・運動など二次予防"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

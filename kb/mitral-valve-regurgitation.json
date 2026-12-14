@@ -1,0 +1,535 @@
+{
+  "conceptId": "mitral-valve-regurgitation",
+  "nameJa": "僧帽弁閉鎖不全症",
+  "nameEn": "Mitral Valve Regurgitation",
+  "questionIds": [
+    "medical-112-D-009",
+    "medical-116-F-065",
+    "medical-116-F-066",
+    "medical-116-F-067",
+    "medical-119-D-015",
+    "medical-120-A-044",
+    "medical-120-E-019"
+  ],
+  "sections": [
+    {
+      "type": "definition_classification",
+      "title": "定義・一次性と二次性",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "僧帽弁閉鎖不全症（僧帽弁逆流症、MR）は、収縮期に僧帽弁尖の接合が不完全で、左室から左房へ血液が逆流する病態である。逆流量が増えると左房・左室の容量負荷となり、肺うっ血、肺高血圧、心房細動、心不全へ進みうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "一次性（器質性）MRは弁尖・腱索・乳頭筋・弁輪そのものの構造異常による。僧帽弁逸脱（粘液変性）、腱索断裂、感染性心内膜炎による弁穿孔、リウマチ性変化、弁輪石灰化、心筋梗塞に伴う乳頭筋断裂などが含まれる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "二次性（機能性）MRは弁尖自体はほぼ正常でも、左室拡大・収縮不全で乳頭筋が外側・心尖側へ偏位して弁尖が牽引（テザリング）され、接合できなくなる。拡張型心筋症や心筋梗塞後の左室リモデリングが代表で、心房細動による左房・弁輪拡大の心房性機能性MRもある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "Carpentier分類はⅠ型＝弁尖運動正常（弁穿孔・弁輪拡大）、Ⅱ型＝過剰運動（逸脱・腱索断裂・乳頭筋断裂）、Ⅲ型＝運動制限（Ⅲaは収縮期・拡張期とも、Ⅲbは収縮期のみのテザリング）である。原因の機序診断が治療選択に直結する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "急性MRではコンプライアンスの低い小さな左房へ急に容量負荷がかかり、左房圧が急上昇して肺水腫と低心拍出を来す。重症でも左房・左室拡大を伴わないことが多く、拡大がないことは急性重症MRを否定しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "慢性MRでは左房・左室が拡大して代償し、長く無症状で経過しうる。低圧の左房へ駆出するため後負荷が低くLVEFは正常以上に保たれやすく、LVEFが正常下限近くまで下がった時点ですでに心筋障害が進行している可能性がある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "etiology_discriminators",
+      "title": "原因の鑑別（なりやすい・なりにくい）",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "急性心筋梗塞はMRの原因になる。機序は2つあり、①乳頭筋断裂による急性重症MR、②左室リモデリング・テザリングによる虚血性（二次性）MRである。乳頭筋断裂は通常梗塞後1週間以内に起こり、単一血流支配の後内側乳頭筋が前外側乳頭筋より6〜12倍多い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "拡張型心筋症は二次性MRの代表的原因である。左室拡大で乳頭筋が偏位し弁尖テザリングと弁輪拡大が起こり、弁尖自体に器質的異常がなくても接合不全になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "感染性心内膜炎は一次性MRの原因になる。疣贅形成に加え、弁尖穿孔、腱索断裂、乳頭筋破壊、弁輪膿瘍により急性重症MRを起こしうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "僧帽弁の粘液変性は僧帽弁逸脱の主因であり、弁尖の余剰・逸脱からMRを生じ、腱索断裂を合併すると急性増悪する。先進国では変性性が一次性MRの最多原因である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "上行大動脈瘤は僧帽弁ではなく大動脈弁の逆流（AR）の原因になりやすい。上行大動脈・大動脈基部が拡大すると大動脈弁尖の接合が浅くなってARが生じるため、MRの原因としてはなりにくい（第112回D-009の正答）。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "高安動脈炎と急性大動脈解離も、主に大動脈基部拡大・弁尖支持の破綻を介してARを起こす病態であり、MRの直接原因としては選ばれない。高安動脈炎では大動脈弁病変が最多で、日本の報告ではAR合併33.2％（455/1,372例）とされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "Marfan症候群は結合織異常により僧帽弁逸脱・MRの素地にも、大動脈基部拡大・ARの素地にもなる。ただし急性発症の直接機序を問う場合は、背景疾患名ではなく腱索断裂などの弁装置の破綻そのものを答える。動脈硬化は大動脈弁狭窄や弁輪石灰化の背景にはなっても、急性の弁尖逸脱・flailの直接原因にはなりにくい。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "murmur_diagnosis_severity",
+      "title": "雑音・診断・重症度",
+      "statements": [
+        {
+          "id": "C14",
+          "text": "MRの典型雑音は心尖部を最強点とする高調な全収縮期（汎収縮期）雑音で、左腋窩へ放散する。Ⅲ音ギャロップを伴うことがあり、これは増大した僧帽弁血流を反映する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "僧帽弁狭窄症は心尖部の低調な拡張中期ランブルであり、全収縮期雑音ではない。大動脈弁閉鎖不全症は胸骨左縁の早期拡張期漸減雑音である。時相（収縮期か拡張期か）がまずの鑑別点になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "大動脈弁狭窄症は大動脈弁領域の粗い駆出性収縮期雑音（漸増漸減）で頸動脈へ放散し、肺動脈弁狭窄症は肺動脈弁領域の駆出性収縮期雑音である。いずれも心尖部最強点の全収縮期雑音とは異なる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "全収縮期雑音の鑑別はMR、三尖弁閉鎖不全症（TR）、心室中隔欠損症である。TRは胸骨左縁下部で最強となり吸気で増強し（Rivero-Carvallo徴候）、心室中隔欠損症は胸骨左縁で粗く聴取され、最終鑑別には心エコーが必要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "診断の第一選択は経胸壁心エコー（推奨クラスⅠ）で、機序・重症度・左室サイズと機能・左房サイズ・肺高血圧を総合評価する。経胸壁で不十分なら経食道心エコーを用いる。心臓カテーテル検査は非侵襲的検査で評価困難・所見が乖離する場合や術前冠動脈評価に限られ、通常のMR診断に必須ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "重症MRの定量目安は、縮流部幅0.7cm以上、EROA 0.40cm²以上、逆流量60mL/拍以上、逆流率50％以上である。軽症は縮流部幅0.3cm未満、EROA 0.20cm²未満、逆流量30mL未満、逆流率30％未満で、中等症はその中間であり、単一指標でなく複数指標を統合する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "偏位ジェットではカラードプラのジェット面積がCoanda効果で小さく描出され過小評価しやすく、機能性MRでは逆流弁口が横長でPISA法のEROAが過小評価されやすい。肺静脈血流の収縮期逆流波や左室流入E波1.2m/秒超も重症の補助所見になる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "acute_case",
+      "title": "急性MR症例の読み方と手術までの治療",
+      "statements": [
+        {
+          "id": "C21",
+          "text": "第116回F-065は、突然の呼吸困難、肺うっ血、心尖部最強点Levine 4/6の全収縮期雑音、Ⅲ音ギャロップから急性MRである。LVEF 75％と過収縮で局所壁運動異常がなく、心筋トロポニンT陰性・CK 70U/L・胸痛なしのため、急性心筋梗塞に伴う病態ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "同症例で僧帽弁後尖に付着する線維状構造物は、断裂した腱索を伴う後尖のflailを示唆し、原因は腱索断裂である。粘液変性した弁では腱索断裂が急性MRの典型機序になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "乳頭筋断裂は急性心筋梗塞の機械的合併症であり、通常は梗塞後数日以内に発症し、壁運動異常や心筋逸脱酵素・トロポニン上昇、胸痛の経過を伴う。本症例はそれらを欠くため乳頭筋断裂より腱索断裂が合う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "感染性心内膜炎も腱索断裂・弁穿孔を起こしうるが、本症例は体温36.5℃、白血球7,300と感染徴候に乏しく、疣贅ではなく線維状構造物と記載される。Marfan症候群は逸脱の素地にはなっても、体型・大動脈基部所見の記載がなく急性機序そのものではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "急性重症MRで手術までの血行動態改善には、後負荷を下げて前向き拍出を増やし逆流量を減らす血管拡張薬（血圧が保たれる場合）と、収縮期の後負荷軽減＋拡張期の冠灌流増加をもたらすIABPが有効である。利尿薬による前負荷軽減や必要時の強心薬も併用されるが、内科治療は手術への橋渡しにすぎない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "β遮断薬は陰性変力・変時作用で前向き心拍出を落とし急性MRの代償を壊しうるため、血行動態改善にはならない。ジギタリスは作用が緩徐で急性の後負荷軽減・逆流減少効果は期待できず、体外式ペースメーカーは徐脈・房室ブロックがない（本症例は心拍数108/分・整）ため適応がない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "chronic_asymptomatic_management",
+      "title": "慢性・無症候性MRの管理と手術時期",
+      "statements": [
+        {
+          "id": "C27",
+          "text": "第120回A-044は無症状、Levine 2/6の汎収縮期雑音、LVEF 68％、左室拡大なし、BNP 15pg/mL、胸部X線正常であり、手術トリガーを満たさないMRとして定期的な心エコー検査で経過観察するのが適切である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "無症候性重症一次性MRでも、LVEF 60％以下またはLVESD 40mm以上（体表面積1.7m²以下ではLVESD index 24mm/m²以上が参考）になれば手術適応（推奨クラスⅠ）となる。新規心房細動や安静時肺動脈収縮期圧50mmHg超も手術を考慮する契機になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "無症候性弁膜症の心エコー再検間隔の目安は、MRでは軽症3〜5年ごと、中等症1〜2年ごと、重症6〜12ヵ月ごとであり、左室拡大例はより頻回にする。症状・身体所見に変化があれば間隔を待たず再検する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "手術が必要な一次性MRでは、耐久性のある僧帽弁形成術が置換術より優先される。無症状でトリガーがなく左室拡大もない段階で僧帽弁置換術を行う根拠はなく、人工弁関連合併症と抗凝固の負担だけが残る。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "ワルファリンはMRそのものには適応がなく、心房細動の血栓塞栓予防や機械弁などで用いる。本症例は脈拍68/分・整で心房細動の記載がなく、抗凝固の適応はない。心房細動合併時の抗凝固はCHA2DS2-VASc等で判断し、リウマチ性僧帽弁狭窄や機械弁ではワルファリンを用いる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "β遮断薬は、左室拡大・収縮能低下を伴う手術困難例や慢性心不全、二次性MRの心不全治療では考慮されるが、無症状でLVEF 68％・左室拡大のない一次性MRの進行抑制薬としては適応がない。心臓カテーテル検査も、エコーで評価でき手術計画や冠動脈評価の必要がない段階では不要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "一次性MR vs 二次性MR",
+      "points": "一次性は弁尖・腱索など弁装置の構造異常（逸脱、腱索断裂、IE、リウマチ性）。二次性は弁尖正常で左室拡大・テザリング（拡張型心筋症、心筋梗塞後）や左房・弁輪拡大（心房細動）による接合不全。治療の主軸が弁か心室・心房かで分かれる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "急性MR vs 慢性MR",
+      "points": "急性は左房拡大による代償がなく左房圧急上昇で肺水腫・低心拍出となり、左室・左房拡大を欠くことが多い。慢性は左房・左室拡大で代償し無症状期間が長いが、LVEF低下は遅れて現れる心筋障害のサインである。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "腱索断裂 vs 乳頭筋断裂",
+      "points": "腱索断裂は粘液変性・IE・外傷で起こり、後尖flailと線維状構造物を呈し、心筋梗塞所見を欠くことが多い。乳頭筋断裂は急性心筋梗塞後1週間以内、後内側乳頭筋に多く、壁運動異常と酵素上昇を伴う。",
+      "sourceIds": [
+        "SRC1",
+        "SRC7",
+        "SRC10"
+      ]
+    },
+    {
+      "topic": "MR vs 僧帽弁狭窄症",
+      "points": "MRは心尖部最強点の高調な全収縮期雑音で腋窩へ放散。僧帽弁狭窄症は心尖部の低調な拡張中期ランブルで、開口音を伴うことがある。時相が正反対である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "MR vs 大動脈弁閉鎖不全症",
+      "points": "MRは収縮期逆流で全収縮期雑音。ARは拡張期逆流で胸骨左縁の早期拡張期漸減雑音、脈圧増大を伴う。上行大動脈瘤・大動脈解離・高安動脈炎はAR側の原因である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "MR vs 大動脈弁狭窄症・肺動脈弁狭窄症",
+      "points": "AS・PSは駆出性収縮期雑音（漸増漸減）で、それぞれ大動脈弁領域から頸動脈へ、肺動脈弁領域で聴取される。MRは全収縮期にわたり心尖部最強点である。",
+      "sourceIds": [
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "MR vs TR・心室中隔欠損症",
+      "points": "3者とも全収縮期雑音になりうる。MRは心尖部最強点で腋窩放散、TRは胸骨左縁下部で吸気増強、心室中隔欠損症は胸骨左縁で粗い雑音。鑑別は心エコーで確定する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "拡張型心筋症・心筋梗塞 vs 上行大動脈瘤",
+      "points": "拡張型心筋症はテザリング、心筋梗塞は乳頭筋断裂と虚血性MRでMR原因になる。上行大動脈瘤は大動脈基部拡大を介するAR原因で、MR原因にはなりにくい。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "高安動脈炎・大動脈解離 vs 感染性心内膜炎",
+      "points": "高安動脈炎と大動脈解離は大動脈側病変でARを起こす。IEは僧帽弁尖穿孔・腱索断裂でMRも、大動脈弁破壊でARも起こしうる点が異なる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "粘液変性・Marfan症候群 vs 動脈硬化",
+      "points": "粘液変性は僧帽弁逸脱・腱索断裂の素地、Marfan症候群は逸脱と大動脈基部拡大の両方の素地になる。動脈硬化はASや弁輪石灰化の背景であり、急性flailの直接原因ではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "血管拡張薬・IABP vs β遮断薬・ジギタリス",
+      "points": "急性MRでは後負荷軽減（血管拡張薬、IABP）が前向き拍出を増やし逆流を減らす。β遮断薬は代償性過収縮・頻脈を抑えて心拍出を落とし、ジギタリスは緩徐で急性改善に寄与しない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "IABPが有効な急性MR vs 禁忌方向の急性AR",
+      "points": "急性MRではIABPの収縮期後負荷軽減が前向き拍出を助ける。急性ARでは拡張期バルーン膨張が大動脈から左室への逆流を増やすため用いない。同じ急性逆流でも弁で正反対になる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "定期心エコー vs 早期置換術",
+      "points": "無症状でLVEF保持・左室拡大なし・BNP正常なら定期心エコーでトリガー出現を捉える。手術時は形成術が優先で、トリガーなしの置換術は適応がない。重症でも形成可能なら早期形成術を考慮する余地はあるが、置換術を急ぐ理由にはならない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "ワルファリン・β遮断薬の適応あり vs なし",
+      "points": "ワルファリンは心房細動・機械弁など血栓塞栓リスクがある場合、β遮断薬は心不全・左室機能低下・二次性MRの治療で用いる。洞調律で左室機能正常の無症候性一次性MRにはどちらも適応がない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第112回（2018年）時点の弁膜症ガイドラインでも、一次性MR（逸脱・IE・乳頭筋断裂）と二次性MR（拡張型心筋症・虚血性）の区別、上行大動脈瘤がAR側の原因であることは不変であり、2020年改訂版（JCS/JATS/JSVS/JSCS）でも同じ骨格が維持されている。",
+    "2020年ACC/AHAガイドラインと2021年ESC/EACTSガイドラインでは、無症候性重症一次性MRの手術トリガーはLVEF 60％以下・LVESD 40mm以上に整理され、ESCではLVESD基準が従来の45mm超から40mm超へ引き下げられた。第120回A-044のLVEF 68％・左室拡大なしは現行基準でも手術トリガーに当たらない。",
+    "重症MRの定量閾値（EROA 0.40cm²以上、逆流量60mL以上、逆流率50％以上、縮流部幅0.7cm以上）は出題期間を通じて大きく変わっていない。ただし二次性MRではPISA法が過小評価しやすく、より小さいEROAでも予後不良であることが議論されており、単一閾値で機械的に判定しない。",
+    "急性MRの手術までの橋渡しとして血管拡張薬とIABPを用いる考え方は一貫している。近年はImpellaやECMOなど他の機械的循環補助、手術高リスク例への経カテーテル僧帽弁接合修復（TEER）も選択肢に加わったが、腱索・乳頭筋断裂の根治は依然として外科手術が中心である。",
+    "再灌流療法の普及で心筋梗塞後乳頭筋断裂はまれになり、発生率は梗塞後の0.01〜0.05％と報告される。それでも発症すれば致死的であり、胸痛・酵素上昇・壁運動異常の有無で腱索断裂と鑑別する出題の骨格は変わっていない。",
+    "心房細動合併弁膜症の抗凝固は、リウマチ性僧帽弁狭窄と機械弁を除き、CHA2DS2-VAScに基づく判断とDOAC優先へ移行しつつある。ただし洞調律のMRそのものに抗凝固適応がない点は不変であり、第120回A-044のワルファリンは誤りである。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "弁膜症治療のガイドライン（2020年改訂版）",
+      "url": "https://jscvs.or.jp/wp-content/uploads/JCS2020_Izumi_Eishi.pdf",
+      "publisher": "日本循環器学会／日本胸部外科学会／日本血管外科学会／日本心臓血管外科学会",
+      "kind": "guideline",
+      "points": "一次性・二次性MRの分類と原因表、急性MRの成因と血行動態、重症度閾値（EROA 0.40cm²・逆流量60mL・逆流率50％・縮流部幅0.7cm）、全収縮期雑音とTR・心室中隔欠損症との鑑別、無症候性MRの手術トリガー（LVEF 60％以下・LVESD 40mm以上）と心エコー再検間隔、急性MRへの血管拡張薬・IABP、ARの病因表（上行大動脈拡大・高安動脈炎・大動脈解離）"
+    },
+    {
+      "id": "SRC2",
+      "title": "Mitral Regurgitation - StatPearls",
+      "url": "https://ncbi.nlm.nih.gov/sites/books/NBK553135/?report=printable",
+      "publisher": "NCBI Bookshelf / StatPearls Publishing",
+      "kind": "review",
+      "points": "MRの定義、心尖部全収縮期雑音と腋窩放散、一次性（粘液変性・逸脱・IE・腱索断裂・Marfan症候群）と二次性（左室・左房リモデリング）の機序、Carpentier分類"
+    },
+    {
+      "id": "SRC3",
+      "title": "Slide Set for 2020 ACC/AHA Guideline for the Management of Patients with Valvular Heart Disease",
+      "url": "https://www.heart.org/-/media/phd-files-2/science-news/2/2020/2020_acc_aha_guideline_for_the_management_of_patients_with_valvular_heart_disease_slide_set.pdf",
+      "publisher": "American Heart Association / American College of Cardiology",
+      "kind": "guideline",
+      "points": "弁膜症の初期評価は経胸壁心エコー、心房細動合併時の抗凝固判断（リウマチ性僧帽弁狭窄・機械弁ではワルファリン、それ以外はCHA2DS2-VAScで判断）、逆流性弁膜症への介入目的"
+    },
+    {
+      "id": "SRC4",
+      "title": "2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease: What Changed From the 2017 Update?",
+      "url": "https://www.acc.org/latest-in-cardiology/articles/2021/11/08/19/06/2020-acc-aha-guideline-for-the-management-of-patients-with-vhd",
+      "publisher": "American College of Cardiology",
+      "kind": "guideline",
+      "points": "無症候性重症慢性一次性MRでLVEF 60％超・LVESD 40mm未満なら経時的変化を追うこと、バイオマーカー・ストレインの位置づけ、心房細動合併時のDOAC優先（リウマチ性僧帽弁疾患・機械弁を除く）"
+    },
+    {
+      "id": "SRC5",
+      "title": "2021 ESC/EACTS guidelines for the management of valvular heart disease: a new template for Heart Teams and their patients",
+      "url": "https://academic.oup.com/cardiovascres/article/118/1/e11/6486881",
+      "publisher": "Oxford Academic / Cardiovascular Research",
+      "kind": "guideline",
+      "points": "一次性MRでは外科的僧帽弁形成術が第一選択で、症状や左室拡大・機能低下の前に耐久性のある形成が可能なら推奨されること、無症候・中等症例は連続画像とバイオマーカーで closely follow すること"
+    },
+    {
+      "id": "SRC6",
+      "title": "Mitral Regurgitation Part 2: Associated Comorbidities and Medical Management",
+      "url": "https://www.openanesthesia.org/keywords/mitral-regurgitation-part-2-associated-comorbidities-and-medical-management/",
+      "publisher": "OpenAnesthesia",
+      "kind": "review",
+      "points": "急性MRは血行動態的緊急事態で、原因はIE・乳頭筋断裂・腱索断裂、治療は後負荷軽減の血管拡張薬とIABP等の機械的補助を手術への橋渡しとして用いること"
+    },
+    {
+      "id": "SRC7",
+      "title": "Operative strategies for acute mitral regurgitation as a mechanical complication of myocardial infarction",
+      "url": "https://www.annalscts.com/article/view/16936/pdf",
+      "publisher": "Annals of Cardiothoracic Surgery",
+      "kind": "review",
+      "points": "乳頭筋断裂は急性心筋梗塞後1週間以内、発生率0.01〜0.05％、後内側乳頭筋が前外側より6〜12倍多く、血管拡張薬とIABPを含む初期管理の後に手術が必須であること"
+    },
+    {
+      "id": "SRC8",
+      "title": "Risk factors and surgical prognosis in patients with aortic valve involvement caused by Takayasu arteritis",
+      "url": "https://link.springer.com/article/10.1186/s13075-022-02788-9",
+      "publisher": "Springer / Arthritis Research & Therapy",
+      "kind": "review",
+      "points": "高安動脈炎で最も侵される弁は大動脈弁でARが主要合併症であり、日本ではAR合併33.2％（455/1,372例）、大動脈基部・上行大動脈拡大と関連すること"
+    },
+    {
+      "id": "SRC9",
+      "title": "Cardiac Exam III: Abnormal Heart Sounds",
+      "url": "https://www.jove.com/v/10135/cardiac-exam-iii-abnormal-heart-sounds-and-levine-scale?trialstart=1",
+      "publisher": "JoVE Science Education",
+      "kind": "review",
+      "points": "MRは腋窩へ放散する全収縮期雑音、ASは頸動脈へ放散する駆出性雑音、ARは早期拡張期漸減雑音、僧帽弁狭窄症は低調な拡張中期ランブル、右心系雑音は吸気で増強すること"
+    },
+    {
+      "id": "SRC10",
+      "title": "[Acute mitral valve insufficiency caused by chordae rupture]",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15362541/",
+      "publisher": "PubMed / Kyobu Geka",
+      "kind": "review",
+      "points": "腱索断裂の主な原因は粘液変性とIEで、急性MRでは強心薬・血管拡張薬・IABPで血行動態を安定させ、僧帽弁形成術が第一選択であること"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

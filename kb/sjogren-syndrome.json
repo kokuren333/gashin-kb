@@ -1,0 +1,460 @@
+{
+  "conceptId": "sjogren-syndrome",
+  "nameJa": "シェーグレン症候群",
+  "nameEn": "Sjögren syndrome",
+  "questionIds": [
+    "medical-112-D-045",
+    "medical-115-A-044",
+    "medical-120-D-013"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "疾患概念",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "シェーグレン症候群は、涙腺・唾液腺を主とする外分泌腺が障害される自己免疫疾患で、ドライアイ、口腔乾燥を主徴とする。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "原発性シェーグレン症候群は他の膠原病を伴わない病型、二次性シェーグレン症候群は関節リウマチや全身性エリテマトーデスなどに合併する病型である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "女性に多く、抗SS-A/Ro抗体、抗SS-B/La抗体、抗核抗体、リウマトイド因子、高γグロブリン血症などを認めることがある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態",
+      "statements": [
+        {
+          "id": "C4",
+          "text": "腺組織へのリンパ球浸潤、B細胞活性化および自己抗体産生が病態形成に関与し、腺外臓器にも病変を生じうる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "涙液・唾液の分泌低下により眼表面および口腔粘膜の防御機能が低下する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症候",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "代表的な腺症状はドライアイ、口腔乾燥、舌の乾燥、咽頭・気道乾燥、皮膚乾燥および腟乾燥である。舌背、とくに前方に複数の溝・亀裂がみられることは舌乾燥を示唆しうるが、舌の外観だけでは唾液分泌低下を確定できず、ドライアイ、反復性う歯などと合わせて口腔乾燥を疑う所見として扱う。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "口腔乾燥では唾液による洗浄・緩衝作用が低下するため、う歯、口腔内不快感、咀嚼・嚥下困難および口腔カンジダ症が生じやすい。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "眼乾燥では角結膜上皮障害を伴う乾燥性角結膜炎を生じ、眼の乾燥感、異物感、眼球結膜充血などを呈する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "腺外症状として関節痛・関節炎、レイノー現象、皮疹、間質性肺病変、間質性腎炎、末梢神経障害、血球減少などを認めることがある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "長期経過では悪性リンパ腫、とくに唾液腺のMALTリンパ腫に注意する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断",
+      "statements": [
+        {
+          "id": "C11",
+          "text": "日本で長く用いられている厚生労働省研究班の1999年改訂診断基準は、①口唇腺または涙腺の生検病理、②唾液腺造影または唾液分泌低下と唾液腺シンチグラフィー、③シルマー試験とローズベンガルまたは蛍光色素試験、④抗SS-A抗体または抗SS-B抗体の4項目からなり、4項目中2項目以上を満たす場合にシェーグレン症候群と診断する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "1999年基準の病理項目は、口唇腺または涙腺の4 mm²当たり1 focus以上のリンパ球浸潤（1 focusはリンパ球50個以上）である。口腔項目は唾液腺造影でStage I（直径1 mm未満の小点状陰影）以上、またはガムテスト10分間で10 mL以下もしくはサクソンテスト2分間で2 g以下の唾液分泌低下に加えて唾液腺シンチグラフィーで機能低下を認めること、眼科項目はシルマー試験5分間で5 mm以下に、ローズベンガル試験のvan Bijsterveldスコア3以上または蛍光色素試験陽性（角膜染色）を組み合わせることである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "抗SS-A/Ro抗体はシェーグレン症候群の診断に有用な自己抗体であり、ドライアイ・口腔乾燥、反復性う蝕、舌乾燥および抗核抗体・リウマトイド因子陽性を伴う症例では特に重要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "抗SS-A/Ro抗体はシェーグレン症候群に特異的ではなく、全身性エリテマトーデスなど他の自己免疫疾患でも陽性になりうるため、抗体単独では診断せず、乾燥症状と客観的検査所見を併せて判断する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "抗核抗体高値やリウマトイド因子陽性はシェーグレン症候群でみられるが、いずれも疾患特異性は低い。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "2016年ACR/EULAR原発性シェーグレン症候群分類基準は、眼または口腔乾燥症状（規定の症状のいずれか）またはESSDAIでシェーグレン症候群を疑う入口条件を満たし、除外条件がない者に適用する。抗SS-A/Ro陽性と口唇腺の焦点性リンパ球性唾液腺炎（focus score 1以上）は各3点、眼表面染色スコア5以上またはvan Bijsterveldスコア4以上、シルマー試験5 mm/5分以下、無刺激全唾液流量0.1 mL/分以下は各1点で、合計4点以上を要する。抗SS-B/La単独陽性は加点されない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "2016年ACR/EULAR分類基準の除外条件は、頭頸部放射線照射歴、PCR陽性の活動性C型肝炎、AIDS、サルコイドーシス、アミロイドーシス、移植片対宿主病、IgG4関連疾患である。抗コリン薬を通常使用している場合は、口腔・眼の客観的分泌機能検査を、測定が有効となる十分な休薬間隔後に行う。これは原発性シェーグレン症候群の国際分類基準であり、1999年国内診断基準の代替とみなしてはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC11"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C18",
+          "text": "腺症状の治療は、まず眼表面所見と既治療への反応を評価し、眼乾燥には人工涙液などの局所治療を基本とする。反応不十分な眼表面障害では眼科的評価のうえ涙点閉鎖などを検討する。口腔乾燥では治療前に残存唾液腺機能を評価し、残存機能に応じて非薬物的刺激、薬物的刺激、唾液代替・保湿および歯科的う蝕予防を選択する。唾液分泌促進薬など具体薬は、患者の併存疾患・併用薬と薬剤別の国内電子添文の禁忌・注意事項を確認して選ぶ。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "関節症状では関節痛だけか客観的な滑膜炎を伴う関節炎かを区別し、抗炎症薬は急性疼痛など短期の症状緩和を目的に、併存疾患、消化管・腎・心血管リスク、併用薬および妊娠時の薬剤別制限を確認して個別に検討する。腺外病変に対する全身性免疫調整療法は、臓器の種類だけでなく活動性、重症度、既存の不可逆的障害を評価して適応を個別判断する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "シェーグレン症候群の治療は症状緩和と臓器障害の抑制が中心で、2020年EULAR勧告および日本の2017年版ガイドラインでは、腺症状に対する局所治療を基本とし、全身治療は活動性の腺外病変に対して個別化する考え方が示されている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prognosis",
+      "title": "予後",
+      "statements": [
+        {
+          "id": "C21",
+          "text": "腺症状主体の症例は慢性経過をとることが多いが、活動性の高い腺外病変、悪性リンパ腫または合併膠原病が生命予後に影響する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "抗SS-A/Ro抗体陽性妊婦では胎児の新生児ループスや先天性房室ブロックとの関連があるため、妊娠希望時・妊娠中は専門的な管理を要する。管理の強度・胎児心拍監視などは、抗体陽性に加えて既往児の新生児ループスまたは房室ブロック歴などのリスク層別化と、採用する生殖医療ガイドラインの対象範囲に基づいて決める。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC14"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "抗ARS抗体",
+      "points": "抗ARS抗体は抗アミノアシルtRNA合成酵素抗体で、抗ARS症候群・炎症性筋疾患に関連する。シェーグレン症候群の代表的診断自己抗体は抗SS-A/Ro抗体または抗SS-B/La抗体である。",
+      "sourceIds": [
+        "SRC6",
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "抗平滑筋抗体",
+      "points": "抗平滑筋抗体は自己免疫性肝炎などでみられる自己抗体であり、シェーグレン症候群を診断する代表的自己抗体ではない。",
+      "sourceIds": [
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "抗Scl-70抗体",
+      "points": "抗Scl-70抗体は抗トポイソメラーゼI抗体で、全身性強皮症、とくにびまん皮膚硬化型や間質性肺疾患との関連が重要である。シェーグレン症候群の診断抗体ではない。",
+      "sourceIds": [
+        "SRC6",
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "抗dsDNA抗体",
+      "points": "抗dsDNA抗体は全身性エリテマトーデスに関連し、腎炎や疾患活動性との関連が知られる。シェーグレン症候群の代表的診断抗体ではない。",
+      "sourceIds": [
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "PR3-ANCA",
+      "points": "PR3-ANCAはANCA関連血管炎のうち、とくに多発血管炎性肉芽腫症との関連が強い。一方、顕微鏡的多発血管炎ではMPO-ANCAとの関連が強く、PR3-ANCAを『主に顕微鏡的多発血管炎』と一般化しない。いずれもシェーグレン症候群の診断抗体ではない。",
+      "sourceIds": [
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "抗MDA5抗体",
+      "points": "抗MDA5抗体は皮膚筋炎、特に筋症状が乏しい皮膚筋炎や急速進行性間質性肺疾患との関連が重要である。シェーグレン症候群の診断抗体ではない。",
+      "sourceIds": [
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "抗アクアポリン4抗体",
+      "points": "抗アクアポリン4抗体は視神経脊髄炎スペクトラム障害の血清学的マーカーであり、シェーグレン症候群の診断抗体ではない。",
+      "sourceIds": [
+        "SRC10"
+      ]
+    },
+    {
+      "topic": "う歯",
+      "points": "う歯は唾液分泌低下による口腔内自浄・緩衝能低下を反映し、シェーグレン症候群に特徴的な口腔所見の一つである。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "兎眼",
+      "points": "兎眼は閉瞼不全による眼表面障害であり、シェーグレン症候群の代表的症候ではない。シェーグレン症候群では涙液分泌低下による乾燥性角結膜炎を呈する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "難聴",
+      "points": "難聴はシェーグレン症候群の代表的な特徴症候ではない。典型的な腺症状はドライアイと口腔乾燥である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "胸鎖関節炎",
+      "points": "胸鎖関節炎はSAPHO症候群などで問題となる関節病変であり、シェーグレン症候群の特徴的症候ではない。シェーグレン症候群では非びらん性の関節痛・関節炎を伴うことがある。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "爪部点状陥凹",
+      "points": "爪部点状陥凹は乾癬および乾癬性関節炎でみられる所見であり、シェーグレン症候群の特徴的症候ではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第112回（2018年頃）・第115回（2021年頃）は、確認できる国内資料上、1999年改訂診断基準と日本の2017年版診療ガイドラインが参照されていた時期として整理する。第120回は2026年2月7〜8日実施で、2025年4月24日刊行の国内2025年版の後であるため、3回を同じガイドライン版の時期として一括しない。各試験が実際に参照した版は公開資料から確認できない。",
+    "日本リウマチ学会は2025年4月に『シェーグレン症候群診療ガイドライン2025年版』を刊行した。公開ページでは書誌情報と目次は確認できるが、本文全体は公開されていないため、2025年版本文に依存する詳細な推奨強度・治療条件は本ファイルでは断定していない。",
+    "2025年の日本シェーグレン病学会公式解説では、国際的に『Sjögren syndrome』から『Sjögren disease』への呼称変更が進んでいると説明されているが、医師国家試験対象問題では従来の『シェーグレン症候群』という病名で問われている。",
+    "1999年日本基準は分類基準ではなく国内診断基準として、病理、口腔、眼科、血清の4カテゴリー中2カテゴリー以上を要求する。海外の2016 ACR/EULAR分類基準とは目的・構成が異なるため、両者の点数や適用範囲を混同しない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "シェーグレン症候群（指定難病53）",
+      "url": "https://www.nanbyou.or.jp/entry/267",
+      "publisher": "難病情報センター",
+      "kind": "official",
+      "points": "疾患概念、一次性・二次性、症状、自己抗体、治療、予後、1999年改訂診断基準"
+    },
+    {
+      "id": "SRC2",
+      "title": "シェーグレン病 ガイドライン／シェーグレン症候群診療ガイドライン2025年版",
+      "url": "https://www.ryumachi-jp.com/guide/ss/",
+      "publisher": "一般社団法人日本リウマチ学会",
+      "kind": "guideline",
+      "points": "2017年版および2025年版ガイドラインの存在、国内ガイドラインの版の変遷"
+    },
+    {
+      "id": "SRC3",
+      "title": "シェーグレン症候群改訂診断基準",
+      "url": "https://mhlw-grants.niph.go.jp/system/files/1998/000083/199800843A/199800843A0008.pdf",
+      "publisher": "厚生省特定疾患免疫疾患調査研究班",
+      "kind": "guideline",
+      "points": "1999年改訂診断基準の原典、病理・口腔・眼科・血清の4カテゴリー"
+    },
+    {
+      "id": "SRC4",
+      "title": "EULAR recommendations for the management of Sjögren’s syndrome with topical and systemic therapies",
+      "url": "https://ard.bmj.com/content/79/1/3.full.pdf",
+      "publisher": "European Alliance of Associations for Rheumatology",
+      "kind": "guideline",
+      "points": "腺症状の局所治療、全身治療の考え方、症状緩和を中心とした治療方針"
+    },
+    {
+      "id": "SRC5",
+      "title": "疾患について",
+      "url": "https://sjogren.jp/menus/index/00068",
+      "publisher": "日本シェーグレン病学会",
+      "kind": "society",
+      "points": "病態、診断、腺外症状、リンパ腫リスク、妊娠・新生児ループス関連、2025年時点の国内解説"
+    },
+    {
+      "id": "SRC6",
+      "title": "Serologic Testing in Connective Tissue Diseases",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1237162/",
+      "publisher": "査読論文・PMC",
+      "kind": "review",
+      "points": "抗SSA/Ro、抗SSB/La、抗dsDNAなど結合組織病関連自己抗体の疾患対比"
+    },
+    {
+      "id": "SRC7",
+      "title": "Pathogenetic and Clinical Aspects of Anti-Neutrophil Cytoplasmic Autoantibody-Associated Vasculitides",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29686675/",
+      "publisher": "PubMed掲載査読総説",
+      "kind": "review",
+      "points": "PR3-ANCAとANCA関連血管炎、多発血管炎性肉芽腫症の関連"
+    },
+    {
+      "id": "SRC8",
+      "title": "Antisynthetase syndrome: A distinct disease spectrum",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8922626/",
+      "publisher": "査読総説・PMC",
+      "kind": "review",
+      "points": "抗ARS抗体と抗ARS症候群・炎症性筋疾患の関連"
+    },
+    {
+      "id": "SRC9",
+      "title": "Dermatomyositis With Anti-MDA5 Antibodies: Bioclinical Features, Pathogenesis and Emerging Therapies",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8564476/",
+      "publisher": "査読総説・PMC",
+      "kind": "review",
+      "points": "抗MDA5抗体と皮膚筋炎、急速進行性間質性肺疾患の関連"
+    },
+    {
+      "id": "SRC10",
+      "title": "Aquaporin-4 antibodies as a serological marker of neuromyelitis optica",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24118483/",
+      "publisher": "PubMed掲載査読総説",
+      "kind": "review",
+      "points": "抗アクアポリン4抗体と視神経脊髄炎の関連"
+    },
+    {
+      "id": "SRC11",
+      "title": "2016 ACR-EULAR Classification Criteria for primary Sjögren’s Syndrome",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5650478/",
+      "publisher": "ACR/EULAR承認・査読原著（PMC）",
+      "kind": "guideline",
+      "points": "適用入口、点数、抗SS-A/Roと抗SS-B/Laの扱い、除外条件、抗コリン薬使用時の測定条件"
+    },
+    {
+      "id": "SRC12",
+      "title": "医師国家試験の施行及び合格者の発表について（第120回医師国家試験）",
+      "url": "https://www.mhlw.go.jp/content/001627256.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "第120回医師国家試験の実施日（2026年2月7〜8日）"
+    },
+    {
+      "id": "SRC13",
+      "title": "シェーグレン症候群診療ガイドライン 2025年版",
+      "url": "https://www.ryumachi-jp.com/publish/others/ss2025/",
+      "publisher": "一般社団法人日本リウマチ学会",
+      "kind": "guideline",
+      "points": "2025年版の刊行日（2025年4月24日）と公開範囲"
+    },
+    {
+      "id": "SRC14",
+      "title": "Navigating reproductive health and pregnancy in patients with rheumatic and musculoskeletal diseases",
+      "url": "https://assets.contentstack.io/v3/assets/bltee37abb6b278ab2c/bltdcc97be7e34becbb/sle-rph-tool-kit-navigating-rph-sle-patients.pdf#page=43",
+      "publisher": "American College of Rheumatology",
+      "kind": "guideline",
+      "points": "抗Ro/La抗体陽性妊娠における新生児ループス・先天性房室ブロックのリスク層別化と専門的胎児管理の資料"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-10",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

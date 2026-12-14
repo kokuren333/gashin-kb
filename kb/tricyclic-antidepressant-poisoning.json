@@ -1,0 +1,362 @@
+{
+  "conceptId": "tricyclic-antidepressant-poisoning",
+  "nameJa": "三環系抗うつ薬中毒",
+  "nameEn": "Tricyclic antidepressant poisoning",
+  "questionIds": [
+    "medical-112-F-069",
+    "medical-112-F-071",
+    "medical-120-F-072"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "三環系抗うつ薬（TCA）の過量服用による中毒であり、抗ムスカリン作用、電位依存性Naチャネル遮断、α1受容体遮断などにより、意識障害・けいれん・低血圧・心室性不整脈を来しうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態生理",
+      "statements": [
+        {
+          "id": "C2",
+          "text": "心筋Naチャネル遮断により伝導遅延を生じ、心電図ではQRS幅延長が重要な中毒所見となる。重症例ではQT延長、心室頻拍・心室細動、低血圧を来しうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "QRS幅延長はTCAに特徴的な所見ではあるが特異的ではなく、他のNaチャネル遮断薬（例：ジフェンヒドラミン、コカイン、フレカイニド、プロパフェノンなど）や混合服用でも生じうるため、薬剤同定には服薬情報、臨床像および他の検査所見を合わせる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "抗ムスカリン作用により散瞳、対光反射低下、口腔・皮膚の乾燥、腸雑音低下または腸管運動低下、尿閉、発熱、せん妄を来しうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "中枢神経毒性として意識障害や全身けいれんを来し、けいれん・低酸素・循環不全に伴ってCK上昇や横紋筋融解を生じうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症候",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "典型的には、意識障害、散瞳、乾燥、発熱、腸雑音低下、頻脈、低血圧、けいれんおよび心電図異常が組み合わさる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "TCA中毒では心電図異常が症状出現時または合併症予測上の中心的所見であり、洞調律であってもQRS幅延長やQT延長があれば重症化リスクを考える。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断",
+      "statements": [
+        {
+          "id": "C8",
+          "text": "診断は服薬情報だけでなく、抗コリン性中毒徴候、意識障害・けいれん、低血圧および心電図所見を組み合わせて臨床的に行う。薬物血中濃度は急性TCA中毒のけいれんや心室性不整脈のリスク予測には信頼できない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "QRS幅100 ms以上は急性TCA過量服用患者でけいれんリスク上昇と関連し、160 ms以上では心室性不整脈がみられた研究結果がある。ただし、これらは急性過量服用の研究集団における合併症リスク評価の目安であり、薬剤同定、血中濃度測定、単回の正常QRSによる中毒除外、または治療開始基準そのものの代替ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "TCA過量服用が疑われる患者では、初期評価時に12誘導心電図またはリズムストリップでQRS幅、QT間隔、伝導障害および不整脈を確認する。症候性、QRS/QT異常、伝導障害、不整脈、循環不全または重症混合服用がある患者は連続心電図監視を継続し、無症状で初回心電図が正常でも服用直後なら服用時刻と経過を踏まえて観察する。監視終了は、症候と心電図異常が消失し、服用時刻・共摂取薬・施設の中毒診療プロトコルを踏まえて再発リスクが低いと判断できる場合に限定し、院内の一律の監視時間は本出典からは定めない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "尿または血清の迅速TCA免疫測定は、製品ごとの検体、抗体、カットオフおよび検出対象に依存する補助検査である。尿中TCA濃度が製品カットオフ未満なら偽陰性となり得、クエチアピンやカルバマゼピンなどの交差反応による偽陽性も報告されているため、陽性でも原因薬剤名や中毒の重症度を確定できず、陰性でもTCA中毒を除外できない。必要時は、服薬情報、臨床像、心電図および確認検査（クロマトグラフィー等）で解釈する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC7",
+            "SRC9"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療・モニタリング",
+      "statements": [
+        {
+          "id": "C12",
+          "text": "意識障害、舌根沈下、気道反射低下、低酸素血症または自発呼吸不十分がある場合は、心電図評価と並行して気道・換気を優先する。体位調整や基本的気道手技・バッグバルブマスクで酸素化または換気を維持できない、あるいは気道を保護できない場合は、搬送や他の処置を遅らせず確実な気道確保と人工換気へ進む。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "QRS幅100 msを超える広いQRS、心室性不整脈、低血圧などの循環不全、または重症・生命を脅かすTCA中毒では、施設プロトコルに従って静脈内炭酸水素ナトリウム投与を考慮する。QRS 100 msという値は、S1では広いQRSに対する初期安定化・搬送と炭酸水素ナトリウムを考慮する指標、S4では急性過量服用集団のけいれん・不整脈リスク評価の研究閾値であり、診断閾値や単独の治療開始基準と同一視しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "TCA関連けいれんにはベンゾジアゼピン系薬が推奨され、TCA中毒患者へのフルマゼニル投与は推奨されない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "活性炭は、毒物が吸着対象で、服用からおおむね1時間以内など早期で利益が見込め、気道が保護され、腸閉塞・イレウスなどの消化管禁忌がない場合に限り、医療者が院内で実施を検討する。1時間を超えても利益を完全には否定できないが、一律投与の根拠はなく、院外では搬送・気道管理を遅らせてはならず、催吐は行わない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "TCAは蛋白結合性と分布容積が大きく、EXTRIPの推奨では重症TCA中毒に血液透析などの体外循環による除去を行わない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prognosis",
+      "title": "予後・合併症",
+      "statements": [
+        {
+          "id": "C17",
+          "text": "重要な早期合併症は、けいれん、低血圧、QRS延長を伴う伝導障害、心室性不整脈および心停止である。QRS延長や不整脈のリスクがある患者では連続心電図監視が重要だが、低酸素血症、換気不良または気道保護不能が現にある場合は、心電図監視だけを優先せず、気道・換気・酸素化への対応を同時に、または先行して行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "QRS幅100 ms未満の患者群では、急性過量服用研究においてけいれんや心室性不整脈を認めなかった一方、QRS幅100 ms以上ではけいれんおよび心室性不整脈が認められた。ただし、これは研究対象患者に基づくリスク評価であり、個々の患者の安全を保証する閾値ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "麻薬・オピオイド",
+      "points": "オピオイド中毒は典型的には縮瞳、呼吸抑制、意識低下が中心であり、TCAに特徴的な散瞳、乾燥、腸雑音低下、QRS幅延長とは異なる。TCAでは呼吸抑制だけでなく心筋伝導障害とけいれんが重要である。",
+      "sourceIds": [
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "コリン作動薬",
+      "points": "コリン作動薬中毒では縮瞳、流涎、流涙、発汗、気道分泌増加、気管支攣縮、徐脈、下痢・排便などの過剰な分泌・排泄が目立つ。TCA中毒は抗コリン性で、散瞳、口腔・皮膚乾燥、腸雑音低下を示す。",
+      "sourceIds": [
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "交感神経作動薬（コカイン・アンフェタミン）",
+      "points": "交感神経作動薬中毒では散瞳、発汗、興奮、頻脈、高血圧、胸痛、体温上昇が典型的である。TCA中毒でも散瞳・発熱・頻脈は起こりうるが、乾燥、腸管運動低下、低血圧、QRS幅延長およびけいれんの組合せはTCAを示唆する。",
+      "sourceIds": [
+        "SRC2",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "ベンゾジアゼピン系睡眠薬",
+      "points": "ベンゾジアゼピン中毒は傾眠・運動失調・意識低下が中心で、単独中毒では重篤な心筋伝導障害やQRS幅延長は典型的ではない。さらに、TCA中毒が疑われる患者へのフルマゼニルはけいれんを誘発しうるため推奨されない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "フェノバルビタール",
+      "points": "フェノバルビタールはバルビツール酸系薬で、中枢神経抑制、意識障害、呼吸抑制、低血圧を来しうるが、TCAに特徴的な抗コリン性徴候とQRS幅延長を組み合わせて示す薬剤ではない。",
+      "sourceIds": [
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "心電図以外のモニタリング",
+      "points": "持続脳波はけいれん評価に、観血的動脈圧は難治性ショックに、SpO2は呼吸不全に有用だが、TCA中毒で早期に致死的合併症を予測・検出する中心的監視項目は心電図である。中心静脈圧はTCA特有の合併症監視にはならない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "迅速簡易TCA定性検査と第120回の症例推定",
+      "points": "搬送中の全身けいれん、その後の深い意識障害、低血圧および換気障害は、TCAを含む重症薬物中毒を示唆し得るが、抗ムスカリン徴候や心電図所見、検出薬剤名が症例文にない場合、検査の記載だけでTCAを同定することはできない。迅速TCA免疫測定は検体・測定法・カットオフに依存し、陽性は原因薬剤や重症度を確定せず、陰性もTCAを除外しないため、臨床像、心電図、服薬情報および確認検査と合わせて扱う。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6",
+        "SRC7",
+        "SRC9"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第112回（2018年頃）の出題時点では、1985年のQRS前向き研究と2007年のAACT/AAPCC等の院外コンセンサスを背景に、抗コリン性中毒像、QRS幅、気道・呼吸・循環管理および重症例の炭酸水素ナトリウムを重視する説明が標準的だった。ただし、QRS延長はTCAに特異的ではないという現在の整理も、当時の設問のTCA推定を否定するものではない。",
+    "第120回（2026年頃）の説明では、TCA中毒の初期対応の中核は気道・呼吸・循環管理、初期心電図と必要時の連続監視、重症所見に応じた炭酸水素ナトリウムである。迅速簡易TCA免疫測定は、尿・血清、製品、カットオフ、交差反応に依存する補助検査であり、臨床像・心電図なしに原因薬剤や重症度を確定する検査とは扱わない。",
+    "第120回時点と2026年12月の公開情報を比較した範囲では、TCA中毒に特化した日本の新しい院内診療ガイドライン本文や、迅速簡易定性検査を診断確定に格上げする更新は確認できなかった。したがって、院内の監視終了時刻や具体的な炭酸水素ナトリウム投与量は、確認できた出典の適用範囲を超えて断定していない。",
+    "確認できた主要なコンセンサス資料は、院外管理についての2007年AACT/AAPCC等のエビデンスベース・コンセンサスガイドラインである。日本の三環系抗うつ薬中毒に特化した、より新しい診療ガイドライン本文は今回の公開情報調査では確認できなかったため、用量・投与量などの細かな治療プロトコルは記載していない。",
+    "EXTRIPの体外循環療法推奨は2014年の資料で、TCAは透析で除去されにくく、重症例でも体外循環による除去を推奨しないとしている。脂肪乳剤などの救済的治療は症例報告・低質エビデンスが中心であり、標準治療として断定していない。",
+    "QRS幅100 msおよび160 msに関するリスク値は1985年の前向き研究に基づく。現在も教育上重要な指標だが、研究対象と現代の治療環境が異なるため、単独で治療可否を決める絶対閾値としては扱わない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Tricyclic antidepressant poisoning: an evidence-based consensus guideline for out-of-hospital management",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17453872/",
+      "publisher": "American Association of Poison Control Centers等 / Clinical Toxicology",
+      "kind": "guideline",
+      "points": "TCA中毒における救急搬送、心電図・リズムストリップ、QRS幅100 ms超、炭酸水素ナトリウム、けいれん時のベンゾジアゼピン、気道・呼吸補助、活性炭、催吐禁止、フルマゼニル非推奨を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Tricyclic antidepressant overdose treated with adjunctive lipid rescue and plasmapheresis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4900770/",
+      "publisher": "Baylor University Medical Center Proceedings",
+      "kind": "review",
+      "points": "TCA中毒の抗コリン性臨床像、QRS延長、けいれん、心室性不整脈、低血圧、炭酸水素ナトリウム治療、気道管理、横紋筋融解などを支持する総説・症例報告。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Extracorporeal treatment for tricyclic antidepressant poisoning: recommendations from the EXTRIP Workgroup",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24712820/",
+      "publisher": "EXTRIP Workgroup / Seminars in Dialysis",
+      "kind": "guideline",
+      "points": "TCAは体外循環で十分に除去されにくく、重症TCA中毒に体外循環療法を推奨しないという勧告を支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Value of the QRS duration versus the serum drug level in predicting seizures and ventricular arrhythmias after an acute overdose of tricyclic antidepressants",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/4022081/",
+      "publisher": "New England Journal of Medicine",
+      "kind": "primary",
+      "points": "急性TCA過量服用49例の前向き研究。QRS幅100 ms以上でけいれん・心室性不整脈リスクが上昇し、160 ms以上で心室性不整脈がみられた一方、血中薬物濃度はリスク予測に不十分だったことを支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Tricyclic Antidepressant Toxicity",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK430931/",
+      "publisher": "StatPearls Publishing / National Library of Medicine Bookshelf",
+      "kind": "review",
+      "points": "TCAの薬理、抗コリン性中毒像、心毒性、鑑別となる薬物中毒の概念整理を支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Quetiapine cross-reactivity among three tricyclic antidepressant immunoassays",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12733845/",
+      "publisher": "Journal of Toxicology: Clinical Toxicology / PubMed",
+      "kind": "primary",
+      "points": "クエチアピンの治療量・過量服用でTCA免疫測定が偽陽性となり得ること、および測定法ごとに偽陽性カットオフが大きく異なることを支持する。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Carbamazepine interference with an immune assay for tricyclic antidepressants in plasma",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9541055/",
+      "publisher": "Clinical Chemistry / PubMed",
+      "kind": "primary",
+      "points": "カルバマゼピン服用例でTCA血漿免疫測定が偽陽性となり、HPLC確認検査ではTCA陰性だった症例を支持する。"
+    },
+    {
+      "id": "SRC8",
+      "title": "A Literature Review of the Use of Sodium Bicarbonate for the Treatment of QRS Widening",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4781799/",
+      "publisher": "Journal of Medical Toxicology / PMC",
+      "kind": "review",
+      "points": "QRS延長がTCA以外の複数の薬物・毒物（コカイン、フレカイニド、ジフェンヒドラミン、プロパフェノン等）でも生じること、QRS閾値は治療者間で一定しないことを支持する。"
+    },
+    {
+      "id": "SRC9",
+      "title": "The Triage Plus Drug Screen: a rapid immunoassay device for the detection of tricyclic antidepressants in urine",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9022656/",
+      "publisher": "Journal of Toxicology: Clinical Toxicology / PubMed",
+      "kind": "primary",
+      "points": "尿を検体とするTriage Plus TCAのカットオフ（1000 ng/mL）、薬剤ごとの反応差、シクロベンザプリンの交差反応、カットオフ未満の低濃度を含む測定法の適用範囲を支持する。"
+    },
+    {
+      "id": "SRC10",
+      "title": "Position paper: Single-dose activated charcoal",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15822758/",
+      "publisher": "American Academy of Clinical Toxicology / European Association of Poisons Centres and Clinical Toxicologists / Clinical Toxicology",
+      "kind": "guideline",
+      "points": "活性炭は吸着対象毒物をおおむね1時間以内に摂取した場合に考慮し得るが、一律投与は推奨されず、気道が保護されていなければ禁忌であることを支持する。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-10",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

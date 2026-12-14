@@ -1,0 +1,549 @@
+{
+  "conceptId": "tension-pneumothorax-emergency",
+  "nameJa": "緊張性気胸の緊急対応",
+  "nameEn": "Emergency Management of Tension Pneumothorax",
+  "questionIds": [
+    "medical-111-A-039",
+    "medical-113-B-021",
+    "medical-115-F-062",
+    "medical-117-B-016",
+    "medical-120-E-026"
+  ],
+  "sections": [
+    {
+      "type": "pathophysiology_and_recognition",
+      "title": "病態と認識",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "緊張性気胸は、損傷部が一方向弁として働き、吸気時に胸膜腔へ入った空気が排出されず胸腔内圧が進行性に上昇する状態である。自然気胸・外傷性気胸・医原性気胸のいずれからも移行しうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "上昇した胸腔内圧は患側肺を虚脱させ、縦隔を健側へ偏位させ、大静脈を圧迫して静脈還流を障害する。その結果、心拍出量が低下し閉塞性ショックに陥る。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "典型像は突然の胸痛と呼吸困難、頻呼吸、頻脈、低酸素血症、血圧低下である。進行するとチアノーゼ、意識障害、呼吸不全、心停止に至る。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "身体所見では患側の呼吸音減弱〜消失、打診での鼓音、胸郭の膨隆、皮下気腫がみられる。頸静脈怒張は静脈還流障害を反映する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "気管・縦隔の健側偏位は緊張性気胸を示唆するが、すべての所見がそろう必要はない。低血圧と片側の呼吸音消失・鼓音がそろえば減圧を急ぐ。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "原発性自然気胸は基礎肺疾患のない若年者に、続発性自然気胸はCOPDなどの基礎肺疾患を背景に起こる。緊張性への移行は型ではなく一方向弁と循環・呼吸の破綻で決まる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "陽圧換気は気胸を緊張性へ進行させる要因であり、人工呼吸管理中の急な低酸素・低血圧では緊張性気胸を考える。中心静脈カテーテル挿入や胸腔穿刺などの手技後にも起こりうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "ばち指は緊張性気胸の急性所見ではない。奇異呼吸と縦隔動揺はフレイルチェストの所見であり、患側肋間腔狭小も緊張性気胸とは逆の方向である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "emergency_decompression",
+      "title": "緊急減圧の手順と優先順位",
+      "statements": [
+        {
+          "id": "C9",
+          "text": "循環動態が不安定で緊張性気胸が疑われる場合、画像検査を待たず臨床所見で直ちに減圧する。胸部エックス線やCTのための遅延は致死的になりうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "針減圧は太い静脈留置針で胸膜腔へ穿刺し空気を排出する一時的な救命処置である。古典的部位は第2肋間鎖骨中線であり、成人では第4〜5肋間前腋窩線付近も用いられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "針が胸壁の厚さのために胸膜腔へ届かないことがあるため、十分な長さのカテーテルを用いる。減圧の成功は空気の排出音だけでなく血圧・脈拍・酸素飽和度の改善で判断する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "針減圧の後は速やかに胸腔ドレーンを挿入し、空気の再貯留を防いで肺の再膨張を維持する。ドレーンを直ちに入れられる場合は胸腔ドレナージ自体が第一の減圧になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "胸腔ドレーンは通常、第4〜5肋間の前腋窩線〜中腋窩線付近の安全域から、肋骨上縁に沿って挿入する。神経血管束は肋骨下縁を走るため下縁側を避ける。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "外傷で緊張性気胸が疑われ循環・呼吸が破綻している場合、胸腔減圧は蘇生の優先処置である。単純気胸で循環が保たれている場合は同じ緊急性ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "酸素投与は低酸素への支持療法として並行して行うが、胸腔内圧を下げる治療ではない。酸素で様子を見る間に減圧を遅らせてはならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "減圧後は血圧・酸素化・呼吸音の改善を確認し、胸部画像でドレーン位置と肺再膨張を評価する。改善しない場合はドレーンの閉塞・位置不良や対側気胸、血胸、心タンポナーデなどを再評価する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pitfalls_and_differentials",
+      "title": "優先してはならない処置と鑑別",
+      "statements": [
+        {
+          "id": "C17",
+          "text": "昇圧薬、下肢挙上、輸血は胸腔内圧による静脈還流障害を解除しない。出血性ショックが併存しても、緊張性気胸の減圧を先送りする理由にはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "減圧前の人工呼吸器装着や用手的陽圧換気は、胸膜腔への空気流入を増やして緊張を悪化させうる。気道確保が必要な場合も胸腔減圧と並行して進める。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "鎮痛薬や抗不安薬は胸腔内圧を下げず、呼吸抑制や意識低下により状態を悪化させうる。疼痛・不安への対応は減圧と安定化の後に行う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "β刺激薬は気管支攣縮に対する薬であり、胸膜腔の空気を排出しない。片側呼吸音消失と鼓音を伴うショックでは気管支喘息の治療で代用できない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "未治療の気胸は高気圧酸素治療の絶対的禁忌である。圧変化により気胸が緊張性へ進行しうるため、まず胸腔ドレナージで治療する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "心タンポナーデも低血圧と頸静脈怒張を呈するが、心音減弱と心嚢液貯留が特徴である。片側呼吸音消失と鼓音があり心嚢液がなければ心囊穿刺ではなく胸腔減圧が優先される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "脈拍と血圧が残っている状態では胸骨圧迫ではなく原因である緊張性気胸の減圧を行う。外傷性心停止で緊張性気胸が疑われる場合も胸腔減圧は蘇生の一部である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "胸腔鏡手術は再発予防、持続する空気漏れ、両側気胸などに対する治療である。ショック状態の緊張性気胸で最初に行う処置は手術ではなく減圧とドレナージである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "stable_pneumothorax_and_course",
+      "title": "安定した気胸との違いと経過",
+      "statements": [
+        {
+          "id": "C25",
+          "text": "生理学的に安定し症状が乏しい原発性自然気胸では、大きさだけで決めず保存的観察や外来管理も選択肢になる。緊張性気胸はこの保存的対象には含まれない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "症状のある原発性自然気胸では針吸引、胸腔ドレナージ、外来デバイスなどが病状と患者の希望に応じて選ばれる。循環破綻を伴う場合はこの段階的選択ではなく即時減圧である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "大量血胸では患側呼吸音減弱に打診濁音と頸静脈虚脱を伴いやすい。鼓音と頸静脈怒張を伴う場合は緊張性気胸の方向である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "フレイルチェストでは骨折した胸壁の一部が吸気時に陥凹し呼気時に突出する奇異運動を示す。緊張性気胸の縦隔偏位とは異なる所見である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "初回発作で緊張性気胸を呈した場合や、潜水・飛行など再発が危険な職業では、再発予防のための手術を考慮する。急性期の減圧とは時期と目的が異なる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "開放性気胸では胸壁創から空気が出入りし、密閉 dressing が一方向弁として働くと緊張性へ移行しうる。胸腔ドレナージと創の管理が必要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "減圧後の急速な肺再膨張に伴う再膨張性肺水腫や、ドレーン挿入に伴う出血・感染・神経血管損傷が合併症としてありうる。合併症への配慮は救命的減圧を遅らせる理由にはならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "緊張性気胸は認識と減圧が遅れると急速に呼吸不全・循環虚脱・死亡へ進む。低血圧、頸静脈怒張、片側呼吸音消失、鼓音の組合せでは治療を先行させる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "緊張性気胸は一方向弁で胸腔内圧が上昇し静脈還流が障害される閉塞性ショックである。輸液・昇圧薬・下肢挙上は圧そのものを除かず、減圧が優先される。",
+      "sourceIds": [
+        "SRC4",
+        "SRC7"
+      ],
+      "topic": "閉塞性ショック vs 出血性ショックへの昇圧・輸血"
+    },
+    {
+      "points": "循環が破綻した緊張性気胸は臨床診断で直ちに減圧する。安定した自然気胸では症状と生理学的状態により保存・吸引・ドレナージ・外来管理を選びうる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC5"
+      ],
+      "topic": "緊張性気胸の即時減圧 vs 安定した自然気胸の選択的治療"
+    },
+    {
+      "points": "胸腔穿刺（針減圧）は緊張を単純気胸へ戻す一時的な救命処置であり、再貯留を防ぐため速やかに胸腔ドレーンへつなぐ。ドレーンを直ちに入れられる状況ではドレナージ自体が減圧になる。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5",
+        "SRC8"
+      ],
+      "topic": "針減圧 vs 胸腔ドレナージ"
+    },
+    {
+      "points": "陽圧換気は肺損傷部から胸腔への空気流入を増やし、単純気胸を緊張性へ進行させうる。減圧前の用手的陽圧換気や人工呼吸器装着は病態を悪化させる方向である。",
+      "sourceIds": [
+        "SRC5",
+        "SRC6"
+      ],
+      "topic": "陽圧換気による悪化 vs 酸素投与"
+    },
+    {
+      "points": "どちらも低血圧と頸静脈怒張を呈しうる。緊張性気胸では片側呼吸音減弱・消失と鼓音、心タンポナーデでは心音減弱と心嚢液貯留が鑑別の軸になる。",
+      "sourceIds": [
+        "SRC5",
+        "SRC10"
+      ],
+      "topic": "緊張性気胸 vs 心タンポナーデ"
+    },
+    {
+      "points": "大量血胸では患側呼吸音が減弱しても打診は濁音で、頸静脈は虚脱方向である。緊張性気胸では鼓音と頸静脈怒張が典型的である。",
+      "sourceIds": [
+        "SRC5",
+        "SRC8"
+      ],
+      "topic": "緊張性気胸の鼓音 vs 血胸の濁音"
+    },
+    {
+      "points": "奇異呼吸と縦隔動揺は、連続する肋骨が複数箇所で骨折し胸壁の一部が独立して動くフレイルチェストの所見である。緊張性気胸では縦隔は健側へ偏位したまま圧排される。",
+      "sourceIds": [
+        "SRC8",
+        "SRC11"
+      ],
+      "topic": "奇異呼吸・縦隔動揺 vs 縦隔偏位"
+    },
+    {
+      "points": "ばち指は慢性の低酸素や肺・心疾患などに伴う長期的な変化であり、急性に胸腔内圧が上昇する緊張性気胸の所見ではない。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5"
+      ],
+      "topic": "ばち指 vs 急性の緊張性気胸所見"
+    },
+    {
+      "points": "患側胸郭は圧により膨隆方向となり肋間は開大しうる。患側肋間腔の狭小は緊張性気胸の所見として逆である。",
+      "sourceIds": [
+        "SRC4",
+        "SRC7"
+      ],
+      "topic": "患側肋間腔狭小 vs 胸郭膨隆"
+    },
+    {
+      "points": "鎮痛薬や抗不安薬は胸腔内圧を下げず、呼吸抑制や意識低下を招きうる。疼痛・不安への対応は減圧と循環・呼吸の安定化の後である。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5"
+      ],
+      "topic": "鎮痛・抗不安 vs 減圧の優先順位"
+    },
+    {
+      "points": "緊急胸腔鏡手術は再発予防や持続する空気漏れに対する治療であり、ショック状態で最初に行う減圧の代わりにはならない。緊張性気胸の既往は再発予防手術を考慮する理由になりうる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "緊急手術 vs まず減圧・ドレナージ"
+    },
+    {
+      "points": "未治療の気胸は高気圧酸素治療の絶対的禁忌であり、圧変化で緊張性気胸を招きうる。まず胸腔ドレナージで気胸を治療する。",
+      "sourceIds": [
+        "SRC9"
+      ],
+      "topic": "高圧酸素療法 vs 未治療気胸"
+    },
+    {
+      "points": "脈拍と血圧が保たれている peri-arrest では、原因である緊張性気胸の減圧が胸骨圧迫に優先する。外傷性心停止でも胸腔減圧は蘇生の一部として考慮される。",
+      "sourceIds": [
+        "SRC3",
+        "SRC6"
+      ],
+      "topic": "胸骨圧迫 vs 原因への減圧"
+    },
+    {
+      "points": "β刺激薬は気管支攣縮を緩める薬であり、胸膜腔に貯留した空気と圧を除去しない。片側呼吸音消失と鼓音を伴うショックでは減圧が治療である。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5"
+      ],
+      "topic": "β刺激薬 vs 胸腔減圧"
+    },
+    {
+      "points": "赤血球輸血は貧血や出血性ショックへの治療であり、頸静脈怒張を伴う閉塞性ショックの原因治療ではない。出血が併存する場合でも緊張性気胸の減圧を遅らせない。",
+      "sourceIds": [
+        "SRC4",
+        "SRC7"
+      ],
+      "topic": "輸血 vs 閉塞性ショックの解除"
+    }
+  ],
+  "eraConsiderations": [
+    "第111回（2017年）から第120回（2026年）まで、緊張性気胸では画像を待たず減圧するという原則は一貫している。胸部エックス線で縦隔偏位が示される場合でも、治療の中心は胸腔ドレナージである。",
+    "針減圧の穿刺部位は古典的には第2肋間鎖骨中線が教えられてきたが、成人では胸壁の厚さによる失敗を避けるため第4〜5肋間前腋窩線付近も推奨されるようになっている。部位の新旧より、直ちに減圧してドレーンへつなぐことが本質である。",
+    "BTS胸膜疾患ガイドライン2023年版とERS/EACTS/ESTS自然気胸ガイドライン2024年版では、安定した原発性自然気胸に保存的・外来管理の選択肢が広がった。一方、生理学的に破綻した緊張性気胸がその対象でない点は変わらない。",
+    "外傷・陽圧換気下の緊張性気胸では、聴診所見が騒音や皮下気腫で取りにくい場合がある。急な低酸素・低血圧・気道内圧上昇という変化そのものが減圧を考える契機になる。",
+    "胸腔鏡手術は再発予防や持続的空気漏れに対する位置づけが明確化してきた。初回に緊張性気胸を呈したことは再発予防手術を考慮する要素になりうるが、急性期の第一手は減圧である。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "British Thoracic Society Guideline for pleural disease (2023)",
+      "url": "https://thorax.bmj.com/content/78/Suppl_3/s1",
+      "publisher": "British Thoracic Society / Thorax",
+      "kind": "guideline",
+      "points": "安定した原発性自然気胸では保存・外来管理・針吸引・ドレナージの選択肢があること、緊張性気胸を呈した初回発作や高リスク職業では再発予防手術を考慮すること、胸腔鏡手術の位置づけ"
+    },
+    {
+      "id": "SRC2",
+      "title": "Joint ERS/EACTS/ESTS clinical practice guidelines on adults with spontaneous pneumothorax (2024)",
+      "url": "https://publications.ersnet.org/content/erj/63/5/2300797",
+      "publisher": "European Respiratory Society / European Respiratory Journal",
+      "kind": "guideline",
+      "points": "成人自然気胸の管理：臨床的に安定し症状の乏しい原発性自然気胸への保存的治療、初回治療としての針吸引・外来管理、再発予防を優先する場合の早期手術"
+    },
+    {
+      "id": "SRC3",
+      "title": "Prehospital Trauma Compendium: Traumatic Pneumothorax Care: Position Statement and Resource Document of NAEMSP",
+      "url": "https://pubmed.ncbi.nlm.nih.gov:443/39499620/",
+      "publisher": "National Association of EMS Physicians / Prehospital Emergency Care (PubMed)",
+      "kind": "guideline",
+      "points": "外傷性気胸の病院前対応：緊張性気胸では胸腔減圧を行い単純気胸では行わないこと、自発呼吸と陽圧換気下で所見が異なること、外傷性心停止で緊張性気胸が疑われれば減圧すること"
+    },
+    {
+      "id": "SRC4",
+      "title": "Tension Pneumothorax",
+      "url": "https://www.statpearls.com/ArticleLibrary/viewarticle/27373",
+      "publisher": "StatPearls",
+      "kind": "review",
+      "points": "緊張性気胸は胸膜腔内圧上昇による肺虚脱と縦隔偏位を伴う致死的病態であり、循環不安定なら遅滞なく針減圧し続いて胸腔ドレーンを入れること、穿刺部位と長めのカテーテルの必要性"
+    },
+    {
+      "id": "SRC5",
+      "title": "Pneumothorax",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK441885/",
+      "publisher": "NCBI Bookshelf / StatPearls",
+      "kind": "review",
+      "points": "気胸の分類と一方向弁、緊張性気胸での頻脈・低血圧・頸静脈怒張・チアノーゼ・呼吸不全、鼓音と呼吸音減弱、画像を待たない減圧、第2肋間穿刺と第5肋間ドレーン、陽圧換気による進行、手術適応"
+    },
+    {
+      "id": "SRC6",
+      "title": "EMS Pneumothorax",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK482161/",
+      "publisher": "NCBI Bookshelf / StatPearls",
+      "kind": "review",
+      "points": "病院前での針胸腔穿刺は呼吸音減弱に循環不安定または重度呼吸困難を伴う場合の標準的減圧法であり、臨床像から疑えば処置を遅らせないこと、指による胸腔開放の位置づけ"
+    },
+    {
+      "id": "SRC7",
+      "title": "緊張性気胸",
+      "url": "https://www.msdmanuals.com/ja-jp/home/25-%E5%A4%96%E5%82%B7%E3%81%A8%E4%B8%AD%E6%AF%92/%E8%83%B8%E9%83%A8%E6%90%8D%E5%82%B7/%E7%B7%8A%E5%BC%B5%E6%80%A7%E6%B0%97%E8%83%B8?media=print",
+      "publisher": "MSDマニュアル家庭版",
+      "kind": "review",
+      "points": "胸腔内圧上昇で心臓へ戻る血液が減少しショックに至ること、血圧低下と頸静脈の膨隆、検査を行わず直ちに太い針で減圧し胸腔ドレーンを挿入すること"
+    },
+    {
+      "id": "SRC8",
+      "title": "Primary survey の呼吸と致死的胸部外傷",
+      "url": "https://www.wakayama-med.ac.jp/med/eccm/assets/images/library/er_morning/06.pdf",
+      "publisher": "和歌山県立医科大学 救急・集中治療医学講座",
+      "kind": "official",
+      "points": "外傷初期診療における緊張性気胸の理学的所見（ショック、低酸素、片側胸郭膨隆、鼓音、皮下気腫、気管偏位）と、胸腔穿刺後に直ちに胸腔ドレナージすること、ドレーン挿入部位"
+    },
+    {
+      "id": "SRC9",
+      "title": "Hyperbaric Patient Selection",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK499820/?report=printable",
+      "publisher": "NCBI Bookshelf / StatPearls",
+      "kind": "review",
+      "points": "未治療気胸は高気圧酸素治療の唯一の絶対的禁忌であり、圧変化で緊張性気胸を招きうるため、治療前に胸腔ドレーンなどで気胸を治療すること"
+    },
+    {
+      "id": "SRC10",
+      "title": "Cardiac Tamponade Management Clinical Guideline",
+      "url": "https://doclibrary-rcht.cornwall.nhs.uk/DocumentsLibrary/RoyalCornwallHospitalsTrust/Clinical/Cardiology/CardiacTamponadeManagementClinicalGuideline.pdf",
+      "publisher": "Royal Cornwall Hospitals NHS Trust",
+      "kind": "guideline",
+      "points": "心タンポナーデのBeck三徴（頸静脈圧上昇、低血圧、心音減弱）と奇脈、心嚢液による心腔圧迫という病態"
+    },
+    {
+      "id": "SRC11",
+      "title": "Flail Chest",
+      "url": "https://www.ncbi.nlm.nih.gov/mesh?term=Flail+Chest",
+      "publisher": "National Library of Medicine (MeSH)",
+      "kind": "official",
+      "points": "フレイルチェストは多発肋骨骨折などの合併症で、胸壁の一部が胸郭から分離し奇異呼吸を示すこと"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

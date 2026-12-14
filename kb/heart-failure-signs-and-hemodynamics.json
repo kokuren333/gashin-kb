@@ -1,0 +1,543 @@
+{
+  "conceptId": "heart-failure-signs-and-hemodynamics",
+  "nameJa": "心不全の徴候・血行動態",
+  "nameEn": "Heart Failure Signs and Hemodynamics",
+  "questionIds": [
+    "medical-111-C-015",
+    "medical-111-F-008",
+    "medical-115-C-072",
+    "medical-116-D-003",
+    "medical-119-E-043"
+  ],
+  "sections": [
+    {
+      "type": "left_heart_failure",
+      "title": "左心不全・肺うっ血の徴候",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "左心不全では左室拡張末期圧・左房圧が上昇し、肺静脈うっ血から労作時呼吸困難、起坐呼吸、夜間発作性呼吸困難、頻呼吸を生じる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "肺うっ血の身体所見は両肺野の湿性ラ音（coarse/fine crackles）、喘鳴（心臓喘息）、ピンク色泡沫状痰、急性肺水腫であり、左心不全に特徴的である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "第119回症例で左心不全に特徴的なのは③両肺野coarse cracklesである。頸静脈怒張・肝触知・下肢浮腫は右心系うっ血、食欲低下は非特異的所見である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "III音ギャロップは拡張早期に血液が拡張した左室へ急速流入して生じ、収縮機能低下・容量負荷・左室充満圧上昇を示唆する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "IV音は心房収縮期に硬い左室へ血液が流入して生じ、左室コンプライアンス低下・拡張機能障害・左室肥大などを示唆する心臓由来の音である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "BNP高値・心胸郭比拡大・胸部X線うっ血・LVEF低下は心不全を支持するが、左右の徴候の帰属は肺所見か体静脈所見かで判別する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "right_heart_failure_edema",
+      "title": "右心不全・体静脈うっ血と浮腫の機序",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "右心不全では右房圧・中心静脈圧・体静脈圧が上昇し、頸静脈怒張、肝腫大、肝頸静脈逆流、圧痕性下肢浮腫、胸水・腹水を生じる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "体静脈圧上昇によって浮腫が生じる代表は右心不全である。静脈側静水圧上昇が毛細血管濾過を増やす。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "肝硬変の浮腫・腹水は門脈圧亢進と低アルブミン血症・Na貯留が主因で、体静脈圧（中心静脈圧）上昇が主機序ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "甲状腺機能低下症の粘液水腫はムコ多糖類等の間質沈着による非圧痕性浮腫が中心で、体静脈圧上昇による浮腫ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "敗血症の浮腫は炎症による血管透過性亢進・血管拡張・輸液等が関与し、体静脈圧上昇が主機序ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "微小変化型ネフローゼ症候群の浮腫は大量蛋白尿による低アルブミン血症と腎性Na貯留が主因で、体静脈圧上昇ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "右心不全が高度になると肺血流が減り肺うっ血所見が乏しくなることがある。両心不全では左心系と右心系の所見を併せ持つ。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cardiac_asthma",
+      "title": "心臓喘息と気管支喘息の鑑別",
+      "statements": [
+        {
+          "id": "C14",
+          "text": "うっ血性心不全でも気道粘膜浮腫・気管支周囲うっ血によりwheezesを聴取し、心臓喘息と呼ばれる。wheezesだけでは気管支喘息と決まらない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "wheezesのある患者でIV音の出現は心臓由来の所見であり、気管支喘息よりうっ血性心不全を疑わせる。第111回の正答はIV音である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "咳嗽の増加・呼吸数の増加は喘息でも心不全でも起こる非特異的所見で、両者の鑑別には弱い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "頸静脈の虚脱は中心静脈圧低下を示唆し、うっ血性心不全の体静脈うっ血とは逆方向である。心不全では頸静脈怒張をみる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "起坐呼吸は左心不全の古典的症状だが、重症喘息でも呼吸困難のため座位をとることがあり、この設問ではIV音ほど心不全に特異的ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "心不全支持所見としてIII音・IV音、湿性ラ音、頸静脈怒張、下肢浮腫、起坐呼吸・夜間発作性呼吸困難、BNP高値、心拡大を総合する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "acute_mi_mr_hemodynamics",
+      "title": "急性心筋梗塞・僧帽弁閉鎖不全の血行動態",
+      "statements": [
+        {
+          "id": "C20",
+          "text": "急性冠症候群に心尖部最強点の収縮期雑音、III音ギャロップ、湿性ラ音、頸静脈怒張を伴えば、虚血による僧帽弁閉鎖不全と急性左心不全を考える。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "僧帽弁閉鎖不全では収縮期に左室から左房へ逆流し、左房圧が上昇して肺うっ血・肺水腫を起こす。左房圧上昇が正しい。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "急性MRでは前方心拍出量は低下する。頻脈・冷汗・狭い脈圧は低心拍出と交感神経緊張の代償を示し、心拍出量増加ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "頸静脈怒張がある症例では中心静脈圧は上昇方向であり、中心静脈圧低下とはいえない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "冷汗・頻脈は交感神経緊張状態であり、副交感神経緊張ではない。副交感神経優位では徐脈方向になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "乳頭筋機能不全・乳頭筋断裂は急性心筋梗塞の機械的合併症で、急性MRから急速な肺水腫・心原性ショックをきたしうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "低心拍出の所見は四肢冷感・冷汗・チアノーゼ・低血圧・乏尿・意識障害であり、うっ血所見（湿性ラ音・頸静脈怒張・浮腫）と分けて評価する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "classifications",
+      "title": "心不全分類：Forrester・Nohria-Stevenson・NYHA・AHAステージ",
+      "statements": [
+        {
+          "id": "C27",
+          "text": "Forrester分類は肺動脈楔入圧（PCWP）と心拍出量（心係数CI）で定義される血行動態分類である。第116回の正答はForrester分類である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "Forrester分類の古典的境界はPCWP 18mmHgとCI 2.2L/min/m2で、I型（うっ血なし・灌流正常）、II型（肺うっ血）、III型（低灌流）、IV型（肺うっ血＋低灌流）に分ける。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "Forrester分類は急性心筋梗塞の予後予測から生まれ、観血的測定を前提とする。PCWPは左房圧・肺うっ血、CIは臓器灌流を反映する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "Nohria-Stevenson分類は身体所見によるうっ血（wet/dry）と末梢灌流（warm/cold）でProfile A・B・C・Lに分ける簡便な臨床分類で、PCWP・CIの実測値で定義されない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "NYHA心機能分類は自覚症状と身体活動制限の程度によるI〜IV度分類であり、血行動態指標で定義されない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "AHA（ACC/AHA）心不全ステージ分類はリスク・器質的心疾患・症候性心不全・治療抵抗性心不全への進展を示すA〜D分類であり、PCWP・CIで定義されない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "Child分類は肝硬変の重症度分類（ビリルビン・アルブミン・PT・腹水・脳症）であり、心不全の血行動態分類ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "左心不全 vs 右心不全",
+      "points": "左は左房圧上昇→肺うっ血（呼吸困難・起坐呼吸・湿性ラ音・III音）。右は体静脈圧上昇→頸静脈怒張・肝腫大・下肢浮腫。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "湿性ラ音 vs 頸静脈怒張・浮腫",
+      "points": "湿性ラ音は肺うっ血で左心不全に特徴的。頸静脈怒張・肝触知・圧痕性浮腫は体静脈うっ血で右心不全側。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "III音 vs IV音",
+      "points": "III音は拡張早期ギャロップで収縮機能低下・容量負荷。IV音は心房収縮期で硬い左室・拡張機能障害。どちらも心臓由来で喘息鑑別に有用。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "心臓喘息 vs 気管支喘息",
+      "points": "どちらもwheezes・咳嗽・頻呼吸・座位呼吸困難がありうる。IV音・III音・湿性ラ音・頸静脈怒張・浮腫は心不全側。頸静脈虚脱は心不全に反する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "右心不全の浮腫 vs 肝硬変の浮腫",
+      "points": "右心不全は体静脈圧上昇。肝硬変は門脈圧亢進＋低アルブミン血症＋Na貯留で中心静脈圧上昇が主因ではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "右心不全の浮腫 vs ネフローゼの浮腫",
+      "points": "右心不全は静水圧上昇。ネフローゼは低アルブミン血症による膠質浸透圧低下と腎性Na貯留。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "圧痕性浮腫 vs 粘液水腫",
+      "points": "心不全・ネフローゼ等は圧痕性が多い。甲状腺機能低下症の粘液水腫はムコ多糖沈着で非圧痕性が中心。",
+      "sourceIds": [
+        "SRC11"
+      ]
+    },
+    {
+      "topic": "敗血症の浮腫 vs 右心不全の浮腫",
+      "points": "敗血症は血管透過性亢進・血管拡張。右心不全は体静脈圧上昇による静水圧性浮腫。",
+      "sourceIds": [
+        "SRC1",
+        "SRC10"
+      ]
+    },
+    {
+      "topic": "左房圧上昇 vs 中心静脈圧低下",
+      "points": "急性MR・左心不全では左房圧上昇し肺うっ血。頸静脈怒張があれば中心静脈圧も上昇方向で、低下ではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "心拍出量増加 vs 低下",
+      "points": "急性MR・心原性ショックでは前方心拍出量低下。頻脈・冷汗は交感神経代償であり増加の証拠ではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "交感神経緊張 vs 副交感神経緊張",
+      "points": "冷汗・頻脈・血管収縮は交感神経緊張。副交感神経優位は徐脈方向で本症例に合わない。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "Forrester vs Nohria-Stevenson",
+      "points": "ForresterはPCWPとCIの実測値。Nohria-Stevensonは身体所見のwet/dry・warm/coldによる臨床プロファイル。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "Forrester vs NYHA",
+      "points": "Forresterは血行動態（PCWP・CI）。NYHAは症状と活動制限I〜IV度。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "AHAステージ vs Child分類",
+      "points": "AHAステージは心不全進展A〜D。Child分類は肝硬変重症度で心不全分類ではない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC9"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第111回（2017年）の心臓喘息・浮腫機序、第115回（2021年）の急性MR血行動態、第116回（2022年）のForrester分類、第119回（2025年）の左右心不全徴候は、いずれも古典的身体所見と血行動態の理解を問うもので、ガイドライン改訂で骨格は変わっていない。",
+    "日本循環器学会／日本心不全学会の急性・慢性心不全診療ガイドライン2017年改訂版が左心不全・右心不全・低心拍出の所見表とForrester・Nohria-Stevenson・NYHA・ステージ分類の整理を示し、2021年フォーカスアップデートと2025年改訂版心不全診療ガイドラインへ引き継がれている。",
+    "2021年ESC心不全ガイドラインと2022年AHA/ACC/HFSA心不全ガイドラインでも、起坐呼吸・夜間発作性呼吸困難・頸静脈圧上昇・III音・浮腫・肺ラ音が診断の入口であり、身体所見の重要性は維持されている。",
+    "Forrester分類は1970年代の急性心筋梗塞研究に基づく観血的分類で、現在は肺動脈カテーテルを全例に用いないため、身体所見によるNohria-Stevenson分類やクリニカルシナリオ分類が初期評価に併用される。ただしPCWP・CIで定義される分類を問われればForresterである。",
+    "BNP・心エコー（LVEF）等の検査が普及しても、国試では徴候の帰属（肺うっ血か体静脈うっ血か）と圧・流量の方向（左房圧・中心静脈圧・心拍出量の増減）を問う形式が続いている。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "急性・慢性心不全診療ガイドライン（2017年改訂版）JCS 2017/JHFS 2017",
+      "url": "https://jscvs.or.jp/wp-content/uploads/JCS2017_tsutsui_ooriginal_190830.pdf",
+      "publisher": "日本循環器学会／日本心不全学会",
+      "kind": "guideline",
+      "points": "左心不全（起坐呼吸・水泡音・喘鳴・III音/IV音）・右心不全（肝腫大・頸静脈怒張）・低心拍出（冷汗・四肢冷感・乏尿）の所見表、Forrester・Nohria-Stevenson・NYHA・ステージ分類、Framingham基準"
+    },
+    {
+      "id": "SRC2",
+      "title": "2021 ESC Guidelines for the Diagnosis and Treatment of Acute and Chronic Heart Failure",
+      "url": "https://academic.oup.com/eurjhf/article/24/1/4/8364349?guestAccessKey=",
+      "publisher": "European Heart Journal / ESC",
+      "kind": "guideline",
+      "points": "心不全の症状・徴候（呼吸困難・起坐呼吸・頸静脈圧上昇・浮腫・肺ラ音）とwet/dry・warm/coldの臨床プロファイル"
+    },
+    {
+      "id": "SRC3",
+      "title": "2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure",
+      "url": "https://doi.org/10.1161/CIR.0000000000001063",
+      "publisher": "Circulation / AHA・ACC・HFSA",
+      "kind": "guideline",
+      "points": "心不全ステージA〜D、NYHA分類、頸静脈圧上昇・III音・起坐呼吸等の徴候"
+    },
+    {
+      "id": "SRC4",
+      "title": "Central Venous Pressure and Pulmonary Capillary Wedge Pressure: Fresh Clinical Perspectives",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3233309/",
+      "publisher": "Texas Heart Institute Journal (PMC)",
+      "kind": "review",
+      "points": "Forrester分類はPCWPと心係数CIの2指標、境界PCWP 18mmHg・CI 2.2L/min/m2、4つの血行動態サブセット"
+    },
+    {
+      "id": "SRC5",
+      "title": "Correlative classification of clinical and hemodynamic function after acute myocardial infarction (Forrester et al.)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/835473",
+      "publisher": "American Journal of Cardiology / PubMed",
+      "kind": "primary",
+      "points": "急性心筋梗塞における臨床所見と血行動態（PCWP・CI）の相関分類の原著"
+    },
+    {
+      "id": "SRC6",
+      "title": "Mechanical Complications of Acute Myocardial Infarction: A Scientific Statement From the American Heart Association",
+      "url": "https://pmc.ncbi.nlm.nih.gov:443/articles/PMC9364424/",
+      "publisher": "Circulation / AHA (PMC)",
+      "kind": "guideline",
+      "points": "乳頭筋機能不全・断裂による急性僧帽弁閉鎖不全、肺水腫・心原性ショックへの進展"
+    },
+    {
+      "id": "SRC7",
+      "title": "Mitral Regurgitation - StatPearls",
+      "url": "https://ncbi.nlm.nih.gov/sites/books/NBK553135/?report=printable",
+      "publisher": "NCBI Bookshelf",
+      "kind": "reference",
+      "points": "僧帽弁閉鎖不全の収縮期雑音、左房圧上昇と肺うっ血、前方心拍出量低下"
+    },
+    {
+      "id": "SRC8",
+      "title": "Global Strategy for Asthma Management and Prevention, 2024 update (GINA 2024)",
+      "url": "https://ginasthma.org/wp-content/uploads/2025/05/GINA-2024-strategy-report_24_05_22-WMSA.pdf",
+      "publisher": "Global Initiative for Asthma",
+      "kind": "guideline",
+      "points": "気管支喘息のwheezes・咳嗽・呼吸困難は非特異的で、心不全等との鑑別が必要"
+    },
+    {
+      "id": "SRC9",
+      "title": "肝硬変診療ガイドライン2020（改訂第3版）",
+      "url": "http://www.jsge.or.jp/committees/guideline/guideline/pdf/kankouhen2020_re.pdf",
+      "publisher": "日本消化器病学会",
+      "kind": "guideline",
+      "points": "肝硬変の腹水・浮腫は門脈圧亢進と低アルブミン血症が主因、Child-Pugh分類は肝硬変重症度分類"
+    },
+    {
+      "id": "SRC10",
+      "title": "日本版敗血症診療ガイドライン2024（J-SSCG2024）",
+      "url": "https://jsicm.org/pdf/cq/J-SSCG2024/J-SSCG2024_Main.pdf",
+      "publisher": "日本集中治療医学会",
+      "kind": "guideline",
+      "points": "敗血症の血管拡張・血管透過性亢進と循環不全の病態"
+    },
+    {
+      "id": "SRC11",
+      "title": "甲状腺機能低下症 MSDマニュアル プロフェッショナル版",
+      "url": "https://www.msdmanuals.com/ja-jp/professional/10-内分泌疾患と代謝性疾患/甲状腺疾患/甲状腺機能低下症?media=print",
+      "publisher": "MSDマニュアル",
+      "kind": "reference",
+      "points": "甲状腺機能低下症の粘液水腫は非圧痕性浮腫で、体静脈圧上昇による浮腫ではない"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

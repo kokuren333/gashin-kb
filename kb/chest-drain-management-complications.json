@@ -1,0 +1,547 @@
+{
+  "conceptId": "chest-drain-management-complications",
+  "nameJa": "胸腔ドレーン管理・合併症と縦隔気腫・皮下気腫",
+  "nameEn": "Chest Drain Management, Complications, Pneumomediastinum and Subcutaneous Emphysema",
+  "questionIds": [
+    "medical-111-G-039",
+    "medical-112-A-021",
+    "medical-113-B-027",
+    "medical-113-D-053",
+    "medical-114-A-038",
+    "medical-118-D-028",
+    "medical-119-A-048",
+    "medical-117-A-046"
+  ],
+  "sections": [
+    {
+      "type": "indications",
+      "title": "胸腔ドレナージの適応と非適応",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "胸腔ドレーンは胸腔（胸膜腔）に貯留した空気・血液・膿・乳び・胸水を体外へ排出し、肺の再膨張と胸腔内圧の正常化を図る管である。対象は胸膜腔の内容物であり、肺実質そのものの病変ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "膿胸は胸膜腔の感染・膿貯留であり、抗菌薬に加えて胸腔ドレナージによる排膿が治療の柱になる。排液が不十分な場合は線維素溶解療法や外科的処置が検討される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "血胸は胸膜腔内の血液貯留であり、胸腔ドレナージで排血して肺を膨張させるとともに、排液量から出血の持続や開胸の要否を判断する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "乳び胸は胸管やその分枝の損傷・閉塞で乳びが胸膜腔に貯留する状態であり、初期治療として胸腔ドレナージで排液し肺膨張を促しながら、低脂肪食・絶食・栄養管理などで乳び流量を減らす。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC12",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "肺気腫は肺胞壁の破壊による肺実質の疾患で、胸膜腔に排出すべき貯留物があるわけではないため、それ自体は胸腔ドレナージの適応にならない。気腫に合併した気胸は別である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "心タンポナーデは心膜腔の液体が心臓を圧迫する状態であり、排出先は胸膜腔ではなく心膜腔である。治療は心エコー等ガイド下の心膜穿刺・心膜ドレナージ、状況により外科的ドレナージである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "air_leak_and_removal",
+      "title": "術後空気漏れ・抜去判断・呼吸リハビリテーション",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "肺切除後にウォーターシールで呼気のたびに気泡が見られるのは、肺実質・臓側胸膜から胸膜腔へ空気が漏れている（エアリーク）所見である。気泡が続く間は原則としてドレーンを抜去しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "術後エアリークの多くは胸腔ドレナージ継続で自然に閉鎖する。術後5日を超えて持続するものは遷延性エアリーク（prolonged air leak）と定義され、ドレーン留置の長期化や膿胸などの合併症と関連する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "ドレーン抜去は、エアリークの消失、排液量の減少と性状の改善、肺の膨張がそろってから判断する。排液が少量でもエアリークがあれば抜去の条件を満たさない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "肺切除後は早期離床と呼吸リハビリテーション（深呼吸・排痰・歩行）が推奨され、無気肺や肺炎などの術後肺合併症の予防に役立つ。ドレーン留置中でも実施できる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "循環動態が安定し出血が続いていない患者では、Hb 11.2 g/dL程度で赤血球輸血の適応にはならない。制限的輸血戦略では安定した入院成人でHb 7 g/dL未満が目安とされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "血清アルブミン3.0 g/dLという数値だけではアルブミン製剤投与の適応にならず、栄養評価と食事・栄養療法で対応する。副腎皮質ステロイドはエアリーク閉鎖を促す薬ではなく、創傷治癒遅延や感染、遷延性エアリークのリスク因子にもなりうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "dislodgement",
+      "title": "ドレーンの事故抜去・部分脱落への対応",
+      "statements": [
+        {
+          "id": "C13",
+          "text": "ドレーンが完全に抜けた場合は、まずバイタルサインと呼吸状態を確認し、刺入部から空気が胸膜腔へ入らないよう圧迫・閉鎖する。呼吸状態が安定し胸部X線で変化がなければ、刺入部の縫合閉鎖と経過観察が対応になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "抜けたドレーンをそのまま刺入部から再挿入してはならない。体外に出た部分は汚染されており、胸膜腔感染の原因になる。再留置が必要なら新しい滅菌ドレーンを別部位などから挿入する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "ドレーンが部分的に抜けた場合も、体外に出た部分を押し戻してはならない。まず胸部X線撮影でドレーン先端と側孔の位置、肺の膨張、気胸の再発・増悪を確認する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "ドレーンの側孔が胸壁内や皮下に出ると、空気が皮下へ漏れて皮下気腫を生じたり、吸引で外気が引き込まれたりしてドレナージが有効に働かなくなる。位置確認なしに吸引圧を上げることは適切でない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "呼吸困難がなくSpO2が保たれている患者では、ドレーン事故抜去だけを理由に気管挿管・人工呼吸や高流量酸素を開始しない。酸素投与は低酸素血症の程度に応じて行う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "ドレーン事故抜去後に気胸の再発や増悪、呼吸状態の悪化があれば、改めて胸腔ドレーン再留置を検討する。胸腔穿刺は貯留物の確認や一時的な排気が目的の場合の手技であり、画像変化のない安定例でルーチンに行うものではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "subcutaneous_emphysema",
+      "title": "皮下気腫と握雪感",
+      "statements": [
+        {
+          "id": "C19",
+          "text": "皮下気腫は空気が皮下組織に入り込んだ状態で、触診で雪を握るような捻髪音・握雪感（crepitus）を触れる。発赤や熱感を主体とする炎症所見とは異なる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC11",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "肺切除後のエアリークが持続すると、漏れた空気がドレーン周囲や胸壁の組織間隙へ広がり、術後数日で皮下気腫が明らかになることがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC11",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "ドレーン抜去後にいきみなどで胸腔内圧が上がると、残存した肺からの空気漏れや刺入部からの空気の移動により、患側胸部の皮下気腫と握雪感、呼吸困難が出現しうる。気胸再発の有無を画像で確認する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC11",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "皮下気腫の拡大は、持続するエアリーク、ドレーンの閉塞・屈曲、側孔の胸膜腔外への移動など、ドレナージ不良のサインになりうるため、ドレーンの開通性と位置を確認する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "動揺胸郭は複数肋骨の多発骨折で胸壁の一部が呼吸と逆向きに動く所見であり、肺切除後やドレーン抜去後の皮下気腫とは病態が異なる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "reexpansion_edema",
+      "title": "再膨張性肺水腫",
+      "statements": [
+        {
+          "id": "C24",
+          "text": "再膨張性肺水腫は、虚脱していた肺がドレナージで急速に再膨張した後に生じる肺水腫で、気胸や胸水に対する胸腔ドレナージ後の注意すべき合併症である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "危険因子として、症状持続期間が長いこと、気胸が大きいこと、喫煙歴、急速な再膨張や強い陰圧吸引が挙げられる。発症した場合は低酸素血症や呼吸困難を来し、重症化しうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "予防として、ドレーン挿入直後のルーチンの強い吸引は避け、吸引する場合は低圧を用いることが推奨される。ドレナージ後も呼吸状態と酸素化を観察する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "乳び胸は胸管損傷による合併症で主に食道・縦隔手術や外傷で問題になり、反回神経損傷は頸部・縦隔手術の合併症である。いずれも自然気胸の胸腔ドレナージ後に特異的に注意すべき合併症ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC12",
+            "SRC11"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pneumomediastinum",
+      "title": "縦隔気腫",
+      "statements": [
+        {
+          "id": "C28",
+          "text": "縦隔気腫は縦隔内に遊離空気が存在する状態で、頸部皮下気腫による握雪感を伴うことがある。皮膚の発赤や腫脹がなくても握雪感で気づかれる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "前胸部打撲などの外傷や肺胞破裂で空気が血管周囲の組織間隙を伝って縦隔へ移動すると縦隔気腫を生じる。診断には胸部X線や胸部CTが有用で、気胸や気道・食道損傷の合併を確認する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "呼吸・循環が安定し、気胸や気道・消化管穿孔などの合併がなければ、縦隔気腫は入院安静・経過観察の保存的治療で自然に吸収されることが多い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "胸腔ドレナージは合併する気胸に対して行うもので、縦隔気腫そのものへの治療ではない。縦隔ドレナージは緊張性縦隔気腫や縦隔炎・食道穿孔など限られた状況で検討される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "気管支拡張薬は気管支攣縮・喘息への薬であり、副腎皮質ステロイドも縦隔気腫の空気を吸収させる治療ではない。呼吸音に異常がなく安定した例では適応にならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "膿胸・血胸・乳び胸 vs 肺気腫",
+      "points": "前3者は胸膜腔に膿・血液・乳びが貯留しドレナージ対象。肺気腫は肺実質の破壊で、排出する貯留物がない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC12"
+      ]
+    },
+    {
+      "topic": "胸腔ドレナージ vs 心膜ドレナージ",
+      "points": "胸腔ドレーンは胸膜腔、心タンポナーデのドレナージは心膜腔が対象。貯留する腔を取り違えない。",
+      "sourceIds": [
+        "SRC8",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "完全抜去 vs 部分脱落",
+      "points": "完全抜去で安定・画像変化なしなら刺入部閉鎖と観察。部分脱落では先端・側孔位置が不明なため、まず胸部X線で位置と肺膨張を確認する。",
+      "sourceIds": [
+        "SRC7",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "再挿入・押し戻し vs 新規留置",
+      "points": "体外に出たドレーンの再挿入や押し戻しは汚染を持ち込むため行わない。再留置が必要なら新しい滅菌ドレーンを用いる。",
+      "sourceIds": [
+        "SRC7",
+        "SRC11"
+      ]
+    },
+    {
+      "topic": "エアリークあり vs なし（抜去判断）",
+      "points": "気泡が続くエアリークありでは排液少量でも抜去しない。リーク消失・排液減少・肺膨張がそろえば抜去を検討する。",
+      "sourceIds": [
+        "SRC4",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "呼吸リハビリテーション vs 輸血・アルブミン・ステロイド",
+      "points": "安定した肺切除後では早期離床・呼吸リハが標準。Hb 11.2 g/dLでの輸血、アルブミン値だけでの製剤投与、ステロイド投与はいずれも適応がない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "皮下握雪感 vs 紅斑・熱感",
+      "points": "握雪感は皮下の空気、紅斑・熱感は炎症・感染の所見。エアリーク持続後の患側胸部では皮下気腫を考える。",
+      "sourceIds": [
+        "SRC11"
+      ]
+    },
+    {
+      "topic": "皮下気腫 vs 動揺胸郭",
+      "points": "皮下気腫は触診の捻髪音、動揺胸郭は多発肋骨骨折での奇異呼吸。機序も所見も異なる。",
+      "sourceIds": [
+        "SRC11",
+        "SRC10"
+      ]
+    },
+    {
+      "topic": "再膨張性肺水腫 vs 乳び胸",
+      "points": "再膨張性肺水腫は虚脱肺の急速再膨張後の肺水腫で気胸ドレナージ後の合併症。乳び胸は胸管損傷で乳びが貯留する病態。",
+      "sourceIds": [
+        "SRC5",
+        "SRC12"
+      ]
+    },
+    {
+      "topic": "吸引圧を上げる vs 画像で位置確認",
+      "points": "部分脱落時に吸引を強めると外気の引き込みや皮下気腫悪化につながりうる。まずX線で先端・側孔位置を確認する。",
+      "sourceIds": [
+        "SRC2",
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "縦隔気腫の保存的治療 vs ドレナージ",
+      "points": "安定し合併症のない縦隔気腫は安静・観察。胸腔ドレーンは合併気胸に、縦隔ドレーンは緊張性や感染・穿孔など限られた場合に行う。",
+      "sourceIds": [
+        "SRC6",
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "頸部握雪感（外傷後） vs 鎖骨上リンパ節腫脹・静脈拡張",
+      "points": "打撲後の頸部握雪感は皮下・縦隔の空気を示す。リンパ節腫脹は腫瘤、表在静脈拡張は静脈うっ滞の所見で、触診の性状が異なる。",
+      "sourceIds": [
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "低酸素なしでの高流量酸素・挿管 vs 経過観察",
+      "points": "SpO2が保たれ呼吸困難がなければ、事故抜去だけで挿管や高流量酸素は行わず、閉鎖・画像確認・観察を優先する。",
+      "sourceIds": [
+        "SRC7",
+        "SRC10"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "出題は第111回（2017年）から第119回（2025年）にわたる。この間、胸腔ドレナージの適応（膿胸・血胸・乳び胸・気胸）と、事故抜去時に汚染した管を戻さない原則は変わっていない。",
+    "BTS胸膜疾患ガイドラインは2010年版から2023年版へ改訂され、症状の乏しい原発性自然気胸では保存的治療や外来管理も選択肢になった。一方、呼吸困難や低酸素を伴う大きな気胸（第118回）ではドレナージが治療の中心である点は変わらない。",
+    "2023年のBTS胸膜手技ステートメントは、ルーチンの吸引や挿入直後の吸引を避けること、気泡のあるドレーンをクランプしないことを明示した。再膨張性肺水腫予防の考え方は第118回出題時点でも共通する。",
+    "肺切除後のERAS/ESTSガイドラインは2019年に公表され、早期離床・呼吸リハビリテーションと早期ドレーン抜去が標準化した。第113回D-053（2019年）の正答である呼吸リハビリテーション処方はこの流れと一致する。",
+    "遷延性エアリークの定義（術後5日超）はSTSデータベースに基づき出題期間を通じて用いられてきた。デジタルドレナージシステムによるエアリーク定量化が普及しつつあるが、気泡の有無で抜去を判断する骨格は変わらない。",
+    "輸血閾値は制限的戦略が標準となり、2023年AABBガイドラインでは安定した成人でHb 7 g/dL未満が目安とされた。Hb 11.2 g/dLで輸血しない判断は出題時点（2019年）でも現在でも同じである。",
+    "心タンポナーデのドレナージは2015年ESC心膜疾患ガイドラインで心膜穿刺が第一選択とされ、胸腔ドレナージと混同しない点は期間を通じて不変である。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "British Thoracic Society Guideline for pleural disease. Thorax 2023;78:s1-s42",
+      "url": "https://www.brit-thoracic.org.uk/clinical-resources/guidelines/pleural-disease-full-guideline/",
+      "publisher": "British Thoracic Society",
+      "kind": "guideline",
+      "points": "自然気胸・胸膜感染（膿胸）・胸水・胸膜悪性腫瘍の管理。症状の乏しい原発性自然気胸では保存的治療も選択肢、症状・低酸素・緊張性などでは穿刺吸引やドレナージを検討"
+    },
+    {
+      "id": "SRC2",
+      "title": "British Thoracic Society Clinical Statement on pleural procedures. Thorax 2023;78(Suppl 3):s43-",
+      "url": "https://thorax.bmj.com/content/78/Suppl_3/s43.full.txt",
+      "publisher": "British Thoracic Society / Thorax",
+      "kind": "guideline",
+      "points": "胸腔ドレーン挿入・固定・管理、ルーチン吸引の回避と挿入直後の吸引回避（再膨張性肺水腫予防）、気泡のあるドレーンのクランプ回避、皮下気腫などトラブル対応"
+    },
+    {
+      "id": "SRC3",
+      "title": "Batchelor TJP et al. Guidelines for enhanced recovery after lung surgery: recommendations of the ERAS Society and ESTS. Eur J Cardiothorac Surg 2019;55:91-115",
+      "url": "https://doi.org/10.1093/ejcts/ezy301",
+      "publisher": "ERAS Society / European Society of Thoracic Surgeons",
+      "kind": "guideline",
+      "points": "肺切除後の早期離床（24時間以内）・理学療法、早期ドレーン抜去、術前リハビリテーションなど45項目の推奨"
+    },
+    {
+      "id": "SRC4",
+      "title": "Management of Complications after Lung Resection: Prolonged Air Leak and Bronchopleural Fistula. Thorac Surg Clin 2020;30:347-358",
+      "url": "https://pmc.ncbi.nlm.nih.gov:443/articles/PMC10846534/",
+      "publisher": "PMC",
+      "kind": "review",
+      "points": "エアリークは肺切除後最多の合併症、5日超で遷延性エアリーク、多くはドレナージ継続で閉鎖、遷延例では血液パッチ・胸膜癒着・気管支弁など"
+    },
+    {
+      "id": "SRC5",
+      "title": "Risk factors for re-expansion pulmonary edema following chest tube drainage in patients with spontaneous pneumothorax: systematic review and meta-analysis. J Cardiovasc Thorac Res 2024;16:1-7",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10997976/",
+      "publisher": "PMC",
+      "kind": "primary",
+      "points": "再膨張性肺水腫は稀だが致命的になりうる合併症。喫煙歴、症状持続期間の長さ、気胸の大きさが危険因子"
+    },
+    {
+      "id": "SRC6",
+      "title": "Hamman's syndrome (spontaneous pneumomediastinum presenting as subcutaneous emphysema). Respir Med Case Rep 2018;23:63-65",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5730040/",
+      "publisher": "PMC",
+      "kind": "review",
+      "points": "縦隔気腫は頸部皮下気腫で発症しうる。CTで気胸を除外し、保存的治療と24時間観察で軽快した例。縦隔気腫は安静・鎮痛・観察が基本"
+    },
+    {
+      "id": "SRC7",
+      "title": "Chest drain management (Nursing guidelines)",
+      "url": "https://www.rch.org.au/rchcpg/hospital_clinical_guideline_index/Chest_Drain_Management/",
+      "publisher": "The Royal Children's Hospital Melbourne",
+      "kind": "official",
+      "points": "事故抜去時は刺入部を圧迫・閉鎖し閉塞性ドレッシング、バイタル確認と胸部X線検討。抜去前後のX線確認。小児病院のガイドラインだが事故抜去対応の原則は共通"
+    },
+    {
+      "id": "SRC8",
+      "title": "2015 ESC Guidelines for the diagnosis and management of pericardial diseases. Eur Heart J 2015;36:2921-2964",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7539677/",
+      "publisher": "European Society of Cardiology / PMC",
+      "kind": "guideline",
+      "points": "心タンポナーデの治療は心膜液ドレナージで、エコー・透視ガイド下心膜穿刺が第一選択、膿性や心膜内出血などでは外科的ドレナージ"
+    },
+    {
+      "id": "SRC9",
+      "title": "Carson JL et al. Red Blood Cell Transfusion: 2023 AABB International Guidelines. JAMA 2023",
+      "url": "https://pubmed.ncbi.nlm.nih.gov:443/37824153/",
+      "publisher": "AABB / PubMed",
+      "kind": "guideline",
+      "points": "安定した入院成人ではHb 7 g/dL未満を目安とする制限的輸血戦略を推奨。心臓手術7.5、整形外科手術・心血管疾患既往8 g/dLの目安"
+    },
+    {
+      "id": "SRC10",
+      "title": "Pneumothorax (StatPearls)",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK441885/",
+      "publisher": "NCBI Bookshelf",
+      "kind": "review",
+      "points": "気胸の定義・治療（安定例の経過観察、穿刺吸引、胸腔ドレーン留置の適応と部位）"
+    },
+    {
+      "id": "SRC11",
+      "title": "Thoracostomy tubes: A comprehensive review of complications and related topics. Int J Crit Illn Inj Sci 2014;4:143-155",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4093965/",
+      "publisher": "PMC",
+      "kind": "review",
+      "points": "胸腔ドレーン合併症の総説。皮下気腫、位置異常、閉塞、感染、乳び胸（胸管損傷、乳白色排液、初期はドレナージ継続と低脂肪食）など"
+    },
+    {
+      "id": "SRC12",
+      "title": "Chylothorax - Modalities of management and outcomes: A case series. Lung India 2021;38:154-160",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8098887/",
+      "publisher": "PMC",
+      "kind": "primary",
+      "points": "乳び胸は術後が最多。初期は保存的治療（ドレナージ含む）、排液1000 mL/日超では保存的治療が失敗しやすく胸管結紮を検討"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

@@ -1,0 +1,277 @@
+{
+  "conceptId": "innate-antiviral-immunity",
+  "nameJa": "ウイルス初感染時の自然免疫",
+  "nameEn": "Innate Antiviral Immunity",
+  "questionIds": [
+    "medical-115-F-031"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "自然免疫と初感染初期の防御",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "ウイルス初感染時には、抗原特異的なクローン選択を必要としない自然免疫が感染初期から作動し、感染細胞やウイルス核酸を検知して抗ウイルス応答を開始する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "ウイルス成分は、細胞膜・エンドソーム・細胞質に存在するパターン認識受容体（PRR）により検知される。代表的なPRRにはTLR、RIG-I様受容体、NOD様受容体、cGASがある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "PRR刺激の下流は受容体と細胞種により異なる。例えば細胞質RIG-I様受容体ではMAVSを介してIRF3・IRF7とNF-κBが活性化され、I型インターフェロンと炎症性サイトカインの誘導につながる一方、エンドソームTLRではMyD88またはTRIFを介して主にIRF3/IRF7やNF-κBが誘導され、cGAS刺激ではcGAMP-STING-TBK1-IRF3経路が中心となる。このため、列挙されたすべてのPRRが一律に同じ転写因子を活性化し、I型インターフェロンと炎症性サイトカインの両方を同程度に誘導するわけではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "I型インターフェロンはIFN受容体を介するJAK-STAT経路によりインターフェロン刺激遺伝子を誘導し、細胞内にウイルス複製を抑制する環境を形成する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "感染初期に働く細胞",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "NK細胞は自然免疫系に属するリンパ球で、ウイルス感染細胞やストレスを受けた細胞を認識し、抗原特異的な事前感作を必要とせず、細胞傷害作用とサイトカイン産生により感染初期から抗ウイルス防御に関与する。ただし、実際に細胞傷害を実行するかは、標的細胞上の活性化リガンドとMHCクラスIなどの抑制性リガンドからのシグナルのバランス、およびI型インターフェロン・IL-12などのサイトカイン環境に依存し、感染したことだけで傷害が決まるわけではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "NK細胞の細胞傷害作用には、主にパーフォリンとグランザイムによる標的細胞死誘導が関与する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "マクロファージは自然免疫系の貪食細胞であり、ウイルス成分をPRRで検知し、サイトカイン・ケモカインを産生して炎症反応や他の免疫細胞の動員に関与する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "マクロファージはウイルス感染細胞やウイルス由来成分を処理し、感染局所の初期防御を担う。ただし、ウイルスの種類や組織により、マクロファージが感染標的または病態増悪因子となる場合もある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "通常のナイーブB-2細胞とナイーブな通常型T細胞は獲得免疫系の細胞であり、抗原受容体による抗原特異的認識、活性化、増殖・分化を経て、初感染に対する本格的な抗体応答や細胞傷害性応答を形成する。ただし、B-1細胞のように感染前から存在して自然抗体を自発産生する自然免疫様B細胞集団や、MAIT細胞・一部のγδT細胞のようにサイトカイン刺激などで感染初期に迅速な自然免疫様応答を示すT細胞集団はこの一般化から除かれる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC5",
+            "SRC6",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "形質細胞は活性化したB細胞が分化した抗体産生細胞であり、初感染時の感染直後から自然免疫細胞として働く細胞ではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "選択肢の正誤判定",
+      "statements": [
+        {
+          "id": "C11",
+          "text": "c. NK細胞は自然免疫系の細胞であり、ウイルス初感染の感染初期から働くため正しい。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "e. マクロファージは自然免疫系の貪食細胞で、ウイルス成分の認識、サイトカイン産生、感染局所の初期防御に関与するため正しい。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "a. 通常のナイーブB-2細胞は獲得免疫系の細胞であり、初感染で新たに形成される抗原特異的抗体応答には抗原特異的活性化と増殖・分化を要するため、感染初期から働く典型的な自然免疫担当細胞とはいえない。ただし、B-1細胞など一部の自然免疫様B細胞集団は感染前から存在する自然抗体を介して初期防御に寄与し得る。この例外は設問の正誤を変えない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "b. ナイーブな通常型T細胞は獲得免疫系の細胞であり、初感染で新たにエフェクター応答を形成するには抗原特異的認識とクローン性増殖を要するため、感染初期から働く典型的な自然免疫担当細胞ではない。ただし、MAIT細胞や一部のγδT細胞など自然免疫様T細胞集団は、TCRによる新規クローン性増殖を必須とせず、サイトカインなどにより感染初期に迅速に応答し得る。この例外は設問の正誤を変えない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC6",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "d. 形質細胞はB細胞から分化して抗体を産生する細胞であり、自然免疫担当細胞ではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "B細胞",
+      "points": "通常のナイーブB-2細胞は抗原特異的受容体をもつ獲得免疫細胞で、初感染で新たに形成される抗体応答には活性化・増殖・分化を要し、自然免疫のNK細胞やマクロファージとは区別する。ただし、B-1細胞など一部の自然免疫様B細胞は感染前から存在し、自然抗体を自発産生して病原体侵入時の初期防御に寄与し得るため、B細胞全体を一律に初期防御に関与しないとすることはできない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "T細胞",
+      "points": "ナイーブな通常型T細胞は抗原提示を介した抗原特異的獲得免疫を担い、初感染で新たにエフェクター応答を形成するにはクローン性増殖を要するため、感染初期から非特異的に働く典型的な自然免疫細胞ではない。ただし、MAIT細胞や一部のγδT細胞などは自然免疫様T細胞で、サイトカイン刺激などによりTCR依存性・抗原依存性が相対的に低い迅速応答を示し得る。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC6",
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "NK細胞",
+      "points": "NK細胞はリンパ球だが、B細胞・T細胞と異なり自然免疫系に属し、抗原特異的な事前感作なしに感染細胞を傷害し得る。ただし傷害は、標的細胞の活性化・抑制性リガンドからのシグナルのバランスとサイトカイン環境が閾値を超えた場合に起こるので、感染したこと自体で必ず傷害するわけではない。",
+      "sourceIds": [
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "形質細胞",
+      "points": "形質細胞は活性化B細胞由来の抗体産生細胞であり、抗体を介する獲得免疫のエフェクターである。自然免疫細胞として感染初期に働くものではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "マクロファージ",
+      "points": "マクロファージは自然免疫系の貪食細胞で、PRRによるウイルス成分の検知、サイトカイン産生、感染局所の炎症・細胞動員に関与する。ウイルスや組織によっては感染標的となることもあるが、自然免疫担当細胞である点は変わらない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第115回（2021年）の出題時点でも、NK細胞とマクロファージをウイルス初感染の感染初期に働く自然免疫担当細胞とする整理は標準的であり、2026年時点でも基本的な正誤判定は変わらない。",
+    "2017〜2026年頃に、RIG-I様受容体、cGAS-STING、I型インターフェロン誘導など分子機序の理解は進展したが、B細胞・T細胞・形質細胞を獲得免疫、NK細胞・マクロファージを自然免疫として区別する教育上の基本構造は変更されていない。",
+    "2023〜2024年の公開レビューでは、B-1細胞の自然抗体産生、MAIT細胞および一部γδT細胞の自然免疫様応答が整理されており、従来の『B細胞・T細胞は初期防御に関与しない』という教育上の短縮表現は、通常のナイーブB-2細胞・通常型T細胞に適用範囲を限定する必要がある。これらは第115回（2021年）の設問の正答を変更しないが、現在の分子・細胞免疫学的な記述では明示すべき例外である。",
+    "この概念に関して日本の診療ガイドライン版による治療推奨の変遷は確認対象にならず、2017〜2026年の出題年差によって基本的な正誤判定が変わる領域ではない。細胞サブセットの例外については、利用可能な2023〜2024年の査読公開レビューに基づく範囲に限定した。",
+    "本調査では、この概念に関する日本の現行診療ガイドライン本文は使用せず、査読済みの公開レビュー論文を用いて基本免疫学を確認した。したがって、臨床的な薬剤投与量、治療適応、禁忌、重症度閾値についての主張は含めていない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "SARS-CoV-2 infection and the antiviral innate immune response",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7798998/",
+      "publisher": "Journal of Biomedical Science",
+      "kind": "review",
+      "points": "ウイルス感染時の自然免疫シグナル、PRR、I型インターフェロン、IRF3/IRF7・NF-κB、マクロファージによるウイルス認識、T細胞・B細胞による獲得免疫を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Transcriptional and Chromatin Regulation in Interferon and Innate Antiviral Gene Expression",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6281172/",
+      "publisher": "Cells",
+      "kind": "review",
+      "points": "ウイルス感染に対する細胞自律的抗ウイルス応答、I型インターフェロン産生、IFN受容体-JAK-STAT経路、自然免疫と獲得免疫への警告機能を支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Natural killer cell responses to emerging viruses of zoonotic origin",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7415341/",
+      "publisher": "Frontiers in Immunology",
+      "kind": "review",
+      "points": "NK細胞が自然免疫系のリンパ球としてウイルス感染細胞を認識し、細胞傷害作用やサイトカイン産生を行うこと、活性化受容体と抑制性受容体からのシグナルを統合して傷害・サイトカイン産生を決めることを支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Control of HCV Infection by Natural Killer Cells and Macrophages",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7447067/",
+      "publisher": "Frontiers in Immunology",
+      "kind": "review",
+      "points": "ウイルス感染におけるNK細胞とマクロファージの自然免疫機能、サイトカイン産生、感染制御への関与を支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "The immunology of B-1 cells: from development to aging",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11295433/",
+      "publisher": "Immunity & Ageing",
+      "kind": "review",
+      "points": "B-1細胞が自然免疫様B細胞として感染前から存在し得て、T細胞非依存的に自然抗体を自発産生し、病原体侵入時の迅速な初期防御に寄与することを支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "The Emerging Role of MAIT Cell Responses in Viral Infections",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10421619/",
+      "publisher": "The Journal of Immunology",
+      "kind": "review",
+      "points": "MAIT細胞が自然免疫様の迅速な応答を示し、ウイルス感染では主にIL-12、IL-15、IL-18、I型インターフェロンなどのサイトカインにより、抗原依存性が低い形で応答し得ることを支持する。"
+    },
+    {
+      "id": "SRC7",
+      "title": "MAITs and their mates: ‘Innate-like’ behaviors in conventional and unconventional T cells",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10324555/",
+      "publisher": "Clinical and Experimental Immunology",
+      "kind": "review",
+      "points": "通常型T細胞とMAIT・一部γδT細胞の違い、ならびに一部γδT細胞がTCR非依存のサイトカイン誘導性自然免疫様応答を示し得ることを支持する。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-10",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

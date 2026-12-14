@@ -1,0 +1,202 @@
+{
+  "conceptId": "intraoperative-frozen-section",
+  "nameJa": "術中迅速病理診断",
+  "nameEn": "Intraoperative Frozen Section Diagnosis",
+  "questionIds": [
+    "medical-117-F-031"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義と目的",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "術中迅速病理診断は、手術中に提出された新鮮組織を迅速に病理学的評価し、診断結果を執刀医へ伝えて、その場の手術方針決定に役立てる病理診断である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "主な目的には、病変の良悪性や性状の暫定評価、切除断端の腫瘍遺残の確認、リンパ節転移の確認、追加切除を含む切除範囲の決定、診断に必要な組織が採取されているかの確認がある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "適応と検体処理",
+      "statements": [
+        {
+          "id": "C3",
+          "text": "術中迅速病理診断は予定手術全例に実施するものではなく、術中に得られる病理情報がその場の手術方針、切除範囲、断端またはリンパ節の扱いなどに影響する見込みがある特定の症例で選択的に実施する。目的・検体種別・提出時刻などは、原則として事前に病理部門と調整するが、これは全手術症例に術中迅速診断を要求するという意味ではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "標準的な術中迅速診断では、検体を新鮮な状態で提出し、凍結した組織から凍結切片を作製して染色・鏡検する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "凍結切片作製後に永久標本で最終確認する組織については、迅速診断終了後、検体を室温に戻してホルマリン固定し、通常の永久標本作製による最終確認を行う。凍結切片作製に用いない部分や、施設の手順上別処理を行う部分まで一律にこの処理を受けるという意味ではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "凍結切片作製では、検体を凍結した後に薄切するため、凍結前に切片を作製するという手順ではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "術中迅速診断の通常の判定は組織形態と標準的な染色を中心に行い、通常の手順として免疫染色や特殊染色を必須とするものではない。免疫染色などの追加検査は、必要性を考慮して別途計画され、永久標本で行われることが多い。一方、脳腫瘍、リンパ節転移、特定の腫瘍の鑑別など、迅速な抗体染色が術中の診断または切除範囲決定に有用な選択症例では、術中免疫染色が追加されることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC4",
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "凍結切片は永久パラフィン切片よりも標本の質、サンプリング、染色および解釈に制約があるため、術中迅速診断は最終病理診断を置き換えるものではない。検体量が不足している場合、病変の代表性が乏しい場合、凍結アーチファクトなどにより術中判定が信頼できない場合には、術中の確定判定を保留し、追加検体または永久標本で評価することがある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "予定手術全例に対して行われる",
+      "points": "誤り。術中迅速病理診断は、術中の病理情報が手術方針に影響する症例に選択的に実施する。日本病理学会等のマニュアルでは原則予約制とされ、目的・検体種別・提出予定時刻の申告が求められている。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "切除範囲の決定",
+      "points": "正しい。切除断端の腫瘍遺残や転移病変を術中に確認し、追加切除を含む切除範囲の決定に役立てることが術中迅速診断の代表的な目的である。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "検体をホルマリンに浸漬して提出する",
+      "points": "誤り。術中迅速診断用検体は凍結切片作製のため原則として新鮮な状態で提出する。凍結切片作製後に永久標本で確認する組織は、迅速診断終了後にホルマリン固定する。最初からホルマリン固定して提出するのは通常の永久標本作製の扱いである。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "凍結してから切片を作成する",
+      "points": "正しい。検体を凍結し、クリオスタットなどで凍結切片を薄切して染色・鏡検する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "免疫染色を行う",
+      "points": "文言だけでは対象疾患、目的、施設手順が示されず、標準的な凍結切片診断の必須工程を意味するなら不適切である。通常は形態観察と標準染色を中心に行い、免疫染色を一律に行うわけではない。ただし、脳腫瘍の迅速鑑別、リンパ節転移の検出、特定腫瘍の切除範囲決定など、術中判断に必要な選択症例では免疫染色が追加され得る。したがって「術中迅速診断では常に免疫染色を行う」という解釈なら誤りである。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3",
+        "SRC4",
+        "SRC5",
+        "SRC6"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第117回医師国家試験の出題時点（2023年頃）でも、術中迅速診断の基本は、手術方針に影響する症例への選択的適応、 свежな検体の凍結、凍結切片の作製、術中の切除方針決定への利用であり、現在もこの基本原則は変わらない。",
+    "日本病理学会・日本臨床衛生検査技師会の『病理検体取扱いマニュアル』は2016年版であり、2026年12月時点で同領域のより新しい日本語の一次ガイドライン本文を確認できなかったため、検体処理に関する記載は同マニュアルの範囲に限定した。",
+    "術中免疫染色については、2008年の乳癌センチネルリンパ節研究、2011年の脳腫瘍研究、2017年の甲状腺病変研究があり、第117回出題時点以前から選択的な適用例は報告されていた。ただし、これらは疾患・目的・施設手順に依存する研究報告であり、標準的な凍結切片診断で全例に免疫染色を行うことを示すものではない。",
+    "2026年時点でも、術中免疫染色の位置づけは疾患別・施設別であり、今回確認した資料から日本で一律に標準工程となったことは確認できなかった。したがって、国家試験問題の『免疫染色を行う』は、通常工程として常に実施するという意味では誤りと解釈するのが適切である。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "病理検体取扱いマニュアル―病理検体取り違えを防ぐために―",
+      "url": "https://pathology.or.jp/news/pdf/manual_all_160719.pdf",
+      "publisher": "一般社団法人日本病理学会・日本臨床衛生検査技師会 病理検体処理ガイドラインワーキンググループ",
+      "kind": "guideline",
+      "points": "術中迅速病理診断は原則予約制であること、目的等の申告、新鮮検体の提出、凍結後の薄切、染色、診断終了後に永久標本で確認する組織のホルマリン固定、永久標本作製を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "病理診断とは：手術中の迅速診断",
+      "url": "https://pathology.or.jp/ippan/pathdiag.html",
+      "publisher": "一般社団法人日本病理学会",
+      "kind": "society",
+      "points": "術中迅速診断の適応場面、短時間での診断、診断結果による手術方針決定、切除範囲決定への利用を支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Intra-Operative Frozen Section Consultation: Concepts, Applications and Limitations",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3347896/",
+      "publisher": "The Malaysian Journal of Medical Sciences",
+      "kind": "review",
+      "points": "術中迅速診断の原理、凍結切片作製、切除断端・リンパ節・組織adequacyの評価、永久標本との相違、サンプリングおよび凍結アーチファクトなどによる限界、判定困難時に永久標本で確認する考え方、通常は特殊染色・免疫染色を一律に用いないことを支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Indication of intraoperative immunohistochemistry for accurate pathological diagnosis of brain tumors",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21416251/",
+      "publisher": "Brain Tumor Pathology",
+      "kind": "primary",
+      "points": "2008年1月から2010年4月に実施した脳腫瘍4症例で、MIB-1、L26、UCHL-1、GFAP、AFP、PLAPなどの術中免疫染色を用いた迅速診断を報告し、術前画像鑑別に高低悪性度腫瘍が含まれる場合、術中に切除範囲の判断が必要な場合、迅速かつ正確な診断が必要な場合を適応として示す。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Intraoperative immunohistochemistry staining of sentinel nodes in breast cancer: clinical and economical implications",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18490162/",
+      "publisher": "The Breast",
+      "kind": "primary",
+      "points": "乳癌センチネルリンパ節生検で、凍結切片に対する術中免疫染色を導入した前後の症例を比較し、術中免疫染色が選択的なセンチネルリンパ節評価に用いられ得ることを報告する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "The Intraoperative Immunohistochemical Staining of CD56 and CK19 Improves Surgical Decision for Thyroid Follicular Lesions",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28764319/",
+      "publisher": "Journal of Pathology and Translational Medicine",
+      "kind": "primary",
+      "points": "甲状腺濾胞性病変におけるCD56およびCK19の術中免疫染色を検討し、特定の病変・術中判断における追加検査の例を示す。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

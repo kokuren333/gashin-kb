@@ -1,0 +1,547 @@
+{
+  "conceptId": "miscarriage-and-cervical-insufficiency",
+  "nameJa": "流産と頸管無力症",
+  "nameEn": "Miscarriage and Cervical Insufficiency",
+  "questionIds": [
+    "medical-114-D-008",
+    "medical-116-D-010",
+    "medical-116-F-075",
+    "medical-117-E-030"
+  ],
+  "sections": [
+    {
+      "type": "definitions_and_stillbirth_notification",
+      "title": "定義と死産届（週数の境界）",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "日本では妊娠22週未満の妊娠中絶・胎児死亡を流産と定義し、妊娠12週未満を早期流産、妊娠12週以降22週未満を後期流産という。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "早産は妊娠22週以降37週未満の分娩である。妊娠14週の娩出は早産ではなく後期流産に分類される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "死産の届出に関する規程では、死産とは妊娠第四月以後における死児の出産をいい、すべての死産は届け出なければならない。妊娠第四月は妊娠12週以降に当たる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "したがって妊娠12週以降22週未満の後期流産は、医学的には流産であっても法令上は死産届が必要になる。妊娠12週未満の早期流産では死産届は不要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "死産届は死産後7日以内に、届出人の所在地または死産があった場所の役所へ、医師の死産証書または死胎検案書を添えて提出する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "流産・後期流産・早産の区分と死産届の要否は妊娠週数で決まり、児の体重では決まらない。妊娠14週で児体重60gでも後期流産であり死産届が必要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "early_miscarriage_causes",
+      "title": "早期流産の原因と頻度",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "妊娠12週未満の流産の50〜60%に胎児（芽）の染色体異常が報告されており、胚・胎児染色体異常は早期流産の主たる原因である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "早期妊娠喪失の多くは胚の染色体異常による偶発的なものであり、母体の行動や生活で避けられるものではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "母体年齢の上昇とともに卵子の染色体異常が増え、流産率は高くなる。年齢は流産と関連する因子である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "妊娠12週未満の切迫流産に対して流産予防効果が確立された薬物療法は存在しない。染色体異常による流産は不可避と考えられるためである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "子宮奇形などの子宮形態異常は反復流産の評価対象になるが、早期流産全体の原因としては胚染色体異常より頻度が低い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "子宮筋腫は子宮内腔を変形させる場合に流産・反復流産と関連しうるが、早期流産の最も頻度が高い原因ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "頸管無力症は妊娠中期の病態であり、早期流産の主因ではない。流産の時期が原因鑑別の手がかりになる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "抗リン脂質抗体症候群は反復流産の重要な原因だが、早期流産全体に占める頻度は胚染色体異常に及ばない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "recurrent_loss_maternal_factors",
+      "title": "反復流産・不育症の母体因子",
+      "statements": [
+        {
+          "id": "C15",
+          "text": "反復流産・不育症では、抗リン脂質抗体症候群、甲状腺機能異常、子宮形態異常、夫婦の染色体構造異常などが評価対象になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "抗リン脂質抗体症候群は流産・胎児死亡と関連し、抗リン脂質抗体の検査が推奨される治療可能な原因である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "甲状腺機能低下症を含む甲状腺機能異常は流産・反復流産と関連し、甲状腺機能の評価と治療の対象になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "転座型染色体異常の保因者は不均衡型の配偶子を生じるため、反復流産の原因になる。夫婦の染色体検査が評価に含まれる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "子宮頸管ポリープは性器出血の原因にはなっても、流産の確立した母体因子には含まれず、流産との関連は示されていない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "反復妊娠喪失のカップルの多くでは原因が特定できないこともあり、検査で異常がなくても次回妊娠が正常に経過することは少なくない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cervical_insufficiency_and_cerclage",
+      "title": "頸管無力症と頸管縫縮術",
+      "statements": [
+        {
+          "id": "C21",
+          "text": "頸管無力症は、子宮収縮や陣痛を伴わずに妊娠中期に子宮頸管が無痛性に開大し、胎胞が膨隆して流産・早産に至る病態である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "妊娠15週・16週に胎胞膨隆を伴う自然流産を繰り返した経過は、頸管無力症を強く示唆する典型的な既往である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "頸管縫縮術の適応は、既往歴に基づくもの、診察で無痛性頸管開大を認めるもの、早産既往に加えて超音波で頸管短縮を認めるものの3区分で整理される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "既往歴に基づく予防的頸管縫縮術は、胎児生存を確認したうえで妊娠12〜14週頃に行う。妊娠13週はその時期に当たる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "頸管縫縮術は縫合糸などで子宮頸管を機械的に保持・補強する手術であり、子宮収縮を抑制する治療ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "感染、破水、性器出血、子宮収縮を伴う場合は縫縮術の適応を慎重に判断する必要があり、無痛性開大という前提が崩れれば管理は変わる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "中期流産の反復では頸管無力症のほかに抗リン脂質抗体症候群や糖代謝異常などの母体因子も鑑別し、それらが否定されれば頸管側の対策が優先される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "drug_therapy_contrasts",
+      "title": "薬物療法との鑑別（収縮抑制・胎児肺成熟）",
+      "statements": [
+        {
+          "id": "C28",
+          "text": "β2刺激薬は子宮収縮抑制薬であり、切迫早産の管理に用いられる。子宮収縮を伴わない頸管無力症の予防治療ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "マグネシウム製剤は切迫早産での収縮抑制補助や、早産が予想される場合の胎児神経保護に位置づけられ、頸管を保持する治療ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "NSAIDは切迫早産の収縮抑制の選択肢になりうるが、頸管無力症の予防投与ではなく、胎児への影響にも注意が要る。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "副腎皮質ステロイドは早産が予想される時期に胎児肺成熟を促して新生児呼吸障害や死亡を減らす目的で投与され、妊娠13週の頸管無力症予防には用いない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "頸管無力症の予防は薬物療法ではなく頸管縫縮術による機械的保持が中心であり、収縮抑制薬やステロイドで代替できない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC9",
+            "SRC10"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "早期流産は妊娠12週未満、後期流産は妊娠12週以降22週未満。境界は12週0日であり、児体重では決まらない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "早期流産 vs 後期流産（12週の境界）"
+    },
+    {
+      "points": "後期流産は医学的には流産だが、妊娠第四月（12週）以後の死児出産として法令上は死産届が必要。医学用語と法令用語の境界がずれる。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4"
+      ],
+      "topic": "後期流産（医学） vs 死産届（法令）"
+    },
+    {
+      "points": "早産は妊娠22週以降37週未満の分娩。14週の娩出は児が胎嚢に包まれていても早産ではなく後期流産である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC10"
+      ],
+      "topic": "後期流産 vs 早産（22週の境界）"
+    },
+    {
+      "points": "妊娠12週未満の流産では胚・胎児染色体異常が主因で、子宮奇形・筋腫・頸管無力症・抗リン脂質抗体症候群はいずれも頻度では及ばない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC5"
+      ],
+      "topic": "早期流産の主因：胚染色体異常 vs 母体因子"
+    },
+    {
+      "points": "頸管無力症は妊娠中期に無痛性に頸管が開大して胎胞が膨隆・流早産に至る病態で、早期流産の主因ではない。時期が鑑別の軸になる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC9"
+      ],
+      "topic": "頸管無力症（中期） vs 早期流産の原因"
+    },
+    {
+      "points": "加齢は卵子の染色体異常を介して流産率を上げる。転座保因者は配偶子形成時の不均衡分離で反復流産の原因になる。どちらも胚染色体異常に帰着するが機序が異なる。",
+      "sourceIds": [
+        "SRC6",
+        "SRC7",
+        "SRC8"
+      ],
+      "topic": "年齢 vs 転座型染色体異常の保因"
+    },
+    {
+      "points": "抗リン脂質抗体症候群と甲状腺機能異常は反復流産・不育症で評価・治療対象になる母体因子。子宮頸管ポリープは出血の原因にはなっても流産の確立した因子には含まれない。",
+      "sourceIds": [
+        "SRC7",
+        "SRC8"
+      ],
+      "topic": "抗リン脂質抗体症候群・甲状腺機能低下症 vs 子宮頸管ポリープ"
+    },
+    {
+      "points": "子宮内腔を変形させる粘膜下筋腫や子宮中隔などの子宮形態異常は反復流産と関連しうる。頸管にできるポリープは内腔の着床環境とは別の部位の問題である。",
+      "sourceIds": [
+        "SRC7",
+        "SRC8"
+      ],
+      "topic": "子宮奇形・粘膜下筋腫 vs 子宮頸管ポリープ"
+    },
+    {
+      "points": "頸管無力症は子宮収縮や陣痛を伴わず頸管が開く。切迫早産は子宮収縮を主徴とし、収縮抑制薬の対象になるのは後者である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC9",
+        "SRC10"
+      ],
+      "topic": "頸管無力症（無痛性開大） vs 切迫早産（子宮収縮）"
+    },
+    {
+      "points": "既往歴に基づく予防的頸管縫縮術は妊娠12〜14週頃に行う。超音波で頸管短縮を認めた場合や、診察で無痛性開大を認めた場合の縫縮はそれより後の時期の判断になる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC9"
+      ],
+      "topic": "予防的縫縮 vs 超音波・診察所見に基づく縫縮"
+    },
+    {
+      "points": "頸管縫縮術は頸管の機械的保持であり、子宮収縮を止める治療ではない。β2刺激薬・マグネシウム製剤・NSAIDはいずれも収縮抑制側の薬剤で、無痛性開大の予防にはならない。",
+      "sourceIds": [
+        "SRC9",
+        "SRC10"
+      ],
+      "topic": "頸管縫縮術 vs 収縮抑制薬"
+    },
+    {
+      "points": "副腎皮質ステロイドは早産が予想される時期の胎児肺成熟促進が目的で、妊娠13週の頸管無力症予防には用いない。投与時期と目的がまったく異なる。",
+      "sourceIds": [
+        "SRC10",
+        "SRC11"
+      ],
+      "topic": "ステロイド（胎児肺成熟） vs 頸管無力症予防"
+    },
+    {
+      "points": "マグネシウム製剤は切迫早産での収縮抑制補助や早産児の神経保護に位置づけられる。頸管の保持そのものを行う治療ではない。",
+      "sourceIds": [
+        "SRC10"
+      ],
+      "topic": "マグネシウム製剤 vs 頸管縫縮術"
+    },
+    {
+      "points": "NSAIDは切迫早産の収縮抑制の選択肢になりうるが、胎児動脈管や羊水量への影響に注意が要る薬剤であり、頸管無力症の予防投与ではない。",
+      "sourceIds": [
+        "SRC10"
+      ],
+      "topic": "NSAID（収縮抑制） vs 頸管無力症予防"
+    },
+    {
+      "points": "反復する中期流産で胎胞膨隆を伴う経過は頸管無力症を強く示唆する。抗リン脂質抗体症候群や糖代謝異常が否定されていれば、なおさら頸管側の対策が優先される。",
+      "sourceIds": [
+        "SRC1",
+        "SRC7",
+        "SRC9"
+      ],
+      "topic": "胎胞膨隆を伴う反復中期流産 vs 内科的母体因子"
+    }
+  ],
+  "eraConsiderations": [
+    "第114回（2020年）・第116回（2022年）・第117回（2023年）の出題はいずれも、早期流産12週未満・後期流産12週以降22週未満・早産22週以降という日本の週数区分に基づく。この区分は現行の産婦人科診療ガイドライン産科編2023でも変わらない。",
+    "死産届の要否は昭和21年厚生省令第42号（死産の届出に関する規程）で妊娠第四月以後の死児出産と定められており、医学的な流産・死産の境界（22週）とは別に12週が境界である点は出題当時も現在も同じである。",
+    "反復流産・不育症の定義は国際的に2回以上と3回以上の両論があり、ESHREガイドライン2022年改訂は2回以上の妊娠喪失を対象とする。日本の出題では回数の定義そのものより、原因因子の同定と時期による鑑別が問われる。",
+    "頸管縫縮術の適応は既往歴・超音波所見・診察所見の3区分で整理されるようになっており、既往歴に基づく予防的縫縮を妊娠12〜14週頃に行うという位置づけはACOG・日本のガイドラインで共通する。",
+    "切迫早産に対する収縮抑制薬やステロイドの使い方は時代とともに変わってきたが、頸管無力症の予防は薬物ではなく頸管縫縮術であるという対比は出題当時から一貫している。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "産婦人科診療ガイドライン 産科編 2023",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I033008262",
+      "publisher": "日本産科婦人科学会・日本産婦人科医会",
+      "kind": "guideline",
+      "points": "流産・切迫流産・反復習慣流産・頸管無力症（CQ301）・切迫早産の診断と管理を含む日本の産科診療の標準。週数区分と縫縮術の位置づけ"
+    },
+    {
+      "id": "SRC2",
+      "title": "産婦人科診療ガイドライン（CQ206 妊娠12週未満切迫流産への対応）",
+      "url": "https://www.jsog.or.jp/news/pdf/20100901_guideline.pdf",
+      "publisher": "日本産科婦人科学会",
+      "kind": "guideline",
+      "points": "妊娠12週未満切迫流産への対応（CQ206）：12週未満流産の50〜60%に胎児（芽）染色体異常が報告され主因であること、流産予防効果が確立された薬物療法は存在しないこと"
+    },
+    {
+      "id": "SRC3",
+      "title": "昭和二十一年厚生省令第四十二号（死産の届出に関する規程）",
+      "url": "https://laws.e-gov.go.jp/law/321M30000100042?occasion_date=20241121",
+      "publisher": "e-Gov法令検索（厚生省令）",
+      "kind": "official",
+      "points": "死産とは妊娠第四月以後における死児の出産をいい、すべての死産は届け出なければならないこと（第二条・第三条）"
+    },
+    {
+      "id": "SRC4",
+      "title": "死産届について（よくあるお問合せ）",
+      "url": "https://www.city.osaka.lg.jp/asahi/page/0000538550.html",
+      "publisher": "大阪市旭区役所",
+      "kind": "official",
+      "points": "妊娠第12週以降の胎児を死産した場合は死産後7日以内に死産届が必要であり、医師の死産証書または死胎検案書を添えること"
+    },
+    {
+      "id": "SRC5",
+      "title": "Early Pregnancy Loss (Practice Bulletin)",
+      "url": "https://www.acog.org/clinical/guidance/practice-bulletin/2018/11/early-pregnancy-loss/",
+      "publisher": "American College of Obstetricians and Gynecologists",
+      "kind": "guideline",
+      "points": "早期妊娠喪失（妊娠初期の子宮内妊娠の喪失）の診断と管理に関するPractice Bulletin。胚染色体異常が主因であることの裏付け"
+    },
+    {
+      "id": "SRC6",
+      "title": "Early Pregnancy Loss (FAQ)",
+      "url": "https://www.acog.org/womens-health/faqs/early-pregnancy-loss",
+      "publisher": "American College of Obstetricians and Gynecologists",
+      "kind": "society",
+      "points": "早期妊娠喪失の原因・症状・治療に関する一般向け解説。加齢と流産リスク、染色体異常が原因の多くを占めること"
+    },
+    {
+      "id": "SRC7",
+      "title": "Recurrent Pregnancy Loss: Patient Guideline (based on ESHRE Guideline, update 2022)",
+      "url": "https://www.eshre.eu/-/media/sitecore-files/Guidelines/Recurrent-pregnancy-loss/2022/ESHRE-RPL-patient-Guideline_Update-2022_Final-Version-January-2023.pdf",
+      "publisher": "European Society of Human Reproduction and Embryology",
+      "kind": "guideline",
+      "points": "反復妊娠喪失（2回以上）の検査と治療：抗リン脂質抗体、甲状腺機能、子宮形態、夫婦染色体などの評価、原因不明が多いこと"
+    },
+    {
+      "id": "SRC8",
+      "title": "Recurrent pregnancy loss: what can we learn from different international guidelines?",
+      "url": "https://academic.oup.com/humrep/article/36/Supplement_1/deab130.424/6344235",
+      "publisher": "Human Reproduction (Oxford Academic)",
+      "kind": "review",
+      "points": "反復妊娠喪失の国際ガイドライン比較：解剖学的異常、抗リン脂質抗体症候群、甲状腺機能異常の除外が共通し、夫婦染色体異常も評価対象になること"
+    },
+    {
+      "id": "SRC9",
+      "title": "Cervical Cerclage (StatPearls)",
+      "url": "https://www.statpearls.com/ArticleLibrary/viewarticle/19224",
+      "publisher": "StatPearls",
+      "kind": "review",
+      "points": "頸管縫縮術の3適応（既往歴・診察所見・超音波所見）はいずれも原則として妊娠中期に行われ、合併症と抜糸時期を含む総説"
+    },
+    {
+      "id": "SRC10",
+      "title": "Practice Bulletin No. 171 Summary: Management of Preterm Labor",
+      "url": "https://journals.lww.com/greenjournal/fulltext/10.1097/aog.0000000000001702~practice-bulletin-no-171-summary-management-of-preterm-labor",
+      "publisher": "American College of Obstetricians and Gynecologists / Obstetrics & Gynecology",
+      "kind": "guideline",
+      "points": "切迫早産の管理：収縮抑制薬の位置づけ、副腎皮質ステロイド投与、マグネシウム製剤による神経保護など"
+    },
+    {
+      "id": "SRC11",
+      "title": "Antenatal corticosteroids for accelerating fetal lung maturation for women at risk of preterm birth",
+      "url": "https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD004454.pub4/abstract?cookiesEnabled",
+      "publisher": "Cochrane Database of Systematic Reviews",
+      "kind": "review",
+      "points": "早産リスクのある妊婦への副腎皮質ステロイドが周産期死亡・新生児死亡・呼吸窮迫症候群を減らすこと"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

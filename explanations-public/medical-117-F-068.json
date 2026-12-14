@@ -1,0 +1,106 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 117,
+    "block": "F",
+    "number": 68,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/117-F-068",
+    "sourcePdf": "tp220502-01f_01.pdf",
+    "sourcePdfSha256": "4fbfcc52f6fd44cef7211dca3830f0d5de6817fc8fa1bd438c28470372f6cf36",
+    "sourcePdfPages": [
+      48,
+      49
+    ]
+  },
+  "kbConceptId": "parkinson-disease",
+  "kbSha": "pending-merge",
+  "summary": "左上肢発症の筋強剛・動作緩慢にレボドパが有効で、後にwearing-offとすくみ足が出た。DAT-SPECT・MIBG集積低下からParkinson病。",
+  "keyPoints": [
+    "左上肢発症でレボドパ有効、4年後にwearing-offとすくみ足が出現し、運動合併症の経過に合う。",
+    "DAT-SPECT低下は変性性パーキンソニズム全般で、薬剤性・NPHの除外に使う。MIBG低下はParkinson病を支持し、MSAとの鑑別に有用。",
+    "眼球運動障害・小脳徴候・皮質徴候・早期の重い自律神経障害はなく、ドパミン遮断薬曝露もない（内服はスタチンのみ）。"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "correct",
+      "reason": "左上肢発症の左右差、レボドパ有効、6年でwearing-off・すくみ足・転倒がそろう。仮面様顔貌・小声・むせは軸症状で説明可。10Aは被殻で集積が乏しく、10Bは心臓集積が乏しく、いずれも本症を支持する。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "incorrect",
+      "reason": "多系統萎縮症はレボドパ反応が乏しく、早期から起立性低血圧・排尿障害などの重い自律神経障害や小脳徴候を伴う。本例は記載がなく血圧110/60 mmHg。MIBG低下もMSAでは比較的保たれるため合わない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ]
+    },
+    {
+      "label": "c",
+      "verdict": "incorrect",
+      "reason": "進行性核上性麻痺は早期の転倒・姿勢反射障害、下方の垂直性眼球運動障害、軸優位の筋強剛、レボドパ反応不良が特徴。本例はレボドパが4年有効で、眼球運動障害はなく、転倒は発症6年後。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ]
+    },
+    {
+      "label": "d",
+      "verdict": "incorrect",
+      "reason": "大脳皮質基底核変性症は著明な左右差に加え、肢節運動失行・皮質性感覚障害・他人の手徴候などの皮質徴候を伴う。本例は感覚低下も皮質徴候もなく、レボドパも有効。左上肢発症だけでは本症といえない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "incorrect",
+      "reason": "薬剤性はドパミン遮断薬曝露後に起こり、比較的左右対称でDAT-SPECTは正常。本例は内服がスタチンのみで曝露がなく、左右差があり、DAT-SPECTも低下している。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ]
+    }
+  ],
+  "aiAdvice": "画像が2枚並んでも、DAT-SPECTは「変性性か」、MIBGは「Parkinson病寄りか」と役割を分ければ迷いません。まず病歴（左上肢発症、レボドパ有効、wearing-off）で当たりをつけ、画像は裏づけに使いましょう。",
+  "yomimono": "パーキンソニズムでは「黒質線条体ドパミン系は本当に低下しているか」と「どの病気か」を分けて考えます。前者に答えるのがDAT-SPECTで、薬剤性や正常圧水頭症では原則正常です。正常ならMDS基準でもParkinson病は除外されます。ただしDAT低下は多系統萎縮症、進行性核上性麻痺、大脳皮質基底核変性症でもみられ、これだけでは確定できません。後者の手がかりが123I-MIBG心筋シンチで、Parkinson病では心臓交感神経終末の障害で集積が低下し、多系統萎縮症では比較的保たれます。画像が2枚並んでも「DATで変性を確認し、MIBGで病型を絞り、臨床経過で裏づける」順に読めば整理できます。",
+  "tables": [
+    {
+      "title": "DAT-SPECT と MIBG 心筋シンチの読み方",
+      "columns": [
+        "疾患",
+        "DAT-SPECT",
+        "MIBG 心筋集積"
+      ],
+      "rows": [
+        [
+          "Parkinson病",
+          "低下",
+          "低下"
+        ],
+        [
+          "多系統萎縮症",
+          "低下",
+          "比較的保たれる"
+        ],
+        [
+          "進行性核上性麻痺・大脳皮質基底核変性症",
+          "低下",
+          "Parkinson病の支持所見にはならない"
+        ],
+        [
+          "薬剤性 Parkinson症候群・正常圧水頭症",
+          "原則正常",
+          "—"
+        ]
+      ]
+    }
+  ],
+  "eraNote": "",
+  "correctionHistory": []
+}

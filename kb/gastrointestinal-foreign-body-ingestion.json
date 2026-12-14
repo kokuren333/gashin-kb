@@ -1,0 +1,555 @@
+{
+  "conceptId": "gastrointestinal-foreign-body-ingestion",
+  "nameJa": "消化管異物誤飲（ボタン電池を含む）",
+  "nameEn": "Gastrointestinal Foreign Body Ingestion Including Button Batteries",
+  "questionIds": [
+    "medical-111-G-028",
+    "medical-112-D-067",
+    "medical-113-D-045",
+    "medical-119-D-061",
+    "medical-120-D-017"
+  ],
+  "sections": [
+    {
+      "type": "principles_and_triage",
+      "title": "緊急度を決める原則：異物の種類・部位・症状・経過時間",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "消化管異物の対応は、異物の種類（ボタン電池・鋭利物・磁石・鈍的異物）、停滞部位、症状、誤飲からの経過時間、子どもの年齢と異物の大きさで決まる。無症状であることだけでは安全とはいえない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "誤飲した異物の多くは自然に排出されるが、ボタン電池、鋭利物、複数の磁石などは穿孔・閉塞・出血を起こしうるため、自然排出を待つ対象から外れる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "小児の消化管異物は生後6か月〜4歳頃に多く、硬貨・ボタン電池・玩具などの家庭内日用品が中心である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "食道異物では嚥下困難、流涎、嘔吐、胸痛、咽頭違和感のほか、気管圧迫や唾液誤嚥による喘鳴・呼吸困難も起こりうる。症状が乏しい例もある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "食道に停滞した異物は原則として摘出対象であり、完全閉塞、鋭利物、ボタン電池では緊急内視鏡の適応になる。その他の食道異物でも24時間以内の摘出が目安になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "胃内の鋭利物、磁石、ボタン電池、大型・長尺の異物は24時間以内の内視鏡的摘出が推奨される一方、小さな鈍的異物で無症状なら経過観察できる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "穿孔・縦隔炎・腹膜炎・腸閉塞・出血が疑われる場合は、内視鏡のみで完結させず、CT評価と外科的対応を含めた緊急管理が必要になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "esophageal_button_battery",
+      "title": "食道内ボタン電池：2時間以内の緊急摘出と損傷機序",
+      "statements": [
+        {
+          "id": "C8",
+          "text": "ボタン電池が食道粘膜に接触すると、組織を介して電流が流れ、陰極側で水酸化物イオンが生成されて強アルカリ性の液化壊死を起こす。単なる圧迫や電池内容物の漏出だけが機序ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "食道に停滞したボタン電池では2時間以内に重篤な腐食・壊死が起こりうるため、症状の有無にかかわらず直ちに摘出する。摘出は好ましくは誤飲後2時間以内である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "直径20mm以上のコイン型リチウム電池は食道に停滞しやすく電圧も高いため重症化しやすい。ただし小型電池や使用済み電池でも残存電荷で損傷しうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "食道ボタン電池の合併症には食道穿孔、縦隔炎、食道気管瘻、大動脈など大血管との瘻孔による大出血、食道狭窄、反回神経麻痺がある。摘出後も遅発性に穿孔や瘻孔が顕在化しうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "緊急摘出の主な目的は、進行する化学的・電気的損傷による食道穿孔と周囲臓器への波及を防ぐことであり、不整脈予防や胃食道逆流予防ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "誤飲後12時間以内で嚥下可能な1歳以上の児では、摘出を遅らせない範囲で蜂蜜10mLを10分ごとに最大6回、またはスクラルファート懸濁液10mLを10分ごとに最大3回投与して損傷進行を遅らせる方法がある。1歳未満に蜂蜜は与えない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "食道内ボタン電池を盲目的に胃へ押し込むことや、バルーンカテーテルで盲目的に引き抜くことは、損傷範囲を確認できず穿孔を悪化させる危険があるため避け、内視鏡下で摘出して粘膜損傷を評価する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "gastric_button_battery",
+      "title": "胃内・食道以遠のボタン電池：年齢と径による層別化",
+      "statements": [
+        {
+          "id": "C15",
+          "text": "ボタン電池が食道を通過して胃内にある場合の緊急度は食道内より下がるが、胃粘膜損傷・潰瘍・幽門部浮腫による閉塞は起こりうるため、無条件の放置はできない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "5歳未満で直径20mm以上のボタン電池が胃内にある場合は、24〜48時間以内の内視鏡的摘出と食道損傷の評価が推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "有症状、磁石の同時誤飲、食道損傷が疑われる場合は、胃内ボタン電池でも緊急〜早期の内視鏡的摘出対象になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "日本の小児外科の実践では、胃内ボタン電池を透視下マグネットチューブで摘出し、困難な場合や粘膜損傷の評価が必要な場合に内視鏡で摘出する方法が用いられてきた。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC7",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "腸管内まで進んだ無症状のボタン電池は、便中への排出確認と必要に応じた腹部X線での追跡による経過観察が基本になる。症状出現時は部位にかかわらず外科的摘出も含めて再評価する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "胃洗浄や催吐はボタン電池摘出の代替にならず、電池が食道へ逆流して再停滞する危険があるため行わない。開腹手術は穿孔・閉塞・内視鏡で到達できない場合などの適応に限られる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other_foreign_bodies",
+      "title": "ボタン電池以外の食道・胃異物：魚骨・硬貨・義歯・PTP・画鋲",
+      "statements": [
+        {
+          "id": "C21",
+          "text": "魚骨は鋭利で食道壁に刺入・迷入し、穿孔、縦隔膿瘍、周囲臓器損傷の原因になるため、診断後は遅滞なく摘出することが望ましい。単純X線では描出されにくい。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "義歯はブリッジなどの鋭い部分や鉤で食道壁を損傷し穿孔・穿通を起こしうる鋭利不整形異物であり、速やかな摘出対象になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "PTPシートは硬く鋭い縁をもち、食道・腸管穿孔の報告があるため、単なる包装材として経過観察で済ませず、局在確認と摘出の要否を評価する。描出にはCTが有用な場合がある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "硬貨は鈍的異物で、食道に停滞すれば摘出対象になるが、胃まで通過して無症状なら自然排出が期待でき、ボタン電池のような時間単位の腐食進行はない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "画鋲・安全ピン・針などの鋭利物は、内視鏡の到達範囲内にあるうちに摘出することが原則であり、無症状でも穿孔予防のため早期内視鏡の対象になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "鋭利物を内視鏡で摘出する際は、オーバーチューブやフードなどの保護具を用い、鋭端が粘膜や咽頭を傷つけない向きで回収し、誤嚥リスクが高い場合は気管挿管を考慮する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "複数の磁石は腸壁を挟んで接着し、圧迫壊死・穿通・瘻孔・閉塞を起こすため、単一の鈍的異物とは別格に扱い、到達可能なら早期摘出する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis_and_contraindicated_measures",
+      "title": "診断と行ってはいけない対応",
+      "statements": [
+        {
+          "id": "C28",
+          "text": "ボタン電池誤飲が疑われる場合は、無症状でも直ちに頸部から腹部までを含む胸腹部X線撮影で有無・部位・大きさ・個数を確認することが第一歩になる。症状出現を待ってはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "正面X線で二重の輪郭（double ring／halo sign）、側面で段差（step-off）がみられれば硬貨ではなくボタン電池を示唆する。硬貨と誤認すると緊急摘出が遅れる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "上部消化管造影（バリウム）は誤嚥の危険と内視鏡視野の悪化のため、異物局在の第一選択にはならない。穿孔が疑われる場合の評価はCTが中心になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "動脈血ガス分析は、呼吸・循環が安定した誤飲児の局在診断にはならず、まず行う検査ではない。呼吸障害やショックがある場合に全身評価として行う検査である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "活性炭は吸着による中毒治療薬であり、画鋲などの固形異物の摘出や排出には効かない。緩下薬・浣腸も鋭利物の安全な排出を保証せず、摘出を遅らせる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "Heimlich法は気道異物による窒息への手技であり、消化管内異物には適応がない。消化管異物に腹部突き上げを行うと穿孔や逆流による再停滞の危険を増やす。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "食道内は2時間以内に壊死が進みうるため即時摘出。胃内は緊急度が下がり、年齢・径・症状で24〜48時間以内の摘出か観察かを層別化する。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "食道内ボタン電池 vs 胃内ボタン電池"
+    },
+    {
+      "points": "正面像の二重輪郭と側面像の段差はボタン電池の所見。硬貨と誤認すると緊急摘出の機会を逃すため、円形金属異物はまず電池を疑う。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "ボタン電池 vs 硬貨（X線）"
+    },
+    {
+      "points": "硬貨は胃を通過すれば自然排出が期待できる鈍的異物。ボタン電池は放電によるアルカリ損傷が時間単位で進むため、同じ円形でも緊急度がまったく違う。",
+      "sourceIds": [
+        "SRC5",
+        "SRC1"
+      ],
+      "topic": "ボタン電池 vs 硬貨（経過）"
+    },
+    {
+      "points": "食道内ボタン電池は初期無症状でも重篤な熱傷が進行しうる。機嫌がよいことは経過観察の根拠にならず、X線による局在確認が先行する。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "無症状 vs 安全"
+    },
+    {
+      "points": "魚骨・義歯・PTPも穿孔危険があり速やかな摘出対象だが、ボタン電池は電気化学的壊死が2時間単位で進むため最も緊急である。",
+      "sourceIds": [
+        "SRC8",
+        "SRC2"
+      ],
+      "topic": "魚骨・義歯・PTP vs ボタン電池の緊急度"
+    },
+    {
+      "points": "5歳未満・20mm以上、有症状、磁石同時誤飲では摘出。食道を通過した無症状例では観察可能な場合もあるが、日本の実践では胃内電池をマグネットチューブや内視鏡で摘出することが多い。",
+      "sourceIds": [
+        "SRC3",
+        "SRC6",
+        "SRC7"
+      ],
+      "topic": "胃内ボタン電池：摘出 vs 経過観察"
+    },
+    {
+      "points": "透視下マグネットチューブは日本の胃内ボタン電池摘出法として実績がある。一方、損傷評価ができない盲目的引き抜きは食道内電池では避け、内視鏡で粘膜を確認する。",
+      "sourceIds": [
+        "SRC6",
+        "SRC4"
+      ],
+      "topic": "マグネットチューブ vs 盲目的磁石摘出"
+    },
+    {
+      "points": "内視鏡は摘出と同時に粘膜損傷を評価できる第一選択。開腹は穿孔・閉塞・到達不能・症状進行などに限られ、無症状の胃内電池への第一選択ではない。",
+      "sourceIds": [
+        "SRC4",
+        "SRC6"
+      ],
+      "topic": "内視鏡摘出 vs 開腹手術"
+    },
+    {
+      "points": "催吐は電池を食道へ逆流させ再停滞させる危険があり行わない。胃洗浄も固形異物には無効で摘出の代替にならない。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "胃洗浄・催吐 vs 摘出"
+    },
+    {
+      "points": "蜂蜜やスクラルファートは損傷進行を遅らせる補助であり、摘出を遅らせる理由にはならない。1歳未満に蜂蜜は禁忌で、12時間超では穿孔の可能性から投与しない。",
+      "sourceIds": [
+        "SRC4",
+        "SRC2"
+      ],
+      "topic": "蜂蜜・スクラルファート vs 摘出の代替"
+    },
+    {
+      "points": "金属異物の局在は単純X線が第一選択。バリウム造影は誤嚥と内視鏡視野悪化のため避け、穿孔評価にはCTを用いる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "胸腹部X線 vs 上部消化管造影"
+    },
+    {
+      "points": "誤飲が疑われる段階では、まずX線で有無と部位を確認して緊急度と摘出方法を決める。食道内と判明すれば直ちに内視鏡摘出へ進む。",
+      "sourceIds": [
+        "SRC4",
+        "SRC2"
+      ],
+      "topic": "X線撮影 vs いきなり内視鏡"
+    },
+    {
+      "points": "小さな鈍的異物は無症状なら観察できるが、画鋲など鋭利物は到達範囲内にあるうちに内視鏡で摘出し、緩下薬や浣腸で排出を促す方法はとらない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC11"
+      ],
+      "topic": "画鋲（鋭利物） vs 鈍的異物の経過観察"
+    },
+    {
+      "points": "活性炭は薬物・毒物の吸着が目的で、画鋲や電池などの固形異物には効かない。投与は摘出を遅らせるだけである。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "活性炭 vs 固形異物"
+    },
+    {
+      "points": "Heimlich法は気道閉塞への手技。呼吸が安定し消化管内にある異物には適応がなく、局在確認と内視鏡摘出が対応になる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "Heimlich法 vs 消化管異物"
+    }
+  ],
+  "eraConsiderations": [
+    "第111回（2017年）・第112回（2018年）・第113回（2019年）の出題は、コイン型リチウム電池の普及で食道損傷の重篤化が問題化した時期の知識に基づく。食道内ボタン電池の即時摘出という結論は現行のESPGHAN・NASPGHAN・中毒センター指針でも変わらない。",
+    "蜂蜜・スクラルファートによる損傷緩和は2018年の研究以降に指針へ取り入れられた比較的新しい補助療法であり、それ以前の出題には登場しない。摘出を遅らせないことが前提である点は時代を問わない。",
+    "胃内ボタン電池の扱いは指針間で差がある。NASPGHANは5歳未満・20mm以上で24〜48時間以内の摘出、ESPGHANは早期診断の無症状例で7〜14日後のX線再検による観察も許容する一方、日本の小児外科では胃内電池をマグネットチューブや内視鏡で積極的に摘出してきた。第112回の正答（磁石・内視鏡）はこの日本の実践を反映している。",
+    "第119回・第120回でも、無症状でもまず胸腹部X線で局在を確認すること、鋭利物は内視鏡到達範囲内で摘出することという原則は不変である。ボタン電池の二重輪郭所見など画像鑑別が重視されるようになっている。",
+    "製品安全面では電池室のねじ止めや誤飲防止包装など予防策が進んでいるが、キッチンタイマーや玩具など家庭用品からの誤飲は現在も発生しており、疑われたら直ちに受診し電池の形式が分かるものを持参することが推奨されている。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Removal of foreign bodies in the upper gastrointestinal tract in adults: ESGE Clinical Guideline",
+      "url": "https://www.thieme-connect.com/products/ejournals/html/10.1055/s-0042-100456",
+      "publisher": "European Society of Gastrointestinal Endoscopy (ESGE) / Endoscopy誌",
+      "kind": "guideline",
+      "points": "食道内完全閉塞・鋭利物・電池は2時間以内（遅くとも6時間以内）の緊急内視鏡、その他食道異物は24時間以内。胃内鋭利物・磁石・電池・大型異物は24時間以内。バリウム造影は誤嚥と視野悪化のため非推奨、穿孔疑いはCT、小さな鈍的異物の無症状例は観察可（電池・磁石を除く）"
+    },
+    {
+      "id": "SRC2",
+      "title": "Diagnosis, Management, and Prevention of Button Battery Ingestion in Childhood: ESPGHAN Position Paper (JPGN 2021)",
+      "url": "https://www.espghan.org/dam/jcr:d48f6517-1bd2-4dfd-8b3e-a82602faba9e/Diagnosis,_Management,_and_Prevention_of_Button..pdf",
+      "publisher": "European Society for Paediatric Gastroenterology Hepatology and Nutrition (ESPGHAN)",
+      "kind": "guideline",
+      "points": "電解による陰極側の水酸化物生成と液化壊死、2時間以内の重篤損傷、食道内電池は直ちに（好ましくは2時間以内）摘出、12時間以内の蜂蜜・スクラルファートは摘出を遅らせない範囲で可、20mm超・6歳未満で重症化しやすい"
+    },
+    {
+      "id": "SRC3",
+      "title": "Management of Ingested Foreign Bodies in Children: A Clinical Report of the NASPGHAN Endoscopy Committee",
+      "url": "https://doi.org/10.1097/MPG.0000000000000729",
+      "publisher": "North American Society for Pediatric Gastroenterology, Hepatology, and Nutrition (NASPGHAN)",
+      "kind": "guideline",
+      "points": "食道内電池は即時内視鏡摘出。胃以遠では5歳未満かつ20mm以上で24〜48時間以内の内視鏡摘出と食道損傷評価、5歳以上または20mm未満では外来観察も可"
+    },
+    {
+      "id": "SRC4",
+      "title": "Button Battery Ingestion Triage and Treatment Guideline",
+      "url": "https://www.poison.org/battery/guideline",
+      "publisher": "National Capital Poison Center",
+      "kind": "guideline",
+      "points": "催吐禁止、無症状でも直ちにX線で局在確認、二重輪郭・段差所見、食道内は即時摘出、蜂蜜10mLを10分ごと最大6回（1歳以上・12時間以内）、スクラルファート10mLを10分ごと最大3回、盲目的バルーン／磁石引き抜きと緩下薬は避ける、摘出後の遅発性穿孔・大血管瘻"
+    },
+    {
+      "id": "SRC5",
+      "title": "ボタン電池の誤飲事故に注意！",
+      "url": "https://www.kokusen.go.jp/mimamori/kmj_mailmag/kmj-support220.html",
+      "publisher": "国民生活センター",
+      "kind": "official",
+      "points": "ボタン電池の放電で生じるアルカリにより食道・胃などの消化管を損傷し死亡事故もあること、誤飲が疑われる場合は直ちに医療機関を受診し電池の形式が分かるものを持参すること"
+    },
+    {
+      "id": "SRC6",
+      "title": "Summary of 33 Cases of Ingestion of Button Batteries in Our Department and a Study of the Treatment Algorithm",
+      "url": "https://www.jstage.jst.go.jp/article/jjsps/55/4/55_795/_article/-char/en",
+      "publisher": "日本小児外科学会雑誌",
+      "kind": "review",
+      "points": "ボタン電池33例：食道内は早期に内視鏡摘出し摘出後観察、胃内は透視下摘出または困難時に内視鏡、腸管内は3日後も排出されなければ腹部X線で追跡、症状出現時は部位にかかわらず外科的摘出を考慮"
+    },
+    {
+      "id": "SRC7",
+      "title": "当院の小児消化管異物例の検討（2020）",
+      "url": "https://www.jstage.jst.go.jp/article/jaem/40/3/40_443/_pdf/-char/en",
+      "publisher": "日本腹部救急医学会雑誌",
+      "kind": "review",
+      "points": "小児消化管異物94例：4歳以下が84%、胃内ボタン電池10例中8例をマグネットチューブ・2例を内視鏡で摘出、リチウム電池による胃粘膜損傷、摘出適応は食道内・胃内ボタン電池／鋭利物・長期停滞・有症状、PTPはCT描出が有用"
+    },
+    {
+      "id": "SRC8",
+      "title": "Endoscopic Removal of a Fish Bone That Had Become Lodged in the Esophageal Submucosa: A Case Report (2019)",
+      "url": "https://www.jstage.jst.go.jp/article/gee/61/2/61_151/_html/-char/en",
+      "publisher": "日本消化器内視鏡学会（Gastroenterological Endoscopy誌）",
+      "kind": "review",
+      "points": "魚骨・義歯・PTP製剤などの食道異物は通過障害のほか穿孔・穿通、縦隔膿瘍、周囲臓器損傷をきたしうるため遅滞なき治療が必要。魚骨はCTで局在診断が有用"
+    },
+    {
+      "id": "SRC9",
+      "title": "Button Battery Ingestion in Children: The Treatment Outcomes and Problems",
+      "url": "https://www.jstage.jst.go.jp/article/jaem/35/4/35_377/_article/-char/en",
+      "publisher": "日本腹部救急医学会雑誌",
+      "kind": "review",
+      "points": "ボタン電池124例：食道内停滞2時間超で潰瘍形成、胃内電池はマグネットチューブで摘出し困難なら内視鏡、乳児や大型電池では胃内でも緊急摘出が推奨される"
+    },
+    {
+      "id": "SRC10",
+      "title": "当院で経験したボタン電池誤飲症例の検討（2015）",
+      "url": "https://www.jstage.jst.go.jp/article/jaem/35/5/35_537/_article/-char/ja/",
+      "publisher": "日本腹部救急医学会雑誌",
+      "kind": "review",
+      "points": "コイン型リチウム電池は径が大きく食道に停滞しやすく起電力が高いため通電による組織障害を短時間で起こし、縦隔炎・食道気管瘻などの重篤合併症を認めた。可能な限り早期の除去が必要"
+    },
+    {
+      "id": "SRC11",
+      "title": "A Case Series of Ingested Open Safety Pin Removal Using a Proposed Endoscopic Removal Technique Algorithm (2019)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6751102/",
+      "publisher": "Pediatric Gastroenterology, Hepatology & Nutrition (PMC)",
+      "kind": "review",
+      "points": "安全ピンなど鋭利物は食道・胃内にあるうちに内視鏡で摘出するのが最善であり、小児の鋭利物誤飲では早期の内視鏡手技が推奨される"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

@@ -1,0 +1,410 @@
+{
+  "conceptId": "falls-in-older-adults",
+  "nameJa": "高齢者の転倒評価",
+  "nameEn": "Falls in Older Adults",
+  "questionIds": [
+    "medical-113-C-054",
+    "medical-113-F-073"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "転倒評価の基本",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "高齢者の転倒は単一原因でなく、歩行・筋力・バランス、基礎疾患、薬剤、起立性低血圧、認知機能、視聴覚、足部・履物、環境など複数因子の組合せで起こるため、多因子評価を行う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "転倒後は、転倒の頻度・場所・時間帯・活動内容・直前の状況、意識消失や健忘、めまい、歩行・バランス障害、外傷の有無と程度を確認する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "転倒原因の問診・診察",
+      "statements": [
+        {
+          "id": "C3",
+          "text": "「転倒時のことを覚えているか」は、記憶の欠落（健忘）や目撃された一過性意識消失を確認する質問であり、失神・てんかんなどの鑑別に有用である。ただし健忘だけで失神やてんかんは確定できず、頭部外傷後の健忘もあり得るため、目撃情報、前後の症状、外傷所見と併せて解釈する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "「何かにつまずいたか」は環境要因や歩行・バランス障害による転倒を検討するために有用であるが、つまずきの申告があっても、起立性低血圧、神経疾患、視覚障害など内因性要因の併存は除外できない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "手足のしびれ・動かしづらさの有無は、脳卒中、末梢神経障害、脊髄・神経根障害などの神経学的原因を評価する情報であり、神経診察と併せて確認する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "痙攣発作の既往や目撃情報は、転倒がてんかん発作に伴う意識障害・運動異常によるものかを検討するために有用である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "打撲して最も痛い部位を尋ねることは骨折・脱臼・頭部外傷など転倒後の外傷評価には有用だが、転倒そのものの原因を評価する質問としての有用性は低い。したがって第113回C問題ではbが正答となる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "頭部を打撲した高齢者、特に抗凝固薬を使用している患者では、外見上神経学的異常がなくても頭蓋内損傷を評価する。NICE NG232（2023年改訂）では、ほかにCT適応がない頭部外傷でも、抗凝固薬（ビタミンK拮抗薬、DOAC、ヘパリン、低分子ヘパリン）またはアスピリン単剤を除く抗血小板薬の使用者は、受傷後8時間以内、受傷後8時間を超えて受診した場合は受診後1時間以内の頭部CTを考慮する。これは他のCT適応がある場合の緊急CT推奨とは別の条件である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "包括的評価には、心血管診察と臥位・立位血圧、認知機能、神経診察、歩行・バランス・筋力、視力、足部・履物、機能、併存疾患、薬剤レビューなどを含める。NICE NG249（2025年）は65歳以上、および転倒リスク因子が1つ以上ある50～64歳を対象とし、地域在住者では転倒歴・起立不能・反復転倒などに応じて包括的評価と歩行・バランス評価を使い分ける一方、入院患者・居住型ケアでは包括的評価を行い、せん妄も評価項目に含める。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "主要な転倒リスク因子",
+      "statements": [
+        {
+          "id": "C10",
+          "text": "変形性膝関節症などの関節疾患は疼痛、歩行障害、活動性低下を介して転倒リスクを高める。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "長期臥床・不活動は筋力、歩行能力、バランス能力を低下させ、離床・歩行再開時の転倒リスクを高める。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "起立性低血圧は立位時の脳灌流低下、めまい、失神・ふらつきを介して転倒原因となるため、転倒評価では、安全に立位を取れることを確認したうえで、臥位で安静にしてから臥位血圧を測定し、立位後にも血圧と症状を確認する。F-073では起立時血圧や関連症状の記載がないため、長期臥床から考慮し得る候補ではあるが確定できず、安静時バイタルが安定していることだけでも除外できない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "糖尿病では末梢神経障害による足部感覚低下、固有感覚低下、筋力・歩行機能低下が転倒リスクとなり得る。F-073の両側アキレス腱反射低下は糖尿病性多発神経障害を考慮する所見であり、振動覚が保たれていても候補に残る。ただし高齢者の反射低下は非特異的で、この所見だけでは糖尿病性神経障害も転倒への寄与も確定できない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "認知機能障害は判断力、危険認識、注意、状況適応の低下を通じて転倒リスクを高めるため、転倒評価に認知機能評価を含める。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "ベンゾジアゼピン系などの向精神薬は鎮静、注意・反応時間・平衡機能への影響を通じて転倒リスクを高めるため、薬剤レビューが必要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "多剤併用、鎮静、めまい、起立性低血圧、視覚障害、混乱を起こし得る薬剤は転倒リスク評価の対象となる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "転倒後の機能低下",
+      "statements": [
+        {
+          "id": "C17",
+          "text": "転倒後の活動制限や恐怖はさらに活動性を低下させ、筋力低下を介して次の転倒リスクを増加させる悪循環を形成し得る。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "高齢者の転倒は骨折、頭部外傷、日常生活動作低下につながり得るため、外傷が軽度に見えても原因と結果の双方を評価する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "症例への適用",
+      "statements": [
+        {
+          "id": "C19",
+          "text": "第113回C問題では、記憶の有無、つまずき、神経症状、痙攣既往はいずれも転倒原因の評価に直結する。一方、最も痛い打撲部位は主に外傷部位の評価であり、原因評価としては相対的に有用性が低い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "第113回F問題では、膝関節症、長期臥床、起立性低血圧、糖尿病性神経障害はいずれも転倒要因となり得る。両側アキレス腱反射低下は糖尿病性多発神経障害を考慮させるが単独では確定できない。MMSE 28/30は厚生労働省資料の一般的な認知症疑い・MCI疑いの目安のいずれにも該当しないため、認知機能障害は他の選択肢より考えにくく、したがってdが正答となる。ただし28点でも軽度・領域特異的な認知障害や、入院中の変動性せん妄は除外できず、MMSEの閾値は入院患者の診断・除外基準ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC5",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "MMSEは30点満点の認知機能検査であり、厚生労働省資料では一般に23点以下を認知症疑い、27点以下を軽度認知障害疑いの目安として紹介している。ただし、教育歴、感覚障害、せん妄、臨床症状を考慮して解釈し、点数のみで認知症を診断しない。したがってMMSE 28/30でも軽度・領域特異的な認知障害や、入院患者に生じる変動性せん妄を除外できない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "打撲部位の疼痛",
+      "points": "疼痛部位の質問は骨折・脱臼・頭部外傷など転倒後の損傷評価には重要だが、失神、てんかん、つまずき、神経障害など転倒原因を直接評価する質問ではない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "つまずき・環境要因",
+      "points": "つまずきは環境ハザードや歩行・バランス障害を示し得るが、つまずきの申告だけでは起立性低血圧、神経疾患、視覚障害など内因性要因の併存を除外できない。意識消失、めまい、神経症状、目撃所見も確認する。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "痙攣発作",
+      "points": "痙攣発作の既往は転倒原因としてのてんかんを評価する質問であり、単なる外傷部位の確認とは目的が異なる。",
+      "sourceIds": [
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "神経症状",
+      "points": "しびれ・麻痺・動かしづらさは脳卒中や末梢神経障害などの神経学的原因を示唆する。正常な神経診察はその可能性を下げるが、発症時の一過性症状や目撃情報も確認する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "変形性膝関節症",
+      "points": "膝痛・関節可動域制限・歩行障害・活動性低下を介して転倒リスクを高めるため、転倒要因として考慮する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "長期臥床",
+      "points": "長期臥床は廃用性筋力低下、バランス低下、歩行能力低下をもたらし、退院前の夜間歩行時にも転倒要因となる。",
+      "sourceIds": [
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "起立性低血圧",
+      "points": "立位時の血圧低下によるめまい・ふらつき・失神は転倒の内因性要因であり、安全に立位を取れることを確認して、臥位安静後の臥位血圧、立位後の血圧と症状で評価する。F-073では起立時血圧や関連症状がなく、長期臥床から考慮する候補にとどまる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "認知機能障害",
+      "points": "認知機能障害は転倒リスク因子だが、MMSE 28/30は厚生労働省資料の一般的な認知症疑い・MCI疑いの目安のいずれにも該当せず、本症例で他の選択肢より認知機能障害を転倒要因とする根拠は乏しい。ただし軽度・領域特異的な認知障害や変動性せん妄を除外する点数ではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "糖尿病性神経障害",
+      "points": "糖尿病性末梢神経障害は感覚低下や歩行・バランス障害を介して転倒リスクとなる。糖尿病性多発神経障害の簡易診断では両側アキレス腱反射低下も条件項目であり、振動覚が保たれていても候補に残る。ただし高齢者の反射低下は非特異的で、糖尿病の存在や単独所見だけで確定しない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "ベンゾジアゼピン系睡眠薬",
+      "points": "ベンゾジアゼピン系薬は鎮静、注意・平衡機能低下などにより転倒リスクを高め得るため、転倒後の薬剤レビューで確認する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "ワルファリンと頭部外傷",
+      "points": "ワルファリンは通常、転倒の機械的原因そのものとはいえないが、出血に伴う貧血や循環動態の変化があればめまい・脱力・労作時息切れを介して転倒に関与し得る。C-054の貧血様結膜や労作時息切れでは、出血・貧血を問診・診察・検査で評価する。ただし設問所見だけで出血やワルファリンとの因果関係は確定できない。頭部外傷後は原因評価とは別に抗凝固療法に応じた緊急性のある外傷評価が必要となる。",
+      "sourceIds": [
+        "SRC4",
+        "SRC7",
+        "SRC10"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第113回医師国家試験は厚生労働省に2019年4月19日掲載の問題・正答であり、実施年は2019年（平成31年）で、2018年ではない。出題時点ではNICE CG161（2013年）などの多因子転倒評価が国際的標準として用いられていた。現在はNICE NG249（2025年公開）に更新され、65歳以上と転倒リスク因子のある50～64歳、地域・入院・居住型ケアごとの評価範囲が整理されている。",
+    "NICE NG249（2025年）は第113回出題後の現行ガイドラインであり、地域在住者では転倒歴・起立不能・反復転倒などに応じて包括的評価と歩行・バランス評価を使い分け、入院・居住型ケアでは包括的評価とせん妄評価を行う。地域在住65歳以上向けのCDC STEADI（SRC2）を、F-073の入院場面にそのまま適用できる根拠は示されていない。",
+    "転倒後頭部外傷の画像評価は、出題後にNICE NG232（2023年改訂）で抗凝固薬・アスピリン単剤を除く抗血小板薬の使用者について、他のCT適応がない場合の受傷後8時間以内、8時間超で受診した場合の受診後1時間以内のCT考慮が明記された。出題当時のCG176ではワルファリン使用者を対象に受傷後8時間以内のCT推奨であり、現行NG232の薬剤範囲・遅延受診条件とは区別する。",
+    "厚生労働省の公開資料では、介護施設内転倒の評価・対応に関する2025年資料が確認できるが、医師国家試験の一般臨床に直接対応する日本全国版の最新転倒診療ガイドライン本文は今回の公開情報調査では確認できなかった。そのため、診断・治療の閾値や薬剤減量手順は限定的に記載した。",
+    "MMSEの23点以下・27点以下という値は、厚生労働省の2019年7月30日暫定版資料（2025年公開PDFで参照可能）に記載された一般的な目安であり、教育歴・年齢・せん妄・身体状態を無視した普遍的診断基準ではない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Falls: assessment and prevention in older people and in people 50 and over at higher risk—Recommendations",
+      "url": "https://www.nice.org.uk/guidance/ng249/chapter/Recommendations",
+      "publisher": "National Institute for Health and Care Excellence (NICE)",
+      "kind": "guideline",
+      "points": "包括的転倒評価、認知機能、心血管診察・臥位立位血圧、神経診察、歩行・バランス・筋力、関節炎・認知症・糖尿病などの併存疾患、薬剤レビュー。"
+    },
+    {
+      "id": "SRC2",
+      "title": "STEADI Algorithm for Fall Risk Screening, Assessment, and Intervention among Community-Dwelling Adults 65 years and older",
+      "url": "https://www.cdc.gov/steadi/media/pdfs/steadi-algorithm-508.pdf",
+      "publisher": "Centers for Disease Control and Prevention, National Center for Injury Prevention and Control",
+      "kind": "official",
+      "points": "転倒歴、歩行・筋力・バランス、転倒関連薬剤、起立性血圧、併存疾患などの評価項目。"
+    },
+    {
+      "id": "SRC3",
+      "title": "World guidelines for falls prevention and management for older adults",
+      "url": "https://academic.oup.com/ageing/article/51/9/afac205/6730755",
+      "publisher": "Age and Ageing / International multidisciplinary guideline group",
+      "kind": "guideline",
+      "points": "転倒の詳細な状況・結果、意識消失、めまい、歩行・バランス障害を問診すること、転倒後の多因子評価。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Facts About Older Adult Falls",
+      "url": "https://www.cdc.gov/falls/data-research/facts-stats/",
+      "publisher": "Centers for Disease Control and Prevention",
+      "kind": "official",
+      "points": "不活動による筋力低下と転倒リスク、転倒による外傷。抗凝固薬使用者の頭部外傷に関する直接的なCT適応を示す専用ガイドラインではないため、その主張には用いない。"
+    },
+    {
+      "id": "SRC5",
+      "title": "用語解説：MMSE（Mini-Mental State Examination）とは",
+      "url": "https://www.mhlw.go.jp/content/12400000/001331415.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "MMSEの構成と30点満点、23点以下を認知症疑い、27点以下をMCI疑いとする一般的目安。"
+    },
+    {
+      "id": "SRC6",
+      "title": "第113回医師国家試験の問題および正答について",
+      "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp190415-01.html",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "第113回医師国家試験の問題・正答を2019年4月19日に掲載。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Head injury: assessment and early management—Recommendations",
+      "url": "https://www.nice.org.uk/guidance/ng232/chapter/recommendations",
+      "publisher": "National Institute for Health and Care Excellence (NICE)",
+      "kind": "guideline",
+      "points": "2023年改訂。ほかにCT適応がない頭部外傷でも、抗凝固薬使用者およびアスピリン単剤を除く抗血小板薬使用者では受傷後8時間以内、8時間超で受診した場合は受診後1時間以内のCTを考慮する。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Surveillance report 2017—Head injury: assessment and early management (2014) NICE guideline CG176",
+      "url": "https://www.nice.org.uk/guidance/ng232/resources/surveillance-report-2017-head-injury-assessment-and-early-management-2014-nice-guideline-cg176-4476227152/chapter/Commentary-on-selected-evidence?tab=evidence",
+      "publisher": "National Institute for Health and Care Excellence (NICE)",
+      "kind": "guideline",
+      "points": "2017年のCG176監視報告。出題当時の推奨として、ほかにCT適応がないワルファリン使用者の頭部外傷に受傷後8時間以内のCTを記載。"
+    },
+    {
+      "id": "SRC9",
+      "title": "糖尿病診療ガイドライン2024 第10章 糖尿病神経障害",
+      "url": "https://www.jds.or.jp/uploads/files/publications/gl2024/10.pdf",
+      "publisher": "日本糖尿病学会",
+      "kind": "guideline",
+      "points": "自覚症状、痛覚・振動覚、アキレス腱反射を評価し、糖尿病性多発神経障害の簡易診断の条件項目に両側アキレス腱反射低下または消失を含める。"
+    },
+    {
+      "id": "SRC10",
+      "title": "Warfarin—Drug information",
+      "url": "https://medlineplus.gov/druginfo/meds/a682277.html",
+      "publisher": "MedlinePlus, U.S. National Library of Medicine",
+      "kind": "official",
+      "points": "ワルファリンの重篤な出血リスク、出血時のめまい・脱力、転倒して頭部を打った場合の連絡を記載。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-10",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

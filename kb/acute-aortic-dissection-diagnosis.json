@@ -1,0 +1,551 @@
+{
+  "conceptId": "acute-aortic-dissection-diagnosis",
+  "nameJa": "急性大動脈解離の診断・徴候",
+  "nameEn": "Diagnosis and Signs of Acute Aortic Dissection",
+  "questionIds": [
+    "medical-111-E-059",
+    "medical-112-B-012",
+    "medical-113-D-009",
+    "medical-114-C-069",
+    "medical-114-C-070",
+    "medical-117-C-069",
+    "medical-118-B-045"
+  ],
+  "sections": [
+    {
+      "type": "definition_risk_classification",
+      "title": "定義・危険因子・分類",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "大動脈解離は、内膜裂孔から血液が中膜内へ入り大動脈壁が真腔と偽腔に二分される病態である。Stanford A型は上行大動脈を含み、B型は左鎖骨下動脈分岐より遠位の下行大動脈に限局する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "高血圧は最も多い素因で、IRADでは72％にみられた。動脈硬化、大動脈瘤・大動脈弁二尖弁、Marfan症候群などの遺伝性結合組織疾患、大動脈疾患の家族歴、最近の大動脈操作も高リスク条件である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "未治療の急性Stanford A型解離は発症早期に死亡率が1〜2％／時ずつ上昇するとされる。突然の重篤な胸背部痛では、血圧左右差や神経症状がなくてもまず疑い、迅速に造影CTなどへ進む。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "解離の進展方向と分枝閉塞により、急性大動脈弁閉鎖不全、心筋虚血・梗塞、心タンポナーデ、脳卒中、脊髄・内臓・腎・四肢の灌流障害（malperfusion）、破裂が起こりうる。徴候は侵された分枝で決まる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "発症時期の呼称は分類により幅がある。IRAD提案では24時間以内が超急性期、2〜7日が急性期、8〜30日が亜急性期、30日超が慢性期とされ、ガイドラインや日本の慣用では急性期を発症後2週間以内とする整理もある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pain_presentation",
+      "title": "痛みの特徴と来院像",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "典型像は、突然発症し発症直後から最大級に強い鋭い胸痛・背部痛・腰背部痛である。IRAD初期464例では突然発症84.8％、重度または人生最悪の痛み90.6％、鋭い痛み64.4％、引き裂かれるような痛み50.6％であった。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "痛みの部位は胸部72.7％、背部53.2％、腹部29.6％で、解離の進展に伴い移動しうる。無痛性も4.5％あり、失神・脳卒中・ショックが前面に出る例では診断が遅れやすい。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "大動脈解離の腰背部痛は前屈で軽減する痛みではない。前屈・坐位前傾で軽減し仰臥位や吸気で増悪するのは急性心膜炎の胸痛に特徴的である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "圧迫で軽減する、呼吸で強さが変動する痛みは解離の特徴ではない。呼吸性変動は胸膜炎・肺血栓塞栓症・気胸・心膜炎など胸膜や心膜の刺激、圧痛や体動で変わる痛みは筋骨格系・椎体骨折を考えさせる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC7",
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "数日間の高熱が先行する経過は解離の典型ではない。発熱やCRP上昇は解離の炎症反応や臓器灌流障害でも起こりうるため否定材料にはならないが、高熱先行は感染性心内膜炎・心膜炎・肺炎など感染症をまず考える。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "肩の痛みを訴えても圧痛や可動域制限がなければ肩関節自体の病変より放散痛・関連痛を考える。第118回B-045の両肩痛は、突然の胸背部痛と胸骨左縁第3肋間の拡張期雑音と合わせ大動脈解離に合う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC9"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "signs_malperfusion_complications",
+      "title": "身体徴候・灌流障害・合併症",
+      "statements": [
+        {
+          "id": "C12",
+          "text": "脈拍欠損や収縮期血圧の左右差20 mmHg超は分枝灌流障害を示す高リスク所見である。第111回E-059は右148/72、左194/112 mmHgで収縮期差46 mmHgあり、突然の背部痛と合わせ解離を強く疑う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "古典的所見は欠けることが多い。IRAD初期報告では大動脈弁閉鎖不全雑音31.6％、脈拍欠損15.1％にとどまり、後の集計でも脈拍欠損はA型30％、B型20％であった。血圧左右差がないことは解離を否定しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "頸動脈・椎骨動脈への進展や脳灌流低下で片麻痺、Barre徴候陽性、Babinski徴候陽性、失語、意識障害、視野障害が起こりうる。胸背部痛と同時発症した神経脱落症状は、通常の脳梗塞だけでなく解離による脳灌流障害を疑う手がかりである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "腸骨動脈・大腿動脈以下への進展では下肢の冷感・疼痛、後脛骨動脈など末梢動脈の触知不良・左右差が現れる。四肢すべての脈拍と両上肢・両下肢の血圧を確認する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "上行解離が大動脈弁輪や交連を侵すと急性大動脈弁閉鎖不全となり、胸骨左縁第3〜4肋間を最強点とする早期拡張期の灌水様・吹鳴様雑音を聴取する。急性例では脈圧拡大などの慢性大動脈弁閉鎖不全の末梢徴候がそろわないことがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "心尖部を最強点とする全収縮期雑音は僧帽弁閉鎖不全の雑音であり、急性大動脈解離の合併症徴候には含まれない。大動脈弁閉鎖不全で心尖部に聞こえうるAustin Flint雑音は拡張中期ランブルで、全収縮期雑音とは時相が異なる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "心膜腔への出血による心タンポナーデでは低血圧、頸静脈怒張、心音Ⅰ音・Ⅱ音の減弱（Beck三徴）、脈圧狭小化、奇脈（吸気で収縮期血圧が10 mmHg超低下）、頻脈がみられる。第114回C-069〜070の78/62 mmHg、頸静脈怒張、心音減弱、低電位はこれに合う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "冠動脈口への進展・閉塞では急性心筋梗塞を合併し、とくに右冠動脈障害でⅡ・Ⅲ・aVFのST上昇と対側誘導のST低下、心室性期外収縮が起こりうる。ST上昇があっても突然の背部痛や血圧左右差があれば解離を除外する前に血栓溶解や安易な抗凝固へ進まない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "ecg_imaging_diagnosis",
+      "title": "心電図・画像・診断手順",
+      "statements": [
+        {
+          "id": "C20",
+          "text": "心電図は解離を否定できない。IRADのA型では正常31％、非特異的ST-T変化42％、虚血性変化15％、急性心筋梗塞像5％であった。低電位は心膜液貯留・タンポナーデを示唆しうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "胸部X線の縦隔拡大や大動脈輪郭異常は手がかりになるが、確定例の20％超で縦隔・大動脈輪郭の異常がなく、初期X線が正常な例も12.4％あった。正常な胸部X線で解離を除外しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "ポータブル仰臥位の前後方向（AP）撮影では心臓と縦隔が拡大して写り、立位撮影と心拡大の程度を直接比較するのは困難である。第114回C-069で適切な報告はこの点であり、心胸郭比の基準は立位PA撮影で用いる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "仰臥位では胸水は背側に層状に広がり、肋骨横隔膜角（CPアングル）が鋭でも胸水貯留を否定できない。胃泡の量の変化や下行大動脈が見えないという報告は解離の診断根拠にならず、著しい気管偏位は緊張性気胸や大量胸水など縦隔偏位を起こす病態で考える。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "疑いが強ければ、頸部から骨盤までの心電図同期造影CT（CTアンギオグラフィ）が第一選択の確定検査で、内膜フラップ、真腔・偽腔、進展範囲、分枝灌流、心膜液を評価する。不安定例ではベッドサイド心エコーや経食道心エコーが大動脈弁閉鎖不全・心膜液・フラップの迅速評価に有用である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "ADD-RSは高リスク条件・高リスク疼痛・高リスク身体所見の3区分に各1点で0〜3点とし、ACC/AHAでは0点低リスク、1点中等度、2〜3点高リスクである。D-dimer 500 ng/mL未満は発症24時間以内の除外に有用とされるが、偽腔血栓化や壁内血腫では低値があり、高リスク例ではD-dimerで画像検査を遅らせない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "differentials_cases",
+      "title": "鑑別と症例の読み方",
+      "statements": [
+        {
+          "id": "C26",
+          "text": "高安動脈炎は大動脈と主分枝の慢性肉芽腫性血管炎で、若年女性に多く、脈拍欠損、両上肢収縮期血圧差10 mmHg超（2022年分類では20 mmHg以上で加点）、血管雑音、跛行が慢性的に進む。48歳男性に突然の激しい背部痛と下壁ST上昇が起きた第111回E-059の説明にはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "急性心膜炎は、胸膜性胸痛、心膜摩擦音、新規の広範なST上昇またはPR低下、新規・増悪する心膜液の4項目中2項目以上で診断する。痛みは仰臥位・吸気で増悪し前傾で軽減しやすく、血圧左右差や片麻痺、拡張期雑音は説明できない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "肺血栓塞栓症は呼吸困難、胸膜性胸痛、低酸素血症、頻脈、右室負荷所見が中心で、深部静脈血栓症の危険因子を伴うことが多い。低血圧と頸静脈怒張は重症例で重なるが、SpO2 99％（room air）で呼吸困難がなく、片麻痺・拡張期雑音・心音減弱・下壁ST上昇がそろう第114回では可能性が低い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "収縮性心膜炎は心膜の線維化・肥厚による慢性の右心不全で、Kussmaul徴候、早期拡張期の心膜ノック、頸静脈怒張、浮腫・肝腫大が進む。突然の強い胸痛、ショック、拡張期雑音で発症する第117回C-069の急性像とは異なる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "第117回C-069は突然の強い胸痛、78/58 mmHgの低血圧、冷汗、心音微弱、軽度拡張期雑音、トロポニンT陰性であり、急性大動脈解離と心タンポナーデを考える。数日前の労作時・夜間の胸部圧迫感だけでは急性心筋梗塞と決められず、拡張期雑音とショックは解離側の所見である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "緊張性気胸は呼吸困難・胸膜性胸痛、低酸素、患側呼吸音消失と鼓音、頸静脈怒張、低血圧、対側への気管偏位を示す。第118回B-045は呼吸音異常なし、SpO2 98％（room air）、血圧102/70 mmHgで、拡張期雑音と突然の胸背部痛があるため合わない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "胸椎圧迫骨折は骨粗鬆症を背景に、骨折椎体レベルの正中部痛と局所圧痛、体動・荷重で増悪する痛みが中心である。拡張期雑音、両肩の関連痛、突然の胸背部痛の全体像は説明できず、胸椎X線で骨折があっても大動脈解離の除外にはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "急性僧帽弁閉鎖不全は乳頭筋断裂や感染性心内膜炎などで起こり、心尖部の全収縮期雑音、急性肺水腫・呼吸困難、ショックを示す。第118回B-045の雑音は胸骨左縁第3肋間のLevine 2/6拡張期雑音で時相と最強点が違い、大動脈弁閉鎖不全を伴う解離に合う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "解離は発症直後から最大級に強い痛みが典型で、IRADでは突然発症84.8％、重度・最悪90.6％。労作で誘発され安静で軽快する圧迫感は狭心症、数日の発熱先行は感染症・心膜炎を考える。",
+      "sourceIds": [
+        "SRC3",
+        "SRC5"
+      ],
+      "topic": "突然最大の痛み vs 徐々に増悪する痛み"
+    },
+    {
+      "points": "収縮期差20 mmHg超や脈拍欠損は高リスク所見だが、脈拍欠損はA型でも約30％にとどまる。左右差があれば強く疑い、なくても突然の胸背部痛があれば除外しない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "血圧左右差あり vs なし"
+    },
+    {
+      "points": "解離合併の大動脈弁閉鎖不全は胸骨左縁第3〜4肋間の早期拡張期灌水様雑音。心尖部最強の全収縮期雑音は僧帽弁閉鎖不全で、解離の合併症徴候に含まれない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC9"
+      ],
+      "topic": "大動脈弁閉鎖不全の拡張期雑音 vs 僧帽弁閉鎖不全の全収縮期雑音"
+    },
+    {
+      "points": "どちらも下壁ST上昇を起こしうる。突然の背部痛、血圧左右差、神経症状、拡張期雑音があれば冠動脈口への解離進展を考え、造影CTで大動脈を評価する前に血栓溶解へ進まない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "解離による心筋梗塞 vs 通常の急性冠症候群"
+    },
+    {
+      "points": "心膜炎は前傾で軽減する胸膜性痛、摩擦音、広範なST上昇・PR低下が中心。解離＋タンポナーデは突然の胸背部痛に低血圧、頸静脈怒張、心音減弱、拡張期雑音、神経・脈拍所見を伴う。",
+      "sourceIds": [
+        "SRC5",
+        "SRC8"
+      ],
+      "topic": "急性心膜炎 vs 解離＋タンポナーデ"
+    },
+    {
+      "points": "タンポナーデは急性の心膜液圧上昇で低血圧・頸静脈怒張・心音減弱・奇脈・低電位。収縮性心膜炎は慢性線維化で右心不全、Kussmaul徴候、心膜ノックが進み、突然の胸痛とショックの主説明にならない。",
+      "sourceIds": [
+        "SRC6",
+        "SRC8"
+      ],
+      "topic": "心タンポナーデ vs 収縮性心膜炎"
+    },
+    {
+      "points": "肺塞栓は呼吸困難・胸膜性痛・低酸素・右室負荷が中心。解離は突然最大の胸背部痛に脈拍・血圧左右差、神経脱落、拡張期雑音、心タンポナーデ所見を伴いうる。低血圧と頸静脈怒張だけでは両者は重なる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC7"
+      ],
+      "topic": "肺血栓塞栓症 vs 解離"
+    },
+    {
+      "points": "高安動脈炎は若年女性に多い慢性大血管炎で、脈拍欠損や血圧差が慢性的に進む。急性解離は中高年・高血圧背景に突然の激痛で発症し、血圧差は急性の分枝灌流障害として現れる。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4"
+      ],
+      "topic": "高安動脈炎 vs 急性解離"
+    },
+    {
+      "points": "どちらも低血圧と頸静脈怒張を起こす。緊張性気胸は患側呼吸音消失・鼓音・気管偏位・低酸素、タンポナーデは心音減弱・脈圧狭小化・奇脈・心膜液が鑑別点になる。",
+      "sourceIds": [
+        "SRC8",
+        "SRC10"
+      ],
+      "topic": "緊張性気胸 vs 心タンポナーデ"
+    },
+    {
+      "points": "圧迫骨折は正中部の局所圧痛と体動・荷重で増悪する痛み。解離は突然最大の胸背部痛で、圧痛や可動域制限のない肩痛、拡張期雑音、脈拍・神経所見を伴いうる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC12"
+      ],
+      "topic": "胸椎圧迫骨折 vs 解離の背部痛"
+    },
+    {
+      "points": "立位PAでは心胸郭比で心拡大を評価できる。ポータブル仰臥位APでは心臓・縦隔が拡大して写り、過去の立位写真と心拡大程度を直接比較できない。仰臥位では胸水が背側に広がりCPアングルが鋭でも否定できない。",
+      "sourceIds": [
+        "SRC11"
+      ],
+      "topic": "立位PA胸部X線 vs ポータブル仰臥位AP撮影"
+    },
+    {
+      "points": "縦隔拡大は解離の手がかりだが、確定例の20％超で縦隔・大動脈輪郭異常がなく、正常X線も12.4％あった。X線は疑いを上げる材料で、除外検査ではない。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "縦隔拡大あり vs 正常胸部X線"
+    },
+    {
+      "points": "ADD-RS 2〜3点は高リスクで直ちに造影CTなど画像検査へ進む。D-dimer 500 ng/mL未満の除外活用は低〜中等度リスクと組み合わせるもので、高リスク例や偽腔血栓化例では陰性でも解離を否定しきれない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "ADD-RS高リスク vs D-dimer陰性"
+    },
+    {
+      "points": "A型は上行大動脈を含み、大動脈弁閉鎖不全・冠動脈閉塞・タンポナーデ・脳灌流障害を起こしやすく緊急手術の対象になる。B型は左鎖骨下動脈遠位に限局し、背部・腹部痛や下肢・内臓灌流障害が前面に出やすい。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "Stanford A型 vs B型"
+    }
+  ],
+  "eraConsiderations": [
+    "第111回（2017年）から第118回（2024年）まで、突然発症の激しい胸背部痛、血圧・脈拍左右差、神経脱落、拡張期雑音、心タンポナーデ所見を手がかりに造影CTへ進む骨格は変わっていない。",
+    "日本の現行整理は2020年改訂版大動脈瘤・大動脈解離診療ガイドライン（英訳はCirc J 2023;87:1410-1621）であり、第114回（2020年）以降の症例はこの時期と重なる。Stanford分類と分枝灌流障害の考え方は従来と共通する。",
+    "2022年ACC/AHA大動脈疾患ガイドラインではADD-RS 0点低リスク、1点中等度、2〜3点高リスクと整理され、血圧差20 mmHg超・脈拍欠損・新規大動脈弁閉鎖不全雑音・神経脱落・ショックが高リスク身体所見に含まれる。",
+    "D-dimerは500 ng/mLを境に低〜中等度リスク例の除外補助として位置づけが進んだが、高リスク例では画像検査を遅らせる理由にならず、偽腔血栓化や壁内血腫では低値がありうる点は出題期間を通じて注意点である。",
+    "発症時期の呼称は資料で幅がある。IRAD提案の超急性期24時間以内・急性期2〜7日・亜急性期8〜30日・慢性期30日超と、急性期を2週間以内とする慣用が併存するため、時期名だけで重症度を判断しない。",
+    "第114回C-069の胸部X線比較は撮影条件の理解を問う。ポータブル仰臥位AP撮影は心臓・縦隔を拡大して写すため、6か月前の立位写真と心拡大程度を直接比較できない点は時代によらない放射線撮影の原則である。",
+    "2024年ESC末梢動脈・大動脈疾患ガイドラインは第118回（2024年2月）より後の公表であり、本問群の判定には使わない。ただし急性大動脈症候群を疑えば迅速なCTと不安定例での心エコー評価という方向性は従来と一致する。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "JCS/JSCVS/JATS/JSVS 2020 Guideline on Diagnosis and Treatment of Aortic Aneurysm and Aortic Dissection",
+      "url": "https://www.jstage.jst.go.jp/article/circj/87/10/87_CJ-22-0794/_article",
+      "publisher": "Japanese Circulation Society / Circulation Journal",
+      "kind": "guideline",
+      "points": "2020年改訂版大動脈瘤・大動脈解離診療ガイドライン英訳。定義・分類、症状、検査・診断、Stanford A型・B型の治療選択の骨格"
+    },
+    {
+      "id": "SRC2",
+      "title": "2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9860464/",
+      "publisher": "American College of Cardiology / American Heart Association / PMC",
+      "kind": "guideline",
+      "points": "急性大動脈症候群の提示、ADD-RS 0〜3点と血圧差20 mmHg超などの高リスク所見、未治療A型死亡率1〜2％／時、合併症として大動脈弁閉鎖不全・心筋虚血・タンポナーデ・脳卒中・灌流障害、造影CTと心エコーの位置づけ"
+    },
+    {
+      "id": "SRC3",
+      "title": "Insights from the International Registry of Acute Aortic Dissection",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5642834/",
+      "publisher": "PMC / Global Cardiology Science and Practice",
+      "kind": "registry_review",
+      "points": "IRADの高血圧72％、突然の重度鋭痛、胸痛・背部痛の頻度、脈拍欠損と大動脈弁閉鎖不全雑音の頻度、心電図正常31％・急性心筋梗塞像5％、胸部X線異常なし、D-dimer 500 ng/mL、時期分類"
+    },
+    {
+      "id": "SRC4",
+      "title": "A Rare Case of ANCA Positivity and Antiphospholipid Antibodies in a Patient with Takayasu Arteritis: Case Report and Review of the Literature",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10603996/",
+      "publisher": "PMC",
+      "kind": "review",
+      "points": "高安動脈炎は若年女性に多い慢性大血管炎で、1990年ACR分類の発症40歳以下・跛行・上腕動脈拍動低下・両上肢収縮期血圧差10 mmHg超・血管雑音・画像異常、2022年分類の血圧差20 mmHg以上など"
+    },
+    {
+      "id": "SRC5",
+      "title": "Diagnosis of acute pericarditis",
+      "url": "https://www.escardio.org/communities/councils/cardiology-practice/scientific-documents-and-publications/ejournal/volume-15/Diagnosis-of-acute-pericarditis/",
+      "publisher": "European Society of Cardiology",
+      "kind": "society",
+      "points": "急性心膜炎は胸痛、心膜摩擦音、新規の広範なST上昇またはPR低下、心膜液のうち2項目以上で診断。胸痛は85〜90％超、摩擦音は前傾で聴取しやすい"
+    },
+    {
+      "id": "SRC6",
+      "title": "Constrictive Pericarditis: A Commonly Missed Cause of Treatable Diastolic Heart Failure",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7282374/",
+      "publisher": "PMC / Cureus",
+      "kind": "review",
+      "points": "収縮性心膜炎は慢性炎症による心膜線維化・肥厚で、左右心不全、Kussmaul徴候、頸静脈圧上昇と著明なy下降、心音減弱、心膜ノックを示す"
+    },
+    {
+      "id": "SRC7",
+      "title": "2019 ESC Guidelines for the Diagnosis and Management of Acute PE",
+      "url": "https://www.ACC.org/latest-in-cardiology/articles/2020/07/10/08/44/2019-esc-guidelines-for-the-diagnosis-and-management-of-acute-pe",
+      "publisher": "American College of Cardiology",
+      "kind": "guideline_summary",
+      "points": "肺血栓塞栓症の臨床確率、D-dimer、CT肺動脈造影、血行動態不安定の定義（収縮期血圧90 mmHg未満など）と右室機能評価"
+    },
+    {
+      "id": "SRC8",
+      "title": "Cardiac Tamponade",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/thoracic-trauma/cardiac-tamponade",
+      "publisher": "MSD Manual Professional Edition",
+      "kind": "reference",
+      "points": "心タンポナーデのBeck三徴は低血圧、心音減弱、頸静脈怒張。奇脈は吸気で収縮期血圧10 mmHg超低下。ただし三徴がそろわないこともありベッドサイド心エコーが重要"
+    },
+    {
+      "id": "SRC9",
+      "title": "Cardiac Exam III: Abnormal Heart Sounds",
+      "url": "https://www.jove.com/v/10135/cardiac-exam-iii-abnormal-heart-sounds-and-levine-scale?trialstart=1",
+      "publisher": "JoVE Science Education",
+      "kind": "education",
+      "points": "大動脈弁閉鎖不全は左胸骨縁で前傾時に聞こえる早期拡張期漸減性吹鳴様雑音、僧帽弁閉鎖不全は心尖部の全収縮期吹鳴様雑音で腋窩へ放散、心膜摩擦音は左胸骨縁下部で前傾時に聴取"
+    },
+    {
+      "id": "SRC10",
+      "title": "Tension Pneumothorax",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/thoracic-trauma/tension-pneumothorax",
+      "publisher": "MSD Manual Professional Edition",
+      "kind": "reference",
+      "points": "緊張性気胸は呼吸困難・胸膜性胸痛から低血圧、気管偏位、頸静脈怒張へ進み、患側は鼓音で呼吸音消失。心タンポナーデとの鑑別は片側呼吸音消失と鼓音"
+    },
+    {
+      "id": "SRC11",
+      "title": "ICU Chest Films",
+      "url": "https://introductiontoradiology.net/courses/rad/chest/t2technique.html",
+      "publisher": "University of Virginia Introduction to Radiology",
+      "kind": "education",
+      "points": "AP撮影は心臓など前方構造を拡大し、仰臥位も縦隔・心臓を広く見せる。仰臥位では胸水と気胸の評価が難しく、吸気不足でも心臓・縦隔径が大きく変わる"
+    },
+    {
+      "id": "SRC12",
+      "title": "Vertebral Compression Fractures: Evaluation and Management",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7224975/",
+      "publisher": "PMC / Seminars in Interventional Radiology",
+      "kind": "review",
+      "points": "椎体圧迫骨折は骨粗鬆症が主因で、特定椎体レベルの正中部痛、体動・荷重で増悪、局所の正中・傍正中圧痛が典型的"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

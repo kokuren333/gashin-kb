@@ -1,0 +1,559 @@
+{
+  "conceptId": "mediastinal-tumors-thymoma-germ-cell",
+  "nameJa": "縦隔腫瘍（胸腺腫・胚細胞腫瘍・神経原性腫瘍）",
+  "nameEn": "Mediastinal Tumors: Thymoma, Germ Cell Tumors and Neurogenic Tumors",
+  "questionIds": [
+    "medical-112-D-048",
+    "medical-113-A-066",
+    "medical-115-A-068",
+    "medical-116-A-066",
+    "medical-118-D-047",
+    "medical-119-D-032"
+  ],
+  "sections": [
+    {
+      "type": "compartments_and_imaging",
+      "title": "発生部位（コンパートメント）と画像検査",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "縦隔腫瘤はまず前・中・後縦隔のどこにあるかで鑑別を絞る。前縦隔（prevascular）の代表は胸腺腫瘍、悪性リンパ腫、胚細胞腫瘍（奇形腫を含む）、胸骨後甲状腺腫である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "ESMOガイドラインでは前縦隔腫瘤の原因として胸腺上皮性腫瘍が約35％と最多で、リンパ腫約25％、胚細胞腫瘍約20％が主な鑑別である。年齢・性別・増大速度・マーカー・自己免疫症状を組み合わせる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "後縦隔（傍脊椎）の腫瘤は神経原性腫瘍が代表で、成人では神経鞘腫（schwannoma）が多く、境界明瞭な傍脊椎の腫瘤として無症状で見つかることがある。椎間孔から脊柱管へ進展するダンベル型もありうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "中縦隔ではリンパ節腫大（リンパ腫、サルコイドーシス、転移、感染）と気管支嚢胞・心膜嚢胞などの嚢胞性病変が中心になる。心膜嚢胞は右心横隔膜角に多い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "健診胸部X線で縦隔異常陰影を指摘されたら、次は造影胸部CTで部位・大きさ・脂肪/石灰化/嚢胞成分・造影効果・周囲浸潤を評価するのが標準である。胸腺腫瘍疑いでも造影CTが基本画像である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "胸部MRIは嚢胞性病変か充実性か、胸腺過形成との鑑別（chemical-shift）、心膜・血管・胸壁・脊柱管への進展評価に有用で、CTと相補的である。後縦隔腫瘍で脊柱管進展が疑われればMRIの価値が高い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "thymoma_paraneoplastic",
+      "title": "胸腺腫と自己免疫性随伴症候群",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "胸腺腫は成人の前縦隔腫瘍で最も多く、診断時平均年齢は50〜60歳前後だが若年者にも起こる。多くは無症状で健診発見され、胸痛・咳・呼吸困難は圧迫や浸潤による。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "胸腺腫の最重要随伴症候群は重症筋無力症で、胸腺腫患者の約30〜65％に合併する。複視・眼瞼下垂・易疲労性筋力低下があり抗アセチルコリン受容体抗体陽性なら、前縦隔腫瘤は胸腺腫を強く疑う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "胸腺腫では赤芽球癆が約4〜5％に合併する。網赤血球減少を伴う貧血（白血球・血小板は比較的保たれる）を検索し、血算と網赤血球数を測る。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "胸腺腫に低ガンマグロブリン血症を伴うものをGood症候群といい、頻度は報告により約5〜20％。B細胞減少や抗サイトカイン抗体を伴い、反復感染・日和見感染のリスクになるため免疫グロブリン/蛋白分画を検索する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "自己免疫性随伴症候群は胸腺腫に特徴的で、胸腺癌ではまれである。したがって重症筋無力症を伴う前縦隔腫瘤では胸腺癌より胸腺腫が考えやすい。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "Cushing症候群は通常の胸腺腫の代表的随伴症候群ではなく、異所性ACTH産生による場合は胸腺神経内分泌腫瘍（胸腺カルチノイド）や小細胞癌などを考える。胸腺カルチノイドはMEN1とも関連する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "切除可能な胸腺腫瘍が強く疑われる場合は生検なしに完全切除＋胸腺摘出へ進むことがあるが、リンパ腫・胚細胞腫瘍・切除不能例では治療が全く異なるため、術前生検の要否は切除可能性と鑑別で決める。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "germ_cell_teratoma",
+      "title": "縦隔胚細胞腫瘍と成熟奇形腫",
+      "statements": [
+        {
+          "id": "C14",
+          "text": "悪性縦隔胚細胞腫瘍は若年男性の前縦隔（正中）に好発し、急速増大・胸部圧迫感・呼吸困難・臥位で悪化する圧迫症状や胸水を来しうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "胚細胞腫瘍の腫瘍マーカーはAFP、β-hCG、LDHである。前縦隔腫瘤では胸腺腫・リンパ腫との鑑別のためにAFPとhCGを必ず測る。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "セミノーマではAFPは正常で、hCGは正常〜軽度上昇にとどまることが多い。AFP上昇があれば純粋なセミノーマではなく非セミノーマ成分（卵黄嚢腫瘍など）を考える。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "非セミノーマ性胚細胞腫瘍ではAFP上昇、hCG上昇、または両者がみられ、LDH上昇も腫瘍量・予後評価に使う。縦隔原発非セミノーマは予後不良群に分類される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "成熟奇形腫は良性の胚細胞腫瘍で、AFP・hCGは通常正常。CTで脂肪・液体（嚢胞）・石灰化/骨/歯様構造を含む不均一な前縦隔腫瘤が特徴的である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "18歳男子で前縦隔腫瘤、LDH高値、AFP 200 ng/mL、hCG 82.6 mIU/mLと両マーカー上昇し、抗アセチルコリン受容体抗体陰性なら、胸腺腫・リンパ腫・サルコイドーシスより胚細胞腫瘍（非セミノーマ成分を含む）が診断である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "性腺外胚細胞腫瘍は縦隔・後腹膜・松果体など正中に生じ、若年者に多い。精巣原発の転移でないか精巣診察/超音波も考慮するが、国試では年齢・部位・マーカーでまず縦隔原発を疑う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "lymphoma_neurogenic_cyst_mesothelioma",
+      "title": "リンパ腫・神経原性腫瘍・心膜嚢胞・胸膜中皮腫",
+      "statements": [
+        {
+          "id": "C21",
+          "text": "縦隔悪性リンパ腫は若年者にも起こり、急速に増大する大きな前縦隔腫瘤、B症状、LDH上昇、上大静脈圧迫や胸水を伴いうる。Hodgkinリンパ腫結節硬化型や原発性縦隔大細胞型B細胞リンパ腫が代表である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "可溶性IL-2受容体は悪性リンパ腫で上昇しうる補助マーカーで、前縦隔腫瘤の鑑別ではリンパ腫を拾うために測る価値がある。ただし特異的ではなく、診断は組織生検による。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "神経鞘腫は後縦隔の脊髄神経根などから生じる良性腫瘍で、被膜を有し境界明瞭、緩徐増大し無症状のことが多い。前縦隔の胸腺腫・胚細胞腫瘍・リンパ腫とは部位が異なる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "神経線維腫は神経線維腫症1型と関連しうる。交感神経節由来では成人に神経節細胞腫、小児に神経芽腫/神経節芽腫がみられ、年齢で鑑別が変わる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "心膜嚢胞は良性の先天性嚢胞で、右前心横隔膜角に最も多く、CTで造影されない水濃度の境界明瞭な病変、MRIでT2高信号を示す。多くは無症状の偶然発見である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "悪性胸膜中皮腫は縦隔原発腫瘍ではなく胸膜の腫瘍で、アスベスト曝露から30〜50年の潜伏期、片側胸水・胸膜肥厚が特徴である。若年女性の限局した前縦隔腫瘤の説明にはなりにくい。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "34歳女性で前胸部痛を伴う前縦隔充実性腫瘤なら、部位と年齢から胸腺腫と悪性リンパ腫が上位鑑別になる。神経鞘腫は後縦隔、心膜嚢胞は心横隔膜角の嚢胞、胸膜中皮腫は胸膜病変として外れる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC5",
+            "SRC6",
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "markers_and_other_differentials",
+      "title": "検査項目の取捨とその他の鑑別",
+      "statements": [
+        {
+          "id": "C28",
+          "text": "β-Dグルカンは真菌細胞壁成分で、侵襲性真菌感染症（アスペルギルス症、カンジダ症など）の補助診断に使う。縦隔腫瘍の腫瘍マーカーではないため、無症状の縦隔腫瘤の初期鑑別では必要性が低い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "前縦隔腫瘤の血液検査の核は、AFP・hCG（胚細胞腫瘍）、抗アセチルコリン受容体抗体（胸腺腫＋重症筋無力症）、可溶性IL-2受容体/LDH（リンパ腫）、血算・網赤血球・免疫グロブリン（赤芽球癆・Good症候群）である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3",
+            "SRC4",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "肺血流シンチグラフィは肺塞栓の評価、経食道超音波は心臓・大動脈・食道病変の評価が主用途で、健診発見の縦隔異常陰影の第一選択ではない。胸椎MRIも後縦隔病変や神経症状・脊柱管進展が疑われる場合に限定される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "カルチノイド症候群はセロトニン等の血管作動物質による潮紅・下痢・喘鳴・右心弁膜症が特徴で、神経内分泌腫瘍に伴う。胸腺腫＋重症筋無力症で検索すべき随伴症候群ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC11",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "SIADHは小細胞肺癌の代表的腫瘍随伴症候群であり、胸腺腫の随伴症候群として検索するものではない。小細胞癌は喫煙者・肺門/縦隔リンパ節腫大・急速進行が背景で、AFP/hCG上昇は説明できない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC11",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "サルコイドーシスは両側肺門・縦隔リンパ節腫大が典型で、若年者の巨大な前縦隔腫瘤にAFP・hCG・LDH上昇を伴う像とは合わない。マーカー上昇があれば胚細胞腫瘍を優先する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC2"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "前縦隔は胸腺腫・リンパ腫・胚細胞腫瘍・甲状腺腫、後縦隔は神経原性腫瘍（神経鞘腫など）。部位が第一の分岐。",
+      "sourceIds": [
+        "SRC2",
+        "SRC5"
+      ],
+      "topic": "前縦隔 vs 後縦隔"
+    },
+    {
+      "points": "胸腺腫は中高年に多く重症筋無力症・抗AChR抗体、胚細胞腫瘍は若年男性に多くAFP/hCG上昇。両マーカー測定が必須。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3",
+        "SRC4"
+      ],
+      "topic": "胸腺腫 vs 胚細胞腫瘍"
+    },
+    {
+      "points": "セミノーマはAFP正常・hCG正常〜軽度上昇。AFP上昇は非セミノーマ成分を示す。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "セミノーマ vs 非セミノーマ"
+    },
+    {
+      "points": "成熟奇形腫はマーカー正常でCTに脂肪・液体・石灰化。悪性では充実性で急速増大しAFP/hCG/LDHが上がりうる。",
+      "sourceIds": [
+        "SRC4",
+        "SRC2"
+      ],
+      "topic": "成熟奇形腫 vs 悪性胚細胞腫瘍"
+    },
+    {
+      "points": "胸腺腫は重症筋無力症・赤芽球癆・低ガンマグロブリン血症（Good症候群）。Cushing症候群は異所性ACTH産生の胸腺神経内分泌腫瘍を考える。",
+      "sourceIds": [
+        "SRC3",
+        "SRC10"
+      ],
+      "topic": "胸腺腫の随伴症候群 vs 胸腺カルチノイド"
+    },
+    {
+      "points": "赤芽球癆は網赤血球減少を伴う貧血、低ガンマグロブリン血症は反復感染。いずれも胸腺腫で検索する。",
+      "sourceIds": [
+        "SRC3",
+        "SRC2"
+      ],
+      "topic": "赤芽球癆 vs 低ガンマグロブリン血症"
+    },
+    {
+      "points": "リンパ腫は若年・急速増大・B症状・LDH/可溶性IL-2受容体上昇。胸腺腫は緩徐で自己免疫症状が手がかり。",
+      "sourceIds": [
+        "SRC2",
+        "SRC9",
+        "SRC12"
+      ],
+      "topic": "リンパ腫 vs 胸腺腫"
+    },
+    {
+      "points": "神経鞘腫は後縦隔傍脊椎の境界明瞭な良性腫瘍。胸腺腫瘍は前縦隔。",
+      "sourceIds": [
+        "SRC5",
+        "SRC2"
+      ],
+      "topic": "神経鞘腫 vs 胸腺腫瘍"
+    },
+    {
+      "points": "心膜嚢胞は右心横隔膜角の水濃度・造影なし・T2高信号。胸腺腫/リンパ腫は充実性で造影される。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "心膜嚢胞 vs 充実性前縦隔腫瘍"
+    },
+    {
+      "points": "中皮腫はアスベスト曝露後数十年、片側胸水・胸膜肥厚。限局した前縦隔腫瘤とは病変の主座が違う。",
+      "sourceIds": [
+        "SRC7"
+      ],
+      "topic": "胸膜中皮腫 vs 縦隔腫瘍"
+    },
+    {
+      "points": "β-Dグルカンは侵襲性真菌感染症用。縦隔腫瘍ではAFP・hCG・可溶性IL-2受容体・抗AChR抗体が鑑別の核。",
+      "sourceIds": [
+        "SRC8",
+        "SRC2"
+      ],
+      "topic": "β-Dグルカン vs 腫瘍マーカー"
+    },
+    {
+      "points": "縦隔腫瘤の精査は造影CTとMRI。肺血流シンチは肺塞栓、経食道超音波は心・食道、胸椎MRIは後縦隔/脊柱管病変疑いに限定。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "造影CT・MRI vs 肺血流シンチ/経食道超音波/胸椎MRI"
+    },
+    {
+      "points": "SIADHは小細胞肺癌、カルチノイド症候群は神経内分泌腫瘍の潮紅・下痢。胸腺腫では重症筋無力症・赤芽球癆・Good症候群を検索。",
+      "sourceIds": [
+        "SRC3",
+        "SRC11"
+      ],
+      "topic": "SIADH・カルチノイド症候群 vs 胸腺腫随伴症候群"
+    },
+    {
+      "points": "小細胞癌は喫煙・肺門腫瘤・SIADH、サルコイドーシスは両側肺門リンパ節腫大。若年男性の前縦隔腫瘤＋AFP/hCG上昇は胚細胞腫瘍。",
+      "sourceIds": [
+        "SRC4",
+        "SRC11"
+      ],
+      "topic": "小細胞癌・サルコイドーシス vs 胚細胞腫瘍"
+    }
+  ],
+  "eraConsiderations": [
+    "第112回（2018年）〜第119回（2025年）の出題でも、前縦隔腫瘤の鑑別（胸腺腫・リンパ腫・胚細胞腫瘍）とマーカー（AFP・hCG・可溶性IL-2受容体・抗アセチルコリン受容体抗体）の骨格は一貫している。",
+    "ITMIGによる前縦隔＝prevascular、後縦隔＝paravertebralというコンパートメント分類が定着し、単なる前・中・後の呼称と併用されている。国試では従来の前縦隔/後縦隔の区別で十分に解ける。",
+    "胸腺腫瘍は日本肺癌学会『肺癌診療ガイドライン』（悪性胸膜中皮腫・胸腺腫瘍含む）に収載され、2025年版でも造影CTによる病期診断、完全切除＋胸腺摘出、重症筋無力症合併への配慮が示されている。",
+    "病期分類は正岡（Masaoka-Koga）分類に加えTNM分類が用いられるようになったが、国試の縦隔腫瘍問題は病期よりも部位・マーカー・随伴症候群の組合せを問う傾向が続く。",
+    "胸腺カルチノイドは現在「胸腺神経内分泌腫瘍」と整理され、異所性ACTHによるCushing症候群やMEN1との関連が強調される。通常の胸腺腫の随伴症候群（重症筋無力症・赤芽球癆・Good症候群）と混同しないことが要点である。",
+    "胚細胞腫瘍ではAFP上昇＝非セミノーマ成分という原則と、縦隔原発非セミノーマが予後不良群である点が、IGCCCG分類以降も変わらない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "肺癌診療ガイドライン2025年版（胸腺腫瘍：外科治療・病期診断）",
+      "url": "https://www.haigan.gr.jp/publication/guideline/examination/2025/3/2/250302010100.html",
+      "publisher": "日本肺癌学会",
+      "kind": "guideline",
+      "points": "胸腺上皮性腫瘍の完全切除＋胸腺摘出、重症筋無力症合併が高頻度、正岡分類とTNM分類、造影胸部CTによる病期診断"
+    },
+    {
+      "id": "SRC2",
+      "title": "Thymic epithelial tumours: ESMO Clinical Practice Guidelines. Ann Oncol 2015;26 Suppl 5:v40-v55",
+      "url": "https://thymicuk.org/wp-content/uploads/2019/10/ESMO-Guidelines-Thymic-Epithelial-Tumours.pdf",
+      "publisher": "ESMO / Annals of Oncology",
+      "kind": "guideline",
+      "points": "前縦隔腫瘤の内訳（胸腺腫瘍35％・リンパ腫25％・胚細胞腫瘍20％）、造影CTが標準、MRIは嚢胞性病変等、自己免疫疾患の検索（血算・網赤血球・蛋白分画・抗AChR抗体）、赤芽球癆5％・Good症候群5％、奇形腫の脂肪/嚢胞、セミノーマのhCGと非セミノーマのAFP"
+    },
+    {
+      "id": "SRC3",
+      "title": "Thymoma and Thymic Carcinoma Treatment (PDQ) – Health Professional Version",
+      "url": "https://www.cancer.gov/node/3483/syndication",
+      "publisher": "National Cancer Institute",
+      "kind": "guideline",
+      "points": "胸腺上皮性腫瘍は成人の前縦隔腫瘍で最多、自己免疫性随伴症候群は重症筋無力症30〜65％・低ガンマグロブリン血症（Good症候群）5〜20％・赤芽球癆約4％、胸腺癌では自己免疫疾患はまれ、造影CTとMRIの役割"
+    },
+    {
+      "id": "SRC4",
+      "title": "Extragonadal Germ Cell Tumors Treatment (PDQ)",
+      "url": "http://www.cancer.gov/cancertopics/pdq/treatment/extragonadal-germ-cell/HealthProfessional/page5/print",
+      "publisher": "National Cancer Institute",
+      "kind": "guideline",
+      "points": "性腺外胚細胞腫瘍は若年男性・正中（縦隔等）に好発、良性奇形腫と悪性（セミノーマ/非セミノーマ）、AFP・β-hCG・LDHによる予後分類、セミノーマはAFP正常、縦隔原発非セミノーマは予後不良群"
+    },
+    {
+      "id": "SRC5",
+      "title": "Mediastinal tumors of peripheral nerve origin (so-called neurogenic tumors). Mediastinum 2020",
+      "url": "https://pmc.ncbi.nlm.nih.gov:443/articles/PMC8794401/",
+      "publisher": "PMC",
+      "kind": "review",
+      "points": "神経原性腫瘍の大半は後縦隔（脊髄神経根由来）、神経鞘腫が後縦隔で最も多い腫瘍の一つ、神経線維腫とNF1の関連"
+    },
+    {
+      "id": "SRC6",
+      "title": "Pericardial Cyst at an Unusual Location: The Role of CT Imaging",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10447228/",
+      "publisher": "PMC",
+      "kind": "review",
+      "points": "心膜嚢胞は良性の先天性嚢胞で右前心横隔膜角に最多、多くは無症状の偶然発見、CTで水濃度・造影なし、MRIでT2高信号"
+    },
+    {
+      "id": "SRC7",
+      "title": "Malignant pleural mesothelioma: ESMO Clinical Practice Guidelines. Ann Oncol 2015;26 Suppl 5:v31-v39",
+      "url": "https://www.annalsofoncology.org/article/S0923-7534(19)47170-6/fulltext",
+      "publisher": "ESMO / Annals of Oncology",
+      "kind": "guideline",
+      "points": "アスベスト曝露が80％超、潜伏期30〜50年、片側胸水・胸膜肥厚、職業歴聴取と胸部CT、組織診断が必要"
+    },
+    {
+      "id": "SRC8",
+      "title": "IDSA 2016 Clinical Practice Guideline Update for the Diagnosis and Management of Aspergillosis",
+      "url": "https://www.idsociety.org/practice-guideline/aspergillosis/",
+      "publisher": "Infectious Diseases Society of America",
+      "kind": "guideline",
+      "points": "血清(1→3)-β-Dグルカンは高リスク患者の侵襲性アスペルギルス症など侵襲性真菌感染症の診断補助で、Aspergillus特異的ではない"
+    },
+    {
+      "id": "SRC9",
+      "title": "頸部リンパ節腫脹での可溶性IL-2受容体値による悪性リンパ腫の診断率の検討",
+      "url": "https://www.jstage.jst.go.jp/article/jibirin/117/5/117_475/_article/-char/ja",
+      "publisher": "J-STAGE / 日本耳鼻咽喉科学会会報",
+      "kind": "review",
+      "points": "血清可溶性IL-2受容体は悪性リンパ腫のバイオマーカーとして鑑別に有用だが単独で確定診断にはならない"
+    },
+    {
+      "id": "SRC10",
+      "title": "Thymic neuroendocrine tumor: Carcinoid tumor (Pathology Outlines)",
+      "url": "https://www.pathologyoutlines.com/topic/mediastinumcarcinoid.html",
+      "publisher": "Pathology Outlines",
+      "kind": "review",
+      "points": "胸腺カルチノイドはまれな胸腺神経内分泌腫瘍、MEN1家族歴約25％、異所性ACTHによるCushing症候群などのホルモン産生性随伴症候群"
+    },
+    {
+      "id": "SRC11",
+      "title": "Carcinoid Syndrome: A Review. JAMA Oncol 2020 (PubMed)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32257725/",
+      "publisher": "PubMed",
+      "kind": "review",
+      "points": "カルチノイド症候群は神経内分泌腫瘍からのセロトニン等放出による潮紅・下痢が主徴"
+    },
+    {
+      "id": "SRC12",
+      "title": "Primary mediastinal large cell lymphoma: bulky mass and frequently elevated LDH (PubMed)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7848887/",
+      "publisher": "PubMed",
+      "kind": "review",
+      "points": "原発性縦隔大細胞型リンパ腫は若年者に大きな縦隔腫瘤で発症し、LDH上昇が約72％にみられる"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

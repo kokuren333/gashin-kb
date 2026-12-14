@@ -1,0 +1,525 @@
+{
+  "conceptId": "chronic-heart-failure-therapy",
+  "nameJa": "慢性心不全の薬物治療・管理",
+  "nameEn": "Chronic Heart Failure Therapy and Management",
+  "questionIds": [
+    "medical-113-F-075",
+    "medical-113-F-076",
+    "medical-116-A-005",
+    "medical-117-B-029",
+    "medical-117-D-002",
+    "medical-118-D-032"
+  ],
+  "sections": [
+    {
+      "type": "definition_classification_cause",
+      "title": "定義・LVEF分類・原因",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "心不全はLVEFにより、40％未満のHFrEF、40〜49％のHFmrEF、50％以上のHFpEFに分類される。薬物治療の予後改善エビデンスはHFrEFで最も確立している。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "LVEF 35％でびまん性壁運動低下、Ⅲ音、浮腫、体重増加、BNP高値を示せば、うっ血を伴うHFrEFとして治療する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "アドリアマイシン（ドキソルビシン）などアントラサイクリン系薬は累積用量依存性に心筋障害を起こし、治療中だけでなく終了後数年を経てLVEF低下と心不全を呈しうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "慢性心不全では交感神経系とレニン・アンジオテンシン・アルドステロン系の持続的活性化が心筋リモデリングを進めるため、これらを抑える薬が予後改善治療の柱になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "hfref_basic_therapy",
+      "title": "HFrEFの基本薬（予後改善薬）",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "ACE阻害薬は禁忌を除くすべてのHFrEF患者に推奨される（2017年版クラスI）。ARBはACE阻害薬に忍容性がない場合の代替が基本である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "β遮断薬は有症状HFrEFの予後改善を目的に推奨される（クラスI）。カルベジロール、ビソプロロール等を少量から開始し、安定した状態で慎重に増量する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "β遮断薬は陰性変力作用のため導入・増量直後に心不全が一時的に悪化しうる。体液貯留の有無、血圧、心拍数をみながら調整し、自己判断で中止しないよう指導する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "ミネラルコルチコイド受容体拮抗薬（スピロノラクトン、エプレレノン）は、2017年版ではループ利尿薬・ACE阻害薬投与下でもNYHAⅡ度以上でLVEF35％未満の患者に推奨された。腎機能とKを監視する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "2021年フォーカスアップデートでARNI（サクビトリルバルサルタン）、イバブラジン、SGLT2阻害薬（ダパグリフロジン、エンパグリフロジン）が治療アルゴリズムに新たに位置づけられた。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "現在のHFrEF治療は、ACE阻害薬／ARB／ARNI、β遮断薬、MRA、SGLT2阻害薬の4系統を早期から併用する考え方が中心である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "ACE阻害薬投与中の患者にARBをルーチンに追加することは基本治療ではなく、2017年版でも併用はクラスIIbにとどまる。低血圧、高K血症、腎機能悪化の危険を考え、追加の優先順位は低い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "congestion_adjunct_harmful_drugs",
+      "title": "うっ血治療・補助薬・増悪させる薬",
+      "statements": [
+        {
+          "id": "C12",
+          "text": "ループ利尿薬はうっ血に基づく症状（浮腫、息切れ、体重増加）を有する患者に推奨され、体液量を減らして症状を改善する。予後改善薬の代替ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "ジギタリス（ジゴキシン）は2017年版で洞調律患者への投与がクラスIIa、頻脈性心房細動のレートコントロールにも用いられるが、ACE阻害薬・β遮断薬・利尿薬より優先される基本薬ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "ジゴキシンは治療域が狭く、腎機能低下、低K血症、高齢などで中毒（悪心、不整脈等）を起こしやすい。2017年版の用量表では血中濃度0.8ng/mL以下に維持するとされた。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "カルシウム拮抗薬は狭心症・高血圧を合併していないHFrEF患者への投与がクラスIII（推奨されない）である。とくにベラパミル等の非ジヒドロピリジン系は陰性変力・陰性変時作用で心不全を増悪させうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "α遮断薬のHFrEFへの投与は2017年版でクラスIIIであり、予後改善目的では追加しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "セフェム系抗菌薬は細菌感染症の治療薬であり、感染所見のない心不全そのものの治療薬ではない。スタチン、PPI、スルホニル尿素薬も、それぞれ脂質・胃粘膜・血糖の目的で使われ、心不全予後改善薬ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "monitoring_selfcare",
+      "title": "継続的評価・自己管理",
+      "statements": [
+        {
+          "id": "C18",
+          "text": "心不全の薬物治療中は体重を継続的に評価する。短期間の体重増加は体液貯留・うっ血の早期サインであり、利尿薬調整の目安になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC7",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "心拍数はβ遮断薬等の調整、不整脈の把握に必要であり、継続的に評価する。血圧も降圧・心不全治療薬の忍容性評価に用いる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "LVEFは心機能と治療反応、リバースリモデリング、デバイス・移植適応の評価に用いるため、経過中に再評価する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "BNP／NT-proBNPは心不全の診断補助と重症度・経過評価に用いられる。腎機能、年齢、心房細動等の影響を受けるため単独で判断しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "CK-MBは心筋壊死、とくに急性心筋梗塞の評価に用いる酵素であり、慢性心不全の薬物治療を続けるうえで継続的に評価する必要はない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "自宅では毎朝同じ条件で体重、血圧、脈拍を測り、浮腫と息切れを確認する。2〜3日で2kg以上の体重増加は増悪の目安として早めに相談するよう指導する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "体液過剰の早期判断では、体温、脈拍、血圧、浮腫の有無より、定量的に追える体重変化の信頼度が最も高い。浮腫は自覚・判定にばらつきがあり、体重増加に遅れることがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sglt2_inhibitor",
+      "title": "SGLT2阻害薬の追加",
+      "statements": [
+        {
+          "id": "C25",
+          "text": "ダパグリフロジンとエンパグリフロジンは、最適な標準治療を受けている有症状の慢性HFrEF患者でクラスI・エビデンスレベルAと位置づけられた。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "DAPA-HFではLVEF40％以下の心不全患者で、ダパグリフロジンが心不全悪化または心血管死の複合転帰を減らし（HR 0.74）、効果は糖尿病の有無によらなかった。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "その後の試験でSGLT2阻害薬はLVEFによらず心不全イベントを減らすことが示され、糖尿病合併の有無やLVEFにかかわらず心不全治療として強く推奨されるようになった。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "SGLT2阻害薬開始時は利尿薬併用による過剰な体液喪失に注意し、腎機能・電解質を監視して利尿薬・降圧薬を調整する。尿路・性器感染症にも注意する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heart_transplant_japan",
+      "title": "日本の心臓移植",
+      "statements": [
+        {
+          "id": "C29",
+          "text": "日本で心臓移植を受けた患者の原疾患は拡張型心筋症が最も多い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "日本の心臓移植は年間約1,000例ではなく、2019年84例、2021年56例（COVID-19の影響で減少）と、年間100例未満の規模であった。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "日本の心臓移植後の生存率は5年93.3％、10年89.4％、20年77.5％と報告され、10年生存率約10％ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "移植後は原則として免疫抑制薬を用いる。初期治療はカルシニューリン阻害薬（シクロスポリンまたはタクロリムス）、ミコフェノール酸モフェチル、ステロイドの3剤併用が全例に用いられた。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "成人のstatus 1での平均待機期間は2014年892日から2021年1,815日へ延びており、2015年以降の平均待機期間が1年以下ということはない。多くが植込み型LVADを橋渡しとして待機する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "ACE阻害薬／ARB／ARNI、β遮断薬、MRA、SGLT2阻害薬は死亡・入院を減らす柱。ループ利尿薬はうっ血症状を取る薬で、基本薬の代替ではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "予後改善薬 vs 症状改善薬"
+    },
+    {
+      "points": "ARBはACE阻害薬不耐時の代替が基本。ACE阻害薬投与中へのARB routine追加はIIbにとどまり、低血圧・高K・腎障害に注意。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "ACE阻害薬 vs ARB追加"
+    },
+    {
+      "points": "β遮断薬は少量開始・慎重増量で予後改善。ベラパミルは非ジヒドロピリジン系Ca拮抗薬で陰性変力作用によりHFrEFを増悪させうる。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "β遮断薬 vs ベラパミル"
+    },
+    {
+      "points": "ジゴキシンはIIaの補助薬でレートコントロールにも使うが治療域が狭い。ACE阻害薬・β遮断薬・利尿薬を差し置いて優先しない。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "ジギタリス vs 基本薬"
+    },
+    {
+      "points": "ループ利尿薬はうっ血除去。SGLT2阻害薬は糖尿病の有無・LVEFによらず心不全イベントを減らす予後改善薬として追加する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "ループ利尿薬 vs SGLT2阻害薬"
+    },
+    {
+      "points": "どちらも糖尿病薬だが、心不全イベント減少が示され心不全治療に位置づけられたのはダパグリフロジン・エンパグリフロジン。SU薬は血糖治療であり心不全予後改善薬ではない。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "SGLT2阻害薬 vs スルホニル尿素薬"
+    },
+    {
+      "points": "α遮断薬と、狭心症・高血圧合併のない場合のCa拮抗薬はクラスIII。降圧できてもHFrEFの予後改善にはならない。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "α遮断薬・Ca拮抗薬 vs 基本薬"
+    },
+    {
+      "points": "スタチンは動脈硬化性疾患の二次予防、PPIは抗血小板薬等に伴う胃粘膜保護が目的。心不全を増悪させる薬でも、予後改善のために追加する薬でもない。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "スタチン・PPI vs 心不全治療薬"
+    },
+    {
+      "points": "体重は定量的に毎日追え、体液貯留を早期に捉える。浮腫は判定が主観的で遅れることがある。2〜3日で2kg以上増えたら相談。",
+      "sourceIds": [
+        "SRC7",
+        "SRC8"
+      ],
+      "topic": "体重 vs 浮腫"
+    },
+    {
+      "points": "体温は感染、脈拍は不整脈・β遮断薬、血圧は高血圧や低血圧の評価に有用だが、体液過剰そのものを最も早く定量的に示すのは体重。",
+      "sourceIds": [
+        "SRC7",
+        "SRC8"
+      ],
+      "topic": "体重 vs 体温・脈拍・血圧"
+    },
+    {
+      "points": "BNPは心負荷・経過、LVEFは心機能・治療反応をみる。CK-MBは急性心筋壊死の酵素で慢性心不全治療の継続評価項目ではない。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "BNP・LVEF vs CK-MB"
+    },
+    {
+      "points": "35％はHFrEFで基本薬の適応が明確。42％はHFmrEFだが、糖尿病・うっ血があり既存治療下でも症状が残ればSGLT2阻害薬追加が優先される。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "HFrEF（35％） vs HFmrEF（42％）"
+    },
+    {
+      "points": "アドリアマイシン後数年でびまん性壁運動低下とLVEF低下を来しうる。CK-MB正常で胸痛の経過もなければ急性梗塞の治療ではなく心不全治療を行う。",
+      "sourceIds": [
+        "SRC6",
+        "SRC1"
+      ],
+      "topic": "アントラサイクリン心毒性 vs 急性心筋梗塞"
+    },
+    {
+      "points": "原疾患は拡張型心筋症が最多、年間100例未満、10年生存率約89％、免疫抑制薬は必須、待機は年単位でLVAD橋渡しが多い。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5"
+      ],
+      "topic": "日本の心臓移植の実像 vs 誤った選択肢"
+    }
+  ],
+  "eraConsiderations": [
+    "第113回（2019年）時点の日本の骨格は急性・慢性心不全診療ガイドライン2017年改訂版（2018年3月発行）であり、ACE阻害薬・β遮断薬・MRA・ループ利尿薬、ジギタリスIIa、Ca拮抗薬／α遮断薬IIIという整理で解く。SGLT2阻害薬は当時、心血管リスクの高い2型糖尿病での心不全予防クラスIにとどまり、HFrEF治療薬ではなかった。",
+    "DAPA-HF（2019年9月公表）とEMPEROR-Reduced（2020年）を受け、2021年JCS/JHFSフォーカスアップデートでARNI、イバブラジン、SGLT2阻害薬がアルゴリズムに追加された。第116回（2022年）以降はこの更新が前提になる。",
+    "第117回（2023年）・第118回（2024年）では、SGLT2阻害薬は糖尿病の有無によらず、さらにHFpEF／HFmrEFを含めLVEFによらず心不全イベントを減らす薬として位置づけが広がっていた。LVEF42％の症例でSGLT2阻害薬を選ぶのはこの流れによる。",
+    "HFmrEFの呼称は2017年版ではmid-range、ESC 2021ではmildly reducedと変わったが、40〜49％という範囲自体は共通である。",
+    "心臓移植の数値は時代で変わる。第116回（2022年）時点の登録報告では累計625例（2021年12月まで）、2019年84例・2021年56例、10年生存率89.4％、成人status 1平均待機1,815日（2021年）であり、選択肢の桁違いの数値はこの実測で切れる。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "急性・慢性心不全診療ガイドライン（2017年改訂版）JCS 2017/JHFS 2017",
+      "url": "https://jscvs.or.jp/wp-content/uploads/JCS2017_tsutsui_ooriginal_190830.pdf",
+      "publisher": "日本循環器学会／日本心不全学会",
+      "kind": "guideline",
+      "points": "LVEF分類、ACE阻害薬・β遮断薬・MRA・ループ利尿薬クラスI、ジギタリスIIaと血中濃度0.8ng/mL以下、Ca拮抗薬（狭心症・高血圧なし）とα遮断薬クラスIII、ARBのACE併用IIb、BNPと心エコーによる評価"
+    },
+    {
+      "id": "SRC2",
+      "title": "Recommendation for Appropriate Use of Sodium Glucose Cotransporter 2 Inhibitors in Treatment of Heart Failure",
+      "url": "https://www.jstage.jst.go.jp/article/circj/advpub/0/advpub_CJ-23-0605/_html/-char/ja",
+      "publisher": "Circulation Journal（日本循環器学会等）",
+      "kind": "guideline",
+      "points": "2017年版では糖尿病での心不全予防、2021年フォーカスアップデートで糖尿病合併心不全治療、ダパグリフロジン・エンパグリフロジンが有症状HFrEFでクラスI・レベルA、糖尿病・LVEFによらず強く推奨、体液喪失・腎機能・感染症の注意"
+    },
+    {
+      "id": "SRC3",
+      "title": "Dapagliflozin in Patients with Heart Failure and Reduced Ejection Fraction (DAPA-HF, NEJM 2019)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov:443/31535829/?dopt=Abstract",
+      "publisher": "PubMed / New England Journal of Medicine",
+      "kind": "primary",
+      "points": "LVEF40％以下4,744例、主要複合転帰16.3％対21.2％ HR0.74、心血管死HR0.82、糖尿病の有無によらない効果"
+    },
+    {
+      "id": "SRC4",
+      "title": "The Registry Report of Japanese Heart Transplantation — 2022",
+      "url": "https://www.jstage.jst.go.jp/article/jst/57/3/57_239/_article/-char/en",
+      "publisher": "移植（日本移植学会）/ J-STAGE",
+      "kind": "primary",
+      "points": "2021年12月まで累計625例、2019年84例・2021年56例、原疾患は拡張型心筋症が最多、成人status 1平均待機1,815日（2021年）、免疫抑制3剤併用、生存率5年93.3％・10年89.4％・20年77.5％"
+    },
+    {
+      "id": "SRC5",
+      "title": "The Registry Report of Japanese Heart Transplantation — 2020",
+      "url": "https://www.jstage.jst.go.jp/article/jst/55/3/55_261/_article/-char/en",
+      "publisher": "移植（日本移植学会）/ J-STAGE",
+      "kind": "primary",
+      "points": "2019年12月まで累計512例、2019年84例、拡張型心筋症が最多、成人平均待機は2014年892日から2018年1,502日へ延長、10年生存率89.4％、LVAD橋渡しの増加"
+    },
+    {
+      "id": "SRC6",
+      "title": "ADRIAMYCIN (doxorubicin HCl) Prescribing Information",
+      "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/0f153c1e-efce-4276-8273-d9e4c8455d16/spl-doc",
+      "publisher": "U.S. Food and Drug Administration",
+      "kind": "official",
+      "points": "ドキソルビシンは累積用量依存性に心筋障害を起こし、治療中から終了後数年までLVEF低下と心不全を呈しうる。治療前・中・後の左室機能評価"
+    },
+    {
+      "id": "SRC7",
+      "title": "心不全フォローアップシート",
+      "url": "https://hospital.city.sendai.jp/wp-content/uploads/2026/02/3dd28ea9d87504b0cf0e619fc33a0673-1.pdf",
+      "publisher": "仙台市立病院",
+      "kind": "official",
+      "points": "毎日血圧・脈・体重を測定記録、2〜3日で体重2kg以上増加や浮腫悪化を増悪の目安として受診相談"
+    },
+    {
+      "id": "SRC8",
+      "title": "Self-Care Management of Heart Failure",
+      "url": "https://www.medscape.com/viewarticle/736745_1",
+      "publisher": "Medscape（ESC自己管理推奨の引用）",
+      "kind": "review",
+      "points": "体重は毎日同じ条件で測定、3日で2kg超の急な増加では医療者に連絡し利尿薬等を調整、血圧・心拍数の自己測定"
+    },
+    {
+      "id": "SRC9",
+      "title": "2021年JCS/JHFSガイドライン フォーカスアップデート版 急性・慢性心不全診療（薬学の時間）",
+      "url": "https://www.radionikkei.jp/yakugaku/yakugaku-220210.pdf",
+      "publisher": "ラジオNIKKEI",
+      "kind": "review",
+      "points": "2021年3月公表のフォーカスアップデートで治療アルゴリズム改訂、イバブラジン・ARNI・SGLT2阻害薬（ダパグリフロジン、エンパグリフロジン）が新たに位置づけられた"
+    },
+    {
+      "id": "SRC10",
+      "title": "Emerging concepts in heart failure management and treatment: focus on current guideline-directed medical therapy for HFrEF",
+      "url": "https://doaj.org/article/8fa3981eb38a4f5fbdb6d8e2c7116d50",
+      "publisher": "Drugs in Context / DOAJ",
+      "kind": "review",
+      "points": "ESC 2021でACE阻害薬／ARB／ARNI、β遮断薬、MRA、SGLT2阻害薬の4系統が同列の初期治療（4本柱）となったこと"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

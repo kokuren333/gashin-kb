@@ -1,0 +1,503 @@
+{
+  "conceptId": "newborn-physiology-and-examination",
+  "nameJa": "新生児の生理と診察所見",
+  "nameEn": "Newborn Physiology and Examination",
+  "questionIds": [
+    "medical-111-B-010",
+    "medical-111-B-029",
+    "medical-113-B-010",
+    "medical-115-F-057",
+    "medical-116-C-044",
+    "medical-117-C-039",
+    "medical-118-F-039",
+    "medical-119-F-003"
+  ],
+  "sections": [
+    {
+      "type": "vital_signs_transition",
+      "title": "バイタルサインと出生後移行",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "正期産新生児の覚醒時心拍数はおおむね120〜160/分である。100/分以下では低酸素や心疾患を念頭に精査し、日齢5で60/分の持続は生理的範囲とはいえず精査が必要である。睡眠中はやや低下しうるため状態と持続性も確認する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "新生児の呼吸数はおおむね40〜60/分（資料により30〜60/分）で、横隔膜主体の腹式呼吸が正常である。70/分は頻呼吸として評価し、40〜50/分は通常範囲内である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "新生児の正常体温は36.5〜37.5℃が目安で、直腸温37.1℃は正常である。35.5℃は低体温であり、WHO分類では32.0〜35.9℃が中等度低体温に当たるため保温と原因評価が必要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "新生児血圧は在胎週数・出生体重・日齢で変化するが、正期産児では収縮期60〜80mmHg、拡張期30〜45mmHg程度が目安となる。60mmHg、65/35mmHg、70/40mmHg、74/46mmHgはいずれもこの文脈では異常と断定しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "出生直後のSpO2は徐々に上昇し、導管前SpO2目標は生後1分60〜65%、5分80〜85%、10分85〜95%である。したがって出生直後の低値は移行過程として解釈する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "生後30分にroom airでSpO2 85%は、10分時点の目標下限にも達しておらず異常を疑う。下肢（導管後）90%も移行完了後の期待値より低く、呼吸・循環・動脈管シャントを含め評価する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "重症先天性心疾患のパルスオキシメトリ・スクリーニングは通常生後24〜48時間に行い、現行AAP推奨では右手と足の両方で95%以上が合格基準である。生後30分の値はスクリーニング判定そのものではないが、低い値を見逃してよい理由にはならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "新生児は体表面積が大きく皮下脂肪が少ないため熱を失いやすく、特に低出生体重児では早期母子接触後も低体温に注意し、乾燥・保温・体温再測定を行う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "maturity_preterm_term",
+      "title": "成熟度：早産児と正期産児、在胎期間推定",
+      "statements": [
+        {
+          "id": "C9",
+          "text": "New Ballard Scoreは身体的成熟6項目（皮膚、うぶ毛、足底、乳房、眼・耳、外性器）と神経筋成熟6項目を評価して在胎期間を推定する。大泉門の大きさはその項目に含まれない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "うぶ毛は未熟な時期に豊富で、在胎が進むにつれて薄くなり正期産ではまばらになる。したがって正期産児より早産児にうぶ毛が多い所見がみられやすい。ただし極端な早産ではうぶ毛自体が乏しい段階もある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "早産児の耳介は軟骨が薄く柔らかく、折り曲げても戻りが遅い。正期産に近づくと耳介は形成され軟骨が厚く硬くなり、瞬時に戻る。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "早産児は皮下脂肪が薄く、皮膚は薄く赤く半透明で静脈が見えやすい。正期産では皮下脂肪が増し皮膚は厚くなり、表面の落屑や亀裂がみられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "足底のしわは在胎が進むにつれて前部から足底全体へ広がる。早産児ではしわが少ないか前部のみで、正期産児では足底全体に及ぶ。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "乳房は在胎が進むにつれて乳輪が隆起し乳房結節が大きくなるため、在胎期間推定に用いる。皮膚・うぶ毛・足底のしわも同様に成熟度項目である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "在胎期間推定は単一所見でなく複数項目の合計で行い、出生体重だけでは成熟度と胎児発育（SGA/LGA）を区別できない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "weight_feeding_stool",
+      "title": "体重・哺乳・排便",
+      "statements": [
+        {
+          "id": "C16",
+          "text": "生理的体重減少は出生体重の10%以下（10%前後まで）が目安で、生後数日で最低となり、その後増加して通常10〜14日頃までに出生体重へ戻る。10%を超える減少は哺乳不足・脱水の評価を要する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "日齢3に3,100gから2,950g（約4.8%減）は生理的範囲内である。一方、2,900gから日齢3に2,400g（約17.2%減）は生理的体重減少を超え異常である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "新生児はおおむね2〜3時間ごとの哺乳を要し、哺乳3時間後の啼泣は空腹による正常な訴えとして説明できる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "少量の溢乳が1日数回みられること自体は新生児・乳児に多い生理的逆流の範囲であり、体重増加不良、胆汁性嘔吐、血便、強い啼泣や呼吸症状がなければ直ちに精査対象とはしない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "胎便は通常生後24時間以内に排泄され、暗緑色〜黒色である。生後8時間の暗緑色便は正常な胎便排泄である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "生後48時間まで胎便排泄がみられない場合は遅延として、腹部膨満の有無とともに消化管閉鎖やHirschsprung病などを含め評価する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "便は胎便から移行便を経て数日で黄色便へ変わる。日齢5に黄色水様〜軟便を1日5回排泄することは、特に母乳栄養児では正常範囲でありうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "jaundice_examination",
+      "title": "黄疸と身体診察所見",
+      "statements": [
+        {
+          "id": "C23",
+          "text": "生理的黄疸はほとんどの正常新生児にみられ、日齢4〜5頃にピークとなりその後自然に消退する。ピークが生後1〜2日というのは正しくない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "生後24時間以内に目立つ黄疸は早発黄疸として病的黄疸を疑い、溶血などを含めビリルビン測定と原因評価を行う。生後12時間で目立つ黄疸は異常所見である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "日齢3に黄疸を認めること自体は生理的黄疸の時期として説明でき、程度・上昇速度・哺乳と体重・溶血リスクで病的かどうかを判断する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "大泉門は出生時に平均約2.1cm（範囲0.6〜3.6cm）で、2×2cmは正常範囲である。緊満・膨隆や陥凹は頭蓋内圧や脱水の評価に用いる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "大泉門の閉鎖は通常生後1か月ではなく、平均13〜24か月頃とされる。後泉門は生後6〜8週頃に閉鎖する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "新生児では肝臓を右季肋下に1cm触知することは正常であり、通常2cm程度まで触知しうる。硬さ、脾腫、黄疸の性状や全身状態と合わせて判断する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "新生児は頭部が相対的に大きく、成人型の7頭身ではない。呼吸は胸式主体ではなく横隔膜主体の腹式呼吸である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC11"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "心拍数60/分 vs 120〜160/分",
+      "points": "日齢5の60/分は精査が必要。120〜160/分が通常範囲で、100/分以下は低酸素・心疾患を考える。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "呼吸数50/分 vs 70/分",
+      "points": "50/分は正常範囲。70/分は頻呼吸で、努力呼吸やSpO2低下の有無を評価する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "体温37.1℃ vs 35.5℃",
+      "points": "37.1℃は正常。35.5℃は中等度低体温の範囲で保温と評価が必要。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "血圧65/35mmHg vs 低血圧",
+      "points": "正期産新生児の目安（収縮期60〜80、拡張期30〜45）では65/35は正常範囲。在胎・体重・日齢で解釈する。",
+      "sourceIds": [
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "出生直後SpO2 vs 生後30分SpO2",
+      "points": "1分60〜65%、10分85〜95%が移行目標。30分で85%や下肢90%は低く異常を疑う。",
+      "sourceIds": [
+        "SRC2",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "早産児のうぶ毛 vs 正期産児",
+      "points": "早産児ではうぶ毛が多く、正期産では薄くなりまばらになる。極早産では乏しい段階もある。",
+      "sourceIds": [
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "耳介軟骨：早産 vs 正期産",
+      "points": "早産では薄く柔らかく戻りが遅い。正期産では厚く硬く瞬時に戻る。",
+      "sourceIds": [
+        "SRC6",
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "皮下脂肪・皮膚：早産 vs 正期産",
+      "points": "早産では皮下脂肪が薄く皮膚は半透明で静脈が見える。正期産では脂肪が厚く皮膚も厚い。",
+      "sourceIds": [
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "足底のしわ：早産 vs 正期産",
+      "points": "早産では少ない／前部のみ。正期産では足底全体に広がる。",
+      "sourceIds": [
+        "SRC6",
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "Ballard項目 vs 大泉門",
+      "points": "皮膚・うぶ毛・足底・乳房・耳は在胎推定項目。大泉門は含まれない。",
+      "sourceIds": [
+        "SRC6",
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "体重減少4.8% vs 17.2%",
+      "points": "日齢3で約5%減は生理的。約17%減は10%を超え哺乳不足・脱水を評価する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC10"
+      ]
+    },
+    {
+      "topic": "胎便8時間 vs 48時間",
+      "points": "8時間の暗緑色便は正常。48時間まで排泄なしは遅延として評価する。",
+      "sourceIds": [
+        "SRC10"
+      ]
+    },
+    {
+      "topic": "黄疸12時間 vs 日齢3〜5",
+      "points": "24時間以内の黄疸は早発で病的を疑う。生理的黄疸は日齢4〜5頃ピーク。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "大泉門2×2cm vs 1か月閉鎖",
+      "points": "2×2cmは正常範囲。閉鎖は通常13〜24か月頃で1か月ではない。",
+      "sourceIds": [
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "肝触知1cm vs 肝腫大",
+      "points": "右季肋下1cm触知は正常で2cm程度まで触知しうる。硬さや随伴所見で判断する。",
+      "sourceIds": [
+        "SRC11"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第111回（2017年）〜第119回（2025年）を通じ、心拍120〜160/分・呼吸40〜60/分・体温36.5〜37.5℃・生理的体重減少10%以下・生理的黄疸ピーク日齢4〜5といった基本値は安定しており、2012年の日本産科婦人科学会研修資料でも同じ値が示されている。",
+    "出生直後SpO2の解釈は移行生理が前提で、AHA新生児蘇生アルゴリズムは導管前SpO2目標を1分60〜65%から10分85〜95%へ段階的に示す。生後30分の85%・下肢90%を異常とする出題はこの移行完了後の期待値に基づく。",
+    "重症先天性心疾患スクリーニングは生後24〜48時間が標準で、AAPは2025年臨床報告で合格基準を『右手か足のいずれか95%以上』から『両方95%以上』へ変更した。第113回・第115回出題時点の基準とは異なるが、生後30分の低値を評価する結論は変わらない。",
+    "新生児高ビリルビン血症のAAPガイドラインは2022年に改訂され、光線療法閾値や退院後フォローが更新された。第117回（2023年）の早発黄疸（24時間以内）を異常とする判断は改訂前後で共通する。",
+    "在胎期間推定のNew Ballard Scoreは1991年に発表され、身体6項目＋神経筋6項目の枠組みは出題期間を通じて標準である。大泉門は項目に含まれない。",
+    "体温の正常範囲36.5〜37.5℃と低体温分類はWHO 1997年ガイド以来広く用いられ、35.5℃を基準外とする判断は時代によらない。測定部位（直腸・腋窩）で値が多少異なる点には注意する。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "新生児の管理（日本産科婦人科学会雑誌 研修コーナー）",
+      "url": "https://fa.kyorin.co.jp/jsog/readPDF.php?file=64/3/06403N0049.pdf",
+      "publisher": "日本産科婦人科学会",
+      "kind": "society",
+      "points": "心拍120〜160/分・100以下で精査、呼吸40〜60/分で腹式呼吸、体温36.5〜37.5℃、生理的体重減少10%前後、生理的黄疸は日齢4〜5ピーク"
+    },
+    {
+      "id": "SRC2",
+      "title": "Neonatal Resuscitation Algorithm",
+      "url": "https://www.heart.org/cpr/-/media/cpr-files/cpr-guidelines-files/algorithms/text-descriptions/algorithmneonatal_resuscitation_lngdscrp_200702_ed.pdf",
+      "publisher": "American Heart Association",
+      "kind": "guideline",
+      "points": "導管前SpO2目標：1分60〜65%、2分65〜70%、3分70〜75%、4分75〜80%、5分80〜85%、10分85〜95%；心拍100/分未満・60/分未満の蘇生判断"
+    },
+    {
+      "id": "SRC3",
+      "title": "Thermal Protection of the Newborn: A Practical Guide (WHO/RHT/MSM/97.2)",
+      "url": "https://www.healthynewbornnetwork.org/hnn-content/uploads/k.-WHO-1997.-Thermal-protection-of-the-newborn.pdf",
+      "publisher": "World Health Organization",
+      "kind": "guideline",
+      "points": "正常体温36.5〜37.5℃、36〜36.5℃軽度低体温、32〜36℃中等度低体温、低出生体重児の保温"
+    },
+    {
+      "id": "SRC4",
+      "title": "Monitoring Neonatal Bilirubin after Discharge",
+      "url": "https://publications.aap.org/pediatricsinreview/article/44/2/110/190478/Monitoring-Neonatal-Bilirubin-after-Discharge",
+      "publisher": "American Academy of Pediatrics (Pediatrics in Review)",
+      "kind": "guideline",
+      "points": "AAP2022高ビリルビン血症ガイドラインの解説。ビリルビンは退院〜日齢5頃にピーク、24〜48時間でスクリーニング、生後24時間以内の黄疸はリスク因子"
+    },
+    {
+      "id": "SRC5",
+      "title": "American Academy of Pediatrics Updates Screening Recommendations for Critical Congenital Heart Disease",
+      "url": "https://www.AAP.org/en/news-room/news-releases/aap/2024/american-academy-of-pediatrics-updates-screening-recommendations-for-critical-congenital-heart-disease/",
+      "publisher": "American Academy of Pediatrics",
+      "kind": "guideline",
+      "points": "2025年AAP臨床報告。生後24時間頃に右手と足で測定し、合格基準は両方95%以上へ変更"
+    },
+    {
+      "id": "SRC6",
+      "title": "Gestational Age Assessment",
+      "url": "https://healthlibrary.uwmedicine.org/Conditions/Heart/Tools/Calculators/90,P02671",
+      "publisher": "UW Medicine",
+      "kind": "official",
+      "points": "Ballard scoreは身体6項目（皮膚・うぶ毛・足底・乳房・眼耳・外性器）と神経筋6項目。早産は低スコア"
+    },
+    {
+      "id": "SRC7",
+      "title": "MedCalc: Ballard Assessment of Gestational Age (New Ballard Score表)",
+      "url": "http://faculty.washington.edu/tracyj/Rehab 400 2008 Unit 1/MedCalc__Ballard_Assessment_of_Gestational_Age.pdf",
+      "publisher": "University of Washington (Ballard et al. J Pediatr 1991;119:417-423 の表)",
+      "kind": "primary",
+      "points": "皮膚・うぶ毛（豊富→薄い→まばら）・足底しわ・乳房結節・耳介軟骨の段階別スコアと在胎週数換算"
+    },
+    {
+      "id": "SRC8",
+      "title": "Anatomy, Head and Neck: Fontanelles",
+      "url": "https://www.statpearls.com/point-of-care/36433",
+      "publisher": "StatPearls",
+      "kind": "review",
+      "points": "大泉門は平均2.1cm（0.6〜3.6cm）、閉鎖13〜24か月、後泉門6〜8週、陥凹は脱水・膨隆は頭蓋内圧亢進"
+    },
+    {
+      "id": "SRC9",
+      "title": "Physical Examination of the Newborn",
+      "url": "https://WWW.UHHOSPITALS.ORG/services/ear-nose-and-throat-services/conditions-and-treatments/article/pediatric-diseases-and-conditions-v0/physical-examination-of-the-newborn",
+      "publisher": "University Hospitals",
+      "kind": "official",
+      "points": "体温36.1〜37℃、心拍120〜160/分（睡眠時低下）、呼吸40〜60/分、血圧収縮期60〜80・拡張期30〜45mmHg、SpO2 95〜100%"
+    },
+    {
+      "id": "SRC10",
+      "title": "Normal Neonatal Changes: Physiology and Clinical Findings",
+      "url": "https://calgaryguide.ucalgary.ca/normal-neonatal-changes-pathogenesis-and-clinical-findings/normal-neonatal-changes-2023/",
+      "publisher": "Calgary Guide (University of Calgary)",
+      "kind": "review",
+      "points": "体重減少10%まで・10〜14日で回復、胎便24時間以内・便は2〜3日で移行、哺乳2〜3時間ごと"
+    },
+    {
+      "id": "SRC11",
+      "title": "Paediatrics: Routine Neonatal Examination",
+      "url": "https://www.brainkart.com/article/Paediatrics--Routine-neonatal-examination_28611/",
+      "publisher": "BrainKart (小児科教科書要約)",
+      "kind": "review",
+      "points": "大泉門最大4×4cm、肝は肋骨弓下2cmまで正常に触知、呼吸40〜60/分"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

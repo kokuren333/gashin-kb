@@ -1,0 +1,531 @@
+{
+  "conceptId": "brugada-syndrome",
+  "nameJa": "Brugada症候群",
+  "nameEn": "Brugada Syndrome",
+  "questionIds": [
+    "medical-114-E-038",
+    "medical-115-A-069",
+    "medical-117-B-020",
+    "medical-119-A-013"
+  ],
+  "sections": [
+    {
+      "type": "concept_genetics",
+      "title": "疾患概念・遺伝・病態",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "Brugada症候群は、明らかな器質的心疾患がないのに右側胸部誘導に特徴的なST上昇を示し、多形性心室頻拍・心室細動（VF）による失神や心臓突然死を起こしうる遺伝性不整脈（チャネル病）である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "発作は運動中よりも安静時・就寝中など迷走神経緊張が高い状況で起こりやすく、夜間の苦悶様呼吸（agonal respiration）が手がかりになることがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "遺伝形式は原則として常染色体優性遺伝で、浸透率や表現度には幅がある。X連鎖劣性遺伝ではない（まれなKCNE5関連例の例外は国試の原則を変えない）。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "代表的な原因遺伝子は心筋NaチャネルNav1.5をコードするSCN5Aで、その機能喪失型バリアントが約2割に認められる。陰性でもBrugada症候群は否定できない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "Na電流の減少により右室流出路心外膜側で活動電位の形態に不均一性が生じ、VFの基質が形成されると考えられている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "症候性例は若年〜中年男性に多く、日本ではcoved型ST上昇の有所見率は0.1〜0.3％程度と報告されているが、実際にVFを起こすのはその一部である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis_triggers",
+      "title": "心電図診断と誘発因子",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "診断の核はタイプ1心電図である：第2〜4肋間で記録したV1〜V2の少なくとも1誘導で、J点2mm以上のcoved型ST上昇に陰性T波が続く。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "saddleback型のタイプ2・3心電図だけでは診断できず、Naチャネル遮断薬負荷でタイプ1へ移行するか、臨床像と合わせて判断する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "ST上昇には日差・日内変動があり、1回の心電図が正常でも否定できないため、高位肋間記録や繰り返しの心電図が有用である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "発熱はタイプ1心電図を顕在化させ、VFを誘発しうる重要な誘因である。発熱時は速やかに解熱し、原因治療と心電図・モニター評価を行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "過度の飲酒、迷走神経緊張、Naチャネル遮断作用のある薬剤などもST上昇や不整脈を誘発しうるため、避けるべき薬剤を確認する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "Naチャネル遮断薬負荷試験（ピルジカイニド、フレカイニド、プロカインアミド等）は診断目的に専門施設で除細動体制下に行うもので、治療としてIc群薬を投与することとは正反対である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "発熱・薬剤・電解質異常などで一過性にBrugada様心電図を呈するBrugada phenocopyとの鑑別が必要で、誘因除去後の心電図も確認する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "syncope_differential",
+      "title": "失神の鑑別（心原性か反射性・てんかんか）",
+      "statements": [
+        {
+          "id": "C14",
+          "text": "前駆症状なく突然発症し短時間で回復する失神、仰臥位・座位・睡眠中の失神、突然死の家族歴、Brugadaパターンは不整脈原性（心原性）失神を疑う高リスク所見である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "血管迷走神経反射（血管迷走神経性失神）は長時間立位、疼痛、恐怖、採血などを契機に、悪心・冷汗・顔面蒼白などの前駆症状を伴って起こることが多い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "状況失神は排尿・排便・咳嗽・嚥下など特定の状況で誘発される反射性失神であり、座位で前触れなく倒れた症例の説明にはなりにくい。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "てんかんではけいれん、舌咬傷、発作後のもうろう状態などを伴うことが多く、けいれんがなく1分で清明に戻る経過は心原性失神をより考える。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "上室性不整脈でも失神は起こりうるが、Brugada型心電図と突然死家族歴がある若年男性では、まず心室性不整脈（VF・多形性VT）を考える。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "頸動脈洞症候群は頸部の圧迫・伸展やきつい襟などで誘発される反射性失神で、中高年に多い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "risk_stratification",
+      "title": "リスク層別化",
+      "statements": [
+        {
+          "id": "C20",
+          "text": "心停止・VFの既往は最も強い再発リスクであり、蘇生例ではVF再発率が高い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "原因不明の失神、とくに不整脈原性と考えられる失神は突然死のリスク因子である。失神の性状（前駆症状の有無、体位、状況）を詳しく聴取する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "45歳以下の突然死の家族歴（例：父親が43歳で突然死）はリスク評価で重視される。54歳の突然死家族歴も、若年発症例では遺伝性不整脈を疑う手がかりになる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "自然発生タイプ1心電図、男性、早期再分極・J波などの心電図所見、SCN5A病的バリアント、プログラム電気刺激でのVF誘発性（2連期外刺激まで）などがリスク評価に用いられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "喫煙歴、糖尿病、抗菌薬アレルギーはBrugada症候群の突然死リスク因子として確立していない。これらは冠動脈疾患等の一般的な危険因子や無関係な既往であり、選択肢の攪乱である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "無症候例の心イベント率は低く、家族歴単独の予測力は限定的とされるため、単一因子でなく症状・心電図・家族歴・電気生理学的所見を総合して判断する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療（ICD・薬物・生活指導）",
+      "statements": [
+        {
+          "id": "C26",
+          "text": "心停止蘇生例や持続性心室頻拍・VFが確認された例では、植込み型除細動器（ICD）が突然死予防の確立した治療で適応となる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "タイプ1心電図に不整脈原性失神を伴う例でもICD植込みが考慮される。原因不明失神では植込み型ループレコーダーで不整脈を捉える選択肢もある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "Ic群Naチャネル遮断薬（フレカイニド、プロパフェノン等）はBrugada症候群を悪化させうるため治療の第一選択ではなく、原則避ける。Ia群のプロカインアミド等も同様に注意する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "VFの電気的嵐にはイソプロテレノール点滴が用いられ、ICD頻回作動の予防にはキニジン（Ito遮断作用）や右室流出路心外膜側基質へのカテーテルアブレーションが考慮される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "全例で、発熱時の速やかな解熱、過度の飲酒の回避、誘発薬剤の回避（brugadadrugs.org等のリスト確認）が推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "ICDはVFを予防するのではなく、起こったVFを止める治療であるため、誘因回避と薬物療法の併用、家族の心電図スクリーニングと遺伝カウンセリングも重要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4",
+            "SRC5"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "心室性不整脈 vs 迷走神経反射",
+      "points": "前駆症状なく座位で突然倒れ1分で回復し、突然死家族歴とBrugada型心電図がある場合はVF等の心室性不整脈。迷走神経反射は立位・疼痛・恐怖が契機で悪心・冷汗などの前駆症状を伴う。",
+      "sourceIds": [
+        "SRC1",
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "心原性失神 vs てんかん",
+      "points": "けいれんがなく短時間で清明に戻るのは失神。てんかんはけいれん・舌咬傷・発作後のもうろうを伴いやすい。",
+      "sourceIds": [
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "状況失神 vs Brugada症候群",
+      "points": "状況失神は排尿・排便・咳嗽・嚥下など特定状況で誘発される。座位で前触れなく倒れるBrugada症候群とは誘因が異なる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "上室性 vs 心室性不整脈",
+      "points": "Brugada症候群の失神・突然死の主因はVF・多形性VTという心室性不整脈であり、上室性不整脈ではない。心房細動の合併はありうるが致死性発作の説明にはならない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "常染色体優性 vs X連鎖劣性",
+      "points": "Brugada症候群は原則常染色体優性遺伝で男女とも発症しうるが症候性例は男性に多い。X連鎖劣性ではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "Kent束（WPW） vs SCN5A",
+      "points": "Kent束はWPW症候群の副伝導路。Brugada症候群はSCN5A等のNaチャネル異常によるチャネル病で、副伝導路は関与しない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "ICD vs Ic群薬",
+      "points": "VF蘇生例の突然死予防はICD。Ic群Naチャネル遮断薬は病態を悪化させうるため治療に用いず、診断負荷試験でのみ専門的に使う。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "発熱誘発 vs 運動誘発",
+      "points": "Brugada症候群は発熱・安静・睡眠・飲酒で誘発されやすい。激しい運動で誘発される代表は閉塞性肥大型心筋症やCPVTである。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "起立性低血圧―α遮断薬",
+      "points": "α遮断薬は血管拡張により起立性低血圧を起こし失神の誘因になる。正しい組合せである。",
+      "sourceIds": [
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "頸動脈洞症候群―頸部伸展",
+      "points": "頸部の伸展・圧迫で頸動脈洞反射が誘発され、徐脈・血圧低下から失神する。正しい組合せである。",
+      "sourceIds": [
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "完全房室ブロック―安静臥位（誤り）",
+      "points": "完全房室ブロックのAdams-Stokes発作は体位や安静臥位に特異的に結びつかず、徐脈・心停止によりいつでも起こりうる。安静臥位を誘因とする組合せが誤り。",
+      "sourceIds": [
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "閉塞性肥大型心筋症―激しい運動",
+      "points": "運動で左室流出路狭窄と不整脈が増悪し失神しうる。正しい組合せであり、安静・睡眠で起こりやすいBrugada症候群と対照的である。",
+      "sourceIds": [
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "失神・家族歴 vs 喫煙・糖尿病",
+      "points": "Brugada症候群のリスク因子は原因不明（不整脈原性）失神と若年突然死家族歴。喫煙や糖尿病は冠動脈疾患の危険因子であって本症のリスク層別化因子ではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "抗菌薬アレルギー vs 誘発薬剤",
+      "points": "問題になるのはNaチャネル遮断作用などでST上昇を誘発する薬剤であり、抗菌薬アレルギーの既往自体はリスク因子ではない。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "タイプ1 vs タイプ2・3心電図",
+      "points": "coved型タイプ1のみが診断的。saddleback型タイプ2・3は単独では診断できず、薬物負荷でタイプ1化するか臨床像が必要。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第114回（2020年）・第115回（2021年）時点では遺伝性不整脈ガイドライン2017年改訂版と、不整脈の診断とリスク評価に関するガイドライン2022年改訂版への移行期にあった。タイプ1心電図・発熱誘発・ICDという骨格は当時も現在も変わらない。",
+    "日本の旧ガイドラインでは失神・プログラム電気刺激でのVF誘発・突然死家族歴の3因子を同等に数えてICD適応を決めたが、新ガイドラインでは不整脈原性失神と2連期外刺激までのVF誘発性をより重視し、家族歴単独の重みは相対的に下がった。第119回で家族歴が正答になるのは『リスクファクターとして問う』出題であり、ICD適応を単独で決める意味ではない。",
+    "2022年ESCガイドラインでは、薬物・発熱で誘発されたタイプ1心電図のみでは診断を確定せず、心停止・不整脈原性失神・夜間苦悶様呼吸・45歳未満の突然死家族歴などの臨床像を要すると整理された。自然発生タイプ1は単独で診断的である。",
+    "遺伝学的理解は、SCN5A単独の単一遺伝子疾患から、多因子・多遺伝子的な素因に環境要因（発熱・薬剤・飲酒）が加わって発症する疾患へと広がっている。常染色体優性という国試の原則は維持される。",
+    "治療ではICDが依然として突然死予防の中心だが、頻回作動例へのキニジンや右室流出路心外膜アブレーションの位置づけが2026年改訂版遺伝性不整脈ガイドラインでより明確化された。Ic群薬を治療に用いない点は一貫している。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "2026年改訂版 遺伝性不整脈の診療に関するガイドライン（JCS/JHRS 2026 Guideline on Diagnosis and Management of Inherited Arrhythmias）",
+      "url": "https://www.j-circ.or.jp/cms/wp-content/uploads/2026/03/JCS2026_Makiyama.pdf",
+      "publisher": "日本循環器学会／日本不整脈心電学会",
+      "kind": "guideline",
+      "points": "Brugada症候群の診断（第2〜4肋間V1〜V2のタイプ1心電図）、薬剤誘発タイプ1と臨床像、発熱時ST上昇とVF、SCN5A、リスク層別化、生活指導・薬物療法・ICD/ILR・アブレーションの推奨"
+    },
+    {
+      "id": "SRC2",
+      "title": "Improved Risk Stratification of Patients With Brugada Syndrome by the New Japanese Circulation Society Guideline — A Multicenter Validation Study",
+      "url": "https://www.jstage.jst.go.jp/article/circj/advpub/0/advpub_CJ-19-0910/_html/-char/ja",
+      "publisher": "Circulation Journal（J-STAGE）",
+      "kind": "review",
+      "points": "日本の新ガイドラインが不整脈原性失神と2連期外刺激までのプログラム電気刺激によるVF誘発性を重視すること、旧ガイドラインの3因子（失神・VF誘発・家族歴）との比較、タイプ1心電図による診断"
+    },
+    {
+      "id": "SRC3",
+      "title": "日本循環器学会新ガイドラインによるブルガダ症候群のリスク層別化の改善に関する検討（博士論文）",
+      "url": "https://tsukuba.repo.nii.ac.jp/record/2005639/files/DA010388.pdf",
+      "publisher": "筑波大学リポジトリ",
+      "kind": "review",
+      "points": "coved型ST上昇の有所見率0.1〜0.3％、男性に多いこと、夜間・安静時・発熱時の発作、タイプ1〜3心電図の定義、Naチャネル遮断薬負荷（ピルジカイニド等）、ICDが唯一有効な突然死予防であること"
+    },
+    {
+      "id": "SRC4",
+      "title": "The Brugada syndrome: pharmacological therapy",
+      "url": "http://academic.oup.com/eurheartjsupp/article/25/Supplement_C/C32/7143306",
+      "publisher": "European Heart Journal Supplements（Oxford Academic）",
+      "kind": "review",
+      "points": "2022年ESCガイドラインに基づく誘発薬剤・過度の飲酒回避と発熱の速やかな治療、ICDの適応（心停止蘇生例でClass I、不整脈原性失神でIIa）、キニジンの位置づけ"
+    },
+    {
+      "id": "SRC5",
+      "title": "Brugada Syndrome（GeneReviews）",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK1517/pdf/Bookshelf_NBK1517.pdf",
+      "publisher": "NCBI Bookshelf／University of Washington",
+      "kind": "review",
+      "points": "常染色体優性遺伝が原則であること、SCN5A、失神・心停止例へのICD、電気的嵐へのイソプロテレノール、避けるべきものとして高熱・Ic群薬（フレカイニド、プロパフェノン）・Ia群薬など"
+    },
+    {
+      "id": "SRC6",
+      "title": "ブルガダ（Brugada）症候群とは？（患者説明資料、不整脈の診断とリスク評価に関するガイドライン2022年改訂版に基づく）",
+      "url": "https://www.jikei.ac.jp/hospital/west-medical-center/pdf/06_print_9.pdf",
+      "publisher": "東京慈恵会医科大学附属第三病院（西部医療センター）",
+      "kind": "official",
+      "points": "若年〜中年男性の夜間VF、ブルガダ型心電図0.1〜0.3％、リスク因子（心停止・VF・失神の既往、男性、45歳以下の突然死家族歴、早期再分極・J波）、ICDが唯一の治療、発熱・過度の飲酒・抗不整脈薬への注意"
+    },
+    {
+      "id": "SRC7",
+      "title": "Comments on the 2022 ESC guidelines for the management of patients with ventricular arrhythmias and the prevention of sudden cardiac death",
+      "url": "https://www.revespcardiol.org/en-comments-on-2022-esc-guidelines-articulo-S188558572200322X",
+      "publisher": "Revista Española de Cardiología",
+      "kind": "review",
+      "points": "2022年ESCガイドラインで誘発性Brugadaパターンでは多形性VT/VF、不整脈原性失神、Brugada症候群または45歳未満の突然死家族歴などの臨床像が診断に必要とされたこと"
+    },
+    {
+      "id": "SRC8",
+      "title": "失神の診断・治療ガイドライン（JCS 2007／2012年改訂版の書誌情報）",
+      "url": "https://cir.nii.ac.jp/crid/1574231877052817664",
+      "publisher": "日本循環器学会（CiNii Research）",
+      "kind": "guideline",
+      "points": "反射性失神（血管迷走神経性・状況失神・頸動脈洞症候群）と心原性失神の分類、失神診断における病歴聴取と心電図の位置づけ"
+    },
+    {
+      "id": "SRC9",
+      "title": "'10 commandments' for the 2022 ESC Guidelines for the management of patients with ventricular arrhythmias and the prevention of sudden cardiac death",
+      "url": "https://academic.oup.com/eurheartj/article/44/3/176/6881120?searchresult=1&utm_source=chatgpt.com",
+      "publisher": "European Heart Journal（Oxford Academic）",
+      "kind": "guideline",
+      "points": "2022年ESC心室不整脈・突然死予防ガイドラインの要点。遺伝性不整脈では多職種チームによる評価と家族評価が重要であること"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

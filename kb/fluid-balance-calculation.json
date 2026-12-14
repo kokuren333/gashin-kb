@@ -1,0 +1,194 @@
+{
+  "conceptId": "fluid-balance-calculation",
+  "nameJa": "水分出納バランスの計算",
+  "nameEn": "Fluid Balance Calculation",
+  "questionIds": [
+    "medical-119-A-075"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "水分出納の基本式",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "水分出納（イン・アウト）は、総摂取量（飲水、食事中の水分、代謝水、輸液など）から総喪失量（尿、不感蒸泄、便など）を差し引いて求める。正の値は摂取が排出を上回ることを示す。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "代謝水は栄養素の酸化などにより体内で産生される水で、インに算入する。不感蒸泄は皮膚および呼気からの水分喪失で、アウトに算入する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "第119回A75の計算",
+      "statements": [
+        {
+          "id": "C3",
+          "text": "本問で指定された係数（代謝水5 mL/kg/日、不感蒸泄15 mL/kg/日）を体重50 kgに用いると、代謝水は5 mL/kg/日×50 kg＝250 mL/日、不感蒸泄は15 mL/kg/日×50 kg＝750 mL/日となる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "インは飲水1,200 mL/日＋食事からの水分1,000 mL/日＋代謝水250 mL/日＝2,450 mL/日である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "アウトは尿1,000 mL/日＋不感蒸泄750 mL/日＋便中水分100 mL/日＝1,850 mL/日である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "水分出納は2,450−1,850＝＋600 mL/日であり、公式正答は600 mL/日である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "数値の扱いと臨床上の注意",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "不感蒸泄量は体温、呼吸状態、環境などで変動し、15 mL/kg/日という値は全患者に普遍的な固定値ではない。本問では設問で指定された値を計算に用いる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "NICE CG174の対象である16歳以上の入院患者に静脈輸液を処方する際は、経口・経腸摂取、薬剤、静脈栄養、血液・血液製剤など、他の水分摂取源も含めて評価する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "NICE CG174は、16歳未満、妊娠中、重度の肝疾患または腎疾患、糖尿病、熱傷の患者には適用しない（これらに加え、強心薬投与中・集中モニタリングを要する患者、手術中の麻酔管理、外傷性脳損傷患者なども適用範囲外）。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "代謝水と不感蒸泄",
+      "points": "代謝水は体内で産生されるためイン、不感蒸泄は皮膚・呼気から失われるためアウトに分類する。両者を同じ側に加えたり、代謝水を排出量として扱ったりしない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "飲水・食事中の水分と便中水分",
+      "points": "飲水および食事中の水分はイン、便中水分はアウトである。食事中の水分を代謝水として二重計上しない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "輸液",
+      "points": "本問は輸液なしのため輸液量は0 mL/日である。輸液がある場合は、実際に投与された量をインに加える。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "尿量と不感蒸泄",
+      "points": "尿量は測定可能なアウト、不感蒸泄は通常直接測定しにくいアウトであり、別項目として合算する。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第119回医師国家試験は2025年実施であり、設問は飲水・食事中水分・代謝水をイン、尿・不感蒸泄・便中水分をアウトとして計算する構成である。",
+    "2017〜2026年頃と2026年現在で、水分出納の基本式および各項目のイン／アウト分類に本質的な変更はない。",
+    "不感蒸泄の推定値には文献間・患者間のばらつきがあり、15 mL/kg/日および代謝水5 mL/kg/日は本問で指定された計算値として扱う。現在の文献でも不感蒸泄に普遍的な単一推定式は確立していない。",
+    "現行のNICE成人静脈輸液ガイドラインCG174の本文を確認したが、これは輸液管理全般の指針であり、本問の数値計算用の15 mL/kg/日・5 mL/kg/日を標準値として定めるものではない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "第119回医師国家試験問題および正答",
+      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000188411_00043.html",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "第119回A75の設問データおよび公式正答の掲載元。"
+    },
+    {
+      "id": "SRC2",
+      "title": "高齢者の水代謝と排泄―体内水分量の変化における加齢の影響およびナトリウム過剰摂取による夜間頻尿への影響―",
+      "url": "https://www.jstage.jst.go.jp/article/jjpa/27/3/27_97/_article/-char/ja",
+      "publisher": "日本生理人類学会",
+      "kind": "society",
+      "points": "飲水・食事中水分・代謝水を摂取、尿・皮膚・呼気・便を排泄として扱う水分出納表、代謝水および不感蒸泄の定義と代表値。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Using Electrolyte Free Water Balance to Rationalize and Treat Dysnatremias",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5925609/",
+      "publisher": "Clinical Journal of the American Society of Nephrology",
+      "kind": "review",
+      "points": "食物中水分・代謝水を未測定イン、尿・便・発汗・不感蒸泄をアウトとして扱う水分収支の整理。不感蒸泄推定値の変動性。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Intravenous fluid therapy in adults in hospital: Recommendations",
+      "url": "https://www.nice.org.uk/guidance/cg174/chapter/Recommendations",
+      "publisher": "National Institute for Health and Care Excellence",
+      "kind": "guideline",
+      "points": "静脈輸液管理時に経口・経腸摂取、薬剤、静脈栄養、血液製剤など全ての水分摂取源を考慮するという原則。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Intravenous fluid therapy in adults in hospital (CG174)",
+      "url": "https://www.nice.org.uk/guidance/cg174/resources/intravenous-fluid-therapy-in-adults-in-hospital-pdf-35109752233669",
+      "publisher": "National Institute for Health and Care Excellence",
+      "kind": "guideline",
+      "points": "CG174の適用範囲（16歳以上の入院患者）と適用除外（16歳未満、妊娠、重度の肝・腎疾患、糖尿病、熱傷など）、ならびに他の水分・電解質摂取源を考慮する推奨を本文で確認した。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

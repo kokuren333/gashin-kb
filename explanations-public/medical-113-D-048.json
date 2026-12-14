@@ -1,0 +1,115 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 113,
+    "block": "D",
+    "number": 48,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/113-D-048",
+    "sourcePdf": "tp190415-01d_01.pdf",
+    "sourcePdfSha256": "3f6273773d2bc66ef4f4df1ed72131301e58a72dc0ad117cd2e9c03f2fb074a6",
+    "sourcePdfPages": [
+      37,
+      37
+    ]
+  },
+  "kbConceptId": "bcr-abl-positive-leukemia-and-tyrosine-kinase-inhibitors",
+  "kbSha": "pending-merge",
+  "summary": "白血球増多・脾腫・好塩基球増多に加え、Ph染色体とbcr/abl FISH陽性があり慢性期CMLと診断できる。治療はBCR-ABLチロシンキナーゼ阻害薬のイマチニブ。",
+  "keyPoints": [
+    "診断の決め手は、顆粒球系の成熟を保った白血球増多、好塩基球増多、脾腫に加え、BCR::ABL1の証明（Ph染色体・FISH陽性）である。",
+    "18Cの末梢血好中球FISHは、ABL単独2個、BCR単独1個、bcr/abl融合1個のシグナルを示す。",
+    "選択肢は、分子標的と対象疾患（CML、APL、肺癌、骨髄腫）を対応づけて判別する。"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "incorrect",
+      "reason": "亜ヒ酸はPML::RARAを持つ急性前骨髄球性白血病（APL）に用いる薬剤である。本例では顆粒球系の成熟が保たれ、好塩基球増多とBCR::ABL1融合を認めるため、CMLの病像に合致する。",
+      "sourceIds": [
+        "SRC5"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "correct",
+      "reason": "白血球増多、顆粒球系の成熟保持、好塩基球増多、脾腫、Ph染色体、bcr/abl FISH陽性から慢性期CMLと考える。治療はBCR::ABL1を標的とするTKIで、選択肢ではイマチニブが該当する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC3",
+        "SRC12"
+      ]
+    },
+    {
+      "label": "c",
+      "verdict": "incorrect",
+      "reason": "ゲフィチニブはEGFR遺伝子変異陽性の非小細胞肺癌に用いるEGFR-TKIである。同じチロシンキナーゼ阻害薬でも、BCR-ABLは標的でない。",
+      "sourceIds": [
+        "SRC7"
+      ]
+    },
+    {
+      "label": "d",
+      "verdict": "incorrect",
+      "reason": "ボルテゾミブはプロテアソーム阻害薬で、主に多発性骨髄腫に用いる。本例のようなBCR::ABL1陽性の慢性期CMLは標的としない。",
+      "sourceIds": [
+        "SRC6"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "incorrect",
+      "reason": "全トランス型レチノイン酸はPML::RARAを持つAPLの分化誘導療法に用いる薬剤である。本例はBCR::ABL1陽性で、対象疾患が異なる。",
+      "sourceIds": [
+        "SRC5"
+      ]
+    }
+  ],
+  "aiAdvice": "「白血球増多＋脾腫＋好塩基球増多＋Ph染色体」と並んだら、CMLからBCR-ABLを標的とするTKIへ一直線で解けます。薬の選択肢が並ぶ問題では、薬名を疾患名ではなく標的分子で覚えておくと迷いません。a・eはPML-RARA、cはEGFR、dはプロテアソームと、一覧にして対で整理しておくと強いです。",
+  "yomimono": "健診の白血球増多から見つかる慢性期CMLは、自覚症状に乏しいことも多い病気です。鍵はt(9;22)から生じるPh染色体と、その上にできるBCR::ABL1融合遺伝子で、この産物は常に活性化したチロシンキナーゼとして白血病細胞の増殖に関わります。だから薬は、その酵素を狙うTKIになります。18CのFISHでは、ABL単独2個、BCR単独1個、融合1個のシグナルが図示されています。治療開始後はBCR::ABL1定量で効果を追い、ELN 2025ではMMRの達成・確認までは少なくとも3か月ごとに測定します。MMR以上が安定すれば4～6か月間隔に延長できます。深い分子学的奏効が安定した一部の患者さんでは、専門医の厳密な監視下で治療中止（TFR）を検討できるようになりました。",
+  "tables": [
+    {
+      "title": "本問の選択肢：薬剤と標的・対象疾患",
+      "columns": [
+        "選択肢",
+        "薬剤",
+        "標的・分類",
+        "主な対象"
+      ],
+      "rows": [
+        [
+          "a",
+          "亜ヒ酸",
+          "PML::RARAを持つ病型への分化誘導療法",
+          "急性前骨髄球性白血病"
+        ],
+        [
+          "b",
+          "イマチニブ",
+          "BCR::ABL1チロシンキナーゼ阻害",
+          "CML、Ph陽性ALL"
+        ],
+        [
+          "c",
+          "ゲフィチニブ",
+          "EGFR-TKI",
+          "EGFR遺伝子変異陽性の非小細胞肺癌"
+        ],
+        [
+          "d",
+          "ボルテゾミブ",
+          "プロテアソーム阻害薬",
+          "主に多発性骨髄腫"
+        ],
+        [
+          "e",
+          "全トランス型レチノイン酸",
+          "PML::RARAを持つ病型への分化誘導療法",
+          "急性前骨髄球性白血病"
+        ]
+      ]
+    }
+  ],
+  "eraNote": "本問の正答はイマチニブ。出題当時からダサチニブやニロチニブも初回治療の選択肢だった。現在も成人慢性期CMLの初回治療はBCR::ABL1 TKIが標準である。分子モニタリングや治療中止（TFR）の考え方も整備されている。",
+  "correctionHistory": []
+}

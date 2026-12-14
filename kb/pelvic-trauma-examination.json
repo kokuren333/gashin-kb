@@ -1,0 +1,267 @@
+{
+  "conceptId": "pelvic-trauma-examination",
+  "nameJa": "骨盤外傷の診察",
+  "nameEn": "Pelvic Trauma Examination",
+  "questionIds": [
+    "medical-118-F-003"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "骨盤外傷診察の位置づけ",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "骨盤外傷を疑う患者では、一次診療としてABCDEに沿って気道・呼吸・循環・神経学的状態・全身露出を評価し、循環評価には血圧などのバイタルサインを含める。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "骨盤外傷の局所診察では、骨盤周囲・会陰・臀部・下肢を視診し、打撲、皮下出血、変形、脚長差、末梢循環・神経障害を確認する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診察所見",
+      "statements": [
+        {
+          "id": "C3",
+          "text": "血圧を含むバイタルサインの変化は、骨盤骨折に伴う出血性ショックや病態悪化を示唆し得るため、初期評価中に反復して確認する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "下肢脚長差や下肢の明らかな変形は、骨盤輪の転位、股関節脱臼、下肢骨折などの併存を示唆し得るため、左右差を観察する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "骨盤周辺の打撲や皮下出血は、外力の部位や軟部組織損傷を示す視診所見であり、骨盤外傷の診察に含める。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "外尿道口からの出血は尿道損傷の重要な所見である。ただし、出血がないことだけで尿道損傷を否定してはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "外尿道口出血、排尿不能、膀胱膨満、血尿、会陰・陰嚢・陰茎の腫脹や皮下出血は、骨盤外傷に伴う尿道損傷を疑う所見である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "骨盤骨折が疑われる患者では、骨盤画像評価前のlog-rollは原則行わない。脊柱損傷も想定して背部を確認する必要がある場合は、脊柱のアライメントを維持しながら複数人で身体を一塊として動かす管理下の体位変換を考慮するが、骨盤の動揺により出血が増悪し得るため、単純に側臥位にする定型的な操作は不適切である。例外は、血行動態が不安定で見えない部位の穿通性損傷が疑われる場合、または嘔吐時の吸引が無効である場合など気道確保のためlog-rollが必要な場合であり、実施時は血行動態の安定性に特に注意する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "背部の視診は穿通創、軟部組織損傷、異物などの確認に有用であるが、log-rollで異常がないことだけでは胸腰椎骨折などの骨性損傷を否定できない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "診察所見からの初期対応上の注意",
+      "statements": [
+        {
+          "id": "C10",
+          "text": "病院前の高エネルギー鈍的外傷で骨盤骨折からの活動性出血が疑われる場合、NICEは専用の骨盤バインダーを装着することを推奨し、専用品が適合しない場合に限って代用バインダーを検討する。これは診察所見と循環状態を踏まえた初期出血管理であり、骨盤を反復して揺さぶる診察とは異なる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "外尿道口出血などから尿道損傷が疑われる男性では、血行動態が安定していれば初めに逆行性尿道造影を行い、造影前の盲目的な尿道カテーテル挿入は原則避ける。緊急の尿ドレナージが必要で血行動態が不安定な場合は造影を省略し、尿道損傷に精通した医師が単回のカテーテル挿入を試みることがあり、反復操作は避ける。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5",
+            "SRC8",
+            "SRC9"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "a. 血圧変化",
+      "points": "正しい。骨盤外傷では大量出血による循環不全を見逃さないため、血圧を含むバイタルサインを確認し、経時的変化を追跡する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "b. 下肢脚長差",
+      "points": "正しい。脚長差や下肢変形は、骨盤輪転位、股関節脱臼、下肢骨折などの併存を示唆し得るため、左右差を観察する。",
+      "sourceIds": [
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "c. 骨盤周辺の打撲痕",
+      "points": "正しい。骨盤周囲の打撲・皮下出血は外傷の局所所見であり、全身露出を伴う視診で確認する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "d. 外尿道口からの出血",
+      "points": "正しい。外尿道口出血は尿道損傷の代表的所見であり、特に骨盤骨折を伴う男性で重要である。ただし、出血がないことは尿道損傷を否定しない。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "e. 背部の外傷を側臥位で確認",
+      "points": "誤り。骨盤骨折が疑われる場合は骨盤画像評価前のlog-rollを原則避ける。背部確認が必要でも、骨盤の動揺による出血増悪を考慮し、脊柱を保護した最小限の管理下操作とする。血行動態不安定下で見えない穿通性損傷が疑われる場合、または気道確保のため必要な場合だけ例外となり、実施時は血行動態に特に注意する。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3",
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "尿道損傷と膀胱損傷の対比",
+      "points": "外尿道口出血、排尿不能、会陰部皮下出血は尿道損傷を示唆する。一方、骨盤骨折後の血尿や腹膜内・腹膜外尿漏は膀胱損傷の評価を要し、尿道損傷の所見と同一ではない。",
+      "sourceIds": [
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "骨盤の反復的な圧迫・動揺試験との対比",
+      "points": "骨盤の不安定性を調べるための反復的な圧迫・動揺は、骨盤の動揺や出血を増悪させ得るため、必要最小限にとどめる。骨盤骨折が疑われる場合は画像評価前のlog-rollも原則避け、診察の中心は視診、循環・神経血管評価、関連損傷の確認とする。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3",
+        "SRC7"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第118回は2024年の出題であり、NICE NG37の骨盤骨折疑いに対する画像評価前のlog-roll制限（§1.2.19、2016年付記）は出題前から存在し、当時にも適用されていた。現在確認できる公開本文でも、例外2条件と実施時の血行動態への注意を含め同じ原則が掲載されている。",
+    "NICE major trauma guideline NG39は2016年公表後に更新情報が付されているが、確認できた公開本文の§1.5.3は病院前での適用として、活動性出血が疑われる高エネルギー鈍的外傷に専用骨盤バインダーを用い、専用品が適合しない場合のみ代用品を検討するとしている。",
+    "日本泌尿器科学会『The Japanese Urological Association's clinical practice guidelines for urotrauma 2023』は2023年公表（Horiguchi et al., International Journal of Urology, DOI:10.1111/iju.15331）で、骨盤骨折では血行動態安定時は先に造影、不安定で緊急ドレナージが必要な場合は造影省略と熟練医による単回挿入を許容する条件を反映した。第118回の2024年時点にはこの2023年版が公表済みである。",
+    "AUA Urotrauma Guidelineの今回取得できた公開PDFは2014年版を基礎に2017年・2020年に改訂された本文であり、2024年出題時点にも利用可能だった。EAU Urological Trauma Guidelineは今回の公開ページで版年を一意に確認できなかったため、外尿道口出血等の所見に関する一般原則に限定し、版間の推奨強度の比較は断定していない。",
+    "日本外傷学会のJATEC公式ページは確認できたが、教材本文の全文・版ごとの記載は公開ページ上で確認できなかった。そのため、日本のJATEC各版における背部確認の細かな手順差は断定していない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Major trauma: assessment and initial management (NG39)",
+      "url": "https://www.nice.org.uk/guidance/ng39/chapter/Recommendations",
+      "publisher": "National Institute for Health and Care Excellence (NICE)",
+      "kind": "guideline",
+      "points": "ABCDEによる初期評価、バイタルサインの記録、全身露出、骨盤骨折に伴う活動性出血が疑われる場合の骨盤バインダーに関する推奨。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Spinal injury: assessment and initial management (NG41)",
+      "url": "https://www.nice.org.uk/guidance/ng41/chapter/Recommendations",
+      "publisher": "National Institute for Health and Care Excellence (NICE)",
+      "kind": "guideline",
+      "points": "外傷患者における脊椎保護、脊柱損傷を想定した体位管理、仰臥位・脊椎アライメント維持の原則。"
+    },
+    {
+      "id": "SRC3",
+      "title": "What is the purpose of log roll examination in the unconscious adult trauma patient during trauma reception?",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27287002/",
+      "publisher": "Emergency Medicine Journal / BMJ",
+      "kind": "primary",
+      "points": "外傷患者の背部診察におけるlog-rollの目的、背部軟部組織損傷・穿通創の視認、正常なlog-roll所見だけでは胸腰椎骨折を除外できないこと。"
+    },
+    {
+      "id": "SRC4",
+      "title": "EAU Guidelines on Urological Trauma",
+      "url": "https://uroweb.org/guidelines/urological-trauma/chapter/urogenital-trauma-guidelines",
+      "publisher": "European Association of Urology",
+      "kind": "guideline",
+      "points": "尿道損傷の臨床所見として外尿道口出血、排尿不能、血尿、会陰・陰嚢・陰茎の腫脹や皮下出血を記載し、外尿道口出血がなくても損傷を否定できないことを支持。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Urotrauma Guideline",
+      "url": "https://www.auanet.org/guidelines-and-quality/guidelines/urotrauma-guideline",
+      "publisher": "American Urological Association",
+      "kind": "guideline",
+      "points": "骨盤外傷に伴う尿道損傷の評価、外尿道口出血の重要性、逆行性尿道造影による初期評価の原則。"
+    },
+    {
+      "id": "SRC6",
+      "title": "外傷初期診療ガイドラインJATEC",
+      "url": "https://jast-hp.org/committee/training-course/jatec/",
+      "publisher": "一般社団法人日本外傷学会",
+      "kind": "society",
+      "points": "日本の外傷初期診療教育体系およびJATEC公式情報。教材本文の全文は公開ページで確認できなかったため、細かな手順の直接根拠としては限定的に使用。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Fractures (complex): assessment and management (NG37), recommendation 1.2.19 Log rolling",
+      "url": "https://www.nice.org.uk/guidance/ng37/chapter/recommendations#log-rolling",
+      "publisher": "National Institute for Health and Care Excellence (NICE)",
+      "kind": "guideline",
+      "points": "骨盤骨折疑いでは骨盤画像前のlog-rollを行わない原則、血行動態不安定下の occult penetrating injury と気道確保のための体位変換という例外、実施時に血行動態へ特に注意する条件。公開本文では各項目に[2016]と表示。"
+    },
+    {
+      "id": "SRC8",
+      "title": "The Japanese Urological Association's clinical practice guidelines for urotrauma 2023",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/iju.15331",
+      "publisher": "日本泌尿器科学会 / International Journal of Urology",
+      "kind": "guideline",
+      "points": "2023年版の尿道損傷評価。骨盤骨折で血行動態が安定していれば初めに逆行性尿道造影を行い、不安定で緊急尿ドレナージが必要な場合は造影を省略して熟練医が単回挿入を試み得る条件。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Urotrauma Guideline (2014; amended 2017 and 2020), Recommendation 19",
+      "url": "https://www.auanet.org/Documents/education/clinical-guidance/Urotrauma.pdf#page=14",
+      "publisher": "American Urological Association",
+      "kind": "guideline",
+      "points": "AUA公開PDFの2020年改訂本文における骨盤外傷時の尿道損傷評価、逆行性尿道造影前の盲目的カテーテル操作を原則避ける考え方と、緊急ドレナージ時の例外条件。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

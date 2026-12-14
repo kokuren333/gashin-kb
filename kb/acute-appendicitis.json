@@ -1,0 +1,531 @@
+{
+  "conceptId": "acute-appendicitis",
+  "nameJa": "急性虫垂炎",
+  "nameEn": "Acute Appendicitis",
+  "questionIds": [
+    "medical-111-A-048",
+    "medical-111-F-017",
+    "medical-113-B-034",
+    "medical-113-C-021",
+    "medical-114-D-045",
+    "medical-116-A-074",
+    "medical-117-F-053",
+    "medical-119-B-035",
+    "medical-119-E-046"
+  ],
+  "sections": [
+    {
+      "type": "definition_pathophysiology",
+      "title": "定義・病態・分類",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "急性虫垂炎は盲腸に付着する虫垂の急性炎症で、世界で最も頻度の高い腹部外科救急疾患の一つである。発症は10〜20歳代に多いが、あらゆる年齢で起こりうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "病因は完全には解明されていないが、糞石、リンパ組織過形成、便塊、異物、まれに虫垂・盲腸腫瘍などによる内腔閉塞が約半数に関与すると考えられている。閉塞により虫垂が拡張し、細菌増殖、化膿性炎症、血流障害、壊死、穿孔へ進展しうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "単純性（非穿孔性）と複雑性（穿孔、膿瘍、炎症性腫瘤〈phlegmon〉、汎発性腹膜炎など）に分けて考えると治療方針が決めやすい。遅延・誤診は膿瘍、腹膜炎、敗血症、癒着、腸閉塞などの合併症につながる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "すべての症例が穿孔へ直線的に進むわけではなく、自然に軽快する例もある。逆に幼児、高齢者、妊婦や虫垂の位置異常では非典型的な経過をとりやすく、典型像がないことだけで否定しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical_presentation_signs",
+      "title": "臨床像・身体所見",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "典型像は、心窩部〜臍周囲の漠然とした痛みが24〜48時間かけて増悪し右下腹部へ移動・限局することに、食欲低下、悪心・嘔吐、微熱を伴う経過である。痛みの移動は虫垂炎を強く示唆する病歴である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "初期の内臓痛は局在が曖昧で、壁側腹膜へ炎症が及ぶと右下腹部の持続痛と限局した圧痛になる。したがって小児でもまず「おなかのどこが痛いか」と痛みの部位・移動を確認することが鑑別の出発点になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "右下腹部圧痛、筋性防御（腹壁硬直）、反跳痛、打診痛、腸雑音低下・消失は腹膜刺激・腹膜炎を示唆する。反跳痛は圧迫を急に解除したときに痛みが増す所見で、Blumberg徴候とも呼ばれる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "Rosenstein徴候（Sitkovskiy徴候）は左側臥位で右腸骨窩・右下腹部の痛みが増強する所見で、急性虫垂炎でみられうる。Blumberg徴候とともに虫垂炎の身体所見として問われる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "成人の診断では、右下腹部痛、腹壁硬直、臍周囲痛の右下腹部への移動が虫垂炎を支持する所見として有用である。単一の症状・徴候だけで確定も除外もせず、病歴、診察、血液検査、画像を組み合わせる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "小児では腸雑音低下・消失、psoas徴候、obturator徴候、Rovsing徴候などが診断の助けになるが、古典的症状がそろわないことも多く、特に5歳未満では非典型的で穿孔が多くなる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "白血球増多、好中球左方移動、CRP上昇は炎症を支持するが、それだけで虫垂炎と確定しない。小児では白血球数・分画とCRPが予測に有用で、CRP 10 mg/L（1.0 mg/dL）以上や白血球16,000/μL以上は強い予測因子とされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis_imaging",
+      "title": "診断手順・画像検査",
+      "statements": [
+        {
+          "id": "C12",
+          "text": "診断は年齢、性別、臨床所見から事前確率を層別化し、段階的に進める。Alvarado、AIR（Appendicitis Inflammatory Response）、Adult Appendicitis Scoreなどの臨床スコアは低リスクの除外と中リスクの画像適応判定に有用だが、成人でAlvarado単独により確定診断はしない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "病歴で虫垂炎が疑われても、次の一手は腹膜刺激症状の有無を含む身体診察である。診察でリスクを評価してから血液検査・画像・抗菌薬へ進むのが原則で、診察前に広域抗菌薬や上部消化管内視鏡へ進まない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "画像検査は初期評価とリスク層別化の後に行う。中リスクでは速やかな画像評価が推奨され、臨床所見と超音波の組み合わせは診断精度を上げCTの必要性を減らしうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "成人の造影CTは虫垂腫大（径7 mm以上など）、糞石、周囲炎症、穿孔・膿瘍、他疾患の鑑別に優れる。反跳痛まで確認済みで痛みが右下腹部に限局した成人では、次に腹部CTで確定と重症度評価を行うのが適切である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "小児では原則として超音波検査を第一選択とし、技術的に難しい場合、感度が低い場合、穿孔が疑われる場合にCTを考慮する。CTを行う場合は被ばく軽減のため1回の造影CTが望ましい。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "超音波で虫垂が描出不明瞭でも虫垂炎は否定できない。臨床的疑いが残ればCT（小児では状況によりMRIも）で評価する。40歳未満の高リスク成人では、熟練施設では術前CTを省略して診断的腹腔鏡へ進む選択もありうるが、一般には画像で複雑性や他疾患を確認する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment_uncomplicated",
+      "title": "単純性虫垂炎の治療",
+      "statements": [
+        {
+          "id": "C18",
+          "text": "虫垂切除術は現在も最も一般的な根治療法であり、設備と経験があれば腹腔鏡下虫垂切除が開腹より推奨される。単純性では入院後24時間以内の次回手術枠で計画し、それを超える遅延は避ける。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "手術を考慮する症例では、絶食、輸液による循環・脱水補正、鎮痛、周術期抗菌薬を併せて行う。したがって典型的な急性虫垂炎で「考慮すべき治療」は手術・輸液・抗菌薬投与の組み合わせであり、高圧浣腸やイレウス管ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "選択された単純性虫垂炎では抗菌薬先行（非手術）治療も安全で有効な選択肢になりうる。ただし糞石がある場合は失敗・再発・合併症が増えるため、手術を勧める方向に傾く。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "CODA試験（成人1,552例）では抗菌薬は30日健康状態で虫垂切除に非劣性だったが、抗菌薬群の29％が90日以内に虫垂切除を受け、糞石ありでは41％、なしでは25％だった。合併症の増加は主に糞石ありの群に起因した。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "APPAC試験の5年追跡では、CTで確認された単純性虫垂炎に抗菌薬治療を受けた群の累積再発は1年27.3％、5年39.1％だった。抗菌薬先行を選ぶ場合はこの再発リスクを説明し共有意思決定する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "非手術治療ではまず静注抗菌薬を開始し、臨床経過に応じて経口へ切り替える。悪化、腹膜炎の進行、改善不良があれば手術へ移行する判断を遅らせない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "complicated_and_recovery",
+      "title": "複雑性虫垂炎・保存治療後の回復",
+      "statements": [
+        {
+          "id": "C24",
+          "text": "炎症性腫瘤や膿瘍を伴う複雑性虫垂炎で全身状態が安定し汎発性腹膜炎がなければ、広域抗菌薬による非手術治療が第一選択になりうる。アクセス可能な膿瘍には経皮的ドレナージを併用する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "汎発性腹膜炎、敗血症、遊離穿孔が疑われる場合は抗菌薬だけで経過観察せず、輸液・抗菌薬とともに早期の外科的治療（虫垂切除と汚染源制御）を優先する。小児の複雑性では8時間以内の早期虫垂切除が提案されている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "保存治療で解熱し、腹痛・圧痛が消失し、腹部が平坦・軟で、排ガス・排便が確認できれば腸管機能の回復と判断でき、経口食開始が次のステップになる。この時点で即時の虫垂切除や右半結腸切除、ドレナージ、イレウス解除は不要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "保存治療成功後の待機的虫垂切除（interval appendectomy）は成人・小児ともルーチンには推奨されず、再発症状がある場合に検討する。40歳超で非手術治療を受けた場合は大腸腫瘍除外のための大腸スクリーニング（大腸内視鏡や造影CT）も考慮する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pediatric_and_differentials",
+      "title": "小児・鑑別徴候",
+      "statements": [
+        {
+          "id": "C28",
+          "text": "小児のAlvaradoスコアやPediatric Appendicitis Scoreは除外に有用だが、スコア単独で診断しない。血液検査と炎症マーカーをルーチンに確認し、画像は超音波を第一選択とする。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "Murphy徴候は右季肋部圧迫下の吸気で痛みにより呼吸が止まる所見で急性胆嚢炎を示唆し、Courvoisier徴候は黄疸患者で無痛性に腫大した胆嚢を触れる所見で膵頭部腫瘍などによる胆道閉塞を示唆する。いずれも虫垂炎の徴候ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "Grey-Turner徴候は側腹部（flank）の皮下出血斑で、重症急性膵炎など後腹膜出血を示唆する。Dance徴候は乳幼児腸重積で右腸骨窩が空虚に感じられる所見である。いずれも虫垂炎の予測所見ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "金属音は腸閉塞で聴取しうる高調な腸雑音、黄疸は胆道・肝疾患、下血は消化管出血、波動は液体貯留（膿瘍・腹水など）を示唆する。痛みが右下腹部へ移動し圧痛を認める経過で最も可能性が高いのは腹膜刺激による反跳痛である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC11"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "初期は心窩部〜臍周囲の漠然とした内臓痛で、壁側腹膜へ及ぶと右下腹部に限局する持続痛になる。移動の病歴が虫垂炎を強く支持する。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "臍周囲痛 vs 右下腹部への移動"
+    },
+    {
+      "points": "腹膜刺激症状をまだ診ていない段階ではまず身体診察が次の一手。反跳痛まで確認し右下腹部に限局していれば、次は腹部CTで確定・重症度評価へ進む。",
+      "sourceIds": [
+        "SRC1",
+        "SRC9"
+      ],
+      "topic": "診察前 vs 診察後のCT"
+    },
+    {
+      "points": "CRPや白血球は炎症の支持材料にすぎず単独で確定しない。病歴、診察、スコア、血液検査、画像を段階的に組み合わせる。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "CRP単独 vs 診察・スコア・画像の組み合わせ"
+    },
+    {
+      "points": "成人では造影CTが確定と複雑性評価に優れる。小児では被ばく回避のため超音波が第一選択で、必要時に1回造影CTやMRIを考慮する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5",
+        "SRC6"
+      ],
+      "topic": "成人CT vs 小児超音波"
+    },
+    {
+      "points": "虫垂が見えないことは陰性ではない。臨床的疑いが残ればCTなどで追加評価する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ],
+      "topic": "超音波描出不明瞭 vs 虫垂炎否定"
+    },
+    {
+      "points": "単純性は虫垂切除が標準で、選択例では抗菌薬先行も可。安定した腫瘤・膿瘍合併例では抗菌薬±ドレナージの保存治療が第一選択になりうる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "単純性 vs 複雑性（腫瘤・膿瘍）"
+    },
+    {
+      "points": "抗菌薬は手術回避の選択肢だが、CODAで90日以内29％、APPACで5年39.1％が再発・切除に至る。糞石ありでは失敗と合併症が増え手術寄りになる。",
+      "sourceIds": [
+        "SRC7",
+        "SRC8",
+        "SRC1"
+      ],
+      "topic": "抗菌薬先行 vs 虫垂切除"
+    },
+    {
+      "points": "糞石ありは抗菌薬治療の失敗・合併症リスクが高い。糞石なしの単純性では抗菌薬先行を共有意思決定で検討しやすい。",
+      "sourceIds": [
+        "SRC1",
+        "SRC7",
+        "SRC3"
+      ],
+      "topic": "糞石あり vs 糞石なし"
+    },
+    {
+      "points": "解熱・圧痛消失・排ガス排便があればまず経口食開始。待機的虫垂切除はルーチンでなく再発時などに検討し、40歳超では大腸スクリーニングも考える。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "保存治療成功直後 vs 待機的虫垂切除"
+    },
+    {
+      "points": "Blumberg（反跳痛）とRosenstein（左側臥位で右下腹部痛増強）は虫垂炎・腹膜刺激の所見。Murphyは胆嚢炎、Courvoisierは膵頭部腫瘍など胆道閉塞の所見。",
+      "sourceIds": [
+        "SRC10",
+        "SRC11"
+      ],
+      "topic": "Blumberg・Rosenstein vs Murphy・Courvoisier"
+    },
+    {
+      "points": "Grey-Turnerは側腹部出血斑で重症膵炎など、Danceは腸重積で右腸骨窩空虚。どちらも虫垂炎の予測所見ではない。",
+      "sourceIds": [
+        "SRC11"
+      ],
+      "topic": "Grey-Turner・Dance vs 虫垂炎徴候"
+    },
+    {
+      "points": "イレウス管は腸閉塞の減圧、高圧浣腸は腸重積の整復などに用いる。虫垂炎で考慮するのは手術、輸液、抗菌薬である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC11"
+      ],
+      "topic": "イレウス管・高圧浣腸 vs 虫垂炎治療"
+    },
+    {
+      "points": "大腸癌や盲腸病変などでは結腸切除が問題になるが、通常の急性虫垂炎の根治は虫垂切除であり、保存治療成功直後に結腸切除は行わない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "大腸切除・右半結腸切除 vs 虫垂切除"
+    }
+  ],
+  "eraConsiderations": [
+    "対象は第111回（2017年）〜第119回（2025年）の出題である。日本の小児急性虫垂炎診療ガイドラインは2017年6月に策定され、小児では超音波第一選択、必要時に1回造影CTという枠組みがこの期間の前提になる。",
+    "急性腹症診療ガイドラインは2015年初版、2025年に第2版が刊行された。病歴・診察・検査・初期対応を段階的に進める骨格は期間を通じて共通し、「診察前に抗菌薬・内視鏡へ進まない」「診察後に画像へ進む」という順序問題の根拠になる。",
+    "WSES Jerusalemガイドラインは2016年版から2020年更新版へ進み、臨床スコアによる層別化、中リスクの画像、腹腔鏡下虫垂切除の推奨、腫瘤・膿瘍への非手術治療、待機的虫垂切除の非ルーチン化が明示された。",
+    "抗菌薬先行治療のエビデンスは期間中に大きく進んだ。APPAC（2015年、5年追跡2018年で再発39.1％）とCODA（2020年、90日以内切除29％、糞石ありで高率）により、単純性では選択肢として説明すべき治療になったが、試験問題では依然として手術・輸液・抗菌薬の組み合わせや、複雑性での抗菌薬保存治療が問われている。",
+    "第111回A-048のように即時虫垂切除でなく抗菌薬が正答になるのは、炎症性腫瘤・膿瘍など複雑性で保存治療が優先される局面を想定した出題と読む。単純性虫垂炎一般で抗菌薬のみが常に正答になるわけではない。",
+    "第113回B-034と第119回B-035はほぼ同じ病歴だが、前者は腹膜刺激症状の診察が未実施のため診察が正答、後者は反跳痛確認済みのためCTが正答になる。出題年による基準変更ではなく、診療手順の段階の違いである。",
+    "Blumberg、Rosenstein、Murphy、Courvoisier、Grey-Turner、Danceなどの人名徴候は古典的身体所見として期間を通じて問われ続けているが、現代のガイドラインでは単一徴候で診断せず、スコア・血液検査・画像と組み合わせることが前提である。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Diagnosis and treatment of acute appendicitis: 2020 update of the WSES Jerusalem guidelines（推奨表）",
+      "url": "https://link.springer.com/article/10.1186/s13017-020-00306-3/tables/3",
+      "publisher": "World Society of Emergency Surgery / World Journal of Emergency Surgery",
+      "kind": "guideline",
+      "points": "リスク層別化と臨床スコア、中リスクの画像、小児超音波第一選択、抗菌薬先行は糞石なし単純性で選択肢、24時間以内の腹腔鏡下虫垂切除、腫瘤・膿瘍の非手術治療、待機的切除は非ルーチン、40歳超の大腸スクリーニング"
+    },
+    {
+      "id": "SRC2",
+      "title": "Appendicitis（Clinical Knowledge Summary）",
+      "url": "https://cks.nice.org.uk/topics/appendicitis/",
+      "publisher": "NICE",
+      "kind": "guideline",
+      "points": "定義、内腔閉塞による病態、臍周囲痛の右下腹部への移動、反跳痛・筋性防御・腸雑音消失は腹膜炎示唆、腫瘤・膿瘍、専門評価と抗菌薬・虫垂切除・ドレナージ"
+    },
+    {
+      "id": "SRC3",
+      "title": "Moris D, Paulson EK, Pappas TN. Diagnosis and Management of Acute Appendicitis in Adults: A Review. JAMA 2021;326:2299-2311",
+      "url": "https://www.ovid.com/journals/jama/abstract/10.1001/jama.2021.20502~diagnosis-and-management-of-acute-appendicitis-in-adults-a?redirectionsource=fulltextview",
+      "publisher": "JAMA / Ovid",
+      "kind": "review",
+      "points": "古典的症状、腹腔鏡下虫垂切除が最多の治療、広域抗菌薬で単純性の約70％が治療可能、CTの糞石・腫瘤・虫垂径13 mm超は抗菌薬先行の失敗リスク"
+    },
+    {
+      "id": "SRC4",
+      "title": "Humes DJ, Simpson J. Acute Appendicitis: Efficient Diagnosis and Management. Am Fam Physician 2018;98:25-33",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30215950/",
+      "publisher": "PubMed / American Family Physician",
+      "kind": "review",
+      "points": "成人では右下腹部痛・腹壁硬直・痛みの移動、小児では腸雑音低下・psoas・obturator・Rovsingが有用、スコアによる層別化、穿孔率と早期外科コンサルト"
+    },
+    {
+      "id": "SRC5",
+      "title": "小児急性虫垂炎の画像診断モダリティ選択：ガイドライン策定前後の比較（小児急性虫垂炎診療ガイドライン2017の引用を含む）",
+      "url": "https://www.jstage.jst.go.jp/article/jspr/39/1/39_35/_html/-char/en",
+      "publisher": "日本小児放射線学会雑誌 / J-STAGE",
+      "kind": "primary",
+      "points": "2017年小児急性虫垂炎診療ガイドラインは超音波第一選択（推奨度A）、難しい場合や穿孔疑いでCT考慮、1回造影CTが望ましい（推奨度B）"
+    },
+    {
+      "id": "SRC6",
+      "title": "ACR Appropriateness Criteria: Suspected Appendicitis—Child. J Am Coll Radiol 2019;16:S252-S263",
+      "url": "https://www.jacr.org/article/S1546-1440(19)30163-2/fulltext",
+      "publisher": "American College of Radiology",
+      "kind": "guideline",
+      "points": "小児は臨床リスクで画像要否とモダリティを決める、中リスクは右下腹部超音波が通常適切、超音波不確定時は造影CTが通常適切、古典的症状は常にそろわない"
+    },
+    {
+      "id": "SRC7",
+      "title": "CODA Collaborative. A Randomized Trial Comparing Antibiotics with Appendectomy for Appendicitis. N Engl J Med 2020;383:1907-1919",
+      "url": "https://pubmed.ncbi.nlm.nih.gov:443/33017106/",
+      "publisher": "PubMed / New England Journal of Medicine",
+      "kind": "primary",
+      "points": "成人1,552例、抗菌薬は30日健康状態で非劣性、90日以内虫垂切除29％（糞石あり41％、なし25％）、合併症増加は糞石群に起因"
+    },
+    {
+      "id": "SRC8",
+      "title": "Salminen P et al. Five-Year Follow-up of Antibiotic Therapy for Uncomplicated Acute Appendicitis in the APPAC Randomized Clinical Trial. JAMA 2018;320:1259-1265",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6233612/",
+      "publisher": "PMC / JAMA",
+      "kind": "primary",
+      "points": "CT確認単純性虫垂炎の抗菌薬治療後累積再発は1年27.3％、5年39.1％、合併症率は手術群より低かった"
+    },
+    {
+      "id": "SRC9",
+      "title": "急性腹症診療ガイドライン2025 第2版（前付け・改訂にあたって）",
+      "url": "https://www.jsum.or.jp/uploads_files/guideline/shindankijun/kyuuseihukusyou2025/kyuuseihukusyou2025_maeduke.pdf",
+      "publisher": "日本腹部救急医学会ほか / 日本超音波医学会",
+      "kind": "guideline",
+      "points": "2015年初版から2025年第2版への改訂、急性腹症の診断と初期対応に焦点を当てた日本のガイドラインであること"
+    },
+    {
+      "id": "SRC10",
+      "title": "Signs are not there if you look but don't see（虫垂炎徴候の定義を含むrapid response）",
+      "url": "https://www.bmj.com/rapid-response/2011/11/03/signs-are-not-there-if-you-look-dont-see",
+      "publisher": "BMJ",
+      "kind": "review",
+      "points": "Sitkovskiy（Rosenstein）徴候は左側臥位で右腸骨窩痛増強、Blumberg徴候は反跳痛で腹膜炎を示唆"
+    },
+    {
+      "id": "SRC11",
+      "title": "Abdominal & Digestive Signs — Clinical Signs Guide",
+      "url": "https://www.medicalvideos.com/clinical-signs/system/gi/",
+      "publisher": "MedicalVideos.com",
+      "kind": "review",
+      "points": "Courvoisierは胆道腫瘍閉塞、Danceは腸重積、Grey-Turnerは後腹膜出血・重症膵炎、Murphyは急性胆嚢炎に関連する徴候であること"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

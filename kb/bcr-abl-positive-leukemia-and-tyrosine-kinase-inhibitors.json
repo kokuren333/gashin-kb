@@ -1,0 +1,420 @@
+{
+  "conceptId": "bcr-abl-positive-leukemia-and-tyrosine-kinase-inhibitors",
+  "nameJa": "BCR-ABL陽性白血病とチロシンキナーゼ阻害薬",
+  "nameEn": "BCR-ABL-positive leukemia and tyrosine kinase inhibitors",
+  "questionIds": [
+    "medical-111-D-017",
+    "medical-112-D-021",
+    "medical-113-D-048"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "疾患概念",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "慢性骨髄性白血病（CML）は、多能性造血幹細胞の異常により発症する骨髄増殖性腫瘍で、t(9;22)(q34;q11)に由来するPhiladelphia（Ph）染色体と、その上に形成されるBCR::ABL1融合遺伝子を特徴とする。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "BCR::ABL1融合遺伝子産物は恒常的に活性化されたチロシンキナーゼであり、白血病細胞の増殖に関与する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "Ph染色体またはBCR::ABL1融合遺伝子を伴う急性リンパ性白血病はPh陽性ALLと呼ばれ、リンパ芽球の系統を免疫表現型等で確認したうえでBCR-ABL1チロシンキナーゼ阻害薬を含む治療の対象となる。Ph陽性という分子所見だけでは、CMLのリンパ系急性転化とは確定的に区別できない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態・病期",
+      "statements": [
+        {
+          "id": "C4",
+          "text": "CMLは従来、慢性期、移行期（accelerated phase）、急性転化期（blast phase）の3区分で分類され、慢性期では顆粒球系細胞の分化を保った増殖、急性転化期では芽球増加を示す。ただし病期基準は版に依存し、ICC 2022は移行期を残す一方、WHO第5版は移行期を独立区分とせず、3病期を必ず順に経るという意味ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC9",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "CMLでは白血球増多、末梢血中の顆粒球系幼若細胞、好塩基球増多、脾腫などを認め得るが、慢性期には自覚症状に乏しい例も多い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "CMLの診断は血算、末梢血像、骨髄塗抹・染色体検査、必要に応じたFISHおよび定量RT-PCRなどを総合して行い、BCR::ABL1融合遺伝子の証明が必須である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "提示症例の白血球増多、顆粒球系の左方移行、好塩基球増多、脾腫、骨髄細胞のPh染色体異常および末梢血好中球のbcr/abl FISH陽性は、慢性期CMLを示唆する所見である。確定にはBCR::ABL1の証明を要する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "第112回07Aと第113回18Aの骨髄塗抹像では、幼若な顆粒球系細胞と成熟分葉核好中球が混在し、顆粒球系の成熟が保たれている。末梢血芽球はそれぞれ1％、2％で、脾腫、好塩基球増多と合わせて慢性期を支持するが、代表画像だけから骨髄全体の芽球割合は確定できない。著明なビタミンB12高値は補助所見にとどまる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "第112回07Bでは矢印が9番染色体と22番染色体の異常を示し、t(9;22)を支持する。Ph染色体は派生22番染色体である。第113回18Bは核型異常を示し、18Cの末梢血好中球FISHではABL単独シグナル2個、BCR単独シグナル1個、BCR/ABL融合シグナル1個が図示される。FISH所見が提示されるのは第113回であり、両問の検査所見を一括して記述しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "通常核型で典型的なPh染色体が見えなくても、潜在性BCR::ABL1再構成や変異転座はあり得るため、FISHまたは融合転写産物のRT-PCRを追加する。核型・FISHは主に再構成の有無の確認、治療前の定量RT-PCRは個々のBCR::ABL1転写産物を同定して以後の国際指標モニタリングの基準値を作る目的で行い、同じ検査目的ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "CMLの治療効果は、血液学的奏効、細胞遺伝学的奏効、BCR::ABL1定量による分子遺伝学的奏効で評価する。日本血液学会ガイドラインは、治療前および治療開始後3か月ごとの国際指標補正BCR::ABL1定量RT-PCRを推奨している。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C12",
+          "text": "新規診断成人の慢性期CMLの初回治療ではBCR::ABL1チロシンキナーゼ阻害薬（TKI）が標準で、イマチニブ、ダサチニブ、ニロチニブなどから、リスク、併存疾患、妊娠希望、毒性、費用等を考慮して選択する。急性転化期、既治療の抵抗性・不耐容例、ABL1変異例、小児では病期・年齢・変異・治療歴に応じて併用治療、薬剤変更、同種移植等の検討が必要で、一律の選択ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "イマチニブの公的添付文書上の適応には、染色体検査または遺伝子検査で診断されたCMLと、染色体検査または遺伝子検査で診断されたPh陽性ALLが含まれる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "第111回問題の『チロシンキナーゼ阻害薬』は広い薬効分類ではなく、選択肢の文脈ではBCR::ABL1を標的とするTKIを指す。したがって慢性骨髄性白血病とPh染色体陽性急性リンパ性白血病が正しい。CLLで用いられるBTK阻害薬もチロシンキナーゼ阻害薬に含まれ得るが、BCR::ABL1を標的としないため、この設問の正答にはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC4",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "第112回・第113回の症例は、白血球増多、顆粒球系成熟の保持、低い末梢血芽球割合、好塩基球増多、脾腫、Ph/BCR::ABL1所見から新規診断成人慢性期CML相当であり、治療薬としてTKIを選択する。第113回の選択肢ではイマチニブが該当する。ただしこの判断を急性転化期、既治療抵抗性・不耐容例、変異例、妊娠・小児へ一般化しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC9",
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "CML治療の目標は病勢進行の回避であり、慢性期で測定可能なBCR::ABL1転写産物を持ち、十分な期間のTKI治療と深い分子学的奏効を安定して維持した選択例では、専門医による厳密な分子モニタリング下で治療-free remission（TFR）を検討できる。中止後は少なくともMMRを失った場合の再開基準を含む監視計画が必要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "誤選択肢との関連",
+      "statements": [
+        {
+          "id": "C17",
+          "text": "本態性血小板血症（ET）はPh陰性骨髄増殖性腫瘍で、JAK2、CALR、MPLなどの変異が病態に関与する。治療の主眼は血栓症予防であり、リスクに応じて経過観察、低用量アスピリン、細胞減少療法を行うため、CMLに対するBCR-ABL1 TKI適応とは異なる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "慢性リンパ性白血病（CLL）はCD5・CD23陽性の成熟B細胞性腫瘍で、治療ではBTK阻害薬やBCL2阻害薬などが用いられるが、BCR-ABL1陽性白血病ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "急性前骨髄球性白血病（APL）は典型的にはPML::RARA融合を伴うAMLの一病型で、全トランス型レチノイン酸（ATRA）や亜ヒ酸を用いる分化誘導療法の対象であり、BCR-ABL1 TKIの対象ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "プロテアソーム阻害薬ボルテゾミブは主に多発性骨髄腫や一部のリンパ系腫瘍で用いられ、CMLのBCR-ABL1を標的とする薬剤ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "ゲフィチニブはEGFR遺伝子変異陽性の非小細胞肺癌に対するEGFRチロシンキナーゼ阻害薬であり、BCR-ABL1を標的とするTKIではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prognosis",
+      "title": "予後・治療効果",
+      "statements": [
+        {
+          "id": "C22",
+          "text": "CMLではTKI治療後のBCR::ABL1定量値が治療効果と病勢進行リスクの評価に用いられ、治療3か月、6か月、12か月時点の分子学的奏効基準が設定されている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "ELN 2025では、BCR::ABL1を国際指標（IS）で少なくとも3か月ごとに測定し、3か月時点の1％以下、6か月時点の1％以下、12か月時点の0.1％以下（MMR）を奏効評価の目安とする。単一測定だけで治療変更を決めず、再検、測定品質、上昇傾向、服薬状況、抵抗性変異を合わせて判断し、MMRが安定した後は測定間隔を延長できる。非典型転写産物でIS標準化が困難な場合は、個別アッセイを治療前に確立して同一法で追跡する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC8",
+            "SRC9"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "本態性血小板血症（ET）",
+      "points": "ETはPh陰性MPNで、JAK2/CALR/MPL変異が関与する。治療は血栓症リスクに応じた経過観察、低用量アスピリン、細胞減少療法であり、CMLのBCR-ABL1 TKIとは異なる。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "慢性リンパ性白血病（CLL）",
+      "points": "CLLはCD5・CD23陽性の成熟B細胞性腫瘍で、初回治療ではBTK阻害薬などが用いられる。BTKはチロシンキナーゼなのでBTK阻害薬は広義のTKIに含まれ得るが、BCR::ABL1を標的とせず、CML用TKIの適応疾患ではない。",
+      "sourceIds": [
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "急性前骨髄球性白血病（APL）",
+      "points": "APLはPML::RARAを伴うAMLの一病型で、初発では初診時白血球数によるリスク、年齢、国内承認状況を踏まえてATRA単独・ATRA＋亜ヒ酸・ATRA＋化学療法等を使い分け、再発例では別の治療文脈になる。ATRAはBCR-ABL1陽性白血病に対する薬剤ではない。",
+      "sourceIds": [
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "ボルテゾミブ",
+      "points": "ボルテゾミブはプロテアソーム阻害薬で、主に多発性骨髄腫などに用いられる。BCR-ABL1チロシンキナーゼを直接阻害しない。",
+      "sourceIds": [
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "ゲフィチニブ",
+      "points": "ゲフィチニブはEGFR遺伝子変異陽性非小細胞肺癌に用いるEGFR-TKIであり、BCR::ABL1陽性白血病の治療薬ではない。",
+      "sourceIds": [
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "サリドマイド",
+      "points": "サリドマイドは免疫調節薬で、主に多発性骨髄腫などで用いられる薬剤であり、CMLのBCR-ABL1を標的としない。",
+      "sourceIds": [
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "JAK2阻害薬",
+      "points": "JAK2変異はETを含むPh陰性MPNの病態に関与し得るが、JAK阻害薬はJAK-STAT経路を標的とする別クラスであり、BCR::ABL1融合を持つCMLの分子標的薬ではない。第112回症例の標的はPh/BCR::ABL1である。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "Ph陽性ALLとCMLリンパ系急性転化",
+      "points": "両者はBCR::ABL1陽性だけでは確定的に区別できない。芽球の系統、既往、末梢血・骨髄の成熟顆粒球の有無、病歴と免疫表現型を総合する。成熟顆粒球での融合検出はCMLを支持するが、Ph陽性B-ALLにも多系統で融合が検出されるため単独では決め手にならない。",
+      "sourceIds": [
+        "SRC10",
+        "SRC8"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第111回〜第113回医師国家試験（2017〜2019年頃）では、CMLに対するBCR-ABL1 TKIとPh陽性ALLに対するイマチニブの適応が基本的知識として問われた。",
+    "日本血液学会の2018年版以降、CML治療では第二世代TKIを含む治療選択、BCR::ABL1国際指標による分子モニタリング、深い分子学的奏効および治療-free remissionが重視されるようになった。",
+    "現時点で確認できた日本血液学会のCML詳細ガイドラインは造血器腫瘍診療ガイドライン第3.1版（2024年版）であり、2026年時点のより新しいCML全文版は今回確認できなかった。そのため、現在の標準に関する記載は同2024年版および同ガイドラインが参照するELN 2020基準の範囲に限定した。",
+    "イマチニブの適応疾患は医薬品添付文書の改訂により細部が更新され得る。今回確認したPMDAグリベック錠100mg電子添文は2026年11月4日付で、成分に対する過敏症歴などの禁忌を含むため、承認適応とガイドライン上のレジメン推奨を混同せず、実臨床では最新添付文書を確認する（SRC2）。",
+    "第112回・第113回の出題時点（2018〜2019年頃）は、CMLを慢性期・移行期・急性転化期の3病期、TKIによる初回治療、3・6・12か月の奏効評価として学ぶ構成が標準的だった。日本血液学会2024年版はELN 2020基準を基礎にしている（SRC1）。",
+    "国際的にはICC 2022が移行期を残し、WHO第5版は移行期を独立区分としないため、病期名と閾値は分類版を明記して読む必要がある（SRC11）。ELN 2025では、MMR確認まで少なくとも3か月ごとの分子モニタリング、安定後の間隔延長、抵抗性・不耐容・妊娠等を踏まえたTKI選択、TFR候補の条件が更新された（SRC9）。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "造血器腫瘍診療ガイドライン 第3.1版（2024年版）1.4 慢性骨髄性白血病／骨髄増殖性腫瘍",
+      "url": "https://www.jshem.or.jp/gui-hemali/1_4.html",
+      "publisher": "一般社団法人 日本血液学会",
+      "kind": "guideline",
+      "points": "CMLのPh染色体・BCR::ABL1病態、病期、診断、TKI治療、分子モニタリング、ETなどPh陰性MPNの特徴と治療。"
+    },
+    {
+      "id": "SRC2",
+      "title": "グリベック錠100mg 添付文書",
+      "url": "https://www.pmda.go.jp/PmdaSearch/rdDetail/iyaku/4291011F1028_1?user=1",
+      "publisher": "独立行政法人 医薬品医療機器総合機構（PMDA）",
+      "kind": "official",
+      "points": "イマチニブの効能・効果としてCMLおよびPh陽性ALLを記載。"
+    },
+    {
+      "id": "SRC3",
+      "title": "造血器腫瘍ゲノム検査ガイドライン 疾患・病期別パネル検査推奨度",
+      "url": "https://www.jshem.or.jp/genomgl-static/levels.html",
+      "publisher": "一般社団法人 日本血液学会",
+      "kind": "guideline",
+      "points": "CML診断ではBCR::ABL1融合遺伝子の証明が必須であること、染色体検査・FISH・定量RT-PCRの位置付け。"
+    },
+    {
+      "id": "SRC4",
+      "title": "造血器腫瘍診療ガイドライン 第3.1版（2024年版）1.5 慢性リンパ性白血病／小リンパ球性リンパ腫",
+      "url": "https://www.jshem.or.jp/gui-hemali/1_5.html",
+      "publisher": "一般社団法人 日本血液学会",
+      "kind": "guideline",
+      "points": "CLLのCD5/CD23陽性B細胞性腫瘍としての定義とBTK阻害薬などの標準治療。"
+    },
+    {
+      "id": "SRC5",
+      "title": "造血器腫瘍診療ガイドライン 第3.1版（2024年版）1.2 急性前骨髄球性白血病",
+      "url": "https://www.jshem.or.jp/gui-hemali/1_2.html",
+      "publisher": "一般社団法人 日本血液学会",
+      "kind": "guideline",
+      "points": "APLのPML::RARA病態、ATRA・亜ヒ酸を用いる治療。"
+    },
+    {
+      "id": "SRC6",
+      "title": "造血器腫瘍診療ガイドライン 第3.1版（2024年版）3.1 多発性骨髄腫",
+      "url": "https://www.jshem.or.jp/gui-hemali/3_1_1.html",
+      "publisher": "一般社団法人 日本血液学会",
+      "kind": "guideline",
+      "points": "多発性骨髄腫におけるプロテアソーム阻害薬・免疫調節薬の位置付け。"
+    },
+    {
+      "id": "SRC7",
+      "title": "イレッサ錠250 添付文書",
+      "url": "https://www.pmda.go.jp/PmdaSearch/rdDetail/iyaku/4291013F1027_1?user=1",
+      "publisher": "独立行政法人 医薬品医療機器総合機構（PMDA）",
+      "kind": "official",
+      "points": "ゲフィチニブのEGFR遺伝子変異陽性非小細胞肺癌に対する適応。"
+    },
+    {
+      "id": "SRC8",
+      "title": "European LeukemiaNet laboratory recommendations for the diagnosis and management of chronic myeloid leukemia",
+      "url": "https://www.nature.com/articles/s41375-023-02048-y",
+      "publisher": "European LeukemiaNet; Leukemia",
+      "kind": "guideline",
+      "points": "典型的Ph染色体がない潜在性・変異BCR::ABL1再構成へのFISH/RT-PCR等の追加検査、CMLとPh陽性ALLの検査上の鑑別、治療前転写産物同定と分子モニタリングを支持する。"
+    },
+    {
+      "id": "SRC9",
+      "title": "2025 European LeukemiaNet recommendations for the management of chronic myeloid leukemia",
+      "url": "https://www.nature.com/articles/s41375-025-02664-w",
+      "publisher": "European LeukemiaNet; Leukemia",
+      "kind": "guideline",
+      "points": "2025年時点のCML病期、初回・変更TKI選択、3か月ごとの分子モニタリング、奏効評価、非典型転写産物、TFR候補と中止後監視を支持する。"
+    },
+    {
+      "id": "SRC10",
+      "title": "造血器腫瘍診療ガイドライン 第3.1版（2024年版）1.3 急性リンパ芽球性白血病／リンパ芽球性リンパ腫",
+      "url": "https://www.jshem.or.jp/gui-hemali/1_3.html",
+      "publisher": "一般社団法人 日本血液学会",
+      "kind": "guideline",
+      "points": "ALLのリンパ芽球性疾患としての定義、Ph陽性ALLのBCR::ABL1所見と治療、成人・小児や初発・再発での治療強度・併用療法の違いを支持する。"
+    },
+    {
+      "id": "SRC11",
+      "title": "WHO Classification of Haematolymphoid Tumours, 5th edition／International Consensus Classification 2022",
+      "url": "https://doi.org/10.1182/blood.2022015850",
+      "publisher": "WHO Classification of Tumours Editorial Board; Arber et al.",
+      "kind": "guideline",
+      "points": "CMLの病期分類を版ごとに区別する根拠。ICC 2022は移行期を残し、WHO第5版は移行期を独立区分としないという国際分類の差を支持する。"
+    },
+    {
+      "id": "SRC12",
+      "title": "第112回・第113回医師国家試験 問題冊子・別冊図（厚生労働省公開問題）",
+      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000188411.html",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "第112回07A/07B、第113回18A/18B/18Cの設問本文・骨髄像・核型・FISH図と、末梢血芽球割合1％/2％を確認するための公式試験資料。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

@@ -1,0 +1,59 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 113,
+    "block": "A",
+    "number": 75,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/113-A-075",
+    "sourcePdf": "tp190415-01a_01.pdf",
+    "sourcePdfSha256": "a928d2e84d217be7ffabf737ebfa4520af2c417b8b3b7bcc4e0b6d15ef735476",
+    "sourcePdfPages": [
+      62,
+      62
+    ]
+  },
+  "kbConceptId": "lipid-profile-testing-and-calculation",
+  "kbSha": "pending-merge",
+  "summary": "この症例（12時間絶食の空腹時採血、TG 120 mg/dL）ではFriedewald式が使え、LDL-C＝250－80－120/5＝146 mg/dL。",
+  "keyPoints": [
+    "適用条件は空腹時採血かつTG 400 mg/dL未満。本症例は12時間絶食・TG 120 mg/dLで満たす。",
+    "計算：TG/5＝120/5＝24、250－80－24＝146。割り切れるため四捨五入は不要で、解答は①1 ②4 ③6。",
+    "随時採血やTG 400 mg/dL以上ではこの式を用いず、non-HDL-Cまたは直接法LDL-Cで評価する。"
+  ],
+  "optionReasons": [],
+  "aiAdvice": "計算自体は引き算だけなので、点を落とすとすれば式の適用条件の確認です。問題文の「12時間絶食」「早朝空腹時」「TG 120」を見たら、『空腹時かつTG 400未満』と頭の中でチェックする習慣をつけましょう。数値解答欄は桁ごとのマークなので、146なら①1 ②4 ③6と書き分ける練習もしておくと安心です。",
+  "yomimono": "LDLコレステロールは、TC・HDL-C・TGの3項目から計算で求める方法と、直接法で測る方法があります。計算に使うFriedewald式はLDL-C＝TC－HDL-C－TG/5と単純ですが、使える場面は限られます。食後はカイロミクロンが増えてTGが大きく変動するため、空腹時採血で、かつTGが400 mg/dL未満のときだけ用います。随時採血やTG 400 mg/dL以上では、non-HDL-C（TC－HDL-C）か直接法LDL-Cで評価します。ただしTG 600 mg/dL以上ではnon-HDL-C、1,000 mg/dL以上では直接法の信頼性にも限界があります。計算力だけでなく、この式が使えるかの前提確認が問われた問題でした。",
+  "tables": [
+    {
+      "title": "LDL-C評価法の使い分け",
+      "columns": [
+        "方法",
+        "採血条件",
+        "TGの目安",
+        "留意点"
+      ],
+      "rows": [
+        [
+          "Friedewald式（TC－HDL-C－TG/5）",
+          "空腹時",
+          "400 mg/dL未満",
+          "随時検体では原則用いない"
+        ],
+        [
+          "non-HDL-C（TC－HDL-C）",
+          "随時でも可",
+          "400 mg/dL以上で選択肢",
+          "IDLやレムナントなども含む。TG 600 mg/dL以上では信頼性が担保できない"
+        ],
+        [
+          "直接法LDL-C",
+          "随時でも可",
+          "400 mg/dL以上でも測定可能",
+          "TG 1,000 mg/dL以上では信頼性が低下し得る"
+        ]
+      ]
+    }
+  ],
+  "eraNote": "",
+  "correctionHistory": []
+}

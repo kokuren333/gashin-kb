@@ -1,0 +1,258 @@
+{
+  "conceptId": "adult-vital-signs",
+  "nameJa": "成人のバイタルサイン",
+  "nameEn": "Adult Vital Signs",
+  "questionIds": [
+    "medical-116-B-015"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "成人安静時バイタルサインの基本",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "バイタルサインの基本項目は脈拍、呼吸、体温、血圧であり、SpO2は臨床上しばしば併せて測定される。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "正常範囲は年齢、性別、体格、活動性、測定部位、基礎疾患などにより変動するため、単一の数値だけで病的状態を確定しない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "各選択肢の判定に必要な基準",
+      "statements": [
+        {
+          "id": "C3",
+          "text": "成人の腋窩体温の目安は36〜37℃であり、腋窩体温36.2℃は正常範囲内である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "健常成人の安静時脈拍は一般に60〜100回/分であり、脈拍96/分・整はこの範囲内である。脈拍の判定は測定時の安静度、発熱、運動、薬剤、年齢などを考慮する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "診察室血圧の正常血圧は収縮期120mmHg未満かつ拡張期80mmHg未満であり、112/70mmHgは正常血圧に該当する。高血圧の血圧区分は、診察室血圧で収縮期140mmHg以上または拡張期90mmHg以上、家庭血圧で収縮期135mmHg以上または拡張期85mmHg以上である。これらは血圧区分の基準であり、診察室での単回測定値だけで個人の高血圧診断を確定するという意味ではなく、適切な測定条件、反復測定、家庭血圧などを含めて評価する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC9",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "成人安静時呼吸数の目安は12〜18回/分または12〜20回/分とされ、厚生労働省資料では16〜20回/分とされている。したがって呼吸数24/分は安静時の一般的な基準を上回り、頻呼吸として異常である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "健常成人のSpO2は通常95〜100％であり、room airでSpO2 97％は正常範囲内である。ただし、慢性肺疾患、高地、測定誤差などにより基準は変動する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "以上より、提示された安静時所見のうち異常なのは呼吸数24/分（d）である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3",
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "測定・解釈上の注意",
+      "statements": [
+        {
+          "id": "C9",
+          "text": "呼吸数は安静状態で測定し、呼吸様式や努力呼吸、呼吸音、チアノーゼなどの身体所見と併せて評価する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "SpO2はパルスオキシメータによる推定値であり、末梢循環不全、低体温、体動、マニキュア、皮膚色、プローブ装着不良などで測定値が不正確になり得る。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC5",
+            "SRC6"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "a. 腋窩体温36.2℃",
+      "points": "成人の腋窩体温の目安は36〜37℃であり、36.2℃は異常な低体温とはいえない。口腔温・直腸温などは測定部位により基準が異なるため、腋窩温の値を別部位の基準で判定しない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "b. 脈拍96/分、整",
+      "points": "安静時脈拍60〜100/分という一般的基準では96/分は正常範囲内であり、リズムが整っている。脈拍100/分超を頻脈の目安とする資料もあるが、基準値には資料間の幅があるため、96/分だけで頻脈とは判定しない。",
+      "sourceIds": [
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "c. 血圧112/70mmHg",
+      "points": "日本高血圧学会の2025年基準で診察室血圧120/80mmHg未満は正常血圧であり、112/70mmHgは正常である。2019年基準でも、高血圧は診察室血圧の収縮期140mmHg以上または拡張期90mmHg以上で、家庭血圧では収縮期135mmHg以上または拡張期85mmHg以上とされ、112/70mmHgは該当しない。血圧区分と臨床診断は同一ではなく、単回測定値だけで診断を確定しない。",
+      "sourceIds": [
+        "SRC4",
+        "SRC9",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "d. 呼吸数24/分",
+      "points": "成人安静時の一般的な呼吸数基準12〜18回/分、12〜20回/分、または厚生労働省資料の16〜20回/分を上回るため、頻呼吸として異常である。呼吸数増加は心不全、肺疾患、発熱、代謝性アシドーシスなどでみられ得るが、原因疾患はこの数値だけでは確定できない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC3",
+        "SRC7",
+        "SRC10"
+      ]
+    },
+    {
+      "topic": "e. SpO2 97％（room air）",
+      "points": "健常成人の正常SpO2 95〜100％に含まれるため、97％は正常である。慢性閉塞性肺疾患などでは個別の目標値が異なることがあり、room airか酸素投与中かを区別して解釈する。",
+      "sourceIds": [
+        "SRC5",
+        "SRC6"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第116回医師国家試験は2022年頃の標準に基づく。呼吸数12〜18回/分は、2022年8月1日改訂の救急医療ガイドライン（General Assessment & Care, A005）に「安静時の平均的健常成人」の範囲として明記されており、当時の公開資料でも確認できる。厚生労働省研究班の改訂版資料では16〜20回/分、MedlinePlusでは12〜18回/分、MSDマニュアルでは12〜20回/分と資料間に幅があるが、24回/分が成人安静時の標準を超えるという判定は出題時点と現在で変わらない。",
+    "血圧について、第116回の出題時点には日本高血圧学会『高血圧治療ガイドライン2019』が適用され、診察室血圧140/90mmHg以上、家庭血圧135/85mmHg以上が高血圧の診断基準として、学会公式スライド（2023年公開、JSH2019 p.53引用）に示されている。2025年版では名称が『高血圧管理・治療ガイドライン』に改訂され、公開中の学会公式ページは正常血圧を家庭血圧115/75mmHg未満、診察室血圧120/80mmHg未満と示している。",
+    "日本高血圧学会の2025年版ガイドライン本文全体は公開ページから入手できず、正常血圧区分は学会公式ページ、2019年版の高血圧閾値は学会公式スライドに掲載されたJSH2019引用部分で確認した。したがって、血圧に関する時代差の記述は、これらの公開箇所で直接確認できる区分に限定する。",
+    "SpO2の正常値は健常成人・海面上・room airを前提とする。慢性肺疾患、高地、酸素投与中、測定誤差がある場合には個別評価が必要であり、97％を全患者に一律適用しない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "薬剤師のための災害対策マニュアル 改訂版",
+      "url": "https://www.mhlw.go.jp/content/001438348.pdf",
+      "publisher": "厚生労働省科学研究費補助金研究班",
+      "kind": "official",
+      "points": "バイタルサインの構成、成人の脈拍・呼吸数・SpO2・腋窩体温の目安、測定上の注意を支持する。本文のフィジカルアセスメント欄では呼吸数16〜20回/分、腋窩温36〜37℃を示す。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Vital signs: MedlinePlus Medical Encyclopedia",
+      "url": "https://www.medlineplus.gov/ency/article/002341.htm",
+      "publisher": "U.S. National Library of Medicine, NIH",
+      "kind": "official",
+      "points": "健常成人安静時の血圧、呼吸数12〜18回/分、脈拍60〜100回/分、体温の一般的範囲と、個人条件による変動を支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "呼吸の制御",
+      "url": "https://www.msdmanuals.com/ja-jp/home/07-%E8%82%BA%E3%81%A8%E6%B0%97%E9%81%93%E3%81%AE%E7%97%85%E6%B0%97/%E8%82%BA%E3%81%AE%E7%94%9F%E7%89%A9%E5%AD%A6/%E5%91%BC%E5%90%B8%E3%81%AE%E5%88%B6%E5%BE%A1",
+      "publisher": "MSDマニュアル家庭版",
+      "kind": "review",
+      "points": "平均的成人の安静時呼吸数12〜20回/分を支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "「高血圧の日」について",
+      "url": "https://jpnsh.jp/general_0517.html",
+      "publisher": "日本高血圧学会",
+      "kind": "official",
+      "points": "高血圧管理・治療ガイドライン2025に基づく診察室血圧120/80mmHg未満、家庭血圧115/75mmHg未満の正常血圧区分を支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Pulse Oximetry: MedlinePlus Medical Test",
+      "url": "https://www.medlineplus.gov/lab-tests/pulse-oximetry/",
+      "publisher": "U.S. National Library of Medicine, NIH",
+      "kind": "official",
+      "points": "正常酸素飽和度95〜100％、慢性肺疾患等での例外、パルスオキシメータの測定誤差を支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Pulse Oximetry Training Manual",
+      "url": "https://cdn.who.int/media/docs/default-source/patient-safety/pulse-oximetry/who-ps-pulse-oxymetry-training-manual-en.pdf",
+      "publisher": "World Health Organization",
+      "kind": "official",
+      "points": "海面上で正常肺を有する健常者の酸素飽和度95〜100％を支持する。"
+    },
+    {
+      "id": "SRC7",
+      "title": "心血管系の診察",
+      "url": "https://www.msdmanuals.com/ja-jp/professional/04-%E5%BF%83%E8%A1%80%E7%AE%A1%E7%96%BE%E6%82%A3/%E5%BF%83%E疾患を有する患者へのアプローチ/心血管系の診察",
+      "publisher": "MSDマニュアル プロフェッショナル版",
+      "kind": "review",
+      "points": "バイタルサインの構成、SpO2の位置づけ、呼吸数異常が心不全・肺疾患を示唆し得ることを支持する。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Normal oral, rectal, tympanic and axillary body temperature in adult men and women: a systematic literature review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12000664/",
+      "publisher": "PubMed / International Journal of Nursing Studies",
+      "kind": "review",
+      "points": "体温は測定部位により正常範囲が異なり、成人腋窩温の範囲に幅があることを支持する。"
+    },
+    {
+      "id": "SRC9",
+      "title": "高血圧治療の基本・高血圧治療ガイドライン（JSH）における降圧目標",
+      "url": "https://www.jpnsh.jp/data/pressseminar_20230517.pdf",
+      "publisher": "日本高血圧学会",
+      "kind": "official",
+      "points": "日本高血圧学会公式スライド集。JSH2019の診察室血圧140/90mmHg、家庭血圧135/85mmHgを高血圧の診断基準として説明し、出典として『高血圧治療ガイドライン2019』p.53を明記している。"
+    },
+    {
+      "id": "SRC10",
+      "title": "General Assessment & Care",
+      "url": "https://ceconnect.mountain.commonspirit.org/sites/default/files/course/2022-07/Guidelines%208-1-2022.pdf",
+      "publisher": "CommonSpirit Mountain Region EMS",
+      "kind": "official",
+      "points": "2022年8月1日改訂の救急医療ガイドライン。A005で、安静時の平均的健常成人の呼吸数を12〜18回/分と記載している。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-10",
+  "verificationState": "AI調査（公開情報源をシェルで取得・本文確認済み。人間による十分な検証は未実施）"
+}

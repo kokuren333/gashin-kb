@@ -1,0 +1,257 @@
+{
+  "conceptId": "insulin-actions-and-incretin-regulation",
+  "nameJa": "インスリン作用とインクレチンによる調節",
+  "nameEn": "Insulin Actions and Incretin Regulation",
+  "questionIds": [
+    "medical-118-F-029",
+    "medical-120-C-034"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "インスリンの主要作用",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "インスリンは肝臓での糖新生および肝糖産生を抑制し、肝グリコーゲン合成を促進することで血糖を低下させる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "インスリンは骨格筋へのグルコース取り込みを促進し、筋細胞内でのグリコーゲン合成を促進する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "インスリンは骨格筋などへのアミノ酸取り込みと蛋白合成を促進する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "インスリンは脂肪細胞のホルモン感受性リパーゼなどによる中性脂肪分解を抑制し、遊離脂肪酸の放出を減少させる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "食後のインクレチン調節",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "インクレチンとは、経口栄養摂取に反応して分泌され、血糖依存性に膵β細胞からのインスリン分泌を促進する消化管ホルモン群である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "GLP-1は主に腸管L細胞、GIPは主に近位小腸のK細胞から分泌され、いずれも食後のインスリン分泌を促進する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "日本糖尿病学会『糖尿病診療ガイドライン2024』の2型糖尿病治療の文脈では、GLP-1受容体作動薬およびGIP/GLP-1受容体作動薬は、血糖値依存性にインスリン分泌を促進し、グルカゴン分泌を抑制することで空腹時および食後高血糖を改善する。これは日本で使用可能な製剤と同ガイドラインが扱う対象に関する薬理・治療上の記載であり、個々の製剤の承認適応、禁忌、併用可否および患者ごとの投与可否を一律に一般化するものではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "対象問題の判定",
+      "statements": [
+        {
+          "id": "C8",
+          "text": "medical-118-F-029では、脂肪細胞での中性脂肪分解を促進するという選択肢cが誤りである。インスリンは脂肪分解を抑制する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "medical-120-C-034では、食後のインスリン分泌を促進するホルモンとしてGLP-1とGIPが該当し、選択肢dおよびeが正しい。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "medical-120-C-034の選択肢aのグルカゴンは、主作用として肝糖産生を促進し血糖を上昇させるが、ヒト非糖尿病者の高血糖クランプ下では、GLP-1受容体を介して膵β細胞のインスリン分泌を部分的に促進し得ることが示されている。したがって、食後の血糖変化とインスリン分泌を含めて判定する場合、グルカゴンを常にインスリン分泌促進作用がないホルモンと断定してはならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "グルカゴン",
+      "points": "グルカゴンは膵α細胞由来で、通常は肝糖産生を促進して血糖を上昇させる方向に働く。一方、ヒト非糖尿病者の高血糖クランプ下では、GLP-1受容体を介して膵β細胞のインスリン分泌を部分的に促進し得るため、食後・高血糖条件では単純な一方向の対比はできない。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5",
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "アドレナリン",
+      "points": "アドレナリンは肝糖産生を促進し、インスリン分泌およびインスリン誘導性の組織 glucose uptake を抑制し、カテコールアミン作用として脂肪分解を促進する。通常、食後血糖を下げるホルモンではない。",
+      "sourceIds": [
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "ソマトスタチン",
+      "points": "ソマトスタチンは膵δ細胞から分泌され、膵島内の傍分泌因子として膵β細胞のインスリン分泌と膵α細胞のグルカゴン分泌を抑制する方向に働く。インクレチンとは作用が異なる。",
+      "sourceIds": [
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "GLP-1とGIP",
+      "points": "GLP-1は主に腸管L細胞、GIPは主に近位小腸K細胞由来のインクレチンで、食後に血糖依存性のインスリン分泌を促進する。GLP-1受容体作動薬およびGIP/GLP-1受容体作動薬の臨床使用は、製剤ごとの承認適応と患者の病型・病態・併用薬を踏まえて判断する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "インスリンと脂肪分解",
+      "points": "インスリンは脂肪細胞の中性脂肪分解を促進するのではなく抑制する。脂肪分解の促進はアドレナリンなどのカテコールアミンに特徴的である。",
+      "sourceIds": [
+        "SRC2",
+        "SRC5",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "インスリンとグルカゴン",
+      "points": "インスリンは肝糖新生・肝糖産生を抑制する一方、グルカゴンは通常、肝糖産生を促進するため、両者は血糖調節におおむね拮抗的に働く。ただし、高血糖条件ではグルカゴンがGLP-1受容体を介してβ細胞インスリン分泌を部分的に促進し得る。",
+      "sourceIds": [
+        "SRC6",
+        "SRC9"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "対象問題の出題期間である第111〜120回（おおむね2017〜2026年）の基本的なインスリン・インクレチン生理に大きな変更はない。",
+    "日本糖尿病学会の公開資料として糖尿病診療ガイドライン2024第5章を確認した。2024年版では、GLP-1受容体作動薬およびGIP/GLP-1受容体作動薬について、血糖依存性インスリン分泌促進、グルカゴン分泌抑制、食後高血糖改善が記載されている。",
+    "GLP-1受容体作動薬およびGIP/GLP-1受容体作動薬の承認適応や製剤ごとの使用条件は、出題年当時および現在で製品・添付文書により異なり得るため、本文では日本糖尿病学会ガイドライン2024が扱う2型糖尿病治療の範囲に限定した。",
+    "グルカゴンによるヒトβ細胞インスリン分泌促進の研究は2023年に公表され、第120回の出題前に利用可能であった。これは高血糖クランプなどの条件付きの機序研究であり、グルカゴンの主たる血糖上昇作用を否定するものではない。",
+    "今回確認できた日本糖尿病学会の公開ガイドラインは2024年版であり、これより新しい版の本文は確認できなかった。そのため、薬剤の適応・使用条件については2024年版の記載範囲に限定した。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "糖尿病診療ガイドライン2024 第5章 血糖降下薬による治療（インスリンを除く）",
+      "url": "https://www.jds.or.jp/uploads/files/publications/gl2024/05.pdf",
+      "publisher": "一般社団法人日本糖尿病学会",
+      "kind": "guideline",
+      "points": "血糖降下薬の適応、GLP-1受容体作動薬の血糖依存性インスリン分泌促進・グルカゴン分泌抑制・空腹時および食後高血糖改善、GIP/GLP-1受容体作動薬の同様の作用、日本で使用可能な製剤と2型糖尿病治療上の位置づけ。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Basal insulin: beyond glycemia",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21680986/",
+      "publisher": "PubMed / Postgraduate Medicine",
+      "kind": "review",
+      "points": "インスリンによる骨格筋のグルコース取り込み、肝糖産生抑制、脂肪組織からの遊離脂肪酸放出抑制、アミノ酸の蛋白への取り込み促進。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Insulin action in hyperthyroidism: a focus on muscle and adipose tissue",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20519325/",
+      "publisher": "PubMed / Endocrine Reviews",
+      "kind": "review",
+      "points": "インスリンによる骨格筋グルコース取り込み、筋グリコーゲン合成、食後の脂肪分解抑制についての生理学的対比。"
+    },
+    {
+      "id": "SRC4",
+      "title": "A Review of Recent Findings on Meal Sequence: An Attractive Dietary Approach to Prevention and Management of Type 2 Diabetes",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32825124/",
+      "publisher": "PubMed / Nutrients",
+      "kind": "review",
+      "points": "食事に反応したGLP-1およびGIP分泌、インクレチンとインスリン・グルカゴン分泌の関係、食後血糖変動。"
+    },
+    {
+      "id": "SRC5",
+      "title": "New insights into sympathetic regulation of glucose and fat metabolism",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10855527/",
+      "publisher": "PubMed / Diabetologia",
+      "kind": "review",
+      "points": "アドレナリンによる肝糖産生促進、インスリン分泌およびインスリン誘導性糖取り込みの抑制、カテコールアミンによる脂肪分解促進。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Insulin signaling in health and disease",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7773347/",
+      "publisher": "PubMed Central / Journal of Clinical Investigation",
+      "kind": "review",
+      "points": "インスリンによる肝糖新生・肝糖産生の抑制、肝グリコーゲン合成促進、骨格筋を含む組織でのグルコース取り込みとグリコーゲン蓄積、脂肪組織での脂肪分解抑制。"
+    },
+    {
+      "id": "SRC7",
+      "title": "The Importance of Intra-Islet Communication in the Function and Plasticity of the Islets of Langerhans during Health and Diabetes",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11012451/",
+      "publisher": "PubMed Central / International Journal of Molecular Sciences",
+      "kind": "review",
+      "points": "膵δ細胞由来ソマトスタチンが膵β細胞のインスリン分泌および膵α細胞のグルカゴン分泌を傍分泌的に抑制すること。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Incretin hormones and obesity",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7617301/",
+      "publisher": "PubMed Central / The Journal of Physiology",
+      "kind": "review",
+      "points": "GIPが主に近位小腸K細胞、GLP-1が腸管L細胞から分泌されること、栄養摂取に応答するインクレチン産生腸内分泌細胞の生理。"
+    },
+    {
+      "id": "SRC9",
+      "title": "The Effect of Glucagon-Like Peptide 1 Receptor Blockade on Glucagon-Induced Stimulation of Insulin Secretion",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36562995/",
+      "publisher": "PubMed / Diabetes",
+      "kind": "primary human study",
+      "points": "非糖尿病者を対象とした高血糖クランプおよびグルカゴン負荷研究。GLP-1受容体遮断によりインスリン分泌応答が低下し、ヒトでグルカゴンがGLP-1受容体を介してβ細胞を部分的に刺激し得ることを示す。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（公開情報源を実取得して確認、人間による十分な検証は未実施）"
+}

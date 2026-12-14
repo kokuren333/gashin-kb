@@ -1,0 +1,310 @@
+{
+  "conceptId": "lipid-profile-testing-and-calculation",
+  "nameJa": "脂質検査とLDLコレステロール計算",
+  "nameEn": "Lipid Profile Testing and LDL Cholesterol Calculation",
+  "questionIds": [
+    "medical-111-C-025",
+    "medical-113-A-075"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "脂質検査の基本",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "脂質検査では、総コレステロール（TC）、トリグリセリド（TG）、HDLコレステロール（HDL-C）を測定し、LDLコレステロール（LDL-C）は計算値または直接測定値で評価する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "日本動脈硬化学会2022年版では、脂質検査は原則として10時間以上絶食した空腹時に行うが、スクリーニングや随時TGの評価では非空腹時採血も可能としている。空腹時であることを確認できない場合は随時採血として扱う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "空腹時とは基本的に10時間以上の絶食を指し、水や茶などカロリーを含まない飲料は摂取可能である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "食事の影響とTG",
+      "statements": [
+        {
+          "id": "C4",
+          "text": "TGは食事の影響を受けやすく、食後には上昇する。食後検体ではカイロミクロンが増加するため、空腹時検体に比べてTGの変動が大きい。採血前夜の飲酒はTG上昇を遷延させることがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "第111回問題のように朝食後約6時間で採血する場合は10時間以上の絶食を満たさず随時検体として扱う。設問の5項目のうち、食後カイロミクロン増加と食事内容の影響を最も直接に受ける選択肢はTGである。この設問への適用は、公式問題・正答（d）とガイドラインの一般則を区別して記録する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "日本動脈硬化学会2022年版の脂質異常症診断基準では、高TG血症は空腹時TG 150 mg/dL以上、または随時TG 175 mg/dL以上である。これらの基準は成人の脂質異常症評価に用いる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "TC、LDL-C、HDL-Cは日中に平均約5％低下するが、採血時間による影響はTGより小さい。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "急性心筋梗塞では血清脂質が低下し数週間低値が持続し得る。急性冠症候群ではヘパリン、輸液、血管拡張薬などの治療も脂質値に影響し得るため、脂質評価は原則として入院時に行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "LDLコレステロールの計算",
+      "statements": [
+        {
+          "id": "C9",
+          "text": "Friedewald式は、LDL-C＝TC－HDL-C－TG/5（単位はいずれもmg/dL）である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "Friedewald式の適用条件は、空腹時採血で、かつTG 400 mg/dL未満である。食後・随時検体ではカイロミクロン増加によりTGが変動するため、この条件を満たさず、原則としてこの式によるLDL-C算出は行わない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "TGが400 mg/dL以上、または随時採血の場合は、non-HDL-Cまたは直接法LDL-Cを用いる。ただしTG 600 mg/dL以上ではカイロミクロンやVLDL由来コレステロールの寄与が無視できず、non-HDL-Cの信頼性が担保できないため、他の方法での評価を考慮する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "第113回問題では、LDL-C＝250－80－120/5＝250－80－24＝146 mg/dLとなるため、解答は146 mg/dLである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "non-HDL-CはTC－HDL-Cで算出され、LDL-CだけでなくIDLやレムナントリポ蛋白などを含む。正常のカイロミクロンやVLDLのコレステロールも含むため、TG 600 mg/dL以上では信頼性が担保できず、HDL-C直接法の測定誤差も算出値に反映される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "直接法LDL-CとHDL-C",
+      "statements": [
+        {
+          "id": "C14",
+          "text": "直接法LDL-Cは食事による影響が基本的に少なく、随時採血でも測定可能である。TG 400 mg/dL以上でも測定自体は可能だが、TG 1,000 mg/dL以上では直接法LDL-Cの信頼性が低下し得るため、数値を無条件に信頼せず他の方法での評価を考慮する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "HDL-Cは現在ほとんど直接法で測定され、空腹時・随時のいずれの検体でも使用できる。ただしHDL-Cが20 mg/dL未満または120 mg/dL以上、HDL組成が著しく異なる胆汁うっ滞性肝障害などでは試薬間差が大きく、アポ蛋白などを併用する。Lp(a)が極端に高値の場合は一部がHDL-Cとして測り込まれることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "誤選択肢との対比",
+      "statements": [
+        {
+          "id": "C16",
+          "text": "HbA1cは過去約3か月の平均血糖を反映する検査であり、採血直前の朝食の影響を受けにくく、測定前の絶食も不要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "クレアチニンは腎機能評価に用いる血液検査であり、食後TGのような典型的な急性食後変動を評価する検査ではない。ただし肉の摂取で血清クレアチニンが一過性に上昇し得るため、食事内容による例外はある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "尿酸はプリン体の分解産物であり、食事内容の影響を受け得るが、第111回問題のように採血直前の食事の影響が最も明瞭に現れる脂質項目はTGである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC1"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "尿酸",
+      "points": "尿酸はプリン体の分解産物で、プリン体を多く含む食品や飲料の影響を受け得る。しかし、食後にカイロミクロン増加を介して明確に上昇し、脂質検査の採血条件を大きく左右する項目はTGである。",
+      "sourceIds": [
+        "SRC4",
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "HbA1c",
+      "points": "HbA1cは赤血球中の糖化ヘモグロビンを測定し、過去約3か月の平均血糖を反映する。採血直前の朝食の影響は小さく、HbA1c測定前の絶食は不要である。",
+      "sourceIds": [
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "クレアチニン",
+      "points": "クレアチニンは腎機能・糸球体濾過の評価に用いる。採血直前の朝食による影響を問う場合、TGのような食後変動の代表項目ではないが、肉の摂取では一過性上昇があり得るため、設問の食事内容まで含めると完全に無関係とはいえない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "LDLコレステロール",
+      "points": "LDL-CはFriedewald式ではTGを構成要素として含むため、食後TG上昇の間接的影響を受け、随時検体では式を用いない。一方、直接法LDL-Cは食事の影響が基本的に少なく随時採血で測定可能だが、TG 1,000 mg/dL以上では信頼性が低下し得る。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "Friedewald式とnon-HDL-C",
+      "points": "Friedewald式はLDL-C＝TC－HDL-C－TG/5で、空腹時かつTG 400 mg/dL未満で用いる。随時採血またはTG 400 mg/dL以上ではnon-HDL-Cまたは直接法LDL-Cを用いるが、TG 600 mg/dL以上ではnon-HDL-C、TG 1,000 mg/dL以上では直接法LDL-Cの信頼性にも限界がある。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第111回は2017年、第113回は2019年の出題であり、当時の根拠として日本動脈硬化学会『動脈硬化性疾患予防ガイドライン2017年版』（2017）および『動脈硬化性疾患予防ガイドライン2012年版』（2012）を特定する。両版の成人診断基準では空腹時TG 150 mg/dL以上を高TG血症とし、Friedewald式は空腹時かつTG 400 mg/dL未満で用いる枠組みが中心だった。",
+    "本調査で確認した日本動脈硬化学会の現行の包括的予防ガイドラインは『動脈硬化性疾患予防ガイドライン2022年版』であり、公式刊行物ページでは2022年版の初版・第2版と正誤表を確認できた。日本動脈硬化学会は別刊行物として『動脈硬化性疾患予防のための脂質異常症診療ガイド2023年版』も公開しているが、2022年版を置き換える包括的予防ガイドラインとは区別した。",
+    "2022年版では、空腹時を基本的に10時間以上の絶食と定義し、空腹時であることが確認できない場合を随時と扱う。随時TG 175 mg/dL以上という基準が追加されたため、現在は非空腹時TGの臨床的利用も認められるが、Friedewald式によるLDL-C算出は空腹時かつTG 400 mg/dL未満に限定される。",
+    "第113回問題のTG 120 mg/dLは400 mg/dL未満で、12時間絶食後の採血であるため、Friedewald式を適用できる条件を満たす。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "動脈硬化性疾患予防ガイドライン2022年版 第2章 動脈硬化性疾患予防のための包括的リスク評価",
+      "url": "https://www.j-athero.org/jp/jas_gl2022/",
+      "publisher": "日本動脈硬化学会",
+      "kind": "guideline",
+      "points": "空腹時の定義、脂質検査の採血条件、前夜飲酒、急性冠症候群での入院時評価、食後TG上昇、Friedewald式、TG 400 mg/dL以上・随時採血時のLDL-C評価、TG 600 mg/dL以上のnon-HDL-C信頼性低下、TG 1,000 mg/dL以上の直接法LDL-Cの信頼性低下、HDL-Cの極端値・胆汁うっ滞・Lp(a)の例外、脂質異常症の診断基準、non-HDL-Cの算出法を支持する。該当本文PDFは https://www.j-athero.org/jp/wp-content/uploads/publications/pdf/GL2022_s/02_230210.pdf。"
+    },
+    {
+      "id": "SRC2",
+      "title": "The A1C Test and Diabetes",
+      "url": "https://www.niddk.nih.gov/health-information/diagnostic-tests/a1c-test",
+      "publisher": "National Institute of Diabetes and Digestive and Kidney Diseases, NIH",
+      "kind": "official",
+      "points": "HbA1cが過去約3か月の平均血糖を反映し、検査前の絶食が不要であることを支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Creatinine Test",
+      "url": "https://medlineplus.gov/lab-tests/creatinine-test/",
+      "publisher": "MedlinePlus, U.S. National Library of Medicine",
+      "kind": "official",
+      "points": "血中クレアチニンが腎機能・糸球体濾過の評価に用いられることを支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Uric Acid Test",
+      "url": "https://medlineplus.gov/lab-tests/uric-acid-test/",
+      "publisher": "MedlinePlus, U.S. National Library of Medicine",
+      "kind": "official",
+      "points": "尿酸がプリン体の分解産物であり、食品・飲料中のプリン体との関連を有することを支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "冠動脈疾患一次予防ガイドライン（2023年改訂版）",
+      "url": "https://www.jstage.jst.go.jp/article/circj/advpub/0/advpub_CJ-23-0285/_html/-char/en",
+      "publisher": "日本循環器学会・日本心臓病学会ほか",
+      "kind": "guideline",
+      "points": "適切な絶食下かつTG 400 mg/dL未満でFriedewald式が妥当であり、随時検体では直接法LDL-Cまたはnon-HDL-Cを用いることを支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "動脈硬化性疾患予防ガイドライン2017年版",
+      "url": "https://www.j-athero.org/jp/publications/guideline/",
+      "publisher": "日本動脈硬化学会",
+      "kind": "guideline",
+      "points": "第111回出題時点の版として、成人の空腹時TG基準とFriedewald式の適用条件を照合するための書誌的な一次ページ。"
+    },
+    {
+      "id": "SRC7",
+      "title": "動脈硬化性疾患予防ガイドライン2012年版",
+      "url": "https://www.j-athero.org/jp/publications/guideline/",
+      "publisher": "日本動脈硬化学会",
+      "kind": "guideline",
+      "points": "第111回出題時点の旧版の変遷を特定するための学会公式刊行物ページ。本文PDFの現行公開URLは本調査で確認できなかったため、主張は版・診断枠組みの変遷の記録に限定する。"
+    },
+    {
+      "id": "SRC8",
+      "title": "第111回医師国家試験 問題・正答（C-25）",
+      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000188411.html",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "朝食5時30分、来院11時30分、最も朝食の影響を受ける項目の正答がトリグリセリド（d）であるという設問事実を支持する。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Creatinine",
+      "url": "https://www.kidney.org/kidney-topics/creatinine",
+      "publisher": "National Kidney Foundation",
+      "kind": "official",
+      "points": "クレアチニンが筋・蛋白代謝に由来する検査値であることを支持する。肉摂取による一過性変動そのものはこのページの主記載ではないため、設問比較では補助的・限定的な根拠として扱う。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-10",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

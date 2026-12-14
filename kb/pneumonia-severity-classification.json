@@ -1,0 +1,532 @@
+{
+  "conceptId": "pneumonia-severity-classification",
+  "nameJa": "肺炎の分類・重症度・院内肺炎",
+  "nameEn": "Pneumonia Classification, Severity and Hospital-Acquired Pneumonia",
+  "questionIds": [
+    "medical-114-B-024",
+    "medical-114-C-060",
+    "medical-115-D-065",
+    "medical-115-F-063",
+    "medical-116-F-013",
+    "medical-117-C-072",
+    "medical-120-D-060",
+    "medical-119-E-035"
+  ],
+  "sections": [
+    {
+      "type": "classification",
+      "title": "発症環境による分類（CAP・NHCAP・HAP・VAP）",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "市中肺炎（CAP）は病院外で日常生活をしている人に発症する肺炎で、医療・介護関連肺炎（NHCAP）と院内肺炎（HAP）を含まない。基礎疾患がないか軽微な人に起こることが多い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "NHCAPは医療ケアや介護を受けている人の肺炎で、長期療養病床・介護施設入所、90日以内の退院、介護を必要とする高齢者・身体障害者、通院での継続的血管内治療（透析・抗菌薬・化学療法・免疫抑制薬など）のいずれかを満たす、HAP以外の肺炎である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "HAPは入院48時間以上経過した患者に新たに出現した肺炎である。入院当日や48時間未満に発症した肺炎は原則HAPではなく、入院前から存在したCAPとして扱う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "人工呼吸器関連肺炎（VAP）は気管挿管下人工呼吸を開始して48時間以降に新たに発生した院内肺炎であり、HAPの一型として含まれる。米国ATS/IDSA 2016では非人工呼吸器関連HAPとVAPを分けて論じるが、VAPが院内発症である点は変わらない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "誤嚥性肺炎は発症環境の分類とは直交する病態概念で、CAP・NHCAP・HAPのいずれにも含まれうる。嚥下障害を背景に口腔・咽頭内容物を誤嚥して起こり、高齢者肺炎の大きな割合を占める。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "肺炎の診断は、新たな肺浸潤影に加え、発熱、咳嗽・喀痰、呼吸困難、頻呼吸、crackles、白血球増多やCRP上昇などの臨床・検査所見を組み合わせて行う。画像だけ、炎症反応だけでは確定しない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "severity",
+      "title": "重症度評価と入院判断",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "日本呼吸器学会のA-DROPはCAPの重症度指標で、Age（男性70歳以上・女性75歳以上）、Dehydration（BUN 21 mg/dL以上または脱水）、Respiration（SpO2 90％以下またはPaO2 60 Torr以下）、Orientation（意識障害）、Pressure（収縮期血圧90 mmHg以下）の各1点、計5点で評価する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "A-DROPは0点が軽症、1〜2点が中等症、3点が重症、4〜5点が超重症で、ショックがあれば点数にかかわらず超重症として扱う。治療の場は点数だけでなく、経口摂取、社会的背景、基礎疾患、敗血症の有無を合わせて決める。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "CURB-65は意識障害、尿素窒素上昇、呼吸数30/分以上、低血圧（収縮期90未満または拡張期60以下）、65歳以上の5項目である。A-DROPは呼吸数を酸素化（SpO2・PaO2）に置き換え、年齢基準を性別で分けた日本版である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "PSI（Pneumonia Severity Index）は年齢、併存疾患、バイタル、検査値など多項目で30日死亡リスクを5段階に分ける。ATS/IDSA 2019は入院判断に臨床判断と併せたPSIの使用をCURB-65より優先して推奨するが、項目が多く煩雑である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "ATS/IDSAの重症CAP基準は大基準（昇圧薬を要する敗血症性ショック、人工呼吸を要する呼吸不全）の1つ、または小基準（呼吸数30以上、PaO2/FiO2 250以下、多葉性浸潤、意識障害、BUN 20以上、白血球4,000未満、血小板10万未満、低体温、大量輸液を要する低血圧）の3つ以上である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "HAPの重症度には日本呼吸器学会のI-ROADが用いられ、免疫不全（悪性腫瘍・免疫抑制状態）、呼吸不全、意識障害、年齢、脱水を評価する。HAPでは基礎疾患と免疫状態が予後を大きく左右する点がCAPと異なる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "57歳男性で意識障害（JCS I-3）、口腔内・皮膚乾燥による脱水、SpO2 90％（room air）があれば、年齢と血圧が基準外でもA-DROP 3点の重症であり入院が必要である。発熱・頻脈やcrackles自体はA-DROP項目ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathogens",
+      "title": "原因微生物とGram染色",
+      "statements": [
+        {
+          "id": "C14",
+          "text": "日本の成人CAPでは肺炎球菌が最も多い原因菌で、次いでインフルエンザ菌、マイコプラズマなどが続く。日本のメタ解析では肺炎球菌約20％、インフルエンザ菌約11％、マイコプラズマ約7.5％で、原因不明も約44％あった。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "喀痰Gram染色で好中球に貪食されたGram陽性双球菌（短い連鎖）は肺炎球菌を示唆する。膿性痰、高熱、白血球・CRP著明高値、限局したcoarse cracklesと浸潤影を伴えば細菌性CAPとして典型的である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "インフルエンザ菌はGram陰性短桿菌（球桿菌）、モラクセラ・カタラーリスはGram陰性双球菌、黄色ブドウ球菌はブドウの房状のGram陽性球菌として見える。マイコプラズマは細胞壁を持たずGram染色では染まらない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "HAP・VAPでは肺炎球菌よりも黄色ブドウ球菌（MRSAを含む）、緑膿菌、クレブシエラなどの腸内細菌目細菌、アシネトバクターなど耐性菌を含むGram陰性桿菌の比重が高い。施設ごとのアンチバイオグラムと耐性菌リスクで経験的治療を決める。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "NHCAPでも肺炎球菌は最多の原因菌の一つだが、CAPより高齢・併存疾患が多く、多剤耐性菌の検出頻度と死亡率が高い。ただしNHCAPという分類だけで一律に広域抗菌薬が必要なわけではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "血液培養2セットから同一菌が検出されれば汚染ではなく真の菌血症として扱う。術後3日目の発熱・低血圧・頻呼吸・片側cracklesにクレブシエラ菌血症を伴えば、院内肺炎による敗血症をまず考える。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "hospital_acquired",
+      "title": "院内肺炎の特徴",
+      "statements": [
+        {
+          "id": "C20",
+          "text": "HAP患者は基礎疾患、術後状態、免疫能低下、嚥下障害、医療デバイスなどを背景に持つことが多く、CAPより予後が悪い。死亡率がNHCAPより低いとはいえない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "術後肺炎はHAPの代表で、麻酔・疼痛・臥床による換気低下と誤嚥、気道クリアランス低下が発症に関与する。発熱に加え頻呼吸、頻脈、低血圧、呼吸音減弱やcracklesがあれば胸部画像と培養で肺炎を検索する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "HAPの経験的抗菌薬は重症度、耐性菌リスク（過去90日の静注抗菌薬、長期入院、免疫抑制、活動性低下など）、地域・施設の耐性状況で決め、培養結果と臨床経過で狭域化（de-escalation）する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "気道検体から分離された菌がすべて起炎菌とは限らない。喀痰培養は口腔内常在菌や定着菌を拾いやすく、Gram染色の貪食像、菌量、臨床経過への反応と合わせて判断する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "呼吸器検体からのカンジダ分離は通常定着であり、カンジダ肺炎はまれである。IDSAは呼吸器分泌物からのカンジダ検出だけでは抗真菌薬治療を通常必要としないと強く推奨する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "aspiration_elderly",
+      "title": "誤嚥性肺炎と高齢者肺炎",
+      "statements": [
+        {
+          "id": "C25",
+          "text": "誤嚥性肺炎のリスクには、認知症や脳血管障害による認知・嚥下機能低下、食事・飲水時のむせ、口腔内衛生不良、体重減少・フレイル、ADL低下、意識障害、鎮静薬などがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "ACE阻害薬はサブスタンスPの分解を抑えて嚥下反射・咳反射を改善し、誤嚥性肺炎のリスクを下げる方向に働くとされる。したがってACE阻害薬内服は誤嚥性肺炎悪化の要因としては考えにくい。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "高齢者の肺炎は発熱や咳嗽が目立たず、食欲低下、元気のなさ、意識レベルの低下、ADL低下、転倒など非特異的症状で現れることがある。喀痰、頻呼吸、crackles、炎症反応上昇があれば胸部X線撮影が次の一手になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "誤嚥性肺炎の治療は抗菌薬だけでなく、口腔ケア、嚥下評価、体位・食事形態の調整、リハビリテーション、ワクチンなど多職種の包括的対応と再発予防が重要である。広域抗菌薬が常に必要なわけではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "誤嚥性肺炎でアンピシリン/スルバクタム開始後に解熱し全身状態が改善している場合、喀痰培養でMRSAやカンジダが分離されても、それだけで抗MRSA薬や抗真菌薬を追加したりカルバペネムへ変更したりせず、現在の治療を継続して経過と感受性をみるのが適切である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "signs",
+      "title": "症候と疾患の対応（ばち指など）",
+      "statements": [
+        {
+          "id": "C30",
+          "text": "ばち指は肺癌、間質性肺疾患（特発性肺線維症など）、気管支拡張症・肺膿瘍・膿胸などの慢性化膿性肺疾患、嚢胞性線維症、チアノーゼ性心疾患など慢性の低酸素・炎症・腫瘍に伴う所見であり、急性のマイコプラズマ肺炎の典型的症候ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "小顎などの頭蓋顔面形態は上気道狭窄を来し睡眠時無呼吸症候群の危険因子になる。サルコイドーシスでは結節性紅斑や丘疹・結節などの皮疹を認める。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "ARDSでは重度の低酸素血症によりチアノーゼを呈しうる。COPDでは呼気時の気道虚脱を防ぎ呼気を助けるため口すぼめ呼吸がみられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "CAP vs NHCAP vs HAP",
+      "points": "CAPは病院外の日常生活者、NHCAPは医療・介護を受けている人のHAP以外の肺炎、HAPは入院48時間以降の新規肺炎。発症場所と背景で原因菌・耐性菌リスク・予後が変わる。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "HAP vs VAP",
+      "points": "VAPは挿管・人工呼吸開始48時間以降のHAPで、HAPに含まれる。米国ガイドラインでは治療推奨を分けるため非VAPのHAPと区別して表記する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "入院48時間未満 vs 48時間以上",
+      "points": "48時間未満の発症は入院前感染（CAP）の可能性が高くHAPとしない。術後3日目の新規発熱・浸潤影は48時間を超えHAPに該当する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "A-DROP vs CURB-65",
+      "points": "どちらも5項目。A-DROPは呼吸数でなくSpO2/PaO2、年齢は男性70歳・女性75歳以上。CURB-65は呼吸数30以上、65歳以上、低血圧に拡張期60以下も含む。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "A-DROP vs PSI",
+      "points": "A-DROPは簡便で日本の実地臨床向け。PSIは多項目で死亡リスク予測に優れ入院判断に推奨されるが煩雑で、若年者の重症度を過小評価しうる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "重症度スコア vs 重症CAP基準",
+      "points": "A-DROP・CURB-65・PSIは死亡リスクと治療の場の判断、ATS/IDSA大・小基準はICU適応を含む重症CAPの定義に用いる。目的が異なる。",
+      "sourceIds": [
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "肺炎球菌 vs インフルエンザ菌・モラクセラ",
+      "points": "肺炎球菌はGram陽性双球菌、インフルエンザ菌はGram陰性短桿菌、モラクセラはGram陰性双球菌。Gram染色の色と形で鑑別できる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "細菌性肺炎 vs マイコプラズマ肺炎",
+      "points": "細菌性は膿性痰・高熱・白血球増多・限局性cracklesが典型的。マイコプラズマは乾性咳嗽が多く細胞壁がなくGram染色で見えず、βラクタム系が無効である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "CAPの原因菌 vs HAPの原因菌",
+      "points": "CAPは肺炎球菌が最多。HAPは黄色ブドウ球菌（MRSA含む）や緑膿菌・クレブシエラなどGram陰性桿菌、耐性菌の比重が高く、肺炎球菌が主要菌とはいえない。",
+      "sourceIds": [
+        "SRC5",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "起炎菌 vs 定着菌",
+      "points": "血液培養陽性や貪食像を伴う優位菌は起炎菌らしい。喀痰中のカンジダや、改善中に分離されたMRSAなどは定着・混入の可能性があり、培養結果だけで治療を広げない。",
+      "sourceIds": [
+        "SRC4",
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "誤嚥リスク因子 vs ACE阻害薬",
+      "points": "むせ、認知機能低下、口腔衛生不良、体重減少は誤嚥リスクを上げる。ACE阻害薬はサブスタンスPを介して嚥下・咳反射を改善し、リスクを下げる方向である。",
+      "sourceIds": [
+        "SRC7",
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "高齢者の典型的肺炎 vs 非特異的症状",
+      "points": "高齢者では発熱・咳嗽が乏しく、食欲低下、意識低下、ADL低下で現れることがある。cracklesと炎症反応があれば胸部X線を撮る。",
+      "sourceIds": [
+        "SRC1",
+        "SRC10"
+      ]
+    },
+    {
+      "topic": "ばち指の原因 vs 急性肺炎",
+      "points": "ばち指は肺癌・間質性肺疾患・慢性化膿性肺疾患など慢性疾患の所見。急性のマイコプラズマ肺炎とは結びつかない。COPD単独でもばち指は典型的でなく、あれば肺癌などを探す。",
+      "sourceIds": [
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "治療継続 vs 培養結果による拡大",
+      "points": "臨床的に改善している誤嚥性肺炎では、喀痰培養のMRSA・カンジダ分離だけで抗MRSA薬・抗真菌薬追加やカルバペネム変更をしない。悪化すれば再評価する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC8"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第114回（2020年）〜第117回（2023年）の出題時点では日本呼吸器学会『成人肺炎診療ガイドライン2017』が現行で、CAP・HAP・NHCAPの3分類、A-DROP、I-ROAD、耐性菌リスクと誤嚥リスクの評価が骨格であった。",
+    "2024年4月に『成人肺炎診療ガイドライン2024』が発刊され、第119回（2025年）・第120回（2026年）はその時代に当たる。2024年版は抗菌薬適正使用（狭域化）と高齢者・誤嚥性肺炎対策、ウイルス性肺炎を重視し、NHCAP分類は日本の医療制度に合うとして継続された。",
+    "米国ではATS/IDSA院内肺炎ガイドライン2016で医療ケア関連肺炎（HCAP）の概念が削除され、CAPガイドライン2019では入院判断にPSIが優先された。日本のNHCAPとは枠組みが異なるため、分類名をそのまま置換しない。",
+    "COVID-19流行（2020年以降）によりウイルス性肺炎と細菌性二次感染の鑑別、感染対策下での喀痰検査の扱いが重要になったが、A-DROPの項目やHAPの48時間定義などの骨格は変わっていない。",
+    "抗菌薬適正使用の流れで、培養で分離された定着菌（カンジダ、改善中のMRSAなど）を自動的に治療対象とせず、臨床経過に基づくde-escalationと狭域治療が強調されるようになった。第120回の誤嚥性肺炎の問題はこの考え方を問う。",
+    "肺炎球菌ワクチンやインフルエンザワクチンの普及、マイコプラズマのマクロライド耐性など原因菌の疫学は時代で変化するが、肺炎球菌がCAPの最多原因菌である点とGram染色所見の読み方は出題期間を通じて一貫している。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "成人肺炎診療ガイドライン2024",
+      "url": "https://jrs.or.jp/publication/file/adult_pneumonia_2024v5.pdf",
+      "publisher": "日本呼吸器学会",
+      "kind": "guideline",
+      "points": "CAP・NHCAP・HAP・VAPの定義（HAPは入院48時間以上、VAPは人工呼吸開始48時間以降）、NHCAP定義4項目、A-DROP、誤嚥性肺炎・高齢者肺炎、抗菌薬適正使用"
+    },
+    {
+      "id": "SRC2",
+      "title": "成人肺炎診療ガイドライン2017 ポケット版",
+      "url": "https://www.jrs.or.jp/publication/file/adult_pneumonia_p.pdf",
+      "publisher": "日本呼吸器学会",
+      "kind": "guideline",
+      "points": "CAP・NHCAP・HAPの分類、A-DROP（CURB-65準拠）、I-ROAD、耐性菌リスク、誤嚥リスク評価のフローチャート"
+    },
+    {
+      "id": "SRC3",
+      "title": "Diagnosis and Treatment of Adults with Community-acquired Pneumonia: ATS/IDSA Guideline 2019",
+      "url": "https://www.idsociety.org/practice-guideline/community-acquired-pneumonia-cap-in-adults",
+      "publisher": "American Thoracic Society / Infectious Diseases Society of America",
+      "kind": "guideline",
+      "points": "入院判断にPSIをCURB-65より優先、重症CAPの大基準・小基準、CAPの診断と治療"
+    },
+    {
+      "id": "SRC4",
+      "title": "Management of Adults With Hospital-acquired and Ventilator-associated Pneumonia: 2016 ATS/IDSA Guidelines",
+      "url": "https://www.idsociety.org/practice-guideline/hap_vap/",
+      "publisher": "Infectious Diseases Society of America / American Thoracic Society",
+      "kind": "guideline",
+      "points": "HAP・VAPの定義、HCAP概念の削除、MRSA・緑膿菌を含む原因菌、施設アンチバイオグラム、de-escalation"
+    },
+    {
+      "id": "SRC5",
+      "title": "Aetiological agents of adult community-acquired pneumonia in Japan: systematic review and meta-analysis. BMJ Open Respir Res 2023",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10533802/",
+      "publisher": "PMC / BMJ",
+      "kind": "primary",
+      "points": "日本の成人CAP原因菌：肺炎球菌20.0％、インフルエンザ菌10.8％、マイコプラズマ7.5％、原因不明44.1％"
+    },
+    {
+      "id": "SRC6",
+      "title": "Etiological analysis and epidemiological comparison among adult CAP and NHCAP patients in Okinawa, Japan. J Infect Chemother 2017",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28431934/",
+      "publisher": "PubMed",
+      "kind": "primary",
+      "points": "CAPとNHCAPで肺炎球菌が最多、NHCAPは高齢・併存疾患が多く予後因子が異なる"
+    },
+    {
+      "id": "SRC7",
+      "title": "Preventive strategies for aspiration pneumonia in elderly disabled persons. Tohoku J Exp Med 2005",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16082150/",
+      "publisher": "PubMed",
+      "kind": "review",
+      "points": "嚥下・咳反射はサブスタンスPが介在し、ACE阻害薬はその分解を抑えて反射を改善し肺炎リスクを下げる"
+    },
+    {
+      "id": "SRC8",
+      "title": "Clinical Practice Guideline for the Management of Candidiasis: 2016 Update by IDSA",
+      "url": "https://www.idsociety.org/practice-guideline/candidiasis",
+      "publisher": "Infectious Diseases Society of America",
+      "kind": "guideline",
+      "points": "呼吸器分泌物からのカンジダ分離は通常定着であり、抗真菌薬治療はまれにしか必要ない（強い推奨）"
+    },
+    {
+      "id": "SRC9",
+      "title": "Clubbed Fingers: Causes, Symptoms & Treatment",
+      "url": "https://my.clevelandclinic.org/health/diseases/23957-clubbed-fingers",
+      "publisher": "Cleveland Clinic",
+      "kind": "official",
+      "points": "ばち指の原因として気管支拡張症、嚢胞性線維症、特発性肺線維症、肺癌など慢性肺・心疾患が挙がる"
+    },
+    {
+      "id": "SRC10",
+      "title": "成人肺炎診療ガイドライン2024から読み解く高齢者肺炎. 日本老年医学会雑誌 2025",
+      "url": "https://www.jstage.jst.go.jp/article/geriatrics/62/1/62_62.1/_article/-char/ja",
+      "publisher": "J-STAGE / 日本老年医学会",
+      "kind": "review",
+      "points": "2024年版の主題は抗菌薬適正使用と高齢者肺炎、誤嚥性肺炎に広域抗菌薬は不要、口腔ケア・ワクチンの重要性、NHCAP継続の議論"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

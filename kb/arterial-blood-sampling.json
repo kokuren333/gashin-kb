@@ -1,0 +1,312 @@
+{
+  "conceptId": "arterial-blood-sampling",
+  "nameJa": "動脈採血",
+  "nameEn": "Arterial Blood Sampling",
+  "questionIds": [
+    "medical-117-E-012"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "動脈採血の目的と基本",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "動脈採血は、動脈血を採取して血液ガス分析を行う手技であり、動脈穿刺または留置動脈カテーテルから検体を採取する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "大腿動脈は太く触知しやすい一方、橈骨動脈より深く、側副血行が乏しく、感染・血腫などの合併症に注意を要するため、通常は橈骨動脈が優先される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "大腿動脈穿刺の手技",
+      "statements": [
+        {
+          "id": "C3",
+          "text": "成人の単回動脈血ガス採血で大腿動脈を選ぶ場合、通常は解剖学的ランドマークと拍動の触知で位置を同定する。低灌流などで拍動を触知しにくい場合や触診が困難な場合は、超音波ガイド下で血管の走行・内腔を画像で同定し、拍動の触知を必須条件としない。超音波ガイド下では画像に合わせて穿刺経路を調整する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "成人の動脈血ガス分析を目的とする単回の大腿動脈穿刺を、触診で血管を同定して行う基本手技では、皮膚に対しておおむね直角（90度）に進める方法が示される。ただし、この90度は大腿動脈の開放的な基本手技の目安であり、超音波ガイド下では血管の深さ・走行・針先を画像で確認しながら穿刺経路と角度を調整するため、角度を固定しない。既存の90度の直接根拠は単回採血ではなく成人の大腿動脈ライン留置手順であり、単回採血への適用は同様の穿刺部位・解剖学的手技に限って解釈する。橈骨動脈では45〜60度程度とする手技が一般的であり、穿刺部位により角度が異なる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "動脈血ガス採血用の針は18 Gを一律に選択するものではなく、穿刺部位・血管径・採血器具に応じた適切なサイズを選ぶ。WHO資料では20、23、25 Gなどの針を例示し、適切なサイズを選択するよう記載している。大腿動脈血採血の研究では22 G針が使用されている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "大腿動脈は血管後壁を貫通しないように穿刺し、血液の逆流またはフラッシュバックを確認する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "穿刺前には採血部位の皮膚感染、局所の血管病変や血管グラフトの有無、末梢循環と止血リスクを評価する。局所感染または病変・グラフトが疑われる部位は通常の第一選択にせず、必要性と代替部位を検討する。凝固異常または抗凝固薬使用は、単独で一律の絶対禁忌と断定せず、出血リスクに応じて圧迫時間と観察を強化し、施設手順・臨床判断に従う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "採血器具と抜針後の処置",
+      "statements": [
+        {
+          "id": "C8",
+          "text": "動脈血ガス用の自己充填式シリンジは、動脈圧によって自然に血液が入るため、穿刺後にシリンジへ十分な陰圧をかけて吸引する必要はない。WHOの手順でも、血液が流入した後にシリンジのプランジャーを引かないよう記載している。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "陰圧をかけないという原則は、動脈圧で自然に充満する自己充填式・あらかじめ適切な充填位置に設定された動脈血ガス用シリンジに対するものである。自己充填式でない器具では、器具の仕様と施設・検査室手順に従って必要な操作を行い、器具全般にプランジャー操作を禁止する意味ではない。低灌流などで自然流入が得られない場合も、強い陰圧を一般化せず、採血器具の使用説明と施設手順に従う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "抜針後は清潔なガーゼを穿刺部位に当て、直接圧迫して止血する。通常は2〜3分後に出血停止を確認するが、高血圧、出血性疾患、抗凝固薬使用では5分以上を要することがある。大腿動脈は橈骨動脈より深く、出血・血腫の観察と、必要に応じたより長い圧迫が必要である。圧迫しても出血が止まらない場合は圧迫を継続し、直ちに上級者・担当医へ連絡する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC4",
+            "SRC7",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "抜針後に穿刺部位を揉むのではなく、ガーゼによる直接圧迫で止血する。大腿動脈採血後には穿刺部周囲の血腫が生じうるため、出血・腫脹・血腫を観察する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "圧迫後も出血が続く、血腫が拡大する、疼痛・腫脹・末梢循環異常が出現する場合は、採血を完了したとして観察だけで終えず、圧迫を継続して担当医または上級者に緊急に報告し、施設の出血対応手順に従う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "採取した血液は空気曝露を避け、気泡があれば除去し、抗凝固薬と十分に混和して速やかに分析する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "合併症と検体品質",
+      "statements": [
+        {
+          "id": "C14",
+          "text": "動脈採血の合併症には疼痛、血腫、出血、血管攣縮、神経損傷、失神、血圧低下などがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "大腿動脈採血後のCT検査で、穿刺部周囲の小血腫が270例中128例（47.4%）に認められた研究がある。ただし、この研究では重篤化した症例はなく、一過性の動脈狭窄が認められた症例があった。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "18 G針",
+      "points": "18 Gを一律に選択するのは誤り。動脈血ガス採血では部位・血管径・器具に応じて針を選択し、WHO資料は20、23、25 Gなどを例示している。大腿動脈採血の研究では22 G針が使用された。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "目視による動脈確認",
+      "points": "動脈は通常、目視で走行を確認するのではなく、拍動を触知して位置を同定する。低灌流などで拍動が弱い、または触診が困難な場合は、超音波画像で血管の走行・内腔を同定し、拍動の触知を必須条件としない。超音波ガイド下では画像に合わせて針の経路を調整する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "穿刺角度",
+      "points": "成人の単回動脈血ガス採血で、触診により同定した大腿動脈を基本手技で穿刺する場合は皮膚に対しておおむね90度とする方法が示される。ただし、90度の直接根拠は成人の大腿動脈ライン留置手順であり、単回採血にそのまま一般化しない。超音波ガイド下では血管の深さ・走行・針先に応じて角度を調整する。一方、橈骨動脈では45〜60度程度とするため、動脈採血全般を同じ角度で行うわけではない。",
+      "sourceIds": [
+        "SRC5",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "シリンジへの陰圧",
+      "points": "自己充填式の動脈血ガス用シリンジは動脈圧で自然に充満するため、WHO手順でも血液流入後にプランジャーを引かない。これは自己充填式の条件に限る。自己充填式でない器具や、低灌流で自然流入しない場合は、器具の使用説明・施設手順に従い、プランジャーを引かないことを全器具に一般化しない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "穿刺部位を揉むこと",
+      "points": "抜針後は穿刺部位を揉まず、ガーゼを用いて直接圧迫止血する。動脈は静脈より出血圧が高く、血腫形成にも注意する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC3",
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "橈骨動脈採血との違い",
+      "points": "橈骨動脈は触知しやすく、尺骨動脈による側副血行があるため通常優先される。橈骨動脈穿刺では側副血行の評価を考慮し、穿刺角度も大腿動脈とは異なる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "穿刺前評価と止血リスク",
+      "points": "局所感染、血管病変、血管グラフトが疑われる部位は穿刺部位として通常選ばず、必要性と代替部位を検討する。凝固異常・抗凝固薬使用は一律の絶対禁忌とせず、出血リスクを踏まえて圧迫時間と観察を強化する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "抜針後の圧迫時間と異常時対応",
+      "points": "WHOは通常2〜3分後に止血を確認し、高血圧・出血性疾患・抗凝固薬使用では5分以上が必要なことがあるとしている。大腿動脈ではより長い圧迫を要しうる。圧迫しても出血が続く、血腫が拡大する、末梢循環異常がある場合は圧迫を継続して直ちに担当医・上級者へ連絡する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5",
+        "SRC7"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第117回（2023年）の出題時点の正答cは、成人の大腿動脈を基本的な触診手技で穿刺する場合の90度という手技上の目安として解釈できる。出題選択肢の判定は当時の標準的な手技教育の範囲で妥当だが、超音波ガイド下の現在の実務では血管画像に応じて角度を調整するため、90度を固定値として読むことはできない。",
+    "今回確認できたWHOの動脈採血手順は2010年版で、針として20、23、25 Gを例示し、自己充填式シリンジではプランジャーを引かず、通常2〜3分・出血リスクが高い場合は5分以上の圧迫を示している。現在も器具選択と圧迫時間は部位・器具・患者の出血リスクに応じて決めるという原則を確認できるが、最新の日本国内全国統一手技指針の本文は今回確認できなかった。",
+    "2016年のクロアチア臨床化学医学会の推奨は、CLSI GP43-A4およびC46-A2を基礎としており、自己充填式シリンジ、プランジャーを引かない採血、抜針後の直接圧迫、空気曝露回避を示している。",
+    "超音波ガイド下の血管確認は、今回確認した成人動脈ライン手順でも触診と並ぶ方法として記載されている。これは単回動脈血ガス採血の全国統一指針ではなく、現在の器具選択・超音波利用の普及度を定量化する資料ではないため、普及率や全国標準とは断定しない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "WHO Guidelines on Drawing Blood: Best Practices in Phlebotomy, Chapter 5: Arterial Blood Sampling",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK138661/",
+      "publisher": "World Health Organization",
+      "kind": "official",
+      "points": "動脈採血の適応、穿刺部位、拍動の触知、針サイズ、自己充填式シリンジ、プランジャーを引かない採血、抜針後の直接圧迫、合併症を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Blood gas testing and related measurements: National recommendations on behalf of the Croatian Society of Medical Biochemistry and Laboratory Medicine",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5082214/",
+      "publisher": "Croatian Society of Medical Biochemistry and Laboratory Medicine / Biochemia Medica",
+      "kind": "society",
+      "points": "動脈採血部位の特徴、自己充填式シリンジ、動脈圧による自然充填、抜針後のガーゼ圧迫、血腫などの合併症、検体の空気曝露回避を支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Hematoma after femoral arterial blood sampling: incidence, imaging features, and course of hematoma",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22446370/",
+      "publisher": "Fukushima Medical University / Journal of Computer Assisted Tomography",
+      "kind": "primary",
+      "points": "大腿動脈採血で22 G針を使用した研究であり、穿刺後血腫の頻度と経過を支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Blood gas analysis for bedside diagnosis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3961885/",
+      "publisher": "International Journal of Emergency Medicine",
+      "kind": "review",
+      "points": "動脈採血部位の優先順位、橈骨動脈の触知、23〜25 G針、抜針後の直接圧迫、検体中の気泡回避を支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Arterial Line Placement (Adult), Standardized Procedure SP017",
+      "url": "https://health.ucsd.edu/globalassets/content/for-health-care-professionals/medical-staff/standardized-procedures/sp017-arterial-line-placement-adult.pdf",
+      "publisher": "University of California San Diego Health",
+      "kind": "official",
+      "points": "成人動脈ライン留置について、動脈の位置を超音波または触診で確認し、橈骨動脈は45〜60度、大腿動脈は90度で穿刺する手技を支持する。単回の動脈血ガス採血を直接対象とする文書ではないため、90度の根拠は同じ成人大腿動脈穿刺の基本手技に限定して解釈する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Arterial Blood Sampling",
+      "url": "https://ebm.one/en/chapter/b31.iv.24.5.3.3.-arterial-blood-sampling",
+      "publisher": "Evidence-Based Medicine One",
+      "kind": "review",
+      "points": "大腿動脈穿刺を皮膚に対して90度で行う手技、および大腿・上腕動脈での針径の目安を支持する。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Arterial Puncture, Policy 7.3.39",
+      "url": "https://www.utmb.edu/policies_and_procedures/Non-IHOP/Respiratory/Respiratory_Care_Services/07.03.39%20Arterial%20Puncture.pdf",
+      "publisher": "University of Texas Medical Branch",
+      "kind": "official",
+      "points": "動脈採血後の直接圧迫止血と、大腿動脈採血ではより長時間の圧迫を要することを支持する。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

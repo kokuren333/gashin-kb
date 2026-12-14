@@ -1,0 +1,530 @@
+{
+  "conceptId": "aneurysmal-subarachnoid-hemorrhage-diagnosis",
+  "nameJa": "脳動脈瘤破裂によるくも膜下出血の診断",
+  "nameEn": "Diagnosis of Aneurysmal Subarachnoid Hemorrhage",
+  "questionIds": [
+    "medical-112-E-036",
+    "medical-114-B-034",
+    "medical-115-B-029",
+    "medical-117-B-039",
+    "medical-120-A-038"
+  ],
+  "sections": [
+    {
+      "type": "definition_presentation",
+      "title": "定義・臨床像",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "くも膜下出血はくも膜と軟膜の間のくも膜下腔への出血であり、非外傷性（自発性）では破裂脳動脈瘤が最も多く、嚢状（ベリー）動脈瘤が約85％を占める。40〜65歳に多い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "典型像は数秒〜数分でピークに達する突然の激しい頭痛（雷鳴頭痛、人生最悪の頭痛）で、悪心・嘔吐、意識消失・意識障害、痙攣を伴いうる。頭痛の強さだけでなく発症様式とピークまでの時間が重要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "項部硬直などの髄膜刺激徴候は血性髄液による化学性髄膜炎で生じ、発症直後には欠くことがあり24時間以内に明らかになる。したがって来院時に項部硬直がなくてもくも膜下出血を否定できない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "発熱、軽度白血球増多、CRP上昇は発症後数日間の化学性髄膜炎・全身反応でもみられうるため、それだけで細菌性髄膜炎や感染症と決めつけず、突然発症の経過とCT所見を優先する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "警告頭痛（センチネル頭痛）は本格的破裂の数日前〜数週間前に軽い頭痛として現れることがあり、鎮痛薬で一時的に軽快しても持続・再燃する頭痛は見逃しの原因になる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "再出血リスクは発症24時間以内が最も高く、診断遅延は予後を悪化させるため、疑えば迅速に専門施設で診断・治療へ進める。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "ct_lumbar_puncture",
+      "title": "頭部CT・髄液検査による出血の確認",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "疑い例の第一検査は緊急の頭部単純CTであり、くも膜下腔（脳底槽・Sylvius裂・脳溝など）に高吸収の血液を認めればくも膜下出血と診断する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "CTの診断精度は発症6時間以内が最も高く、この時間内に放射線科医が陰性と判定すれば通常腰椎穿刺はルーチンには行わず他疾患を考える。少量出血や高度貧血では血液が等吸収となり偽陰性になりうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "発症から時間がたつほどCT感度は低下するため、6時間を超えてCT陰性でも疑いが残れば腰椎穿刺を考慮する。日本ガイドライン2021もCTで検出できなければMRIまたは腰椎穿刺が妥当とする。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "腰椎穿刺でキサントクロミー（赤血球分解によるビリルビンで髄液上清が黄色調）を分光光度法で認めればくも膜下出血を支持する。ビリルビン生成には時間を要するため、診断目的の穿刺は発症から少なくとも12時間あけることが推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "血性髄液は外傷性穿刺でも生じる。連続分画で赤血球数が減少すれば外傷性穿刺が疑われ、キサントクロミーや変形・溶血した赤血球は穿刺前の出血を示唆する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "CTで出血が確認できている場合や頭蓋内圧亢進が疑われる場合、腰椎穿刺は髄液圧低下で動脈瘤を塞ぐ血栓のタンポナーデを解き再出血を招きうるため行わない。次は出血源検索である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "vascular_imaging_site",
+      "title": "出血源検索・動脈瘤部位",
+      "statements": [
+        {
+          "id": "C13",
+          "text": "くも膜下出血が確定したら遅滞なくCT血管撮影（CTA）で出血源を同定し治療方針を決める。CTAで動脈瘤があり血腫分布が破裂と合致すれば動脈瘤性くも膜下出血と診断する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "脳血管造影検査（カテーテル血管撮影、DSA）は動脈瘤の部位・形状・頸部を最も詳細に評価でき、CTAで原因が分からず動脈瘤が疑われる場合や血管内治療計画に用いる。MRAも代替となりうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "初回検査で血管異常が見つからなくても、時期をおいて再検査することが妥当である。複数動脈瘤が約20％にあり、両側頸動脈系と椎骨動脈系の評価が必要になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "動脈瘤の好発部位はWillis動脈輪の分岐部で、前交通動脈、内頸動脈（とくに後交通動脈分岐部）、中大脳動脈分岐部など前循環に多く、後循環は比較的少ない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "破裂部位は血腫分布から推定できるが、最終的には血管画像で確定する。Sylvius裂の血腫は中大脳動脈瘤、縦裂・前頭葉内血腫は前交通・前大脳動脈瘤、後頭蓋窩優位は椎骨・脳底動脈系を考える手がかりになる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "破裂動脈瘤は再出血予防に早期に閉鎖（開頭クリッピングまたは血管内コイル塞栓）する。日本ガイドライン2021ではWFNS I〜IIIで発症72時間以内の治療が妥当とされ、AHA 2023では可能な限り早期、望ましくは24時間以内が強調される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "oculomotor_palsy",
+      "title": "動眼神経麻痺と内頸動脈―後交通動脈瘤",
+      "statements": [
+        {
+          "id": "C19",
+          "text": "動眼神経麻痺では眼瞼下垂、複視・眼球運動障害（完全麻痺では眼球が下外方へ偏位）が生じ、副交感線維障害を伴えば同側瞳孔散大と対光反射消失を来す。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "瞳孔散大を伴う急性動眼神経麻痺の最も危険な原因は動脈瘤による圧迫であり、古典的部位は内頸動脈―後交通動脈分岐部である。動眼神経は後交通動脈の外側を走行し近接する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "内頸動脈―後交通動脈分岐部瘤に伴う動眼神経麻痺は、くも膜下出血によるものと、出血によらない圧迫・警告症状として破裂前に現れるものがある。数日前からの複視・軽度眼瞼下垂に続く雷鳴頭痛は破裂の警告と読む。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "瞳孔が保たれる動眼神経麻痺は微小血管性虚血（糖尿病・高血圧など）で多いのに対し、瞳孔障害を伴う場合は圧迫性病変、とくに後交通動脈瘤を緊急に除外する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "突然の激しい頭痛に同側の眼瞼下垂・瞳孔散大・対光反射消失が合併すれば、片麻痺がなくても脳動脈瘤破裂を最優先に考え、単純CTと血管画像へ進める。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "differential",
+      "title": "鑑別診断",
+      "statements": [
+        {
+          "id": "C24",
+          "text": "髄膜炎は発熱、項部硬直、意識障害を伴いうるが、通常は感染症状が先行し数秒でピークに達する雷鳴頭痛や瞳孔散大を伴う動眼神経麻痺では説明できない。髄液培養はCTでくも膜下出血が示された症例の次の検査ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "片頭痛は反復性で4〜72時間持続し悪心・光過敏を伴いうるが、初発の突然の激しい頭痛、持続する頭痛、項部硬直、動眼神経麻痺がある場合は片頭痛と決めつけず二次性頭痛を除外する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "緊張型頭痛は圧迫感・締めつけ感を主体とする軽〜中等度の頭痛で、突然の激痛、嘔吐、意識障害、瞳孔異常を説明しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "脳梗塞は通常、片麻痺・言語障害などの巣症状が主であり、雷鳴頭痛と髄膜刺激徴候、CTのくも膜下腔高吸収は梗塞ではなく出血を示す。拡散強調像は急性期梗塞の評価に有用だが、出血源検索の代わりにはならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "脳幹出血は意識障害、呼吸異常、瞳孔異常、四肢麻痺などを来し血腫は脳実質内にある。急性硬膜下血腫は多くが外傷後で、CTでは硬膜下腔の三日月状血腫を示し、脳底槽・脳溝に沿うくも膜下血腫とは分布が異なる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pitfalls_next_steps",
+      "title": "見落とし回避・次の検査の選び方",
+      "statements": [
+        {
+          "id": "C29",
+          "text": "意識清明、項部硬直なし、頭痛が少し軽快した、鎮痛薬が効いた、といった所見はくも膜下出血を否定しない。発症様式が突然であればCT所見と合わせて判断する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "CTでくも膜下出血が示された4日目の症例では、次に行うべきは脳血管造影検査（実臨床ではCTAを含む血管画像）による破裂動脈瘤の同定であり、脳波、髄液培養、拡散強調像、インフルエンザ迅速検査ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "脳波は痙攣・意識障害の評価に用いる検査で、くも膜下出血の出血源同定にはならない。インフルエンザ迅速抗原検査も突然頭痛と項部硬直、CT出血所見の説明にはならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "診断確定後は安静、鎮痛・鎮静、血圧管理で再出血を防ぎながら、クリッピングかコイル塞栓かを患者・動脈瘤の条件で専門医が決める。侵襲的検査・処置は再出血回避の観点で慎重に行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "くも膜下出血 vs 髄膜炎",
+      "points": "SAHは数秒でピークの雷鳴頭痛、嘔吐、CTでくも膜下腔高吸収。髄膜炎は発熱・感染先行が中心で、瞳孔散大を伴う動眼神経麻痺やCT出血は説明できない。項部硬直は両者でみられうる。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "くも膜下出血 vs 片頭痛",
+      "points": "片頭痛は反復性・4〜72時間・悪心光過敏。初発の突然激痛、持続、項部硬直、神経所見があればSAHを除外するまで片頭痛としない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "くも膜下出血 vs 緊張型頭痛",
+      "points": "緊張型は締めつけ感の軽〜中等度。雷鳴頭痛、嘔吐、意識障害、瞳孔異常は緊張型では説明できない。",
+      "sourceIds": [
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "くも膜下出血 vs 脳梗塞",
+      "points": "梗塞は巣症状が主で拡散強調像が高信号。SAHは雷鳴頭痛・髄膜刺激とCTくも膜下腔高吸収が主で、次は血管画像。",
+      "sourceIds": [
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "くも膜下出血 vs 脳幹出血",
+      "points": "脳幹出血は脳実質内血腫で意識・呼吸・瞳孔・四肢の重篤な障害。SAH血腫は脳底槽・脳溝に沿う。",
+      "sourceIds": [
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "くも膜下出血 vs 急性硬膜下血腫",
+      "points": "硬膜下血腫は外傷後が多く硬膜下腔の三日月状血腫。SAHはくも膜下腔に沿う高吸収で動脈瘤破裂を考える。",
+      "sourceIds": [
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "CT陽性後の血管造影 vs 腰椎穿刺・髄液培養",
+      "points": "CTで出血確定後は出血源検索（CTA/DSA）。腰椎穿刺は再出血リスクがあり、培養は髄膜炎評価で次の検査ではない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "CT陰性6時間以内 vs 6時間超",
+      "points": "6時間以内陰性は精度が高く通常LP不要。6時間超陰性で疑い残ればLP（12時間以降のキサントクロミー）やMRIを考える。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "血性髄液 vs 外傷性穿刺",
+      "points": "連続分画で赤血球減少は外傷性穿刺疑い。キサントクロミーは穿刺前出血を示唆する。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "瞳孔散大を伴う動眼神経麻痺 vs 瞳孔温存型",
+      "points": "瞳孔障害ありは圧迫性、とくにIC-PC瘤を緊急除外。瞳孔温存は微小血管性虚血で多い。",
+      "sourceIds": [
+        "SRC6",
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "脳動脈瘤 vs Bell麻痺",
+      "points": "Bell麻痺は顔面神経麻痺で閉眼障害・口角下垂が主、眼瞼挙上筋は顔面神経支配でないため真の眼瞼下垂・瞳孔散大・複視は説明できない。",
+      "sourceIds": [
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "脳動脈瘤 vs 重症筋無力症",
+      "points": "MGは易疲労性・日内変動のある眼瞼下垂・複視で瞳孔は保たれる。突然頭痛と瞳孔散大・対光反射消失は動脈瘤を考える。",
+      "sourceIds": [
+        "SRC6",
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "脳動脈瘤 vs Horner症候群",
+      "points": "Hornerは交感神経障害で縮瞳・軽度眼瞼下垂・発汗低下。瞳孔散大は逆であり動眼神経麻痺を示す。",
+      "sourceIds": [
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "内頸動脈瘤 vs 前・中大脳動脈瘤",
+      "points": "複視・眼瞼下垂の前駆はIC-PC瘤を示唆。前交通・前大脳や中大脳動脈瘤では動眼神経麻痺は典型的でなく、血腫分布と血管画像で確定する。",
+      "sourceIds": [
+        "SRC7",
+        "SRC10"
+      ]
+    },
+    {
+      "topic": "内頸動脈瘤 vs 後大脳・椎骨動脈瘤",
+      "points": "後循環瘤は比較的少なく後頭蓋窩血腫や脳幹症状が手がかり。瞳孔散大を伴う動眼神経麻痺の古典的部位はIC-PC分岐部である。",
+      "sourceIds": [
+        "SRC6",
+        "SRC10"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第112回（2018年）時点では脳卒中治療ガイドライン2015とAHA/ASA 2012が現行で、CTで出血を確認したら血管撮影で出血源を探すという骨格は既に確立していた。",
+    "第114回（2020年）・第115回（2021年2月）は日本脳卒中学会ガイドライン2021（2021年7月刊行）より前であり、雷鳴頭痛＋動眼神経麻痺、CTのくも膜下血腫という読み方は旧版でも変わらない。",
+    "第117回（2023年）時点では日本ガイドライン2021が現行で、CTで検出できなければMRIまたは腰椎穿刺、初回陰性なら再検査、という推奨が明記されていた。NICE NG228は2022年11月、AHA 2023は同年に公表された。",
+    "第120回（2026年）時点では日本ガイドライン2021〔改訂2023〕〔改訂2025〕、AHA/ASA 2023、NICE NG228が参照枠となり、CTAを遅滞なく行い、動脈瘤閉鎖は可能な限り早期（AHAは望ましくは24時間以内、日本はWFNS I〜IIIで72時間以内が妥当）という時間意識が強まっている。",
+    "検査の主役は時代とともにカテーテル脳血管造影単独からCTA先行＋必要時DSAへ移ったが、国試で『次に行うべき検査』として脳血管造影検査が正答になる論理（出血確定後は出血源同定）は不変である。発症6時間以内のCT陰性の扱いと12時間以降のキサントクロミー評価も近年の指針で明文化された。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Japan Stroke Society Guideline 2021 for the Treatment of Stroke",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9615334/",
+      "publisher": "Japan Stroke Society / International Journal of Stroke (PMC)",
+      "kind": "guideline",
+      "points": "くも膜下出血章: 迅速な専門的診断治療、CTで検出できなければMRIまたは腰椎穿刺、安静・鎮痛・降圧、初回陰性時の再検査、WFNS I〜IIIで72時間以内の開頭術/血管内治療"
+    },
+    {
+      "id": "SRC2",
+      "title": "2023 Guideline for the Management of Patients With Aneurysmal Subarachnoid Hemorrhage",
+      "url": "https://www.ahajournals.org/doi/10.1161/STR.0000000000000436",
+      "publisher": "American Heart Association / American Stroke Association",
+      "kind": "guideline",
+      "points": "2012年版を置換。破裂動脈瘤は再出血予防に早期、望ましくは24時間以内に完全閉鎖を目指す。診断・管理の現行推奨"
+    },
+    {
+      "id": "SRC3",
+      "title": "Subarachnoid haemorrhage caused by a ruptured aneurysm: diagnosis and management (NG228)",
+      "url": "https://www.nice.org.uk/guidance/ng228/chapter/recommendations",
+      "publisher": "National Institute for Health and Care Excellence",
+      "kind": "guideline",
+      "points": "雷鳴頭痛は1〜5分でピーク、項部硬直・羞明・嘔吐・意識/巣症状、緊急単純CT、6時間以内陰性では通常LPなし、6時間超陰性ではLP考慮・12時間以降、キサントクロミー、確定後は遅滞なくCTA、陰性で疑い残ればDSA/MRA"
+    },
+    {
+      "id": "SRC4",
+      "title": "Subarachnoid Hemorrhage",
+      "url": "https://www.msdmanuals.com/professional/neurologic-disorders/stroke/subarachnoid-hemorrhage",
+      "publisher": "MSD Manual Professional Edition",
+      "kind": "official",
+      "points": "自発性SAHの約85％が嚢状動脈瘤、40〜65歳に多い、数秒でピークの最悪頭痛、項部硬直は24時間以内に出現、発熱・化学性髄膜炎、6時間以内CT高感度、少量/貧血で偽陰性、LP禁忌条件、血管撮影、複数動脈瘤約20％"
+    },
+    {
+      "id": "SRC5",
+      "title": "Subarachnoid hemorrhage",
+      "url": "https://www.cmaj.ca/content/189/46/e1421",
+      "publisher": "CMAJ",
+      "kind": "review",
+      "points": "Ottawa SAH Rule、6時間以内CT感度100％、6時間超ではLP、キサントクロミーと赤血球数、CTAを考慮する状況"
+    },
+    {
+      "id": "SRC6",
+      "title": "Cranial Nerve III Palsy (Oculomotor Palsy)",
+      "url": "https://www.statpearls.com/point-of-care/30060",
+      "publisher": "StatPearls",
+      "kind": "review",
+      "points": "眼瞼下垂・複視・下外方偏位、副交感線維は表層で圧迫で瞳孔散大、後交通動脈が古典的部位、瞳孔温存は微小血管性虚血で多い"
+    },
+    {
+      "id": "SRC7",
+      "title": "動眼神経麻痺で発症した内頸動脈後交通動脈分岐部瘤の塞栓術から7年半後、動脈瘤再発による動眼神経麻痺の再燃を生じ再度塞栓術を行った例",
+      "url": "https://hbrf.jp/journal/27-4.pdf",
+      "publisher": "北海道脳神経疾患研究所医誌",
+      "kind": "primary",
+      "points": "IC-PC瘤とIC-AchoA瘤に伴う動眼神経麻痺は広く知られ、SAHによるものと出血によらない警告症状の場合がある。圧迫・脈波伝達が機序"
+    },
+    {
+      "id": "SRC8",
+      "title": "Clinical Practice Guideline for Headache Disorders 2021",
+      "url": "https://ihs-headache.org/wp-content/uploads/2025/09/Japan-Clinical-Practice-Guideline-for-Headache-Disorders-2021-Neurol-Clin-Sci.pdf",
+      "publisher": "Japanese Headache Society / Japanese Society of Neurology",
+      "kind": "guideline",
+      "points": "頭痛の診療ガイドライン2021の構成（片頭痛・緊張型頭痛・二次性頭痛章）、ICHD-3に基づく一次/二次性頭痛の鑑別枠組み"
+    },
+    {
+      "id": "SRC9",
+      "title": "Myasthenia Gravis Masquerading as an Idiopathic Unilateral Facial Paralysis (Bell's Palsy)",
+      "url": "https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2020.00709/full",
+      "publisher": "Frontiers in Neurology",
+      "kind": "review",
+      "points": "MGは易疲労性・日内変動のある眼・顔面・四肢筋力低下。Bell麻痺様顔面麻痺との鑑別"
+    },
+    {
+      "id": "SRC10",
+      "title": "Subarachnoid Hemorrhage - Posterior Communicating Artery Aneurysm",
+      "url": "https://case.edu/med/neurology/NR/SubarachnoidHemorrhag3%20Pcom3.htm",
+      "publisher": "Case Western Reserve University",
+      "kind": "official",
+      "points": "後交通動脈瘤は好発部位で動眼神経近接により麻痺を来す。好発部位は後交通・前交通・中大脳動脈分岐部。自発性SAHの多くは嚢状動脈瘤破裂"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

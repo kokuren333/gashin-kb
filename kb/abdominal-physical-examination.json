@@ -1,0 +1,390 @@
+{
+  "conceptId": "abdominal-physical-examination",
+  "nameJa": "腹部診察",
+  "nameEn": "Abdominal Physical Examination",
+  "questionIds": [
+    "medical-117-E-014",
+    "medical-117-E-015",
+    "medical-118-B-002",
+    "medical-118-B-004",
+    "medical-118-E-036"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "腹部診察の基本順序",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "腹部診察の教育上の標準順序は、視診、聴診、打診、触診である。これは腸蠕動音の評価を先に行うための手順であるが、健常者および消化器疾患のない患者を対象とした無作為化クロスオーバー研究では、打診・触診を聴診の前に行っても腸蠕動音の頻度に有意差は認められなかった。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "腹痛患者では、まず痛みの部位を尋ね、触診は痛みの最も強い部位から離れた部位から開始し、疼痛部位は最後に診察する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "腹部診察の補完として、病歴・症状に応じて直腸指診を行い、直腸の圧痛、腫瘤、血液および男性の前立腺を評価する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "腹部触診の解剖学的事項",
+      "statements": [
+        {
+          "id": "C4",
+          "text": "健常者の膵臓は通常、腹壁から触知できない。したがって、深吸気時または深呼気時に正常膵を通常触知するという記載は誤りである。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "健常者では肝臓や腎臓の一部が触知されることはあるが、両側の腎臓全体を通常触知するわけではない。腎臓は双手診で評価し、深吸気時には腎臓が下降するため、主として下極を触知する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "肝臓の触診では、肝臓の下縁および腹側面を評価する。双手診で肝臓の裏面を触知するという表現は適切でない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "膀胱は通常、下腹部正中の恥骨上部から評価し、通常の腹壁触診で触知し得るのは尿貯留などで膀胱が拡張している場合である。膀胱は直腸より腹側に位置するため、直腸指診で膀胱を背側から触知するという記載は解剖学的にも標準的な診察説明でもない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "男性の前立腺は直腸の前壁を介して腹側に触知される。したがって、直腸指診で前立腺を腹側に触知するという記載は正しい。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5",
+            "SRC6",
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "腹膜刺激徴候と疼痛誘発手技",
+      "statements": [
+        {
+          "id": "C9",
+          "text": "反跳痛は、腹壁を加圧したときよりも、手を急に離して除圧したときに痛みが強くなる所見であり、腹膜刺激を示唆する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "筋性防御は腹膜刺激に伴う腹壁筋の不随意収縮であり、反跳痛、筋性防御、腹壁硬直は腹膜刺激徴候である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "腹部の打診によって疼痛が誘発される所見や、踵を床に落として腹部に振動を伝える踵下ろし試験陽性は、腹膜刺激を示唆する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "Courvoisier徴候は、閉塞性黄疸を伴う患者で、胆嚢が腫大して無痛性に触知されるという所見の組合せであり、腹膜炎の腹膜刺激徴候ではない。胆嚢腫大だけを触知することとCourvoisier徴候は同義ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "Murphy徴候は、右季肋部を圧迫した状態で患者に深吸気をさせ、吸気時に疼痛が増強して吸気が中断される所見である。深く息を吐いたときに評価するものではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "虫垂炎を疑う腹部診察",
+      "statements": [
+        {
+          "id": "C14",
+          "text": "McBurney圧痛点は、臍と右上前腸骨棘を結ぶ線上で、右上前腸骨棘から臍へ向かう外側3分の1と内側3分の2の境界付近に位置する。日本の設問表現では『臍と右前上腸骨棘を結ぶ線上外側1/3』が正答となる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "臍周囲痛が右下腹部へ移動し、右下腹部圧痛、咳嗽・歩行・打診などによる疼痛増悪を伴う場合、急性虫垂炎を示唆する身体所見となる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "急性虫垂炎では、虫垂の解剖学的位置が結腸後方または小骨盤内にあると、腹膜刺激徴候やMcBurney圧痛が弱い、または現れないことがある。したがって、典型的な右下腹部圧痛や腹膜刺激徴候が陰性でも、身体所見だけで虫垂炎を除外してはならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "この症例のように心窩部・臍周囲痛が右下腹部へ移動し、咳嗽時痛を伴って急性虫垂炎を疑う場合、骨盤内圧痛や骨盤内膿瘍など直腸指診で評価し得る病変の有無を確認する目的で、直腸指診を選択的に考慮できる。ただし、直腸指診の結果単独で急性虫垂炎を確定・除外することはできず、虫垂炎診断のためのルーチン実施は推奨されない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC8",
+            "SRC9"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "腸蠕動音の聴取",
+      "statements": [
+        {
+          "id": "C18",
+          "text": "腸蠕動音は腹部聴診の一部として、通常は腹部4象限で評価する。ただし腸蠕動音は腹部全体に伝わるため、象限ごとの聴取が局所の蠕動を厳密に反映するとは限らず、『5か所以上で行う』という固定条件も標準的な基本手技ではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "腸蠕動音の評価を5秒間だけ行うという固定的な方法は適切でない。初めに音が聞こえなくても直ちに不聴とは判定せず、聴取を延長して腸蠕動音の有無や性状を臨床状況に応じて評価する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "膵臓・腎臓の正常触知",
+      "points": "正常膵は通常触知されない。腎臓は双手診で評価し、深吸気時に下降するため下極を触知し得るが、健常者の両側腎臓全体を通常触知するわけではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "Murphy徴候と呼吸相",
+      "points": "Murphy徴候は右季肋部を圧迫し、深吸気時の疼痛増強または吸気停止をみる。深呼気時に評価するものではない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "McBurney圧痛点",
+      "points": "McBurney点は臍と右上前腸骨棘を結ぶ線上の外側3分の1付近であり、右下腹部痛の虫垂炎評価に用いる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "反跳痛と加圧痛",
+      "points": "反跳痛は加圧中ではなく、急速な除圧時に生じる疼痛で、腹膜刺激を示唆する。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "腹膜炎とCourvoisier徴候",
+      "points": "反跳痛、筋性防御、腹壁硬直、打診による圧痛、踵下ろし試験陽性は腹膜刺激を示唆する。一方、Courvoisier徴候は胆嚢腫大・無痛性触知に関する胆道閉塞の所見であり、腹膜炎の所見ではない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "直腸指診と前立腺・膀胱",
+      "points": "前立腺は直腸前壁を介して腹側に触知する。膀胱は直腸より腹側にあり、通常は恥骨上部から評価する。腹壁から膀胱を触知し得るのは尿貯留などで拡張している場合であり、直腸指診で膀胱を背側に触知するという説明は誤りである。",
+      "sourceIds": [
+        "SRC5",
+        "SRC6",
+        "SRC7",
+        "SRC11"
+      ]
+    },
+    {
+      "topic": "腹部診察の順序",
+      "points": "視診後は教育上、聴診、打診、触診の順で行い、腹痛部位の触診は最後にする。ただし、健常者および消化器疾患のない患者の無作為化クロスオーバー研究では、打診・触診の前後で腸蠕動音頻度に差がなかったため、『触診を先に行うと必ず腸蠕動音が変化する』とは一般化できない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC3",
+        "SRC10"
+      ]
+    },
+    {
+      "topic": "腸蠕動音の聴取部位・時間",
+      "points": "基本的には腹部4象限で腸蠕動音を聴取するが、音は腹部全体に伝わり得る。5秒間のみ、または5か所以上という固定条件は標準的な基本手技ではなく、初めに音が聞こえない場合は聴取を延長してから不聴を判断する。",
+      "sourceIds": [
+        "SRC3",
+        "SRC1"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第111〜120回（2017〜2026年頃）の出題では、腹部診察の基本順序、McBurney点、Murphy徴候、腹膜刺激徴候、腎臓・前立腺の触診解剖が標準的身体診察知識として扱われている。",
+    "腹部診察の順序や基本的触診手技について、調査時点で確認できた標準資料はClinical Methods、StatPearls、Merck Manual、医学教育資料であり、版により腸蠕動音の聴取時間・部位の細部には表現差がある。したがって本ファイルでは、5秒・5か所などの固定値を標準として採用していない。",
+    "急性虫垂炎の身体所見に関する診断精度は研究により異なるため、本ファイルでは各所見を診断確定基準ではなく、虫垂炎または腹膜刺激を示唆する所見として記載した。",
+    "第118回（2024年頃）の設問では、右下腹部への疼痛移動と咳嗽時痛から急性虫垂炎を疑い、骨盤内圧痛などを評価する目的で直腸指診を選択肢aとする知識が想定される。ただし国内の急性腹症診療ガイドライン2015は出題前から存在し、急性腹症での一律実施を支持する根拠とは区別して扱う。2025年のスウェーデン指針では、骨盤内膿瘍などを疑う選択的直腸診の余地を残しつつ、虫垂炎診断目的のルーチン直腸診には価値がないと整理されている。",
+    "出題時点から現在にかけて、直腸指診は『症例に応じた骨盤内病変の評価』と『虫垂炎診断のためのルーチン実施をしない』という限定的な位置づけで記載する。国内ガイドラインのCQ46補足本文は出版社サイトのアクセス制限により本調査で完全取得できず、2015年指針については書誌情報と公開抄録、および2025年指針本文で確認できた範囲に主張を限定した。",
+    "Courvoisier徴候、Murphy徴候、McBurney点などの用語の定義は大きく変化していない。最新の日本国内ガイドライン本文を本調査で完全取得できなかったため、これらの診察手技の主張は国際的な標準医学資料および査読医学教育資料の範囲に限定している。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Inspection, Auscultation, Palpation, and Percussion of the Abdomen",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK420/",
+      "publisher": "National Library of Medicine, Clinical Methods",
+      "kind": "review",
+      "points": "腹部診察の基本手技、正常に触知され得る臓器、腹部臓器の触診に関する内容を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Abdominal Examination",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK459220/",
+      "publisher": "StatPearls Publishing, National Library of Medicine Bookshelf",
+      "kind": "review",
+      "points": "視診・聴診・打診・触診の順序、Murphy徴候、McBurney点、腎臓の双手診、腹膜刺激徴候を支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Acute Abdominal Pain",
+      "url": "https://www.merckmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/acute-abdominal-pain",
+      "publisher": "Merck Manual Professional Edition",
+      "kind": "review",
+      "points": "急性腹痛の腹部診察順序、直腸指診、疼痛部位を避けた触診、筋性防御・反跳痛などの腹膜刺激徴候を支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Acute Appendicitis: Efficient Diagnosis and Management",
+      "url": "https://www.aafp.org/pubs/afp/issues/2018/0701/p25.html",
+      "publisher": "American Family Physician",
+      "kind": "review",
+      "points": "McBurney点、右下腹部圧痛、咳嗽・跳躍・打診による疼痛、反跳痛など虫垂炎関連身体所見を支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Rectal Exam",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK537356/",
+      "publisher": "StatPearls Publishing, National Library of Medicine Bookshelf",
+      "kind": "review",
+      "points": "直腸指診の方法、直腸前壁の評価、前立腺を前方に触知する解剖学的関係を支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Prostate Examination",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK301/",
+      "publisher": "Clinical Methods, National Library of Medicine Bookshelf",
+      "kind": "review",
+      "points": "前立腺が直腸指診で前方に位置し、両葉や中央溝を触知することを支持する。"
+    },
+    {
+      "id": "SRC7",
+      "title": "An Overview of the Genitourinary System",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK290/",
+      "publisher": "Clinical Methods, National Library of Medicine Bookshelf",
+      "kind": "review",
+      "points": "前立腺の後面が直腸前壁を介して触知される解剖学的関係を支持する。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Practice Guidelines for Primary Care of Acute Abdomen 2015（CQ46を含む補足資料）",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/jhbp.303",
+      "publisher": "日本腹部救急医学会ほか, Journal of Hepato-Biliary-Pancreatic Sciences",
+      "kind": "guideline",
+      "points": "日本の急性腹症診療ガイドライン2015。成人の非外傷性急性腹症を対象とし、身体診察を含む108 CQ・113推奨を収載する。出版社本文は本調査時にCloudflareで保護され、CQ46補足本文を完全取得できなかったため、直腸指診の具体的推奨の裏付け範囲は限定する。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Swedish national guidelines for diagnosis and management of acute appendicitis in adults and children",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11980984/",
+      "publisher": "BJS, Swedish national guideline group / National Library of Medicine PMC",
+      "kind": "guideline",
+      "points": "2025年のスウェーデン虫垂炎診療指針。虫垂が結腸後方または小骨盤内にあると腹膜刺激徴候が弱い/欠け得ること、骨盤内膿瘍が直腸診で圧痛性膨隆として触れることがある一方、虫垂炎診断目的のルーチン直腸診には価値がないことを記載する。"
+    },
+    {
+      "id": "SRC10",
+      "title": "Abdominal palpation and percussion maneuvers do not affect bowel sounds",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7282452/",
+      "publisher": "Çalış AS et al., Turkish Journal of Surgery / National Library of Medicine PMC",
+      "kind": "primary",
+      "points": "健常者80人と患者100人を含む無作為化クロスオーバー研究。健常者および消化器疾患のない患者では、視診・触診・打診・聴診の順序を変えても腸蠕動音頻度に有意差を認めなかった。研究対象と指標は限定されるため、全患者への一般化はしない。"
+    },
+    {
+      "id": "SRC11",
+      "title": "Anatomy, Abdomen and Pelvis: Urinary Bladder",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK470482/",
+      "publisher": "StatPearls Publishing, National Library of Medicine Bookshelf",
+      "kind": "review",
+      "points": "膀胱の骨盤内位置、直腸に対する腹側の解剖学的関係、膀胱が拡張時に恥骨上部から評価され得ることを支持する。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-10",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

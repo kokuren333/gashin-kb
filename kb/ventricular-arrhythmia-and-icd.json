@@ -1,0 +1,530 @@
+{
+  "conceptId": "ventricular-arrhythmia-and-icd",
+  "nameJa": "心室性不整脈と植込み型除細動器",
+  "nameEn": "Ventricular Arrhythmia and Implantable Cardioverter-Defibrillator",
+  "questionIds": [
+    "medical-111-I-027",
+    "medical-114-B-036",
+    "medical-115-C-032",
+    "medical-116-D-018",
+    "medical-118-D-003",
+    "medical-119-F-070"
+  ],
+  "sections": [
+    {
+      "type": "definition_icd_indication",
+      "title": "定義・ICD適応（二次予防）",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "植込み型除細動器（ICD）は致死的頻脈性不整脈による心臓突然死を予防し生命予後を改善する確立された治療で、心室頻拍・心室細動を感知して抗頻拍ペーシングや除細動ショックを行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "二次予防とは過去に心肺停止・持続性心室頻拍（VT）・心室細動（VF）の記録があるものへの適応であり、一次予防は非持続性VTのみ、記録のない失神、または突然死リスクが高いものへの適応を指す。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "心室細動の既往（蘇生後）はICDの代表的な二次予防適応である。可逆的原因が除去され再発リスクが低い一過性のものでは個別判断になるが、設問で単に心室細動・その既往とあれば適応側に置く。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "失神を伴う器質的心疾患による持続性心室頻拍は血行動態不安定な致死的不整脈であり、ICDが再発時の突然死予防の第一選択となる。薬物はICD植込み不能時や発作頻度を減らす補助に位置づけられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "器質的心疾患に伴う持続性VTは単形性wide QRS頻拍が典型的で、瘢痕周囲のリエントリーが主機序である。心機能低下を伴うことが多く、発作時に血行動態が不安定になりやすい。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "急性冠症候群発症48時間以内の持続性VT・VFは虚血解除と基質安定化で再発可能性が低く必ずしもICD適応にならない一方、48時間以降の持続性VT・VFは再発危険があり二次予防を考える。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "突然死リスクがきわめて低くカテーテルアブレーションで高率に根治可能な病態はICD適応とはならない（推奨クラスIII）。特発性VTの多くや上室性頻脈がこれに当たる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "supraventricular_not_icd",
+      "title": "ICD適応でない上室性不整脈",
+      "statements": [
+        {
+          "id": "C8",
+          "text": "心房粗動・心房細動は心房起源の不整脈であり、それ自体はICD適応ではない。治療は心拍数調節、洞調律化（薬物・電気的カルディオバージョン）、抗凝固療法、カテーテルアブレーションである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "無症候性心房粗動や、ふらつきを伴う心房粗動でも、症状の原因は頻脈による心拍出量低下等であり、ICDではなくレートコントロール・洞調律化・アブレーションで対応する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "薬物不応性の心房細動やカテーテルアブレーションが無効な心房細動でも、ICDは心房細動を治療せず適応にならない。心拍数調節と抗凝固を軸に、房室結節アブレーション＋ペースメーカー等が選択肢になる場合がある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "発作性上室性頻拍（房室結節リエントリー頻拍・房室回帰頻拍等）は迷走神経刺激、ATP急速静注、ベラパミル・ジルチアゼム等で停止し、根治はカテーテルアブレーションである。胸痛を伴っても薬物不応でもICD適応ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "血行動態が不安定な上室性頻拍・心房細動では同期電気的カルディオバージョンが適応になるが、これは急性期の洞調律化であり、植込み型除細動器の適応とは別概念である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pediatric_pvc_school_screening",
+      "title": "小児・学校心臓検診の期外収縮",
+      "statements": [
+        {
+          "id": "C13",
+          "text": "学校心臓検診で抽出される心室性期外収縮（PVC）は多くが治療介入の必要がない良性の不整脈である。管理は症状、器質的心疾患、連発・多形性、運動負荷での挙動、家族歴で層別化する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "器質的心疾患を伴わない特発性PVCは通常予後良好で、症状が軽微な患者に抗不整脈薬を投与すべきではない。β遮断薬・Ca拮抗薬は症状があり頻発・多源性の場合に考慮される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "PVCのリスク評価では器質的心疾患と心機能、頻度、連発（2連発・3連発・短い連発）の有無、遺伝性不整脈の家族歴を評価する。多形性、3連発以上、R on T、短い連結期は高リスク側である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "運動負荷でPVCが増加することや運動後回復期に多発することはリスク因子とされる。逆に無症候・心エコー正常・運動で消失・Holterで連発なしの単発期外収縮は良性として経過観察が妥当である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "運動負荷で再現性をもって心拍数200以上の心室頻拍や多形性心室頻拍が誘発される場合は運動制限と薬物治療の対象になるが、運動で消失する期外収縮はこの範疇ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "学校心臓検診の目的には、過度の運動制限や無用な生活制限を解除することも含まれる。良性期外収縮で体育実技を見学させる根拠はない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "カテーテルアブレーションは薬物治療抵抗性の症候性PVCや頻拍誘発性心筋症等で考慮される侵襲的治療であり、無症候の良性期外収縮に第一選択として行わない。心臓カテーテル検査も同様に不要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "idiopathic_vt_drugs",
+      "title": "特発性心室頻拍の薬物治療",
+      "statements": [
+        {
+          "id": "C20",
+          "text": "特発性VTは身体所見・12誘導心電図・心エコー・心臓MRIで明らかな器質的心疾患を認めないVTと定義され、一般に予後は良好である。治療適応は症状や患者希望、頻拍誘発性心筋症の有無で決める。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "特発性VTの代表は流出路起源VT（左脚ブロック型・下方軸、カテコラミン依存性）と左室特発性VT（右脚ブロック型・左軸偏位、ベラパミル感受性）である。QRS波形から起源と機序を推定して薬剤を選ぶ。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "器質的心疾患のない症候性VTに対するβ遮断薬使用は推奨クラスIIaであり、流出路VTの異常自動能・撃発活動や乳頭筋VTの抑制に有効である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "非ジヒドロピリジン系Ca拮抗薬（ベラパミル・ジルチアゼム）はβ遮断薬の代替として特発性VTに推奨クラスIIaである。とくにベラパミルは左室特発性VTの停止・予防に有効で、静注5mgで通常停止する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "Ca拮抗薬・β遮断薬抵抗性の特発性VTにはI群抗不整脈薬（Naチャネル遮断薬、プロパフェノン等）が推奨クラスIIbで用いられる。ただし心機能低下例では原則避ける。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "α遮断薬はVaughan Williams分類の抗不整脈薬ではなく、特発性VTの停止・再発予防に用いられない。血管拡張による血圧低下を招きうる点でも不整脈治療薬ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "特発性VTではカテーテルアブレーションが高い急性成功率と低い再発率をもつ根治的治療であり、薬物療法はアブレーション検討までの再発予防や、アブレーション不成功・不適応時の選択肢である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "血行動態不安定な持続性VT（収縮期血圧70mmHg台等）では薬物より直ちに電気的除細動・カルディオバージョンを行い洞調律へ復帰させることが第一である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cardiac_arrest_shockable",
+      "title": "心停止・電気ショック適応リズム",
+      "statements": [
+        {
+          "id": "C28",
+          "text": "心室細動と無脈性心室頻拍はショック適応リズムであり、胸骨圧迫とともに可及的速やかに電気的除細動を行う。VF・無脈性VTは急速な心拍出量低下から意識消失・心停止に至る重篤な不整脈である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "心静止と無脈性電気活動（PEA）はショック非適応リズムであり、電気ショックは行わず胸骨圧迫と早期アドレナリン投与、可逆的原因の検索・治療を行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "心房細動そのものは心停止リズムではなく直ちに除細動する所見ではない。脈があり血行動態不安定な場合の同期カルディオバージョンとは区別する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "完全房室ブロックは徐脈性不整脈であり、電気ショックではなくアトロピン・経皮ペーシング等の急性対応と、不可逆性であれば恒久ペースメーカー植込みが治療である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "急性心筋梗塞に合併した心室細動では、気管挿管や抗不整脈薬静注より先に直ちに電気的除細動を行う。リドカイン・アミオダロンはショック抵抗性VF・無脈性VTで除細動と胸骨圧迫に続いて考慮される薬剤である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "心室ペーシングは徐脈・房室ブロックに対する治療であり、心室細動を停止させる治療ではない。VFにペーシングを行っても除細動の代替にならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "VFと失神を伴う器質的心疾患の持続性VTはICD二次予防適応。AF・粗動は心房起源でICD適応でなく、レート調節・抗凝固・アブレーションが治療。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC8"
+      ],
+      "topic": "心室細動・持続性VT vs 心房細動・心房粗動"
+    },
+    {
+      "points": "持続性VTはwide QRSで突然死リスクがあり器質的心疾患ではICD。PSVTは房室結節依存性が多くATP・ベラパミルで停止しアブレーションで根治、ICD不要。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "持続性VT vs 発作性上室性頻拍"
+    },
+    {
+      "points": "二次予防は心肺停止・持続性VT・VFの記録後。一次予防は非持続性VTのみ・記録のない失神・高リスク病態で、LVEF等による層別化が要る。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "二次予防 vs 一次予防"
+    },
+    {
+      "points": "急性冠症候群48時間以内は虚血解除で再発低くICD必須でない。48時間以降の持続性VT・VFは再発危険がありICDを考える。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "急性期48時間以内のVF vs 48時間以降のVF"
+    },
+    {
+      "points": "器質性は瘢痕リエントリー・心機能低下・血行動態不安定でICD第一選択。特発性は器質的異常なし・予後良好で薬物とアブレーションが中心、ICDは原則不要。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "器質的心疾患のVT vs 特発性VT"
+    },
+    {
+      "points": "流出路VTは左脚ブロック型・下方軸でβ遮断薬・Ca拮抗薬が有効。左室特発性VTは右脚ブロック型・左軸偏位でベラパミル感受性が特徴。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "流出路VT vs 左室特発性VT"
+    },
+    {
+      "points": "特発性VTではβ遮断薬とベラパミル・ジルチアゼムがIIa、I群薬が抵抗例にIIb。α遮断薬は抗不整脈薬でなく用いられない。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "β遮断薬・Ca拮抗薬・I群薬 vs α遮断薬"
+    },
+    {
+      "points": "無症候・心エコー正常・運動で消失・連発なしは経過観察。多形性・3連発以上・R on T・運動で増加・器質的心疾患・失神は精査と治療対象。",
+      "sourceIds": [
+        "SRC2",
+        "SRC6"
+      ],
+      "topic": "良性PVC vs 高リスクPVC"
+    },
+    {
+      "points": "消失は良性を支持し運動制限不要。運動で心拍数200以上のVTや多形性VTが再現性をもって誘発されれば運動制限と薬物治療対象。",
+      "sourceIds": [
+        "SRC2",
+        "SRC9"
+      ],
+      "topic": "運動で消失する期外収縮 vs 運動で誘発されるVT"
+    },
+    {
+      "points": "良性期外収縮は経過観察。アブレーションは薬物抵抗性症候性PVC・特発性VT等の根治治療で、無症候良性例への侵襲的介入は行わない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC5"
+      ],
+      "topic": "経過観察 vs アブレーション・カテーテル検査"
+    },
+    {
+      "points": "VF・無脈性VTは直ちに除細動。心静止・PEAはショックせず胸骨圧迫・早期アドレナリン・原因治療。",
+      "sourceIds": [
+        "SRC4",
+        "SRC2"
+      ],
+      "topic": "ショック適応 vs ショック非適応"
+    },
+    {
+      "points": "VF・無脈性VTは非同期除細動。脈のある血行動態不安定なAF・PSVT・持続性VTは同期カルディオバージョンで、ICD適応とは別。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "除細動 vs 同期カルディオバージョン"
+    },
+    {
+      "points": "完全房室ブロックは徐脈でペーシング（恒久ペースメーカー）治療。無脈性VTは頻脈性心停止で除細動治療。電気ショックの要否が逆である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC10",
+        "SRC4"
+      ],
+      "topic": "完全房室ブロック vs 無脈性VT"
+    },
+    {
+      "points": "VFでは除細動と胸骨圧迫が最優先。アミオダロン・リドカインはショック抵抗性で後続、気管挿管で除細動を遅らせない。",
+      "sourceIds": [
+        "SRC4",
+        "SRC2"
+      ],
+      "topic": "除細動 vs 抗不整脈薬静注・気管挿管の優先順位"
+    }
+  ],
+  "eraConsiderations": [
+    "第111回（2017年）時点では不整脈非薬物治療ガイドライン2011年改訂版が現行で、VF・持続性VTへのICD二次予防と上室性不整脈への非適応という骨格は既に確立していた。学校心臓検診ガイドラインは2016年版（JCS/JSPCCS）が公表された時期である。",
+    "不整脈非薬物治療ガイドライン2018年改訂版は2019年3月29日発行で、第114回（2020年）・第115回（2021年）のICD適応判断の背景である。二次予防／一次予防の定義、急性冠症候群48時間の区切り、アブレーション根治可能病態はICDクラスIIIが明記された。",
+    "2020年改訂版不整脈薬物治療ガイドライン（2020年3月13日発行、英訳版J Arrhythm 2022）は特発性VTにβ遮断薬IIa・非ジヒドロピリジン系Ca拮抗薬IIa・I群薬IIbを明示し、第116回（2022年）の薬剤選択はこの枠組みで読める。α遮断薬は抗不整脈薬分類に含まれない。",
+    "蘇生についてはJRC蘇生ガイドライン2015から2020へ移行し、ショック適応（VF・無脈性VT）とショック非適応（PEA・心静止）の区別、非適応での早期アドレナリンが継続・強調された。第118回（2024年）・第119回（2025年）の電気ショック問題は2020版の枠組みである。",
+    "2024年JCS/JHRSガイドラインフォーカスアップデート版不整脈治療（2024年3月8日発行）は非薬物2018・薬物2020・非薬物フォーカスアップデート2021の知見を統合したもので、第118回（2024年2月実施）直後の公表、第119回時点では現行の参照枠である。ただしVF・持続性VTへのICD二次予防、上室性不整脈への非適応、特発性VTの薬剤選択という本概念の結論は変わっていない。",
+    "皮下植込み型除細動器（S-ICD）や着用型自動除細動器（WCD）は2011年改訂以降に登場し2018年版で扱われたが、設問のICD適応の有無そのものを変えるものではない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "不整脈非薬物治療ガイドライン（2018年改訂版）",
+      "url": "https://www.j-circ.or.jp/cms/wp-content/uploads/2018/07/JCS2018_kurita_nogami.pdf",
+      "publisher": "日本循環器学会／日本不整脈心電学会",
+      "kind": "guideline",
+      "points": "ICDは致死的頻脈性不整脈による突然死予防に有効、二次予防と一次予防の定義、アブレーション根治可能で突然死リスク低の病態はICDクラスIII、急性冠症候群48時間以内と以降の区別、S-ICD・WCDの登場"
+    },
+    {
+      "id": "SRC2",
+      "title": "JCS/JHRS 2020 Guideline on Pharmacotherapy of Cardiac Arrhythmias (J Arrhythm 2022;38:833-973)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9745564/",
+      "publisher": "日本循環器学会／日本不整脈心電学会",
+      "kind": "guideline",
+      "points": "特発性PVCは予後良好で軽症に抗不整脈薬不要、PVCリスク評価（連発・多形性・運動で増加）、特発性VT定義とβ遮断薬IIa・Ca拮抗薬IIa・I群薬IIb、ベラパミル感受性左室VT、器質性VTへの除細動とICD、PSVTのATP・ベラパミルと同期カルディオバージョン、VF・無脈性VTの治療"
+    },
+    {
+      "id": "SRC3",
+      "title": "2024年JCS/JHRSガイドラインフォーカスアップデート版 不整脈治療",
+      "url": "https://www.j-circ.or.jp/cms/wp-content/uploads/2024/03/JCS2024_Iwasaki.pdf",
+      "publisher": "日本循環器学会／日本不整脈心電学会",
+      "kind": "guideline",
+      "points": "2018年非薬物・2020年薬物・2021年非薬物フォーカスアップデートを統合した2024年3月8日発行の現行参照枠"
+    },
+    {
+      "id": "SRC4",
+      "title": "JRC蘇生ガイドライン2020及び救急蘇生法の指針2020に基づく救急活動プロトコルについて（消防庁通知）",
+      "url": "https://www.fdma.go.jp/laws/tutatsu/items/20230330_kyuuki_01.pdf",
+      "publisher": "総務省消防庁",
+      "kind": "official",
+      "points": "ショック適応リズムはVF・無脈性VT、ショック非適応はPEA・心静止、非適応では早期アドレナリン、早期除細動優先（ショックファースト）"
+    },
+    {
+      "id": "SRC5",
+      "title": "学校心臓検診のガイドライン（2016年版）ダイジェスト版",
+      "url": "https://www.j-circ.or.jp/cms/wp-content/uploads/2020/02/JCS2016_sumitomo_d.pdf",
+      "publisher": "日本循環器学会／日本小児循環器学会",
+      "kind": "guideline",
+      "points": "学校心臓検診の目的、過度の運動制限・無用な生活制限の解除、管理指導区分と経過観察の位置づけ"
+    },
+    {
+      "id": "SRC6",
+      "title": "学校心臓検診で抽出される不整脈：心室性期外収縮・QT延長症候群・WPW症候群 (Pediatr Cardiol Cardiac Surg 2017;33:125-134)",
+      "url": "https://www.jpccs.jp/10.9794/jspccs.33.125/index.html",
+      "publisher": "日本小児循環器学会",
+      "kind": "review",
+      "points": "学校検診で抽出されるPVCは多くが治療介入不要の良性不整脈、CPVTとの鑑別"
+    },
+    {
+      "id": "SRC7",
+      "title": "Guidelines for Heart Disease Screening in Schools (JCS 2016/JSPCCS 2016) Digest Version (Circ J 2018)",
+      "url": "https://www.jstage.jst.go.jp/article/circj/82/9/82_CJ-66-0153/_html/-char/en",
+      "publisher": "日本循環器学会",
+      "kind": "guideline",
+      "points": "学校心臓検診の制度、1次・2次検診の流れと管理指導区分の英訳ダイジェスト"
+    },
+    {
+      "id": "SRC8",
+      "title": "JCS/JHRS 2024 Guideline Focused Update on Management of Cardiac Arrhythmias (J Arrhythm 2025)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40524851/",
+      "publisher": "PubMed / 日本不整脈心電学会",
+      "kind": "guideline",
+      "points": "2024年フォーカスアップデートの書誌情報と薬物・非薬物ガイドライン統合の経緯"
+    },
+    {
+      "id": "SRC9",
+      "title": "多源性心室期外収縮（小児慢性特定疾病 診断・治療指針）",
+      "url": "https://www.shouman.jp/archives/print/print_4_5_5_01.pdf",
+      "publisher": "小児慢性特定疾病情報センター",
+      "kind": "official",
+      "points": "運動負荷で心拍数200以上のVTや多形性VTが誘発される場合は運動制限と薬物治療対象、β遮断薬・Ca拮抗薬・Naチャネル遮断薬の位置づけ"
+    },
+    {
+      "id": "SRC10",
+      "title": "Bradyarrhythmia and Pacemaker Indications (Hospital Handbook)",
+      "url": "https://hospitalhandbook.ucsf.edu/21-bradyarrhythmia-and-pacemaker-indications/21-bradyarrhythmia-and-pacemaker-indications",
+      "publisher": "UCSF",
+      "kind": "official",
+      "points": "完全房室ブロックは恒久ペースメーカーの絶対的適応、可逆的原因の除外、経皮・経静脈一時ペーシングの位置づけ"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

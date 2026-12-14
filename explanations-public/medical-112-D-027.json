@@ -1,0 +1,105 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 112,
+    "block": "D",
+    "number": 27,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/112-D-027",
+    "sourcePdf": "tp180511-01d_01.pdf",
+    "sourcePdfSha256": "fefbd2149de227a0187ee4239fac72b1cf4e168c157bc226821297ff58224fee",
+    "sourcePdfPages": [
+      21,
+      21
+    ]
+  },
+  "kbConceptId": "alveolar-gas-equation",
+  "kbSha": "pending-merge",
+  "summary": "本問の公式正答eに対応する簡略式では、PAO2＝FIO2×（PB−PH2O）−PaCO2/R。この症例ではFIO2 1.0なので1.0×（760−47）−32/0.8＝673 Torrとなり、正答はeである。",
+  "keyPoints": [
+    "簡略式では、CO2の補正項は「PaCO2÷R」であり、Rを掛けない。この症例では32÷0.8＝40 Torrである。",
+    "与えられたPaO2（100 Torr）は動脈血の値なので、肺胞気PAO2の式には入れない。A-aDO2はPAO2−PaO2で、簡略式ではこの症例で673−100＝573 Torrとなる。"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "incorrect",
+      "reason": "150 Torrは室内気（FIO2約0.21）を吸入したときの吸入酸素分圧の近似値である。この症例はFIO2 1.0の人工呼吸中なので、吸入酸素分圧は1.0×（760−47）＝713 Torrを使う。またCO2項をRで割っていない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "incorrect",
+      "reason": "CO2項の32/0.8は正しい形である。しかし吸入酸素分圧に室内気の150 Torrを使っており、FIO2 1.0という条件が反映されていない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "label": "c",
+      "verdict": "incorrect",
+      "reason": "760−47＝713 Torrは、FIO2 1.0のときの吸入酸素分圧に相当する項にすぎない。肺胞でのCO2に関する補正項PaCO2/Rを引いていないので、PAO2にならない。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "label": "d",
+      "verdict": "incorrect",
+      "reason": "完全式ではFIO2 1.0のときCO2項の係数が1となりこの形になるが、本問の公式正答eに対応する簡略式では32/0.8を引く。吸入酸素分圧の項は正しいが、PaCO2をRで割らずにそのまま引いている。この設問は簡略式（R＝0.8）で採点されるので、簡略式で引く値は32ではなく32/0.8＝40 Torrである。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5",
+        "SRC7"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "correct",
+      "reason": "FIO2 1.0、PB 760、PH2O 47、PaCO2 32、R 0.8を簡略式に代入すると、713−40＝673 Torrとなる。吸入酸素分圧の項とCO2補正項（PaCO2÷R）の両方が簡略式どおりに入っており、簡略式に一致する唯一の選択肢である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ]
+    }
+  ],
+  "aiAdvice": "この問題は、式を丸暗記していても「PaCO2をRで割る」ところで落としやすいです。本問の公式正答eに対応する簡略式では、まず吸入酸素分圧713 Torrを求め、次にPaCO2÷R＝40 Torrを引きます。問題文のPaO2は、A-aDO2を出す最後の引き算まで使いません。",
+  "yomimono": "肺胞気方程式は、A-aDO2を求めるときの出発点になる式だ。この問題の落とし穴は二つある。与えられたPaO2を式に入れたくなることと、CO2項を割るのか掛けるのかだ。PAO2は肺胞気、PaO2は動脈血の値で、測る場所も定義も違う。その差がA-aDO2なので、PaO2をPAO2の計算に入れてはいけない。本症例ではFIO2 1.0なので吸入酸素分圧は1.0×(760−47)＝713 Torr、そこからPaCO2÷R＝32÷0.8＝40 Torrを引いて673 Torr、A-aDO2は573 Torrとなる。なお完全式でPaCO2を代用すると、FIO2 1.0ではCO2項の係数が1になり681 Torrとなる。簡略式は近似で、高FIO2では差が無視できないことがあるが、本問の採点値は簡略式の673 Torrである。",
+  "tables": [
+    {
+      "title": "簡略式と完全式の比較（本症例：FIO2 1.0、PaCO2 32 Torr、R 0.8）",
+      "columns": [
+        "項目",
+        "簡略式（本問の採点）",
+        "完全式（PaCO2をPACO2の代用とした場合）"
+      ],
+      "rows": [
+        [
+          "CO2項",
+          "PaCO2÷R＝32÷0.8＝40 Torr",
+          "FIO2 1.0のため係数が1となり32 Torr"
+        ],
+        [
+          "PAO2",
+          "713−40＝673 Torr",
+          "713−32＝681 Torr"
+        ],
+        [
+          "A-aDO2（PaO2 100 Torr）",
+          "673−100＝573 Torr",
+          "681−100＝581 Torr"
+        ],
+        [
+          "位置づけ",
+          "公式正答eの根拠",
+          "高FIO2での近似差を示す参考値"
+        ]
+      ]
+    }
+  ],
+  "eraNote": "第112回の公式正答はeである。eの式からPAO2は673 Torrとなり、この推算値を使うとA-aDO2は573 Torrとなる。吸気・呼気のガス量差を含む完全式でPaCO2をPACO2の代用にすると、FIO2 1.0ではPAO2は713−32＝681 Torr（A-aDO2 581 Torr）となる。簡略式が省く項はFIO2×PACO2×（1/R−1）で、高FIO2では無視できないことがある。この完全式の値は選択肢eの計算値とは区別する。肺胞気方程式の基本形自体は出題時から現在まで変わっていない。",
+  "correctionHistory": []
+}

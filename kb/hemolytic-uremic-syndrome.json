@@ -1,0 +1,370 @@
+{
+  "conceptId": "hemolytic-uremic-syndrome",
+  "nameJa": "溶血性尿毒症症候群（HUS）",
+  "nameEn": "Hemolytic uremic syndrome",
+  "questionIds": [
+    "medical-113-A-074",
+    "medical-117-A-006"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・三主徴",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "HUSは、微小血管症性溶血性貧血、血小板減少、急性腎障害を三主徴とする血栓性微小血管症である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "志賀毒素産生性大腸菌（STEC）によるHUSは、下痢・腹痛・血便などの腸炎に続発する典型的HUS（STEC-HUS）であり、小児では重要な病型である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態生理",
+      "statements": [
+        {
+          "id": "C3",
+          "text": "志賀毒素による血管内皮障害と微小血栓形成により、赤血球が機械的に破砕され、血小板が消費され、腎微小循環障害を来す。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "微小血管症性溶血では、LD上昇、ハプトグロビン低下、間接ビリルビン上昇、末梢血塗抹での破砕赤血球などを認め、クームス試験は通常陰性である。ただし、肺炎球菌関連HUS（肺炎球菌関連TMA）では直接抗グロブリン試験が陽性になり得る。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "疫学・病型",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "小児のSTEC-HUSでは、血便を伴う激しい腹部症状と食肉・生野菜・井戸水などの摂取歴が診断の手掛かりとなる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "aHUSは、現在の日本腎臓学会ガイド2023では、STEC-HUS、TTP、二次性TMAなどを除外した補体介在性TMAとして整理されている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症状",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "STEC-HUSでは、下痢、血便、腹痛に続いて、貧血、紫斑・出血、乏尿、浮腫、高血圧などが出現し得る。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "重症例では、意識障害・痙攣などの中枢神経症状、心不全、膵炎などを合併し得る。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断・検査",
+      "statements": [
+        {
+          "id": "C9",
+          "text": "2014年刊行の日本小児腎臓病学会『溶血性尿毒症症候群の診断・治療ガイドライン』における小児の腸管出血性大腸菌（EHEC）関連HUSの旧来の診断基準では、溶血性貧血は破砕状赤血球を伴うHb 10 g/dL未満、血小板減少は血小板数15万/μL未満、急性腎傷害は小児腎臓病学会の年齢・性別基準値の1.5倍以上の血清クレアチニンとされた。このクレアチニン閾値を成人やHUSの全病型に一律適用してはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "ベロ毒素（志賀毒素）陽性はSTEC感染の証拠であってHUSそのものの確定ではない。初診時に三徴がそろわなくても後からHUSを発症し得るため、STEC感染が確認・疑われる患者では単回値だけでなく、血小板数、ヘモグロビンなどの血球数、血清クレアチニン、電解質、BUNを反復して推移評価する。medical-113-A-074では血小板数、赤血球数、クレアチニンが有用であり、CK・CRPではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "HUSの溶血性貧血ではLD高値が重要な補助所見であり、末梢血塗抹で破砕赤血球を確認する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "破砕赤血球は微小血管症性溶血を示す重要所見であるが、aHUSでは破砕赤血球を検出しない場合もあり、陰性だけで除外できない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "補体介在性aHUSの補体検査では、個々の補体成分濃度（C3・C4）と補体活性（CH50などの血清補体価）を区別する必要がある。C3低値かつC4正常のパターンはaHUSの約半数程度にとどまり、C3が正常でもaHUSを否定できない。したがって、C3・C4濃度またはCH50低値のいずれもHUS全般やaHUSの必須所見ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "STEC-HUSの確認には、便培養、便中志賀毒素直接検出、志賀毒素遺伝子PCR、血清抗O157 LPS-IgM抗体などを用いる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "TMAが疑われる患者では、TTPとの鑑別のためADAMTS13活性とADAMTS13抗体を、血漿製剤投与や血漿交換などの血漿療法を開始する前に採取した検体で測定する。ADAMTS13活性10％未満はTTPを示唆し、後天性TTPではADAMTS13自己抗体が原因となるが、TTPの疑いが強い場合は検査結果を待って緊急治療を遅らせてはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "網赤血球数低値はHUSの典型的な溶血所見ではない。溶血性貧血では、赤血球破壊に対する骨髄の代償反応により通常は網赤血球が増加するため、網赤血球低値は溶血単独では説明しにくく、悪性貧血などの鑑別疾患を考える所見である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C17",
+          "text": "STEC腸炎期は脱水に対する等張性輸液などで循環血漿量を補正する一方、HUS発症後の乏尿・無尿期は過剰輸液による高血圧、肺水腫、電解質異常を避け、尿量・不感蒸泄・便などの喪失量を基に管理する。内科的治療に反応しない乏尿（0.5 mL/kg/時未満が12時間以上）、尿毒症症状、高K血症（6.5 mEq/L以上）・低Na血症（120 mEq/L未満）などの重い電解質異常、pH 7.20未満の代謝性アシドーシス、溢水・肺水腫・心不全・高血圧、または腎機能低下で安全に水分を投与できない場合は、腎代替療法を検討する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "補体介在性aHUSは急性期に他のTMAを除外しながら臨床診断し、STEC-HUS、TTP、二次性TMAを除外した段階で血漿療法または抗C5抗体薬による先行治療を検討する。抗H因子抗体陽性例では血漿療法に免疫抑制療法を加えることを検討し、血漿交換のみで効果不十分な例、再燃徴候がある例、基礎疾患のない小児・若年例やTMAの既往・家族歴がある例では、血漿療法を経ずに抗C5抗体薬を開始することもある。STEC-HUSとaHUSは鑑別して扱う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "エクリズマブは髄膜炎菌感染症に罹患している患者には禁忌である。緊急治療を要する場合を除き、原則として投与開始前に髄膜炎菌ワクチンを接種し、緊急導入で事前接種できない場合は適切な抗菌薬予防などを行う。ワクチン接種後も髄膜炎菌感染症を完全には防げないため、発熱などの初期徴候を監視する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prognosis",
+      "title": "予後・経過観察",
+      "statements": [
+        {
+          "id": "C20",
+          "text": "HUS後には蛋白尿・アルブミン尿、高血圧、腎機能低下などの腎後遺症を来し得るため、急性期を脱した後も長期的な腎機能と血圧の観察が必要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "CK・CRP",
+      "points": "CKとCRPはHUSの三主徴（溶血性貧血、血小板減少、急性腎障害）や主要な溶血所見を構成しない。したがって、medical-113-A-074の発症監視における優先検査はCK・CRPではなく、血小板数、赤血球系指標、クレアチニンである。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "赤血球数",
+      "points": "赤血球数は溶血性貧血の進行を反映し得るため、発症監視に有用である。ただし、HUSの旧来の診断基準は赤血球数そのものではなく、破砕赤血球を伴うHb低下を基準としている。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "血小板数",
+      "points": "血小板減少はHUSの三主徴の一つであり、発症監視に有用である。旧来の基準では15万/μL未満とされた。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "クレアチニン",
+      "points": "血清クレアチニン上昇はHUSの三主徴の一つである急性腎障害を反映する。小児では年齢・性別基準値との比較が必要で、単独の固定値だけでは判定しない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "LD高値",
+      "points": "LD高値は微小血管症性溶血を反映するHUSの重要な検査所見であり、medical-117-A-006の正しい選択肢である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "破砕赤血球",
+      "points": "破砕赤血球は微小血管症性溶血を示すHUSの代表的所見であり、medical-117-A-006の正しい選択肢である。ただし、aHUSでは検出されない場合もある。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "血清補体価低値",
+      "points": "補体低値は一部の補体介在性aHUSでみられるが、正常値でもaHUSを否定できず、STEC-HUSを含むHUS全般の必須所見ではない。したがって、血清補体価低値はmedical-117-A-006では選ばない。",
+      "sourceIds": [
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "網赤血球数低値",
+      "points": "網赤血球数低値はHUSの典型的所見ではない。aHUSガイドでは、網赤血球減少は悪性貧血などの鑑別疾患に関連する所見として扱われている。",
+      "sourceIds": [
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "抗ADAMTS-13抗体",
+      "points": "抗ADAMTS-13抗体は後天性TTPでADAMTS13活性を著減させる自己抗体であり、HUSの代表的所見ではない。HUSとTTPの鑑別に用いる。",
+      "sourceIds": [
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "肺炎球菌関連HUS・血漿療法",
+      "points": "肺炎球菌関連HUSでは直接抗グロブリン試験が陽性になり得る。また、肺炎球菌関連TMAでは新鮮凍結血漿中の抗Thomsen-Friedenreich IgM抗体により病状が悪化し得るため、血漿交換・血漿輸注などの血漿治療を行わないという例外がある。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "抗C5抗体薬",
+      "points": "抗C5抗体薬はSTEC-HUSやTTPに一律に用いる薬ではなく、STEC-HUS、TTP、二次性TMAを鑑別しながら補体介在性aHUSで検討する。エクリズマブは活動性の髄膜炎菌感染症では禁忌で、ワクチン接種後も感染を完全には防げない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC5"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第113回（2019年頃）および第117回（2023年頃）の出題時点では、HUSは溶血性貧血・血小板減少・急性腎障害の三主徴、LD高値、破砕赤血球、TTPとの鑑別としてADAMTS13を押さえる整理で妥当である。",
+    "2013年の日本のaHUS診断基準では、STEC-HUSとTTPを除いたTMAを広義のaHUSに含め、代謝性・感染症・薬剤性・妊娠関連・移植関連など現在は二次性TMAに分類される病態も含んでいた。2015年版aHUS診療ガイドでは、aHUSを補体関連HUSとして二次性TMA（その他のTMA）から区別した。したがって、第113回（2019年頃）の説明では2013年基準と2015年版の定義差に注意が必要である。",
+    "2023年の日本腎臓学会・厚生労働科学研究班のaHUS診療ガイドでは、aHUSを補体介在性TMAとして再整理し、STEC-HUS、TTP、二次性TMA、原因不明の『その他のTMA』と区別している。この再定義は、補体低値がaHUSの必須所見ではないという理解にも関係する。第117回（2023年頃）はこの2023年版の整理が現行に近いが、出題時点での採用版は問題作成時期に依存する。",
+    "2026年12月時点で確認できた日本のHUS全般の学会ガイドライン本文は2014年版であり、aHUSについては2023年版が最新の全文公開ガイドとして確認できた。日本小児科学会の2026年資料『病原性大腸菌によるSTEC-HUSと血栓性血小板減少性紫斑病（TTP）を除く血栓性微小血管症（TMA）』は、小児期aHUSの診断・治療・感染予防・透析判断を補足する資料であり、HUS全般の2014年診断基準を置き換える新基準としては扱っていない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "溶血性尿毒症症候群の診断・治療ガイドライン",
+      "url": "https://cdn.jsn.or.jp/academicinfo/report/hus2013book.pdf",
+      "publisher": "日本小児腎臓病学会・溶血性尿毒症症候群の診断・治療ガイドライン作成班",
+      "kind": "guideline",
+      "points": "HUSの三主徴、診断基準、LDH・ハプトグロビン・ビリルビン・破砕赤血球、STEC-HUSの症状、急性腎障害、支持療法、長期予後を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "非典型溶血性尿毒症症候群（aHUS）診療ガイド2023",
+      "url": "https://jsn.or.jp/academicinfo/report/aHUS_GL2023.pdf",
+      "publisher": "厚生労働科学研究費補助金難治性疾患政策研究事業「血液凝固異常症等に関する研究班」・非典型溶血性尿毒症症候群診療ガイド改定委員会／日本腎臓学会",
+      "kind": "guideline",
+      "points": "aHUSの現行定義、TMAの三徴、LDH・破砕赤血球・血小板・クレアチニン、補体検査の限界、STEC-HUSとの鑑別、TTPとADAMTS13抗体の対比、網赤血球減少を示す鑑別疾患を支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "病原性大腸菌によるSTEC-HUSと血栓性血小板減少性紫斑病（TTP）を除く血栓性微小血管症（TMA）",
+      "url": "https://www.jpeds.or.jp/uploads/2026-04/20260416_GL158.pdf",
+      "publisher": "公益社団法人 日本小児科学会",
+      "kind": "society",
+      "points": "2026年公開の小児期資料。TMA三徴、STEC-HUS・TTP・二次性TMAの除外、ADAMTS13検査、aHUSの血漿治療・補体阻害薬、透析判断、髄膜炎菌ワクチンなどを補足する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "2017 Infectious Diseases Society of America Clinical Practice Guidelines for the Diagnosis and Management of Infectious Diarrhea",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5850553/",
+      "publisher": "Infectious Diseases Society of America",
+      "kind": "guideline",
+      "points": "STEC感染確認後、HUSの早期徴候である血液学的・腎機能異常を検出するため、ヘモグロビン・血小板、電解質、BUN・クレアチニンを頻回に監視し、末梢血塗抹で赤血球断片を確認することを支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "ソリリス点滴静注300mg 添付文書",
+      "url": "https://www.pmda.go.jp/drugs/2024/P20240710003/300242000_30600AMX00147_B100_1.pdf",
+      "publisher": "独立行政法人 医薬品医療機器総合機構（PMDA）／アレクシオンファーマ合同会社",
+      "kind": "official_document",
+      "points": "エクリズマブについて、髄膜炎菌感染症患者への禁忌、原則として投与開始前の髄膜炎菌ワクチン接種、緊急治療時の例外、ワクチン接種後も感染し得ることを支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "非典型溶血性尿毒症症候群（aHUS）診療ガイド 2015",
+      "url": "https://jsn.or.jp/journal/document/58_2/062-075.pdf",
+      "publisher": "日本腎臓学会・日本小児科学会",
+      "kind": "guideline",
+      "points": "2015年版がaHUSを補体関連HUSとして二次性TMAから区別した定義の変遷を支持する。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

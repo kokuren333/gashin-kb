@@ -1,0 +1,549 @@
+{
+  "conceptId": "autoimmune-cholestatic-liver-disease",
+  "nameJa": "自己免疫性胆汁うっ滞性肝疾患（原発性胆汁性胆管炎・原発性硬化性胆管炎）",
+  "nameEn": "Autoimmune Cholestatic Liver Disease: Primary Biliary Cholangitis and Primary Sclerosing Cholangitis",
+  "questionIds": [
+    "medical-112-A-068",
+    "medical-116-A-067",
+    "medical-118-D-009",
+    "medical-119-D-036"
+  ],
+  "sections": [
+    {
+      "type": "cholestatic_pattern",
+      "title": "胆汁うっ滞パターンの読み方",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "ALPとγ-GTPがAST・ALTに比べて著明に高く、ビリルビンが正常〜軽度上昇にとどまる所見は、肝細胞障害型ではなく胆汁うっ滞型の肝障害を示す。無症状で年余にわたり持続すれば慢性胆汁うっ滞性疾患を考える。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "原発性胆汁性胆管炎（PBC）と原発性硬化性胆管炎（PSC）はいずれも免疫学的機序が想定される慢性進行性の胆汁うっ滞性肝疾患で、進行すれば線維化・肝硬変・肝不全に至る。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "PBCは主に肝内の中等大小葉間胆管〜隔壁胆管を、PSCは肝内・肝外の比較的太い胆管を障害する点が病変の主座の違いである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "胆汁うっ滞では皮膚瘙痒、黄疸、高コレステロール血症・黄色腫、脂溶性ビタミン吸収障害による骨粗鬆症などがみられる。瘙痒は黄疸に先行して長期間続くことがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "胆汁うっ滞では血中胆汁酸は低下ではなく上昇する方向であり、総コレステロールも上昇しやすい。低値を予想する選択肢は胆汁うっ滞の病態と逆である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "HBs抗原・HCV抗体陰性、飲酒・薬剤・サプリメント歴が乏しいことは、ウイルス性・アルコール性・薬物性肝障害の可能性を下げ、自己免疫性胆汁うっ滞性疾患を相対的に上げる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pbc",
+      "title": "原発性胆汁性胆管炎（PBC）",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "PBCは中年以後の女性に多く、無症候性に健診の肝機能異常で発見される例も多い。無症候性PBCは長年無症状で経過し予後がよいことがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "抗ミトコンドリア抗体（AMA、特にAMA-M2）はPBCに特異的かつ高率に陽性となる代表的自己抗体である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "PBCではIgM値と総コレステロール値の上昇を伴うことが多い。IgG優位の高値やAST・ALT優位の上昇は自己免疫性肝炎寄りの所見である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "PBCの組織像は中等大小葉間胆管ないし隔壁胆管の慢性非化膿性破壊性胆管炎（CNSDC）あるいは胆管消失である。門脈域の胆管障害像が示されればPBCを支持する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "PBCの診断は、ALP上昇による胆汁うっ滞、AMAまたはPBC特異的自己抗体（sp100、gp210など）、組織学的な非化膿性破壊性胆管炎のうち2つを満たせば成立しうる。AMA陽性で臨床像が合えば肝生検なしでも診断できる場合がある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "PBCにはシェーグレン症候群、慢性甲状腺炎、関節リウマチなど他の自己免疫疾患を合併しやすい。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "ウルソデオキシコール酸（UDCA）はPBCの第1選択薬で初期から投与され、多くの症例で胆道系酵素が低下する。効果不十分例ではベザフィブラート併用などが検討される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "PBCが進行すると黄疸、門脈圧亢進症、胃食道静脈瘤、腹水、肝性脳症、肝癌などを伴う肝硬変像を呈し、内科的治療の限界では肝移植が適応となる。総ビリルビン5mg/dLが移植専門医相談の目安とされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "psc",
+      "title": "原発性硬化性胆管炎（PSC）",
+      "statements": [
+        {
+          "id": "C15",
+          "text": "PSCは肝内外胆管の線維性狭窄を生じる進行性慢性炎症疾患で、男性にやや多く、発症年齢は20〜30歳代と60歳代の二峰性を示す。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "PSCではALP・γ-GTPが上昇するが血液所見だけで診断することは困難で、MRCP・ERCPなどの胆管像で多発する狭窄と軽度拡張が交互する数珠状（beaded）変化などの特徴的胆管像を捉えて診断する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "PSCの診断基準では、胆道画像検査の特徴的胆管像と持続性胆汁うっ滞が大項目、炎症性腸疾患の合併と肝病理所見（onion-skin lesionや小葉間胆管の線維性消失など）が小項目である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "PSCには潰瘍性大腸炎の合併が多く、日本の全国調査では約40%に認められた。症状がなくても大腸内視鏡検査による炎症性腸疾患の確認が推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "PSCに合併する炎症性腸疾患は潰瘍性大腸炎が中心であり、虚血性腸炎・偽膜性腸炎・大腸憩室炎・過敏性腸症候群はPSCと特異的に結びつく合併症ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "PSCでは胆管狭窄による黄疸・瘙痒に加え、細菌感染による胆管炎を繰り返すことがある。ただし無症状の健診発見例もあり、急性胆管炎そのものとは病態が異なる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "PSCでは胆管癌の合併率が高く（全国調査で7.1%、患者向け資料で約10%とされる）、慎重な経過観察が必要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "PSCを根治させる薬物療法は確立していない。UDCAやベザフィブラートはALP・γ-GTPを低下させるが予後改善は不明であり、局所狭窄への内視鏡的バルーン拡張・ドレナージ、進行例では肝移植が治療の柱になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "advanced_diagnosis",
+      "title": "進行例での診断検査の選び方",
+      "statements": [
+        {
+          "id": "C23",
+          "text": "長年の皮膚瘙痒の後に黄疸・腹水・浮腫・くも状血管拡張・手掌紅斑・血小板著減・PT-INR延長を呈する中年女性では、進行したPBCによる肝硬変をまず考える。IgM著明高値でIgGが基準内、ALP・γ-GT優位の上昇がこれを支持する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "このような進行例で診断のために行うべき検査は抗ミトコンドリア抗体測定であり、陽性で臨床像が合えば組織学的検索なしでもPBCと診断できる枠組みがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "多量の腹水、血小板3.5万、PT-INR 1.8のある患者への経皮的肝生検は出血リスクが高く、非侵襲的自己抗体検査で診断できる状況では優先されない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "腹部超音波で肝腫瘤がなく肝内胆管拡張もない場合、腹部造影CTはPBCの確定診断には直結しない。胆管拡張がないことは太い胆管の閉塞やPSCの典型的像とは合いにくい。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "血清銅が基準内（124μg/dL）で神経症状やKayser-Fleischer角膜輪の記載がなく中高年発症の胆汁うっ滞像であれば、Wilson病を疑ってセルロプラスミンを優先する根拠は乏しい。Wilson病ではセルロプラスミン低下、尿中銅排泄増加、角膜輪などが診断の手がかりになる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "differentials",
+      "title": "鑑別疾患と治療・予後の要点",
+      "statements": [
+        {
+          "id": "C28",
+          "text": "自己免疫性肝炎（AIH）は中年以降の女性に多く、抗核抗体・抗平滑筋抗体陽性とIgG高値を高率に伴い、AST・ALT上昇が主体となる。ALP・γ-GTPのみ著明高値でAST・ALTがほぼ正常な像はAIHよりPBC/PSCに合う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "急性胆管炎は胆道閉塞に細菌感染が加わった急性病態で、発熱・腹痛・黄疸などの急性炎症所見を伴う。無症状で体温・白血球・ビリルビンが正常なまま年余にわたりALP・γ-GTPだけ高い経過とは合わない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "非アルコール性脂肪性肝炎（NASH、現在のMASH）はメタボリック症候群関連因子と脂肪肝を背景にAST・ALT上昇を呈することが多く、BMI正常・血糖正常・AST/ALTほぼ正常でALP・γ-GTP著明高値の像とは合わない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "AFPは肝細胞癌のサーベイランス・診断に用いる腫瘍マーカーであり、PBCの門脈域胆管障害像から予想される血液検査値ではない。肝腫瘤のないPBC初期像でAFP高値を選ばない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "常用薬・サプリメント服用がない症例では薬物性肝障害を疑う前提がなく、薬剤リンパ球刺激試験は診断の優先検査にならない。薬物歴の確認自体は胆汁うっ滞の鑑別で重要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "PBCは肝内の中等大小葉間胆管〜隔壁胆管、PSCは肝内・肝外の比較的太い胆管が主座。PBCはAMAと組織像、PSCはMRCP/ERCPの胆管像が診断の決め手になる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "PBC vs PSC：主座"
+    },
+    {
+      "points": "PBCは中年以後の女性に多い。PSCは男性にやや多く発症は20〜30歳代と60歳代の二峰性。35歳女性の無症候性胆汁うっ滞では両者を候補に残すが、性別はPBC寄りである。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "PBC vs PSC：性・年齢"
+    },
+    {
+      "points": "AMA陽性はPBCに特異的で、臨床像と合えば肝生検なしで診断できる。PSCには決定的な血液マーカーがなく、特徴的胆管像が必要である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3",
+        "SRC5"
+      ],
+      "topic": "AMA vs 胆管像"
+    },
+    {
+      "points": "PBCではIgM上昇が目立つ。AIHではIgG高値と抗核抗体・抗平滑筋抗体が特徴。IgM 980mg/dL・IgG基準内はPBCを強く支持する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC8"
+      ],
+      "topic": "IgM vs IgG"
+    },
+    {
+      "points": "ALP・γ-GTP著明高値でAST・ALTほぼ正常なら胆汁うっ滞型（PBC/PSC）。AST・ALT優位ならAIHや脂肪性肝炎など肝細胞障害型を考える。",
+      "sourceIds": [
+        "SRC1",
+        "SRC8",
+        "SRC9"
+      ],
+      "topic": "ALP・γ-GTP優位 vs AST・ALT優位"
+    },
+    {
+      "points": "急性胆管炎は発熱・腹痛・黄疸を伴う急性細菌感染。無症状・平熱・白血球正常・ビリルビン正常で年余持続するALP・γ-GTP高値は慢性胆汁うっ滞性疾患である。PSCで胆管炎を繰り返すことはあるが、それ自体が急性胆管炎の診断にはならない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "慢性胆汁うっ滞 vs 急性胆管炎"
+    },
+    {
+      "points": "どちらも中年女性に多い自己免疫性肝疾患だが、PBCは胆汁うっ滞型＋AMA＋IgM、AIHは肝細胞障害型＋抗核/抗平滑筋抗体＋IgG。オーバーラップ症候群も存在する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC8"
+      ],
+      "topic": "PBC vs AIH"
+    },
+    {
+      "points": "NASHは肥満・糖尿病・脂質異常など代謝因子と脂肪肝が背景でAST・ALTが上がる。BMI約21・血糖正常・AST/ALTほぼ正常でALP 852・γ-GTP 542の像は脂肪性肝炎では説明できない。",
+      "sourceIds": [
+        "SRC9"
+      ],
+      "topic": "PBC/PSC vs NASH（MASH）"
+    },
+    {
+      "points": "胆汁うっ滞では胆汁酸も総コレステロールも血中に滞って上昇する。低値を予想する選択肢は方向が逆である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ],
+      "topic": "胆汁酸・コレステロール：高値 vs 低値"
+    },
+    {
+      "points": "AFPは肝細胞癌のマーカー。PBCで予想されるのはIgM高値とAMA陽性であり、腫瘤のない初期PBC像でAFP高値は選ばない。進行PBCでは肝癌併発に留意する点とは別である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC11"
+      ],
+      "topic": "AFP高値 vs PBC所見"
+    },
+    {
+      "points": "PSCに合併が多いのは潰瘍性大腸炎（日本で約40%）。虚血性腸炎・偽膜性腸炎・大腸憩室炎・過敏性腸症候群はPSCとの特異的関連がない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "PSC合併腸疾患：潰瘍性大腸炎 vs その他"
+    },
+    {
+      "points": "PBCの組織像は慢性非化膿性破壊性胆管炎（CNSDC）と胆管消失。PSCの肝病理小項目はonion-skin lesionや小葉間胆管の線維性消失。門脈域の胆管破壊像はPBC寄りである。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ],
+      "topic": "CNSDC vs onion-skin lesion"
+    },
+    {
+      "points": "腹水・血小板3.5万・PT-INR 1.8では経皮的肝生検の出血リスクが高い。AMA陽性＋臨床像で診断できる枠組みがあるため、まずAMAを測る。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ],
+      "topic": "AMA測定 vs 経皮的肝生検（進行例）"
+    },
+    {
+      "points": "銅正常・神経症状なしではWilson病のセルロプラスミン優先の根拠が乏しく、薬剤歴なしではDLSTの前提がなく、腫瘤・胆管拡張なしでは造影CTが確定診断に直結しない。瘙痒＋IgM高値＋胆汁うっ滞型ではAMAが決め手になる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC10"
+      ],
+      "topic": "AMA測定 vs セルロプラスミン・DLST・造影CT"
+    },
+    {
+      "points": "PBCではUDCAが第1選択で酵素低下と予後改善が期待できる。PSCではUDCA・ベザフィブラートは酵素を下げるが予後改善は不明で、狭窄への内視鏡治療と肝移植が柱になる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "UDCAの位置づけ：PBC vs PSC"
+    }
+  ],
+  "eraConsiderations": [
+    "PBCは旧称「原発性胆汁性肝硬変（primary biliary cirrhosis）」から、ほとんどの患者が肝硬変ではない現状に合わせて2016年に日本肝臓学会・日本消化器病学会で「原発性胆汁性胆管炎（primary biliary cholangitis）」へ病名変更された。略称PBCは共通である。",
+    "第112回（2018年頃）のALP基準115〜359 U/Lは旧JSCC法の基準であり、第116回・第119回の38〜113 U/LはIFCC法への移行後の基準である。絶対値ではなく基準上限に対する倍率で胆汁うっ滞の程度を読む必要がある。",
+    "PSCの日本の診断基準は2016年版が長く用いられ、2024年診断基準が新たに報告されている。診療ガイドラインは2017年版（2018年公表）が基本であり、MRCPの精度向上で軽い胆管変化の症例発見が増えている。",
+    "非アルコール性脂肪性肝炎（NASH）/NAFLDは2023年の国際コンセンサスでMASLD/MASHへ名称・概念が移行したが、出題当時の選択肢表記はNASHであり、代謝因子と脂肪肝を背景とする点は共通である。",
+    "PBCの二線治療は時代で進展しており、UDCA効果不十分例へのベザフィブラート併用の長期予後改善が日本から報告され、海外ではオベチコール酸などが承認されてきた。ただしAMA・IgM・胆汁うっ滞型という診断の骨格は変わらない。",
+    "PSCに特徴的な自己抗体の発見が報告され血液検査診断への期待があるが、現時点では評価段階であり、胆管像による診断が標準である点は出題時代から変わっていない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "原発性胆汁性胆管炎（指定難病９３）",
+      "url": "https://www.nanbyou.or.jp/entry/252",
+      "publisher": "難病情報センター（厚生労働省難治性疾患政策研究班）",
+      "kind": "official",
+      "points": "PBCの概要・病名変更（2016年）、中年女性・無症候性例、瘙痒、AMA陽性、ALP・γGTP上昇、IgM・総コレステロール上昇、CNSDC、診断基準（AMA陽性＋臨床像で診断可）、UDCA第1選択・ベザフィブラート併用、進行例の肝硬変像と移植相談目安、自己免疫疾患合併"
+    },
+    {
+      "id": "SRC2",
+      "title": "原発性硬化性胆管炎（指定難病９４）概要・診断基準",
+      "url": "https://www.nanbyou.or.jp/entry/3968",
+      "publisher": "難病情報センター（厚生労働省難治性疾患政策研究班）",
+      "kind": "official",
+      "points": "PSCは肝内外胆管の線維性狭窄、男性にやや多く発症30歳代と60歳代の二峰性、潰瘍性大腸炎合併40%・胆管癌7.1%、UDCA/ベザフィブラートは酵素低下も予後改善不明、内視鏡治療、肝移植、2024年診断基準への言及"
+    },
+    {
+      "id": "SRC3",
+      "title": "原発性硬化性胆管炎（指定難病９４）患者向け解説",
+      "url": "https://www.nanbyou.or.jp/entry/3967",
+      "publisher": "難病情報センター（厚生労働省難治性疾患政策研究班）",
+      "kind": "official",
+      "points": "PSCは肝内外の比較的太い胆管障害、ALP・γ-GTP上昇も血液所見だけでは診断困難でERCP/MRCPの胆管像で診断、無症状健診発見例、黄疸・瘙痒・胆管炎、胆管癌合併約10%、根治治療なし・UDCA・ドレナージ・肝移植"
+    },
+    {
+      "id": "SRC4",
+      "title": "Clinical guidelines for primary sclerosing cholangitis 2017",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8930933/",
+      "publisher": "Journal of Gastroenterology / PMC（厚労省難治性肝・胆道疾患研究班・日本胆道学会）",
+      "kind": "guideline",
+      "points": "PSC診療ガイドライン2017。MRCPで数珠状変化などの特徴的胆管像、MRCPを先に行うこと、IBD合併が多く無症状でも大腸内視鏡を行うこと、診断・治療・予後の16推奨"
+    },
+    {
+      "id": "SRC5",
+      "title": "原発性硬化性胆管炎診断基準（厚労省「難治性の肝・胆道疾患に関する調査研究」班、2016）",
+      "url": "http://www.hepatobiliary.jp/uploads/files/%E5%8E%9F%E7%99%BA%E6%80%A7%E7%A1%AC%E5%8C%96%E6%80%A7%E8%83%86%E7%AE%A1%E7%82%8E%E8%A8%BA%E6%96%AD%E5%9F%BA%E6%BA%96.pdf",
+      "publisher": "難治性の肝・胆道疾患に関する調査研究班",
+      "kind": "official",
+      "points": "大項目は特徴的胆管像と持続性胆汁うっ滞、小項目は炎症性腸疾患合併と肝病理（onion-skin lesion・小葉間胆管の線維性消失・慢性胆汁うっ滞所見）"
+    },
+    {
+      "id": "SRC6",
+      "title": "Primary Biliary Cholangitis: 2018 Practice Guidance From the American Association for the Study of Liver Diseases",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7041951/",
+      "publisher": "AASLD / PMC",
+      "kind": "guideline",
+      "points": "PBC診断はALP上昇・AMAまたはsp100/gp210・非化膿性破壊性胆管炎の2つで成立、UDCA 13-15mg/kg/日、瘙痒治療、脂質異常への対応、AIH合併疑い時の肝生検考慮"
+    },
+    {
+      "id": "SRC7",
+      "title": "APASL clinical practice guidance: the diagnosis and management of patients with primary biliary cholangitis",
+      "url": "https://pmc.ncbi.nlm.nih.gov:443/articles/PMC8843914/",
+      "publisher": "Asian Pacific Association for the Study of the Liver / PMC",
+      "kind": "guideline",
+      "points": "PBCは慢性肝内胆汁うっ滞、AMA-M2の感度・特異度、IgM多クローン性上昇、UDCAが治療の選択肢、効果不十分例へのオベチコール酸・フィブラート等の二線治療"
+    },
+    {
+      "id": "SRC8",
+      "title": "自己免疫性肝炎（AIH）診療ガイドライン（2016年）",
+      "url": "http://www.hepatobiliary.jp/uploads/files/AIH%E8%A8%BA%E7%99%82%E3%82%AC%E3%82%A4%E3%83%89%E3%83%A9%E3%82%A4%E3%83%B32017.pdf",
+      "publisher": "厚生労働省難治性疾患政策研究事業「難治性の肝・胆道疾患に関する調査研究」班",
+      "kind": "guideline",
+      "points": "AIHは中年以降女性に多くIgG増加と抗核抗体・抗平滑筋抗体陽性、AST・ALT上昇で発見、診断にはウイルス・薬物・NASHなど他原因除外が重要、PBCオーバーラップの記載"
+    },
+    {
+      "id": "SRC9",
+      "title": "非アルコール性脂肪性肝疾患診療のポイント―改訂NASH/NAFLD診療ガイドラインを踏まえて",
+      "url": "https://www.jstage.jst.go.jp/article/naika/113/3/113_404/_pdf/-char/en",
+      "publisher": "日本内科学会雑誌（J-STAGE）",
+      "kind": "review",
+      "points": "NAFLD/NASH診療ガイドライン2020、肥満・メタボリック症候群関連、脂肪肝の画像・組織診断、MASLDへの新分類、ALTと代謝危険因子の関連"
+    },
+    {
+      "id": "SRC10",
+      "title": "171 ウィルソン病（指定難病 概要・診断基準）",
+      "url": "https://www.mhlw.go.jp/content/10905000/001174379.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "Wilson病はATP7B変異による銅排泄障害、Kayser-Fleischer角膜輪、セルロプラスミン10mg/dL未満/10-20mg/dL、尿中銅排泄増加、肝銅含量、神経・精神症状"
+    },
+    {
+      "id": "SRC11",
+      "title": "Clinical practice guidelines and real-life practice in hepatocellular carcinoma: A Japanese perspective",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10121288/",
+      "publisher": "Clinical and Molecular Hepatology / PMC",
+      "kind": "review",
+      "points": "日本肝臓学会肝癌診療ガイドライン2021に基づく肝細胞癌サーベイランス、超音波とAFP・DCP・AFP-L3同時測定、AFP持続上昇時の造影CT/MRI考慮"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

@@ -1,0 +1,560 @@
+{
+  "conceptId": "atrial-fibrillation-anticoagulation-rate-control",
+  "nameJa": "心房細動の抗凝固・レートコントロール",
+  "nameEn": "Atrial Fibrillation: Anticoagulation and Rate Control",
+  "questionIds": [
+    "medical-114-F-037",
+    "medical-116-E-045",
+    "medical-117-A-016",
+    "medical-120-D-052"
+  ],
+  "sections": [
+    {
+      "type": "anticoagulation_indication",
+      "title": "抗凝固療法の適応と塞栓リスク評価",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "心房細動の管理は、血栓塞栓症予防（抗凝固）、症状改善のためのレート／リズムコントロール、併存症・危険因子管理を並行して行う。無症状でも塞栓リスクが高ければ抗凝固が優先される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "日本の非弁膜症性心房細動では長くCHADS2スコアが塞栓リスク評価の中心であり、2020年改訂版不整脈薬物治療ガイドラインではCHADS2スコア1点以上で全てのDOACが推奨となった。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "CHADS2スコアは心不全1点、高血圧（治療中も含む）1点、年齢75歳以上1点、糖尿病1点、脳卒中／TIA既往2点の合計である。脂質異常症、飲酒、家族歴、喫煙歴はCHADS2の項目ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "CHADS2スコア0点でも、持続性・永続性心房細動、腎機能障害、低体重（50kg以下）、左房径45mm超などのその他リスクを考慮して抗凝固を検討する場合がある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "抗凝固の要否は心房細動の型（発作性・持続性・永続性）や、受診時に洞調律に戻っているかではなく、塞栓リスクで決める。自然に洞調律へ戻っても、リスクが高ければ抗凝固適応は消えない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "出血リスクスコアは抗凝固を差し控えるためだけに使うのではなく、修正可能な出血危険因子（血圧、飲酒、併用薬など）を見つけて是正し、経過観察を密にするために使う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "抗凝固開始前には腎機能、体重、年齢、併用薬、出血既往を確認し、DOACの用量基準と禁忌（高度腎機能障害など）を添付文書どおりに守る。年齢だけで抗凝固を中止・回避しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "アスピリン単独やアスピリン＋クロピドグレルは、心房細動の脳卒中予防として抗凝固薬の代替にはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "anticoagulant_choice",
+      "title": "DOACとワルファリンの使い分け（弁膜症性心房細動）",
+      "statements": [
+        {
+          "id": "C9",
+          "text": "DOAC（ダビガトラン、リバーロキサバン、アピキサバン、エドキサバン）は、適格な非弁膜症性心房細動ではワルファリンより優先される。頭蓋内出血が少なく、食事・併用薬の影響やモニタリング負担も小さい。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "いわゆる弁膜症性心房細動としてDOACが使えずワルファリンが必要なのは、機械弁置換後と中等症〜重症の僧帽弁狭窄症である。僧帽弁閉鎖不全症そのものはこの定義に含まれない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "生体弁置換後は2020年改訂で「非弁膜症性」として扱われるようになった。弁膜症があるというだけで一律にワルファリンとはならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "非弁膜症性心房細動でワルファリンを使う場合、日本では年齢にかかわらずPT-INR 1.6〜2.6でのコントロールが推奨された（血栓塞栓症の高リスク患者は除く）。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "DOACは腎機能で禁忌・減量基準が薬剤ごとに異なる。ダビガトランはクレアチニンクリアランス30mL/分未満、その他のDOACは15mL/分未満で禁忌とされるなど、開始時と経過中の腎機能確認が必須である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "rate_control",
+      "title": "レートコントロール（心拍数調節）",
+      "statements": [
+        {
+          "id": "C14",
+          "text": "血行動態が安定した頻脈性心房細動では、まずレートコントロールで心室応答を落とし症状と心不全を改善させる。安静時心拍数110/分未満が初期の緩やかな目標で、症状が残ればより厳格な調節を検討する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "レートコントロールの第一選択はβ遮断薬である。左室駆出率が保たれた患者では非ジヒドロピリジン系カルシウム拮抗薬（ジルチアゼム、ベラパミル）も選択肢になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "左室駆出率40%以下や急性非代償性心不全では、陰性変力作用のあるジルチアゼム・ベラパミルを避け、β遮断薬やジゴキシンを用いる。β遮断薬も急性心不全では少量から慎重に使う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "ジギタリス（ジゴキシン）は安静時の心拍数調節には効くが、交感神経緊張が高まる労作時には効果が弱く、作用発現も遅い。初期対応の第一選択ではなく、β遮断薬などで不十分な場合の追加や、低血圧・心不全合併例での補助として位置づけられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "ジゴキシンは治療域が狭く、腎機能障害、高齢、低体重、低カリウム血症などで中毒（悪心、視覚異常、不整脈）を起こしやすいため、腎機能と電解質の確認が要る。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "持続する頻脈は拡張期充満時間を短くし、心房収縮の寄与（atrial kick）も失われるため、特に僧帽弁閉鎖不全症や左室拡張障害がある患者では肺うっ血と心不全を悪化させる。頻脈自体が労作時息切れの一因になる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "新規発症・増悪した心房細動では、甲状腺機能（TSHなど）、電解質、腎機能、心エコーによる左室機能・弁膜症・左房径の評価を行い、誘因（甲状腺機能亢進症、感染、飲酒、睡眠時無呼吸など）を探す。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "rhythm_control_cardioversion_ablation",
+      "title": "カルディオバージョンとカテーテルアブレーションの位置づけ",
+      "statements": [
+        {
+          "id": "C21",
+          "text": "低血圧、ショック、急性肺水腫、虚血性胸痛など血行動態が不安定な心房細動では、抗凝固の成否にかかわらず直ちに同期カルディオバージョンを行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "血行動態が安定し、発症から長時間経過した（古典的には48時間超、ESC 2024では24時間超）心房細動をカルディオバージョンすると、左房内血栓が飛んで塞栓症を起こしうる。事前に十分期間の抗凝固を行うか、経食道心エコーで血栓がないことを確認する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "カルディオバージョン後は心房の機械的収縮がすぐには戻らない（心房スタニング）ため、少なくとも4週間の抗凝固を続け、その後は塞栓リスクに応じて長期抗凝固を決める。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "無症状で数か月持続している心房細動に、まずカルディオバージョンやカテーテルアブレーションを行うことは初期対応ではない。まず抗凝固適応を評価し、併存症と心拍数を管理する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "カテーテルアブレーション（肺静脈隔離術）は症候性心房細動の症状改善に有効で、選択された症候性発作性心房細動では第一選択治療にもなりうる。左室駆出率低下を伴う心不全合併例でも推奨される。ただし緊急の初期対応ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "アブレーションやカルディオバージョンで洞調律に戻っても、塞栓リスクに基づく抗凝固は原則として継続する。リズムコントロールの成否で抗凝固をやめない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "アデノシン三リン酸の急速静注は房室結節依存性の発作性上室頻拍（房室結節リエントリー性頻拍など）の停止に使う薬であり、心房細動そのものを停止させる治療ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "t-PA（血栓溶解療法）は急性心筋梗塞や発症早期の脳梗塞など血栓性閉塞に対する治療であり、塞栓症を起こしていない心房細動そのものへの投与適応はない。出血リスクだけが増える。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "ペースメーカー留置は症候性徐脈、高度房室ブロック、頻脈徐脈症候群など徐脈性不整脈に対する治療であり、頻脈性の心房細動そのものや塞栓予防の治療ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heart_failure_and_scores",
+      "title": "心不全合併例の評価と新しいリスクスコア",
+      "statements": [
+        {
+          "id": "C30",
+          "text": "左室駆出率68%は正常範囲である。駆出率が正常でも、僧帽弁閉鎖不全症や拡張障害、頻脈性心房細動により左房圧が上がれば肺うっ血を伴う心不全（HFpEFを含む）になる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "肺動脈楔入圧は左房圧を反映し、左心不全や僧帽弁疾患で肺うっ血がある患者では上昇する。両側下肺野のcoarse crackles、浮腫、BNP高値、夜間呼吸困難は楔入圧上昇と整合し、低下とは逆である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "甲状腺機能亢進症は心房細動の誘因であり、新規発症時や心拍数調節が困難なときには甲状腺機能評価が推奨される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "日本人データから作られたHELT-E2S2スコア（高血圧、低BMI、持続性・永続性心房細動、75〜84歳／85歳以上、脳卒中既往）は、2024年JCS/JHRSフォーカスアップデートで脳梗塞リスク評価としてクラスIIaで紹介された。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C34",
+          "text": "ESC 2024では性別項目を除いたCHA2DS2-VAスコアが採用され、2点以上で抗凝固推奨、1点で考慮とされた。日本のCHADS2／HELT-E2S2とは項目と閾値が異なるため、混同しない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C35",
+          "text": "高血圧、糖尿病、肥満、飲酒、睡眠時無呼吸、喫煙などの危険因子管理は、心房細動の発症・進行と心不全・脳卒中リスクを下げる柱であり、抗凝固やレートコントロールと並行して行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5",
+            "SRC10"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "無症状心房細動：抗凝固 vs リズムコントロール先行",
+      "points": "無症状で数か月続く心房細動では、まず塞栓リスクを評価して抗凝固を開始する。カルディオバージョンやアブレーションは症状改善や選択例での予後改善が目的で、無症状例の初期対応ではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "CHADS2に数える項目 vs 数えない項目",
+      "points": "数えるのは心不全・高血圧・75歳以上・糖尿病・脳卒中/TIA既往（2点）。脂質異常症、飲酒、喫煙歴、家族歴、左房拡大はCHADS2には入らない（左房径などは0点時のその他リスクとして考慮）。",
+      "sourceIds": [
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "高血圧の数え方：食事療法中 vs 治療中",
+      "points": "CHADS2の高血圧は治療中も含む。降圧薬を使わず食事療法中でも高血圧の指摘があれば1点に数える。血圧値がその日正常でも既往で数える。",
+      "sourceIds": [
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "年齢の閾値：75歳以上 vs 65〜74歳",
+      "points": "CHADS2では75歳以上で1点、65〜74歳は0点。CHA2DS2-VASc／VAでは65〜74歳1点、75歳以上2点。スコアにより年齢の重みが違う。",
+      "sourceIds": [
+        "SRC3",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "洞調律に戻った後：抗凝固継続 vs 中止",
+      "points": "自然停止やカルディオバージョン・アブレーション後に洞調律でも、塞栓リスクが高ければ抗凝固を続ける。再発は無症状でも起こりうる。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "弁膜症性 vs 非弁膜症性心房細動",
+      "points": "機械弁と中等症〜重症僧帽弁狭窄症だけがDOAC不可でワルファリン必須。僧帽弁閉鎖不全症や生体弁は非弁膜症性としてDOACを使える。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "DOAC vs ワルファリン",
+      "points": "適格例ではDOAC優先（頭蓋内出血が少ない）。機械弁・中等症以上の僧帽弁狭窄症、高度腎機能障害などではワルファリンや専門的判断になる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "アスピリン vs 抗凝固薬",
+      "points": "抗血小板薬は心房細動の心原性塞栓予防の代替にならない。冠動脈疾患の適応がない限り、抗凝固薬単剤が基本で併用は出血を増やす。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "β遮断薬 vs ジギタリス（レートコントロール）",
+      "points": "β遮断薬は労作時も含め心拍数を下げ初期対応の第一選択。ジゴキシンは安静時中心で発現が遅く、中毒域が狭いため追加・補助に回る。",
+      "sourceIds": [
+        "SRC1",
+        "SRC10"
+      ]
+    },
+    {
+      "topic": "β遮断薬 vs 非ジヒドロピリジン系Ca拮抗薬",
+      "points": "駆出率が保たれればどちらも可。駆出率低下・急性心不全ではジルチアゼム／ベラパミルを避ける。喘息などβ遮断薬が使いにくい場合はCa拮抗薬が候補になる。",
+      "sourceIds": [
+        "SRC10"
+      ]
+    },
+    {
+      "topic": "安定例のカルディオバージョン vs 不安定例",
+      "points": "不安定（低血圧・肺水腫・ショック）なら直ちにカルディオバージョン。安定し発症後長時間経過した例では血栓塞栓を避けるため事前抗凝固か経食道心エコーが先で、まずレートコントロールと抗凝固を行う。",
+      "sourceIds": [
+        "SRC1",
+        "SRC10"
+      ]
+    },
+    {
+      "topic": "アデノシン三リン酸：PSVT vs 心房細動",
+      "points": "ATP急速静注は房室結節依存性PSVTの停止薬。心房細動では房室伝導が一時的に落ちても心房の細動は止まらず、症状改善目的の初期対応にはならない。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "ペースメーカー：徐脈 vs 頻脈性心房細動",
+      "points": "ペースメーカーは症候性徐脈・高度房室ブロック・頻脈徐脈症候群の治療。心拍数100/分前後の心房細動に留置しても塞栓も頻脈も解決しない。",
+      "sourceIds": [
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "駆出率正常 vs 心不全なし",
+      "points": "駆出率68%は正常だが、僧帽弁閉鎖不全・頻脈・拡張障害で左房圧と肺動脈楔入圧が上がれば肺うっ血を伴う心不全になる。駆出率だけで心不全を否定しない。",
+      "sourceIds": [
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "肺動脈楔入圧：上昇 vs 低下",
+      "points": "左心不全・僧帽弁疾患・肺うっ血では楔入圧は上昇する。crackles、浮腫、BNP高値、夜間呼吸困難がある患者で「低下している」は誤り。",
+      "sourceIds": [
+        "SRC4"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第114回（2020年）・第116回（2022年）時点では2020年改訂版不整脈薬物治療ガイドラインが現行で、CHADS2スコア1点以上で全DOAC推奨、生体弁は非弁膜症性扱い、ワルファリンはINR 1.6〜2.6が基本だった。",
+    "2024年JCS/JHRSフォーカスアップデートでは、日本人レジストリ由来のHELT-E2S2スコアがクラスIIaで紹介され、症候性発作性心房細動へのアブレーション第一選択や無症候性例への適応拡大、DOAC中和薬などが整理された。ただしCHADS2による評価自体が直ちに廃止されたわけではない。",
+    "ESC 2024ではCHA2DS2-VAScから性別を除いたCHA2DS2-VAが採用され、カルディオバージョン前の抗凝固要否の時間閾値も従来の48時間から24時間へ厳格化された。日本の試験問題では出題当時の48時間ルールと混同しないよう注意する。",
+    "カテーテルアブレーションは近年、症候性発作性心房細動の第一選択や心不全合併例で推奨が強まったが、無症状例で抗凝固より先に行う初期対応ではない点は一貫している。",
+    "レートコントロールの目標は厳格な心拍数管理から、安静時110/分未満を初期目標とする緩やかな管理が許容されるようになった。症状や心不全が残ればより厳格に調節する。",
+    "DOAC普及により抗凝固の敷居は下がったが、腎機能・体重・年齢による用量基準と、機械弁・中等症以上の僧帽弁狭窄症ではワルファリンという線引きは現在も維持されている。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "2024年JCS/JHRSガイドライン フォーカスアップデート版 不整脈治療",
+      "url": "https://www.j-circ.or.jp/cms/wp-content/uploads/2024/03/JCS2024_Iwasaki.pdf",
+      "publisher": "日本循環器学会／日本不整脈心電学会",
+      "kind": "guideline",
+      "points": "抗凝固療法の対象と腎機能によるDOAC禁忌、年齢だけで抗凝固を判断しないこと、カテーテルアブレーションの適応拡大（症候性発作性心房細動の第一選択、無症候性例、心不全合併例）、HELT-E2S2の位置づけ"
+    },
+    {
+      "id": "SRC2",
+      "title": "JCS/JHRS 2024 Guideline Focused Update on Management of Cardiac Arrhythmias",
+      "url": "https://www.jstage.jst.go.jp/article/circj/89/7/89_CJ-24-0073/_article",
+      "publisher": "Circulation Journal（日本循環器学会）",
+      "kind": "guideline",
+      "points": "2024年フォーカスアップデートの英語版原著（Circ J 2025;89:1012-1073）。日本循環器学会／日本不整脈心電学会合同ガイドラインであることの確認"
+    },
+    {
+      "id": "SRC3",
+      "title": "非弁膜症性心房細動における抗凝固療法のガイドライン改訂",
+      "url": "https://www.jsth.org/wordpress/wp-content/uploads/2021/04/oyakudachi_202104_02.pdf",
+      "publisher": "日本血栓止血学会誌",
+      "kind": "review",
+      "points": "2020年改訂版の変更点：CHADS2スコア1点以上で全DOAC推奨、生体弁は非弁膜症性、ワルファリンINR 1.6〜2.6、CHADS2因子以外のその他リスク（持続性・永続性、腎機能障害、低体重、左房径）、CHADS2構成項目"
+    },
+    {
+      "id": "SRC4",
+      "title": "2023 Guideline for Diagnosis and Management of Atrial Fibrillation: Key Perspectives",
+      "url": "https://www.acc.org/Latest-in-Cardiology/ten-points-to-remember/2023/11/27/19/46/2023-acc-guideline-for-af-gl-af",
+      "publisher": "American College of Cardiology",
+      "kind": "guideline",
+      "points": "塞栓リスクで抗凝固を決め心房細動の型によらないこと、DOAC優先と僧帽弁狭窄症・機械弁の例外、アスピリンは代替にならないこと、出血リスクスコアの使い方、アブレーションの適応、危険因子管理"
+    },
+    {
+      "id": "SRC5",
+      "title": "2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation: Top Things to Know",
+      "url": "http://professional.heart.org/en/science-news/2023-acc-aha-accp-hrs-guideline-for-the-diagnosis-and-management-of-atrial-fibrillation/top-things-to-know",
+      "publisher": "American Heart Association",
+      "kind": "guideline",
+      "points": "危険因子・生活習慣管理が管理の柱であること、CHA2DS2-VASc等の検証済みスコアによる年間塞栓リスク評価、早期リズムコントロール、アブレーションのクラス1適応"
+    },
+    {
+      "id": "SRC6",
+      "title": "Current risk stratification schemes for preventing ischemic stroke in patients with nonvalvular atrial fibrillation: HELT-E2S2 and CHA2DS2-VA scores",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41138935/",
+      "publisher": "PubMed（Journal of Cardiology）",
+      "kind": "review",
+      "points": "日本ではCHADS2が長くクラスI、HELT-E2S2が日本人5レジストリ由来でクラスIIa、ESC 2024で性別を除いたCHA2DS2-VAがクラスIとなった経緯"
+    },
+    {
+      "id": "SRC7",
+      "title": "Validity of HELT-E2S2 Score in Predicting Ischemic Stroke in Japanese Patients With Non-Valvular Atrial Fibrillation With Cardiac Implantable Electronic Devices",
+      "url": "https://www.jstage.jst.go.jp/article/circj/advpub/0/advpub_CJ-24-0715/_html/-char/en",
+      "publisher": "Circulation Journal（J-STAGE）",
+      "kind": "primary",
+      "points": "HELT-E2S2が日本人非弁膜症性心房細動の脳梗塞予測に有用で、2024年JCS/JHRSフォーカスアップデートでクラスIIaとして紹介されたこと"
+    },
+    {
+      "id": "SRC8",
+      "title": "Challenges in the Management of Atrial Fibrillation With Subclinical Hyperthyroidism",
+      "url": "https://pmc.ncbi.nlm.nih.gov:443/articles/PMC8764445/",
+      "publisher": "PubMed Central（Frontiers in Endocrinology）",
+      "kind": "review",
+      "points": "新規発症心房細動ではTSH測定がガイドラインで推奨されること、甲状腺機能亢進症と心房細動の関連"
+    },
+    {
+      "id": "SRC9",
+      "title": "恒久型ペースメーカーの適応",
+      "url": "https://www.msdmanuals.com/ja-jp/professional/multimedia/table/恒久型ペースメーカーの適応",
+      "publisher": "MSDマニュアル プロフェッショナル版",
+      "kind": "review",
+      "points": "ペースメーカー適応は症候性徐脈、高度・第3度房室ブロック、頻脈徐脈症候群などであり、症状のない徐脈や心房細動予防目的のみでは適応にならないこと"
+    },
+    {
+      "id": "SRC10",
+      "title": "[European Society of Cardiology (ESC) guidelines on atrial fibrillation 2024: What is new and what is important?]",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39604644/",
+      "publisher": "PubMed（Herz）",
+      "kind": "review",
+      "points": "ESC 2024のAF-CARE経路、CHA2DS2-VAへの簡略化、レート／リズムコントロール薬としてβ遮断薬・ジギタリス等が重要であること、肺静脈隔離の第一選択化"
+    },
+    {
+      "id": "SRC11",
+      "title": "Choosing Between HELT-E2S2 and CHA2DS2-VASc in Japan — Moving Beyond CHADS2 Reliance?",
+      "url": "https://www.jstage.jst.go.jp/article/circj/advpub/0/advpub_CJ-23-0586/_html/-char/ja",
+      "publisher": "Circulation Journal（J-STAGE）",
+      "kind": "review",
+      "points": "HELT-E2S2の構成因子（高血圧、低BMI、持続性・永続性心房細動、75〜84歳／85歳以上、脳卒中既往）と日本人レジストリでの予測能"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

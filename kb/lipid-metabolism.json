@@ -1,0 +1,223 @@
+{
+  "conceptId": "lipid-metabolism",
+  "nameJa": "脂質代謝",
+  "nameEn": "Lipid Metabolism",
+  "questionIds": [
+    "medical-112-F-001"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "食事脂質の構成",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "食事脂質の大部分はトリグリセリド（中性脂肪）であり、コレステロールは少量である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "脂質は、一般的な栄養計算で用いるAtwater係数の換算値として、1 gあたり約9 kcalを産生し、たんぱく質および糖質の約4 kcal/gとは異なる。これは食事のエネルギー換算値であり、個々の脂質の化学的燃焼熱を一律に示す値ではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "トリグリセリドの合成と輸送",
+      "statements": [
+        {
+          "id": "C3",
+          "text": "肝細胞では、血中遊離脂肪酸、リポ蛋白レムナント由来脂肪酸、de novo lipogenesisで新生された脂肪酸などを用いてトリグリセリドを合成し、主にVLDLとして分泌する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "小腸上皮細胞では、食事由来の長鎖脂肪酸・モノアシルグリセロールが再エステル化され、コレステロールやアポ蛋白B-48などとともにカイロミクロンに組み込まれる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "リポ蛋白リパーゼ（LPL）は毛細血管内皮表面でカイロミクロンおよびVLDL中のトリグリセリドを加水分解し、遊離脂肪酸を組織へ供給する。コレステロールを主基質として分解する酵素ではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC7",
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "小腸からの脂質吸収経路",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "通常の食事のように長鎖脂肪酸を含むトリグリセリドが主体である場合、食事脂質の多くは小腸上皮細胞内でトリグリセリドに再合成され、カイロミクロンとして腸管リンパ管へ移行し、胸管を経て体循環に入るため、吸収脂質の主要経路は門脈ではない。この結論は、中鎖脂肪酸を高比率で含む脂質組成や特殊な構造化トリグリセリドを一律に含意しない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "短鎖脂肪酸および中鎖脂肪酸は、長鎖脂肪酸とは異なり、主として門脈へ直接吸収されるため、「脂質はすべてリンパ経由」とする表現には例外がある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC9"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "a. トリグリセリドは肝臓で合成される",
+      "points": "正しい。肝臓は脂肪酸をエステル化してトリグリセリドを合成し、VLDLとして分泌する。ただし、トリグリセリド合成は肝臓に限られず、小腸上皮細胞や脂肪細胞でも行われるため、「肝臓だけで合成される」という意味ではない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "b. 食事中の脂質の大部分はコレステロールである",
+      "points": "誤り。食事脂質の主体はトリグリセリドであり、コレステロールは少量である。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "c. リポ蛋白リパーゼはコレステロールを分解する",
+      "points": "誤り。LPLの主な基質はカイロミクロンおよびVLDLのトリグリセリドであり、加水分解によって遊離脂肪酸を生じる。コレステロール代謝を担う主要酵素ではない。",
+      "sourceIds": [
+        "SRC7",
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "d. トリグリセリド1 gのエネルギー量は4 kcalである",
+      "points": "誤り。一般的な栄養計算で用いるAtwater係数では脂質は約9 kcal/gであり、約4 kcal/gなのは主にたんぱく質と糖質である。したがって、選択肢dの4 kcal/gは脂質の換算値として不適切であるが、これは個々の脂質の化学的燃焼熱を意味する値ではない。",
+      "sourceIds": [
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "e. 小腸で消化吸収された脂質の多くは門脈内に流入する",
+      "points": "誤り。通常の食事のように長鎖脂肪酸を主体とする食事脂質はカイロミクロンとして腸管リンパへ移行する。短鎖・中鎖脂肪酸は主として門脈へ吸収されるが、脂肪酸の鎖長だけで経路が完全に固定されるわけではなく、脂質組成にも依存する。たとえばデカン酸は単独ではほぼ門脈へ移行した一方、長鎖脂肪酸と併存すると最大3%がリンパへ移行したラット実験がある。したがって、脂質全体の主要経路を門脈とするのは不適切である。",
+      "sourceIds": [
+        "SRC5",
+        "SRC6",
+        "SRC9",
+        "SRC10"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第112回は2018年頃の出題であり、食事脂質の主体がトリグリセリド、脂質のエネルギー量が約9 kcal/g、長鎖脂肪酸がカイロミクロン・リンパ経由で輸送されるという基本事項は、2026年時点でも標準的理解に変更はない。",
+    "現在は、LPLがカイロミクロン・VLDLのトリグリセリドを加水分解する機構や、GPIHBP1などによる内皮表面への輸送が詳細化されているが、本問の正誤判定を変更するような標準の変遷はない。",
+    "本問は治療適応、診断閾値、薬剤用量を問わないため、特定の脂質異常症診療ガイドラインの版差は正誤判定に影響しない。",
+    "長鎖脂肪酸主体の通常食でリンパ経路が主要となり、中鎖脂肪酸は主として門脈へ移行するという整理は、第112回（2018年頃）から2026年時点まで維持されている。ただし、現在は脂肪酸の鎖長だけでなく、デカン酸などの個別脂肪酸、長鎖脂肪酸との共存、トリグリセリドの構造などでリンパ移行率が変わり得ることが明確であり、「中鎖脂肪酸は必ず門脈」とする一般化は限定すべきである。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Impact of Dietary Lipids on the Reverse Cholesterol Transport: What We Learned from Animal Studies",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8401548/",
+      "publisher": "International Journal of Molecular Sciences",
+      "kind": "review",
+      "points": "食事脂質の約95%がトリグリセリドで、コレステロールは少量であることを支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "エネルギー産生栄養素",
+      "url": "https://kennet.mhlw.go.jp/information/information/dictionary/food/ye-013.html",
+      "publisher": "厚生労働省 e-ヘルスネット",
+      "kind": "official",
+      "points": "脂質は約9 kcal/g、たんぱく質と炭水化物は約4 kcal/gであることを支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Triglyceride metabolism in the liver",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6376873/",
+      "publisher": "Biochimica et Biophysica Acta",
+      "kind": "review",
+      "points": "肝臓における脂肪酸の取り込み・新生脂肪酸合成・トリグリセリド合成とVLDL分泌を支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Metabolic-associated fatty liver disease and lipoprotein metabolism",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8324684/",
+      "publisher": "Molecular Metabolism",
+      "kind": "review",
+      "points": "肝細胞が脂肪酸をトリグリセリドへ組み込み、VLDLとして分泌することを支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "The pathophysiology of intestinal lipoprotein production",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4367171/",
+      "publisher": "Frontiers in Physiology",
+      "kind": "review",
+      "points": "小腸で食事脂質がカイロミクロンに組み込まれ、リンパへ分泌されること、LPLがカイロミクロン・VLDLを代謝することを支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Physiology of Intestinal Absorption and Secretion",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4956471/",
+      "publisher": "Gastrointestinal Physiology",
+      "kind": "review",
+      "points": "長鎖脂肪酸が再エステル化されカイロミクロンとなってリンパへ移行し、中鎖脂肪酸が門脈へ直接移行することを支持する。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Endoplasmic Reticulum Quality Control in Lipoprotein Metabolism",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6814580/",
+      "publisher": "Journal of Lipid Research",
+      "kind": "review",
+      "points": "LPLがVLDLおよびカイロミクロンのトリグリセリドを加水分解することを支持する。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Biochemistry and pathophysiology of intravascular and intracellular lipolysis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3605461/",
+      "publisher": "Journal of Lipid Research",
+      "kind": "review",
+      "points": "毛細血管内腔側のLPLがVLDL・カイロミクロンのトリグリセリドを加水分解し、脂肪酸を組織へ供給することを支持する。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Lymphatic Intervention, the Frontline of Modern Lymphatic Medicine: Part I",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9892216/",
+      "publisher": "Journal of Clinical Medicine",
+      "kind": "review",
+      "points": "短鎖・中鎖脂肪酸は主として門脈へ、長鎖脂肪酸はカイロミクロンとして腸管リンパへ移行することを支持する。"
+    },
+    {
+      "id": "SRC10",
+      "title": "Influence of the diet on the portal and lymph transport of decanoic acid in rats",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2866893/",
+      "publisher": "Journal of Nutrition / PubMed",
+      "kind": "primary-research",
+      "points": "ラット腸管で、デカン酸（中鎖脂肪酸）は単独投与では本質的に門脈系へ移行するが、長鎖脂肪酸と併存すると最大3%がリンパへ移行し、食餌脂質組成が吸収経路を修飾し得ることを支持する。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

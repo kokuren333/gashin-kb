@@ -1,0 +1,532 @@
+{
+  "conceptId": "cardioembolic-stroke",
+  "nameJa": "心原性脳塞栓症",
+  "nameEn": "Cardioembolic Stroke",
+  "questionIds": [
+    "medical-111-A-013",
+    "medical-111-A-022",
+    "medical-111-D-049",
+    "medical-116-B-032",
+    "medical-120-D-033"
+  ],
+  "sections": [
+    {
+      "type": "definition_embolic_source_history",
+      "title": "定義・塞栓源・病歴の読み方",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "心原性脳塞栓症は、心臓内などに形成された血栓・疣贅などの栓子が脳動脈へ運ばれて急性閉塞を起こす脳梗塞であり、側副血行が発達する間もなく皮質を含む比較的広い梗塞になりやすい。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "代表的塞栓源は心房細動による左心耳内血栓である。心房細動では心房の有効な収縮が失われ血流が滞留し、左房・左心耳に血栓が形成される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "持続性の動悸は心房細動などの頻脈性不整脈を示唆する病歴であり、片麻痺の原因として心臓由来の塞栓を疑う手がかりになる。ただし心房細動は無症状のこともあり、動悸がないことで否定できない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "心房細動の脳塞栓リスクはCHADS2スコア（心不全・高血圧・75歳以上・糖尿病各1点、脳卒中/TIA既往2点）などで評価し、非弁膜症性心房細動ではリスクに応じてDOACを第一選択とする抗凝固療法で予防する。機械弁や中等度以上の僧帽弁狭窄ではワルファリンを用いる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "発作性心房細動でも塞栓リスクは持続性・永続性と同様に評価して抗凝固療法を検討する。洞調律に戻っていることや発作が短いことは、予防不要の根拠にならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "胸・背中・首の突然の激烈な痛みは急性大動脈解離の典型症状であり、解離が頸動脈など脳へ向かう分枝に及ぶと脳虚血・片麻痺を起こしうる。大血管疾患を疑わせる病歴として重要で、静注血栓溶解療法の禁忌確認にも直結する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "全身の筋肉痛、食事で症状が改善すること、数週間かけて緩徐に症状が出現することは、心臓・大血管由来の急性塞栓を示唆する病歴ではない。食事改善は低血糖など、緩徐な出現は腫瘍・慢性硬膜下血腫などの占拠性・慢性病変をむしろ考える。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical_course_cortical_localization",
+      "title": "発症様式・皮質症状と中大脳動脈領域の局在",
+      "statements": [
+        {
+          "id": "C8",
+          "text": "心原性脳塞栓症は活動中に突然発症し、症状が発症直後からほぼ完成している突発完成型が多い。前駆する一過性脳虚血発作を繰り返しながら段階的に悪化する経過はアテローム血栓性脳梗塞でより典型的である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "皮質症状（失語・失行・失認・半側空間無視・同名半盲など）を伴う突然の神経脱落は、深部の小梗塞であるラクナ梗塞では説明できず、主幹動脈・皮質枝の塞栓を考える。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "優位半球（通常左）中大脳動脈下行枝・後方領域の梗塞ではWernicke失語を来す。発語は流暢だが造語・錯語が多く意味が通じず（ジャルゴン）、言語理解と復唱が障害され、指示に従えない。四肢麻痺を伴わないことが多い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "運動性失語（Broca失語）は優位半球下前頭回など前方領域の障害で、発語は非流暢・努力性で理解は比較的保たれ、顔面・上肢優位の麻痺を伴いやすい。流暢な造語と理解障害が主体の症例とは逆の型である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "優位半球下頭頂小葉、とくに角回周囲の障害ではGerstmann症候群の要素（失書、失算、手指失認、左右失認）が出現しうる。Wernicke失語を来す後部上側頭回〜下頭頂領域の梗塞では、随伴所見として左右失認が予想される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "着衣失行や半側空間無視は非優位半球（通常右）頭頂葉障害で目立つ。健忘症は海馬・内側側頭葉など記憶回路の障害が中心であり、後部言語領域の単独梗塞の随伴所見として優先されない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "visual_pathway_occipital",
+      "title": "視覚路・後頭葉梗塞と同名半盲",
+      "statements": [
+        {
+          "id": "C14",
+          "text": "左視野の障害が両眼に同側性にみられる左同名半盲は、視交叉より後方の右視索・外側膝状体・視放線・後頭葉視覚皮質のいずれかの障害で起こる。左側の物に気づかずぶつかるのはこの型の訴えである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "後頭葉視覚皮質は後大脳動脈が灌流し、その梗塞では対側同名半盲が単独で出現し、四肢麻痺を伴わないことが多い。心房細動があれば後大脳動脈への心原性塞栓が原因として考えられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "視交叉の障害では両耳側半盲となり、片側視神経の障害ではその眼だけの視力・視野障害となる。両眼にまたがる同側性視野欠損を片側視神経や視交叉では説明できない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "左後頭葉障害では右同名半盲、右後頭葉障害では左同名半盲となる。視野障害の側と病巣の側は反対である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "PT-INR 1.0はワルファリンによる抗凝固効果が得られていないことを示す所見であり、心房細動患者で塞栓予防が不十分な状態として読む。DOACの効果判定にはPT-INRは用いない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "infective_endocarditis_differential",
+      "title": "感染性心内膜炎による脳塞栓と脳卒中の鑑別",
+      "statements": [
+        {
+          "id": "C19",
+          "text": "人工弁置換後は感染性心内膜炎の高リスク状態であり、発熱・炎症反応上昇を伴う突然の片麻痺では、弁の疣贅が剥離して起こる脳塞栓症を最優先に考える。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "感染性心内膜炎では弁・心内膜に細菌集簇を含む疣贅が形成され、全身塞栓、とくに脳塞栓が主要合併症となる。診断は血液培養と心エコー（人工弁では経食道心エコーが重要）を軸とする修正Duke基準で評価する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "新たな逆流性心雑音は弁破壊を示唆する。胸骨左縁第3肋間の拡張期雑音は大動脈弁逆流を示し、感染性心内膜炎による弁障害や大動脈基部病変を考える所見である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "脊柱側弯・漏斗胸などの体型はMarfan症候群など結合組織疾患や大動脈弁・僧帽弁病変の背景を示唆しうるが、10日続く発熱・倦怠感、CRP上昇、人工弁の組合せは感染性心内膜炎による塞栓を支持し、胸痛がないことは急性大動脈解離を支持しない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "顔面を含む片麻痺は大脳半球（内包・皮質）の病変を示し、脊髄梗塞では顔面麻痺を説明できない。硬膜外血腫は外傷後の頭痛・意識障害、くも膜下出血は突然の激しい頭痛・嘔吐・髄膜刺激症状が中心で、発熱と人工弁を伴う突然の片麻痺の説明にならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "アテローム血栓性脳梗塞は高血圧・糖尿病・脂質異常症・喫煙などを背景に頸動脈・頭蓋内主幹動脈の粥状硬化で起こり、若年で危険因子が乏しく発熱と人工弁がある症例では塞栓症を優先する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "acute_treatment_prevention",
+      "title": "急性期再開通治療と再発予防",
+      "statements": [
+        {
+          "id": "C25",
+          "text": "急性期脳梗塞では発症時刻、NIHSS、画像（DWIで急性期梗塞、MRAで主幹動脈閉塞）を確認し、静注血栓溶解療法と機械的血栓回収療法の適応を直ちに判定する。拡散強調像の高信号は急性期虚血を示す。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "静注t-PA（アルテプラーゼ0.6mg/kg）は発症4.5時間以内で適応を慎重に判定した症例に推奨されるが、禁忌の確認が必須である。14日以内の大手術、21日以内の消化管出血は禁忌に該当する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "開腹手術後5日目で胃潰瘍穿孔・吐血の既往がある症例は、発症から4.5時間以内でも静注t-PAの禁忌に触れるため投与しない。時間内であることだけで適応にはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "機械的血栓回収療法は、内頸動脈または中大脳動脈M1閉塞、発症前mRS 0〜1、ASPECTS 6以上、NIHSS 6以上、18歳以上で発症6時間以内に開始できる症例に強く推奨される。条件を満たせば静注t-PAの可否にかかわらず実施する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "NIHSS 16点の運動失語・右片麻痺・左共同偏視は優位半球主幹動脈閉塞による中等度〜重度神経脱落であり、血栓回収の対象となる重症度である。共同偏視は病巣側を向く。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "頸動脈ステント留置術は頸動脈狭窄症に対する再発予防の血行再建であり、急性期の中大脳動脈塞栓そのものを取り除く治療ではない。脳内血腫除去術は脳出血に対する手術であり、梗塞に血腫がなければ適応はない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "高気圧酸素療法は空気塞栓による脳梗塞を除き急性期脳梗塞には推奨されない。再開通治療の代替にはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "再発予防は病型で分かれ、心原性脳塞栓症（心房細動）には抗凝固療法、非心原性（アテローム血栓性・ラクナ）には抗血小板療法が基本である。急性期の抗凝固開始時期は梗塞範囲と出血性梗塞のリスクをみて決める。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "心原性は突然完成型、皮質症状、心房細動・人工弁など塞栓源あり。アテローム血栓性は動脈硬化危険因子を背景にTIA先行・段階的進行が多く、頸動脈・頭蓋内主幹動脈狭窄が原因。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "心原性脳塞栓症 vs アテローム血栓性脳梗塞"
+    },
+    {
+      "points": "ラクナは高血圧を背景とする深部穿通枝の小梗塞で皮質症状を伴わない。失語・失認・同名半盲などの皮質症状があればラクナでは説明できない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC7"
+      ],
+      "topic": "心原性脳塞栓症 vs ラクナ梗塞"
+    },
+    {
+      "points": "持続性動悸は心房細動を示唆し塞栓源の手がかり。筋肉痛は心・大血管疾患の特異的病歴でなく、食事改善は低血糖など、緩徐出現は慢性占拠性病変を示唆し急性塞栓らしくない。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5"
+      ],
+      "topic": "動悸 vs 全身筋肉痛・食事改善・緩徐出現"
+    },
+    {
+      "points": "胸・背中・首の突然の激烈痛は大動脈解離で、分枝虚血により脳卒中を起こしうる。心房細動由来の塞栓自体は通常痛みを伴わず突然の神経脱落で発症する。解離合併はt-PA禁忌。",
+      "sourceIds": [
+        "SRC3",
+        "SRC5"
+      ],
+      "topic": "大動脈解離の痛み vs 心原性塞栓の無痛性発症"
+    },
+    {
+      "points": "Wernickeは流暢な造語・理解障害・麻痺なしが多く後方領域。Brocaは非流暢・理解比較的保持・顔面上肢麻痺を伴いやすく前方領域。",
+      "sourceIds": [
+        "SRC7"
+      ],
+      "topic": "Wernicke失語 vs 運動性（Broca）失語"
+    },
+    {
+      "points": "左右失認は優位半球下頭頂小葉・角回障害でGerstmann要素。着衣失行・半側空間無視は非優位半球頭頂葉障害で目立つ。",
+      "sourceIds": [
+        "SRC7",
+        "SRC8"
+      ],
+      "topic": "左右失認 vs 着衣失行"
+    },
+    {
+      "points": "健忘は海馬・内側側頭葉の記憶回路障害。同名半盲は視放線・後頭葉障害。後部言語領域梗塞の随伴として優先されるのは角回近傍障害による左右失認。",
+      "sourceIds": [
+        "SRC8",
+        "SRC9"
+      ],
+      "topic": "左右失認 vs 健忘症・同名半盲"
+    },
+    {
+      "points": "同名半盲は視交叉後方の対側病変。両耳側半盲は視交叉、単眼障害は同側視神経。左同名半盲の病巣は右側視覚路・右後頭葉。",
+      "sourceIds": [
+        "SRC9"
+      ],
+      "topic": "同名半盲 vs 両耳側半盲・単眼視野障害"
+    },
+    {
+      "points": "右後頭葉（右後大脳動脈）梗塞は左同名半盲、左後頭葉梗塞は右同名半盲。視野欠損側と病巣側は反対で、四肢麻痺は伴わないことが多い。",
+      "sourceIds": [
+        "SRC9"
+      ],
+      "topic": "右後頭葉 vs 左後頭葉梗塞"
+    },
+    {
+      "points": "人工弁・発熱・CRP上昇・新雑音・突然の片麻痺は疣贅塞栓。若年で危険因子が乏しい点もアテローム血栓性らしくない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ],
+      "topic": "感染性心内膜炎の脳塞栓 vs アテローム血栓性"
+    },
+    {
+      "points": "顔面を含む片麻痺は大脳病変。脊髄梗塞は顔面を侵さず、硬膜外血腫は外傷後、くも膜下出血は激しい頭痛が中心。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ],
+      "topic": "脳塞栓症 vs 脊髄梗塞・硬膜外血腫・くも膜下出血"
+    },
+    {
+      "points": "両者とも超急性期再開通治療だが、14日以内の大手術・21日以内の消化管出血はt-PA禁忌。主幹動脈閉塞でNIHSS・ASPECTS条件を満たせば、t-PA不可でも血栓回収は実施する。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "機械的血栓回収 vs 静注t-PA（術後症例）"
+    },
+    {
+      "points": "血栓回収は急性主幹動脈閉塞の栓子除去。頸動脈ステントは狭窄の再発予防、血腫除去は脳出血の手術、高気圧酸素は空気塞栓以外推奨なし。",
+      "sourceIds": [
+        "SRC1",
+        "SRC10",
+        "SRC11"
+      ],
+      "topic": "血栓回収 vs 頸動脈ステント・血腫除去・高気圧酸素"
+    },
+    {
+      "points": "心房細動による心原性塞栓は抗凝固（非弁膜症性はDOAC優先、機械弁・僧帽弁狭窄はワルファリン）。非心原性脳梗塞は抗血小板薬が基本。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "抗凝固療法 vs 抗血小板療法（再発予防）"
+    }
+  ],
+  "eraConsiderations": [
+    "第111回（2017年）時点では脳卒中治療ガイドライン2015（追補2017）、静注血栓溶解療法指針2012年版の2016年一部改訂、心房細動治療ガイドライン2013年改訂版、大動脈瘤・大動脈解離診療ガイドライン2011年改訂版が骨格であった。感染性心内膜炎ガイドライン2017年改訂版は2018年3月刊行のため、111回時点では2008年版が現行であった。",
+    "第116回（2022年）時点では脳卒中治療ガイドライン2021、静注血栓溶解療法ガイドライン第3版（2019年）、機械的血栓回収療法ガイドライン第4版（2020年）、不整脈薬物治療ガイドライン2020年改訂版、大動脈瘤・大動脈解離診療ガイドライン2020年改訂版が現行であり、DOAC優先の抗凝固療法と血栓回収の適応（6時間以内・条件により16〜24時間）が定着していた。",
+    "第120回（2026年）時点では脳卒中治療ガイドライン2021［改訂2025］が最新で、広範虚血（低ASPECTS）や脳底動脈閉塞への血栓回収適応拡大が改訂2023以降に取り込まれた。ただし本問の判断（術後5日でt-PA禁忌、NIHSS 16の主幹動脈閉塞に血栓回収）は2019〜2021年の指針でも同一である。",
+    "感染性心内膜炎については2026年改訂版が2026年3月に発行されたが、第120回の試験時期より後であり、人工弁・発熱・突然の片麻痺から脳塞栓を考える読み方は2017年改訂版でも変わらない。",
+    "失語・Gerstmann症候群・同名半盲の局在診断は時代によらず不変であり、111回・116回とも病巣側と皮質症状の対応が問われている。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Japan Stroke Society Guideline 2021 for the Treatment of Stroke (脳卒中治療ガイドライン2021)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9615334/",
+      "publisher": "日本脳卒中学会 / International Journal of Stroke",
+      "kind": "guideline",
+      "points": "発症4.5時間以内の静注アルテプラーゼ0.6mg/kg、内頸動脈・M1閉塞でmRS 0〜1・ASPECTS≧6・NIHSS≧6・18歳以上の6時間以内血栓回収（推奨度A）、16〜24時間の適応、病型別抗血栓療法"
+    },
+    {
+      "id": "SRC2",
+      "title": "Guidelines for Mechanical Thrombectomy in Japan, the Fourth Edition, March 2020",
+      "url": "https://pmc.ncbi.nlm.nih.gov:443/articles/PMC7966209/",
+      "publisher": "日本脳卒中学会・日本脳神経外科学会・日本脳神経血管内治療学会",
+      "kind": "guideline",
+      "points": "血栓回収の適応条件（ICA/M1閉塞、発症前mRS 0〜1、ASPECTS≧6、NIHSS≧6、18歳以上、6時間以内）、6時間超16時間・24時間の条件"
+    },
+    {
+      "id": "SRC3",
+      "title": "Guidelines for Intravenous Thrombolysis (Recombinant Tissue-type Plasminogen Activator), the Third Edition, March 2019",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6923159/",
+      "publisher": "日本脳卒中学会",
+      "kind": "guideline",
+      "points": "静注t-PAの適応・禁忌チェックリスト（14日以内の大手術、21日以内の消化管出血、急性大動脈解離合併など）、t-PA可否にかかわらない血栓回収の条件"
+    },
+    {
+      "id": "SRC4",
+      "title": "2020年改訂版 不整脈薬物治療ガイドライン",
+      "url": "https://www.j-circ.or.jp/cms/wp-content/uploads/2020/01/JCS2020_Ono.pdf",
+      "publisher": "日本循環器学会・日本不整脈心電学会",
+      "kind": "guideline",
+      "points": "心房細動の自覚症状・塞栓源不明脳塞栓症、CHADS2による塞栓リスク評価、非弁膜症性心房細動へのDOAC優先の抗凝固療法、弁膜症性ではワルファリン"
+    },
+    {
+      "id": "SRC5",
+      "title": "大動脈瘤・大動脈解離診療ガイドライン（2011年改訂版）",
+      "url": "https://jscvs.or.jp/wp-content/uploads/JCS2011_takamoto_h.pdf",
+      "publisher": "日本循環器学会ほか",
+      "kind": "guideline",
+      "points": "急性大動脈解離の典型症状は突然の急激な胸背部痛（70〜80％）、胸・背中・頸部の突然の激痛は解離・破裂の徴候で緊急CT、若年発症とMarfan体型"
+    },
+    {
+      "id": "SRC6",
+      "title": "JCS 2017 Guideline on Prevention and Treatment of Infective Endocarditis（感染性心内膜炎の予防と治療に関するガイドライン2017年改訂版）",
+      "url": "https://www.jstage.jst.go.jp/article/circj/83/8/83_CJ-19-0549/_html/-char/en",
+      "publisher": "日本循環器学会",
+      "kind": "guideline",
+      "points": "感染性心内膜炎の診断（血液培養・心エコー）、神経合併症としての脳塞栓、早期手術の適応と神経合併症後の手術時期、人工弁感染"
+    },
+    {
+      "id": "SRC7",
+      "title": "Neuroanatomy, Middle Cerebral Artery (StatPearls)",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK526002/",
+      "publisher": "NCBI Bookshelf",
+      "kind": "official",
+      "points": "MCA上行枝梗塞はBroca失語と顔面上肢麻痺、下行枝梗塞はWernicke失語（流暢だが無意味な発語・理解障害）、非優位半球では半側空間無視・失行"
+    },
+    {
+      "id": "SRC8",
+      "title": "Gerstmann Syndrome (StatPearls)",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK519528/",
+      "publisher": "NCBI Bookshelf",
+      "kind": "official",
+      "points": "Gerstmann症候群の四徴（失算・手指失認・失書・左右失認）、優位半球下頭頂小葉とくに角回周囲の病変"
+    },
+    {
+      "id": "SRC9",
+      "title": "Homonymous Hemianopsia (StatPearls)",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK558929/",
+      "publisher": "NCBI Bookshelf",
+      "kind": "official",
+      "points": "同名半盲は両眼同側半分の視野欠損で後頭葉が最多、次いで視放線・視索、両耳側半盲は視交叉病変、後大脳動脈梗塞が主因"
+    },
+    {
+      "id": "SRC10",
+      "title": "Guidelines for the Early Management of Patients With Acute Ischemic Stroke: 2019 Update (AHA/ASA)",
+      "url": "https://www.heart.org/-/media/Files/Affiliates/MWA/Kansas-City/BiStateStrokeConsortium/AHAAIS2019StrokeBylaws.pdf",
+      "publisher": "American Heart Association / American Stroke Association",
+      "kind": "guideline",
+      "points": "高気圧酸素療法は空気塞栓による場合を除き急性期脳梗塞に推奨されない（Class III No Benefit）"
+    },
+    {
+      "id": "SRC11",
+      "title": "内頚動脈狭窄症の治療について",
+      "url": "https://www.kyoto2.jrc.or.jp/department/cranial_ne/icas/",
+      "publisher": "京都第二赤十字病院",
+      "kind": "official",
+      "points": "頸動脈ステント留置術・内膜剥離術は頸動脈狭窄症の脳梗塞発症・再発予防が目的で、症候性50％以上などの狭窄度で適応を判断する"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

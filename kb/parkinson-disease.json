@@ -1,0 +1,544 @@
+{
+  "conceptId": "parkinson-disease",
+  "nameJa": "Parkinson病",
+  "nameEn": "Parkinson Disease",
+  "questionIds": [
+    "medical-111-A-045",
+    "medical-113-E-029",
+    "medical-117-F-068",
+    "medical-117-F-069",
+    "medical-118-D-045",
+    "medical-118-E-039",
+    "medical-119-D-048"
+  ],
+  "sections": [
+    {
+      "type": "definition_diagnosis",
+      "title": "定義・診断基準",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "Parkinson病は黒質ドパミン神経細胞の障害・変性を主体とする進行性神経変性疾患で、発症年齢は50〜65歳に多いが加齢とともに発病率は増加し、40歳以下発症は若年性と呼ばれる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "MDS 2015基準でパーキンソニズムは、運動緩慢（動作緩慢・無動）に静止時振戦または筋強剛の少なくとも1つを伴うものと定義される。姿勢反射障害は早期には他疾患を示唆するため必須項目から外れた。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "運動緩慢は単なる遅さではなく、反復運動で振幅・速度が次第に低下する、または躊躇・停止が増えることが核である。指タップ等で減衰を確認する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "静止時振戦は完全に安静にした肢に生じる4〜6Hzの振戦で、運動開始で抑制される。姿勢時・運動時振戦だけではパーキンソニズムの振戦条件を満たさない。振戦がない症例でも筋強剛＋運動緩慢で診断しうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "筋強剛は速度非依存性の鉛管様抵抗であり、痙縮（速度依存性、腱反射亢進・Babinski徴候を伴う錐体路徴候）とは異なる。歯車様現象だけでは筋強剛の条件を満たさない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "支持的基準には、ドパミン作動薬への明確な反応、レボドパ誘発性ジスキネジア、四肢の静止時振戦、特異度80％超の補助検査陽性（嗅覚低下またはMIBG心筋シンチグラフィでの心臓交感神経脱神経）がある。臨床的確立診断では絶対的除外基準がなく支持的基準2つ以上でred flagがない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prodromal_nonmotor",
+      "title": "前駆症状・非運動症状",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "便秘、嗅覚低下、抑うつ、レム睡眠行動障害などの非運動症状は運動症状に数年〜10年以上先行しうる。便秘10年・嗅覚低下5年の先行はParkinson病を支持する経過である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "嗅覚低下はParkinson病で高頻度であり、MDS基準では特異度80％超の補助検査として支持的基準に位置づけられる。他のパーキンソニズム、とくにPSP・CBD・薬剤性では目立たないことが鑑別に役立つ。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "レム睡眠行動障害は、レム睡眠中の生理的筋弛緩（アトニア）が失われ、夢内容に一致して大声、寝言、手足をバタバタさせる、起き上がるなどの夢演技行動を来す睡眠時随伴症である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "孤発性レム睡眠行動障害はαシヌクレイノパチーの前駆状態であり、多くが長期間を経てParkinson病、レビー小体型認知症、多系統萎縮症のいずれかへ移行する。日中の常同行動や発作とは時間帯と夢演技で区別する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "仮面様顔貌、小声、早口で不明瞭な構語障害、嚥下時のむせは、顔面・発声・嚥下の運動緩慢と筋強剛による軸症状であり、筋力低下や感覚障害を伴わない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "gait_posture_severity",
+      "title": "歩行・姿勢・重症度",
+      "statements": [
+        {
+          "id": "C12",
+          "text": "Parkinson病の歩行は前傾姿勢、小刻みで引きずるようなすり足歩行、腕振り低下、すくみ足、突進現象（小走りになって止まれない）を特徴とする。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "姿勢反射障害は進行期に出現し転倒の原因になる。発症早期から著明な姿勢反射障害と頻回転倒があれば、進行性核上性麻痺などの非典型パーキンソニズムを疑うred flagである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "Hoehn & Yahr分類は0度パーキンソニズムなし、1度一側性、2度両側性だが姿勢反射障害なし、3度姿勢反射障害あり日常生活介助不要、4度高度障害だが歩行は介助なしにどうにか可能、5度介助なしにはベッド・車椅子生活である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "両側性振戦・筋強剛・動作緩慢で姿勢反射が保たれていればHoehn & Yahr Ⅱ度に一致する。姿勢反射障害が加わればⅢ度以上を考える。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "鶏歩は下垂足で膝を高く上げる歩行、動揺性歩行は近位筋・股関節外転筋弱化で体幹が左右に揺れる歩行、はさみ足歩行は両側痙縮で大腿・膝が交差する歩行、マグネット歩行は足が床に貼り付くように離れにくい正常圧水頭症などの前頭葉性歩行である。いずれもParkinson病の小刻み歩行とは機序が異なる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imaging_differential",
+      "title": "画像・鑑別診断",
+      "statements": [
+        {
+          "id": "C17",
+          "text": "ドパミントランスポーターSPECT（DAT-SPECT）は線条体シナプス前ドパミン神経終末を評価し、Parkinson病では症状と反対側優位に被殻から取込みが低下する。正常なシナプス前ドパミン系画像はMDS基準の絶対的除外基準である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "DAT取込み低下はParkinson病だけでなく多系統萎縮症、進行性核上性麻痺、大脳皮質基底核変性症など変性性パーキンソニズムでもみられるため、単独でParkinson病を確定しない。薬剤性・本態性振戦・正常圧水頭症では原則として正常である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "123I-MIBG心筋シンチグラフィではParkinson病で心臓交感神経終末障害により集積が低下し、支持的基準になる。多系統萎縮症では比較的保たれることが鑑別に役立つ。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "多系統萎縮症は早期の重度自律神経障害（起立性低血圧、排尿障害）、小脳症状、錐体路徴候、レボドパ反応不良を伴いやすい。明確な小脳徴候はParkinson病の絶対的除外基準である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "進行性核上性麻痺は早期転倒・姿勢反射障害、下方への垂直性核上性眼球運動障害・下方サッカード緩慢、軸優位の筋強剛、レボドパ反応不良が特徴である。眼球運動正常はPSPらしくない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "大脳皮質基底核変性症（大脳皮質基底核症候群）は著明な左右差、肢節運動失行、皮質性感覚障害、他人の手徴候、刺激感受性ミオクローヌス、ジストニアを伴う。明確な皮質性感覚障害・肢節運動失行はParkinson病の絶対的除外基準である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "薬剤性Parkinson症候群はドパミン受容体遮断薬（抗精神病薬、メトクロプラミド等）やドパミン枯渇薬への曝露後に生じ、比較的左右対称でDAT-SPECTは正常である。SSRI単独は典型的な原因薬ではなく、曝露と発症の時間関係が合わなければ薬剤性を主診断にしない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "正常圧水頭症は歩行障害・認知障害・尿失禁の三徴と脳室拡大を示し、歩行は開脚・マグネット歩行が中心で、上肢の左右差ある筋強剛・静止時振戦、嗅覚低下、レム睡眠行動障害、DAT低下では説明できない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment_complications",
+      "title": "治療反応・運動合併症",
+      "statements": [
+        {
+          "id": "C25",
+          "text": "レボドパへの明確で持続する改善はParkinson病の支持的基準であり、十分量でも反応がないことは絶対的除外基準に近い。非典型パーキンソニズムでは反応が乏しいか一時的であることが多い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "長期治療ではwearing-off（次回服薬前に効果が切れる）、on-off現象、すくみ足などの運動変動が生じる。運動変動は治療5〜10年後には60〜90％にみられると報告される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "レボドパ誘発性ジスキネジアは、増量後や血中濃度ピーク時に体幹・四肢・頸部を不規則に繰り返し動かす舞踏様・ジストニア様の不随意運動で、座位保持も困難になることがある。出現自体がParkinson病の支持的基準である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "ジストニアは持続的・間欠的な筋収縮により捻転・反復運動や異常姿勢を来すもので、off期の早朝足ジストニアなどが代表である。チックは前駆衝動を伴い一時的に抑制可能な常同的運動・発声、ミオクローヌスは電撃様の短い筋収縮によるピクッとした動き、静止時振戦は4〜6Hzの律動的振動であり、増量後の不規則な全身運動とは異なる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "進行期には姿勢反射障害、すくみ足、構語・嚥下障害などレボドパに反応しにくい軸症状が転倒・誤嚥の主因になるため、薬剤調整だけでなくリハビリテーション、環境調整、転倒予防を並行する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "fall_prevention_safety",
+      "title": "入院時転倒予防・身体拘束",
+      "statements": [
+        {
+          "id": "C30",
+          "text": "転倒歴のあるParkinson病入院患者では、離床センサー・センサーマット等で離床を早期に察知し職員が介助する対策が、身体拘束を伴わない転倒予防として適切である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "身体拘束は患者の尊厳と自由を制限し、筋力低下、拘縮、褥瘡、せん妄、拘束から逃れようとしての転倒・窒息などの弊害があるため、生命・身体保護のため緊急やむを得ない場合を除き原則禁止である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "ベッド上で体幹・四肢を縛ること、自分で開けられない居室に隔離すること（外から鍵をかけること）は身体拘束・隔離に該当し、転倒予防の通常対策として行わない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "昼間に睡眠薬を用いることは眠気、ふらつき、せん妄、昼夜逆転を招き転倒リスクを高めるため転倒予防策にならない。睡眠薬は適応と時間帯を厳密に検討する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C34",
+          "text": "家族の終日付き添いを入院条件とすることは家族に過大な負担を課し、医療機関側の安全対策の代替にならない。家族協力は任意の支援として調整し、センサー、環境整備、見守り、リハビリテーションで対応する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "Parkinson病 vs 多系統萎縮症",
+      "points": "PDは左右差、静止時振戦、嗅覚低下、RBD、レボドパ反応、MIBG低下が支持的。MSAは早期重度自律神経障害、小脳・錐体路徴候、レボドパ反応不良、MIBG比較的保持。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "Parkinson病 vs 進行性核上性麻痺",
+      "points": "PSPは早期転倒、下方垂直性眼球運動障害、軸優位強剛。PDでは眼球運動は保たれ、姿勢反射障害は進行期に出現する。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "Parkinson病 vs 大脳皮質基底核変性症",
+      "points": "CBDは肢節運動失行、皮質性感覚障害、他人の手、刺激感受性ミオクローヌス。PDでは皮質徴候は絶対的除外基準になる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "Parkinson病 vs 薬剤性Parkinson症候群",
+      "points": "薬剤性はドパミン遮断薬曝露後、左右対称、DAT正常。PDは左右差、前駆症状、DAT低下、レボドパ反応。SSRIは典型的原因薬ではない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "Parkinson病 vs 正常圧水頭症",
+      "points": "NPHは歩行・認知・尿失禁三徴、脳室拡大、マグネット歩行。PDは上肢優位の左右差ある強剛・振戦、嗅覚低下、RBD、DAT低下。",
+      "sourceIds": [
+        "SRC3",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "静止時振戦 vs 姿勢時振戦",
+      "points": "静止時振戦は4〜6Hzで安静時に出現し運動開始で抑制されPD支持的。姿勢時振戦だけではパーキンソニズム条件を満たさず本態性振戦などを考える。",
+      "sourceIds": [
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "筋強剛 vs 痙縮",
+      "points": "強剛は速度非依存性鉛管様抵抗で腱反射正常。痙縮は速度依存性で腱反射亢進・Babinski徴候を伴う錐体路徴候。",
+      "sourceIds": [
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "小刻み歩行 vs マグネット歩行",
+      "points": "PDは前傾・小刻み・すり足・腕振り低下・突進・すくみ。マグネット歩行は足が床に貼り付く前頭葉性歩行でNPHに典型的。",
+      "sourceIds": [
+        "SRC5",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "小刻み歩行 vs 鶏歩・動揺性・はさみ足",
+      "points": "鶏歩は下垂足、動揺性は近位筋弱化、はさみ足は両側痙縮による交差。PDでは筋力低下・痙縮なしに小刻みになる。",
+      "sourceIds": [
+        "SRC5",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "姿勢反射障害の時期",
+      "points": "進行期PDでは転倒原因になるが、早期著明ならPSP等を疑う。Hoehn & Yahr Ⅱ度は両側性でも姿勢反射保持、Ⅲ度で姿勢反射障害あり。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "DAT-SPECT vs MIBG",
+      "points": "DAT低下は変性性パーキンソニズム全般でみられ薬剤性・NPHとの鑑別に有用。MIBG低下はPD支持的でMSAとの鑑別に役立つ。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "ジスキネジア vs ジストニア・チック・ミオクローヌス",
+      "points": "レボドパ増量後の不規則な舞踏様全身運動はジスキネジア。ジストニアは異常姿勢、チックは抑制可能な常同運動、ミオクローヌスは電撃様短収縮、静止時振戦は律動的4〜6Hz。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "レム睡眠行動障害 vs 常同行動・複雑部分発作・舞踏運動・チック",
+      "points": "RBDは睡眠中、とくにレム期に夢演技として大声・暴れる。常同行動・チック・舞踏運動は覚醒時の運動、複雑部分発作（焦点意識減損発作）は意識減損を伴う発作性エピソード。",
+      "sourceIds": [
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "離床センサー vs 身体拘束・隔離・睡眠薬",
+      "points": "センサーは拘束でなく早期察知と介助を可能にする。縛る・外から鍵をかけるは原則禁止の拘束・隔離、昼間睡眠薬は転倒リスクを高める。",
+      "sourceIds": [
+        "SRC8"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第111回（2017年）時点ではMDS診断基準2015が公表済みで、運動緩慢必須＋静止時振戦または筋強剛、姿勢反射障害を必須から外す定義が新骨格であった。日本神経学会パーキンソン病診療ガイドライン2018はこのMDS基準に準拠して翌年刊行された。",
+    "指定難病の診断基準ではパーキンソニズム、CT・MRIに特異的異常なし、薬物・毒物曝露なし、抗Parkinson病薬で改善の4項目とHoehn-Yahr 3度以上かつ生活機能障害度2度以上が医療費助成の骨格であり、臨床診断基準とは目的が異なる。",
+    "DAT-SPECTとMIBG心筋シンチグラフィは2010年代に補助診断として普及し、DAT正常は絶対的除外、MIBG低下・嗅覚低下は特異度80％超の支持的基準として位置づけられた。ただしDAT低下単独では変性性パーキンソニズム間の鑑別はできない。",
+    "第113回・117〜119回を通じて、左右差、前駆症状（便秘・嗅覚低下・RBD）、レボドパ反応、運動合併症（wearing-off・ジスキネジア）という症例の読み方は変わっていない。",
+    "身体拘束については、従来の身体拘束ゼロの手引きに加え、2024年度診療報酬改定で身体的拘束最小化の取組が強化された。離床センサーは身体拘束に該当しない事故防止対策として整理されている。",
+    "複雑部分発作は旧用語で、現行のてんかん分類では焦点意識減損発作に相当する。第119回D-048では睡眠中の夢演技行動との鑑別として置かれている。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "６ パーキンソン病（指定難病診断基準・重症度分類）",
+      "url": "https://www.mhlw.go.jp/content/10905000/001173440.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "黒質ドパミン神経障害、静止時振戦・筋強剛・運動緩慢、発症50〜65歳に多い、診断4項目、Hoehn-Yahr 0〜5度と生活機能障害度"
+    },
+    {
+      "id": "SRC2",
+      "title": "MDS Clinical Diagnostic Criteria for Parkinson's Disease (Movement Disorders 2015;30:1591-1601)",
+      "url": "https://www.med.upenn.edu/digitalneuropathologylab/assets/user-content/documents/educational-resources/mds-clinical-diagnostic-criteria-for-parkinson%27s-disease.pdf",
+      "publisher": "International Parkinson and Movement Disorder Society",
+      "kind": "guideline",
+      "points": "パーキンソニズム定義、運動緩慢の減衰、4〜6Hz静止時振戦、鉛管様強剛、支持的基準（レボドパ反応・ジスキネジア・嗅覚/MIBG特異度80％超）、絶対的除外基準（小脳徴候・下方眼球運動障害・皮質徴候・DAT正常・薬剤曝露）"
+    },
+    {
+      "id": "SRC3",
+      "title": "Atypical parkinsonian syndromes: a general neurologist's perspective",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7646945/",
+      "publisher": "European Journal of Neurology / PMC",
+      "kind": "review",
+      "points": "MSA・PSP・CBDの臨床像とPDとの鑑別、左右差とpill-rolling静止時振戦、レボドパ反応、画像所見"
+    },
+    {
+      "id": "SRC4",
+      "title": "Parkinson's Disease and Its Management Part 4: Treatment of Motor Complications",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4634347/",
+      "publisher": "P&T / PMC",
+      "kind": "review",
+      "points": "wearing-off、すくみ足、ジスキネジア、ジストニア、運動変動は治療5〜10年後60〜90％、増量とpeak-doseジスキネジアの関係"
+    },
+    {
+      "id": "SRC5",
+      "title": "Abnormal Gait: Gait Disorder Types, Causes & Treatments",
+      "url": "https://my.clevelandclinic.org/health/symptoms/21092-gait-disorders",
+      "publisher": "Cleveland Clinic",
+      "kind": "official",
+      "points": "Parkinson歩行は前傾・短い速い歩幅・突進、はさみ足は痙性脳性麻痺、鶏歩は下垂足、動揺性は近位筋弱化"
+    },
+    {
+      "id": "SRC6",
+      "title": "Walking Abnormalities",
+      "url": "https://ufhealth.org/conditions-and-treatments/walking-abnormalities",
+      "publisher": "UF Health",
+      "kind": "official",
+      "points": "すり足歩行とParkinson病、マグネット歩行と水頭症、鶏歩と下垂足、動揺性歩行と筋疾患、はさみ足と痙縮"
+    },
+    {
+      "id": "SRC7",
+      "title": "Rapid Eye Movement Sleep Behavior Disorder as a Prodromal Manifestation of Alpha-Synucleinopathies",
+      "url": "https://www.cureus.com/articles/491975-rapid-eye-movement-sleep-behavior-disorder-as-a-prodromal-manifestation-of-alpha-synucleinopathies.pdf",
+      "publisher": "Cureus",
+      "kind": "review",
+      "points": "RBDはレム期アトニア消失による夢演技行動、孤発性RBDはPD・DLB・MSAの前駆、嗅覚低下・便秘・抑うつが先行"
+    },
+    {
+      "id": "SRC8",
+      "title": "身体拘束最小化指針（厚生労働省身体拘束ゼロへの手引き・令和6年度改定を引用）",
+      "url": "https://www.koga.jrc.or.jp/about/guideline_minimizing_physical_restraint/",
+      "publisher": "古河赤十字病院",
+      "kind": "guideline",
+      "points": "身体拘束原則禁止、縛る・自分で開けられない居室への隔離は禁止行為、離床センサーは身体拘束と捉えない事故防止対策、拘束の身体的弊害"
+    },
+    {
+      "id": "SRC9",
+      "title": "Revisiting the 2015 MDS diagnostic criteria for Parkinson disease",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12748991/",
+      "publisher": "PMC",
+      "kind": "review",
+      "points": "MDS基準の支持的基準・red flagの実証データ、レボドパ反応と静止時振戦の頻度がPDとMSA・PSPで異なること"
+    },
+    {
+      "id": "SRC10",
+      "title": "Parkinson's Disease: Movement Problems From Levodopa",
+      "url": "https://www.nyp.org/healthlibrary/articles/parkinson-s-disease-movement-problems-from-levodopa",
+      "publisher": "NewYork-Presbyterian",
+      "kind": "official",
+      "points": "長期レボドパで運動変動とジスキネジア、wearing-off、ジスキネジアは突然の不規則で制御できない動き"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

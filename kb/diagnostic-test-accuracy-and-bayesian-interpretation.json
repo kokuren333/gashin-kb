@@ -1,0 +1,576 @@
+{
+  "conceptId": "diagnostic-test-accuracy-and-bayesian-interpretation",
+  "nameJa": "診断検査の精度評価とベイズ推論",
+  "nameEn": "Diagnostic Test Accuracy and Bayesian Interpretation",
+  "questionIds": [
+    "medical-112-B-017",
+    "medical-112-B-022",
+    "medical-113-E-045",
+    "medical-115-B-041",
+    "medical-116-E-014",
+    "medical-117-B-041",
+    "medical-117-B-047",
+    "medical-118-B-017",
+    "medical-118-C-063",
+    "medical-119-E-023",
+    "medical-119-E-039",
+    "medical-120-E-014"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "診断検査の基本指標",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "感度は疾患を有する者のうち検査陽性となる割合、特異度は疾患を有しない者のうち検査陰性となる割合である。偽陰性率は1−感度、偽陽性率は1−特異度である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "陽性尤度比（LR+）は感度／（1−特異度）、陰性尤度比（LR−）は（1−感度）／特異度である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "尤度比は検査前確率そのものには依存せず、検査結果を検査前オッズから検査後オッズへ変換する指標である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "検査前確率だけを変え、疾患あり群・疾患なし群それぞれの検査値や所見の分布を固定して比較する場合、感度・特異度・偽陰性率・ROC曲線・尤度比は同じ検査性能として扱う。一方、対象集団そのものを変えると、病期・重症度や非罹患者に含まれる鑑別疾患の構成などが変化し、これらの性能指標も変動し得る。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "陽性的中率・陰性的中率などの適中度は、感度・特異度だけでなく対象集団の有病率または検査前確率にも依存する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "検査前オッズは検査前確率／（1−検査前確率）、検査後オッズは検査前オッズ×該当する尤度比、検査後確率は検査後オッズ／（1＋検査後オッズ）で求める。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "陽性結果が得られ、LR+が約2.3なら、検査後オッズは検査前オッズの約2.3倍になる。検査前オッズそのものが約2.3倍になるのではなく、陽性結果による更新後のオッズが約2.3倍となる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "数値計算とベイズ推論",
+      "statements": [
+        {
+          "id": "C8",
+          "text": "感度80％、特異度60％の検査のLR+は0.80／(1−0.60)=2.0である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "感度84％、特異度96％の検査のLR+は0.84／(1−0.96)=21である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "検査前確率80％、感度60％、特異度90％で陰性の場合、LR−=(1−0.60)/0.90=0.444であり、検査後確率は約64％となる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "検査前確率50％でLR+が3.0の場合、検査前オッズ1にLR+を乗じるため、検査後確率は3/(1+3)=75％となる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "貧血患者50人中、眼瞼結膜が貧血様なのは24人、貧血なし240人中に同所見があるのは50人なので、陽性尤度比は(24/50)/(50/240)=約2.3である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "大腸病変の検査前確率20％、便潜血反応の感度80％・特異度90％では、LR+=0.80/0.10=8.0、検査後確率は約67％となる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "良性発作性頭位めまい症で、めまい持続2分以内、寝返りで誘発、安静時めまいなしの場合のスコアは3点であり、LR+6.8、検査前確率40％からの検査後確率は約82％となる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "抗核抗体の感度99％、特異度60％、SLE検査前確率30％では、LR+=0.99/0.40=2.475であり、陽性後のSLE確率は約51％となる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "除外・確定における検査の使い分け",
+      "statements": [
+        {
+          "id": "C16",
+          "text": "感度の高い検査が陰性であれば陰性尤度比が小さくなりやすく、疾患を除外する方向に働く。これはSNOUT（Sensitive test, Negative result rules out）として整理されるが、実際に除外できるかは該当するLR−と検査前確率から計算した検査後確率が、臨床上許容できる水準まで低下するかで判断する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "特異度の高い検査が陽性であれば陽性尤度比が大きくなりやすく、疾患を確定する方向に働く。これはSPIN（Specific test, Positive result rules in）として整理されるが、実際に確定できるかは該当するLR＋と検査前確率から計算した検査後確率が、治療・管理を決める十分な水準に達するかで判断する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "感度の高い検査が陽性であること、特異度の高い検査が陰性であること、またはLR+が1を超えることだけでは、疾患の除外や確定を意味しない。SNOUT・SPINの適用には、両者から求めた該当する尤度比と検査前確率を用い、検査後確率が判断に必要な水準に達するかという条件がある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "ROC曲線",
+      "statements": [
+        {
+          "id": "C19",
+          "text": "ROC曲線は、複数のカットオフ値における感度（真陽性率）と偽陽性率（1−特異度）の関係を示す。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "偽陰性率は1−感度であるため、ROC曲線上では感度が最も高いカットオフ値で最も低くなる。第119回E-023の添付図では縦軸が感度、横軸が偽陽性率で、候補①が最も上（感度最大）に位置するため、①が偽陰性率最小である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "ROC曲線上でカットオフを陽性になりやすい方向へ移すと、一般に感度は上昇する一方、特異度は低下する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "急性虫垂炎と診断スコア",
+      "statements": [
+        {
+          "id": "C22",
+          "text": "Alvarado scoreは、右下腹部への痛みの移動、食思不振、嘔吐、右下腹部圧痛、反跳痛、発熱、白血球増多、左方移動などを組み合わせて急性虫垂炎の可能性を評価する臨床予測スコアであり、単独で病理学的確定診断を与えるものではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "提示症例のAlvarado scoreは、痛みの移動1、食思不振1、嘔吐1、右下腹部圧痛2、反跳痛1、発熱1、白血球1万未満0、左方移動なし0の合計7点である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "第113回E-045の提示表では7点の感度70％・特異度70％で、提示症例は痛みの移動1、食思不振1、嘔吐1、右下腹部圧痛2、反跳痛1、発熱1、白血球1万未満0、左方移動なし0の計7点となる。陽性尤度比は0.70/(1−0.70)≈2.33で、虫垂炎の可能性を上げるが確定には足りず、臨床経過や画像検査など追加評価が必要である。感度・特異度が100％未満という事実だけで追加検査の要否が決まるのではなく、この症例の検査前確率と許容する検査後確率も考慮する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "診断スコアの感度・特異度は検査性能の指標であり、原則として検査前有病率によって直接変化しないが、スコア陽性後の確率は検査前確率に依存する。Alvarado scoreは虫垂炎の可能性を評価するスコアで、虫垂炎の重症度を直接測定するものではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "急性心筋梗塞とトロポニン",
+      "statements": [
+        {
+          "id": "C26",
+          "text": "心筋トロポニンは急性心筋傷害の評価に用いられるが、発症早期には感度が十分でないことがあり、陰性結果だけで急性心筋梗塞を除外できるとは限らない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "提示症例では発症からの時間経過により感度60％・特異度90％と与えられているため、陰性結果でも検査前確率80％から約64％が残り、急性心筋梗塞を否定できない。臨床で単回測定による除外を考える場合は、発症から採血までの時間、測定系のカットオフ、心電図、臨床リスクを含む版を明示した急性胸痛診療経路の適用条件が必要で、発症早期・高リスク例では高感度心筋トロポニンの連続測定を用いる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "貧血と眼瞼結膜所見",
+      "statements": [
+        {
+          "id": "C28",
+          "text": "眼瞼結膜の蒼白は貧血を示唆する身体所見だが、感度・特異度が完全ではなく、所見のみで貧血を確定できない。第117回B-047の約2.3は、提示表（貧血の参照基準を満たす50人中24人が貧血様、貧血なし240人中50人が貧血様）から算出した設問表由来のLR＋であり、対象集団・貧血の参照基準・結膜蒼白の判定方法を一般化した値ではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "貧血の確定的評価にはヘモグロビン値などの血液検査を用い、眼瞼結膜所見は検査前確率を変える臨床情報として解釈する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "便潜血と大腸病変",
+      "statements": [
+        {
+          "id": "C30",
+          "text": "便潜血反応陽性は大腸病変の可能性を上げるが、病変の存在や大腸癌を単独で確定する検査ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "便潜血反応陽性後の確定評価は、対象者の症状・年齢・リスクを踏まえ、通常は精密検査として大腸内視鏡などを検討する。第118回C-063は症状のある患者の『大腸に何らかの病変』を対象に、設問で与えた感度・特異度から計算する問題であり、厚生労働省の大腸がん検診陽性者に対する精密検査の制度情報を、そのまま症状患者の診断経路や検査適応の根拠へ拡張してはならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "良性発作性頭位めまい症",
+      "statements": [
+        {
+          "id": "C32",
+          "text": "良性発作性頭位めまい症は、頭位変換で誘発される短時間の回転性めまいを特徴とし、診断では病歴とDix-Hallpike法などの体位誘発眼振所見を組み合わせる。後半規管型では、Dix–Hallpike法で誘発される特徴的な回旋性・上向性眼振が支持所見となる。病歴がBPPVに合っていても、Dix–Hallpike法で水平性眼振が出る場合は外側半規管型を仰臥位頭部回転検査で評価し、眼振がない場合も病型や別疾患を再評価する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "提示症例の寝返り・振り向きで誘発され約1分で消失する反復性めまいは、安静時持続性めまい、頭痛、耳鳴、難聴、神経所見異常がないことと合わせて良性発作性頭位めまい症を支持するが、スコアだけで確定するものではない。2017年版ガイドラインの範囲では、診断基準を満たし別病態を示唆する所見がない患者ではルーチン画像検査を控え、前庭抑制薬もルーチン使用を避ける。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "抗核抗体とSLE",
+      "statements": [
+        {
+          "id": "C34",
+          "text": "抗核抗体陽性はSLEの検査前確率を上げるが、特異度が60％であれば陽性だけでSLEを確定できず、他の臨床所見・免疫学的所見・鑑別診断を総合する必要がある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C35",
+          "text": "2019 EULAR/ACR分類基準では、HEp-2細胞を用いる間接蛍光抗体法で1:80以上、または同等性能の検査で少なくとも一度陽性となる抗核抗体が入口基準であり、抗核抗体陽性だけで分類または診断が完了するわけではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "感度・特異度と適中度",
+      "points": "感度、特異度、偽陰性率、ROC曲線は検査性能の指標で、検査前確率そのものでは変わらない。一方、陽性的中率・陰性的中率は有病率または検査前確率に依存するため、112-B-022の正答は適中度である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "LR+・LR−の対比",
+      "points": "LR+は感度/(1−特異度)で、陽性結果が疾患確率をどれだけ上げるかを表す。LR−は(1−感度)/特異度で、陰性結果が疾患確率をどれだけ下げるかを表す。該当する尤度比が1より大きければ検査結果は疾患確率を上げ、1なら変えず、1より小さければ下げる。LR+を1−特異度で割る、または感度を特異度で割る計算は誤りである。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "検査前オッズと検査後オッズ",
+      "points": "陽性結果でLR+を用いると、検査前オッズ×LR+によって検査後オッズを求める。したがってLR+が約2.3という情報は、陽性結果後の検査後オッズが検査前オッズの約2.3倍になることを示すのであり、検査前オッズが約2.3倍になるという意味ではない。検査後確率を求めるには、検査後オッズを1＋検査後オッズで割る。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "高感度検査と高特異度検査",
+      "points": "高感度検査の陰性は除外に有用で、高特異度検査の陽性は確定に有用である。高感度検査の陽性、高特異度検査の陰性、LR+が1を超えることは、それぞれ単独では除外・確定を意味しない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "Alvarado scoreと確定診断",
+      "points": "Alvarado scoreは急性虫垂炎の確率を層別化する予測スコアであり、スコアが高いほど一般に虫垂炎を支持する。第113回E-045では計7点（感度70％・特異度70％、LR＋約2.33）だが、確定診断には追加評価が必要である。スコアは重症度を直接測らず、スコアが低いほど確定診断に適するわけでもない。",
+      "sourceIds": [
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "急性虫垂炎と鑑別疾患",
+      "points": "右下腹部痛は急性虫垂炎に典型的だが、婦人科疾患、尿路結石・尿路感染、消化管感染症、炎症性腸疾患などでも生じ得るため、妊娠反応、尿検査、診察経過、画像検査を含めて評価する。",
+      "sourceIds": [
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "急性心筋梗塞とトロポニン陰性",
+      "points": "発症早期のトロポニン陰性は急性心筋梗塞を除外しない。心電図に明らかなST-T変化がなくても、症状と検査前確率が高ければ、単回陰性結果だけで急性冠症候群を否定することはできない。単回測定による除外は、発症時刻、測定法・閾値、心電図、臨床リスクを含む急性胸痛診療経路の適用条件を満たす場合に限って検討し、その他では連続測定を行う。",
+      "sourceIds": [
+        "SRC9",
+        "SRC11"
+      ]
+    },
+    {
+      "topic": "眼瞼結膜蒼白と貧血",
+      "points": "眼瞼結膜が貧血様でも貧血の確定ではなく、正常所見でも貧血を完全には否定できない。ヘモグロビン測定などの血液検査が必要である。",
+      "sourceIds": [
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "便潜血陽性と大腸癌",
+      "points": "便潜血陽性は大腸癌に特異的ではなく、腺腫、出血性病変、その他の消化管出血などでも陽性になり得る。陽性結果は大腸癌の確定ではなく、精密検査へ進む根拠である。ただしS8は検診制度の陽性者を対象とする公的情報で、第118回C-063のような症状患者の診断経路へ直接適用する根拠ではない。",
+      "sourceIds": [
+        "SRC8",
+        "SRC10"
+      ]
+    },
+    {
+      "topic": "ROC曲線と偽陰性率",
+      "points": "偽陰性率は1−感度であるため、ROC曲線上で偽陰性率が最も低い点は感度が最も高い点である。第119回E-023では縦軸が感度、横軸が偽陽性率で、候補①が最上位にあるため①を選ぶ。特異度が最も高い点とは限らない。",
+      "sourceIds": [
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "BPPVと中枢性めまい・メニエール病",
+      "points": "頭位変換で誘発され短時間で消失する反復性めまいはBPPVを支持する。後半規管型はDix–Hallpike法の回旋性・上向性眼振で支持し、水平性眼振なら仰臥位頭部回転検査で外側半規管型を評価する。持続性めまい、神経脱落症状、強い頭痛、難聴や耳鳴を伴う場合は中枢性めまい、メニエール病など別疾患を考える必要がある。",
+      "sourceIds": [
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "ANA陽性とSLE",
+      "points": "ANA陽性はSLEに比較的高感度だが、特異度が十分高くないため、ANA陽性だけではSLEを確定できない。感染症、薬剤、他の自己免疫疾患などでも陽性となり得るため、分類基準の他項目と臨床像を確認する。",
+      "sourceIds": [
+        "SRC7"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第111〜120回はおおむね2017〜2026年の出題であり、各問題の数値は問題文に提示された感度・特異度・尤度比を前提に計算する。現在の検査法の性能値を遡及して置き換えない。",
+    "Alvarado scoreは現在も臨床予測スコアとして研究・補助的評価に用いられるが、成人、妊婦、小児、地域、参照診断法によって性能が異なる。提示問題の感度・特異度を他集団へ一般化しない。",
+    "心筋トロポニンは従来法から高感度心筋トロポニンへ移行し、発症時刻・測定法・再検間隔により性能が変わる。第115回問題は発症時間に基づく感度60％という設問条件を使用する。",
+    "第115回B-041の感度60％・特異度90％、第113回E-045のAlvarado score各点の性能、第117回B-041の配点・尤度比、第117回B-047の眼瞼結膜表、第119回E-023のROC図、第119回E-039のBPPV予測表は各設問に提示された値・図・表であり、厚生労働省の医師国家試験公開ページを公式問題の確認先として登録する。これらの設問値を現在の臨床性能へ置き換えない。",
+    "急性胸痛については2019年の第4版心筋梗塞定義から、現在の高感度心筋トロポニンを用いる急性胸痛診療経路へ進展している。単回陰性測定の除外は測定法・発症時刻・心電図・臨床リスクを組み込んだ経路の条件付きであり、第115回問題の単回計算を現在の全患者へ一般化しない。",
+    "BPPVについては2017年のAAO-HNSF更新ガイドラインが主要な一次ガイドラインであり、頭位誘発症状と眼振による診断、不要な画像検査・前庭抑制薬の回避、再評価などの推奨が整理されている。最新版の全本文を今回取得できた資料だけでは確認できないため、主張は2017年版の範囲に限定する。",
+    "SLEの2019 EULAR/ACR分類基準は分類研究のための基準であり、診療上の診断を単独で置き換えるものではない。ANAの感度99％・特異度60％は第120回問題の前提値であり、分類基準の検証値と混同しない。",
+    "日本の大腸がん検診制度については厚生労働省の公開情報を確認したが、便潜血の問題文の感度80％・特異度90％は設問条件である。検査法、対象集団、病変の定義により実測値は変動する。",
+    "陽性尤度比を用いるベイズ更新の関係（検査後オッズ＝検査前オッズ×LR+）は、2002年のS1の説明と現在の診断検査解釈で共通する基本式であり、出題年による変更はない。第113回E-045のLR+約2.3は、検査前オッズではなく陽性後の検査後オッズを更新する倍率として扱う。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Simplifying likelihood ratios",
+      "url": "https://doi.org/10.1046/j.1525-1497.2002.10750.x",
+      "publisher": "Journal of General Internal Medicine",
+      "kind": "review",
+      "points": "感度、特異度、LR+、LR−、検査前確率から検査後確率への変換、SNOUT/SPINの基本概念。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Understanding diagnostic tests 1: sensitivity, specificity and predictive values",
+      "url": "https://doi.org/10.1111/j.1651-2227.2006.00180.x",
+      "publisher": "Acta Paediatrica",
+      "kind": "review",
+      "points": "感度・特異度と陽性的中率・陰性的中率の違い、適中度が有病率に依存すること。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Receiver-operating characteristic (ROC) plots: a fundamental evaluation tool in clinical medicine",
+      "url": "https://doi.org/10.1093/clinchem/39.4.561",
+      "publisher": "Clinical Chemistry",
+      "kind": "primary",
+      "points": "ROC曲線、感度、偽陽性率、カットオフ値、偽陰性率の関係。"
+    },
+    {
+      "id": "SRC4",
+      "title": "The Alvarado score for predicting acute appendicitis: a systematic review",
+      "url": "https://doi.org/10.1186/1741-7015-9-139",
+      "publisher": "BMC Medicine",
+      "kind": "review",
+      "points": "Alvarado scoreの構成、急性虫垂炎に対する診断性能、単独確定診断ではなくリスク層別化に用いること。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Conjunctival Pallor and the Presence of Anemia",
+      "url": "https://doi.org/10.1046/j.1525-1497.1997.012007455.x",
+      "publisher": "Journal of General Internal Medicine",
+      "kind": "primary",
+      "points": "眼瞼結膜蒼白の貧血診断における感度・特異度および尤度比。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Clinical Practice Guideline: Benign Paroxysmal Positional Vertigo (Update)",
+      "url": "https://doi.org/10.1177/0194599816689667",
+      "publisher": "American Academy of Otolaryngology–Head and Neck Surgery Foundation",
+      "kind": "guideline",
+      "points": "BPPVの病歴、頭位誘発検査、鑑別、診断・管理上の基本方針。"
+    },
+    {
+      "id": "SRC7",
+      "title": "2019 European League Against Rheumatism/American College of Rheumatology Classification Criteria for Systemic Lupus Erythematosus",
+      "url": "https://doi.org/10.1002/art.40930",
+      "publisher": "EULAR/American College of Rheumatology; Arthritis & Rheumatology",
+      "kind": "guideline",
+      "points": "ANA陽性を入口基準とするSLE分類基準、ANA陽性だけでは分類・診断が完了しないこと。"
+    },
+    {
+      "id": "SRC8",
+      "title": "がん検診",
+      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000059490.html",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "日本のがん検診制度および大腸がん検診に関する公的情報。便潜血陽性を確定診断ではなく精密検査につなげる考え方。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Fourth Universal Definition of Myocardial Infarction (2018)",
+      "url": "https://doi.org/10.1161/CIR.0000000000000617",
+      "publisher": "European Society of Cardiology/American College of Cardiology/American Heart Association/World Heart Federation; Circulation",
+      "kind": "guideline",
+      "points": "心筋トロポニンによる心筋傷害評価、発症時期と連続測定を含む急性心筋梗塞の診断概念。"
+    },
+    {
+      "id": "SRC10",
+      "title": "医師国家試験 問題および正答公開ページ",
+      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000188411.html",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "医師国家試験の公開問題・正答を確認する厚生労働省URL。今回のcurl取得ではHTTP 200だが本文・試験資料が空の状態で、各設問の採点、配点表、ROC図そのものは確認できなかったため、数値・図の根拠としては設問データに限定し、公式ページの内容を確認済みとは扱わない。"
+    },
+    {
+      "id": "SRC11",
+      "title": "2021 AHA/ACC/ASE/CHEST/SAEM/SCCT/SCMR Guideline for the Evaluation and Diagnosis of Chest Pain",
+      "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001029",
+      "publisher": "American Heart Association/American College of Cardiology等; Circulation",
+      "kind": "guideline",
+      "points": "急性胸痛のリスク層別化、心電図、高感度心筋トロポニン、単回測定または連続測定を適用する条件の考え方。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-10",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

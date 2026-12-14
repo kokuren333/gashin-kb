@@ -1,0 +1,634 @@
+{
+  "conceptId": "glomerulonephritis",
+  "nameJa": "糸球体腎炎（血尿・蛋白尿）",
+  "nameEn": "Glomerulonephritis",
+  "questionIds": [
+    "medical-111-A-025",
+    "medical-111-D-026",
+    "medical-111-I-057",
+    "medical-112-B-021",
+    "medical-112-E-039",
+    "medical-113-A-057",
+    "medical-118-A-044",
+    "medical-119-A-021",
+    "medical-120-D-042",
+    "medical-120-E-028"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "糸球体腎炎は、糸球体の炎症または免疫学的障害により、血尿、蛋白尿、浮腫、高血圧、腎機能低下などを呈し得る疾患群である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "尿異常、画像・病理所見など腎障害を示す所見（尿沈渣異常を含む）が3か月を超えて持続する場合、またはGFRが60 mL/分/1.73 m²未満の状態が3か月を超えて持続する場合はCKDに該当する。ただし血尿・蛋白尿は腎由来であることを確認し、尿路出血、月経混入、起立性蛋白尿などの腎実質障害でない原因を除外する。試験紙陽性の持続だけでは腎障害を確定しない。蛋白尿0.15 g/gCr以上や尿沈渣異常は腎障害指標であり、持続性を確認して評価する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC14"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態生理",
+      "statements": [
+        {
+          "id": "C3",
+          "text": "糸球体の炎症や免疫複合体・補体を介した障害により、糸球体濾過障壁の透過性が亢進し、血尿と蛋白尿が生じる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "IgA腎症では、糸球体メサンギウム領域を主体とするIgA優位の沈着と補体活性化が糸球体障害を引き起こす。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "溶連菌感染後急性糸球体腎炎では、感染後に免疫学的機序が生じ、補体低下を伴う急性腎炎症候群を呈する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC5",
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "疫学",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "IgA腎症は日本を含むアジア太平洋地域に比較的多く、健康診断や学校・職場検尿で血尿・蛋白尿として発見される例が多い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "日本の腎生検登録や国試で扱われる慢性腎炎症候群の原因疾患では、選択肢中の順位としてIgA腎症が最多とされる。ただし頻度順位は国、年代、年齢層、腎生検登録の対象集団に依存し、一般人口全体の頻度を意味しない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "溶連菌感染後急性糸球体腎炎は小児から若年者に多く、A群β溶血性連鎖球菌感染後に発症する代表的な急性糸球体腎炎である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC5",
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症状・身体所見",
+      "statements": [
+        {
+          "id": "C9",
+          "text": "糸球体腎炎では、顕微鏡的または肉眼的血尿、蛋白尿、浮腫、高血圧、乏尿、腎機能低下を認めることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "溶連菌感染後急性糸球体腎炎では、咽頭炎後は通常約1〜3週間、皮膚感染後は一般により長くなり得る潜伏期間を経て、コーラ色の肉眼的血尿、顔面・眼瞼浮腫、高血圧などが急性に出現する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC5",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "IgA腎症では無症候性の血尿・蛋白尿で発見されることが多く、上気道感染に近接して肉眼的血尿を呈することがある。咽頭炎後数日以内の肉眼的血尿は、感染から通常約10日以上を置く溶連菌感染後急性糸球体腎炎よりIgA腎症を支持するが、臨床的推定であり腎生検による確定診断とは区別する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC9",
+            "SRC12"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "examinations",
+      "title": "検査",
+      "statements": [
+        {
+          "id": "C12",
+          "text": "尿検査では尿潜血、尿蛋白、尿沈渣を確認し、蛋白尿は尿蛋白/クレアチニン比などの定量検査で評価する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "尿沈渣で赤血球が円柱内に取り込まれた円柱状構造を認める場合は赤血球円柱に合致する。円柱自体は尿細管内で形成されるが、赤血球円柱が示唆する出血源は糸球体であり、尿異常の慢性持続や原因疾患の確定を待たず糸球体性病変を考える。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "溶連菌感染後急性糸球体腎炎を疑う場合、血清補体低下とASO・ASKなどの抗溶連菌抗体上昇が手掛かりになる。咽頭炎の約2週後に発症する急性腎炎では、設問上予測すべき補体成分は血清C3であり、急性期の低C3は通常一過性である。低C3が遷延する場合はC3糸球体症などを再評価する。ASOは先行感染の証拠となり得るが、単回の正常値だけで溶連菌感染を除外できない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC8",
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "腎機能評価には血清クレアチニンとeGFRを用い、蛋白尿・血尿と併せて重症度を評価する。持続する血尿・蛋白尿に変形赤血球や赤血球円柱を伴う成人では、血清クレアチニンと腎超音波が正常でも糸球体疾患を疑い、提示選択肢で原因診断を行う検査として腎生検が適切となり得る。専門医紹介の必要性と腎生検の適応は別に判断する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "ループス腎炎では高力価ANA、白血球減少、赤血球円柱、ネフローゼ域蛋白尿が腎病変を支持する。光顕で糸球体細胞増加や毛細血管壁肥厚、C1q染色を認めても、C1q単独画像からfull-house免疫染色やISN/RPS病理クラスを判定してはならず、IgG・IgA・IgM・C3・C1qなどの免疫反応物、沈着部位、病変分布、電顕所見を併せて評価する。Congo red陰性はアミロイド腎症に不利な所見である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC13"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "膜性増殖性糸球体腎炎は光顕上の障害パターンであり、メサンギウム増殖、毛細血管壁肥厚、二重輪郭を示唆する所見とC3染色、低C3血症の組合せは設問上のMPGNパターンを支持する。しかしC3単独の提示と低C3血症だけでは、C3優位性やC3糸球体症の病型を確定できない。免疫蛍光パネル、電顕、感染症・自己免疫疾患・単クローン性免疫グロブリンなどの原因検索を行う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断",
+      "statements": [
+        {
+          "id": "C18",
+          "text": "持続する血尿と蛋白尿に加えて赤血球円柱を認める場合は、尿路由来の出血よりも糸球体性腎炎を疑う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "IgA腎症の確定診断には、糸球体性血尿・蛋白尿などの臨床所見に加えて、腎生検でIgA優位の糸球体沈着を確認することが必要である。ただし、IgA血管炎、肝疾患、感染症、炎症性腸疾患などに伴う二次性IgA沈着を鑑別し、個々の患者における腎生検の適応・禁忌は別に判断する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "血尿・蛋白尿が3か月を超えて持続する場合は、eGFRが保たれていても、腎由来の異常であることを確認したうえでCKDとして評価する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC14"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "成人でIgA腎症が鑑別に挙がり、蛋白尿が0.5 g/日以上または相当量で、腎生検に禁忌がない場合は、KDIGO 2025年版では腎生検を検討する対象となる。この成人条件を小児へそのまま外挿せず、第111回・第119回の出題時点の国内根拠と区別する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "腎生検の適応と経皮的腎生検の安全性上の禁忌は別に判断する。孤立性顕微鏡的血尿のみでは、持続性蛋白尿や活動性尿沈渣を伴う症例と同じ生検判断を自動的に適用しない。制御困難な重症高血圧、補正不能な出血傾向、重度血小板減少、最近の抗凝固薬・抗血小板薬使用などでは、経皮的生検を延期・補正し、必要に応じて経静脈的または外科的生検など別の方法を検討する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC15"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "differentialDiagnosis",
+      "title": "鑑別診断",
+      "statements": [
+        {
+          "id": "C23",
+          "text": "感染後急性糸球体腎炎では感染後に血尿・浮腫・高血圧が出現しやすいのに対し、IgA腎症では上気道感染とほぼ同時期に肉眼的血尿を呈することがある。C3・C4・CH50が基準範囲内で咽頭炎数日後に肉眼的血尿が出現する組合せは、典型的な溶連菌感染後急性糸球体腎炎よりIgA腎症を支持する。血清IgA軽度高値は補助所見で、正常値でもIgA腎症は除外できない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC4",
+            "SRC8",
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "血尿・蛋白尿に加えて、数日〜数週の経時的評価で血清クレアチニンが急速に上昇し、腎機能が急速に低下する場合はRPGNなどを疑い、通常の外来紹介を待たず速やかに専門医へ相談する。RPGN全体に一律の24時間以内の生検期限を課すものではなく、生検を安全に実施できる条件を確認する。抗GBM病を強く疑う場合は、診断確定まで治療開始を不必要に遅らせない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC6",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "尿細胞診は尿路上皮性悪性腫瘍などの評価には用いられるが、赤血球円柱を伴う血尿・蛋白尿の主病変が糸球体にある場合の第一選択検査ではない。説明のつかない肉眼的血尿、排尿症状、尿路悪性腫瘍リスクなど尿路由来を示唆する所見があれば、まず泌尿器科的評価を行い、その評価の一部として細胞診を追加する対象を検討する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C26",
+          "text": "糸球体腎炎の治療は原因疾患、腎機能、蛋白尿量、血圧、浮腫、病理所見に応じて選択し、疾患によっては腎生検を含む専門的診断と治療が必要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "溶連菌感染後急性糸球体腎炎では、活動制限は全例一律ではなく、全身状態・浮腫・血圧・尿量に応じて一時的に行い、改善に応じて解除する。小児の学校生活に関する手引の記述を、成人を含む一律の安静指示へ拡張しない。食塩制限も浮腫・体液過剰・高血圧がある場合に行い、解除は浮腫・血圧・尿量・腎機能の改善に応じて判断する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "急性糸球体腎炎で尿量減少や体液過剰による浮腫・高血圧を認める場合は、入出量、体重、血圧、腎機能、電解質を経時的に評価し、体液過剰なら水分・塩分制限、ループ利尿薬、必要に応じた降圧薬を検討する。血管内容量が低下している場合は水分制限や利尿薬を避ける・慎重にする。重度の高カリウム血症、難治性肺水腫、著明な乏尿・無尿などは緊急評価の対象である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC6",
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prognosis",
+      "title": "予後",
+      "statements": [
+        {
+          "id": "C29",
+          "text": "典型的な小児の溶連菌感染後急性糸球体腎炎では、血尿、蛋白尿、腎機能が時間経過とともに改善することが多く、一般に予後良好である。ただし成人・高齢者、重症の急性腎障害を伴う患者、蛋白尿や腎機能異常が遷延する患者では経過が異なり得る。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC5",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "溶連菌感染後急性糸球体腎炎では血尿が数か月持続することがあるが、浮腫や高血圧が改善すれば食事制限や安静は段階的に解除される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "IgA腎症は一部で腎機能が進行性に低下するため、血尿・蛋白尿が持続する患者では長期的な腎機能と蛋白尿の管理が必要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "management",
+      "title": "管理・専門医紹介",
+      "statements": [
+        {
+          "id": "C32",
+          "text": "日本腎臓学会の2024年紹介基準では、G1またはG2で蛋白尿が0.50 g/gCr以上の場合、血尿の有無にかかわらず腎臓専門医への紹介対象である。G1はeGFR 90以上、G2は60以上90未満であり、G1とG2をまとめて60以上90未満とはしない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "日本腎臓学会の2024年紹介基準（成人の診療）では、G1またはG2で尿蛋白/Cr比が0.15以上0.50未満 g/gCrの場合、血尿を伴えば紹介対象である。糖尿病関連腎臓病では尿蛋白/Cr比ではなく尿アルブミン区分を用いるため、原疾患の範囲を区別する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C34",
+          "text": "血尿、蛋白尿、腎機能低下の原因精査は、腎臓専門医・専門医療機関への紹介目的の一つである。紹介基準は成人の目安であり、小児や急性腎炎、急速進行性腎炎にそのまま適用せず、緊急度を別に判断する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C35",
+          "text": "50歳男性の症例では、eGFR 70.8 mL/分/1.73 m²はG2（60以上90未満）に該当し、尿蛋白/Cr比0.90 g/gCrは0.50 g/gCr以上の紹介区分である。血尿と赤血球円柱も認めるため、健診での経過観察ではなく腎臓専門医への紹介が適切である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C36",
+          "text": "6歳男児の症例では、咽頭炎後、浮腫、肉眼的血尿、低補体血症、ASO高値を認めるため、溶連菌感染後急性糸球体腎炎が示唆され、体液過剰・浮腫・高血圧に対する初期の食事対応としてナトリウム制限を優先する。ただし乏尿や急性腎障害に高カリウム血症を伴う場合は、カリウム管理と緊急対応を別途行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C37",
+          "text": "第120回のmedical-120-D-042は50歳男性の紹介判断、medical-120-E-028は6歳男児のナトリウム制限に対応する。提示された監査対象資料には当該設問本文・選択肢が含まれていないため、各選択肢の正誤を完全に照合できるとは限らず、ここでは収録済み症例記載との対応に限定する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC4",
+            "SRC5"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "尿細胞診",
+      "points": "尿細胞診は尿路上皮性腫瘍などの評価に関係する検査であり、赤血球円柱を伴う血尿・蛋白尿から糸球体腎炎が疑われる症例の第一選択ではない。尿路悪性腫瘍のリスク、説明のつかない肉眼的血尿、排尿症状などが別にあれば、泌尿器科的評価を先行し、細胞診を追加する対象を検討する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3",
+        "SRC10"
+      ]
+    },
+    {
+      "topic": "腎臓専門医紹介",
+      "points": "eGFRが保たれていても、成人のG1またはG2で尿蛋白/Cr比0.50 g/gCr以上、または0.15以上0.50未満 g/gCrに血尿を伴う場合は、日本腎臓学会2024年紹介基準で紹介対象となる。G1は90以上、G2は60以上90未満である。",
+      "sourceIds": [
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "早朝尿・再検査による経過観察",
+      "points": "早朝尿での確認・再検査は、単独の軽微な異常で、赤血球円柱、血尿と蛋白尿の併存、腎機能の急速な悪化など先に精査・紹介を要する所見がない場合に限って考慮する。必要なら腎臓専門医への紹介と並行でき、CKDの慢性を示す3か月要件は紹介までさらに3か月待つ条件ではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "急速進行性糸球体腎炎の緊急度",
+      "points": "血尿・蛋白尿と数日〜数週でのクレアチニン上昇、糸球体性尿沈渣を伴う急速な腎機能低下ではRPGNを疑い、抗GBM抗体・ANCA・ANA・補体などの検査と、可能なら早期の腎生検を含む専門医評価を急ぐ。ただし24時間以内は抗GBM病を迅速に診断する文脈であり、RPGN全体への一律の期限ではない。",
+      "sourceIds": [
+        "SRC6",
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "腎生検の適応と禁忌",
+      "points": "持続性蛋白尿や活動性尿沈渣を伴う糸球体疾患では腎生検を検討するが、孤立性顕微鏡的血尿に同じ判断を自動適用しない。制御困難な重症高血圧、補正不能な出血傾向、重度血小板減少などでは経皮的生検を延期・補正し、別の生検法を検討する。",
+      "sourceIds": [
+        "SRC6",
+        "SRC15"
+      ]
+    },
+    {
+      "topic": "ナトリウム制限",
+      "points": "急性糸球体腎炎の急性期に浮腫・体液過剰や高血圧がある場合は、体液量と尿量を評価したうえで食塩制限を行うため、提示症例ではナトリウム制限が正しい。安静・食事制限は全例一律ではなく、改善に応じて解除する。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5",
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "カリウム・カルシウム・リン・マグネシウム制限",
+      "points": "提示症例では、急性糸球体腎炎に対する初期の食事対応として明確に根拠づけられるのは浮腫・高血圧に対する食塩（ナトリウム）制限であり、カリウム・カルシウム・リン・マグネシウムを一律に制限する根拠は示されていない。ただし乏尿や急性腎障害に高カリウム血症を伴う場合は、別途カリウム管理と緊急対応が必要となり得る。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5",
+        "SRC7",
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "IgA沈着の二次性原因",
+      "points": "腎生検でIgA優位の沈着を認めても、IgA血管炎、肝疾患、感染症、炎症性腸疾患、自己免疫疾患などに伴う二次性IgA沈着を臨床所見と照合して除外し、一次性IgA腎症と区別する。",
+      "sourceIds": [
+        "SRC3",
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "ループス腎炎とアミロイド腎症",
+      "points": "C1q染色単独ではfull-house所見やループス腎炎の病理クラスを確定できない。免疫蛍光の他の免疫反応物、沈着部位、電顕、光顕病変を併せて評価する。Congo red陰性はアミロイド腎症に不利であるが、単独所見で全ての鑑別を確定しない。",
+      "sourceIds": [
+        "SRC13"
+      ]
+    },
+    {
+      "topic": "MPGNとC3糸球体症",
+      "points": "MPGNは光顕上の障害パターンであり、C3染色と低C3血症だけでC3優位性やC3糸球体症を確定しない。免疫蛍光パネル、電顕、感染症・自己免疫疾患・単クローン性免疫グロブリンなどの原因検索が必要である。",
+      "sourceIds": [
+        "SRC6"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第111回〜第120回医師国家試験の出題時点（2017〜2026年頃）では、IgA腎症の国内診療では2020年版ガイドラインが主要な根拠であり、KDIGO 2021年糸球体疾患ガイドラインがMPGN、RPGN、ループス腎炎などを整理した。現在はKDIGO 2025年IgA腎症・IgA血管炎ガイドラインが公開され、成人でIgA腎症が疑われ蛋白尿0.5 g/日以上または相当量、禁忌なしの場合の腎生検検討条件が示されている。",
+    "第120回出題時点では日本腎臓学会CKD診療ガイド2024および2024年版腎臓専門医紹介基準が利用可能であり、G1はeGFR 90以上、G2は60以上90未満、尿蛋白/Cr比0.15・0.50 g/gCr区分を用いる。糖尿病関連腎臓病では尿アルブミン区分を用いるため、原疾患による区別が必要である。",
+    "KDIGO 2025年版のIgA腎症成人生検条件は出題後の更新情報であり、第111回・第119回の出題時点へ遡って適用しない。また小児へ成人の0.5 g/日閾値を外挿しない。",
+    "RPGNについて、可能なら24時間以内の腎生検という表現はKDIGO 2021年ガイドラインで抗GBM病を迅速に診断する文脈にある。RPGN全体の一律の生検期限ではなく、安全に生検できる条件と、抗GBM病を強く疑う場合に治療開始を遅らせない判断を含めて解釈する。",
+    "溶連菌感染後急性糸球体腎炎の活動制限・解除は小児教育向け資料の記述を成人へ一律拡張せず、浮腫、血圧、尿量、腎機能、全身状態に応じて判断する。",
+    "第120回の設問本文・選択肢は監査対象資料に含まれていないため、medical-120-D-042とmedical-120-E-028については、収録済み症例記載との対応を示すにとどめ、選択肢全体の照合は未実施である。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "CKD診療ガイド2024",
+      "url": "https://cdn.jsn.or.jp/medic/guideline/pdf/guide/1-178_v3.pdf",
+      "publisher": "日本腎臓学会",
+      "kind": "guideline",
+      "points": "CKDの定義、3か月持続する腎障害、蛋白尿0.15 g/gCr以上、尿沈渣異常、専門医紹介の考え方を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "かかりつけ医から腎臓専門医・専門医療機関への紹介基準",
+      "url": "https://jsn.or.jp/medic/data/Referral_Criteria_Guide2024.pdf",
+      "publisher": "日本腎臓学会、日本医師会監修",
+      "kind": "guideline",
+      "points": "G1・G2の区分、蛋白尿区分、血尿の有無に基づく成人の腎臓専門医紹介基準を支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "IgA腎症診療ガイドライン関連資料",
+      "url": "https://jsn.or.jp/medic/guideline/",
+      "publisher": "日本腎臓学会",
+      "kind": "guideline",
+      "points": "IgA腎症の定義、糸球体性血尿・蛋白尿、腎生検による確定診断、IgA沈着と補体活性化、疫学・予後を支持する。MindsのURLは使用していない。"
+    },
+    {
+      "id": "SRC4",
+      "title": "糸球体腎炎",
+      "url": "https://en.jsn.or.jp/general/kidneydisease/symptoms05.php",
+      "publisher": "日本腎臓学会",
+      "kind": "society",
+      "points": "急性糸球体腎炎の症状、溶連菌感染との関係、低補体血症、ASO・ASK抗体価、塩分制限、予後を支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "手引第3編：病弱・身体虚弱教育における腎臓病の解説",
+      "url": "https://www.mext.go.jp/content/20210629-mxt_tokubetu01-000016487_02.pdf",
+      "publisher": "文部科学省",
+      "kind": "official",
+      "points": "小児の溶連菌感染後急性糸球体腎炎における感染後発症、血尿・浮腫・高血圧、急性期の塩分を含む食事制限、回復経過を支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "KDIGO 2021 Clinical Practice Guideline for the Management of Glomerular Diseases",
+      "url": "https://kdigo.org/wp-content/uploads/2021/10/KDIGO-2021-Guideline-for-the-Management-of-Glomerular-Diseases.pdf",
+      "publisher": "Kidney Disease: Improving Global Outcomes",
+      "kind": "guideline",
+      "points": "RPGN、MPGNパターン、ループス腎炎、腎生検、抗GBM病、二次性IgA沈着、緊急性を支持する。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Acute kidney injury: prevention, detection and management (NG148)",
+      "url": "https://www.nice.org.uk/guidance/ng148/chapter/Recommendations",
+      "publisher": "NICE",
+      "kind": "guideline",
+      "points": "血尿・蛋白尿を伴うAKIでの腎臓内科紹介、体液過剰・浮腫、ループ利尿薬、重症高カリウム血症・肺水腫などの緊急所見を支持する。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Postinfectious Glomerulonephritis (PIGN)",
+      "url": "https://www.msdmanuals.com/professional/nephrology/glomerular-disorders/postinfectious-glomerulonephritis-pign",
+      "publisher": "MSD Manual Professional Edition",
+      "kind": "clinical_reference",
+      "points": "咽頭炎・皮膚感染後の潜伏期間、ASOの非特異性、症状、補体の経過、成人と小児の予後差を支持する。"
+    },
+    {
+      "id": "SRC9",
+      "title": "KDIGO 2025 Clinical Practice Guideline for the Management of IgA Nephropathy and IgA Vasculitis",
+      "url": "https://kdigo.org/wp-content/uploads/2025/09/KDIGO-2025-IgAN-IgAV-Guideline.pdf",
+      "publisher": "Kidney Disease: Improving Global Outcomes",
+      "kind": "guideline",
+      "points": "成人の腎生検検討条件、IgA優位沈着の二次性原因、IgA腎症とIgA血管炎の評価を支持する。"
+    },
+    {
+      "id": "SRC10",
+      "title": "Suspected cancer: recognition and referral (NG12)",
+      "url": "https://www.nice.org.uk/guidance/ng12/chapter/Recommendations-organised-by-site-of-cancer",
+      "publisher": "NICE",
+      "kind": "guideline",
+      "points": "説明のつかない肉眼的血尿や持続・再発する血尿で尿路上皮性悪性腫瘍を疑い、泌尿器科的評価を考慮する条件を支持する。"
+    },
+    {
+      "id": "SRC11",
+      "title": "腎疾患登録・IgA腎症に関する日本腎臓学会資料",
+      "url": "https://jsn.or.jp/medic/guideline/",
+      "publisher": "日本腎臓学会",
+      "kind": "society",
+      "points": "日本の腎生検登録や診療ガイドラインに基づくIgA腎症の相対的頻度を、母集団を限定して解釈する根拠とする。"
+    },
+    {
+      "id": "SRC12",
+      "title": "Post-streptococcal Glomerulonephritis",
+      "url": "https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/post-streptococcal-glomerulonephritis.html",
+      "publisher": "Centers for Disease Control and Prevention",
+      "kind": "official",
+      "points": "咽頭炎後約10日、低C3・低総溶血補体、溶連菌感染後糸球体腎炎の臨床像を支持する。"
+    },
+    {
+      "id": "SRC13",
+      "title": "KDIGO 2024 Clinical Practice Guideline for Lupus Nephritis",
+      "url": "https://kdigo.org/wp-content/uploads/2024/01/KDIGO-2024-Lupus-Nephritis-Guideline.pdf",
+      "publisher": "Kidney Disease: Improving Global Outcomes",
+      "kind": "guideline",
+      "points": "ループス腎炎の臨床評価、腎生検、光顕・免疫蛍光・電顕による病理評価、病変の活動性・慢性度の評価を支持する。"
+    },
+    {
+      "id": "SRC14",
+      "title": "慢性腎臓病（CKD）診療ガイドライン関連資料",
+      "url": "https://jsn.or.jp/medic/guideline/",
+      "publisher": "日本腎臓学会",
+      "kind": "guideline",
+      "points": "CKDの腎由来腎障害、尿異常の評価、血尿・蛋白尿の原因確認を支持する。"
+    },
+    {
+      "id": "SRC15",
+      "title": "The Native Kidney Biopsy: Update and Evidence for Best Practice",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4741037/",
+      "publisher": "American Journal of Kidney Diseases",
+      "kind": "peer_reviewed",
+      "points": "経皮的腎生検の相対的禁忌として、補正不能な出血傾向、重度血小板減少、制御不能な重症高血圧などを示し、代替的生検法の検討を支持する。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（公開一次資料をシェル取得・確認、出典つき文単位データ）"
+}

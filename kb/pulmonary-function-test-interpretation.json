@@ -1,0 +1,299 @@
+{
+  "conceptId": "pulmonary-function-test-interpretation",
+  "nameJa": "呼吸機能検査・スパイロメトリーの解釈",
+  "nameEn": "Pulmonary Function Test and Spirometry Interpretation",
+  "questionIds": [
+    "medical-115-F-007",
+    "medical-120-F-046"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "基本指標の定義",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "1秒量（FEV1）は、最大吸気位から努力呼出を開始した後の最初の1秒間に呼出される量である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "努力性肺活量（FVC）は、最大吸気位から最大努力で呼出した全量である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "1秒率（FEV1%）は、対象問題およびATS/ERS 2022の通常のスパイロメトリー解釈ではFEV1を努力性肺活量（FVC）で除して100を乗じた値（FEV1/FVC×100）であり、予測1秒量や肺活量（VC）を分母にしない。FEV1/VCは別の比率であり、FVCがVCより低くなり得るため、FEV1/FVCと互換的に扱わない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "%肺活量（%VC）は、実測肺活量（VC）を予測肺活量で除して100を乗じた値（VC/予測VC×100）である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "肺活量（VC）は、最大吸気位からゆっくり最大呼気位まで呼出した量であり、努力性肺活量（FVC）とは測定手技が異なる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "スパイロメトリーの解釈",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "日本呼吸器学会の一般向け説明では、1秒率70%以上を正常の一般的な目安とし、70%未満は気道狭窄を示唆する指標として用いられる。ただし、これは全年齢に一律適用する診断閾値ではなく、ATS/ERS 2022では年齢・性別・身長等を反映した参照式によるLLN未満を基本に判定する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "日本呼吸器学会の一般向け説明では、肺活量は性別・年齢・身長から算出した標準値の80%以上を正常の一般的な目安とするが、80%未満を全年齢共通の確定診断閾値としては扱わない。低い%肺活量は拘束性換気障害を疑う所見であり、参照式・測定品質・肺気量分画を含めて評価する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "閉塞性換気障害では、気道狭窄によりFEV1がFVCより相対的に大きく低下し、FEV1/FVCが低下する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "拘束性換気障害は肺活量またはFVC低下から疑われるが、スパイロメトリーだけでは確定できず、適切な参照式で求めた全肺気量（TLC）が正常下限（LLN）未満であることを確認して診断する。FVC低下だけでは努力不足やair trappingなどを除外できない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "FEV1およびFVCが低下していても、FEV1/FVCが保たれている場合は、努力不足、拘束性換気障害、末梢気道病変やair trappingなど複数の可能性があり、数値だけで疾患を確定できない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "現在のATS/ERS 2022解釈基準では、閉塞性換気障害はFEV1/FVCが年齢・性別・身長などに基づく正常下限（LLN、健康集団の5パーセンタイル）未満で定義することを基本とし、固定値0.70のみを全年齢に適用する方法は推奨されない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "COPDの疾患別診断では、安定期に適切に測定した気管支拡張薬吸入後スパイロメトリーでFEV1/FVCが70%未満であることに加え、長期の喫煙などの曝露因子があり、喘息など他の気流閉塞を来す疾患を除外することが必要条件とされる（日本呼吸器学会COPDガイドライン2022第6版）。これは一般的な閉塞性換気障害の判定やATS/ERSのLLNによる解釈と同一ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "対象問題の計算",
+      "statements": [
+        {
+          "id": "C13",
+          "text": "medical-115-F-007では、1秒率＝FEV1/FVC×100＝3,200/4,000×100＝80%であり、正答はcである。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "medical-115-F-007の肺活量4,200 mLは1秒率の分母ではなく、予測肺活量3,900 mLも1秒率の計算には用いない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "medical-115-F-007でFEV1を予測1秒量で除すと約106.7%となるが、これは1秒量の予測値に対する割合であり、1秒率ではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "medical-120-F-046では、%肺活量＝実測肺活量/予測肺活量×100＝2,500/3,600×100＝69.4%であり、小数第1位を四捨五入して69%となるため、正答はbである。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "medical-120-F-046の1秒率は2,200/2,300×100＝約95.7%であり、%肺活量の計算値ではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "medical-120-F-046の1秒量の予測値に対する割合は2,200/2,900×100＝約75.9%であり、%肺活量とは異なる指標である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "medical-120-F-046の実測肺活量を努力性肺活量2,300 mLで除した値は%肺活量ではなく、肺活量と努力性肺活量の比較である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "1秒率と%肺活量",
+      "points": "1秒率はFEV1/FVC×100で気流制限の評価に用いる。一方、%肺活量はVC/予測VC×100で肺容量の低下を評価する。両者は分子・分母・臨床的意味が異なる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "肺活量（VC）と努力性肺活量（FVC）",
+      "points": "VCはゆっくり呼出して測定し、FVCは最大努力で呼出して測定する。対象問題とATS/ERS 2022の標準的な1秒率の分母はFVCであり、VCや予測肺活量ではない。FEV1/VCは別の比率で、FVCがVCより低くなり得る場面では値が異なり得るため、FEV1/FVCと置き換えない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "予測値に対する割合と比率",
+      "points": "FEV1/予測FEV1×100は1秒量の予測値に対する割合であり、FEV1/FVC×100で定義される1秒率とは別である。予測肺活量を分母にする値も1秒率ではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "拘束性換気障害と単純な肺活量低下",
+      "points": "肺活量またはFVCの低下は拘束性換気障害を疑う所見だが、それだけでは確定できない。適切な参照式でTLCがLLN未満であることの確認が必要であり、努力不足やair trappingでもFVCは低下しうる。",
+      "sourceIds": [
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "fine crackles・間質性肺疾患との対比",
+      "points": "fine cracklesは間質性肺疾患などを考える契機になり得るが、聴診所見や低肺活量だけで診断は確定しない。間質性肺疾患では拘束性障害を示すことがある一方、早期にはスパイロメトリーが正常なこともあり、臨床所見・画像・TLCなどを総合して評価する。",
+      "sourceIds": [
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "術前呼吸機能評価",
+      "points": "術前スパイロメトリーは呼吸機能を評価する検査であるが、スパイロメトリー単独で特定疾患の診断を確定するものではない。測定品質、基準値、患者背景、身体所見を併せて解釈する。",
+      "sourceIds": [
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "一般的な閉塞性障害とCOPD診断",
+      "points": "一般的な閉塞性換気障害は年齢等を反映したLLN未満を基本に解釈する。一方、日本呼吸器学会COPDガイドライン2022第6版のCOPD診断は、長期曝露因子、安定期の気管支拡張薬吸入後FEV1/FVC 70%未満、他疾患の除外を組み合わせる疾患別基準であり、固定比だけでCOPDを確定しない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC5"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第111〜120回（2017〜2026年頃）の対象問題（第115回・第120回）は、1秒率または%肺活量の異常判定を問うのではなく、FEV1/FVCおよびVC/予測VCの計算式と丸め方で正答を判定する問題である。この2問から、同期間に70%・80%の固定閾値による異常判定が出題される傾向までは裏付けられない。",
+    "日本呼吸器学会の公開ガイドライン一覧では、COPD診断と治療のためのガイドライン2026（第7版）が掲載されているが、本調査では本文を取得できず、詳細な版変更内容は確認できなかった。したがって、COPDに関する詳細な主張は本文を公開閲覧できた2022年第6版および日本呼吸器学会の公開説明に限定した。",
+    "ATS/ERS 2022の解釈基準では、固定FEV1/FVC 0.70や一律80%予測値よりも、年齢・性別・身長などを反映したLLNとz-scoreを重視する。したがって、国家試験の計算問題における70%・80%の目安と、現在の精密な臨床解釈には差がある。",
+    "現行基準でも、FEV1/FVCや%VCの算術計算自体は変わらない。変化したのは主として、正常範囲・異常の判定方法と、固定カットオフを診断基準として単独使用することへの注意である。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Q27. 肺機能検査とはどのような検査法ですか？",
+      "url": "https://www.jrs.or.jp/citizen/faq/q27.html",
+      "publisher": "一般社団法人日本呼吸器学会",
+      "kind": "society",
+      "points": "VC、FVC、FEV1、1秒率の定義、1秒率70%以上および肺活量80%以上を正常の目安とする日本語説明を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "ERS/ATS technical standard on interpretive strategies for routine lung function tests",
+      "url": "https://doi.org/10.1183/13993003.01499-2021",
+      "publisher": "European Respiratory Society / American Thoracic Society",
+      "kind": "guideline",
+      "points": "FEV1、FVC、FEV1/FVCの解釈、LLN・5パーセンタイル、固定0.70の限界、拘束性障害の確認にTLCが必要であること、低FVCの鑑別、スパイロメトリー単独診断の限界を支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "呼吸機能検査ハンドブック",
+      "url": "https://www.jrs.or.jp/publication/jrs_guidelines/20211216203306.html",
+      "publisher": "一般社団法人日本呼吸器学会 肺生理専門委員会",
+      "kind": "society",
+      "points": "日本呼吸器学会による呼吸機能検査の標準的な測定手技・指標の解説資料である。"
+    },
+    {
+      "id": "SRC4",
+      "title": "COPD（慢性閉塞性肺疾患）診断と治療のためのガイドライン2022〔第6版〕",
+      "url": "https://www.jrs.or.jp/publication/jrs_guidelines/20220512084311.html",
+      "publisher": "一般社団法人日本呼吸器学会",
+      "kind": "guideline",
+      "points": "日本呼吸器学会のCOPD診断・治療ガイドライン2022の公式掲載ページであり、当時の日本の診療標準を確認するために用いた。"
+    },
+    {
+      "id": "SRC5",
+      "title": "COPD（慢性閉塞性肺疾患）診断と治療のためのガイドライン2022〔第6版〕本文PDF",
+      "url": "https://www.jrs.or.jp/publication/file/COPD6_20220726.pdf",
+      "publisher": "一般社団法人日本呼吸器学会 COPDガイドライン第6版作成委員会",
+      "kind": "guideline",
+      "points": "第II章Aの診断基準本文で、長期曝露因子、安定期の気管支拡張薬吸入後FEV1/FVC 70%未満、他の気流閉塞疾患の除外を必要条件として示す。また、FEV1/VC 70%未満はFEV1/FVCとは異なる考え方として課題欄に記載されている。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

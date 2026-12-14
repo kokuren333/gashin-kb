@@ -1,0 +1,536 @@
+{
+  "conceptId": "neonatal-hyperbilirubinemia-management",
+  "nameJa": "新生児黄疸の管理",
+  "nameEn": "Management of Neonatal Hyperbilirubinemia",
+  "questionIds": [
+    "medical-111-E-043",
+    "medical-113-D-012",
+    "medical-114-F-053",
+    "medical-117-F-004",
+    "medical-118-C-038"
+  ],
+  "sections": [
+    {
+      "type": "physiology",
+      "title": "生理的黄疸の成因とビリルビン代謝",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "新生児黄疸は主に非抱合型（間接）ビリルビンの蓄積で生じる。ヘム分解で生じた非抱合型ビリルビンはアルブミンに結合して肝へ運ばれ、UGT1A1（グルクロン酸抱合酵素）で抱合され胆汁へ排泄される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "生理的黄疸の成因は、相対的多血によるビリルビン産生量の増加、新生児赤血球寿命の短縮（約70〜90日、成人約120日）、肝のグルクロン酸抱合酵素活性の未熟、腸内β-グルクロニダーゼによる脱抱合と腸肝循環の亢進である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "血清アルブミン値は生理的黄疸の成因ではない。アルブミンは非抱合型ビリルビンの運搬・結合を担い、低アルブミン血症（<3.0g/dL）は遊離ビリルビンを増やし神経毒性のリスク因子として治療閾値を下げるが、黄疸そのものの生成機序ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "生理的黄疸は生後24時間以降に現れ日齢4〜5頃にピークとなり自然に消退する。生後24時間以内、とくに生後6時間から目立つ黄疸は生理的ではなく、溶血などの病的黄疸を疑う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "治療判断は直接ビリルビンを差し引かず総ビリルビン値で行う。直接ビリルビンが総値の20%超または高値の場合は、同時に胆汁うっ滞（胆道閉鎖症など）の評価が必要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "hemolysis_abo",
+      "title": "溶血性黄疸：ABO血液型不適合を中心に",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "ABO血液型不適合は母O型・児A型またはB型で母体の抗A／抗B IgGが胎盤を通過し児赤血球を溶血させる、光線療法の対象となる非抱合型高ビリルビン血症の代表的原因である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "溶血を示唆するのは、生後24時間以内の黄疸出現、ビリルビンの急速な上昇（生後24時間以降で0.2mg/dL/時超など）、貧血、網赤血球増加、LD上昇であり、血液型と直接抗グロブリン試験（DAT）で確認する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "Rh不適合も同様に免疫性溶血を来すが、ABO不適合は初回妊娠でも起こりうる点が異なる。いずれも非抱合型優位で、AST・ALTは通常正常範囲に留まる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "溶血があると神経毒性リスク因子として光線療法・交換輸血の閾値は下がり、より頻回のビリルビン測定と早期介入が必要になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "direct_cholestasis",
+      "title": "直接型高ビリルビン血症・胆汁うっ滞との鑑別",
+      "statements": [
+        {
+          "id": "C10",
+          "text": "新生児肝炎、胆道閉鎖症、先天性胆道拡張症はいずれも胆汁うっ滞による直接（抱合型）ビリルビン優位の黄疸で、光線療法の対象ではない。淡色便・濃色尿・直接ビリルビン高値が手がかりになる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "Dubin-Johnson症候群は抱合型ビリルビンの胆汁排泄障害による直接型高ビリルビン血症で、通常は思春期以降に軽度黄疸として現れ、新生児期に光線療法を要する黄疸の原因ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "胆汁うっ滞児に光線療法を行うとブロンズベビー症候群（皮膚の褐色化）を来しうるため、直接型優位では原因精査と胆道ドレナージ等の外科的評価が優先される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "逆に直接ビリルビンが低値（例：総6.6mg/dL中0.1mg/dL）で淡色便もなければ胆道閉鎖症は考えにくく、胆道ドレナージの適応はない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "phototherapy",
+      "title": "光線療法の適応と限界",
+      "statements": [
+        {
+          "id": "C14",
+          "text": "光線療法は460〜490nmの青緑色光で皮膚の非抱合型ビリルビンを水溶性のルミルビン等へ光異性化し、抱合を経ず胆汁・尿へ排泄させる治療で、非抱合型高ビリルビン血症が対象である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "開始閾値は単一の数値ではなく、在胎週数・生後時間（時間単位）・神経毒性リスク因子（在胎38週未満、アルブミン<3.0g/dL、免疫性溶血、敗血症・不安定な全身状態）で決まる曲線で判定する（AAP 2022、在胎35週以上）。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "日本では早産児を中心に在胎週数と総・遊離ビリルビンに基づく神戸大学基準（2017年改訂：通常光線療法／強化光線療法／アルブミン療法・交換輸血の3段階）などが用いられてきた。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "多面照射などの強化光線療法は照射面積・強度を上げて効果を高めるが、交換輸血閾値を大きく超え急性ビリルビン脳症の徴候がある児では、それだけでは不十分で交換輸血を遅らせてはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "光線療法中も授乳は継続し、脱水がなければ一律の輸液や水分・糖水投与は行わない。哺乳不良・脱水（大泉門陥没など）があれば補液を併用する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "exchange_ivig",
+      "title": "交換輸血・免疫グロブリン・アルブミンの位置づけ",
+      "statements": [
+        {
+          "id": "C19",
+          "text": "交換輸血はビリルビンと感作赤血球・母体抗体を速やかに除去する最終手段で、交換閾値以上、強化光線療法でも上昇が止まらない場合、または急性ビリルビン脳症の徴候がある場合に緊急で行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "日齢2で総ビリルビン約30mg/dL、傾眠・筋緊張低下・反射減弱を伴うABO不適合例は交換輸血閾値を大きく超え脳症徴候もあり、適切な対応は交換輸血である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "ガンマグロブリン（IVIG）0.5〜1g/kgはDAT陽性の免疫性溶血で交換閾値に近づいた／光線療法でも上昇する場合の補助療法であり、脳症徴候を伴い閾値を大きく超えた児で交換輸血の代替にはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "アルブミン投与は低アルブミン血症等で遊離ビリルビンを下げる補助的位置づけであり、単独では重症高ビリルビン血症の根治療法にならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "血漿交換は血漿中の病因物質除去が目的の手技（血栓性血小板減少性紫斑病など）で、新生児溶血性黄疸の治療は赤血球ごと置換する交換輸血であり、両者は異なる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "encephalopathy",
+      "title": "急性ビリルビン脳症と核黄疸の経過",
+      "statements": [
+        {
+          "id": "C24",
+          "text": "重症非抱合型高ビリルビン血症では遊離ビリルビンが血液脳関門を越えて基底核・脳幹核に沈着し、急性ビリルビン脳症から慢性の核黄疸（慢性ビリルビン脳症）へ進展しうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "急性期の初期は傾眠・哺乳不良・吸啜減弱・筋トーヌス低下が中心で、日齢3・総ビリルビン30mg/dL・哺乳不良と傾眠の児で最も可能性が高い所見は筋トーヌス低下である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "進行すると筋緊張亢進、後弓反張（opisthotonus）・後頸反張、高調な泣き声、発熱、無呼吸、痙攣、昏睡へ進む。後弓反張は初期ではなく中間期以降の所見である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "慢性期（核黄疸）ではアテトーゼ様の不随意運動（舞踏アテトーゼ型脳性麻痺）、上方注視麻痺、感音難聴、歯牙エナメル質形成不全が特徴で、アテトーゼや注視麻痺は新生児急性期の所見ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "大泉門膨隆は頭蓋内圧亢進（髄膜炎・水頭症など）の所見であり、ビリルビン脳症の特徴ではない。陥没は脱水を示唆する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prolonged_breastmilk",
+      "title": "遷延性黄疸・母乳性黄疸と経過観察",
+      "statements": [
+        {
+          "id": "C29",
+          "text": "母乳性黄疸は完全母乳栄養児にみられる遷延性の非抱合型高ビリルビン血症で、生後1週以降も軽度黄疸が続き、体重増加良好で全身状態が良ければ数週で自然に消退する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "日齢28で総ビリルビン6.6mg/dL・直接0.1mg/dL、体重増加良好、肝を2cm触知する程度（新生児では正常範囲）であれば母乳性黄疸として経過観察が適切で、光線療法や交換輸血の閾値には遠く及ばない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "母乳性黄疸で母乳を人工栄養へ変更する必要はない。授乳継続が原則で、中断は診断目的でも通常推奨されない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "ただし遷延性黄疸では直接ビリルビンの確認が必須で、直接型高値・淡色便があれば胆道閉鎖症を除外するため速やかに精査する。非抱合型優位の確認が経過観察の前提である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "哺乳不足による黄疸（飢餓・脱水、体重減少、大泉門陥没）は母乳性黄疸と異なり早期に増悪しうるため、哺乳量・体重・排便の評価と授乳支援、必要時の補液が重要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "生理的黄疸の成因 vs アルブミン値",
+      "points": "成因は多血・赤血球寿命短縮・抱合酵素未熟・腸肝循環。アルブミン値は成因ではなく、低値は神経毒性リスク因子。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "早発黄疸（24時間以内） vs 生理的黄疸",
+      "points": "生後6〜24時間の黄疸は溶血等の病的黄疸。生理的黄疸は24時間以降に現れ日齢4〜5ピーク。",
+      "sourceIds": [
+        "SRC2",
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "非抱合型 vs 直接型高ビリルビン血症",
+      "points": "非抱合型（ABO不適合・生理的・母乳性）は光線療法対象。直接型（胆道閉鎖・新生児肝炎・胆道拡張・Dubin-Johnson）は対象外で胆汁うっ滞精査。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "ABO不適合 vs 胆道閉鎖症",
+      "points": "前者は早期発症・貧血・網赤血球増・非抱合型優位。後者は遷延・直接型優位・淡色便。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "光線療法 vs 交換輸血",
+      "points": "光線療法は閾値曲線で開始する第一選択。交換輸血は閾値大幅超過・治療抵抗性・脳症徴候時の緊急最終手段。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "多面照射光線療法 vs 交換輸血（日齢2・約30mg/dL）",
+      "points": "脳症徴候を伴い閾値を大きく超えれば多面照射では不十分で交換輸血。光線療法の強化で時間を失わない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "IVIG・アルブミン vs 交換輸血",
+      "points": "IVIGはDAT陽性溶血の補助、アルブミンは遊離ビリルビン低下の補助。いずれも交換適応例の代替にならない。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "交換輸血 vs 血漿交換",
+      "points": "交換輸血は感作赤血球・抗体・ビリルビンを置換。血漿交換はTTP等の血漿病因物質除去で適応が異なる。",
+      "sourceIds": [
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "急性ビリルビン脳症初期 vs 中間期",
+      "points": "初期は傾眠・哺乳不良・筋トーヌス低下。中間期は筋緊張亢進・後弓反張・高調泣き。",
+      "sourceIds": [
+        "SRC5",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "急性期 vs 慢性期（核黄疸）",
+      "points": "アテトーゼ・上方注視麻痺・感音難聴は慢性期の後遺症で、新生児急性期の所見ではない。",
+      "sourceIds": [
+        "SRC5",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "大泉門膨隆 vs 陥没",
+      "points": "膨隆は頭蓋内圧亢進、陥没は脱水。どちらもビリルビン脳症そのものの所見ではない。",
+      "sourceIds": [
+        "SRC10"
+      ]
+    },
+    {
+      "topic": "母乳性黄疸 vs 胆道閉鎖症（1か月健診）",
+      "points": "直接低値・体重増加良好なら母乳性で経過観察。直接高値・淡色便なら胆道閉鎖精査・ドレナージ検討。",
+      "sourceIds": [
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "母乳継続 vs 人工栄養への変更",
+      "points": "母乳性黄疸でも授乳継続が原則。人工栄養への変更は不要で、光線療法・交換輸血も閾値未満では不要。",
+      "sourceIds": [
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "総ビリルビンで判断 vs 直接値を差し引く",
+      "points": "治療判断は総値で行い直接値を差し引かない。直接高値時は並行して胆汁うっ滞を評価する。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第111回（2017年）・第113回（2019年）・第114回（2020年）・第117回（2023年）・第118回（2024年）の出題は、早発黄疸＝溶血、非抱合型と直接型の区別、脳症の病期、母乳性黄疸の経過観察という骨格で一貫する。",
+    "AAPガイドラインは2004年版から2022年改訂で、在胎35週以上の光線療法・交換輸血閾値がやや引き上げられ、神経毒性リスク因子（アルブミン<3.0g/dL、免疫性溶血、敗血症等）と生後時間別曲線、エスカレーション（交換閾値の2mg/dL下）概念が整理された。約30mg/dL＋脳症徴候で交換輸血という判断は新旧いずれでも変わらない。",
+    "日本では出生体重基準から在胎週数・総／遊離ビリルビン基準へ移行した神戸大学基準2017年改訂など、早産児を含む国内基準が併用されてきた。国試では具体的な閾値数値より適応の方向性が問われる。",
+    "IVIGは免疫性溶血の補助療法として位置づけが定着したが、交換輸血適応例を置き換えるものではないという原則は時代を通じて共通する。",
+    "母乳性黄疸では母乳中断・人工栄養への変更をしないという方針が現在の標準であり、遷延性黄疸では直接ビリルビン測定による胆道閉鎖症の除外が前提になる。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "AAP 2022 Hyperbilirubinemia Management Guidelines（計算ツール、Kemper et al. Pediatrics 2022;150:e2022058859に基づく）",
+      "url": "https://peditools.org/bili2022/?ga=35&age=24,48,72&bili=5,10,15&risk=none",
+      "publisher": "PediTools / American Academy of Pediatrics",
+      "kind": "guideline",
+      "points": "在胎35週以上の時間別光線療法・交換輸血閾値、神経毒性リスク因子（アルブミン<3.0、免疫性溶血等）、急速上昇は溶血示唆、総値で判断"
+    },
+    {
+      "id": "SRC2",
+      "title": "Monitoring Neonatal Bilirubin after Discharge",
+      "url": "https://publications.aap.org/pediatricsinreview/article/44/2/110/190478/Monitoring-Neonatal-Bilirubin-after-Discharge",
+      "publisher": "American Academy of Pediatrics (Pediatrics in Review)",
+      "kind": "guideline",
+      "points": "AAP2022解説。ビリルビンは日齢5頃ピーク、24〜48時間スクリーニング、24時間以内の黄疸はリスク因子"
+    },
+    {
+      "id": "SRC3",
+      "title": "ABM臨床指針第22号：在胎35週以上で生まれた母乳で育っている乳児における黄疸管理についてのガイドライン（日本語訳）",
+      "url": "https://jalc-net.jp/dl/ABMprotocol_jaundice_Japanese.pdf",
+      "publisher": "Academy of Breastfeeding Medicine / 日本ラクテーション・コンサルタント協会",
+      "kind": "guideline",
+      "points": "非抱合型上昇の機序、母乳性黄疸と哺乳不足の区別、授乳継続、光線療法・交換輸血の位置づけ"
+    },
+    {
+      "id": "SRC4",
+      "title": "Neonatal jaundice - Aetiology",
+      "url": "http://bestpractice.bmj.com/topics/en-gb/672/aetiology",
+      "publisher": "BMJ Best Practice",
+      "kind": "review",
+      "points": "生理的黄疸の成因（赤血球量増加・寿命短縮・腸肝循環・抱合酵素活性低下）、病的非抱合型・抱合型黄疸の原因"
+    },
+    {
+      "id": "SRC5",
+      "title": "Kernicterus",
+      "url": "https://patient.info/doctor/paediatrics/kernicterus",
+      "publisher": "Patient.info (Doctor)",
+      "kind": "review",
+      "points": "急性ビリルビン脳症（傾眠・哺乳不良・筋緊張異常・後弓反張）と慢性期（アテトーゼ型脳性麻痺・上方注視麻痺・感音難聴・歯牙形成不全）"
+    },
+    {
+      "id": "SRC6",
+      "title": "Neonatal hyperbilirubinemia – Severe（監視プロトコル）",
+      "url": "https://cpsp.cps.ca/uploads/studies/neonatal-hyperbilirubinemia-severe-2-protocol.pdf",
+      "publisher": "Canadian Paediatric Society Surveillance Program",
+      "kind": "official",
+      "points": "重症高ビリルビン血症、急性期の傾眠・筋緊張低下・吸啜減弱から筋緊張亢進・後弓反張への進行、慢性脳症の後遺症"
+    },
+    {
+      "id": "SRC7",
+      "title": "Hyperbilirubinemia in preterm infants in Japan: New treatment criteria（Morioka）",
+      "url": "https://visualize.jove.com/29906300-hyperbilirubinemia-in-preterm-infants-in-japan-new-treatment-criteria",
+      "publisher": "JoVE Visualize",
+      "kind": "review",
+      "points": "神戸大学基準2017年改訂：在胎週数分類、通常／強化光線療法、アルブミン療法・交換輸血の3段階、総・遊離ビリルビンで判定"
+    },
+    {
+      "id": "SRC8",
+      "title": "Neonatal Jaundice（Neonatal Care Essentials for Nursing and Midwifery）",
+      "url": "https://oercollective.caul.edu.au/neonatal-care-essentials/chapter/neonatal-jaundice/",
+      "publisher": "OER Collective (CAUL)",
+      "kind": "review",
+      "points": "赤血球寿命70〜90日、相対的多血、抱合酵素未熟、β-グルクロニダーゼと腸肝循環"
+    },
+    {
+      "id": "SRC9",
+      "title": "新生児の管理（日本産科婦人科学会雑誌 研修コーナー）",
+      "url": "https://fa.kyorin.co.jp/jsog/readPDF.php?file=64/3/06403N0049.pdf",
+      "publisher": "日本産科婦人科学会",
+      "kind": "society",
+      "points": "生理的黄疸は日齢4〜5ピーク、新生児のバイタル・生理的変化"
+    },
+    {
+      "id": "SRC10",
+      "title": "Anatomy, Head and Neck: Fontanelles",
+      "url": "https://www.statpearls.com/point-of-care/36433",
+      "publisher": "StatPearls",
+      "kind": "review",
+      "points": "大泉門陥凹は脱水、膨隆は頭蓋内圧亢進"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

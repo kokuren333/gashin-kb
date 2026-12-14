@@ -1,0 +1,77 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 115,
+    "block": "A",
+    "number": 69,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/115-A-069",
+    "sourcePdf": "tp210416-01a_01.pdf",
+    "sourcePdfSha256": "7aa36482ee49cc7ce8a03c0514286ff7a513c217bea17b9b768c58b3f9566143",
+    "sourcePdfPages": [
+      54,
+      54
+    ]
+  },
+  "kbConceptId": "brugada-syndrome",
+  "kbSha": "pending-merge",
+  "summary": "発熱後の就寝中にVFで心停止し、右側胸部誘導にST上昇を示すBrugada症候群。VF蘇生例はICD適応で、発熱が誘因になる。",
+  "keyPoints": [
+    "救急隊の心電図モニター（図23A）は、明瞭なQRSを欠く不規則な波形で、VFを示している。",
+    "この症例は夜間・安静時に起きた心停止で、洞調律に戻った後の12誘導心電図（図23B）にも右側胸部誘導のST上昇がみられる。これらからBrugada症候群と判断する。",
+    "Ic群Naチャネル遮断薬は診断目的の負荷試験で使う薬であり、治療には用いない。"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "incorrect",
+      "reason": "Brugada症候群の遺伝形式は原則として常染色体優性で、X連鎖劣性ではない。男性に症候性例が多いことと遺伝形式は別の話である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "incorrect",
+      "reason": "Kent束はWPW症候群の副伝導路である。この疾患はSCN5Aなどに関連するNaチャネル異常で、副伝導路は関与しない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ]
+    },
+    {
+      "label": "c",
+      "verdict": "correct",
+      "reason": "この症例はVFによる心停止をAEDで蘇生された例で、再発リスクが高い。このような心停止蘇生例では突然死予防のためにICDの適応となる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4",
+        "SRC6"
+      ]
+    },
+    {
+      "label": "d",
+      "verdict": "correct",
+      "reason": "この症例は38℃の発熱後の就寝中にVFを起こしている。発熱はタイプ1心電図を顕在化させ、VFを誘発しうる誘因である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4",
+        "SRC6"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "incorrect",
+      "reason": "Ic群Naチャネル遮断薬は病態を悪化させうるため、治療の第一選択にはならず原則避ける。使うのは診断目的の負荷試験で、専門施設で除細動の体制を整えて行う場合である。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5"
+      ]
+    }
+  ],
+  "aiAdvice": "図23Aは明瞭なQRSのない不規則な波形で、まずVFと読めれば道筋が立ちます。「若い男性の夜間の突然の心停止、前に発熱」という並びを見たらBrugada症候群を思い浮かべ、ICDと発熱誘発をセットで覚えましょう。Ic群薬は「診断の負荷試験には使うが、治療には使わない」と区別しておくと、cとdだけを選べます。",
+  "yomimono": "Brugada症候群は、器質的心疾患がないのに右側胸部誘導でST上昇を示し、心室細動（VF）で突然死しうる遺伝性不整脈です。発作は運動中より安静時や就寝中に起こりやすく、夜間の苦悶様呼吸が手がかりになることがあります。この症例のように、発熱は心電図異常を顕在化させてVFの誘因になります。日本ではcoved型ST上昇の有所見率は0.1〜0.3％程度と報告されますが、実際にVFを起こすのはその一部です。心停止の蘇生例ではICDが突然死予防の中心になります。ICDは起こったVFを止める治療なので、発熱時の速やかな解熱、過度の飲酒や誘発薬剤の回避も指導します。心電図のST上昇は日によって変動するため、1回の心電図が正常でも否定できません。",
+  "tables": [],
+  "eraNote": "",
+  "correctionHistory": []
+}

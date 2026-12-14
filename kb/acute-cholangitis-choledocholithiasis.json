@@ -1,0 +1,561 @@
+{
+  "conceptId": "acute-cholangitis-choledocholithiasis",
+  "nameJa": "急性胆管炎・総胆管結石",
+  "nameEn": "Acute Cholangitis and Choledocholithiasis",
+  "questionIds": [
+    "medical-111-D-057",
+    "medical-112-C-019",
+    "medical-112-D-006",
+    "medical-114-D-046",
+    "medical-115-D-050",
+    "medical-118-A-069"
+  ],
+  "sections": [
+    {
+      "type": "pathophysiology_diagnosis",
+      "title": "病態と診断（TG18）",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "急性胆管炎は、総胆管結石などによる胆道閉塞で胆汁うっ滞が起こり、腸管由来細菌が感染して胆管内圧上昇とともに菌・毒素が血中へ移行する病態である。原因として総胆管結石が最も重要で、胆管狭窄・悪性腫瘍・ステント閉塞も原因になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "Charcot三徴は発熱・右季肋部痛・黄疸であるが感度は低く、そろわないからといって急性胆管炎を否定できない。診断はTokyo Guidelines 2018（TG18）の基準で、A全身炎症・B胆汁うっ滞・C画像所見を組み合わせる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "TG18のAは38℃超の発熱・悪寒戦慄、または白血球<4,000・>10,000/µLやCRP≧1mg/dL、Bは総ビリルビン≧2mg/dLの黄疸、またはALP・γ-GT・AST・ALTが基準上限の1.5倍超、Cは胆道拡張、または結石・狭窄・ステントなど原因の画像所見である。A＋（BまたはC）で疑診、A＋B＋Cで確診とする。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "胆管炎の血液検査では直接ビリルビン優位の高ビリルビン血症にALP・γ-GT上昇を伴う胆汁うっ滞型が基本だが、急性閉塞ではAST・ALTも数百U/Lまで上がりうる。トランスアミナーゼ高値だけで急性肝炎と決めず、黄疸・発熱・右季肋部痛と胆道拡張の有無をみる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "76歳男性で発熱・右季肋部痛・黄疸、白血球17,600、総ビリルビン6.9mg/dL、ALP・γ-GT上昇、CRP16mg/dL、胆嚢壁異常なしという像は、胆嚢炎より総胆管結石による急性胆管炎に合う。CTで総胆管結石・胆管拡張が示されればTG18確診となる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "総胆管結石は無症状でも胆管炎や胆石性膵炎を起こしうるため、処置に耐えられる患者では有症状・無症状を問わず結石除去が推奨される。胆嚢内結石と違い、経過観察や溶解療法で済ませる病態ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "アミラーゼ正常は胆石性膵炎の合併を積極的には示さない。軽度上昇は胆管閉塞・乳頭部結石でもみられうるが、治療の中心は膵炎治療でなく閉塞胆道のドレナージである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "severity",
+      "title": "重症度と急性閉塞性化膿性胆管炎",
+      "statements": [
+        {
+          "id": "C8",
+          "text": "TG18重症度Grade III（重症）は、昇圧薬を要する低血圧、意識障害、PaO2/FiO2<300、乏尿・クレアチニン>2.0mg/dL、PT-INR>1.5、血小板<10万/µLのいずれか1つ以上の臓器障害を伴うもの。Grade II（中等症）は臓器障害がなく、白血球>12,000または<4,000/µL、39℃以上の高熱、75歳以上、総ビリルビン≧5mg/dL、低アルブミン血症のうち2つ以上を満たすもの。どちらでもなければGrade I（軽症）。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "76歳・白血球17,600・総ビリルビン6.9mg/dLの症例は、臓器障害がなくても年齢・白血球・ビリルビンの3項目でGrade II中等症であり、抗菌薬のみで様子をみず早期胆道ドレナージの適応になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "Reynolds五徴はCharcot三徴にショック（低血圧）と意識障害を加えたもので、重症・化膿性胆管炎を示唆する。ただし五徴が完全にそろうことは少なく、意識障害や血圧低下傾向の段階で重症として扱う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "急性閉塞性化膿性胆管炎は、閉塞した胆管内に膿性胆汁が高圧でたまり敗血症・臓器障害を来す最重症型の概念である。89歳女性で発熱・黄疸・右季肋部痛に意識障害（JCS I-2）、血圧94/60mmHg、頻脈・頻呼吸、直接ビリルビン優位の高値とALP著増を伴えば、急性肝炎や胆石胆嚢炎より本症が最も考えられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "重症度は初診時で固定されず、初期治療への反応で再評価する。軽症でも24時間程度で改善しなければドレナージを検討し、中等症は早期、重症は呼吸・循環管理と並行して可能な限り速やかにドレナージする。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imaging_workup",
+      "title": "画像検査の順序と処置後X線",
+      "statements": [
+        {
+          "id": "C13",
+          "text": "総胆管結石・急性胆管炎が疑われる場合の初手は肝機能検査と腹部超音波検査である。超音波で胆管拡張、総胆管結石、胆嚢腫大・壁肥厚・胆嚢結石を非侵襲的・迅速に評価できる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "発熱・悪寒・右上腹部痛・黄疸と胆汁うっ滞型酵素上昇を呈する78歳女性で次に行う検査は腹部超音波検査である。右季肋部の圧痛を伴う腫瘤は腫大した胆嚢の可能性も含め、まず超音波で胆嚢と総胆管のどちらが主座かを確認する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "腹部超音波で結石の証拠が不十分でも臨床的疑いが残る場合は、超音波内視鏡検査（EUS）またはMRCPで総胆管結石を診断する。EUSは小結石に感度が高く、MRCPは非侵襲的に胆管全体を描出できるが、いずれも初手の超音波を置き換えない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "腹部単純CTは総胆管結石の描出感度が超音波・MRCP・EUSに劣り、被曝もあるため、胆管炎疑いの第一検査ではない。造影CTは重症例、悪性腫瘍・膿瘍・穿孔など合併症や鑑別の評価に有用である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "腹腔動脈造影検査は胆管結石・胆管炎の診断検査ではない。血管病変や出血源の評価が目的であり、黄疸・発熱・右季肋部痛の初期評価では行わない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "処置後の腹部X線で、鼻から十二指腸を経て総胆管へ入る経鼻胆道ドレナージチューブ（ENBD）や、総胆管内に留置された胆道ステント（ERBD）が描出されれば、胆道ドレナージ処置後であり、基礎疾患として総胆管結石（による胆管炎）が考えられる。イレウスの腸管拡張・鏡面像、食道静脈瘤やCrohn病・非閉塞性腸管虚血を示す所見とは異なる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC9"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療：抗菌薬と胆道ドレナージ",
+      "statements": [
+        {
+          "id": "C19",
+          "text": "急性胆管炎治療の二本柱は、輸液・循環呼吸管理と早期の経験的抗菌薬投与、および閉塞胆道のドレナージによる感染源コントロールである。抗菌薬だけでは閉塞下の感染胆汁を排出できない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "胆道ドレナージは内視鏡的経乳頭ドレナージ（ERCP下のENBDチューブまたはERBDステント留置）が第一選択で、経皮経肝胆道ドレナージ（PTBD）より優先される。内視鏡が不可能・不成功な場合にPTBDやEUS下ドレナージを検討する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "ドレナージの時期は、ESGEでは重症は可能な限り速やかに（敗血症性ショックでは12時間以内）、中等症は48〜72時間以内、軽症は待機的とされ、ASGEは48時間以内のERCPを提案する。国試では中等症以上で『抗菌薬＋内視鏡的胆道ドレナージ』が正答の組合せになる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "状態が許せばドレナージと同時に内視鏡的乳頭切開術（EST）と結石除去まで行うのが望ましい。不安定で長時間処置に耐えられない場合は、まずステント／チューブで減圧し、結石除去は全身状態改善後の二期的に行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "ENBDとERBDはいずれも急性化膿性胆管炎の一時的ドレナージとして有効である。ENBDは排液の性状・量を観察でき造影も可能だが鼻チューブの不快感・自己抜去のリスクがあり、ERBDは快適だが閉塞時に再内視鏡が必要になる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "総胆管結石除去後は、胆嚢が残っていれば再発予防に腹腔鏡下胆嚢摘出術を行う。ESGEはERCP後2週間以内の胆嚢摘出を推奨する。急性胆管炎の急性期に胆嚢摘出だけを行っても総胆管閉塞は解除されない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "急性胆嚢炎では、手術に耐えられる患者で早期の腹腔鏡下胆嚢摘出術が標準治療である。胆管炎のドレナージと胆嚢炎の胆嚢摘出は、主座が総胆管か胆嚢かで使い分ける。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "differential_wrong_treatment",
+      "title": "鑑別と誤った治療の組合せ",
+      "statements": [
+        {
+          "id": "C26",
+          "text": "急性胆嚢炎は胆嚢頸部・胆嚢管の結石嵌頓による胆嚢の炎症で、右季肋部痛・Murphy徴候・発熱と超音波での胆嚢腫大・壁肥厚・周囲液体貯留が特徴で、黄疸は通常軽度である。胆嚢壁異常がなく直接ビリルビンとALP・γ-GTが著増する像は胆管炎側に傾く。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "急性肝炎はウイルス等による肝細胞障害でAST・ALT優位に上昇し、黄疸を伴いうるが、右季肋部圧痛・悪寒を伴う高熱・胆管拡張・結石を説明しない。胆汁うっ滞酵素の著増と感染徴候があれば閉塞性胆管炎を優先する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "汎発性腹膜炎は腹膜刺激徴候（筋性防御・反跳痛）と腹部全体の疼痛が中心で、直接ビリルビン優位の黄疸とALP著増という胆汁うっ滞像は主所見にならない。腹部が平坦で右季肋部に限局する圧痛なら胆道系を考える。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "Mirizzi症候群は、胆嚢頸部・Hartmann嚢・胆嚢管に嵌頓した結石が総肝管を外から圧迫して閉塞性黄疸・胆管炎を来す病態で、進行すると胆嚢胆管瘻を形成する。総胆管内に結石がある通常の総胆管結石とは閉塞部位が異なり、頻度も低い。CTで総胆管結石が示される重症胆管炎では急性閉塞性化膿性胆管炎が優先される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "経口胆石溶解薬（ウルソデオキシコール酸）は、機能する胆嚢内の小さなコレステロール結石を数か月かけて溶かす治療で、完全溶解は全例では得られず再発も多い。閉塞・感染した総胆管結石の急性期治療にはならず、ドレナージを遅らせてはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC11",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "膵頭十二指腸切除術は膵頭部・乳頭部・下部胆管の悪性腫瘍などに対する根治手術であり、総胆管結石による急性胆管炎の治療ではない。蛋白分解酵素阻害薬も急性膵炎で用いられる薬剤で、胆管閉塞と感染の解除にはならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "肝門部胆管癌による閉塞では、肝内胆管を直接ドレナージする内視鏡的・経皮的胆道ドレナージ（PTBD）やEUS下ドレナージが必要で、経皮的胆嚢ドレナージでは肝門部より上流の胆汁を排出できない。胆嚢ドレナージは手術高リスクの急性胆嚢炎に対する処置である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "胆嚢腺筋腫症はRokitansky-Aschoff洞を伴う胆嚢壁の良性肥厚で、無症状なら経過観察、有症状・胆嚢癌との鑑別困難な場合は胆嚢摘出術が治療であり、内視鏡的十二指腸乳頭切開術（EST）の適応ではない。ESTは総胆管結石除去のための手技である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C34",
+          "text": "先天性胆道拡張症（胆管嚢腫）は膵・胆管合流異常を伴い胆管癌リスクがあるため、根治治療は拡張胆管切除＋胆管空腸吻合（肝管空腸吻合）である。経皮的胆道ドレナージは胆管炎時の救済的処置にすぎず、根治治療の組合せとしては誤りである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "急性胆管炎 vs 急性胆嚢炎",
+      "points": "主座が総胆管か胆嚢か。胆管炎は黄疸・直接ビリルビン・ALP/γ-GT著増と胆管拡張、治療は抗菌薬＋胆道ドレナージ。胆嚢炎はMurphy徴候・胆嚢壁肥厚、治療は早期腹腔鏡下胆嚢摘出術。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "Charcot三徴 vs TG18基準",
+      "points": "三徴（発熱・右季肋部痛・黄疸）は感度が低い。TG18は全身炎症＋胆汁うっ滞＋画像で疑診・確診を判定する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "Grade II vs Grade III",
+      "points": "Grade IIは臓器障害なしで5項目中2つ以上（白血球異常・39℃以上・75歳以上・ビリルビン≧5・低アルブミン）、Grade IIIは臓器障害が1つでもあれば該当。ドレナージは中等症で早期、重症で緊急。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "急性閉塞性化膿性胆管炎 vs Mirizzi症候群",
+      "points": "前者は総胆管結石等で膿性胆汁が高圧化し敗血症・意識障害を来す最重症型。後者は胆嚢頸部・胆嚢管の嵌頓結石が総肝管を外圧迫するまれな病態。",
+      "sourceIds": [
+        "SRC6",
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "腹部超音波 vs MRCP・EUS",
+      "points": "初手は肝機能＋腹部超音波。超音波で不十分でも疑いが残ればEUSまたはMRCP。EUSは小結石に強い。",
+      "sourceIds": [
+        "SRC3",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "腹部超音波 vs 単純CT・腹腔動脈造影",
+      "points": "単純CTは結石感度・被曝の点で初手でない。造影CTは合併症・鑑別用。腹腔動脈造影は胆管炎診断に用いない。",
+      "sourceIds": [
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "内視鏡的ドレナージ vs 経皮的ドレナージ",
+      "points": "ERCP下ENBD/ERBDが第一選択。PTBDは内視鏡不可能・不成功時や肝門部病変などでの代替・補完。",
+      "sourceIds": [
+        "SRC4",
+        "SRC10"
+      ]
+    },
+    {
+      "topic": "ENBD vs ERBD",
+      "points": "ENBDは排液観察・造影可能だが鼻チューブの不快感・抜去リスク。ERBDは快適だが閉塞時は再処置が必要。いずれも一時的減圧に有効。",
+      "sourceIds": [
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "抗菌薬のみ vs 抗菌薬＋ドレナージ",
+      "points": "軽症は抗菌薬で改善しうるが、中等症以上・不応例は閉塞解除なしに感染源を断てないためドレナージ必須。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "経口溶解薬 vs 結石除去",
+      "points": "溶解薬は機能胆嚢内の小コレステロール結石に数か月かける治療で再発も多い。総胆管結石は有症状・無症状とも除去が原則。",
+      "sourceIds": [
+        "SRC11",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "胆嚢摘出のタイミング",
+      "points": "急性胆嚢炎では早期腹腔鏡下胆嚢摘出。総胆管結石ではまずERCPで結石除去・ドレナージし、その後（ESGEは2週間以内）胆嚢摘出で再発予防。",
+      "sourceIds": [
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "肝門部胆管癌：胆道ドレナージ vs 胆嚢ドレナージ",
+      "points": "肝門部閉塞では胆嚢ドレナージで上流胆汁を排出できない。内視鏡的・経皮的・EUS下の胆道ドレナージで肝容積の十分な範囲を排出する。",
+      "sourceIds": [
+        "SRC10"
+      ]
+    },
+    {
+      "topic": "胆嚢腺筋腫症：経過観察・胆嚢摘出 vs EST",
+      "points": "良性の胆嚢壁肥厚。無症状は観察、有症状・癌鑑別困難は胆嚢摘出。ESTは総胆管結石除去の手技で適応外。",
+      "sourceIds": [
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "先天性胆道拡張症：根治手術 vs PTBD",
+      "points": "根治は拡張胆管切除＋肝管空腸吻合で癌リスクを除く。PTBDは胆管炎時の救済処置にすぎない。",
+      "sourceIds": [
+        "SRC7"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第111回（2017年）はTG18公表前だが、TG13の診断・重症度基準がTG18でもほぼ踏襲されたため、抗菌薬＋内視鏡的胆道ドレナージという正答の骨格は現行と共通する。",
+    "第112回（2018年）にTokyo Guidelines 2018が公表され、急性胆管炎・胆嚢炎の診断基準と重症度、初期治療フローチャートが整理された。同年の組合せ問題（胆管炎―内視鏡的ドレナージ、胆嚢炎―腹腔鏡下胆嚢摘出）はこの枠組みと整合する。",
+    "ESGE総胆管結石ガイドライン（2019年）は肝機能＋腹部超音波を初手、EUS/MRCPを次手とし、TG18重症度別のドレナージ時期（重症は速やかに・中等症48〜72時間・軽症待機的）を明示した。第114回（2020年）・第115回（2021年）の出題はこの流れに沿う。",
+    "ASGE胆管炎ガイドライン（2021年）は経皮的より内視鏡的ドレナージ、48時間以内のERCP、可能なら乳頭切開・結石除去の併施を提案し、内視鏡第一選択の位置づけを補強した。",
+    "第118回（2024年）は第111回とほぼ同一症例の再出題で、ALP基準値がIFCC法の表記（38〜113）に合わせて数値も231U/Lへ換算されている。基準値の時代差に惑わされず、基準上限比と病像で判断する。",
+    "近年はEUS下胆道ドレナージや胆道鏡下砕石など選択肢が増えたが、国試の骨格は『中等症以上は抗菌薬＋内視鏡的ドレナージ、初手画像は超音波』で不変である。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Tokyo Guidelines 2018: diagnostic criteria and severity grading of acute cholangitis (Kiriyama et al., J Hepatobiliary Pancreat Sci 2018;25:17-30)",
+      "url": "https://doi.org/10.1002/jhbp.512",
+      "publisher": "Wiley / 日本肝胆膵外科学会",
+      "kind": "guideline",
+      "points": "TG18診断基準（A全身炎症・B胆汁うっ滞・C画像、疑診・確診）と重症度Grade I-IIIの定義、Charcot三徴の感度の低さ"
+    },
+    {
+      "id": "SRC2",
+      "title": "Tokyo Guidelines 2018: initial management of acute biliary infection and flowchart for acute cholangitis (Miura et al., J Hepatobiliary Pancreat Sci 2018;25:31-40)",
+      "url": "https://www.pure.ed.ac.uk/ws/portalfiles/portal/44602213/Miura_et_al_2017_Journal_of_Hepato_Biliary_Pancreatic_Sciences.pdf",
+      "publisher": "University of Edinburgh Research Explorer（著者原稿PDF）",
+      "kind": "guideline",
+      "points": "初期治療（輸液・抗菌薬・呼吸循環管理）、軽症は抗菌薬中心で不応ならドレナージ、中等症は早期ドレナージ、重症は全身状態改善後速やかにドレナージ"
+    },
+    {
+      "id": "SRC3",
+      "title": "Endoscopic management of common bile duct stones: ESGE guideline (Endoscopy 2019;51:472-491)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov:443/30943551/",
+      "publisher": "PubMed / ESGE",
+      "kind": "guideline",
+      "points": "総胆管結石は有症状・無症状とも除去、初手は肝機能＋腹部超音波、次手EUS/MRCP、TG18重症度別ドレナージ時期、ERCP後2週間以内の胆嚢摘出"
+    },
+    {
+      "id": "SRC4",
+      "title": "ASGE guideline on the management of cholangitis (Gastrointest Endosc 2021;94:207-221)",
+      "url": "https://www.asge.org/home/resources/publications/guidelines/asge-guideline-on-the-management-of-cholangitis",
+      "publisher": "American Society for Gastrointestinal Endoscopy",
+      "kind": "guideline",
+      "points": "経皮的より内視鏡的ドレナージ、48時間以内のERCP、可能なら乳頭切開・結石除去の併施、不安定例は減圧のみ"
+    },
+    {
+      "id": "SRC5",
+      "title": "Diagnosis and treatment of common bile duct stones（胆道 2023）",
+      "url": "https://www.jstage.jst.go.jp/article/tando/37/1/37_22/_article/-char/en",
+      "publisher": "J-STAGE / 日本胆道学会",
+      "kind": "review",
+      "points": "総胆管結石は胆管炎・胆石性膵炎を起こしうる、EUSは小結石に感度が高い、Tokyo GuidelinesはCharcot三徴より感度が高い、ERCP＋ESTが標準治療"
+    },
+    {
+      "id": "SRC6",
+      "title": "The Current Approach to the Diagnosis and Classification of Mirizzi Syndrome (Diagnostics 2021;11:1660)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8465817/",
+      "publisher": "PMC",
+      "kind": "review",
+      "points": "Mirizzi症候群は胆嚢頸部・胆嚢管の嵌頓結石による総肝管外圧迫、瘻孔形成、超音波が初手でMRCP/ERCPが診断に有用"
+    },
+    {
+      "id": "SRC7",
+      "title": "Choledochal cyst (Pediatr Surg Int 2023)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov:443/37261604",
+      "publisher": "PubMed",
+      "kind": "review",
+      "points": "先天性胆道拡張症は膵・胆管合流異常を伴い癌リスクがある、根治は嚢腫完全切除＋Roux-en-Y肝管空腸吻合"
+    },
+    {
+      "id": "SRC8",
+      "title": "Gallbladder adenomyomatosis: Diagnosis and management (J Visc Surg 2017;154:345-353)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28844704/",
+      "publisher": "PubMed",
+      "kind": "review",
+      "points": "胆嚢腺筋腫症はRokitansky-Aschoff洞を伴う良性病変、有症状は胆嚢摘出、無症状は診断確実なら手術不要、癌鑑別困難なら胆嚢摘出"
+    },
+    {
+      "id": "SRC9",
+      "title": "Safety and effectiveness of endoscopic biliary decompression by plastic stent vs nasobiliary drainage in acute suppurative cholangitis (Gastrointest Endosc 2008;68:1076-1080)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18635173/",
+      "publisher": "PubMed",
+      "kind": "original",
+      "points": "急性化膿性胆管炎の定義（ショック・意識障害・膿性胆汁）、ENBDとERBDはいずれも一時的ドレナージとして有効、原因の大半は総胆管結石"
+    },
+    {
+      "id": "SRC10",
+      "title": "Proper management of inoperable malignant hilar biliary obstruction: ERCP, EUS, or percutaneous approach? (Int J Gastrointest Interv 2021;10:120-127)",
+      "url": "https://www.e-sciencecentral.org//upload/ijgii/pdf/ijgii-10-3-120.pdf",
+      "publisher": "International Journal of Gastrointestinal Intervention",
+      "kind": "review",
+      "points": "肝門部悪性胆道閉塞では内視鏡的・経皮的・EUS下の胆道ドレナージで十分な肝容積を排出することが緩和治療の中心"
+    },
+    {
+      "id": "SRC11",
+      "title": "Ursodiol Capsules, USP（添付文書情報）",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=476179dc-b410-4305-881b-470511765647&type=pdf",
+      "publisher": "DailyMed / 米国国立医学図書館",
+      "kind": "official",
+      "points": "胆嚢結石溶解には数か月の治療を要し全例で完全溶解せず、溶解後5年以内の再発が最大50%、対象は慎重に選択すべきこと"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

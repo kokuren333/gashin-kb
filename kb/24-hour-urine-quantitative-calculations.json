@@ -1,0 +1,354 @@
+{
+  "conceptId": "24-hour-urine-quantitative-calculations",
+  "nameJa": "24時間蓄尿による尿量・尿中成分の定量計算",
+  "nameEn": "Quantitative Calculations from 24-hour Urine Collection",
+  "questionIds": [
+    "medical-115-F-012",
+    "medical-116-B-050",
+    "medical-117-C-075",
+    "medical-118-C-075"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "24時間蓄尿の基本",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "24時間蓄尿では、一定時間内に排泄された全尿を採取し、1日尿量、1日蛋白排泄量、クレアチニンクリアランス、食塩摂取量などを推定できる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "尿中濃度がmg/dLで示される場合、1日排泄量は尿中濃度に1日尿量をdL単位で乗じて求める。尿量mLをdLに換算するには100で割る。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "24時間蓄尿の定量値は、蓄尿漏れや採取時間の誤りがあると不正確になるため、完全蓄尿が前提となる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "クレアチニンクリアランスの計算",
+      "statements": [
+        {
+          "id": "C4",
+          "text": "内因性クレアチニンクリアランスは、体表面積補正なしでは、Ccr（mL/分）＝尿中クレアチニン濃度（mg/dL）×1日尿量（mL/日）÷［血清クレアチニン濃度（mg/dL）×1,440（分/日）］で求める。1,440は24時間を分に換算した値であり、体表面積による標準化をしていない実測値である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "medical-115-F-012では、72×1,000÷（1.0×1,440）＝50 mL/分であり、正答はcである。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "medical-118-C-075では、48×1,200÷（1.0×1,440）＝40 mL/分である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "クレアチニンクリアランスは尿細管分泌の影響を受けるため、真のGFRを高めに見積もることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "内因性クレアチニンクリアランスの結果は、年齢・体重・性別・血清クレアチニンから求めるCockcroft-Gault式や、血清クレアチニンなどから推算するeGFRとは別の測定・推算指標である。実測Ccrには、完全蓄尿に加えて、採尿期間を代表する血清クレアチニン値を用いるという条件があり、血清クレアチニンが急速に変動する状況では単一値によるCcrの解釈に制約がある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "1日尿蛋白量の計算",
+      "statements": [
+        {
+          "id": "C9",
+          "text": "1日尿蛋白量（g/日）は、尿蛋白濃度（mg/dL）×1日尿量（mL/日）÷100（mL/dL）÷1,000（mg/g）で求める。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "medical-116-B-050では、82 mg/dL×2,500 mL/日÷100＝2,050 mg/日＝2.05 g/日であり、小数第2位を四捨五入すると2.1 g/日となる。厚生労働省の公式正答値表の「21」は、問題文の解答欄が「①.② g/日」形式であるため、①＝2、②＝1を意味し、単位付きの物理量としては2.1 g/日である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "尿蛋白濃度82 mg/dLをそのまま1日尿蛋白量82 g/日と解釈してはならず、必ず1日尿量を乗じて容量単位を換算する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "尿中ナトリウムからの1日食塩排泄量",
+      "statements": [
+        {
+          "id": "C12",
+          "text": "24時間尿中ナトリウム排泄量は、尿中Na濃度（mEq/L）×24時間尿量（L/日）で求める。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "食塩相当量は、尿中Naの1日排泄量を、設問で与えられたNaCl 1 g＝17 mEqで割って求める。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "medical-117-C-075では、150 mEq/L×1.2 L/日＝180 mEq/日、180÷17＝10.6 g/日であり、小数第1位を四捨五入して11 g/日となる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "尿中Na濃度がmEq/Lで示され、尿量がmLで示される場合は、尿量を1,000で割ってLに換算してから計算する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "24時間尿中Na排泄量から食塩摂取量を推定する場合、完全蓄尿であることや、腎機能・食事以外のNa排泄などの影響を考慮する必要があり、摂取量と完全に一致するとは限らない。単回の24時間値には日間変動があるため習慣的摂取量の推定は不確実であり、食塩摂取量を急に変更した直後は尿中排泄が新しい摂取量と平衡化するまで数日を要し得る。この注意は、設問の1回分の食塩相当排泄量の算術計算とは区別する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC4",
+            "SRC8",
+            "SRC9"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "夜尿症と蓄尿所見の対比",
+      "statements": [
+        {
+          "id": "C17",
+          "text": "夜尿症は、5歳以上の小児における睡眠中の間欠的尿失禁で、昼間の下部尿路症状の有無にかかわらず用いられる。夜尿症診療ガイドライン2021が採用する診断上の定義では、1か月に1回以上の夜尿が3か月以上続くことを条件とし、1週間4日以上を頻回、3日以下を非頻回と区分する。これは病名・診療上の定義であり、DSM-5やICD-10の基準を同一視しない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC10",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "夜尿症の背景には、睡眠から覚醒する能力、夜間の膀胱蓄尿能力、夜間尿産生の不均衡が関与する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "夜尿症の初期評価では、夜尿症診療ガイドライン2021が対象とする5歳以上の小児について、病歴・昼間症状・排便状況などを確認したうえで尿検査を初期評価に用いる。腹部超音波検査を全例に一律施行するという推奨ではなく、器質的疾患を疑う所見、昼間の下部尿路症状、再発・二次性夜尿など臨床状況に応じて追加検査を検討する。尿検査を行うという一般原則は、すべての小児に同じ追加画像検査を行うことを意味しない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "尿比重1.030、蛋白陰性、糖陰性、腎・膀胱超音波正常という所見だけから、糖尿病、尿崩症、先天性尿路異常などを確定診断することはできない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "クレアチニンクリアランスとeGFR・Cockcroft-Gault式",
+      "points": "24時間蓄尿による体表面積補正なしの実測Ccrと、通常のCockcroft-Gault式による推算CcrはいずれもmL/分である。一方、体表面積で標準化したeGFRはmL/分/1.73 m²であり、3指標は計算方法と単位の扱いが同一ではない。選択肢の数値を混同しない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "1日尿蛋白量と尿蛋白濃度",
+      "points": "尿蛋白82 mg/dLは濃度であり、1日尿蛋白量ではない。2,500 mL/日＝25 dL/日を乗じ、2,050 mg/日＝2.05 g/日とする。",
+      "sourceIds": [
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "尿中Naと尿中Cl",
+      "points": "本問の食塩排泄量は、与えられたNaCl 1 g＝17 mEqという換算係数を用いて尿中Naから計算する。尿中Cl値、尿蛋白値、尿中Cr値はこの設問の食塩量計算には用いない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "夜尿症と多尿を来す疾患",
+      "points": "夜尿症の鑑別には糖尿病、尿崩症、腎疾患、尿路異常、睡眠時無呼吸症候群、便秘などが含まれるが、単独の夜尿、尿比重、尿蛋白・糖、超音波所見だけで特定の疾患を確定しない。",
+      "sourceIds": [
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "夜尿症に対する水分制限",
+      "points": "生活指導は夜尿症診療の一部だが、夜尿が治らないことを単純に夕食後の水分摂取の問題だけで説明しない。夜尿症では夜間尿産生、膀胱蓄尿能力、覚醒機構を総合的に評価する。",
+      "sourceIds": [
+        "SRC3"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "medical-115-F-012は第115回（2021年頃）、medical-116-B-050は第116回（2022年頃）、medical-117-C-075は第117回（2023年頃）、medical-118-C-075は第118回（2024年頃）の出題である。",
+    "日本腎臓学会のCKD診療ガイド2024でも、内因性クレアチニンクリアランスの基本式は尿中Cr濃度×1日尿量÷血清Cr濃度×1,440分で示されており、これらの出題の計算原理に変更はない。",
+    "CKD診療ガイドラインでは、eGFR推算式の更新やCKD評価法の整理が行われているが、24時間蓄尿による実測Ccrの算術式そのものとは別の論点である。",
+    "夜尿症診療ガイドラインは2016年版から2021年版へ改訂され、非単一症候性夜尿症、初期検査、生活指導、治療アルゴリズムが更新された。本調査で本文確認できた日本の最新公開版は2021年版である。",
+    "厚生労働省の日本人の食事摂取基準は改訂されているが、本問の食塩排泄量は設問指定のNaCl 1 g＝17 mEqを用いるため、推奨摂取量の改訂は計算結果に影響しない。",
+    "第116回（2022年頃）の公式正答値表ではB050の正答値が「21」と印字されている。これは問題本文の数値解答欄「①.② g/日」に対する入力数字列であり、2.1 g/日を10倍の21 g/日と記載したものではない。",
+    "夜尿症については、2017〜2026年頃の出題に対して、日本夜尿症学会『夜尿症診療ガイドライン2021』が2016年版と2020年ICCS診療指針を踏まえた定義を示している。公開プレビューで確認できた該当箇所は同書p.2（定義の背景・ICCS基準）およびp.3（2021年版の表1）であり、1か月1回以上・3か月以上、頻回は週4日以上という範囲をこの版に限定して記録する。",
+    "単回24時間尿中Naは習慣的食塩摂取量の完全な代替ではない。査読研究では日間変動が観察され、固定した摂取量を急に変更した場合も尿中Na排泄が新しい摂取量に比例する平衡へ達するまで数日を要したため、1回の設問計算と長期摂取量推定を区別する。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "CKD診療ガイド2024",
+      "url": "https://jsn.or.jp/medic/guideline/pdf/guide/1-178.pdf",
+      "publisher": "一般社団法人日本腎臓学会",
+      "kind": "guideline",
+      "points": "内因性クレアチニンクリアランスの計算式、1日尿量、完全蓄尿、CcrとGFRの関係、尿細管分泌による過大評価を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "診療ガイドライン 第2章 検尿の原則",
+      "url": "https://jsn.or.jp/guideline/kennyou/10.php",
+      "publisher": "一般社団法人日本腎臓学会",
+      "kind": "guideline",
+      "points": "24時間蓄尿が1日蛋白排泄量、クレアチニンクリアランス、食塩摂取量推定に用いられることを支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "夜尿症診療ガイドライン2021",
+      "url": "https://www.shindan.co.jp/view/2513/pageindices/index4.html",
+      "publisher": "日本夜尿症学会（現・日本夜尿症・尿失禁学会）、診断と治療社",
+      "kind": "guideline",
+      "points": "夜尿症の定義、一次性・二次性、単一症候性・非単一症候性、夜尿症の病態、鑑別疾患を支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "ナトリウム｜生活習慣病などの情報（e-ヘルスネット）",
+      "url": "https://kennet.mhlw.go.jp/information/information/dictionary/food/ye-024.html",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "ナトリウム摂取量が食塩相当量として扱われること、NaClと食塩の関係を支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "第2章 腎機能評価・CKD診療ガイドライン2012",
+      "url": "https://jsn.or.jp/guideline/pdf/CKDguide2012.pdf",
+      "publisher": "一般社団法人日本腎臓学会",
+      "kind": "guideline",
+      "points": "クレアチニンクリアランスの式、Cockcroft-Gault式、eGFRとの区別を支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "エビデンスに基づくCKD診療ガイドライン2023",
+      "url": "https://cdn.jsn.or.jp/medic/guideline/pdf/guide/viewer.html?file=001-294.pdf",
+      "publisher": "一般社団法人日本腎臓学会",
+      "kind": "guideline",
+      "points": "CKD評価におけるCcr、eGFR、完全蓄尿、CcrのGFR過大評価に関する整理を支持する。"
+    },
+    {
+      "id": "SRC7",
+      "title": "第116回医師国家試験 正答値表",
+      "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp220421-01seitou.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "B050の公式正答値「21」を支持する。問題本文の①.②形式と合わせた数字欄の解釈に用いる。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Urinary excretion of sodium, potassium, and chloride, but not iodine, varies by timing of collection in a 24-hour calibration study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23761643/",
+      "publisher": "Journal of Nutrition; PubMed PMID: 23761643",
+      "kind": "peer_reviewed",
+      "points": "2回の24時間尿でNa排泄の日間変動（CV 16〜29%）を示し、習慣的摂取量推定で単回値を過信しない根拠を支持する。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Agreement between 24-hour salt ingestion and sodium excretion in a controlled environment",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26259596/",
+      "publisher": "Hypertension; PubMed PMID: 26259596",
+      "kind": "peer_reviewed",
+      "points": "一定の食塩摂取でも尿中Na排泄に生物学的変動があり、単回採尿では個人の摂取量差の分類が不十分で、反復測定で精度が上がることを支持する。"
+    },
+    {
+      "id": "SRC10",
+      "title": "夜尿症診療ガイドライン2021 総論1・定義（公開プレビュー p.2）",
+      "url": "https://www.shindan.co.jp/view/2513/pageindices/index2.html",
+      "publisher": "日本夜尿症学会（現・日本夜尿症・尿失禁学会）、診断と治療社",
+      "kind": "guideline",
+      "points": "DSM、ICD、ICCSの定義の相違、ICCS 2014の1か月1回以上・3か月以上、2020年ICCS指針の位置づけを支持する。"
+    },
+    {
+      "id": "SRC11",
+      "title": "夜尿症診療ガイドライン2021 総論1・定義（公開プレビュー p.3）",
+      "url": "https://www.shindan.co.jp/view/2513/pageindices/index3.html",
+      "publisher": "日本夜尿症学会（現・日本夜尿症・尿失禁学会）、診断と治療社",
+      "kind": "guideline",
+      "points": "夜尿症診療ガイドライン2021がICCS 2020の基準を採用し、表1で5歳以上、1か月1回以上、3か月以上、頻回・非頻回を定義することを支持する。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（公開情報源をシェルで取得・確認済み。人間による十分な検証は未実施）"
+}

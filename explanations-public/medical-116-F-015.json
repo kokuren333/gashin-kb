@@ -1,0 +1,98 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 116,
+    "block": "F",
+    "number": 15,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/116-F-015",
+    "sourcePdf": "tp220421-01f_01.pdf",
+    "sourcePdfSha256": "c783f184c0a0419e79e22466c97e3e0fcdf137c552a9509dd5b16bb1c2a2f9bc",
+    "sourcePdfPages": [
+      11,
+      11
+    ]
+  },
+  "kbConceptId": "microscopic-polyangiitis",
+  "kbSha": "pending-merge",
+  "summary": "好中球細胞質のMPOなどに対する自己抗体（ANCA）が診断に有用なのは、ANCA関連血管炎に属する顕微鏡的多発血管炎。",
+  "keyPoints": [
+    "顕微鏡的多発血管炎（MPA）は、免疫複合体の沈着が乏しい（pauci-immune型）小型血管炎で、ANCA関連血管炎に分類される。",
+    "MPAで診断指標となるのはMPO-ANCAである。",
+    "高安動脈炎・巨細胞性動脈炎は大型血管炎、結節性多発動脈炎・川崎病は中型血管炎で、いずれもANCAを診断指標としない。"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "incorrect",
+      "reason": "川崎病は中型血管炎に分類され、ANCA関連血管炎ではない。好中球に対する自己抗体は診断指標にならない。",
+      "sourceIds": [
+        "SRC3"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "incorrect",
+      "reason": "高安動脈炎は大型血管炎（大動脈と主要分枝）に分類される。ANCAは診断に用いる標識抗体ではない。",
+      "sourceIds": [
+        "SRC3"
+      ]
+    },
+    {
+      "label": "c",
+      "verdict": "incorrect",
+      "reason": "巨細胞性動脈炎も大型血管炎で、ANCA関連血管炎には含まれない。好中球構成成分への自己抗体は診断の決め手にならない。",
+      "sourceIds": [
+        "SRC3"
+      ]
+    },
+    {
+      "label": "d",
+      "verdict": "incorrect",
+      "reason": "結節性多発動脈炎は中型〜小型の動脈を侵す壊死性動脈炎で、細動脈・毛細血管・細静脈の血管炎や糸球体腎炎を伴わず、ANCAは通常陰性である。この点でMPAと区別される。",
+      "sourceIds": [
+        "SRC3",
+        "SRC2"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "correct",
+      "reason": "MPAは小型血管炎のANCA関連血管炎で、好中球細胞質の酵素であるミエロペルオキシダーゼに対する自己抗体（MPO-ANCA）が診断に有用である。厚生労働省の診断基準でも、MPO-ANCA陽性は診断項目の一つであり、主要症候と組み合わせてDefinite／Probableを判定する（MPO-ANCAがなくても、主要症候2項目以上＋組織所見陽性でDefiniteとなる）。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ]
+    }
+  ],
+  "aiAdvice": "この問題は「ANCA＝MPO-ANCAが診断に使えるのはMPA」と、血管炎を血管の太さで整理できているかを問うています。大型（高安動脈炎・巨細胞性動脈炎）、中型（結節性多発動脈炎・川崎病）、小型（MPAなど）を一枚の表にして頭に入れておくと、類題で迷いにくくなります。",
+  "yomimono": "顕微鏡的多発血管炎（MPA）では、好中球細胞質の酵素ミエロペルオキシダーゼに対する自己抗体、MPO-ANCAが病態にも診断にも深く関わります。この抗体が好中球を活性化し、小型血管に壊死性の炎症を起こすと考えられています。わが国ではGPAよりMPAが多く、高齢者に好発し、腎臓と肺が主な標的です。血管炎は障害される血管の太さで整理するのが基本で、大型の高安動脈炎・巨細胞性動脈炎、中型の結節性多発動脈炎・川崎病ではANCAを診断指標にしません。抗体名と血管の太さをセットで覚えておくと、この種の問題で迷いにくくなります。",
+  "tables": [
+    {
+      "title": "血管炎の分類（CHCC2012）とANCAの位置づけ",
+      "columns": [
+        "血管の大きさ",
+        "この問題の選択肢の疾患",
+        "ANCAとの関係"
+      ],
+      "rows": [
+        [
+          "大型血管炎",
+          "高安動脈炎・巨細胞性動脈炎",
+          "ANCA関連血管炎ではなく、ANCAを診断指標としない"
+        ],
+        [
+          "中型血管炎",
+          "結節性多発動脈炎・川崎病",
+          "ANCA関連血管炎ではない。結節性多発動脈炎ではANCAは通常陰性"
+        ],
+        [
+          "小型血管炎（ANCA関連）",
+          "顕微鏡的多発血管炎",
+          "MPO-ANCAが診断に有用。免疫複合体の沈着が乏しい（pauci-immune型）"
+        ]
+      ]
+    }
+  ],
+  "eraNote": "",
+  "correctionHistory": []
+}

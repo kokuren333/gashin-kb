@@ -1,0 +1,528 @@
+{
+  "conceptId": "aortic-aneurysm",
+  "nameJa": "大動脈瘤",
+  "nameEn": "Aortic Aneurysm",
+  "questionIds": [
+    "medical-112-A-045",
+    "medical-112-D-068",
+    "medical-116-D-006",
+    "medical-118-A-001",
+    "medical-120-F-047"
+  ],
+  "sections": [
+    {
+      "type": "definition_causes",
+      "title": "定義・部位・原因",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "大動脈瘤は大動脈壁が弱くなり局所的に拡張した状態で、胸部大動脈瘤は横隔膜より上、腹部大動脈瘤（AAA）は横隔膜より下の拡張である。AAAは大動脈瘤の約4分の3を占め、定義上大動脈径3cm以上でAAAとされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "AAAの多くは腎動脈下に始まり紡錘状で、内側は層状血栓に覆われることが多い。約半数は腸骨動脈へ及ぶ。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "腹部大動脈瘤の主因は動脈硬化による壁の脆弱化で、高齢男性、喫煙、高血圧、脂質異常症が危険因子である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "胸部大動脈瘤の大半も動脈硬化が原因だが、基部・上行ではMarfan症候群などの先天性結合組織異常による嚢胞性中膜壊死が重要で、大動脈弁輪拡張や解離を合併しうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "第3期梅毒はまれだが大動脈瘤の原因となり、古典的には大動脈基部の梅毒性動脈瘤が大動脈弁逆流や冠動脈口狭窄を来す。梅毒性動脈瘤は解離しないとされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "高安動脈炎や巨細胞性動脈炎などの大動脈炎・血管炎でも胸部大動脈瘤が発生しうる。感染（細菌性心内膜炎、敗血症など）も感染性大動脈瘤の原因になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "Buerger病（閉塞性血栓血管炎）は四肢の小・中動脈と表在静脈の炎症性血栓による閉塞で、喫煙と強く関連し遠位四肢虚血・潰瘍・壊疽を来す。大動脈瘤の原因ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "presentation_diagnosis",
+      "title": "症状・発見契機・診断",
+      "statements": [
+        {
+          "id": "C8",
+          "text": "大半の腹部大動脈瘤は無症状で、身体診察や他目的の超音波・CT・MRIで偶然発見される。健診腹部超音波での指摘と上腹部拍動性腫瘤は典型的な発見契機である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "胸部大動脈瘤も多くは無症状で、胸部エックス線の異常陰影や他目的CTで発見され、精査に造影CT（3D-CT）が用いられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "AAAでは腹部に異常に強い拍動を自覚したり、拍動性腫瘤を触知したり、収縮期血管雑音（bruit）を聴取したりすることがあるが、肥満などでは触知できないこともある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "瘤が拡大・切迫破裂すると深い腹痛・背部痛や圧痛を生じ、破裂では耐えがたい腹痛・背部痛、低血圧、頻脈、冷汗、貧血様所見を伴う出血性ショックとなる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "確定診断と径・形状・分枝との関係の評価には腹部超音波または造影CTが用いられ、造影CTは径と形状をより正確に示し手術・EVARの計画に必須である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "大動脈解離は内膜亀裂から偽腔を形成する急性病態で突発する激しい胸背部痛が典型であり、慢性に拡張し無症状で見つかることが多い大動脈瘤とは時間軸が異なる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "thoracic_surgery_spinal",
+      "title": "胸部・胸腹部大動脈瘤手術と脊髄梗塞",
+      "statements": [
+        {
+          "id": "C14",
+          "text": "下行・胸腹部大動脈瘤の人工血管置換では、大動脈遮断と肋間・腰動脈の切離・結紮により脊髄血流が途絶し、脊髄梗塞による対麻痺・対不全麻痺が最も注意すべき重篤な合併症の一つである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "脊髄の主要な栄養動脈であるAdamkiewicz動脈は多くが第8肋間動脈から第2腰動脈の範囲から起始するため、この範囲の肋間・腰動脈再建が脊髄保護の要になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "脊髄保護として脳脊髄液ドレナージ、遠位側灌流・左心バイパス、低体温、肋間・腰動脈再建、灌流圧維持などが用いられるが、それでも対麻痺は完全には防げない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "脳脊髄液ドレナージ自体にも頭痛、硬膜下血腫、カテーテル破損などの合併症がありうるが、頻度・重篤さの中心は脊髄虚血による対麻痺である。髄膜炎・正常圧水頭症・胸郭出口症候群は胸部大動脈瘤手術に特異的な合併症ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "胸部大動脈瘤の侵襲的治療適応は一般に最大短径55mm以上、6か月で5mm以上の急速拡大、嚢状瘤などであり、Marfan症候群など結合組織疾患では45mm以上で検討する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "ruptured_aaa",
+      "title": "破裂性腹部大動脈瘤",
+      "statements": [
+        {
+          "id": "C19",
+          "text": "突然の強い腹痛、冷汗、低血圧・頻脈、拍動を触れる腹部膨隆とbruit、貧血は破裂性AAAの典型像であり、造影CTで後腹膜血腫と瘤を確認する。無治療ではほぼ確実に死亡する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "破裂性AAAは緊急修復が必須で、治療は人工血管置換術（開腹手術）とステントグラフト内挿術（EVAR）のいずれかである。解剖学的に可能ならEVARが推奨される場合もあるが、開腹手術も標準治療である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "破裂例では過剰な輸液で血圧を上げすぎると出血を助長するため、修復までの許容的低血圧（permissive hypotension）と迅速な大動脈遮断・止血が重要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "動脈塞栓術は瘤そのものを置換・被覆して破裂部を止血する治療ではなく、破裂性AAAの根治治療にならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "血栓溶解療法は破裂による出血を悪化させるため禁忌であり、経皮的ドレナージは後腹膜血腫を抜いても破裂口を閉じられず止血にならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "日本のNCD集計では2019年にAAA 20,369例中破裂は1,739例（8.5%）で、破裂例の手術死亡率は15.0%、非破裂例0.6%と破裂で著しく高い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "elective_aaa_open_evar",
+      "title": "待機的AAA治療：人工血管置換術 vs EVAR",
+      "statements": [
+        {
+          "id": "C25",
+          "text": "無症状でもAAAは破裂しうるため、径が閾値に達すれば予防的修復を行う。適応は一般に男性最大短径55mm以上、女性50mm以上、嚢状瘤、半年で5mm以上の拡大である（日本では体格等から50mm以上での手術も許容される）。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "人工血管置換術（開腹手術）は開腹して大動脈を遮断し、瘤を切開して人工血管を吻合する手術である。長期耐久性に優れ、再介入が少ない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "ステントグラフト内挿術（EVAR）は金属ステントと人工血管を合わせた器具を、カテーテルを用いて大腿動脈などから動脈内に挿入し瘤を内側から被覆する治療である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "EVARは開腹・大動脈遮断を避けられ周術期死亡・合併症が少なく回復が早いため、高齢者や併存疾患の多い高リスク患者に推奨される。逆に人工血管置換術を高齢・多併存疾患患者に推奨するのは誤りである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "両術式が可能な場合、短期成績はEVARが優れるが長期では開腹手術が良好なため、10年以上の生命予後が期待される症例では開腹手術が優先され、長期予後を見込みにくい症例ではEVARが選ばれる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "日本ではAAA治療に占めるEVARの割合は2011年45%、2016年60.3%、2019年63.3%と増加し、人工血管置換術より多く行われている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "EVAR後はエンドリーク、ステントグラフト移動・破損、瘤径拡大による遅発性破裂の可能性があるため、CT・超音波による長期の画像経過観察が必要である。開腹手術後も吻合部瘤などのため定期画像評価が望ましい。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "待機治療と並行して禁煙、血圧管理、脂質異常症など動脈硬化危険因子の管理が重要である。小さい瘤では径に応じた画像経過観察を行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC1"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "大動脈瘤 vs 大動脈解離",
+      "points": "瘤は壁が慢性に拡張し無症状で偶然発見されることが多い。解離は内膜亀裂と偽腔による急性病態で突発する激しい胸背部痛が典型。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "腹部大動脈瘤 vs 胸部大動脈瘤の主因",
+      "points": "AAAは動脈硬化・喫煙・高齢男性が中心。胸部、特に基部・上行はMarfanなど結合組織異常・嚢胞性中膜壊死、梅毒、大動脈炎の比重が高い。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "梅毒性動脈瘤 vs 動脈硬化性瘤",
+      "points": "梅毒は第3期に大動脈基部瘤・大動脈弁逆流・冠動脈口狭窄を来し解離しない。動脈硬化性は高齢・喫煙・高血圧と関連し腹部・下行に多い。",
+      "sourceIds": [
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "高安動脈炎 vs Buerger病",
+      "points": "高安動脈炎は大動脈とその主要分枝の大血管炎で瘤・狭窄を来す。Buerger病は四肢小・中動脈の閉塞性血栓血管炎で大動脈瘤の原因にならない。",
+      "sourceIds": [
+        "SRC4",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "Marfan症候群の瘤 vs 通常の瘤",
+      "points": "Marfanでは基部・上行拡張と解離リスクが高く、45mm前後から侵襲的治療を検討するなど通常（55mm）より小さい径で介入する。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "無症状AAA vs 破裂性AAA",
+      "points": "無症状期は健診・偶然発見と拍動性腫瘤。破裂では突然の激しい腹痛、冷汗、低血圧・頻脈、貧血、腹部膨隆・bruitで出血性ショックとなる。",
+      "sourceIds": [
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "脊髄梗塞 vs 脳合併症",
+      "points": "下行・胸腹部置換では肋間・腰動脈遮断による脊髄梗塞・対麻痺が特異的。弓部置換では脳梗塞が中心で、髄膜炎・水頭症は特異的合併症ではない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "脳脊髄液ドレナージの利益 vs 害",
+      "points": "ドレナージは脊髄灌流圧を保ち対麻痺を減らすが、頭痛・硬膜下血腫・カテーテル破損のリスクがある。予防策の合併症と、最も注意すべき脊髄梗塞自体を混同しない。",
+      "sourceIds": [
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "破裂AAA：人工血管置換 vs EVAR",
+      "points": "どちらも緊急修復として適切。解剖学的に可能ならEVARが推奨されうるが、不可能・不安定例では開腹手術が標準。両者を選ぶ問題では両方正答になりうる。",
+      "sourceIds": [
+        "SRC5",
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "破裂AAA vs 塞栓術・血栓溶解・ドレナージ",
+      "points": "塞栓術は瘤を被覆せず、血栓溶解は出血を悪化させ、ドレナージは破裂口を閉じない。止血には置換かステントグラフトによる被覆が必要。",
+      "sourceIds": [
+        "SRC5",
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "人工血管置換術 vs EVAR（侵襲）",
+      "points": "開腹手術は開腹＋大動脈遮断で侵襲が大きいが耐久性が高い。EVARはカテーテル挿入で低侵襲・早期回復だがエンドリーク等の長期経過観察と再介入が必要。",
+      "sourceIds": [
+        "SRC2",
+        "SRC10"
+      ]
+    },
+    {
+      "topic": "高齢・多併存疾患 vs 若年・長期予後",
+      "points": "高齢・高リスクではEVARが推奨される。10年以上の予後が期待され両術式可能な場合は長期成績の良い開腹手術が優先される。",
+      "sourceIds": [
+        "SRC2",
+        "SRC10"
+      ]
+    },
+    {
+      "topic": "径閾値：男性 vs 女性・嚢状瘤",
+      "points": "男性55mm以上、女性50mm以上が目安。嚢状瘤や半年5mm以上の急速拡大は径が小さくても治療適応になりうる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC10"
+      ]
+    },
+    {
+      "topic": "日本での術式割合の推移",
+      "points": "EVAR割合は2011年45%から2019年63.3%へ増加し、現在は人工血管置換術より多く行われている。破裂例ではEVAR割合は43.8%（2019年）と待機例より低い。",
+      "sourceIds": [
+        "SRC7"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第112回（2018年）時点の日本の指針は大動脈瘤・大動脈解離診療ガイドライン2011年改訂版であり、AAA径閾値（男性55mm・女性50mm）、胸腹部置換の対麻痺、破裂AAAの緊急修復という骨格は既に確立していた。",
+    "2020年改訂版ガイドラインは2020年7月31日に発行され、第116回（2022年）以降の出題はこの版が前提になる。英語版はCirc J 2023;87:1410-1621に掲載された。AAAでは10年以上の予後が期待される場合に開腹手術を考慮する点が明示された。",
+    "2022 ACC/AHA大動脈疾患ガイドラインでもAAA閾値は男性5.5cm・女性5.0cm、高手術リスクではEVAR考慮と日本の2020年版と整合する。第118回（2024年）・第120回（2026年）でも無症状発見と術式選択の読み方は変わっていない。",
+    "日本でのEVAR割合は2011年45%、2016年60.3%、2019年63.3%と増加し、第120回F-047の⑤「日本ではステントグラフトのほうが多い」はNCD集計で裏付けられる。破裂例に限るとEVAR割合は2019年43.8%と半数未満である。",
+    "梅毒性大動脈瘤は抗菌薬時代にはまれになったが、第116回D-006のように古典的原因として出題される。高安動脈炎・Marfan症候群と並べ、Buerger病（四肢小・中動脈閉塞）との血管径・部位の対比が要点である。",
+    "脊髄保護（脳脊髄液ドレナージ、肋間動脈再建、遠位灌流）は進歩したが胸腹部置換後の対麻痺は依然として主要合併症であり、第112回A-045の脊髄梗塞は時代によらず最重要の注意点である。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "JCS/JSCVS/JATS/JSVS 2020 Guideline on Diagnosis and Treatment of Aortic Aneurysm and Aortic Dissection",
+      "url": "https://www.jstage.jst.go.jp/article/circj/87/10/87_CJ-22-0794/_article",
+      "publisher": "日本循環器学会ほか（Circulation Journal）",
+      "kind": "guideline",
+      "points": "2020年改訂版大動脈瘤・大動脈解離診療ガイドライン英語版（Circ J 2023;87:1410-1621）。定義・病因・画像・胸部/腹部瘤治療、EVARと開腹手術の選択"
+    },
+    {
+      "id": "SRC2",
+      "title": "胸部、腹部ステントグラフト内挿術",
+      "url": "https://jscvs.or.jp/surgery/1_3_syujutu_kekkan_tentogurahuto/",
+      "publisher": "日本心臓血管外科学会",
+      "kind": "guideline",
+      "points": "2020年改訂版ガイドラインに基づく適応：AAA男性55mm・女性50mm・嚢状瘤・半年5mm拡大、胸部55mm・Marfan等45mm、EVAR短期優位と開腹長期優位、10年予後で開腹優先、高リスクはEVAR"
+    },
+    {
+      "id": "SRC3",
+      "title": "大動脈瘤・大動脈解離診療ガイドライン（2011年改訂版）",
+      "url": "https://jscvs.or.jp/wp-content/uploads/JCS2011_takamoto_h.pdf",
+      "publisher": "日本循環器学会ほか",
+      "kind": "guideline",
+      "points": "2011年改訂版。胸部瘤は多く無症状、胸腹部置換の対麻痺、AAA径閾値男性55mm女性50mm、嚢状瘤・拡張速度・有症状での手術適応"
+    },
+    {
+      "id": "SRC4",
+      "title": "胸部大動脈瘤",
+      "url": "https://www.msdmanuals.com/ja-jp/professional/04-心血管疾患/大動脈とその分枝の疾患/胸部大動脈瘤",
+      "publisher": "MSDマニュアル プロフェッショナル版",
+      "kind": "review",
+      "points": "大半は動脈硬化、危険因子、Marfan等結合組織異常と嚢胞性中膜壊死、第3期梅毒・細菌性心内膜炎はまれな原因、高安・巨細胞性動脈炎でも発生、梅毒性基部瘤と大動脈弁逆流"
+    },
+    {
+      "id": "SRC5",
+      "title": "腹部大動脈瘤（AAA）",
+      "url": "https://www.msdmanuals.com/ja-jp/professional/04-%E5%BF%83%E8%A1%80%E7%AE%A1%E7%96%BE%E6%82%A3/%E5%A4%A7%E5%8B%95%E8%84%88%E3%81%A8%E3%81%9D%E3%81%AE%E5%88%86%E6%9E%9D%E3%81%AE%E7%97%85%E6%B0%97/%E8%85%B9%E9%83%A7%E5%A4%A7%E5%8B%95%E8%84%88%E7%98%A4-aaa",
+      "publisher": "MSDマニュアル プロフェッショナル版",
+      "kind": "review",
+      "points": "AAAは全体の3/4、径3cm以上、腎動脈下・紡錘状、大半無症状で偶然発見、拍動性腫瘤・bruit、破裂の腹痛・低血圧・頻脈、超音波/CT診断、破裂は開腹かEVAR緊急修復・無治療ほぼ100%死亡、許容的低血圧"
+    },
+    {
+      "id": "SRC6",
+      "title": "Thromboangiitis Obliterans (Buerger病)",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/peripheral-artery-disorders/thromboangiitis-obliterans",
+      "publisher": "MSD Manual Professional Edition",
+      "kind": "review",
+      "points": "四肢小・中動脈と表在静脈の炎症性血栓、喫煙が主危険因子、遠位虚血・跛行・潰瘍・壊疽、禁煙が治療中心。大動脈瘤の原因ではない"
+    },
+    {
+      "id": "SRC7",
+      "title": "Vascular Surgery in Japan: 2019 Annual Report by the Japanese Society for Vascular Surgery",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12009669/",
+      "publisher": "日本血管外科学会 / Annals of Vascular Diseases (PMC)",
+      "kind": "official",
+      "points": "NCD 2019年：AAA 20,369例、EVAR 63.3%、破裂1,739例（8.5%）で破裂EVAR 43.8%、手術死亡率破裂15.0%・非破裂0.6%"
+    },
+    {
+      "id": "SRC8",
+      "title": "Society for Vascular Surgery implementation of clinical practice guidelines for patients with an abdominal aortic aneurysm: Repair of an abdominal aortic aneurysm",
+      "url": "https://www.jvascsurg.org/article/S0741-5214(21)00160-9/fulltext",
+      "publisher": "Journal of Vascular Surgery / Society for Vascular Surgery",
+      "kind": "guideline",
+      "points": "破裂AAAは緊急修復、解剖学的に可能ならEVAR推奨（door-to-intervention 90分未満）、待機例は解剖・併存疾患・予後・経過観察遵守で術式選択、EVARは周術期低死亡だが再介入多い"
+    },
+    {
+      "id": "SRC9",
+      "title": "The efficacy and risk of cerebrospinal fluid drainage for thoracoabdominal aortic aneurysm repair",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28108577/",
+      "publisher": "Interactive CardioVascular and Thoracic Surgery / PubMed",
+      "kind": "primary",
+      "points": "胸腹部瘤修復118例：対麻痺11.9%・対不全麻痺2.5%、脳脊髄液ドレナージは脊髄保護に有効だが頭痛・硬膜下血腫・カテーテル破損等の合併症あり"
+    },
+    {
+      "id": "SRC10",
+      "title": "2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease Slide Set",
+      "url": "https://professional.heart.org/en/science-news/-/media/PHD-Files-2/Science-News/2/2022/2022-Aortic-Disease-Guideline-Slide-Set.pdf",
+      "publisher": "American Heart Association / American College of Cardiology",
+      "kind": "guideline",
+      "points": "AAA修復閾値男性5.5cm女性5.0cm・症状・嚢状・半年0.5cm拡大、高手術リスクではEVAR考慮、EVAR後エンドリーク・瘤拡大・移動等の経過観察、開腹後も定期画像"
+    },
+    {
+      "id": "SRC11",
+      "title": "Endovascular and Open Repair of Abdominal Aortic Aneurysm",
+      "url": "https://di.aerzteblatt.de/int/archive/article/216876",
+      "publisher": "Deutsches Ärzteblatt International",
+      "kind": "review",
+      "points": "無症状AAA男性5.5cm女性5.0cmで手術、約80%がEVAR、開腹は長期予後・低併存疾患例、破裂死亡率は極めて高く可能なら血管内治療、EVAR後エンドリーク経過観察と再介入約18%"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

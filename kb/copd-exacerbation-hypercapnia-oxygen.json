@@ -1,0 +1,518 @@
+{
+  "conceptId": "copd-exacerbation-hypercapnia-oxygen",
+  "nameJa": "COPD増悪・高二酸化炭素血症と酸素投与",
+  "nameEn": "COPD Exacerbation, Hypercapnia and Oxygen Therapy",
+  "questionIds": [
+    "medical-111-F-024",
+    "medical-111-I-046",
+    "medical-113-C-046",
+    "medical-116-A-027",
+    "medical-116-D-019",
+    "medical-116-E-041",
+    "medical-117-F-062",
+    "medical-117-F-063"
+  ],
+  "sections": [
+    {
+      "type": "definition_pathophysiology",
+      "title": "定義・病態・血液ガス",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "COPD増悪は、呼吸困難・咳嗽・喀痰量や膿性度の悪化が日常の変動を超えて急速に進み、治療変更を要する状態である。気道感染が最多の誘因で、肺炎・心不全・肺塞栓・気胸などの併存・鑑別も同時に考える。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "呼吸不全は室内気でPaO2≦60 Torr（または相当する障害）をいい、PaCO2≦45 TorrならⅠ型、PaCO2＞45 TorrならⅡ型（高二酸化炭素血症性）呼吸不全である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "PaCO2＞45 Torrは有効換気量低下を示す。急性に上昇すればpH＜7.35の呼吸性アシドーシスとなり、慢性に持続すれば腎性代償でHCO3-が増えpHは正常域に戻りうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "慢性Ⅱ型呼吸不全ではPaCO2の絶対値よりpHが重要である。PaCO2 54〜58 TorrでもHCO3- 30〜33 mEq/LでpH 7.35〜7.41なら、代償された慢性高二酸化炭素血症と読む。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "COPDでは呼気流速制限のため呼気時間が延長し、口すぼめ呼吸・胸鎖乳突筋など補助呼吸筋使用・呼吸音減弱・喘鳴を認める。吸気性呼吸困難や呼気時間短縮は典型的ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "PaO2/FIO2比は室内気（FIO2 0.21）でPaO2 56 Torrなら約267であり、200未満ではない。酸素投与下では流量からFIO2を推定する必要があるため、室内気の値と混同しない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "oxygen_therapy",
+      "title": "酸素投与の目標とCO2ナルコーシス",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "増悪時の酸素適応はPaO2＜60 TorrまたはSpO2＜90％が目安である。ただし高二酸化炭素血症がある場合はSpO2 88〜92％を目標に、経鼻0.5〜2 L/分ないしベンチュリマスクFiO2 24〜28％の低濃度から開始する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "高二酸化炭素血症がない急性呼吸不全では目標SpO2 94〜98％である。88〜92％は高二酸化炭素血症のリスクがある患者の目標であり、全患者一律の目標ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "在宅酸素1 L/分でPaO2 58〜60 Torr、PaCO2 55〜56 Torrの患者では、流量を大きく跳ね上げず1.5〜2 L/分へ小幅に増やし、SpO2 88〜92％とpHを再確認するのが適切である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "逆に低酸素血症があるのに酸素を減量・中止すると組織低酸素を悪化させる。CO2上昇を恐れて酸素を出し渋るのではなく、低濃度で滴定し血液ガスで追う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "過剰酸素によるPaCO2上昇の主機序は、低酸素性肺血管収縮が解除されて換気血流比不均等と死腔が増えることであり、Haldane効果も寄与する。低酸素性呼吸ドライブ消失だけでは説明できない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "CO2ナルコーシスの主症状は意識障害、自発呼吸の減弱、高度の呼吸性アシドーシスである。初期には呼吸促拍・頻脈・発汗・頭痛・羽ばたき振戦もみられ、進行すると呼吸数低下・無呼吸・昏睡に至る。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "パルスオキシメータは酸素化しか示さず、PaCO2とpHは分からない。SpO2 91％でも呼吸数8/分で意識障害があれば換気不全を疑い、動脈血ガス分析が必須である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "酸素開始・流量変更後は30分以内を目安に動脈血ガスを再検し、pH・PaCO2の推移で換気補助の要否を決める。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "病院前RCTでは、SpO2 88〜92％に滴定した酸素は高流量酸素より死亡率・高二酸化炭素血症・呼吸性アシドーシスが少なかった。リザーバー付マスク5〜10 L/分や経鼻5 L/分はⅡ型呼吸不全の初期対応として過剰である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "ventilatory_support",
+      "title": "NPPVと気管挿管の使い分け",
+      "statements": [
+        {
+          "id": "C16",
+          "text": "PaCO2＞45 TorrかつpH＜7.35の呼吸性アシドーシス、呼吸筋疲労を示す重度呼吸困難、酸素で改善しない低酸素血症のいずれかがあればNPPV（NIPPV）の適応を検討する。増悪時の換気補助の第一選択はNPPVである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "NPPVは挿管率と死亡率を下げ、成功率は約80〜85％とされる。早期導入したRCTでも挿管必要例と院内死亡が減少した。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "pH 7.33、PaCO2 58 Torrのように酸素投与下でも呼吸性アシドーシスが残る場合は、酸素流量を増やすのではなくNPPVを開始することが優先される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "意識レベル低下、呼吸停止・微弱な呼吸、大量誤嚥・持続嘔吐、気道分泌物を除去できない、血行動態不安定、NPPV不成功・不忍容では気管挿管下IPPVを選択する。気道確保が必要な状態でNPPVに固執しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "pH 7.17、PaCO2 102 Torrで呼びかけに応じず呼吸数12/分の患者は、重度アシドーシスと意識障害を伴う換気不全であり、酸素減量だけでは不十分で気管挿管が適切である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "自己判断で酸素を5 L/分に増やし、無反応・呼吸数8/分となった患者ではCO2ナルコーシスを疑い、静脈路確保、心電図モニター、動脈血ガス分析、気管挿管準備を行い、酸素は目標範囲へ下げる。リザーバー付マスクによる高濃度酸素は必要ないどころか有害である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "HFNCはⅡ型呼吸不全の増悪でNPPV忍容性がない場合の選択肢となりうるが、意識障害で気道確保が必要な場合の代替にはならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "drug_therapy",
+      "title": "増悪時の薬物療法",
+      "statements": [
+        {
+          "id": "C23",
+          "text": "増悪時の第一選択薬は短時間作用型β2刺激薬（SABA）吸入で、症状に応じて1〜数時間ごとに反復する。効果不十分なら短時間作用型抗コリン薬の併用も可能で、安定期の維持療法はできる限り継続する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "全身ステロイドは呼吸機能と低酸素血症を早く改善し回復を短縮する。プレドニゾロン換算30〜40 mg/日程度を5日間程度投与し、14日を超える長期投与は副作用のため推奨されない。経口と経静脈で効果差はない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "喀痰の膿性化があれば細菌感染の可能性が高く抗菌薬が推奨される。人工呼吸管理（NPPV・IPPV）使用例でも抗菌薬が推奨される。起炎菌はインフルエンザ菌、肺炎球菌、モラクセラ・カタラーリスが多い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "抗菌薬は膿性痰・痰量増加・呼吸困難増悪や入院・換気補助の文脈で用いるもので、アミノグリコシド系単独は通常の増悪・市中肺炎の第一選択ではなく、腎毒性・耳毒性にも注意が要る。換気不全があれば抗菌薬より先に換気補助を整える。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "中枢性鎮咳薬は痰の喀出を妨げ分泌物貯留と換気悪化を招きうるため、膿性痰を伴うCOPD増悪の初期治療として誤りである。去痰促進と気道クリアランスが重要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "ヒスタミンH1受容体拮抗薬はCOPD増悪の標準治療ではなく、痰を乾かして喀出を妨げ、鎮静も加わりうるため誤りである。アレルギー性疾患の合併など別適応がある場合に限る。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "ドキサプラムなど呼吸中枢刺激薬の使用は推奨されない。換気不全の治療は酸素の滴定とNPPV/IPPVによる換気補助である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prevention_recovery",
+      "title": "予防・回復期の位置づけ",
+      "statements": [
+        {
+          "id": "C30",
+          "text": "ワクチン（インフルエンザ・肺炎球菌）は増悪予防に有効だが、急性増悪で呼吸性アシドーシスがある患者にまず行う治療ではない。原因菌ワクチンを急性期に接種しても現在の感染・換気不全は改善しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "呼吸リハビリテーションは増悪後のQOL・運動耐容能を改善し再入院を減らす可能性があるが、急性呼吸不全の初期対応ではなく、退院後早期（ERS/ATSでは退院後3週以内の開始）に位置づける。入院中の開始は条件付きで推奨されない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "増悪予防の柱は禁煙、ワクチン、呼吸リハビリテーション、長時間作用型気管支拡張薬などであり、安定期にアクションプランを教育する。在宅酸素患者には自己判断で流量を大きく上げないことも含めて指導する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "Ⅰ型 vs Ⅱ型呼吸不全",
+      "points": "PaO2≦60 TorrでPaCO2≦45 TorrがⅠ型、PaCO2＞45 TorrがⅡ型。Ⅱ型ではCO2ナルコーシスを意識し低濃度酸素から始める。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "代償された高二酸化炭素血症 vs 呼吸性アシドーシス",
+      "points": "PaCO2高値でもHCO3-上昇でpH≧7.35なら代償性。pH＜7.35かつPaCO2＞45 Torrなら急性（急性増悪）の呼吸性アシドーシスで換気補助を検討する。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "目標SpO2 88〜92％ vs 94〜98％",
+      "points": "高二酸化炭素血症がある場合は88〜92％、ない場合は94〜98％。目標は患者のPaCO2で決める。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "酸素小幅増量 vs 高濃度酸素",
+      "points": "1 L/分でPaO2 58〜60 Torrなら1.5〜2 L/分への小幅増量。リザーバー付マスクや経鼻5 L/分以上はPaCO2上昇と意識障害を招きうる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "酸素減量 vs 酸素中止・出し渋り",
+      "points": "過剰酸素は目標範囲へ下げるが、低酸素血症を放置しない。滴定と血液ガス再検が原則である。",
+      "sourceIds": [
+        "SRC4",
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "SpO2正常域 vs 換気不全",
+      "points": "SpO2 91％でも呼吸数8/分・意識障害なら換気不全。パルスオキシメータではPaCO2・pHは分からず動脈血ガスが必要。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "NPPV vs 気管挿管",
+      "points": "呼吸性アシドーシスではNPPVが第一選択。意識障害・気道確保不能・分泌物除去不能・NPPV失敗では挿管する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "pH 7.33のNPPV適応 vs pH 7.17・意識障害の挿管",
+      "points": "前者はNPPV開始が優先。後者は重度アシドーシス＋無反応で気道確保が必要であり挿管が適切。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "SABA吸入 vs 中枢性鎮咳薬",
+      "points": "SABAは気道攣縮を緩める第一選択。鎮咳薬は痰貯留を招き増悪初期治療として誤り。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "全身ステロイド5日 vs 長期投与",
+      "points": "30〜40 mg/日を5日程度が標準。14日超は副作用のため推奨されない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "膿性痰への抗菌薬 vs アミノグリコシド単独",
+      "points": "膿性化・換気補助例では抗菌薬推奨。ただしアミノグリコシド単独は第一選択でなく、換気補助が先である。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "H1拮抗薬 vs 標準増悪治療",
+      "points": "H1拮抗薬は増悪治療でなく痰乾燥・鎮静の不利がある。酸素・SABA・ステロイド・抗菌薬が柱である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "ワクチン・リハビリ vs 急性期治療",
+      "points": "どちらも予防・回復期には重要だが、呼吸性アシドーシスの急性期にまず行うものではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第111回（2017年）・第113回（2019年）出題時点の国内標準はCOPDガイドライン第5版（2018年）前後であり、目標SpO2 88〜92％とNPPV適応（pH≦7.35かつPaCO2≧45 Torr）の骨格は第6版（2022年）でも変わっていない。",
+    "BTS酸素ガイドライン2017年版で目標SpO2 88〜92％（高二酸化炭素血症リスク例）と94〜98％（その他）の区別が明確化され、Austinらの2010年RCTが滴定酸素の死亡率低下を示した。出題期間を通じて高濃度酸素を避ける原則は一貫している。",
+    "ERS/ATSのNIVガイドラインと増悪ガイドラインはともに2017年に公表され、第111回以降の出題と同時期に、呼吸性アシドーシスへのNIV強推奨が国際標準となった。",
+    "全身ステロイドは従来10〜14日投与も行われたが、5日間程度の短期投与で効果が変わらないことが明らかとなり、第6版・GOLDともプレドニゾロン換算30〜40mg/日・5日程度が標準となった。",
+    "GOLDは毎年更新され、2023年版で増悪の定義とABE分類が改訂されたが、増悪時の酸素滴定・SABA・短期ステロイド・適応時の抗菌薬・NIVという治療の柱は111〜117回を通じて不変である。",
+    "HFNCは第6版（2022年）でⅡ型呼吸不全増悪におけるNPPV不忍容時の選択肢として位置づけられた。第111・113回時点では選択肢になく、現在でも意識障害で気道確保が必要な場合の挿管代替にはならない。",
+    "第116回A-027と第111回I-046は図（CT・Gram染色・胸部X線）を含むが、本KBの判断は血液ガスと意識・呼吸状態に基づく換気補助の要否であり、図所見で抗菌薬選択などが変わってもNPPV/挿管の優先順位は変わらない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "COPD（慢性閉塞性肺疾患）診断と治療のためのガイドライン2022［第6版］",
+      "url": "https://www.jrs.or.jp/publication/file/COPD6_20220726.pdf",
+      "publisher": "日本呼吸器学会COPDガイドライン第6版作成委員会",
+      "kind": "guideline",
+      "points": "Ⅱ型呼吸不全の定義、増悪時のSABA・ステロイド30〜40mg5日・膿性痰への抗菌薬、酸素目標SpO2 88〜92％（高CO2時）と経鼻0.5〜2L/分開始、CO2ナルコーシス症状、NPPV適応（pH≦7.35かつPaCO2≧45 Torr）とIPPV適応、ワクチン・リハビリの位置づけ"
+    },
+    {
+      "id": "SRC2",
+      "title": "Global Initiative for Chronic Obstructive Lung Disease 2023 Report: GOLD Executive Summary. Am J Respir Crit Care Med 2023;207:819-837",
+      "url": "https://doi.org/10.1164/rccm.202301-0106PP",
+      "publisher": "Global Initiative for Chronic Obstructive Lung Disease (GOLD)",
+      "kind": "guideline",
+      "points": "COPD・増悪の定義、増悪治療の柱（気管支拡張薬、プレドニゾン40mg/日5日、適応時の抗菌薬、酸素滴定、換気補助）、予防としてのワクチン・禁煙"
+    },
+    {
+      "id": "SRC3",
+      "title": "NPPVガイドライン（改訂第2版）",
+      "url": "https://www.jrs.or.jp/publication/file/NPPVGL.pdf",
+      "publisher": "日本呼吸器学会NPPVガイドライン作成委員会",
+      "kind": "guideline",
+      "points": "NPPVの適応・導入・限界、気道確保ができないことや吸引困難が欠点であること、意識障害などIPPVを要する状態"
+    },
+    {
+      "id": "SRC4",
+      "title": "O'Driscoll BR et al. British Thoracic Society Guideline for oxygen use in adults in healthcare and emergency settings. BMJ Open Respir Res 2017;4:e000170",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5531304/",
+      "publisher": "British Thoracic Society / PMC",
+      "kind": "guideline",
+      "points": "目標SpO2は大多数94〜98％、高二酸化炭素血症リスク例88〜92％。酸素は低酸素血症の治療であり目標範囲で処方・監視する"
+    },
+    {
+      "id": "SRC5",
+      "title": "Rochwerg B et al. Official ERS/ATS clinical practice guidelines: noninvasive ventilation for acute respiratory failure. Eur Respir J 2017;50:1602426",
+      "url": "https://doi.org/10.1183/13993003.02426-2016",
+      "publisher": "European Respiratory Society / American Thoracic Society",
+      "kind": "guideline",
+      "points": "COPD増悪でpH≦7.35の急性・急性増悪性呼吸性アシドーシスにはbilevel NIVを強く推奨。アシドーシスのない高二酸化炭素血症へのルーチン使用は推奨しない。挿管が必要と考えられる場合も即時悪化でなければNIV試行を推奨"
+    },
+    {
+      "id": "SRC6",
+      "title": "Wedzicha JA et al. Management of COPD exacerbations: a European Respiratory Society/American Thoracic Society guideline. Eur Respir J 2017;49:1600791",
+      "url": "https://publications.ersnet.org/content/erj/49/3/1600791",
+      "publisher": "European Respiratory Society / American Thoracic Society",
+      "kind": "guideline",
+      "points": "急性・急性増悪性高二酸化炭素性呼吸不全へのNIV強推奨、短期全身ステロイド、抗菌薬、退院後3週以内の呼吸リハビリ開始と入院中開始への条件付き反対"
+    },
+    {
+      "id": "SRC7",
+      "title": "Austin MA et al. Effect of high flow oxygen on mortality in COPD patients in prehospital setting: randomised controlled trial. BMJ 2010;341:c5462",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2957540/",
+      "publisher": "BMJ / PMC",
+      "kind": "primary",
+      "points": "SpO2 88〜92％滴定酸素は高流量酸素より死亡率が低く（全体9％→4％、確定COPD 9％→2％）、呼吸性アシドーシス・高二酸化炭素血症も少なかった"
+    },
+    {
+      "id": "SRC8",
+      "title": "Abdo WF, Heunks LMA. Oxygen-induced hypercapnia in COPD: myths and facts. Crit Care 2012;16:323",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3682248/",
+      "publisher": "Critical Care / PMC",
+      "kind": "review",
+      "points": "過剰酸素によるPaCO2上昇は主に換気血流比不均等悪化とHaldane効果で、低酸素性ドライブ消失は主因でない。88〜92％への滴定を推奨"
+    },
+    {
+      "id": "SRC9",
+      "title": "Halpin DMG. What's new in the 2025 GOLD report. J Bras Pneumol 2025;51:e20240412",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12097743/",
+      "publisher": "Jornal Brasileiro de Pneumologia / PMC",
+      "kind": "review",
+      "points": "GOLDは毎年更新されること、2025年版の主な変更が診断・薬物療法・新規章であること（増悪時の酸素・NIVの骨格は不変であることの時代確認用）"
+    },
+    {
+      "id": "SRC10",
+      "title": "Plant PK et al. Early use of non-invasive ventilation for acute exacerbations of COPD on general respiratory wards: multicentre randomised controlled trial. Lancet 2000;355:1931-1935",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10859037/",
+      "publisher": "The Lancet / PubMed",
+      "kind": "primary",
+      "points": "軽〜中等度アシドーシスの増悪への早期NIVで挿管必要例27％→15％、院内死亡20％→10％に減少"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

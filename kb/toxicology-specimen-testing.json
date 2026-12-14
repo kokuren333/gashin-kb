@@ -1,0 +1,254 @@
+{
+  "conceptId": "toxicology-specimen-testing",
+  "nameJa": "中毒物質検査の検体選択",
+  "nameEn": "Specimen Selection for Toxicology Testing",
+  "questionIds": [
+    "medical-112-F-070",
+    "medical-120-F-071"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "迅速簡易定性検査の位置づけ",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "中毒物質の迅速簡易定性検査は、原因物質を直ちに確定する検査ではなく、尿などの検体から薬物またはその代謝物の存在をスクリーニングし、原因薬物の候補を推定する検査である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "尿中薬物検査試薬は、尿を滴下して数分以内に判定する形式があり、救急現場での迅速な薬物スクリーニングに適している。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "検体選択",
+      "statements": [
+        {
+          "id": "C3",
+          "text": "中毒物質の迅速簡易定性検査に用いる代表的な検体は尿である。尿は採取が容易で、血液より高濃度の未変化体または代謝物が含まれることが多く、スクリーニングに適している。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "急性薬物中毒が疑われる救急患者に対する一般的な尿中薬物イムノアッセイでは、迅速簡易定性スクリーニングの代表検体を尿とする。ただし、実際の検体指定は対象物質、検査キットの測定法および検査目的に依存し、すべての毒物検査で尿が指定されるという意味ではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC3",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "尿中薬物スクリーニングの陽性結果は、交差反応による偽陽性や対象薬物群の推定にとどまる場合があるため、薬物名の確定には質量分析などの確認検査が必要である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "尿中薬物スクリーニングの陰性結果でも、検査パネルの対象外物質、採取時期が早すぎるまたは遅すぎること、尿の希釈、検出閾値未満の濃度などにより急性薬物中毒を除外できない。陰性結果は検査対象・採取時期・検体条件と臨床像を併せて解釈する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "尿中薬物スクリーニングで真陽性となっても、尿は過去の曝露を反映し得るため、その陽性だけでは今回の意識障害の原因や急性中毒の成立を判断できない。症状、経過、他の検査および必要に応じた確認検査を併せて評価する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "血液、血清または血漿は、採取時点の体内薬物濃度を評価する定量分析に用いられる重要な検体であり、定量評価に適した検体は対象物質と測定法に応じて指定され、測定値はその検体に対応する基準で解釈する。臨床症状や採取時期と併せて解釈するが、一般的な尿中迅速簡易定性検査の第一選択ではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "胃液または胃内容物は、経口摂取された薬物の存在確認や原因物質の推定に役立つことがあるが、採取・均質化が必要で、体内吸収後の中毒濃度や重症度を直接評価する検体ではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "脳脊髄液は中毒物質検査で使用されることがある特殊な検体だが、採取には腰椎穿刺などの侵襲的手技を要し、一般的な迅速簡易定性検査の検体ではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "便は、急性薬物中毒における標準的な迅速簡易定性検査の主要検体として扱われず、尿の代替となる一般的な検体ではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "検体は、患者の初期安定化を遅らせない範囲で、可能であれば治療開始前の早期に採取し、疑われる物質、曝露経路、採取時期および検査法に応じて適切な検体を選択する。酸素化または換気が不十分な患者では、採尿や検査結果を待つことよりも気道確保、酸素化および換気を優先する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC5",
+            "SRC8"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "尿",
+      "points": "迅速簡易定性スクリーニングの代表検体。採取が容易で、薬物・代謝物が比較的高濃度となりやすい。一方、尿中濃度は採取時点の中毒症状や血中濃度を直接反映しない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "血液",
+      "points": "採取時点の薬物濃度を定量し、毒性や臨床症状との関連を評価するのに適する。一般的な迅速簡易定性スクリーニングの正答検体ではないが、確定・定量評価では重要である。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "胃液・胃内容物",
+      "points": "経口摂取薬物の存在確認や血液分析の手掛かりになるが、検体が不均一で、胃内残留量は吸収後の体内濃度や重症度を示さない。迅速簡易定性検査の代表検体ではない。",
+      "sourceIds": [
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "便",
+      "points": "急性中毒の標準的な迅速薬物スクリーニング検体として主要検体リストに含まれず、尿のように一般的な第一選択検体ではない。",
+      "sourceIds": [
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "脳脊髄液",
+      "points": "特殊な状況で毒物分析に用いられることはあるが、侵襲的採取が必要で、一般的な救急外来の迅速簡易定性検査には用いない。",
+      "sourceIds": [
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "喀痰",
+      "points": "喀痰は、一般的な救急外来の尿中薬物迅速簡易定性検査で用いる代表的検体ではない。呼吸器疾患の評価など別目的で採取される検体であり、尿中薬物イムノアッセイの検体選択とは区別する。",
+      "sourceIds": [
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "尿中薬物スクリーニングの陰性・陽性",
+      "points": "陰性でも対象パネル外、採取時期、尿の希釈、検出閾値未満などで急性中毒を除外できない。陽性でも過去の曝露を反映し得るため、今回の意識障害の原因や急性中毒の成立を単独では確定できない。",
+      "sourceIds": [
+        "SRC7"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第112回は2018年、第120回は2026年の出題である。両出題時点とも、原因不明の意識障害・けいれん・薬物空包がある患者で、迅速簡易薬物スクリーニングの代表検体を尿とする基本的整理は変わらない。",
+    "日本中毒学会の2008年版『急性中毒標準診療ガイド』は、2022年刊行の『新版 急性中毒標準診療ガイド』へ改訂された。新版の全文を公開一次資料として確認できていないため、本ファイルでは検体選択に関する主張を、公開確認できた公的資料および国際的な検体採取ガイドラインの範囲に限定した。",
+    "2024年には産業技術総合研究所が尿から多種類の薬物を迅速分析する新手法を公表したが、これは分析技術の進歩であり、医師国家試験の基本的な検体選択である『迅速簡易定性検査には尿』という整理を変更するものではない。",
+    "第112回（2018年）および第120回（2026年頃）の出題時点で、急性薬物中毒を疑う救急患者の一般的な尿中薬物スクリーニングの代表検体を尿とする基本整理は維持される。一方、現行の解釈では、尿検査の陽性・陰性を原因確定や中毒除外に直結させず、対象パネル、採取時期、尿の希釈、カットオフ、臨床像を明示的に考慮する。国内の『新版 急性中毒標準診療ガイド』本文の検体選択に関する公開確認可能な記載は得られず、2008年版と2022年版の本文に基づく検体選択の版間比較はできないため、この比較は公開確認できた国際ガイドライン、ACMT見解および国内公的資料の範囲に限定する。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "薬物試薬（尿中薬物）",
+      "url": "https://www.npa.go.jp/policies/budget/review/r5/R5_yakubutu_sannkousiryou.pdf",
+      "publisher": "警察庁",
+      "kind": "official",
+      "points": "尿中薬物検査試薬を用い、尿滴下後4〜7分以内に判定する迅速検査の実例を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "たった3分で尿から40種類の薬物を検査できる新手法を開発！",
+      "url": "https://www.aist.go.jp/aist_j/press_release/pr2024/pr20240325/pr20240325.html",
+      "publisher": "国立研究開発法人 産業技術総合研究所",
+      "kind": "official",
+      "points": "急性薬物中毒で尿を用いた薬物スクリーニングが一般的であること、イムノアッセイの推定・偽陽性の限界、質量分析による確認の必要性を支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Guidelines for Collection of Biological Samples for Clinical and Forensic Toxicological Analysis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6197137/",
+      "publisher": "European Council of Legal Medicine／Journal of Forensic and Legal Medicine",
+      "kind": "guideline",
+      "points": "生体試料の種類、尿がスクリーニングに用いられること、血液が定量分析に適すること、胃内容物・脳脊髄液の位置づけと限界を支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "急性薬物中毒に対する診療アルゴリズム",
+      "url": "https://www.jstage.jst.go.jp/article/naika/102/2/102_455/_pdf",
+      "publisher": "日本内科学会",
+      "kind": "society",
+      "points": "急性薬物中毒の二次評価に身体所見、血液所見、心電図所見、薬物尿検査を組み合わせることを支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "中毒110番・電話サービス（医療機関専用）",
+      "url": "https://www.j-poison-ic.jp/110serviece/service-guide-medical/",
+      "publisher": "公益財団法人 日本中毒情報センター",
+      "kind": "official",
+      "points": "中毒物質、摂取量、曝露経路、発生時刻、受診時刻、患者状態などを確認して中毒情報を評価することを支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "新版 急性中毒標準診療ガイド",
+      "url": "https://webview.isho.jp/book/detail/abs/10.32209/9784867190715?searched=1",
+      "publisher": "日本中毒学会／へるす出版",
+      "kind": "guideline",
+      "points": "2008年版から2022年刊行の新版への改訂情報を支持する。検体選択の新版本文の詳細は公開ページで確認できないため、具体的主張には用いていない。"
+    },
+    {
+      "id": "SRC7",
+      "title": "ACMT Position Statement: Interpretation of Urine Opiate and Opioid Tests",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8938527/",
+      "publisher": "American College of Medical Toxicology／Journal of Medical Toxicology",
+      "kind": "guideline",
+      "points": "尿中オピエート・オピオイド検査は検査対象、交差反応、検出限界、採取時期、尿の希釈等による偽陰性・偽陽性の影響を受け、陽性は曝露を示し得るが今回の症状の原因や急性中毒を単独では確定せず、陰性でも中毒を除外できないことを支持する。PubMedでJ Med Toxicol. 2022;18(2):176-179、PMID 34780053として書誌情報を確認した。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Adult and Pediatric Special Circumstances of Resuscitation: Toxicology in Cardiac Arrest and Other Special Circumstances",
+      "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-and-pediatric-special-circumstances-of-resuscitation/",
+      "publisher": "American Heart Association",
+      "kind": "guideline",
+      "points": "中毒が疑われ、酸素化・換気または気道が不十分な患者では、検体採取や検査結果待ちで初期蘇生を遅らせず、気道、酸素化、換気および循環の安定化を優先するという緊急対応の原則を支持する。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-10",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

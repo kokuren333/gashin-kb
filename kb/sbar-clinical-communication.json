@@ -1,0 +1,207 @@
+{
+  "conceptId": "sbar-clinical-communication",
+  "nameJa": "SBARによる医療者間コミュニケーション",
+  "nameEn": "SBAR Clinical Communication",
+  "questionIds": [
+    "medical-113-E-007"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "SBARの構成",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "SBARは、医療者間で患者の状態や懸念を簡潔かつ構造化して伝えるコミュニケーション枠組みであり、SはSituation（現在何が起きているか）、BはBackground（関連する臨床的背景・経過）、AはAssessment（報告者が問題をどう評価しているか）、RはRecommendationまたはRequest（何を推奨・依頼するか）を表す。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "Situationには患者の同定と現在の主訴・問題、Backgroundには関連する病歴、手術歴、最近の変化、検査結果、治療・介入内容などを含める。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "Assessmentには、観察所見やバイタルサインなどの客観的情報に加え、報告者が考える問題、重症度、病状の推移、介入への反応を含める。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "RecommendationまたはRequestには、必要な対応、報告者の懸念、対応の期限や緊急度、必要に応じて代替・ contingency planを含める。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "SBARの後には、受け手が指示・計画を復唱し、情報と次の行動を確認するclosed-loop communicationを組み合わせることがあるが、受け手による患者診察や共同評価そのものは、報告者が行うRecommendationとは区別される。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "closed-loop communicationでは、まず発信者が情報または指示を伝え、受け手が要点を復唱して理解を示し、その復唱内容が発信者の意図と一致するかを元の発信者が確認する。一致しなければ発信者が訂正し、受け手が再度復唱して一致を確認する。指示が返された場合は、その指示を受けた側が同じ手順で復唱し、確認する役割は各メッセージの発信者・受け手の関係に応じて決まる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "対象問題への適用",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "「昨日大腿骨頸部骨折の手術を行い、維持輸液を継続している」は、現在の呼吸苦に関連する手術歴・治療内容を示すためBackgroundに相当する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "「本日明け方から息苦しさを訴えている」は、患者に現在生じている主訴・問題を示すためSituationに相当する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "「SpO2はルームエアーで92％、両側でcoarse cracklesを聴取し、心不全発症の可能性を疑う」は、客観的所見と報告者の臨床的判断を示すためAssessmentに相当する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "「まずは酸素投与を開始すべきと考える」は、次に必要と考える介入を提案しているためRecommendationまたはRequestに相当する。ただし、SBARの分類を問う問題であり、この記載だけから酸素投与の適応・投与量・目標値を確定してはならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "「今から私と一緒に患者さんの病状を確認しましょう」は、指導医が共同診察・再評価を提案している発言であり、研修医が行ったSBARのRではない。Rはその直前の「まずは酸素投与を開始すべきと考えます」である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "BackgroundとSituationの対比",
+      "points": "大腿骨頸部骨折に対する昨日の手術、維持輸液の継続は、現在の問題を理解するための既往・経過・介入でありBackgroundである。一方、本日明け方からの息苦しさは現在発生している主訴でありSituationである。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "AssessmentとRecommendationの対比",
+      "points": "SpO2、聴診所見、心不全発症の可能性という判断は、現時点の所見と報告者の評価でありAssessmentである。酸素投与を開始すべきという提案は、次に行う対応のRecommendationまたはRequestである。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "Recommendationと受け手の行動の対比",
+      "points": "指導医が「一緒に病状を確認しましょう」と述べるのは、Recommendationを受けた後の診察・共同評価または計画の応答である。SBARのRは、報告者が必要な行動として提案した内容を指す。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "closed-loop communicationにおける復唱と発信者確認の対比",
+      "points": "受け手が指示・計画を復唱するだけでは確認は完了しない。元の発信者が復唱内容の一致を確認し、不一致なら訂正して再確認する。別の指示が返された場合は、その指示を受けた側が受け手として復唱し、当該指示の発信者が一致を確認する。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "心不全・呼吸苦・酸素投与に関する注意",
+      "points": "本問題では、心不全の診断確定、酸素投与の具体的適応・投与量・目標値、術後輸液の適否を問うているのではなく、発言の機能をSBARの4要素に分類する。したがって、SpO2 92％、coarse crackles、呼吸苦、酸素投与という臨床情報はAssessmentまたはRecommendationの例として扱い、SBAR資料に基づかない治療閾値や用量は付加しない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "対象問題は第113回（2019年）である。2007年公表のWHO『Communication during patient handovers』は、SBARをSituation・Background・Assessment・Recommendationの標準枠組みとして示し、hand-overにrepeat-back/read-backを含め、受け手が発信者に読み返して正しい理解を確認する方法を記載している。したがって、2019年時点にもSBARの4要素と閉ループ確認の原則は公開資料で確認できる。",
+    "取得したWHO『ECT Pocket Guide: SBAR Handover Tool』の現行版では、Recommendationの直後に『Confirmation: Ask receiver to repeat back key information and clarify any questions』を独立項目として配置している。これはSBARの4要素を置き換えたものではなく、従来からある復唱・発信者確認の閉ループを、SBAR handoverの手順上で明示したものと限定して記載する。現行PDF本文には公表年の明記が確認できず、取得時のHTTP Last-Modifiedは2026年9月2日であるため、版の公表年そのものは断定しない。",
+    "第111〜120回の各出題年に対応する日本の公式採点基準・教育資料および当時版ガイドラインの網羅的比較は実施していない。そのため、2017〜2026年の各年における国内教育上の細かな用語差や施設別運用差については断定しない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "SBAR",
+      "url": "https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/sbar.html",
+      "publisher": "Agency for Healthcare Research and Quality",
+      "kind": "official",
+      "points": "SBARの定義、Situation・Background・Assessment・Recommendation/Requestの各内容、急速な病状悪化時の活用、推奨・依頼と応答確認の考え方を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "ECT Pocket Guide: SBAR Handover Tool",
+      "url": "https://cdn-auth-cms.who.int/media-aut/docs/default-source/integrated-health-services-%28ihs%29/csy/ect/ect-pocket-guide-%28a5%29.pdf",
+      "publisher": "World Health Organization",
+      "kind": "official",
+      "points": "Situation、Background、Assessment、Recommendationの具体的記載項目、Recommendationにおける懸念・時間枠・ contingency plan、Recommendation後のConfirmationを支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Section 1: Overview of Key Concepts and Tools — Closed-Loop Communication",
+      "url": "https://www.ahrq.gov/teamstepps-program/curriculum/communication/overview/index.html",
+      "publisher": "Agency for Healthcare Research and Quality",
+      "kind": "official",
+      "points": "closed-loop communicationを、発信者のメッセージ、受け手のfeedback confirmation、発信者による受領確認の3段階として説明し、SBARとは別の通信手段として位置づける。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Communication during patient handovers",
+      "url": "https://cdn.who.int/media/docs/default-source/patient-safety/patient-safety-solutions/ps-solution3-communication-during-patient-handovers.pdf",
+      "publisher": "World Health Organization",
+      "kind": "official",
+      "points": "2007年公表資料。SBARの4要素、hand-overにrepeat-back/read-backを含めること、受け手が情報を発信者に読み返して正しく理解できたか確認するread-backを支持する。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-10",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

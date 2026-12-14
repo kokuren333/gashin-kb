@@ -1,0 +1,145 @@
+{
+  "conceptId": "human-chromosome-gene-content",
+  "nameJa": "染色体の遺伝子数",
+  "nameEn": "Human Chromosome Gene Content",
+  "questionIds": [
+    "medical-119-E-017"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "染色体ごとの遺伝子数",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "ヒト染色体の遺伝子数は、参照ゲノムのビルド、遺伝子アノテーションの版、蛋白質コード遺伝子・非コード遺伝子・偽遺伝子のどれを数えるかによって変動する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "GRCh38.p12を用いたEnsemblの集計では、蛋白質コード遺伝子数は1番染色体2,047、16番染色体867、18番染色体269、21番染色体231、X染色体843であり、選択肢中では1番染色体が最多である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "同じ集計で、表の蛋白質コード遺伝子数と非蛋白質コード遺伝子数を合計した（偽遺伝子を含めない）遺伝子数は、1番染色体4,011（2,047＋1,964）、16番染色体1,900、18番染色体877、21番染色体634、X染色体1,483であり、この定義では選択肢中の最多は1番染色体である。表では偽遺伝子は別列で集計されている。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "設問の正誤判定",
+      "statements": [
+        {
+          "id": "C4",
+          "text": "第119回（2018年頃）の設問について、GRCh38.p12・Ensembl 2018年6月の表で、選択肢（1、16、18、21、X）を蛋白質コード遺伝子数、または蛋白質コード遺伝子数＋非蛋白質コード遺伝子数で比較する限り、「最も多くの遺伝子を含む染色体」は1番染色体であり、正解はaである。これは参照配列・アノテーション版・集計対象を限定した判定である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "同じ限定付き比較では、21番染色体が選択肢中で最少（蛋白質コード231、蛋白質コード＋非蛋白質コード634）で、18番染色体が次に少ない（269、877）ため、いずれも最多の選択肢にはならない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "16番染色体",
+      "points": "蛋白質コード遺伝子867、非蛋白質コード遺伝子1,033で、1番染色体より少ない。16番染色体は約9,000万塩基対であり、1番染色体の約2億4,900万塩基対より短いが、染色体長だけで遺伝子密度や遺伝子数を一律には決められない。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "18番染色体",
+      "points": "蛋白質コード遺伝子269、非蛋白質コード遺伝子608、偽遺伝子246で、蛋白質コード＋非蛋白質コードの合計は877（偽遺伝子まで表の3列を単純加算すると1,123）。選択肢中では21番染色体に次いで少ない。18番染色体は低い遺伝子密度を示す染色体の一つである。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "21番染色体",
+      "points": "蛋白質コード遺伝子231、非蛋白質コード遺伝子403、偽遺伝子183で、蛋白質コード＋非蛋白質コードの合計は634（偽遺伝子まで表の3列を単純加算すると817）。選択肢中で最少であり、18番染色体（877）より少ない。21番染色体の短腕を含むアクロセントリック染色体13、14、15、21、22には共有されるリボソームDNA反復配列があり、S1表注はこのp腕の共有rDNA配列を表のデータに含めないと明記している。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "X染色体",
+      "points": "蛋白質コード遺伝子843、非蛋白質コード遺伝子640であり、1番染色体より少ない。X染色体は性染色体で、女性ではX染色体不活化による遺伝子量補償が関与するが、X染色体不活化の有無はX染色体に含まれる遺伝子数の順位を変えない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第119回は2018年頃の出題であり、出題時点の判定はS1のGRCh38.p12・Ensembl 2018年6月の比較表に基づく。第111〜120回（2017〜2026年頃）の学習上は、当時の標準的な比較として1番染色体が最多と扱えるが、厳密な数値は版依存である。",
+    "現行Ensembl REST APIではヒトのassembly_nameはGRCh38.p14、data releaseは116と確認できるが、今回取得できた現行API情報にはS1と同じ5染色体×蛋白質コード・非蛋白質コード・偽遺伝子の比較表がない。したがって、現行アノテーションでの絶対数および順位を独立に確定したとは言わず、順位の主張はS1の2018年集計に限定する。",
+    "S1の表は蛋白質コード遺伝子、非蛋白質コード遺伝子、偽遺伝子を別列で示す。蛋白質コード＋非蛋白質コードの合計では1番染色体4,011、16番1,900、18番877、21番634、X染色体1,483であり、表の3列を単純加算して偽遺伝子を含めても、1番5,244、16番2,367、18番1,123、21番817、X染色体2,355となる。ただし、後者は表の列を単純加算した比較値であり、遺伝子座の重複や分類上の扱いを別途検証した現行総数ではない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "The human genome and variation",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6279436/",
+      "publisher": "Biochemical Society / Essays in Biochemistry",
+      "kind": "review",
+      "points": "ヒト各染色体の塩基長、蛋白質コード遺伝子数、非蛋白質コード遺伝子数、偽遺伝子数を別列で掲載。数値はGRCh38.p12、Ensembl 2018年6月時点であり、参照配列更新により変動し得ることを明記。表注で、アクロセントリック染色体13、14、15、21、22のp腕にある共有リボソームDNA配列反復はデータに含めないと記載している。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Ensembl REST API: Homo sapiens assembly information",
+      "url": "https://rest.ensembl.org/info/assembly/homo_sapiens",
+      "publisher": "European Bioinformatics Institute / Ensembl",
+      "kind": "official",
+      "points": "現在のヒト参照アセンブリGRCh38.p14と、ヒト核型に含まれる染色体構成を確認。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Ensembl REST API: data releases",
+      "url": "https://rest.ensembl.org/info/data",
+      "publisher": "European Bioinformatics Institute / Ensembl",
+      "kind": "official",
+      "points": "現行REST APIのdata releaseが116であることを確認。"
+    },
+    {
+      "id": "SRC4",
+      "title": "DNA sequence and analysis of human chromosome 18",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16177791/",
+      "publisher": "Nature / PubMed",
+      "kind": "primary",
+      "points": "18番染色体はヒト染色体の中でも遺伝子密度が低いことを報告。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Genetics, X-Linked Inheritance",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK557383/",
+      "publisher": "NCBI Bookshelf",
+      "kind": "review",
+      "points": "X染色体不活化と、X染色体上の遺伝子の一部が不活化を免れることを解説。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施"
+}

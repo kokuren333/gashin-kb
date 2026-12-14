@@ -1,0 +1,106 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 120,
+    "block": "B",
+    "number": 40,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/120-B-040",
+    "sourcePdf": "tp260424-01b_01.pdf",
+    "sourcePdfSha256": "4bb4e883a5bfbffaec53a5d24452ab98f867c3ef317cf4de99a10b354438f2ec",
+    "sourcePdfPages": [
+      23,
+      23
+    ]
+  },
+  "kbConceptId": "medical-records-and-pomr",
+  "kbSha": "pending-merge",
+  "summary": "SOAPのAは評価・診断的判断を書く欄で、本例の答えは「HIV感染症」。訴えはS、聴診所見はO、酸素投与や届出はPに入る。",
+  "keyPoints": [
+    "S＝患者の訴え、O＝診察・検査の客観的所見、A＝診断的判断、P＝計画（治療・手続）の4区分で振り分ける。",
+    "本例では、発熱・乾性咳嗽・倦怠感はS、fine cracklesはO、HIV感染症はAに当たる。",
+    "酸素投与や保健所への届出は、診断ではなく対応・手続なのでPである。"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "incorrect",
+      "reason": "低酸素（SpO2 90％）への酸素投与は、診断的判断ではなく対応そのものである。そのためAではなくP（Plan）に書く。",
+      "sourceIds": [
+        "SRC7"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "correct",
+      "reason": "HIV抗原・抗体陽性、血中HIV RNA陽性、CD4陽性細胞数54/mm3という所見から導いた診断的判断であり、A（assessment）に該当する。",
+      "sourceIds": [
+        "SRC7"
+      ]
+    },
+    {
+      "label": "c",
+      "verdict": "incorrect",
+      "reason": "保健所への届出は診断後に行う手続・対応であり、評価ではない。P（Plan）に属する。",
+      "sourceIds": [
+        "SRC7"
+      ]
+    },
+    {
+      "label": "d",
+      "verdict": "incorrect",
+      "reason": "発熱、乾性咳嗽、倦怠感は患者が訴える主観的情報なので、S（Subjective）に当たる。",
+      "sourceIds": [
+        "SRC7"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "incorrect",
+      "reason": "両側背部のfine cracklesは診察者が聴診で得た客観的所見であり、O（Objective）に当たる。",
+      "sourceIds": [
+        "SRC7"
+      ]
+    }
+  ],
+  "aiAdvice": "SOAPの問題は、選択肢を「誰の言葉か（S）」「診察・検査で得た所見か（O）」「診断的判断か（A）」「これからの対応か（P）」の順に仕分けると迷いません。本問は酸素投与や届出のような「行う事柄」を見たらP、と割り切れば解けます。",
+  "yomimono": "SOAPは、問題志向型医療記録（POMR）の経過記録を書くときの型だ。POMRは1968年にWeedが提唱した方式で、情報を診察の順ではなく、患者の問題ごとに結び付けて整理する。S（訴え）、O（客観的所見）、A（評価）、P（計画）の4つに分けると、同じ症例でも「誰の言葉か」「何を根拠にした判断か」「これから何をするか」が混ざらない。本問のように、訴え・聴診所見・診断名・処置と手続が並んだ選択肢は、この4区分をそのまま当てはめれば迷わない。カルテは後から読む他職種や自分自身への手紙でもあるので、AとPを分けて書く習慣が申し送りの質を上げる。",
+  "tables": [
+    {
+      "title": "本症例の記載事項のSOAP振り分け",
+      "columns": [
+        "区分",
+        "意味",
+        "本症例の該当",
+        "選択肢"
+      ],
+      "rows": [
+        [
+          "S（Subjective）",
+          "患者の訴えなど主観的情報",
+          "発熱、乾性咳嗽、倦怠感",
+          "d"
+        ],
+        [
+          "O（Objective）",
+          "診察・検査で得た客観的所見",
+          "両側背部のfine crackles",
+          "e"
+        ],
+        [
+          "A（Assessment）",
+          "評価・診断的判断",
+          "HIV感染症",
+          "b"
+        ],
+        [
+          "P（Plan）",
+          "計画・対応・手続",
+          "酸素投与、保健所への届出",
+          "a, c"
+        ]
+      ]
+    }
+  ],
+  "eraNote": "",
+  "correctionHistory": []
+}

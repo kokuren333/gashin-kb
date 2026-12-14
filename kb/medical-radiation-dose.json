@@ -1,0 +1,224 @@
+{
+  "conceptId": "medical-radiation-dose",
+  "nameJa": "医療放射線被ばく線量",
+  "nameEn": "Medical Radiation Dose",
+  "questionIds": [
+    "medical-114-C-018"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "医療放射線被ばく線量の比較指標",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "異なる放射線検査の患者被ばくを比較する際には、全身の確率的影響を考慮した実効線量（mSv）が用いられることがある。ただし、CTではCTDIvolやDLP、一般撮影では入射表面線量、核医学・PETでは投与放射能など、検査ごとに線量管理指標が異なるため、これらを実効線量と直接同一視してはならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "診断参考レベル（DRL）は、患者個人に適用する線量限度ではなく、標準体格・標準的プロトコルにおける施設線量の最適化を目的とする指標である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "検査ごとの典型的な実効線量",
+      "statements": [
+        {
+          "id": "C3",
+          "text": "胸部正面単純エックス線撮影の実効線量は約0.06 mSvであり、選択肢中では最も少ない。これは成人の代表的な1回撮影の目安であり、撮影方向・枚数・装置条件により変動する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "上部消化管造影検査の実効線量は、成人の代表的な透視および複数回撮影を含む検査について約3 mSvとされる。検診・精査の別、透視時間、撮影回数、装置条件により変動するため、すべての個別検査に共通する固定値ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "頭部単純CTを含むCT検査の実効線量は、撮影部位・撮影範囲・撮影相数・体格・撮影条件により異なり、一般向け資料では1回あたり約5～30 mSv程度の目安が示されている。この範囲は頭部単純CT単独の固有値ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "18F-FDG PETの放射性医薬品による実効線量は、投与放射能と体格などに依存する。Japan DRLs 2025では成人の18F-FDG投与量のDRLは、脳ブドウ糖代謝で230 MBq（または体重あたり4 MBq）、腫瘍・炎症で240 MBq（または体重あたり4 MBq）である。ICRP 128の係数0.019 mSv/MBqを用いると、230 MBqのPET放射性医薬品成分は約4.4 mSv、240 MBqでは約4.6 mSvと概算される。この概算はPET単独の放射性医薬品成分であり、一般向け資料の「PET検査2～20 mSv」は放射性医薬品の種類・投与量を含むPET全般の幅で、成人18F-FDG PET単独の固定値ではない。診断用CTを伴うPET/CTではCT成分が加算され、総実効線量は撮影範囲・CT条件により別に評価する必要がある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "成人の標準体格（体重50～70 kg）を対象とするJapan DRLs 2025では、頭部単純ルーチンCTは1回の非造影ルーチン検査でDLP DRL 1260 mGy・cm、肝臓ダイナミックCTは上腹部に限定し、単純相・造影相など検査全体の全相を合計したDLP DRL 1630 mGy・cmである。したがって、同じDLP指標で標準プロトコルを比較すると、選択肢bの頭部単純CTより選択肢dの肝臓ダイナミックCTの方が大きい。ただし、DLPは実効線量そのものではなく、体格・撮影条件・実際の撮影範囲による差を含むため、この数値だけで全患者の実効線量順位を断定してはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "腹部ダイナミックCTは、単純相・造影早期相・門脈相・平衡相など複数回のCT撮影を組み合わせる検査であり、同じ撮影範囲・画質要件・体格・線量設定で比較すれば、単相CTより検査全体の線量が増えやすい。Japan DRLs 2025の肝臓ダイナミックCTのDLP DRL 1630 mGy・cmは、胸部・骨盤を含まない上腹部限定の検査全体、すなわち全相の合計に対応する。胸部・骨盤を含める場合や相数・低線量設定が異なる場合には、この値をそのまま適用できない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "したがって、標準的な成人検査を想定した本問では、同一のDLP比較指標でみると1回あたりの放射線被ばくが最も多いのは、上腹部限定・全相合計の肝臓ダイナミックCTに相当する選択肢dと判断する。ただし、実効線量の絶対値ではなく、標準体格・標準プロトコルのDRLによる比較である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "被ばくの発生機序",
+      "statements": [
+        {
+          "id": "C10",
+          "text": "単純X線撮影、透視、CTは体外のX線管から照射される外部被ばくである。CTでは身体の周囲をX線管が回転し、他の撮影条件が同等であれば、撮影範囲を広げる、または撮影相を追加することで総線量が増えやすい。ただし、低線量設定・管電流変調・再構成法・画質要件などが異なるプロトコル間では、相数や範囲だけで検査全体の線量を比較できない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "FDG-PETでは、投与された18F-FDGなどの放射性医薬品が体内で陽電子を放出するため、主たる被ばくは放射性医薬品による内部被ばくである。PET/CTでは、これにCTによる外部被ばくが加わる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4",
+            "SRC5"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "FDG-PET",
+      "points": "FDG-PETは18F-FDGによる内部被ばくである。Japan DRLs 2025の成人FDG投与量DRLは脳230 MBq、腫瘍・炎症240 MBqで、ICRP 128の0.019 mSv/MBqを用いたPET放射性医薬品成分の概算は約4.4～4.6 mSvである。一般向け資料のPET約2～20 mSvはPET全般の幅であり、FDG PET単独の固定値ではない。PET/CTでは診断用CTの線量が加算されるため、PET単独との比較は撮影範囲・CT条件に依存する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "頭部単純CT",
+      "points": "頭部単純CTは標準的には1回の非造影ルーチン撮影であり、Japan DRLs 2025の成人頭部単純ルーチンCTのDLP DRLは1260 mGy・cmである。胸部単純X線より線量は大きいが、同じ標準体格・DLP指標で比較すると、上腹部限定で全相を合計した肝臓ダイナミックCTの1630 mGy・cmより小さい。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "上部消化管造影検査",
+      "points": "上部消化管造影はバリウムなどの造影剤を用い、食道・胃・十二指腸を透視しながら複数回撮影する検査である。成人の代表的な検査について約3 mSvとされるが、検診・精査、透視時間、撮影回数、装置条件により変動し、胸部単純X線より大きいという一般的比較を示す目安である。",
+      "sourceIds": [
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "腹部ダイナミックCT",
+      "points": "Japan DRLs 2025の肝臓ダイナミックCT DLP DRL 1630 mGy・cmは、標準体格50～70 kgを対象とし、胸部・骨盤を含まない上腹部限定の全相合計である。胸部・骨盤を含む場合、撮影範囲は広がりDLPはより高くなり得る一方、相数や線量設定が異なる検査へ値をそのまま適用できない。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "胸部単純エックス線写真",
+      "points": "胸部正面単純X線写真は通常1回の短時間撮影で、成人の代表的な実効線量は約0.06 mSvと選択肢中で最も小さい。ただし、撮影方向・枚数・装置条件により変動する。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第114回医師国家試験は令和2年（2020年）2月8～9日に実施された。Japan DRLs 2020は同年7月に公表されたため、出題時点では未公表であり、当時の国内DRLとしてはJapan DRLs 2015が利用可能だった。",
+    "Japan DRLs 2025本文は、Japan DRLs 2015が2015年6月、Japan DRLs 2020が2020年7月、Japan DRLs 2025が2025年に公表された経緯を記載し、CTについて2015・2020・2025のDRLを比較している。肝臓ダイナミックCTのDLP DRLは2015年1800、2020年2100、2025年1630 mGy・cmで、版により数値が変化している。",
+    "第114回の出題時点でJapan DRLs 2025およびJapan DRLs 2020は未公表だったため、出題時の厳密な根拠はJapan DRLs 2015と当時利用可能な検査別実効線量資料である。現在の標準比較にはJapan DRLs 2025を用いるが、同資料は標準体格・標準プロトコルのCTDIvol、DLP、投与放射能などを示すDRLであり、各患者の実効線量を直接規定しない。",
+    "検査線量は装置、体格、撮影範囲、撮影相数、管電流、再構成法、施設プロトコルで変動する。特にPET/CTをFDG-PETに含めるか、腹部CTで何相を撮影するかにより順位や差は変わり得るため、選択肢問題では標準的成人プロトコルを前提とする。",
+    "一般向け資料のPET約2～20 mSvはPET全般の概算であり、成人18F-FDG PET単独の投与量と実効線量を一対一に示す資料ではない。Japan DRLs 2025のFDG投与量DRLと、ICRP 128係数を用いた約4.4～4.6 mSvは、PET放射性医薬品成分の条件付き概算であり、診断用CT成分を含まない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "日本の診断参考レベル（2025年版）",
+      "url": "https://j-rime.qst.go.jp/report/JapanDRLs2025_ja.pdf",
+      "publisher": "医療被ばく研究情報ネットワーク（J-RIME）・量子科学技術研究開発機構",
+      "kind": "guideline",
+      "points": "成人CTの標準体格、頭部単純ルーチン・胸部1相・上腹部～骨盤1相・肝臓ダイナミックのCTDIvol・DLP、肝臓ダイナミックCTが胸部・骨盤を含まない上腹部限定の全相合計であること、PETの18F-FDG投与量DRL、2015・2020・2025の公表時期とDRL推移を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "放射性物質の基礎知識（『放射線による健康影響等に関する統一的な基礎資料』から学ぶ）",
+      "url": "https://www.mhlw.go.jp/content/11131500/001248266.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "胸部正面撮影約0.06 mSv、CT約5～30 mSv、PET約2～20 mSvという一般的な実効線量の目安を支持する。PETの数値はFDG単独の固定値ではなく、PET全般の概算表として扱う。"
+    },
+    {
+      "id": "SRC3",
+      "title": "CT検査など医療被ばくに関するQ&A",
+      "url": "https://www.qst.go.jp/site/qms/1889.html",
+      "publisher": "量子科学技術研究開発機構",
+      "kind": "official",
+      "points": "撮影部位・撮影手法によりCT線量が異なること、胸部撮影約0.06 mSv、上部消化管検査約3 mSv、CT約5～30 mSv、PET約2～20 mSvという検査別の代表的実効線量を支持する。上部消化管検査の約3 mSvは代表値であり、透視時間・撮影回数などによる個別変動を伴う。"
+    },
+    {
+      "id": "SRC4",
+      "title": "核医学検査",
+      "url": "https://www.jsrt.or.jp/data/citizen/housya/kaku-01/",
+      "publisher": "公益社団法人 日本放射線技術学会",
+      "kind": "society",
+      "points": "核医学検査では放射性医薬品を体内に投与し、内部被ばくが生じることを支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Assessment of weight-based variations in effective dose for common PET/CT scans in a tertiary hospital",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42560334/",
+      "publisher": "Radiation Protection Dosimetry / Oxford University Press",
+      "kind": "peer_reviewed",
+      "points": "18F-FDGの実効線量計算にICRP 128係数0.019 mSv/MBqを用いること、PET/CTの総実効線量はPET成分とCT成分からなり、体重・投与放射能・CT条件で変動することを支持する。PET単独の固定値ではなく、FDG成分の条件付き概算に用いる。"
+    },
+    {
+      "id": "SRC6",
+      "title": "第114回医師国家試験の実施日",
+      "url": "https://www.mhlw.go.jp/content/10803000/001447112.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "第114回医師国家試験が令和2年2月8～9日に実施されたことを支持する。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "公開一次資料・公的資料・査読論文をシェルで取得して確認済み。人間による最終監修は未実施"
+}

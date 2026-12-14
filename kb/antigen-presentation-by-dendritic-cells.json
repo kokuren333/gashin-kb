@@ -1,0 +1,302 @@
+{
+  "conceptId": "antigen-presentation-by-dendritic-cells",
+  "nameJa": "樹状細胞による抗原提示",
+  "nameEn": "Antigen Presentation by Dendritic Cells",
+  "questionIds": [
+    "medical-119-C-021",
+    "medical-120-F-004"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "樹状細胞と抗原提示",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "樹状細胞は代表的な専門的抗原提示細胞（professional APC）であり、抗原を取り込み、処理してペプチド-MHC複合体としてT細胞に提示する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "樹状細胞はMHCクラスII上のペプチドをT細胞受容体に提示するとともに、CD80/CD86などの共刺激シグナルを供給し、ナイーブCD4陽性T細胞の初回活性化を誘導する。ただし、初回活性化には抗原認識だけでなく十分な共刺激と周囲の炎症性・自然免疫性シグナルが必要であり、定常状態や未成熟な樹状細胞による提示は免疫寛容・不応答につながる場合がある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "樹状細胞のうち末梢組織で抗原を取り込んだ移行性樹状細胞は、リンパ流などを介して所属リンパ節へ移動し、そこでT細胞に提示する。一方、リンパ節常在性の樹状細胞も、リンパ節に到達した可溶性抗原や他の細胞から受け渡された抗原を提示できるため、すべての樹状細胞が末梢組織から移動するわけではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "MHC経路と獲得免疫の活性化",
+      "statements": [
+        {
+          "id": "C4",
+          "text": "外来性抗原は主にエンドソーム・リソソーム系で処理され、MHCクラスIIに結合してCD4陽性T細胞へ提示される。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "樹状細胞、とくにcDC1は、外来性抗原をMHCクラスIに載せてCD8陽性T細胞へ提示するクロスプレゼンテーションに優れ、ナイーブCD8陽性T細胞の初回活性化に関与する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "樹状細胞は抗原提示だけでなく、サイトカインや共刺激分子を介してCD4陽性T細胞の分化方向を調整する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "医師国家試験での判定",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "医師国家試験の基本分類では、樹状細胞、マクロファージ、B細胞が専門的抗原提示細胞であり、ナイーブT細胞を獲得免疫へ導く代表細胞は樹状細胞である。ここでいう『抗原提示能をもつ』は、通常の生体内条件でMHC分子と共刺激を介して初回T細胞応答を誘導する標準的な専門的APCという分類上の意味に限定して読む。実験的・炎症性条件でペプチド提示や記憶T細胞への提示を示す細胞まで字義どおりに含めると、単一選択にはならない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "したがって、medical-119-C-021およびmedical-120-F-004では、標準的な免疫学的分類に基づく正答は樹状細胞である。第119回の厚生労働省正答値表ではC021の正答はE、F004はAであり、第120回の正答値表ではF004はEである。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC13",
+            "SRC14"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "T細胞",
+      "points": "T細胞は通常、樹状細胞などのAPCが提示したペプチド-MHC複合体をT細胞受容体で認識して活性化される側の細胞であり、医師国家試験の基本分類では専門的APCではない。ただし、活性化T細胞がMHCクラスIIを発現し、特殊な条件下でT細胞間抗原提示を示す報告はあるため、「いかなる条件でも抗原提示しない」と断定しない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "血小板",
+      "points": "血小板は巨核球由来の無核細胞断片で、主機能は止血・血栓形成である。研究上、血小板がMHCクラスIを介して抗原提示様作用を示す報告はあるが、樹状細胞のようなMHCクラスII・共刺激分子を備えた標準的な専門的APCとしては扱わない。",
+      "sourceIds": [
+        "SRC6",
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "好酸球",
+      "points": "好酸球はアレルギー・寄生虫防御に関与する顆粒球である。サイトカイン刺激や炎症環境ではMHCクラスIIや共刺激分子を発現し、抗原提示様作用を示しうるが、主にエフェクターT細胞・記憶T細胞応答の調節に関与する非典型的、いわゆる『amateur APC』であり、ナイーブT細胞を初回活性化する代表的APCではない。さらに、刺激好酸球は天然抗原の完全な処理より、ペプチドやスーパー抗原の提示に限られる場合がある。",
+      "sourceIds": [
+        "SRC2",
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "好中球",
+      "points": "好中球は自然免疫の主要な貪食細胞で、健常時にはMHCクラスIIや共刺激分子の発現が乏しい。一方、炎症・抗原特異的T細胞との相互作用などの条件下ではMHCクラスIIを発現し、記憶CD4陽性T細胞へ抗原提示できることがある。しかし、樹状細胞より提示能は限定的で、基本問題では専門的APCとして選ばない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3",
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "NK細胞",
+      "points": "NK細胞は自然リンパ球であり、抗原特異的なT細胞受容体による認識ではなく、主に生殖細胞系列由来受容体、ストレス・MHCクラスI発現の変化、サイトカインなどにより標的細胞を傷害する。抗原提示を介してナイーブT細胞を活性化する代表的APCではない。",
+      "sourceIds": [
+        "SRC10",
+        "SRC11"
+      ]
+    },
+    {
+      "topic": "好塩基球",
+      "points": "好塩基球は主にIgE依存性アレルギーや2型免疫に関与する顆粒球である。マウスではMHCクラスII依存性の抗原提示が報告される一方、ヒト好塩基球では抗原の取り込み・処理・提示能が乏しいとする報告があり、樹状細胞と協調してサイトカインを供給する役割が重視される。したがって、標準的な医師国家試験問題では樹状細胞の対立選択肢となる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC12"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第119回・第120回の出題時点を含む従来の医師国家試験標準では、抗原提示を担う代表的な専門的APCは樹状細胞、マクロファージ、B細胞と整理され、ナイーブT細胞の初回活性化に最も重要な細胞として樹状細胞が扱われる。",
+    "近年は、好中球、好酸球、好塩基球、血小板、活性化T細胞などが特定の炎症環境や実験条件で抗原提示様作用を示す報告が増えている。しかし、これらは細胞種・動物種・抗原・刺激条件に依存し、樹状細胞に代わる標準的な専門的APCという意味ではない。",
+    "樹状細胞サブセットの分類やクロスプレゼンテーションに関する知見は2017年以降も更新されているが、出題の基本判定である『抗原提示を通じて獲得免疫を活性化する代表細胞は樹状細胞』という結論は変わっていない。",
+    "第119回（2025年実施）の出題時点は、厚生労働省の平成30年版医師国家試験出題基準が基盤となる時期であり、第120回（2026年実施）は令和6年版出題基準の適用時期である。厚生労働省は令和6年版を第118回の試験から適用すると明記しているため、第119回・第120回の判定は令和6年版の範囲に置く。ただし、出題基準は出題範囲・レベルのガイドラインであり、専門的APCの定義そのものを改訂した資料ではない。",
+    "第111〜117回（2017〜2023年頃）については平成30年版、第118〜120回（2024〜2026年頃）については令和6年版が対応する。両版の公開本文を確認した範囲では、免疫領域を含む基本的な専門的抗原提示細胞の分類を、樹状細胞以外の条件依存的な抗原提示様作用へ拡張する変更は確認できない。したがって、好中球・好酸球・好塩基球・血小板・活性化T細胞に関する2017年以降の研究知見は、出題後または出題時点までの概念的補足として扱い、公式採点基準の変更とはみなさない。",
+    "第119回C021の公式正答は厚生労働省正答値表でE、第119回F004はA、第120回F004はEである。これは試験固有の正答を確認する出典であり、樹状細胞が標準的APCであるという免疫学的根拠はS1・S2に依拠する。最新の令和6年版出題基準本文を確認できたが、対象設問の個別選択肢を説明する注釈までは掲載されていないため、選択肢の条件依存的提示能は免疫学レビュー・一次研究の範囲に限定して記載する。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Antigen presentation by dendritic cells and their instruction of CD4+ T helper cell responses",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7264306/",
+      "publisher": "Cellular & Molecular Immunology / Springer Nature",
+      "kind": "review",
+      "points": "樹状細胞が主要な抗原提示細胞であり、MHCクラスIIと共刺激シグナルを介してナイーブCD4陽性T細胞を活性化すること、樹状細胞サブセットの抗原提示・クロスプレゼンテーション。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Professional and “Amateur” Antigen Presenting Cells In Type 2 Immunity",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7610811/",
+      "publisher": "Frontiers in Immunology / Frontiers Media",
+      "kind": "review",
+      "points": "専門的APCと非典型的APCの区別、樹状細胞・マクロファージ・B細胞の位置づけ、好酸球・好塩基球などの限定的な抗原提示様作用。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Human dendritic cell subsets and function in health and disease",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11113503/",
+      "publisher": "Clinical & Experimental Immunology / Oxford University Press",
+      "kind": "review",
+      "points": "樹状細胞が組織で抗原を監視・取り込み、T細胞への提示を通じて免疫または寛容を調整すること。"
+    },
+    {
+      "id": "SRC4",
+      "title": "The ins and outs of MHC class II-mediated antigen processing and presentation",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6314495/",
+      "publisher": "Immunological Reviews / Wiley",
+      "kind": "review",
+      "points": "MHCクラスII抗原提示の基本経路と、専門的APCからCD4陽性T細胞への提示。"
+    },
+    {
+      "id": "SRC5",
+      "title": "A human self-stimulatory CD4+ T cell antigen-presenting cell subset presents and recognizes agonistic self-antigens to sustain exponential autologous clonal expansion",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13686443/",
+      "publisher": "Nature Communications / Springer Nature",
+      "kind": "primary",
+      "points": "活性化T細胞が特殊条件下でMHCクラスII依存性のT細胞間抗原提示を示しうること。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Platelets Present Antigen in the Context of MHC Class I",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3392496/",
+      "publisher": "The Journal of Immunology / American Association of Immunologists",
+      "kind": "primary",
+      "points": "血小板がMHCクラスIと共刺激分子を介して抗原提示様作用を示す実験的知見。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Are Platelets Cells? And if Yes, are They Immune Cells?",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4335469/",
+      "publisher": "Frontiers in Immunology / Frontiers Media",
+      "kind": "review",
+      "points": "血小板が無核の細胞断片であり、主に止血を担うこと、および免疫機能に関する概説。"
+    },
+    {
+      "id": "SRC8",
+      "title": "A Player and Coordinator: The Versatile Roles of Eosinophils in the Immune System",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4872051/",
+      "publisher": "Allergy / Wiley",
+      "kind": "review",
+      "points": "好酸球のMHCクラスII発現、抗原提示様作用、天然抗原処理能の限界。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Neutrophils acquire the capacity for antigen presentation to memory CD4+ T cells in vitro and ex vivo",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5383872/",
+      "publisher": "Blood / American Society of Hematology",
+      "kind": "primary",
+      "points": "好中球が条件依存的にMHCクラスIIと共刺激分子を発現し、記憶CD4陽性T細胞へ抗原提示できること。"
+    },
+    {
+      "id": "SRC10",
+      "title": "Human NK cells: From development to effector functions",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8054151/",
+      "publisher": "Innate Immunity / SAGE",
+      "kind": "review",
+      "points": "NK細胞が自然免疫系のリンパ球で、主にウイルス感染細胞・腫瘍細胞の細胞傷害を担うこと。"
+    },
+    {
+      "id": "SRC11",
+      "title": "Human NK cells: form, function, and development",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9905317/",
+      "publisher": "Journal of Allergy and Clinical Immunology / Elsevier",
+      "kind": "review",
+      "points": "NK細胞が再構成抗原受容体を持たず、自然免疫性の細胞傷害とサイトカイン産生を担うこと。"
+    },
+    {
+      "id": "SRC12",
+      "title": "Basophils control T cell priming through soluble mediators rather than antigen presentation",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9950813/",
+      "publisher": "Frontiers in Immunology / Frontiers Media",
+      "kind": "review",
+      "points": "好塩基球の抗原提示をめぐる論争、ヒト好塩基球では抗原提示より可溶性メディエーターによるT細胞プライミング調節が重視されること。"
+    },
+    {
+      "id": "SRC13",
+      "title": "第119回医師国家試験 正答値表",
+      "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp250428-01seitou.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "第119回C021の公式正答EおよびF004の公式正答Aを確認する。"
+    },
+    {
+      "id": "SRC14",
+      "title": "第120回医師国家試験 正答値表",
+      "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp260424-01seitou.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "第120回F004の公式正答Eを確認する。"
+    },
+    {
+      "id": "SRC15",
+      "title": "医師国家試験出題基準 平成30年版",
+      "url": "https://www.mhlw.go.jp/file/05-Shingikai-10803000-Iseikyoku-Ijika/0000128990.pdf",
+      "publisher": "厚生労働省医政局医事課",
+      "kind": "official",
+      "points": "第111〜117回の時期に対応する平成30年版出題基準。出題基準の定義・範囲・ブループリントを確認する。"
+    },
+    {
+      "id": "SRC16",
+      "title": "医師国家試験出題基準 令和6年版",
+      "url": "https://www.mhlw.go.jp/content/10803000/001759317.pdf",
+      "publisher": "厚生労働省医政局医事課",
+      "kind": "official",
+      "points": "第118回以降に適用される令和6年版出題基準。免疫領域を含む公式の出題範囲・レベルを確認する。"
+    },
+    {
+      "id": "SRC17",
+      "title": "令和6年版医師国家試験出題基準について",
+      "url": "https://www.mhlw.go.jp/stf/shingi2/0000128981_00001.html",
+      "publisher": "厚生労働省 医道審議会医師分科会医師国家試験出題基準改定部会",
+      "kind": "official",
+      "points": "令和6年版出題基準を第118回の試験から適用すること、および公式資料の位置付けを確認する。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-10",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

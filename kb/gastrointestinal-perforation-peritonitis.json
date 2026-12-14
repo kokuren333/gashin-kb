@@ -1,0 +1,544 @@
+{
+  "conceptId": "gastrointestinal-perforation-peritonitis",
+  "nameJa": "消化管穿孔・腹膜炎・腹腔内膿瘍",
+  "nameEn": "Gastrointestinal Perforation, Peritonitis and Intra-abdominal Abscess",
+  "questionIds": [
+    "medical-111-D-048",
+    "medical-114-A-056",
+    "medical-114-D-005",
+    "medical-115-A-002",
+    "medical-118-A-013",
+    "medical-120-A-001"
+  ],
+  "sections": [
+    {
+      "type": "definition_diagnosis",
+      "title": "二次性腹膜炎の定義・症候・診断",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "二次性腹膜炎は、消化管などの臓器の連続性が失われ、内容物や細菌が腹腔へ漏れることで起こる腹膜の急性感染である。穿孔、虚血・壊死、術後縫合不全などが原因になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "汎発性腹膜炎では、突然の強い腹痛、腹部全体の圧痛・筋性防御・板状硬、腸雑音減弱、発熱、頻脈・頻呼吸がそろう。体動で痛みが増すため、患者は屈曲位など楽な姿勢でじっとしていることが多い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "白血球増多・CRP上昇は炎症を示すが非特異的であり、貧血や低アルブミン血症は背景の癌・慢性経過・栄養状態や手術リスクを考える手がかりになる。検査値だけで穿孔の有無や部位は決まらない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "腹腔内遊離ガス（気腹）は、最近の手術などの説明がなければ消化管穿孔を強く示す。立位胸部X線では横隔膜下、左側臥位では肝臓外側など高い位置に集まり、CTは少量の遊離ガスや穿孔部位・腹水・膿瘍の評価に優れる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "大腸穿孔・閉塞が疑われる安定した患者では、CTが単純X線や超音波より診断確定に優れる。ただし汎発性腹膜炎が明らかで不安定な場合は、画像を重ねて根治的処置を遅らせない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC1",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "腹腔内感染症治療の柱は、早期認識、輸液などによる生理学的安定化、早期の広域抗菌薬、そして感染源制御（source control）である。抗菌薬だけでは漏れ続ける穿孔や壊死腸管は治らない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sigmoid_perforation",
+      "title": "S状結腸癌穿孔とHartmann手術",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "高齢者で便秘の進行、貧血、排便時の突然の激痛、板状硬と発熱・頻脈がそろえば、S状結腸癌などによる大腸穿孔と糞便性汎発性腹膜炎を疑う。下剤後の排便はいきみ・腸管内圧上昇の契機になりうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "大腸癌穿孔は腫瘍部位で起こることが多く、腫瘍より口側で閉塞に伴って穿孔することもある。穿孔部位と汚染範囲、患者の全身状態で術式を決める。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "汎発性腹膜炎を伴う大腸癌穿孔では、救命のための感染源制御を優先しつつ、可能な範囲で腫瘍を含む穿孔部を切除する。単なる穿孔部閉鎖では腫瘍と脆弱な腸壁が残り、再漏出の危険が高い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "Hartmann手術は、穿孔したS状結腸を切除し、口側端を人工肛門とし、肛門側断端を閉鎖する術式である。汚染の強い腹腔で吻合を作らないため、縫合不全の致命的リスクを避けられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "一期的切除吻合は、血行動態が安定し、汚染が軽く、併存症や栄養障害などのリスクが低い患者では選択肢になる。逆に重症・多併存症・糞便性腹膜炎ではHartmann手術が推奨される側に寄る。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "ドレナージ術だけでは、穿孔した腫瘍と便の漏出源が残るため汎発性腹膜炎の治療として不十分である。限局した膿瘍の経皮的ドレナージとは適応が異なる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "neonatal_perforation",
+      "title": "新生児の消化管穿孔（NEC・特発性腸穿孔）",
+      "statements": [
+        {
+          "id": "C13",
+          "text": "超早産・超低出生体重児で、哺乳開始後の胃残渣、腹部膨満、腸雑音減弱があれば、壊死性腸炎（NEC）や特発性腸穿孔（SIP）による消化管穿孔を疑う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "新生児の胸腹部X線で腹腔内遊離ガスを認めることは腸管穿孔を示し、緊急の外科的評価・治療を要する。臥位に加え左側臥位像は遊離ガスの検出に役立つ。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "NECは未熟な腸管の虚血・細菌侵入などを背景に腸壁全層壊死へ進み、回腸末端などで穿孔して腹膜炎と遊離ガスを起こす。腸管壁内ガスや門脈ガスはNECを支持する所見である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "SIPは主に超低出生体重児に起こる限局した腸穿孔で、NECのような広範な腸管壊死や腸管壁内ガスを欠くことが多い。ただし臨床・画像だけでは穿孔性NECと区別できない場合がある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC11",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "横隔膜ヘルニアでは腹腔臓器が胸腔へ入り、出生直後からの呼吸障害、舟状腹、胸部での腸雑音や腸管ガス像が手がかりになる。日齢6で腹部膨満と遊離ガスが主体の経過とは異なる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "abscess_drainage_anatomy",
+      "title": "腹腔内膿瘍の好発部位とドレーン留置",
+      "statements": [
+        {
+          "id": "C18",
+          "text": "腹腔内液体・膿は重力と腹膜の陥凹に従って集まる。女性の直腸子宮窩（Douglas窩）は骨盤内で最も低く、立位・半座位で腹水・血液・膿がたまりやすい。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "S状結腸切除後の骨盤内感染・膿瘍は、手術野に近く最も低い直腸子宮窩に形成されやすい。女性では直腸子宮窩が正答になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "S状結腸切除後の腹腔内ドレナージでは、骨盤底のDouglas窩にドレーン先端を置くのが適切である。術後出血や縫合不全に伴う液体が重力で集まる部位を狙う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "Morrison窩は肝臓と右腎の間の肝腎陥凹で、仰臥位で上腹部の液体が集まりやすい部位である。肝胆道系手術や外傷の液体評価では重要だが、S状結腸切除後の骨盤ドレナージ先ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "Winslow孔（網嚢孔）は大腹膜腔と網嚢をつなぐ孔で、周囲に門脈・肝動脈・総胆管など重要構造がある。ドレーン先端を置く腔ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "横隔膜下膿瘍は肝臓・脾臓など上腹部手術や上腹部感染の後に、傍結腸溝膿瘍は上行・下行結腸周囲の感染で問題になる。術野と液体の流れる経路から好発部位を推定する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9",
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "emergency_indications",
+      "title": "緊急手術を要する疾患と保存的治療が基本の疾患",
+      "statements": [
+        {
+          "id": "C24",
+          "text": "穿孔性汎発性腹膜炎は緊急手術を考慮すべき代表疾患である。漏出源の閉鎖・切除、汚染除去、ドレナージによる感染源制御が遅れるほど敗血症と臓器障害が進む。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "絞扼性腸閉塞は、腸管が締め付けられて血行障害を起こす機械的閉塞で、放置すると腸管壊死・穿孔・敗血症に至るため緊急手術が必要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "麻痺性イレウスは蠕動低下による機能的閉塞で、絶食・輸液・胃管減圧と原因治療が基本である。機械的閉塞や絞扼、穿孔の合併がなければ緊急開腹の対象ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "癌性腹膜炎は腹膜播種による腹水・腸管運動障害が中心で、治療は全身化学療法や腹水管理などの緩和的対応が基本になる。穿孔や絞扼などの合併症がなければ緊急手術で根治しない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "放射線性腸炎は慢性炎症・狭窄が中心で、腸管安静などの内科的治療が基本である。大量出血・穿孔・完全狭窄など合併症があれば外科治療を検討するが、疾患名だけで緊急手術にはならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "gastric_cancer_perforation",
+      "title": "胃癌穿孔による汎発性腹膜炎",
+      "statements": [
+        {
+          "id": "C29",
+          "text": "胃癌の自由穿孔では胃内容物と腫瘍細胞が腹腔へ漏れ、汎発性腹膜炎を起こす。癌であることより先に、腹膜炎という救命問題への対応が優先される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "胃癌穿孔で汎発性腹膜炎がある場合の適切な治療は緊急手術である。術式は全身状態、汚染、腫瘍の進行度により、穿孔部修復・大網被覆、胃切除などを選ぶ。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "根治切除が見込めない場合は、初回手術を腹膜炎治療（感染源制御）に向け、回復後に根治的胃切除や全身化学療法を計画する二期的戦略がありうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "腹腔穿刺ドレナージは限局した膿瘍や腹水管理には使えても、漏れ続ける胃穿孔と汎発性汚染の感染源制御にはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "プロトンポンプ阻害薬は酸分泌を抑える補助療法にすぎず、癌穿孔部を閉じたり腹腔汚染を除去したりしない。内視鏡クリッピングも、汎発性腹膜炎を伴う胃癌自由穿孔の標準治療ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC3"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "Hartmann手術 vs 一期的切除吻合",
+      "points": "Hartmannは切除＋人工肛門で吻合を作らず、重症・糞便性腹膜炎・多併存症向き。一期的吻合は安定し汚染が軽い患者で検討する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "穿孔部閉鎖 vs 穿孔部切除",
+      "points": "良性潰瘍の小穿孔では閉鎖・大網被覆が成立しうるが、癌穿孔では腫瘍と脆弱壁が残るため、可能な限り穿孔部を含む切除が原則になる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "ドレナージのみ vs 感染源制御",
+      "points": "限局膿瘍は経皮的ドレナージが有効だが、自由穿孔で漏出が続く汎発性腹膜炎ではドレナージだけでは不十分で、手術による漏出源処理が必要。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "直腸切断術 vs Hartmann手術",
+      "points": "直腸切断術は肛門に近い下部直腸癌で肛門ごと切除する術式。S状結腸穿孔の緊急手術はHartmann手術であり、肛門温存の可否ではなく吻合回避が要点。",
+      "sourceIds": [
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "低位前方切除術 vs Hartmann手術",
+      "points": "低位前方切除は直腸癌切除後に吻合する術式。汚染の強い緊急腹膜炎で吻合を作る点が不利で、Hartmannは吻合を避ける。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "NEC穿孔 vs 特発性腸穿孔（SIP）",
+      "points": "NECは広範な腸管炎症・壊死、腸管壁内ガスや門脈ガスを伴いうる。SIPは限局穿孔で壊死や壁内ガスを欠くことが多いが、鑑別困難な例もある。",
+      "sourceIds": [
+        "SRC4",
+        "SRC11"
+      ]
+    },
+    {
+      "topic": "消化管穿孔 vs 消化管閉鎖",
+      "points": "穿孔は腹腔内遊離ガスが決め手。閉鎖は口側腸管拡張と肛門側ガス欠如、嘔吐・排便障害が中心で、遊離ガスは通常ない。",
+      "sourceIds": [
+        "SRC4",
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "消化管穿孔 vs 横隔膜ヘルニア",
+      "points": "穿孔は腹腔内遊離ガスと腹部膨満。横隔膜ヘルニアは腸管が胸腔に入り、出生直後の呼吸障害・舟状腹・胸部腸管ガス像が中心。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "Douglas窩 vs Morrison窩",
+      "points": "Douglas窩は骨盤最下部でS状結腸術後膿瘍・ドレーン先。Morrison窩は肝腎陥凹で仰臥位の上腹部液体が集まる部位。",
+      "sourceIds": [
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "直腸子宮窩 vs 傍結腸溝・横隔膜下",
+      "points": "直腸子宮窩は骨盤最下部で骨盤手術後膿瘍の好発部位。傍結腸溝は結腸外側、横隔膜下は上腹部術野・感染と関連する。",
+      "sourceIds": [
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "Winslow孔 vs ドレーン留置腔",
+      "points": "Winslow孔は網嚢への入口で重要血管・胆管に近い。Douglas窩のような液体貯留腔ではなく、ドレーン先端を置く場所ではない。",
+      "sourceIds": [
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "絞扼性腸閉塞 vs 麻痺性イレウス",
+      "points": "絞扼性は血行障害を伴う機械的閉塞で緊急手術。麻痺性は蠕動低下の機能的閉塞で減圧・輸液・原因治療が基本。",
+      "sourceIds": [
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "穿孔性腹膜炎 vs 癌性腹膜炎",
+      "points": "穿孔性は内容物漏出による急性感染で緊急の感染源制御が必要。癌性は腹膜播種と腹水が中心で、合併症がなければ化学療法・腹水管理が基本。",
+      "sourceIds": [
+        "SRC3",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "胃癌穿孔の緊急手術 vs 化学療法・PPI・クリッピング",
+      "points": "汎発性腹膜炎では緊急手術で感染源を制御する。化学療法は回復後、PPIは補助、クリッピングは限局・小穿孔など条件が限られ自由穿孔の標準ではない。",
+      "sourceIds": [
+        "SRC6",
+        "SRC3"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第111回（2017年）のS状結腸癌穿孔ではHartmann手術が正答だった。現在も重症・糞便性腹膜炎ではHartmannが有力だが、安定した患者では一期的吻合や吻合＋転流ストーマの選択肢がより議論されるようになっている。",
+    "WSESの大腸癌緊急症ガイドラインは2017年に、腹腔内感染症の国際的クリニカルパスウェイは2021年に公表され、早期抗菌薬・蘇生・感染源制御と、患者状態に応じたHartmann／一期的吻合の使い分けが整理された。",
+    "急性腹症診療ガイドラインは2015年初版、2025年に第2版が出た。症状から診断・初期対応へ進む枠組みは、穿孔性腹膜炎を緊急手術へつなげる判断の土台である。",
+    "第114回（2020年）の新生児穿孔は画像所見が決め手で、NECとSIPの鑑別や、超低出生体重児での腹腔ドレナージ対開腹の選択は現在も症例ごとに検討される領域である。",
+    "第114回・第115回（2020〜2021年）のDouglas窩の問題は解剖学的事実に基づき時代で変わらない。一方、実際の術後ドレーンはERASの普及で一律留置から選択的留置へ移っており、留置するなら先端位置は骨盤底という原則と分けて理解する。",
+    "第118回（2024年）・第120回（2026年）でも、穿孔性汎発性腹膜炎と絞扼性腸閉塞は緊急手術、癌性腹膜炎・放射線性腸炎・麻痺性イレウスは合併症がなければ保存的・緩和的治療が基本という骨格は変わっていない。",
+    "胃癌穿孔では一期的根治切除と、まず腹膜炎を制御して回復後に根治切除・化学療法へ進む二期的戦略の使い分けが検討されており、緊急手術そのものの必要性と術式の根治度は分けて考える。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "WSES/GAIS/SIS-E/WSIS/AAST global clinical pathways for patients with intra-abdominal infections (Table 11)",
+      "url": "https://link.springer.com/article/10.1186/s13017-021-00387-8/tables/11",
+      "publisher": "World Journal of Emergency Surgery / Springer Nature",
+      "kind": "guideline",
+      "points": "腹腔内感染症は早期認識・感染源制御・抗菌薬・生理学的安定化が柱。びまん性腹膜炎では安定例の一期的切除吻合と、重症・多併存症例のHartmann手術を使い分ける。"
+    },
+    {
+      "id": "SRC2",
+      "title": "2017 WSES guidelines on colon and rectal cancer emergencies: obstruction and perforation",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6090779",
+      "publisher": "World Society of Emergency Surgery (PMC)",
+      "kind": "guideline",
+      "points": "大腸癌穿孔・閉塞ではCTが診断に優れ、糞便性腹膜炎では救命と腫瘍学的配慮の均衡、輸液・早期抗菌薬、腫瘍部位穿孔の切除と吻合／ストーマの判断を示す。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Surgical treatment of secondary peritonitis",
+      "url": "https://link.springer.com/article/10.1007/s00104-015-0121-x",
+      "publisher": "Die Chirurgie / Springer Nature",
+      "kind": "review",
+      "points": "二次性腹膜炎は消化管の連続性喪失による腹膜急性感染。治療の要は感染源の速やかな除去、蘇生、早期抗菌薬である。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Necrotizing Enterocolitis",
+      "url": "https://www.msdmanuals.com/professional/pediatrics/gastrointestinal-disorders-in-neonates-and-infants/necrotizing-enterocolitis",
+      "publisher": "MSD Manual Professional Edition",
+      "kind": "reference",
+      "points": "NECは早産児に多く、哺乳開始後の胃残渣・腹部膨満から腸壁全層壊死・穿孔・腹膜炎・遊離ガスへ進む。気腹は穿孔と緊急手術の適応を示す。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Diaphragmatic Hernia",
+      "url": "https://www.msdmanuals.com/professional/pediatrics/congenital-gastrointestinal-anomalies/diaphragmatic-hernia",
+      "publisher": "MSD Manual Professional Edition",
+      "kind": "reference",
+      "points": "横隔膜ヘルニアは腹腔臓器の胸腔陥入で、出生直後の呼吸障害、舟状腹、胸部X線の腸管像と縦隔偏位が特徴。"
+    },
+    {
+      "id": "SRC6",
+      "title": "The Strategy for the Treatment of Perforated Gastric Cancer",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30914597/",
+      "publisher": "PubMed (Gan To Kagaku Ryoho 2019)",
+      "kind": "article",
+      "points": "胃癌穿孔では根治切除が見込めない場合、初回手術を腹膜炎治療に向け、回復後に根治的胃切除や化学療法を計画する。"
+    },
+    {
+      "id": "SRC7",
+      "title": "腸閉塞のおはなし（カトレアの森 Vol.42）",
+      "url": "https://www.ob-gy.med.tohoku.ac.jp/patient-cancer/kaihou/vol42.pdf",
+      "publisher": "東北大学病院",
+      "kind": "official",
+      "points": "絞扼性腸閉塞は血行障害で緊急手術、麻痺性腸閉塞は蠕動低下、放射線腸炎は腸管安静など内科的治療が基本で穿孔・完全狭窄等では外科治療を検討する。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Bowel Perforation / Pneumoperitoneum",
+      "url": "https://www.lumen.luc.edu/lumen/meded/radio/curriculum/surgery/bowel_perf_list1.htm",
+      "publisher": "Loyola University Medical Education Network",
+      "kind": "reference",
+      "points": "気腹は消化管穿孔を第一に考え、立位では横隔膜下、左側臥位では側腹壁下に遊離ガスが見える。CTは単純X線より遊離ガス検出に感度が高い。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Peritoneum, Peritoneal Reflections, Compartmental Anatomy, and Pelvic Floor: Radiological Anatomy",
+      "url": "https://primexstudy.com.au/notes/ranzcr-part-1/peritoneum-peritoneal-reflections-compartmental-anatomy-and-pelvic-floor-radiological-anatomy",
+      "publisher": "PRIMEX Study",
+      "kind": "reference",
+      "points": "Douglas窩は骨盤最下部で腹水・血液・膿が集まり、Morrison窩は仰臥位で上腹部液体が集まる肝腎陥凹、Winslow孔は網嚢への入口である。"
+    },
+    {
+      "id": "SRC10",
+      "title": "急性腹症診療ガイドライン2025 第2版（前付け）",
+      "url": "https://www.jsum.or.jp/uploads_files/guideline/shindankijun/kyuuseihukusyou2025/kyuuseihukusyou2025_maeduke.pdf",
+      "publisher": "日本超音波医学会ほか",
+      "kind": "guideline",
+      "points": "2015年初版、2025年第2版。急性腹症の診断と初期対応を症状から整理する日本のガイドラインである。"
+    },
+    {
+      "id": "SRC11",
+      "title": "Spontaneous intestinal perforation followed by necrotizing enterocolitis in an extremely low birth weight neonate",
+      "url": "https://link.springer.com/article/10.1186/s43159-020-00027-x",
+      "publisher": "Annals of Pediatric Surgery / Springer Nature",
+      "kind": "article",
+      "points": "SIPは超低出生体重児の回腸末端などに起こる限局穿孔で、腸管壁内ガスや門脈ガスを欠くことが多く、穿孔性NECとの鑑別が難しい場合がある。"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

@@ -1,0 +1,551 @@
+{
+  "conceptId": "hepatic-encephalopathy",
+  "nameJa": "肝性脳症",
+  "nameEn": "Hepatic Encephalopathy",
+  "questionIds": [
+    "medical-112-C-051",
+    "medical-115-B-024",
+    "medical-118-B-041",
+    "medical-118-B-042"
+  ],
+  "sections": [
+    {
+      "type": "pathophysiology_and_presentation",
+      "title": "病態・分類・症候",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "肝性脳症は肝機能低下と門脈大循環シャントにより、腸管由来のアンモニアなどの神経毒性物質や偽性神経伝達物質の影響で生じる可逆的な神経精神障害である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "成因分類では、急性肝不全によるA型、主に門脈大循環シャントによるB型、肝硬変によるC型に分けられる。本問群はいずれも肝硬変に伴うC型である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "顕性肝性脳症では睡眠覚醒リズムの変化、注意・計算・書字の障害、見当識障害、性格・行動変化、傾眠から昏睡まで幅広い症状を示す。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "West Haven分類Grade 2では時間の見当識障害、不適切な振る舞い、失調、固定姿勢保持困難（asterixis、羽ばたき振戦）がみられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "asterixisは上肢を伸展し手関節を背屈させた姿勢を保てず、手が不規則にばたつく陰性ミオクローヌス様の所見であり、肝性脳症の代表的な神経所見である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "くも状血管拡張、手掌紅斑、黄疸、脾腫、血小板減少、低アルブミン血症などは背景の慢性肝疾患・門脈圧亢進を示す手がかりになる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "血中アンモニア高値は肝性脳症を支持するが、値と神経症状の程度は必ずしも一致しない。正常値では他原因を再検討し、数値だけで重症度や治療効果を判定しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "意識障害では低血糖、電解質異常、感染、薬剤、脳血管障害、髄膜炎など他原因の除外も必要であり、頭部CT正常や血糖値などを確認する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "precipitants",
+      "title": "誘因の確認と是正",
+      "statements": [
+        {
+          "id": "C9",
+          "text": "顕性肝性脳症では、特異的治療に先立ち誘因を探索し是正することが第一の介入である。誘因是正で多くのエピソードが回復しうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "便秘では腸管通過時間が延長し、腸内細菌によるアンモニア産生と吸収が促進されるため、肝性脳症の重要な誘因であり、排便状況の確認が必須である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "消化管出血では腸管内の血液蛋白が分解されてアンモニア負荷となり、循環血液量減少も加わって肝性脳症を誘発する。黒色便、吐血、貧血の進行を確認する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "感染症、特に特発性細菌性腹膜炎や尿路・呼吸器感染は異化と炎症を介して肝性脳症を誘発するため、発熱、腹痛・圧痛、炎症反応、腹水所見を確認する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "脱水、利尿薬過量、低カリウム血症・低ナトリウム血症などの電解質異常、腎機能障害は肝性脳症の誘因になる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "高蛋白食や窒素負荷は誘因となりうるが、蛋白制限そのものは誘因ではない。長期の蛋白制限はサルコペニアと低栄養を悪化させる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "鎮静薬、アルコール、便秘を悪化させる薬剤や、ラクツロースの服薬不遵守も誘発因子として確認する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "core_treatment",
+      "title": "基本的治療（ラクツロース・リファキシミン）",
+      "statements": [
+        {
+          "id": "C16",
+          "text": "非吸収性合成二糖類（ラクツロースなど）は緩下作用と腸管内pH変化などによりアンモニア産生・吸収を減らし、日本のガイドラインで肝性脳症の第一選択治療薬とされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "ラクツロースは1日2〜3回の軟便が得られるよう調整し、初回顕性肝性脳症後の二次予防にも推奨される。下痢による脱水・電解質異常には注意する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "腸管非吸収性抗菌薬リファキシミンは腸内アンモニア産生菌を抑制し、日本のガイドラインで初発・再発を問わず基本治療として強く推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "EASL 2022では、初回後6か月以内に再発した場合にラクツロースへのリファキシミン追加が二次予防として推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "消化管出血時には止血とともに、ラクツロースなどにより腸管内の血液を速やかに除去することが肝性脳症予防に役立つ。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "亜鉛欠乏やカルニチン欠乏を伴う例では補充が提案されるが、ルーチンの亜鉛補充はEASLでは推奨されず、基本治療の代替にはならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "再発・持続する肝性脳症では大きな門脈大循環シャントの評価と塞栓、肝移植評価を専門施設で検討する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "bcaa_and_nutrition",
+      "title": "BCAA・栄養と蛋白量",
+      "statements": [
+        {
+          "id": "C23",
+          "text": "分岐鎖アミノ酸（BCAA）製剤は肝性脳症を有意に改善することがメタアナリシスで示され、日本のガイドラインで有用とされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "BCAA高含有の肝性脳症改善アミノ酸注射液は、芳香族アミノ酸との不均衡（Fischer比低下）を是正し、慢性肝障害時の脳症改善を効能とする。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "経口BCAA・肝不全用経腸栄養剤は、肝性脳症を伴う慢性肝不全の栄養状態改善や低アルブミン血症改善を目的に用いられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "BCAA投与時も窒素負荷により高アンモニア血症や脳症悪化をきたしうるため、意識状態とアンモニア、栄養状態を観察する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "蛋白不耐症がない肝硬変では蛋白質必要量は1.0〜1.5g/kg/日（BCAA製剤を含む）が目安であり、漫然とした蛋白制限はしない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "蛋白不耐症がある場合は0.5〜0.7g/kg/日にBCAA高含有肝不全用経腸栄養剤を組み合わせる考え方が日本のガイドラインに示される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "分割食・就寝前軽食（late evening snack）を含む栄養療法は、蛋白・エネルギー低栄養とサルコペニアの改善を目指して行う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "supportive_treatment_indications",
+      "title": "選択肢になる支持療法の適応判断",
+      "statements": [
+        {
+          "id": "C30",
+          "text": "新鮮凍結血漿は凝固因子補充が目的であり、PT-INR正常で出血や侵襲的処置がない肝性脳症そのものの治療ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "50％ブドウ糖静注は低血糖による意識障害への治療であり、血糖148mg/dLのように低血糖がない症例では肝性脳症の治療にならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "生理食塩水点滴は脱水・循環血液量減少の是正には用いるが、血圧や電解質が保たれ脱水所見がない症例で肝性脳症の特異的治療にはならず、過剰なナトリウム負荷は腹水・浮腫を悪化させうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "アルブミン製剤は大量腹水穿刺後の循環不全予防、特発性細菌性腹膜炎、肝腎症候群などで位置づけられ、単なる低アルブミン血症や肝性脳症だけでは第一選択にならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C34",
+          "text": "第118回B-042ではラクツロースやリファキシミンが選択肢にないため、提示された中ではBCAA製剤点滴が肝性脳症に直接対応する治療である。実臨床では誘因是正とラクツロース等を併せて行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "便秘 vs 蛋白制限",
+      "points": "便秘は腸管通過時間延長によりアンモニア産生・吸収を増やす誘因。蛋白制限は誘因ではなく、長期制限は低栄養・サルコペニアを悪化させる。誘因になるのは高蛋白・窒素負荷の側である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "消化管出血 vs 蛋白制限",
+      "points": "消化管出血は血液蛋白の腸管内分解と循環血液量減少で誘発する。蛋白制限はその逆方向であり誘因に数えない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "感染 vs 腹痛の有無",
+      "points": "感染は代表的誘因で、腹水例では特発性細菌性腹膜炎を疑う。ただし第112回では腹部圧痛・反跳痛がなく、確認すべき症状として便秘が優先される。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "脱水・利尿薬 vs 生理食塩水のルーチン投与",
+      "points": "脱水や利尿薬過量は誘因だが、脱水所見のない症例への生理食塩水は特異的治療でなく、ナトリウム負荷で腹水を悪化させうる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "asterixis vs 企図振戦",
+      "points": "asterixisは姿勢保持困難による不規則なばたつきで肝性脳症Grade 2の所見。企図振戦は小脳障害で目標に近づくほど増強する振戦である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "asterixis vs 筋強剛",
+      "points": "筋強剛はパーキンソニズムの所見で、重症脳症で筋緊張亢進を伴うことはあっても、本症例の異常行動・傾眠・高アンモニアで期待される所見はasterixisである。",
+      "sourceIds": [
+        "SRC1",
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "asterixis vs 項部硬直",
+      "points": "項部硬直は髄膜刺激徴候で髄膜炎やくも膜下出血を考える所見。発熱がなく肝硬変所見と高アンモニアがある本症例ではasterixisが合う。",
+      "sourceIds": [
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "asterixis vs Barré徴候",
+      "points": "Barré徴候は錐体路障害による上肢の回内・下降で、局所神経症状をみる所見。びまん性の代謝性脳症である肝性脳症の代表所見ではない。",
+      "sourceIds": [
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "BCAA点滴 vs 新鮮凍結血漿",
+      "points": "BCAA点滴は慢性肝障害時の脳症改善が効能。FFPは凝固因子補充であり、PT-INR 1.0で出血のない症例の脳症治療ではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "BCAA点滴 vs 50％ブドウ糖",
+      "points": "50％ブドウ糖は低血糖の治療。血糖148mg/dLでは適応がなく、BCAA製剤が脳症に対応する。",
+      "sourceIds": [
+        "SRC6",
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "BCAA点滴 vs アルブミン製剤",
+      "points": "アルブミンは大量腹水穿刺後、SBP、肝腎症候群などで使う。腹水や腎障害がなくアルブミン3.4g/dLの本症例では脳症治療としてBCAAが優先される。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "ラクツロース vs BCAA",
+      "points": "ラクツロースが第一選択の基本治療で、BCAAは有用な併用・栄養療法の位置づけ。第118回ではラクツロースが選択肢にないためBCAA点滴が正答になる。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "リファキシミン vs ラクツロース",
+      "points": "どちらも腸管由来アンモニアを減らす基本治療。日本ではリファキシミンも強く推奨され、EASLでは再発時のラクツロースへの追加が推奨される。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "アンモニア値 vs 臨床症状",
+      "points": "アンモニア170〜180μg/dLの高値は支持所見だが、値と症状は乖離しうる。診断と重症度は意識・行動・asterixisなどの臨床所見で判断する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "けいれん・頭痛・動悸 vs 便秘",
+      "points": "けいれんや頭痛は他の中枢神経疾患、動悸は貧血や循環器症状を示唆しうるが、肝性脳症の誘因確認として最も重要なのは便秘の有無である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第112回（2018年）・第115回（2021年）・第118回（2024年）を通じ、便秘・消化管出血・感染・脱水が誘因で蛋白制限は誘因でないという骨格は一貫している。",
+    "日本の肝硬変診療ガイドライン2020（改訂第3版）では、非吸収性合成二糖類が第一選択、腸管非吸収性抗菌薬（リファキシミン）が強く推奨、BCAA製剤が有用と整理された。前版時点ではリファキシミンは国内試験中で一般診療に使えなかった。",
+    "EASL臨床実践ガイドライン2022では誘因探索・是正を特異的治療に先行させ、ラクツロースを二次予防、再発時にリファキシミン追加とする位置づけが明確化された。",
+    "蛋白摂取については、かつての長期蛋白制限から、蛋白不耐症がなければ1.0〜1.5g/kg/日を確保しBCAAや分割食・就寝前軽食で低栄養・サルコペニアを防ぐ方向へ移っている。",
+    "第118回の背景は糖尿病と脂肪肝であり、ウイルス性肝硬変だけでなく代謝機能障害関連の脂肪性肝疾患から進展した肝硬変でも肝性脳症が起こることが出題されている。",
+    "アンモニア測定の位置づけは、診断を支持し正常値で再検討を促すものへ整理され、数値のみで重症度を決める考え方は弱まっている。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "肝硬変診療ガイドライン2020（改訂第3版）",
+      "url": "http://www.jsge.or.jp/committees/guideline/guideline/pdf/kankouhen2020_re.pdf",
+      "publisher": "日本消化器病学会・日本肝臓学会",
+      "kind": "guideline",
+      "points": "BQ4-13非吸収性合成二糖類が第一選択、便秘など腸管通過時間延長がアンモニア産生を促進、BQ4-14 BCAA製剤が有用、CQ4-12 West Haven分類Grade2のasterixis、CQ4-13リファキシミン強く推奨、蛋白質必要量1.0〜1.5g/kg/日と蛋白不耐症時の0.5〜0.7g/kg/日+BCAA、アルブミン製剤の適応（大量腹水穿刺・SBP・肝腎症候群）"
+    },
+    {
+      "id": "SRC2",
+      "title": "Evidence-based clinical practice guidelines for Liver Cirrhosis 2020",
+      "url": "https://rd.springer.com/content/pdf/10.1007/s00535-021-01788-x.pdf",
+      "publisher": "Journal of Gastroenterology / 日本消化器病学会・日本肝臓学会",
+      "kind": "guideline",
+      "points": "日本の肝硬変ガイドライン2020英語版。肝性脳症を含む合併症、栄養療法（分割食・就寝前軽食）、大きな門脈大循環シャントに対するBRTOの提案"
+    },
+    {
+      "id": "SRC3",
+      "title": "Hepatic Encephalopathy Clinical Practice Guidelines (EASL, 2022)",
+      "url": "https://reference.medscape.com/viewarticle/979883",
+      "publisher": "Medscape（EASLガイドライン要約）",
+      "kind": "guideline",
+      "points": "アンモニア正常値では診断を再検討、ラクツロース二次予防（1日2〜3回排便）、再発時リファキシミン追加、消化管出血時の腸管内血液除去、ルーチン亜鉛補充は非推奨、再発・持続例の移植評価"
+    },
+    {
+      "id": "SRC4",
+      "title": "Hepatic Encephalopathy: EASL 2022 Guideline Expert Insight",
+      "url": "https://reference.medscape.com/cc1/p10/key-learning-points-hepatic-encephalopathy-2022a100269t",
+      "publisher": "Medscape",
+      "kind": "guideline",
+      "points": "顕性肝性脳症では誘因の探索と是正が特異的治療に先行する第一介入、誘因是正で最大90%が回復しうる、ラクツロースとリファキシミンの二次予防"
+    },
+    {
+      "id": "SRC5",
+      "title": "肝性脳症",
+      "url": "https://www.msdmanuals.com/ja-jp/home/肝臓と胆嚢の病気/肝疾患の症状と徴候/肝性脳症",
+      "publisher": "MSDマニュアル家庭版",
+      "kind": "review",
+      "points": "誘因として感染症、消化管出血、脱水、電解質異常、利尿薬・鎮静薬、服薬不遵守などを列挙"
+    },
+    {
+      "id": "SRC6",
+      "title": "アミノレバン点滴静注 添付文書情報",
+      "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00055499",
+      "publisher": "KEGG（JAPIC添付文書）",
+      "kind": "official",
+      "points": "効能は慢性肝障害時における脳症の改善。BCAA35.5%配合で芳香族アミノ酸比率を下げFischer比と脳内モノアミン代謝異常を改善。高アンモニア血症の副作用に注意"
+    },
+    {
+      "id": "SRC7",
+      "title": "リフキシマ錠200mg 添付文書情報",
+      "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00066521",
+      "publisher": "KEGG（JAPIC添付文書）",
+      "kind": "official",
+      "points": "効能は肝性脳症における高アンモニア血症の改善、1回400mg1日3回食後経口。結核合併例では他治療を選択"
+    },
+    {
+      "id": "SRC8",
+      "title": "Hepatic Encephalopathy (HE)",
+      "url": "https://vimbook.vumc.org/hepatology/hepatic-encephalopathy-he",
+      "publisher": "Vanderbilt University Medical Center Internal Medicine Residency Handbook",
+      "kind": "review",
+      "points": "West Haven分類、asterixisの診察法とGrade2所見、誘因（感染・出血・ラクツロース不足・電解質・利尿薬）、アンモニア正常値では診断再検討"
+    },
+    {
+      "id": "SRC9",
+      "title": "Lactulose recommended for secondary prophylaxis of hepatic encephalopathy in latest EASL guidelines",
+      "url": "https://medicaldialogues.in/gastroenterology/guidelines/management-of-hepatic-encephalopathy-easl-guidelines-99697",
+      "publisher": "Medical Dialogues（EASLガイドライン報道）",
+      "kind": "guideline",
+      "points": "再発・持続例では総蛋白摂取を損なわない範囲で動物性蛋白を植物性・乳製品蛋白へ置換することを考慮。蛋白制限そのものではなく蛋白の質と総量確保が論点"
+    },
+    {
+      "id": "SRC10",
+      "title": "アミノレバンEN配合散 添付文書情報",
+      "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00057271",
+      "publisher": "KEGG（JAPIC添付文書）",
+      "kind": "official",
+      "points": "効能は肝性脳症を伴う慢性肝不全患者の栄養状態の改善、維持療法に使用。Fischer比改善により芳香族アミノ酸の脳内移行亢進を抑制"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

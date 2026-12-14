@@ -1,0 +1,583 @@
+{
+  "conceptId": "cognitive-function-assessment",
+  "nameJa": "認知機能評価・スクリーニング検査",
+  "nameEn": "Cognitive function assessment and screening",
+  "questionIds": [
+    "medical-111-C-023",
+    "medical-114-A-070",
+    "medical-114-C-016",
+    "medical-116-C-039",
+    "medical-118-C-069",
+    "medical-119-B-006"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "認知機能評価の目的",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "認知症の評価では、記憶、注意、遂行機能、言語、視空間認知など複数の認知領域を、本人と家族・介護者からの病歴聴取、診察、認知機能検査によって総合的に評価する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "認知機能検査の得点だけで認知症を確定せず、病前能力、教育歴、身体・精神状態、言語・視覚・聴覚の影響、日常生活機能の変化を併せて解釈する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "認知症の診断では、認知機能低下が意識障害によらず持続し、日常生活または社会生活に支障を来していることを確認する必要がある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "この条件は日本神経学会『認知症疾患診療ガイドライン2017』が示すICD-10、DSM-5、NIA-AA基準を踏まえた診断過程として、後天的・慢性的な認知機能障害が日常生活機能を障害することを確認し、認知機能低下がせん妄（意識・注意の急性変動を伴う状態）の経過中だけに現れる場合は認知症の根拠とせず、せん妄が改善した後にも持続する低下や従前からの認知機能・生活機能低下を再評価する、という意味である。認知症を有する人にせん妄が重なることはあり得るため、両者を相互排他的とは扱わない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC12"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "主要なスクリーニング検査",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "Mini-Mental State Examination（MMSE）は、見当識、記憶、注意・計算、言語、図形模写などを含む30点満点の認知機能スクリーニング検査で、臨床・研究で国際的に広く用いられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "MMSEでは一般に23点以下を認知症疑いの目安とするが、カットオフ値のみで診断せず、病前能力や検査時の状態を考慮する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "改訂長谷川式簡易知能評価スケール（HDS-R）は、日本で広く用いられる30点満点の認知機能スクリーニング検査で、見当識、記憶、計算、数字の逆唱、言語流暢性などを評価する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "HDS-Rは一般に20点以下を認知症疑いの目安とするが、これはスクリーニング上の目安であり、単独で認知症を確定する閾値ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "HDS-Rの全9項目は、1991年改訂版の標準手順に基づき、年齢、時間の見当識、場所の見当識、3語の直後再生、100から7を順に引く計算、数字の逆唱、3語の遅延再生、5物品課題、野菜名の言語流暢性で構成される。5物品課題は、相互に無関係な実物5個を提示して名称を確認・記銘させた後に物品を隠し、候補から選ばせる再認ではなく、何があったかを口頭で答えさせる遅延再生（想起）である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC10",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "HDS-Rには立方体の模写は含まれない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "HDS-Rの「100から7を順に引く」課題は、注意・計算および作業記憶を評価する課題であり、認知機能評価として適切な問いかけである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "HDS-Rはすべて言語を用いる検査で、MMSEと高い相関を示し、MMSEより記憶に関する項目が多い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "MMSE 23点以下およびHDS-R 20点以下は、それぞれ日本語版・改訂版として実施した30点満点の標準手順に対する一般的なスクリーニング目安であり、元の検査版、標準化された対象集団、年齢、教育歴、母語・文化、視覚・聴覚・運動・言語機能、検査時の注意・意識状態によって解釈が変わるため、単独で診断や重症度を決めない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC5",
+            "SRC11"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "領域別の詳細検査",
+      "statements": [
+        {
+          "id": "C14",
+          "text": "前頭葉機能検査（Frontal Assessment Battery：FAB）は、抑制、概念化、知的柔軟性、運動系列、葛藤課題、語流暢性など前頭葉・遂行機能に関連する能力を評価する簡易検査である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "遂行機能障害は、計画、目標設定、発動性、自己モニタリング、課題を段取りよく遂行する能力の障害として現れ、FABなどの検査で評価できる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "FABは教示を理解し、抑制・概念化・知的柔軟性・運動系列・葛藤課題・語流暢性を実行できる状態で用いる簡易遂行機能検査であり、76歳・MMSE 16点の症例では、重度の全般的認知機能低下、失語、視聴覚障害、意識・注意の変動、運動障害が課題成績に与える影響を確認してから実施し、得点を単独で前頭葉病変や病型の証拠としない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "Wechsler Memory Scale-Revised（WMS-R、ウェクスラー記憶検査）は、言語性・視覚性を含む全般的な記憶機能を詳細に評価する検査であり、認知症患者の記憶機能評価に用いられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "76歳症例でWMS-Rを用いる場合は、日本版WMS-R（2001年標準化）の標準化対象が16〜74歳であるため、76歳の得点を年齢別規準に基づく標準得点として解釈できるかを区別し、少なくとも標準化範囲外であることを明記する。視覚・聴覚、教示の理解、疲労や注意の維持、課題を遂行できる認知機能水準を確認し、実施できても規準得点の妥当性が自動的に保証されるわけではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC13"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "Wechsler Adult Intelligence Scale（WAIS、ウェクスラー成人知能検査）は成人の知的機能を評価する個別知能検査で、認知症の診断・鑑別において全般知能や各認知領域のプロフィールを検討する目的で用いられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "WAISはHDS-RやMMSEのような短時間の認知症スクリーニング検査ではなく、成人の知的機能と下位領域プロフィールを個別に詳しく評価し、診断の補助や病前能力・認知領域の検討に用いる検査である。設問の選択肢で認知症診断の補助に有用とされても、WAIS自体が認知症を確定する検査という意味ではない。出題時に想定された日本版WAIS-IIIは16〜89歳を適用範囲とする。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC14"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "軽度認知障害や軽症認知症では、MoCA-J、ACE-R、語流暢性課題、Trail Making Testなどを追加すると、MMSE単独より軽微な認知障害を捉えやすい場合がある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "記憶障害の評価では、本人の訴えだけでなく、日常生活上の失敗、近時記憶、出来事記憶、言語性・視覚性記憶を区別して評価する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "誤選択肢に出現する検査の位置づけ",
+      "statements": [
+        {
+          "id": "C23",
+          "text": "Rorschachテストは、曖昧な図版への反応を用いる投影法の心理検査であり、HDS-R、MMSE、FABのような認知機能スクリーニング検査ではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "田中・Binet式知能検査は版によって適用範囲が異なる個別知能検査であり、田中ビネー知能検査V（2003年版）は2歳0か月から成人までを対象に、子どもの知的発達だけでなく成人の一般知能・知的プロフィールも評価できる。したがって成人への適用を年齢だけで除外しないが、高齢者の一般的な認知症スクリーニングとしてHDS-RやMMSEに代わる検査ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC15"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "津守・稲毛式乳幼児精神発達検査は、乳幼児の発達を評価する検査であり、高齢者の認知症や成人の認知機能を評価する検査ではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "日本版Denver式発達スクリーニング検査は、乳幼児の発達スクリーニングに用いる検査であり、高齢者の認知機能評価には適さない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "状態特性不安検査（STAI）は、状態不安と特性不安を評価する質問紙であり、認知機能そのものを測定する検査ではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "Hamiltonうつ病評価尺度（HAM-D）は、うつ病または抑うつ症状の重症度を評価する尺度であり、認知機能スクリーニング検査ではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC8",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "Brief Psychiatric Rating Scale（BPRS）は、幻覚、妄想、敵意、不安など精神症状全般の重症度を評価する尺度であり、認知機能を直接測定する検査ではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "標準失語症検査（SLTA）は、話す、聞く、読む、書くなどの言語機能・失語症を評価する検査であり、認知症の一般的な認知機能スクリーニング検査ではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "Rivermead行動記憶検査（RBMT）は、日常生活に近い状況での記憶機能を評価する検査であり、HDS-Rのような短時間の一般的スクリーニング検査とは目的が異なる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "認知症診療における検査の組み合わせ",
+      "statements": [
+        {
+          "id": "C32",
+          "text": "認知症が疑われる場合は、認知機能検査に加えて、病歴、身体・神経学的診察、頭部CTまたはMRI、血液検査などを必要に応じて行い、せん妄、うつ病、薬剤誘発性認知機能障害、治療可能な器質疾患を鑑別する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "認知機能検査は、検査名だけでなく、患者の年齢、教育歴、視聴覚機能、言語能力、意識状態、疑われる認知領域、検査の目的に応じて選択する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C34",
+          "text": "片足立ちは認知機能検査ではなく、主に足の筋力や静的な立位バランスなどの身体・運動機能を評価する課題である。したがって、連続減算のように注意・計算をみる課題との対比では、片足立ちを認知機能課題とは扱わない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC16"
+          ]
+        },
+        {
+          "id": "C35",
+          "text": "幻視、パーキンソニズム、認知機能低下がある患者では、HDS-RやMMSEを一般的な認知機能スクリーニングの選択肢として、患者が教示を理解し注意を保てる状態で実施するが、「まず必ずこの検査を行う」という一律の順序ではない。短時間検査の点数だけでレビー小体型認知症などの病型を判定せず、症状の時間経過、注意・遂行機能、記憶、視空間認知、神経学的診察を含む総合評価に必要な詳細検査を追加する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "100から7を順番に引く課題と単なる問診",
+      "points": "睡眠、夜間排尿、希死念慮は睡眠・身体症状・抑うつや自殺リスクの評価に関係するが、100から7を順に引く課題は注意・計算・作業記憶を直接評価する認知機能課題である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "FABとRorschach・STAI・HAM-D",
+      "points": "FABは前頭葉・遂行機能を評価する神経心理学的検査である。Rorschachは投影法、STAIは状態・特性不安、HAM-Dは抑うつ症状の重症度を評価するため、認知機能そのものを評価する目的ではFABが適切である。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4",
+        "SRC7",
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "WMS-RとRBMT",
+      "points": "WMS-Rは全般的な記憶機能を詳細に評価する検査であり、RBMTは日常生活に近い行動記憶を評価する検査である。いずれも記憶検査だが、一般的な高齢者の認知機能スクリーニングであるHDS-Rとは目的・検査構成が異なる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "WAISと田中・Binet式知能検査",
+      "points": "WAISは成人の知的機能プロフィールを詳しく評価する個別検査で、HDS-RやMMSEのような認知症スクリーニングそのものではない。田中ビネー知能検査Vは2歳から成人まで適用でき、成人知能も評価できるため「主に小児だから成人には使えない」とはしないが、高齢者の一般的な認知症スクリーニングの代替ではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3",
+        "SRC14",
+        "SRC15"
+      ]
+    },
+    {
+      "topic": "HDS-RとMMSE",
+      "points": "いずれも30点満点の認知機能スクリーニング検査である。MMSEは図形模写を含むが、HDS-Rは全項目が言語性で、記憶項目がMMSEより多く、HDS-Rには立方体模写は含まれない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "HDS-Rと発達検査",
+      "points": "津守・稲毛式乳幼児精神発達検査および日本版Denver式発達スクリーニング検査は乳幼児の発達評価を目的とするため、成人・高齢者の認知症評価には用いない。",
+      "sourceIds": [
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "HDS-RとSLTA・BPRS",
+      "points": "SLTAは失語症・言語機能、BPRSは精神症状全般の重症度を評価する。HDS-Rは見当識、記憶、計算、逆唱、言語流暢性を含む一般的な認知機能スクリーニングであり、目的が異なる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3",
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "連続減算と片足立ち",
+      "points": "100から7を順に引く連続減算は注意・計算をみるHDS-Rの認知課題であるのに対し、片足立ちは主に足の筋力・静的立位バランスなど身体・運動機能を評価する課題であり、認知機能検査の代替ではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC16"
+      ]
+    },
+    {
+      "topic": "幻視・パーキンソニズムと検査順序",
+      "points": "幻視やパーキンソニズムがある場合もHDS-RやMMSEを選択肢にできるが、点数だけでレビー小体型認知症を判定せず、注意の変動、遂行機能、視空間認知、記憶、神経学的所見などを状態に応じて追加評価する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第111〜120回の出題時期に相当する2017〜2026年頃、日本の包括的な認知症診療ガイドラインとして日本神経学会『認知症疾患診療ガイドライン2017』が利用可能であり、本調査でも主要な根拠とした。",
+    "2026年12月時点で、日本神経学会の公開ページ上では認知症全般の包括的ガイドラインとして2017年版が確認できたが、同版を全面改訂した新しい包括的本文は本調査で入手できなかった。そのため、MMSE・HDS-Rの位置づけ、一般的カットオフ、検査の選択に関する記載は主として2017年版の範囲に限定する。",
+    "HDS-Rの項目構成は1991年の改訂後の9項目・30点満点として、2017年版ガイドラインおよび厚生労働省公開資料で確認した。現在も同じ項目構成が公的資料に掲載されているが、年齢、教育歴、文化・言語背景による得点差があるため、20点以下を診断確定値として扱わない。",
+    "HDS-Rの5物品課題は、厚生労働省公開の標準項目表にある「提示して隠した後、何があったか答える」記銘・遅延再生手順として確認した。候補から選ぶ再認課題と記載せず、実際の検査では標準手順・教示を用いる。1991年原著は書誌情報を確認できたが、全文の公開取得はできなかったため、閾値の検証条件はガイドラインの一般的記載と公的項目表の範囲に限定する。",
+    "MMSEの23点以下、HDS-Rの20点以下は一般的なスクリーニング上の目安であり、検査版、対象集団、教育歴、年齢、視聴覚・言語障害などによって妥当性が変わる。出題時点と現在でカットオフを機械的に変更する根拠は確認できなかった。",
+    "第111回（2017年）の試験日は日本神経学会ガイドライン2017の公開時期との前後関係を個別に確認できる資料が本調査で得られなかったため、同年出題については「2017年版が利用可能だった」と断定せず、後年に公開・確認した2017年版の内容を現在から遡って適用した根拠として扱う。第114〜120回（2020〜2026年頃）は同2017年版の後であり、2026年12月時点で全面改訂版の公開本文は確認できなかった。",
+    "WAIS-IIIは出題当時に想定された日本版で16〜89歳、WMS-R日本版は2001年標準化で16〜74歳であり、76歳症例のWMS-Rは標準化年齢範囲外である。現在の米国WMS-IV等の存在をもって日本版WMS-Rの規準を補うことはできず、日本版の新版・高齢者規準を本調査で確認できなかった。田中ビネー知能検査V（2003年版）は2歳から成人までで、版を明記せず「主に小児」と一般化しない。",
+    "WAIS、WMS-R、FABなどの詳細な神経心理検査は、短時間スクリーニングの代替ではなく、疑われる認知領域や診断目的に応じて追加する検査として位置づけた。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "認知症疾患診療ガイドライン2017 第2章 症候、評価尺度、検査、診断",
+      "url": "https://www.neurology-jp.org/guidelinem/degl/degl_2017_02.pdf",
+      "publisher": "日本神経学会・認知症疾患診療ガイドライン作成委員会",
+      "kind": "guideline",
+      "points": "認知症の症候、問診、MMSE、HDS-R、各種神経心理検査、認知症診断の手順、鑑別診断、WAIS・WMS-R・RBMT・SLTAなどの検査一覧を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "1－40 改訂長谷川式簡易知能評価スケール（HDS-R）の項目",
+      "url": "https://www.mhlw.go.jp/content/12200000/000651544.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "HDS-Rの9項目、30点満点、計算、数字の逆唱、5物品課題、野菜名の言語流暢性、立方体模写を含まない構成を支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "医学的リハビリテーションプログラム",
+      "url": "https://www.rehab.go.jp/brain_fukyu/how04/medlegal/",
+      "publisher": "国立障害者リハビリテーションセンター",
+      "kind": "official",
+      "points": "WMS-Rを全般的記憶検査、RBMTを日常記憶検査、FABを遂行機能検査、WAISを神経心理学的検査として用いることを支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "ロールシャッハテスト",
+      "url": "https://www.chibatc.co.jp/cgi/web/index.cgi?c=catalogue-zoom&catalogue_cate_pk=6&pk=2",
+      "publisher": "千葉テストセンター",
+      "kind": "society",
+      "points": "Rorschachテストが投影法の心理検査であることを支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "認知症の検査",
+      "url": "https://www.ncgg.go.jp/hospital/ictr/crnd/general/general04.html",
+      "publisher": "国立長寿医療研究センター",
+      "kind": "official",
+      "points": "日本でMMSEとHDS-Rが高齢者の認知機能スクリーニングに広く用いられること、MMSEの構成と30点満点、23点以下の一般的目安を支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "第2章 発達障害領域でよく使用されるアセスメントツール",
+      "url": "https://www.rehab.go.jp/application/files/8115/8443/7399/H24-assessment_guideline2013.pdf",
+      "publisher": "国立障害者リハビリテーションセンター",
+      "kind": "official",
+      "points": "津守・稲毛式乳幼児精神発達検査とDenver式発達判定法が乳幼児を対象とする発達検査であることを支持する。"
+    },
+    {
+      "id": "SRC7",
+      "title": "STAI（Form X）（State-Trait Anxiety Inventory）",
+      "url": "https://japan.progress.im/ja/content/stai%EF%BC%88form-x%EF%BC%89%EF%BC%88state-trait-anxiety-inventory%EF%BC%89",
+      "publisher": "Progress In Mind Japan",
+      "kind": "society",
+      "points": "STAIが状態不安と特性不安を評価する質問紙であることを支持する。"
+    },
+    {
+      "id": "SRC8",
+      "title": "2021年改訂版 心血管疾患におけるリハビリテーションに関するガイドライン",
+      "url": "https://www.j-circ.or.jp/cms/wp-content/uploads/2021/03/JCS2021_Makita.pdf",
+      "publisher": "日本循環器学会ほか",
+      "kind": "guideline",
+      "points": "Hamilton Rating Scale for Depressionが抑うつ症状の重症度評価尺度であることを支持する。"
+    },
+    {
+      "id": "SRC9",
+      "title": "精神科領域の症状評価尺度一覧・BPRS",
+      "url": "https://www.jsprs.org/scales/bprs.html",
+      "publisher": "日本精神科評価尺度研究会",
+      "kind": "society",
+      "points": "BPRSが精神疾患全般の症状を評価する尺度であり、HAM-Dがうつ病評価尺度であることを支持する。"
+    },
+    {
+      "id": "SRC10",
+      "title": "表8 改訂長谷川式知能評価スケール（HDS-R）の項目",
+      "url": "https://www.mhlw.go.jp/topics/2009/05/dl/tp0501-1h_0001.pdf#page=21",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "HDS-Rの5物品課題について、物品を提示し、隠してから何があったか答えさせる標準的な記銘・再生手順を支持する。"
+    },
+    {
+      "id": "SRC11",
+      "title": "改訂長谷川式簡易知能評価スケール（HDS-R）の作成",
+      "url": "https://cir.nii.ac.jp/crid/1573668925130492160",
+      "publisher": "加藤伸司ほか・老年精神医学雑誌",
+      "kind": "peer_reviewed",
+      "points": "HDS-Rの1991年原著（老年精神医学雑誌 2(11):1339-1347）の書誌情報と改訂版の根拠を支持する。原著全文は公開取得できず、閾値の対象集団・検証条件の詳細は本ファイルで断定しない。"
+    },
+    {
+      "id": "SRC12",
+      "title": "Alzheimer's Association clinical practice guideline for the Diagnostic Evaluation, Testing, Counseling, and Disclosure of Suspected Alzheimer's Disease and Related Disorders（DETeCD-ADRD）",
+      "url": "https://alz-journals.onlinelibrary.wiley.com/doi/10.1002/alz.14333",
+      "publisher": "Alzheimer's Association・Alzheimer's & Dementia",
+      "kind": "guideline",
+      "points": "せん妄が既存の神経変性性認知症に重なること、せん妄が急性の認知・注意障害であることを支持する。日本の出題時点の診断基準を置き換える根拠ではなく、併存可能性の補足に用いる。"
+    },
+    {
+      "id": "SRC13",
+      "title": "Wechsler記憶検査改訂版（WMS-R）",
+      "url": "https://www.jsdc.or.jp/Portals/0/pdf/library/jyosei/H29_ibaraki%20iryou.pdf#page=27",
+      "publisher": "茨城県立医療大学・公開資料",
+      "kind": "university",
+      "points": "日本版WMS-Rが2001年に標準化され、対象年齢が16〜74歳であること、言語性・視覚性記憶等の指標を含むことを支持する。"
+    },
+    {
+      "id": "SRC14",
+      "title": "知的障害を有する犯罪者の実態と処遇",
+      "url": "https://www.moj.go.jp/content/001441441.pdf#page=132",
+      "publisher": "法務省",
+      "kind": "official",
+      "points": "日本版WAIS-IIIが16歳以上89歳以下を対象とする成人知能検査であることを支持する。"
+    },
+    {
+      "id": "SRC15",
+      "title": "心理検査の紹介",
+      "url": "https://www1.iwate-ed.jp/07tantou/tokusi/contents/kensatop_tokusi.html",
+      "publisher": "岩手県立総合教育センター",
+      "kind": "official",
+      "points": "田中ビネー知能検査V（田研出版）の適用年齢が2歳0か月〜成人で、成人の知能も分析的に測定できることを支持する。"
+    },
+    {
+      "id": "SRC16",
+      "title": "片足立ちテスト｜生活習慣病などの情報（e-ヘルスネット）",
+      "url": "https://test.kennet.mhlw.go.jp/information/information/dictionary/exercise/ys-062.html",
+      "publisher": "厚生労働省・健康日本21アクション支援システム",
+      "kind": "official",
+      "points": "片足立ちテストが足の筋力やバランス機能を調べる身体機能評価であることを支持する。"
+    },
+    {
+      "id": "SRC17",
+      "title": "認知症疾患診療ガイドライン2017 第2章（せん妄・認知症診断の記載）",
+      "url": "https://www.neurology-jp.org/guidelinem/degl/degl_2017_02.pdf",
+      "publisher": "日本神経学会・認知症疾患診療ガイドライン作成委員会",
+      "kind": "guideline",
+      "points": "幻視・パーキンソニズム等の病型関連所見、認知機能検査の目的・患者背景に応じた追加、せん妄の除外を支持する。S1と同一URLだが、既存IDとの重複を避けるため、該当する補足論点を追跡する内部出典IDとして分けた。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

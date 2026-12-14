@@ -1,0 +1,520 @@
+{
+  "conceptId": "early-pregnancy-ultrasound-dating",
+  "nameJa": "妊娠初期超音波と分娩予定日決定",
+  "nameEn": "Early Pregnancy Ultrasound and Due Date Determination",
+  "questionIds": [
+    "medical-111-G-004",
+    "medical-111-G-031",
+    "medical-112-A-015",
+    "medical-113-A-015",
+    "medical-114-F-033",
+    "medical-115-F-045",
+    "medical-117-C-048"
+  ],
+  "sections": [
+    {
+      "type": "dating_principles",
+      "title": "分娩予定日決定の原則",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "最終月経開始日（LMP）から分娩予定日を求める方法はLMPに280日を加えるのが基本だが、28日周期で周期14日目に排卵することを前提とするため、月経周期不順・排卵遅延・LMPの記憶違い・不正出血があると不正確になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "妊娠初期（13週6日まで）の超音波による胎芽・胎児計測、とくに頭殿長（CRL）は妊娠週数を決める最も正確な方法で、精度は±5〜7日程度であり、初期であるほど正確である。胎嚢径の平均（mean sac diameter）は予定日決定には推奨されない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "日本のガイドライン解説では、正確に測定されたCRLが14〜41mmの時期（妊娠8〜11週）が分娩予定日決定に適し、CRLからの予定日とLMPからの予定日に7日以上のずれがあればCRLからの予定日を採用する。妊娠12週以降と推定される場合は児頭大横径（BPD）や大腿骨長（FL）を用い、20週以降は胎児発育の個人差が顕著になるため早産・胎児発育不全・過期妊娠の診断は慎重に行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "ACOGの基準では、妊娠14週0日未満で超音波による週数とLMPによる週数が7日を超えて異なれば予定日を超音波に合わせて変更し、9週0日未満では5日を超える差でも変更が妥当である。LMPが不確か・周期不順なら初期超音波（できれば13週6日まで）のCRLを優先する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "CRLは胎児が中立位の正中矢状断面で、頭頂から殿部までの最大直線距離を測り、可能なら3回測定の平均を用いる。CRLが84mm（約14週0日）を超えると週数推定の精度が落ちるため、以降はBPD・頭囲・腹囲・FLなど第2三半期の計測を用いる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "基礎体温からの推定排卵日、人工授精の日付、体外受精の採卵日・胚移植日などの情報も予定日算出に用いることができる。人工授精日が排卵・受精時期に一致する場合はその日を妊娠2週0日相当として数えるため、2022年2月1日に人工授精し3月7日に受診した例では34日後であり、妊娠週数は約6週6日（34＋14＝48日）となる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "妊娠初期に確定した予定日は、後期の超音波で胎児が小さく見えることだけを理由に安易に変更しない。後期の計測差は週数の誤りではなく発育の差を反映することがあり、予定日をずらすと胎児発育不全を見逃す危険がある。22週0日までに予定日を確認・修正する超音波がない妊娠は週数決定が不十分とみなされる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "early_ultrasound_timeline",
+      "title": "妊娠初期超音波所見の時期",
+      "statements": [
+        {
+          "id": "C8",
+          "text": "経腟超音波では妊娠5週頃に胎嚢、5〜6週頃に心拍動を伴う胎芽が確認できるようになり、妊娠初期の生存（viability）は胎児心拍の確認で定義される。子宮内妊娠の確認では、胎嚢が全周を子宮筋層に囲まれていることを子宮全体の走査で確かめる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "胎児心拍数は妊娠週数とともに増えて10週頃に平均171bpmとなり、14週0日頃には平均156bpmへ低下する。したがって妊娠8週で180bpmはこの時期の速い心拍の範囲として説明でき、それだけで子宮内感染や流産切迫を意味しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "CRL 14mmは妊娠8週0日相当であり、予定日決定に適した14〜41mmの下限に当たる。CRL 3.0cm（30mm）はおおよそ妊娠10週前後相当で、妊娠6週台の所見としては大きすぎる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "BPD 3.0cmは妊娠15週前後相当の大きさであり、妊娠初期の週数決定の主計測ではない。BPDは妊娠12週以降の週数推定や、後述する胎児推定体重の計測項目として用いられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "子宮内膜像のみ（木の葉状の子宮内膜像など）は子宮内妊娠の所見ではない。妊娠反応陽性で妊娠6週台後半であれば、子宮内に胎嚢と心拍動を認める胎芽が見えることが期待される時期であり、内膜像だけでは週数に見合わない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "異所性妊娠は妊娠初期の経腟超音波で診断できる。子宮内に胎嚢・胎芽を認めず、付属器腫瘤や子宮外の胎嚢・胎芽、腹腔内液体などを認めることが手がかりとなり、妊娠反応陽性例では子宮内妊娠の有無の確認が初期超音波の目的の一つである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "稽留流産は妊娠初期の超音波で診断できる。生存が胎児心拍の確認で定義されるため、週数に見合う胎芽・胎児に心拍を認めないこと、あるいは胎嚢のみで胎芽が出現しないことが、妊娠の失敗を示す所見となる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosable_or_not",
+      "title": "妊娠初期に診断できるもの・できないもの",
+      "statements": [
+        {
+          "id": "C15",
+          "text": "無脳児（無頭蓋・外脳症を含む系列）は妊娠初期に診断できる代表的な大奇形である。頭蓋骨の骨化は11週頃から見えるようになるが、経腟超音波では9週3日〜10週以降での検出が報告されており、頭蓋冠の欠如が所見となる。10週時点では境界域のため、疑わしければ再検・専門施設での確認が前提になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "前置胎盤は妊娠10週では診断できない。胎盤位置は18週0日〜20週6日の胎児形態スクリーニング（20週前後の超音波）で確認するもので、20週で低置胎盤でも約9割はその後の再検（32週頃）までに位置が上がり前置胎盤でなくなる。子宮下部が形成されていない初期に胎盤が低く見えても確定診断にはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "頸管無力症（頸管不全）は、陣痛を伴わない第2三半期の無痛性頸管開大により妊娠を維持できない状態であり、診断は主に第1三半期後の無痛性開大と妊娠排出の既往に基づく。頸管長の経過観察は16〜24週に行われるため、妊娠10週の超音波で診断する疾患ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "羊水過多症は妊娠初期には診断できない。羊水量の評価は羊水が増える妊娠中期以降に羊水ポケット・羊水指数などで行うもので、嚥下障害などを介して羊水過多が明らかになるのも中期以降である。10週の経腟超音波の診断対象ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "横隔膜ヘルニアは通常18〜22週の形態スクリーニングで検出される。所見は胃・腸管の胸腔内への脱出、縦隔偏位と心臓の圧排、腹腔内胃泡の欠如などであり、臓器脱出自体が第2・第3三半期まで遅れることもあるため、妊娠10週で確実に診断できるものではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "2絨毛膜2羊膜性双胎は妊娠初期の超音波で診断できる。絨毛膜数・羊膜数の判定は妊娠初期が最も信頼でき、胎盤塊の数、羊膜の有無と隔膜の厚さ、lambda（twin-peak）sign／T-signを用いる。2絨毛膜2羊膜では胎盤と羊膜嚢がそれぞれ別々に存在する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "胎児発育不全は妊娠初期の超音波では診断できない。発育不全は確定した妊娠週数を前提に、中期以降の胎児推定体重の基準値からの逸脱や発育経過で評価するものであり、初期にCRLがLMP換算より小さい場合はまず排卵遅延による週数のずれとして予定日修正を考える。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "胎児21トリソミーは超音波検査では診断できない。11〜14週の頸部透亮像（NT）や鼻骨などの超音波所見は染色体異常のリスク評価（スクリーニング）に用いるもので、確定診断には絨毛検査や羊水検査による染色体検査が必要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "case_application",
+      "title": "症例への適用",
+      "statements": [
+        {
+          "id": "C23",
+          "text": "月経周期30〜50日型でLMP換算10週0日、CRLが8週2日相当で心拍を有する例では、差は12日で7日以上の基準を超え、周期不順による排卵遅延が考えられるため、現時点の対応は妊娠週数（分娩予定日）の修正である。心拍を有する正常な子宮内妊娠に、自宅安静・食事療法・母体血糖測定・絨毛検査の説明をこの所見だけで行う根拠はない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "月経周期20〜60日と不規則で最終月経が10週前、CRL 14mm（8週0日相当）、胎児心拍数180bpm、性器出血のない例では、差は14日あり予定日は最終月経ではなくCRLから決定する。心拍を認め出血もないため「胎児は順調に発育しています」と説明でき、子宮内感染・流産可能性が高い・入院安静が必要とはいえない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "最終月経が1月1日から6日間、2月1日に人工授精し3月7日に受診した例では、人工授精日を妊娠2週0日相当とすると受診時は約6週6日であり、適切な経腟超音波所見は心拍動を認める胎芽である。胎嚢のみはより早い時期、木の葉状の子宮内膜像は妊娠所見ではなく、CRL 3.0cm（約10週前後）とBPD 3.0cm（約15週前後）は週数に対して大きすぎる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "妊娠初期の経腟超音波像で分娩予定日決定に有用な計測部位はCRL（頭殿長）である。胎嚢径は予定日決定に推奨されず、BPD・FLは妊娠12週以降の週数推定や胎児推定体重に用いる計測であり、初期の予定日決定の主役ではない。第111回G-004では③がCRLに該当する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "絨毛検査は染色体異常などの確定診断のための侵襲的検査であり、週数のずれやCRLとLMPの不一致そのものが適応にはならない。母体血糖測定や食事療法も、糖尿病や発育異常などの所見がない初期の週数修正の場面では優先される対応ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "estimated_fetal_weight",
+      "title": "胎児推定体重の計測",
+      "statements": [
+        {
+          "id": "C28",
+          "text": "日本で用いられる胎児推定体重（EFW）の篠塚式は、EFW（g）＝1.07×BPD³＋0.30×AC²×FL（各計測値はcm）であり、用いる計測は児頭大横径（BPD）・腹囲（AC）・大腿骨長（FL）の3つである。第114回F-033では①③④がこの3計測に該当する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "BPDは正中線エコーが中央に描出され、透明中隔腔と四丘体槽が見える断面で、プローブに近い側の頭蓋骨外側から対側の頭蓋骨内側まで（outer-inner法）を計測するのが日本の標準である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "ACは胃泡と臍静脈・門脈洞が見える対称な腹部横断面で、皮膚面に沿って楕円法などで計測する。ACは胎児の栄養状態を反映しやすく、EFW式ではACの2乗にFLを掛ける形で体幹部体積を推定する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "FLは大腿骨の全長が超音波ビームに直交するよう描出し、遠位骨端核を含めずに骨幹部の長さを計測する。FLはEFW式の項目であると同時に、妊娠12週以降の週数推定にも用いられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "CRLや頭囲（HC）は日本の篠塚式には含まれない。国際的によく使われるHadlock式はHC・AC・FLを用いるため、式によって項目が異なる点に注意する。EFWには原理的に10％程度の誤差が避けられず、推定誤差を理解して評価する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "LMP＋280日は28日周期・14日目排卵が前提で、周期不順や排卵遅延でずれる。CRL 14〜41mm（8〜11週）で7日以上の差があればCRLを採用し、予定日を修正する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "LMPからの予定日 vs CRLからの予定日"
+    },
+    {
+      "points": "胎嚢のみが見えるのは5週頃で、胎嚢径の平均は予定日決定に推奨されない。予定日決定は胎芽・胎児のCRLで行う。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "胎嚢径 vs CRL"
+    },
+    {
+      "points": "CRLは妊娠初期（13週6日まで、84mmまでが目安）の週数決定。BPD・FLは12週以降の週数推定と胎児推定体重に用いる。BPD 3.0cmは約15週相当で初期所見ではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "CRL vs BPD・FLの使い分け"
+    },
+    {
+      "points": "初期にCRLがLMP換算より小さい場合はまず排卵遅延による週数のずれを考え予定日を修正する。胎児発育不全は確定週数を前提に中期以降のEFWと発育経過で診断する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "CRLが小さい＝発育不全 vs 週数のずれ"
+    },
+    {
+      "points": "妊娠初期の生存は胎児心拍の確認で定義され、心拍は5〜6週頃から見える。週数に見合う胎芽に心拍がない、胎嚢のみで胎芽が出ない場合は稽留流産として初期に診断できる。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "心拍確認（生存） vs 稽留流産"
+    },
+    {
+      "points": "子宮内胎嚢は全周を筋層に囲まれる。子宮内に胎嚢・胎芽がなく付属器腫瘤や子宮外胎嚢があれば異所性妊娠を考え、初期経腟超音波で診断できる。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "子宮内妊娠 vs 異所性妊娠"
+    },
+    {
+      "points": "無脳児は頭蓋冠欠如で9週3日〜10週以降に経腟超音波で検出されうる。横隔膜ヘルニアは臓器脱出と縦隔偏位で通常18〜22週の形態スクリーニングで検出される。",
+      "sourceIds": [
+        "SRC8",
+        "SRC9"
+      ],
+      "topic": "無脳児 vs 横隔膜ヘルニアの診断時期"
+    },
+    {
+      "points": "胎盤位置の確認は18〜20週6日のスクリーニングで行い、20週で低置でも約9割は32週頃までに上がる。10週では前置胎盤と診断できない。",
+      "sourceIds": [
+        "SRC7"
+      ],
+      "topic": "前置胎盤の確定 vs 初期の低置胎盤様所見"
+    },
+    {
+      "points": "頸管無力症は第2三半期の無痛性頸管開大による妊娠維持不能で、既往と16〜24週の頸管長観察が中心。10週の超音波で診断するものではない。",
+      "sourceIds": [
+        "SRC10"
+      ],
+      "topic": "頸管無力症 vs 妊娠初期の頸管所見"
+    },
+    {
+      "points": "羊水過多は中期以降に羊水ポケット・羊水指数で評価し、嚥下障害などで明らかになるのも中期以降。10週では診断できない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC9"
+      ],
+      "topic": "羊水過多 vs 初期の羊水量"
+    },
+    {
+      "points": "絨毛膜数・羊膜数は初期判定が最も信頼でき、胎盤塊の数・隔膜の厚さ・lambda sign（2絨毛膜）とT-sign（1絨毛膜2羊膜）を用いる。2絨毛膜2羊膜は胎盤も羊膜嚢も別々である。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4"
+      ],
+      "topic": "2絨毛膜2羊膜 vs 1絨毛膜双胎の判定"
+    },
+    {
+      "points": "NT・鼻骨などの超音波所見はリスク評価であり診断ではない。確定診断は絨毛検査・羊水検査の染色体検査による。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4"
+      ],
+      "topic": "21トリソミーのスクリーニング vs 確定診断"
+    },
+    {
+      "points": "心拍数は10週頃に平均171bpmまで増えてから低下する。8週で180bpm・出血なし・心拍確認は順調な発育の説明に合致し、感染や入院安静の根拠にならない。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "胎児心拍数180bpm（8週） vs 感染・流産切迫"
+    },
+    {
+      "points": "日本の篠塚式はBPD・AC・FL（EFW＝1.07×BPD³＋0.30×AC²×FL）。Hadlock式はHC・AC・FLを用いる。CRLはどちらのEFW式にも入らない。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "篠塚式 vs Hadlock式のEFW項目"
+    }
+  ],
+  "eraConsiderations": [
+    "第111回（2017年）・第112回（2018年）時点では産婦人科診療ガイドライン産科編2017が現行で、分娩予定日決定はCQ009として扱われ、CRL 14〜41mm（8〜11週）で7日以上のずれがあればCRLを採用するという骨格は当時から共通する。2023年版でもこの考え方は維持され、2026年版案ではCQ008へ番号が繰り上がる予定である。",
+    "ACOG Committee Opinion No.700（2017年、2025年に再確認）は第111回と同年に公表され、13週6日までのCRLが最も正確で精度±5〜7日、9週未満で5日超・14週未満で7日超の差で予定日を変更するという基準を示した。第113回（2019年）・第115回（2021年）の症例は日米どちらの基準でも週数修正が正答になる。",
+    "ISUOGの11〜14週超音波ガイドラインは2013年版から2023年更新版へ改訂されたが、生存確認・胎児数と絨毛膜数判定・正確な週数決定・染色体異常スクリーニング・大奇形検出という初期超音波の目的は変わっていない。第112回（2018年）の稽留流産・異所性妊娠・2絨毛膜2羊膜性双胎が診断でき、胎児発育不全と21トリソミーが診断できないという区別は現行でも同じである。",
+    "無脳児の診断時期は境界域である。頭蓋骨骨化は11週頃から見えるようになる一方、経腟超音波による9週3日〜10週以降の検出報告があり、第111回G-031は妊娠10週で診断できるものとして無脳児を正答としている。現行実務では疑いがあれば再検・専門施設確認が前提になる点は era を問わず注意が必要である。",
+    "胎児推定体重の篠塚式（BPD・AC・FL）は日本で長年使われてきた式であり、第114回（2020年）の出題もこれに基づく。2025年に日本の新しい胎児計測基準値の研究が公表されたが、EFWの計測項目そのものは変わっていない。",
+    "第117回（2023年）の人工授精症例は、人工授精日を妊娠2週0日相当として数える計算（2月1日→3月7日は34日後で約6週6日）を問うもので、ガイドラインの版による変更はない。NIPTの認証制度整備（2022年）以降も、超音波所見やスクリーニング検査と確定診断（絨毛・羊水検査）の区別は変わっていない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "生涯研修プログラム ガイドライン解説 産科編 1）CQ009 分娩予定日（予定日）決定法については？（日本産科婦人科学会雑誌64巻2号）",
+      "url": "https://dl.ndl.go.jp/view/prepareDownload?itemId=info%3Andljp%2Fpid%2F10725665&contentNo=1",
+      "publisher": "日本産科婦人科学会（国立国会図書館デジタルコレクション）",
+      "kind": "guideline",
+      "points": "LMP＋280日が基本だが排卵遅延・記憶違いで不正確、CRL 14〜41mm（8〜11週）が予定日決定に適し7日以上のずれでCRL採用、12週以降はBPD・FL、20週以降は発育個人差に注意、人工授精日・排卵日・胚移植日の利用。fetchで全文確認済み"
+    },
+    {
+      "id": "SRC2",
+      "title": "Committee Opinion No 700: Methods for Estimating the Due Date",
+      "url": "https://journals.lww.com/greenjournal/fulltext/10.1097/aog.0000000000002046~committee-opinion-no-700-methods-for-estimating-the-due-date",
+      "publisher": "American College of Obstetricians and Gynecologists / AIUM / SMFM（Obstetrics & Gynecology）",
+      "kind": "guideline",
+      "points": "13週6日までの超音波が最も正確、CRL精度±5〜7日、胎嚢径は予定日決定に非推奨、CRL 84mm超で精度低下、9週未満5日超・14週未満7日超で予定日変更、ART由来週数の採用、22週までに確認超音波がない妊娠は週数決定不十分。fetchで全文確認済み"
+    },
+    {
+      "id": "SRC3",
+      "title": "ISUOG Practice Guidelines (updated): performance of 11–14-week ultrasound scan（Ultrasound Obstet Gynecol 2023;61:127–143）",
+      "url": "https://www.isuog.org/asset/A8D6DEE2%2D38D8%2D4D66%2D8BE3929AF48E8369/",
+      "publisher": "International Society of Ultrasound in Obstetrics and Gynecology (ISUOG)",
+      "kind": "guideline",
+      "points": "11週0日〜14週0日の初期超音波の目的は生存確認・胎児数・正確な週数決定・染色体異常スクリーニング・大奇形検出、心拍は5〜6週から見え10週平均171bpm・14週平均156bpm、子宮内妊娠の確認、絨毛膜数判定は初期が最も信頼できlambda/T-sign、NTはスクリーニング。fetchで全文確認済み"
+    },
+    {
+      "id": "SRC4",
+      "title": "Twin and triplet pregnancy: Recommendations（NICE guideline NG137）",
+      "url": "https://www.nice.org.uk/guidance/ng137/chapter/Recommendations",
+      "publisher": "National Institute for Health and Care Excellence (NICE)",
+      "kind": "guideline",
+      "points": "2絨毛膜2羊膜は胎盤と羊膜嚢が別々、絨毛膜数・羊膜数は検出時点で胎盤塊の数・羊膜の有無と厚さ・lambda/T-signで判定、14週以降の受診では最早機会に判定、CRL 45.0〜84.0mm（約11週2日〜14週1日）の時期設定、染色体異常はスクリーニングとして提示。fetchで確認済み"
+    },
+    {
+      "id": "SRC5",
+      "title": "「懐胎時期に関する証明書」記載の手引き",
+      "url": "https://www.jsog.or.jp/news/pdf/20160527_t5.pdf",
+      "publisher": "日本産科婦人科学会",
+      "kind": "society",
+      "points": "妊娠8週0日〜11週6日に超音波でCRLを計測し妊娠齢を決めること、人工授精・体外受精の情報の扱い、CRL計測値と週数表示の例（50.3mmで12週2日±1週、30.5mmで10週3日±1週など）。検索結果で存在確認、fetchは429のため未実施"
+    },
+    {
+      "id": "SRC6",
+      "title": "産婦人科検査法 14 胎児発育・胎児体重推定（日本産科婦人科学会雑誌59巻6号）",
+      "url": "https://dl.ndl.go.jp/view/prepareDownload?contentNo=1&itemId=info%3Andljp%2Fpid%2F10718279",
+      "publisher": "日本産科婦人科学会（国立国会図書館デジタルコレクション）",
+      "kind": "society",
+      "points": "日本超音波医学会推奨方式に基づく胎児計測、BPDは透明中隔腔・四丘体槽の断面でouter-inner法、EFW＝1.07×BPD³＋0.30×AC²×FLが日本超音波医学会推奨式、推定誤差10％程度は避けられない。検索結果で本文確認、fetchは429のため未実施"
+    },
+    {
+      "id": "SRC7",
+      "title": "Placenta praevia, placenta accreta and vasa praevia（患者向け情報）",
+      "url": "https://www.rcog.org.uk/media/z55dayvh/pi-placenta-praevia-placenta-accreta-and-vasa-praevia.pdf",
+      "publisher": "Royal College of Obstetricians and Gynaecologists (RCOG)",
+      "kind": "society",
+      "points": "低置胎盤・前置胎盤は20週のルーチン超音波で確認し、20週で低置でも10人中9人は再検時（32週）までに上がり、妊娠末期の前置胎盤は200人に1人、確定には経腟超音波を用いる。検索結果で本文確認、fetchは429のため未実施"
+    },
+    {
+      "id": "SRC8",
+      "title": "Acrania-exencephaly-anencephaly sequence phenotypic characterization using two- and three-dimensional ultrasound between 11 and 13 weeks and 6 days of gestation",
+      "url": "https://reference-global.com:443/article/10.15557/jou.2018.0035?tab=article",
+      "publisher": "Journal of Ultrasonography",
+      "kind": "review",
+      "points": "頭蓋骨化は11週から見えるべきこと、経腟超音波により無頭蓋系列の最早期診断は9週3日・10週以降の報告があること、11週未満では未診断例が多いこと。検索結果で本文確認、fetchは429のため未実施"
+    },
+    {
+      "id": "SRC9",
+      "title": "Prenatal Evaluation of Congenital Diaphragmatic Hernia: Prognosticating Factors",
+      "url": "https://www.thieme-connect.com/products/ejournals/abstract/10.1055/s-0045-1815532",
+      "publisher": "Journal of Fetal Medicine（Thieme）",
+      "kind": "review",
+      "points": "横隔膜ヘルニアは通常18〜22週の形態スクリーニング以降に検出され、所見は胃・腸管の胸腔内脱出、縦隔偏位、腹腔内胃泡欠如、肝脱出など。検索結果で抄録確認、fetchは429のため未実施"
+    },
+    {
+      "id": "SRC10",
+      "title": "Practice Bulletin No.142: Cerclage for the Management of Cervical Insufficiency",
+      "url": "https://ecommunity.libguides.com/ld.php?content_id=82557208",
+      "publisher": "American College of Obstetricians and Gynecologists",
+      "kind": "guideline",
+      "points": "頸管不全は第2三半期に陣痛なしに妊娠を維持できない状態で、診断は第1三半期後の無痛性頸管開大と第2三半期（通常24週未満）の妊娠排出の既往に基づき、頸管長観察は16〜24週。検索結果で本文確認、fetchは429のため未実施"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

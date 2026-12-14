@@ -1,0 +1,565 @@
+{
+  "conceptId": "metastatic-bone-tumor",
+  "nameJa": "転移性骨腫瘍",
+  "nameEn": "Metastatic Bone Tumor (Bone Metastases)",
+  "questionIds": [
+    "medical-111-A-032",
+    "medical-111-G-049",
+    "medical-112-F-050",
+    "medical-114-F-009"
+  ],
+  "sections": [
+    {
+      "type": "overview_and_diagnosis",
+      "title": "病態・好発部位・診断の要点",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "骨転移は乳癌・前立腺癌・肺癌・腎癌などで頻度が高く、体軸骨格（脊椎・骨盤・肋骨）と近位長管骨に好発する。疼痛、病的骨折、脊髄圧迫、高カルシウム血症が骨関連事象として生活機能と予後を損なう。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "腫瘍細胞が骨微小環境でRANKLを介して破骨細胞を活性化すると骨吸収が進み、骨から放出される増殖因子がさらに腫瘍増殖を促す悪循環が生じる。これが溶骨性病変と骨修飾薬の標的の基盤である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "骨転移の画像型は溶骨型・造骨型・混合型に分かれる。前立腺癌は造骨型が多いが骨吸収も亢進しており、造骨型でも病的骨折や骨関連事象は起こる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "単純X線は感度が低く、骨梁部の破壊は病変が大きく骨塩量がかなり失われてから見える。一方、骨シンチグラフィは反応性骨形成を捉えてX線より早く異常集積を示すことが多いが、多発性骨髄腫では集積しにくい。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "CTは骨破壊・硬化と軟部組織進展の描出に優れ、MRIは骨髄内腫瘍と脊髄圧迫の評価に必須である。脊椎転移が疑われ神経症状がある場合は全脊椎MRIを緊急に行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "原発不明、多重癌、画像所見が非典型的で診断が治療を左右する場合は骨生検による病理確認が必要である。既知の進行癌で多発骨病変が典型的であれば生検を省略できることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "impending_pathologic_fracture",
+      "title": "長管骨の切迫骨折と初期対応",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "荷重時痛から安静時痛へ進む大腿部痛と近位大腿骨の溶骨性病変・皮質破壊は切迫骨折を示唆する。初期対応の第一は患肢の免荷（荷重制限）であり、松葉杖・車椅子などで体重負荷を避けて病的骨折を防ぐことである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "Mirelsスコアは部位・痛み・病変型・大きさ（皮質に対する割合）を各1〜3点で評価する長管骨専用の骨折リスク指標である。転子部周囲、下肢、溶骨型、皮質の2/3超、機能時痛ほど高得点になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "Mirelsスコア9点以上では予防的内固定が強く考慮され、7点以下では放射線治療と薬物療法で経過をみることが多い。8点は境界域で臨床判断により予防的固定を検討する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "荷重痛、長軸方向3cm以上の転移巣、周径50%以上の骨皮質欠損、大腿骨内側荷重部の病変、Mirelsスコア9点以上のいずれかは切迫骨折の手術適応を考える目安になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "切迫骨折への予防的手術は病的骨折後の手術より出血量・入院期間・機能回復の面で有利なことが多い。内固定と人工関節・人工骨幹置換は部位、骨破壊の程度、予後で選択される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "装具・副子・松葉杖は疼痛軽減と患部保護の補助になるが、近位大腿骨病変では外固定だけでは股関節への荷重を十分に遮断できない。免荷の代替にはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "発熱や炎症反応の上昇がなく溶骨性病変が主体の疼痛では、骨髄炎を前提とした抗菌薬投与は初期対応にならない。感染が疑われる所見がある場合にのみ培養と抗菌薬を並行して考える。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "spinal_metastasis_and_rehabilitation",
+      "title": "脊椎転移・脊髄圧迫と生活管理",
+      "statements": [
+        {
+          "id": "C14",
+          "text": "癌患者に増悪する背部・頸部痛と新規のしびれ、筋力低下、歩行障害、膀胱直腸障害が現れたら転移性脊髄圧迫を疑う腫瘍学的緊急事態である。疼痛のみの段階で捉えることが神経機能温存の鍵になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "神経症状を伴う脊髄圧迫が疑われる場合は全脊椎MRIをできるだけ早く、遅くとも24時間以内に行い、脊椎安定性と手術適応を多職種で評価する。単純X線で脊椎転移や脊髄圧迫を除外してはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "神経症状のある転移性脊髄圧迫ではデキサメタゾン16mgをできるだけ早く投与し、手術または放射線治療を待つ間は16mg/日を続けてから漸減する。神経症状のない脊椎転移への一律投与は行わない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "脊髄圧迫に対する手術（後方除圧である椎弓切除を含む減圧と、必要に応じた固定）は、単一レベルで予後と全身状態が許す症例で歩行機能の温存に有利であり、術後放射線治療と組み合わせる。放射線感受性の高い腫瘍や多発レベル、予後不良例では放射線治療が中心になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "脊椎不安定性は部位（C7〜T2などの移行部で高い）、機械的疼痛、溶骨性病変、椎体圧潰、アライメント異常、後方要素浸潤で評価する（SINS）。不安定性が疑われれば安静と体位管理を優先し、安定性が確認できれば段階的に座位・荷重を進める。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "装具は病変レベルに合わせて選ぶ。頸椎病変には頸椎カラー等の頸部支持が候補であり、腰痛も腰椎病変もない患者への腰椎コルセットは病変部を支持しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "骨転移患者でも、骨折リスクを評価したうえでのリハビリテーションと運動はADL・QOLの改善と廃用予防に有益である。ただし病変骨への衝撃荷重（ジャンプなど）や、病変のある上肢で体重を支える動作は病的骨折の危険があるため避ける。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC7",
+            "SRC11"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pain_and_opioids",
+      "title": "骨転移痛とオピオイド管理",
+      "statements": [
+        {
+          "id": "C21",
+          "text": "がん疼痛では痛みの原因評価が先行する。脊髄圧迫、骨折・切迫骨折、感染症など腫瘍学的緊急事態が痛みの原因でありうるため、鎮痛薬の調整だけで済ませず原因病態への対応を並行する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "非オピオイド鎮痛薬で不十分な中等度以上のがん疼痛にはオピオイドを開始する。コデインやトラマドールは弱オピオイドで鎮痛効果に上限があり、強い痛みではモルヒネ・オキシコドンなどの強オピオイドが望ましい。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "強オピオイド（オキシコドン等）で持続痛が緩和されていない場合は、副作用がなければ定期投与量を増量する。副作用がある場合や効果不十分な場合はオピオイドローテーション（スイッチング）を検討する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "すでに強オピオイドを使用している患者へ弱オピオイドであるリン酸コデインを追加しても、増量やローテーションに代わる鎮痛の上乗せは期待できず、便秘・悪心・眠気などの副作用だけが増えうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "突出痛にはレスキュー薬を用い、定時薬の切れ目の痛みでは定期投与量の増量や間隔短縮を行う。骨転移痛では非オピオイド鎮痛薬の併用、骨修飾薬、放射線治療、神経ブロックも病態に応じて組み合わせる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "新規の神経症状を伴う疼痛増悪は、単なる鎮痛不足ではなく脊髄・神経根圧迫の進行を示しうる。オピオイド調整と並行して画像評価と除圧・照射の適否判断が要る。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "radiotherapy_bone_modifying_agents_hypercalcemia",
+      "title": "放射線治療・骨修飾薬・高カルシウム血症",
+      "statements": [
+        {
+          "id": "C27",
+          "text": "四肢など非脊椎の有症状骨転移に対する緩和的放射線治療で最も期待される効果は疼痛緩和である。全体の奏効率は7〜8割程度で、完全な疼痛消失は約3分の1にみられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "緩和照射は局所病変への治療であり、病変の根治や遠隔転移の抑制を目的としない。骨転移治療の目的は原則として症状緩和と骨関連事象の予防であり、根治が現実的なのは一部の腫瘍に限られる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "放射線治療で病的骨折を確実に予防できるわけではない。皮質破壊の大きい大腿骨病変など切迫骨折では、照射の前に免荷と予防的固定の要否を判断する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "非脊椎骨転移の緩和照射では8Gy単回、20Gy/5回、24Gy/6回、30Gy/10回などが標準分割で、疼痛緩和効果は分割間で大きく変わらない。単回照射では再照射の頻度が高くなる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "ビスホスホネートやデノスマブなどの骨修飾薬は骨関連事象の発生を減らし、高カルシウム血症の治療にも用いられる。ただし機械的な骨強度を即座に回復させるものではなく、切迫骨折の免荷や固定の代替にはならない。顎骨壊死・低カルシウム血症・腎障害に注意し、開始前に歯科評価とカルシウム・腎機能の確認が要る。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "悪性腫瘍に伴う高カルシウム血症は緊急治療の対象で、補液と静注ビスホスホネートまたはデノスマブが基本である。血清カルシウム14mg/dL超の重症例ではカルシトニンの併用が提案される。局所の放射線治療は高カルシウム血症の是正手段ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "副甲状腺ホルモン製剤（テリパラチド）は原発性悪性骨腫瘍・転移性骨腫瘍のある患者と高カルシウム血症の患者には禁忌である。骨形成促進を狙って転移性骨腫瘍へ投与してはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "近位大腿骨の溶骨性病変では荷重そのものが骨折の引き金になるため免荷が初期対応の核である。外固定・装具は保護の補助にはなるが股関節荷重を遮断できず単独では不十分。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ],
+      "topic": "免荷 vs 外固定のみ（近位大腿骨）"
+    },
+    {
+      "points": "骨修飾薬は骨関連事象を中長期に減らす薬であり、投与直後に骨が強くなるわけではない。切迫骨折ではまず免荷し、診断確定後に腎機能・カルシウム・歯科評価を経て開始を検討する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "免荷 vs ビスホスホネート即時投与"
+    },
+    {
+      "points": "発熱・炎症反応上昇がなく皮質破壊を伴う溶骨性病変と進行する荷重時痛は切迫骨折を考える。抗菌薬は感染所見がある場合の治療で、腫瘍性骨破壊への初期対応ではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "溶骨性病変 vs 骨髄炎（抗菌薬）"
+    },
+    {
+      "points": "ビスホスホネート・デノスマブは骨吸収を抑えて骨関連事象を減らす。テリパラチドは骨粗鬆症薬であり、転移性骨腫瘍と高カルシウム血症では禁忌。方向が逆の薬剤を取り違えない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC9"
+      ],
+      "topic": "骨修飾薬 vs 副甲状腺ホルモン製剤"
+    },
+    {
+      "points": "9点以上は予防的内固定を強く考慮、7点以下は放射線治療と薬物療法が中心、8点は境界域。部位・痛み・病変型・大きさの4要素で決まり、脊椎には適用できない。",
+      "sourceIds": [
+        "SRC6",
+        "SRC8"
+      ],
+      "topic": "Mirels 9点以上 vs 7点以下"
+    },
+    {
+      "points": "伝い歩きができ排泄機能が保たれている患者を一律にベッド上排泄にすると廃用とQOL低下を招く。安定性評価と介助・環境調整のうえでトイレ排泄の維持を目指す。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4",
+        "SRC7"
+      ],
+      "topic": "ベッド上排泄 vs トイレ排泄の維持"
+    },
+    {
+      "points": "装具は病変レベルに一致して初めて意味を持つ。第7頸椎転移に腰椎コルセットは無効で、支持が要るなら頸椎カラー等を専門的に判断する。",
+      "sourceIds": [
+        "SRC4",
+        "SRC12"
+      ],
+      "topic": "腰椎コルセット vs 頸椎病変への支持"
+    },
+    {
+      "points": "骨転移患者の運動自体は有益でありうるが、衝撃荷重であるジャンプは脊椎・下肢病変への病的骨折リスクがある。運動は骨折リスク評価と監督のもとで処方する。",
+      "sourceIds": [
+        "SRC7",
+        "SRC11"
+      ],
+      "topic": "ジャンプ運動 vs 評価に基づく運動療法"
+    },
+    {
+      "points": "上腕骨近位端に転移がある側の上肢で立ち上がりや起き上がりの体重支持をすると病的骨折の危険がある。健側上肢と下肢・介助・手すりの使い方を工夫し、病変側上肢には荷重させない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6",
+        "SRC7"
+      ],
+      "topic": "病変側上肢での支持 vs 患肢保護"
+    },
+    {
+      "points": "右上腕骨近位端転移では右側臥位から右上肢で押して起き上がる動作が病変部へ荷重と捻転をかける。左側臥位やベッドギャッチアップなど患側上肢を使わない起居動作を選ぶ。",
+      "sourceIds": [
+        "SRC1",
+        "SRC7"
+      ],
+      "topic": "右側臥位からの起き上がり vs 患側を避ける起居動作"
+    },
+    {
+      "points": "強オピオイド使用中の持続痛には定期量の増量、副作用や効果不十分ではローテーションが定石である。弱オピオイドのコデイン追加は上限のある鎮痛しか上乗せできず不適切。",
+      "sourceIds": [
+        "SRC5"
+      ],
+      "topic": "オキシコドン増量・ローテーション vs コデイン追加"
+    },
+    {
+      "points": "単一レベルで全身状態と予後が許す脊髄圧迫では減圧手術＋術後照射が歩行温存に有利な場合がある。放射線感受性腫瘍・多発病変・手術不適例では照射が中心。両者は症例選択で使い分ける。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3",
+        "SRC4"
+      ],
+      "topic": "椎弓切除術 vs 放射線治療のみ（脊髄圧迫）"
+    },
+    {
+      "points": "緩和照射は照射野内の疼痛を和らげる局所治療である。病変根治や遠隔転移抑制は期待できず、全身治療と骨修飾薬が担う領域である。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "放射線治療の疼痛緩和 vs 根治・遠隔転移抑制"
+    },
+    {
+      "points": "照射後も骨折は起こりうるため、切迫骨折では照射前に免荷と予防的固定を判断する。疼痛が和らいでも骨強度が戻ったとは限らない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ],
+      "topic": "放射線治療 vs 病的骨折予防（固定）"
+    },
+    {
+      "points": "高カルシウム血症は全身の代謝異常であり補液と静注ビスホスホネートまたはデノスマブ、重症例ではカルシトニン併用で治療する。四肢病変への局所照射では是正できない。",
+      "sourceIds": [
+        "SRC10",
+        "SRC2"
+      ],
+      "topic": "高カルシウム血症是正：補液＋骨修飾薬 vs 局所照射"
+    }
+  ],
+  "eraConsiderations": [
+    "第111回（2017年）・第112回（2018年）・第114回（2020年）の出題は、骨転移診療ガイドライン初版（2015年）前後の標準に基づく。免荷、装具、放射線治療による疼痛緩和、弱オピオイド追加の不適切さといった結論は現行でも変わらない。",
+    "骨転移診療ガイドラインは2022年に改訂第2版が発刊され、骨修飾薬の長期使用やリハビリテーションの知見が追加された。切迫骨折の手術適応の目安（荷重痛、長軸3cm以上、皮質欠損50%以上、Mirels 9点以上など）はこの改訂を反映した学会資料でも示されている。",
+    "ASTROの骨転移緩和照射ガイドラインは2024年に更新され、従来分割に加えて条件を満たす症例での定位放射線治療（SBRT）が条件付きで推奨された。ただし四肢骨転移への通常緩和照射の主目的が疼痛緩和である点は不変である。",
+    "NICE NG234（2023年）は脊髄圧迫の緊急経路（24時間以内のMRI、デキサメタゾン16mg、安定性評価と段階的離床）を明文化した。安静一辺倒ではなく、安定性確認後の早期離床とリハビリテーションを重視する方向に進んでいる。",
+    "がん疼痛の薬物療法はWHO三段階ラダーの機械的適用から、痛みの強さに応じた強オピオイド早期導入も許容する方向へ移った。ただし強オピオイド使用中へ弱オピオイドを追加しないという原則は変わらない。",
+    "骨転移患者の運動療法は、骨折リスク評価と監督を前提に安全性と機能改善が報告されるようになった。一方で衝撃荷重や病変骨への体重支持を避けるという生活指導の核は維持される。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Diagnosis and treatment of bone metastasis: comprehensive guideline of the Japanese Society of Medical Oncology, Japanese Orthopedic Association, Japanese Urological Association, and Japanese Society for Radiation Oncology",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5070259/",
+      "publisher": "Japanese Society of Medical Oncology / Japanese Orthopedic Association / Japanese Urological Association / Japanese Society for Radiation Oncology (ESMO Open)",
+      "kind": "guideline",
+      "points": "脊髄圧迫と高カルシウム血症は緊急治療対象。長管骨切迫骨折への手術、装具・副子・松葉杖、外照射による疼痛緩和（59〜73%）と骨折予防が確実でないこと、骨修飾薬の骨関連事象抑制と顎骨壊死等の注意、リハビリテーションのADL・QOL改善。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Bone health in cancer: ESMO Clinical Practice Guidelines",
+      "url": "https://www.annalsofoncology.org/article/S0923-7534(20)39995-6/fulltext",
+      "publisher": "European Society for Medical Oncology (Annals of Oncology)",
+      "kind": "guideline",
+      "points": "骨転移の頻度と骨関連事象、RANKLを介する骨吸収の悪循環、単純X線・骨シンチグラフィ・CT・MRIの役割、治療目的は症状緩和と骨関連事象予防で根治は例外的、局所照射の疼痛奏効率70〜80%、骨修飾薬の骨関連事象減少と高カルシウム血症治療。"
+    },
+    {
+      "id": "SRC3",
+      "title": "External Beam Radiation Therapy for Palliation of Symptomatic Bone Metastases: An ASTRO Clinical Practice Guideline",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38788923/",
+      "publisher": "American Society for Radiation Oncology (Practical Radiation Oncology)",
+      "kind": "guideline",
+      "points": "有症状骨転移への緩和照射は疼痛管理に推奨。脊髄圧迫では手術＋術後照射とデキサメタゾン、非脊椎病変の標準分割は8Gy単回・20Gy/5回・24Gy/6回・30Gy/10回。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Spinal metastases and metastatic spinal cord compression (NG234): Recommendations",
+      "url": "https://www.nice.org.UK/guidance/ng234/chapter/Recommendations",
+      "publisher": "National Institute for Health and Care Excellence",
+      "kind": "guideline",
+      "points": "神経症状のある脊髄圧迫疑いでは24時間以内の全脊椎MRI、単純X線で除外しない、デキサメタゾン16mg、脊椎不安定性に応じた固定と段階的離床、装具・リハビリテーションと退院計画。"
+    },
+    {
+      "id": "SRC5",
+      "title": "がん診療ガイドライン 疼痛管理 治療ガイドライン",
+      "url": "http://www.jsco-cpg.jp/guideline/23.html",
+      "publisher": "日本臨床腫瘍学会",
+      "kind": "guideline",
+      "points": "痛みの原因評価と腫瘍学的緊急事態の鑑別、コデインは弱オピオイドで効果に上限があり強い痛みでは強オピオイドが望ましいこと、持続痛への増量・オピオイドスイッチング、突出痛へのレスキュー薬、骨転移痛への骨修飾薬検討。"
+    },
+    {
+      "id": "SRC6",
+      "title": "In Brief: Classifications in Brief: Mirels' Classification: Metastatic Disease in Long Bones and Impending Pathologic Fracture",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3049613/",
+      "publisher": "Clinical Orthopaedics and Related Research (PMC)",
+      "kind": "review",
+      "points": "Mirelsスコアの4要素（部位・大きさ・病変型・痛み）と閾値（9点以上で予防的固定、7点以下は照射と薬物療法、8点は臨床判断）、溶骨型と皮質破壊・機能時痛で骨折率が高いこと、脊椎には適用できないこと。"
+    },
+    {
+      "id": "SRC7",
+      "title": "がんのリハビリテーションガイドライン (Guidelines for Cancer Rehabilitation)",
+      "url": "http://www.jarm.or.jp/wp-cntpnl/wp-content/uploads/2017/05/member_publication_isbn9784307750356-1.pdf",
+      "publisher": "日本リハビリテーション医学会",
+      "kind": "guideline",
+      "points": "転移性骨腫瘍の病的骨折リスク予測、骨転移患者へのリハビリテーションと補装具、放射線療法・骨修飾薬とADL・QOL・骨関連事象に関するCQ体系。荷重部病変では骨折リスク評価に基づく目標設定が必要。"
+    },
+    {
+      "id": "SRC8",
+      "title": "症例相談をする前の確認事項（2022年骨転移ガイドラインより改変）",
+      "url": "https://www.jsfr.jp/download/pathologic_fracture/2022_bone_metastases.pdf",
+      "publisher": "日本整形外傷学会 病的骨折委員会",
+      "kind": "society",
+      "points": "切迫骨折の手術適応目安：荷重痛、長軸3cm以上の転移巣、周径50%以上の骨皮質欠損、大腿骨内側荷重部病変、Mirelsスコア9点以上。骨接合後は原則として放射線照射を行う。"
+    },
+    {
+      "id": "SRC9",
+      "title": "テリボン皮下注28.2μgオートインジェクター（テリパラチド酢酸塩）添付文書",
+      "url": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/100898_2439401G1024_1_03",
+      "publisher": "医薬品医療機器総合機構（PMDA）",
+      "kind": "official",
+      "points": "禁忌：原発性の悪性骨腫瘍もしくは転移性骨腫瘍のある患者、高カルシウム血症の患者、骨肉腫リスクの高い患者。効能は骨折危険性の高い骨粗鬆症。"
+    },
+    {
+      "id": "SRC10",
+      "title": "Hypercalcemia Guideline Resources: Treatment of Hypercalcemia of Malignancy in Adults",
+      "url": "https://support.endocrine.org/clinical-practice-guidelines/hypercalcemia",
+      "publisher": "Endocrine Society",
+      "kind": "guideline",
+      "points": "悪性腫瘍に伴う高カルシウム血症では静注ビスホスホネートまたはデノスマブを推奨。血清カルシウム14mg/dL超の重症例ではカルシトニン併用を提案し、カルシトニンは48〜72時間に限る。"
+    },
+    {
+      "id": "SRC11",
+      "title": "Exercise Intervention for Bone Metastasis: Safety, Efficacy and Method of Delivery",
+      "url": "https://www.mdpi.com/2072-6694/15/6/1786",
+      "publisher": "Cancers (MDPI)",
+      "kind": "review",
+      "points": "骨転移患者の運動介入26試験のスコーピングレビュー。有酸素・抵抗運動で機能・筋力・心肺機能の改善がみられ、重篤な有害事象は少なく骨転移関連とは考えにくかった。安全性スクリーニングとしてSINSや骨痛評価が用いられた。"
+    },
+    {
+      "id": "SRC12",
+      "title": "Guidelines for Assessment of Spinal Stability",
+      "url": "https://www.Christie.nhs.uk/media/2khh5xrx/guidelines-for-assessment-of-spinal-stability-dec-2024-final.pdf",
+      "publisher": "The Christie NHS Foundation Trust / Salford Hospitals NHS Trust",
+      "kind": "guideline",
+      "points": "脊椎安定性は部位（C7〜T2等の移行部で不安定性リスクが高い）、腫瘍浸潤範囲、溶骨性病変、圧潰・アライメントで評価し、SINS 0〜6安定・7〜12不確定・13〜18不安定。頸椎病変では硬性カラーの検討、安定性確認後の早期離床。"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

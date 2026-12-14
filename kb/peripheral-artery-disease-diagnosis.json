@@ -1,0 +1,562 @@
+{
+  "conceptId": "peripheral-artery-disease-diagnosis",
+  "nameJa": "閉塞性動脈硬化症の診断・ABI",
+  "nameEn": "Diagnosis of Peripheral Artery Disease and Ankle-Brachial Index",
+  "questionIds": [
+    "medical-111-A-042",
+    "medical-111-F-028",
+    "medical-113-E-046",
+    "medical-116-A-033",
+    "medical-120-A-031"
+  ],
+  "sections": [
+    {
+      "type": "concept_risk",
+      "title": "概念・危険因子・疫学",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "閉塞性動脈硬化症は下肢末梢動脈疾患（PAD／LEAD）の代表で、粥状硬化による下肢動脈の狭窄・閉塞が歩行時の筋虚血を来す。冠動脈・脳血管病変を合併しやすく、全身の動脈硬化として評価する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "危険因子は高齢、喫煙、糖尿病、高血圧、脂質異常症、慢性腎臓病・透析である。複数が重なる高齢男性の歩行時下肢痛ではまず血管性を疑う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "わが国では高齢化、糖尿病・透析患者の増加に伴い末梢動脈疾患患者は増加傾向にある。潜在患者も多く、症状が軽い段階で見逃されやすい。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "無症候性PADも少なくない。症状の有無だけで除外せず、危険因子・脈拍異常・創傷治癒遅延があればABIで客観的に確認する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "claudication_differential",
+      "title": "間欠性跛行と鑑別",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "間欠性跛行は、一定距離の歩行で下腿などに疼痛・疲労感が出現し、立ち止まって休むと軽快して再び歩ける症状である。歩行可能距離が徐々に短くなる経過も典型的である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC7",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "血管性跛行は再現性のある歩行距離で出現し、姿勢によらず安静で軽快する。冷感、脈拍減弱・消失、皮膚色調変化、ABI低下を伴えば血管性が強く示唆される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC11",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "神経性間欠性跛行の代表は腰部脊柱管狭窄症で、立位・歩行で悪化し、座位や前屈（腰椎屈曲）で軽快する。歩行距離は変動しやすく、脈拍とABIは通常保たれる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "血管性と神経性は高齢者で合併しうるため、一方の所見で他方を完全には否定できない。ABI低下があれば少なくともPADの存在は客観的に支持される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC11",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "急性下肢虚血は突然の強い疼痛、蒼白、冷感、脈拍消失、感覚・運動障害を来す救急病態で、数か月〜年単位で歩行距離が短くなる慢性経過の間欠性跛行とは区別する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "staging_clti",
+      "title": "重症度分類とCLTI",
+      "statements": [
+        {
+          "id": "C10",
+          "text": "Fontaine分類はI度：無症状、II度：間欠性跛行、III度：安静時疼痛、IV度：潰瘍・壊疽である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "安静時疼痛や潰瘍・壊疽を伴う高度慢性下肢虚血は包括的高度慢性下肢虚血（CLTI）と呼ばれ、従来の重症下肢虚血（CLI）概念を実臨床に合わせて整理した用語である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "両側下腿痛が100m程度で出現し、足趾尖の安静時疼痛と暗赤色変色、後脛骨動脈触知不能を伴う場合は、単なる跛行を超えて左下肢の高度虚血（Fontaine III度相当、CLTI）を考える。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "CLTIでは足関節血圧50mmHg未満、足趾血圧30mmHg未満、経皮酸素分圧30mmHg未満などが高度虚血の血行動態指標になる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "abi",
+      "title": "ABIの測定と解釈・四肢血圧表の読み方",
+      "statements": [
+        {
+          "id": "C14",
+          "text": "ABI（足関節上腕血圧比）は、各下肢について足背動脈・後脛骨動脈の高い方の収縮期血圧を、両上腕収縮期血圧の高い方で割って求める。左右別々に評価する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "安静時ABIは0.90以下が異常でPADの診断基準となり、0.91〜0.99は境界域、1.00〜1.40が正常域である。国試表記で基準0.9以上とあっても、0.90以下は異常側に読む。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "通常、下肢血圧は上腕血圧と同等かやや高い。症状のある側の足関節血圧だけが大きく低下し、対側が保たれていれば片側性PADのパターンである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "両側の足関節血圧がともに低下していれば両側性病変であり、より低い側がより高度虚血である。安静時疼痛のある側は著明な低値（ABI 0.3前後など）を示すことが期待される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "上腕血圧の左右差が大きい場合は鎖骨下動脈狭窄など上肢側病変を疑い、ABIの分母には高い方の上腕血圧を用いる。低い上腕血圧を分母にするとABIを過大評価する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "糖尿病・慢性腎臓病・透析では中膜石灰化で動脈が圧迫されにくくなり、ABIが1.40を超える、あるいは偽性に正常化することがある。その場合は足趾血圧・足趾上腕血圧比（TBI、0.70以下で異常）やドプラ波形で評価する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC5",
+            "SRC6",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "労作時症状があるのに安静時ABIが正常・境界域なら、運動負荷後ABIが診断に有用である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "anatomy_imaging",
+      "title": "病変部位の解剖と画像検査",
+      "statements": [
+        {
+          "id": "C21",
+          "text": "下肢への主幹は、総腸骨動脈→外腸骨動脈→総大腿動脈→浅大腿動脈→膝窩動脈→前脛骨動脈・後脛骨動脈・腓骨動脈と連続する。内腸骨動脈は主に骨盤内臓器・骨盤壁を栄養し、下肢主幹ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "総大腿動脈は浅大腿動脈と大腿深動脈に分かれる。浅大腿動脈が膝窩動脈へ続く主幹であり、大腿深動脈は大腿後面・筋群への枝で側副路として重要だが主幹の連続ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "腓骨動脈は膝下で後脛骨動脈系から分かれる下腿の枝であり、大腿部・骨盤部の血管造影でステントが留置される主幹病変の部位としては位置が合わない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "血管造影では血管の連続性と分岐を追って部位を同定する。骨盤部で大動脈分岐直後の病変は総腸骨動脈、大腿部を縦走して膝窩へ向かう主幹病変は浅大腿動脈と読む。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC12",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "病変局在の評価には下肢動脈エコー（ドプラ）、CT血管造影、MR血管造影、カテーテル血管造影が用いられ、血行再建を計画する場合に解剖学的評価を行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "透析中など長期透析の終末期腎障害、eGFR 30未満の慢性腎不全、急性腎不全では、腎性全身性線維症（NSF）の懸念からガドリニウム造影剤の使用を避け、他の検査法で代替することが望ましい。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "NSFはガドリニウム造影剤投与後に皮膚の腫脹・硬化・疼痛を来し、進行すると四肢関節拘縮を生じうる疾患で、確立した治療法がない。透析患者に安易にガドリニウム造影MRIを予定するのは誤りである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9",
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "保存的治療と血行再建",
+      "statements": [
+        {
+          "id": "C28",
+          "text": "保存的治療の柱は禁煙、脂質低下療法（スタチン）、血圧・糖尿病管理、構造化された運動療法（歩行訓練）である。症状だけでなく心筋梗塞・脳卒中予防も目的になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC5",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "症候性PADの抗血栓療法の基本はアスピリンまたはクロピドグレルによる抗血小板薬単剤療法である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "心房細動など別の適応がないPAD患者に、ワルファリンなど治療域の経口抗凝固療法を心血管・下肢イベント予防目的で用いるべきではない。保存的治療としてワルファリン投与を挙げるのは誤りである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "抗凝固薬が正当化されるのは心房細動などの別適応がある場合であり、その場合もPAD自体の治療として抗血小板薬の要否は別に判断する。低用量リバロキサバン＋アスピリンは現代の選択肢だが、ワルファリンとは別物である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "血行再建には血管内治療（バルーン拡張・ステント留置など）と外科的血行再建術（バイパス術など）があり、病変部位・範囲と患者背景で選択する。CLTIでは救肢のため血行再建が重要で、跛行では保存的治療で不十分な場合に症状・機能改善目的で検討する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "血管性跛行 vs 神経性跛行",
+      "points": "血管性は一定距離で再現し安静で軽快、脈拍減弱・ABI低下を伴う。神経性（腰部脊柱管狭窄症）は座位・前屈で軽快し歩行距離が変動、ABIは保たれる。",
+      "sourceIds": [
+        "SRC11"
+      ]
+    },
+    {
+      "topic": "Fontaine II度 vs III度",
+      "points": "II度は間欠性跛行のみ、III度は安静時疼痛。安静時疼痛が出たらCLTIとして扱い、足関節血圧の著明低下が期待される。",
+      "sourceIds": [
+        "SRC8",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "ABI異常 vs 正常",
+      "points": "0.90以下が異常（PAD）、0.91〜0.99境界域、1.00〜1.40正常、1.40超は非圧縮性でTBI等が必要。",
+      "sourceIds": [
+        "SRC3",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "片側性 vs 両側性PADの血圧表",
+      "points": "症状側だけ足関節血圧が低いのが片側性、両側とも低く重症側がさらに低いのが両側性。症状と左右を必ず照合する。",
+      "sourceIds": [
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "上腕血圧左右差の意味",
+      "points": "大きな左右差は鎖骨下動脈病変など上肢側の問題を示唆する。ABI分母は高い方の上腕血圧。",
+      "sourceIds": [
+        "SRC3",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "浅大腿動脈 vs 大腿深動脈",
+      "points": "浅大腿動脈が膝窩へ続く主幹、大腿深動脈は大腿筋群への枝で側副路。主幹ステントの部位は浅大腿動脈。",
+      "sourceIds": [
+        "SRC12"
+      ]
+    },
+    {
+      "topic": "総腸骨動脈 vs 内腸骨動脈",
+      "points": "総腸骨動脈は外・内腸骨動脈に分かれる下肢血流の入口。内腸骨動脈は骨盤内を栄養し下肢主幹ではない。骨盤部造影の主幹病変は総腸骨動脈。",
+      "sourceIds": [
+        "SRC12"
+      ]
+    },
+    {
+      "topic": "腓骨動脈 vs 大腿部主幹",
+      "points": "腓骨動脈は膝下の下腿枝。大腿部・骨盤部の造影で示される主幹病変とは位置が異なる。",
+      "sourceIds": [
+        "SRC12"
+      ]
+    },
+    {
+      "topic": "ABI偽正常（石灰化） vs 真の正常",
+      "points": "糖尿病・透析では中膜石灰化でABIが高く出る。症状が強いのにABI正常ならTBI・足趾血圧・波形で再評価する。",
+      "sourceIds": [
+        "SRC3",
+        "SRC6",
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "ガドリニウム造影MRI vs 代替検査（透析）",
+      "points": "長期透析ではNSF懸念からガドリニウム造影を避け、エコーや非造影MRAなど代替を優先する。やむを得ない場合のみ慎重に検討する。",
+      "sourceIds": [
+        "SRC9",
+        "SRC10"
+      ]
+    },
+    {
+      "topic": "抗血小板薬 vs ワルファリン",
+      "points": "症候性PADの基本は抗血小板薬単剤。別適応のないワルファリン等の治療域抗凝固は用いない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "抗凝固の別適応あり vs なし",
+      "points": "心房細動があれば抗凝固はその適応で正当化される。PAD自体の保存的治療としてワルファリンを挙げるのは誤り。",
+      "sourceIds": [
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "血管内治療 vs 外科的血行再建",
+      "points": "血管内治療はバルーン・ステント等のカテーテル治療、外科的血行再建はバイパス術など。侵襲的治療は外科手術だけではない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "慢性跛行・CLTI vs 急性下肢虚血",
+      "points": "慢性は月〜年単位で歩行距離が短縮し安静時疼痛へ進む。急性は突然の疼痛・蒼白・冷感・脈拍消失・感覚運動障害で救急対応。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第111回（2017年）・第113回（2019年）時点では末梢閉塞性動脈疾患の治療ガイドライン2015年改訂版が現行で、間欠性跛行・ABI 0.9以下・Fontaine分類という骨格は現行と共通する。",
+    "2022年改訂版末梢動脈疾患ガイドライン（JCS/JSVS）でCLTI用語と診断・治療アルゴリズムが整理され、第116回（2022年）以降の出題はこの枠組みと整合する。2025年にフォーカスアップデート版が発行された。",
+    "2024年ACC/AHAおよびESCガイドラインでもABI 0.90以下が診断基準、1.40超は非圧縮性でTBI等を用いる点、症候性PADへの抗血小板薬単剤、別適応のない治療域抗凝固の不推奨は共通する。",
+    "低用量リバロキサバン＋アスピリンは2024年ガイドラインで推奨される現代的選択肢だが、ワルファリン投与が保存的治療として正しくなるわけではない。第120回（2026年）でも誤りはワルファリンの側である。",
+    "ガドリニウム造影剤については、腎障害患者向けガイドラインが2024年に第3版へ改訂され、現在日本で使える製剤では透析患者でもNSFリスクは非常に低いとされる一方、長期透析・eGFR 30未満・急性腎不全では使用を避け代替を優先する方針は維持されている。第116回（2022年）の「透析患者にガドリニウム造影MRIを予定するのは誤り」という判断はこの方針で説明できる。",
+    "わが国のPAD増加は高齢化・糖尿病・透析患者増加を背景とする疫学として一貫して述べられており、第120回の「最近増加傾向」は時代によらず正しい。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "2022年改訂版 末梢動脈疾患ガイドライン（JCS/JSVS 2022 Guideline on the Management of Peripheral Arterial Disease）",
+      "url": "https://www.j-circ.or.jp/cms/wp-content/uploads/2022/03/JCS2022_Azuma.pdf",
+      "publisher": "日本循環器学会／日本血管外科学会",
+      "kind": "guideline",
+      "points": "PAD/LEADの診断・ABI・CLTI用語・保存的治療と血行再建の日本ガイドライン。2025年フォーカスアップデートの引用文献としてURLを確認"
+    },
+    {
+      "id": "SRC2",
+      "title": "2025年JCS/JSVSガイドライン フォーカスアップデート版 末梢動脈疾患",
+      "url": "https://www.j-circ.or.jp/cms/wp-content/uploads/2025/03/JCS2025_Shigematsu.pdf",
+      "publisher": "日本循環器学会／日本血管外科学会",
+      "kind": "guideline",
+      "points": "2022年改訂版からの更新、急性動脈閉塞・抗血栓療法・CLTI血行再建、CLIとCLTIの用語整理"
+    },
+    {
+      "id": "SRC3",
+      "title": "2024 ACC/AHA/Multisociety Guideline for Lower Extremity PAD: Key Points",
+      "url": "https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2024/05/09/15/00/2024-guideline-for-lower-extremity-pad",
+      "publisher": "American College of Cardiology",
+      "kind": "guideline",
+      "points": "安静時ABIによる診断、症候性PADへの抗血小板薬単剤、別適応のない治療域経口抗凝固は用いない（Class 3）、運動療法、血行再建の位置づけ"
+    },
+    {
+      "id": "SRC4",
+      "title": "2024 ACC/AHA Guideline for the Management of Lower Extremity Peripheral Artery Disease. Circulation 2024;149:e1313-e1410",
+      "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001251",
+      "publisher": "American Heart Association / Circulation",
+      "kind": "guideline",
+      "points": "ABI区分（0.90以下異常・0.91-0.99境界域・1.00-1.40正常・1.40超非圧縮性）、TBI 0.70以下、画像検査と治療の原典"
+    },
+    {
+      "id": "SRC5",
+      "title": "2024 ESC Guidelines for the Management of Peripheral Arterial and Aortic Diseases. Eur Heart J 2024;45:3538-3700",
+      "url": "https://doi.org/10.1093/eurheartj/ehae179",
+      "publisher": "European Society of Cardiology",
+      "kind": "guideline",
+      "points": "ABI 0.90以下が診断基準、非圧縮性では足趾圧・TBI・ドプラ波形、CLTIの血行動態定義、抗血小板療法"
+    },
+    {
+      "id": "SRC6",
+      "title": "2024 ESC Guidelines on Peripheral Arterial and Aortic Diseases（解説）",
+      "url": "https://www.ecrjournal.com/articles/commentary-2024-european-society-cardiology-guidelines-peripheral-arterial-and-aortic",
+      "publisher": "ECR Journal",
+      "kind": "review",
+      "points": "ABIを第一検査とし0.9以下を診断基準とする点、糖尿病・CKDでABI 1.4以上となりうる点、症候性PADへの抗血小板薬単剤"
+    },
+    {
+      "id": "SRC7",
+      "title": "透析患者における末梢循環障害（Ver1.1）",
+      "url": "https://www.jsdt.or.jp/tools/file/download.cgi/3866/腎代替療法専門指導士説明文＿透析患者における末梢循環障害（Ver1.1）改訂ver４.pdf",
+      "publisher": "日本透析医学会",
+      "kind": "official",
+      "points": "透析患者のLEAD、間欠性跛行とFontaine分類、四肢血圧とABI、エコー・CT/MRI・血管造影、2022年ガイドラインへの言及"
+    },
+    {
+      "id": "SRC8",
+      "title": "臨床トピックス：末梢閉塞性動脈疾患 最近のガイドライン（現代医学 2023）",
+      "url": "https://www.aichi.med.or.jp/webcms/wp-content/uploads/2023/12/70_2_p101_Topics-Kodama.pdf",
+      "publisher": "愛知医科大学／愛知県医師会",
+      "kind": "review",
+      "points": "高齢化・糖尿病・透析患者増加による患者数増加、Fontaine分類I〜IV度、2022年ガイドライン改訂の経緯"
+    },
+    {
+      "id": "SRC9",
+      "title": "Guidelines for administering gadolinium-based contrast agents to patients with renal dysfunction (version 3: revised May 20th, 2024)",
+      "url": "https://link.springer.com/article/10.1007/s11604-024-01719-9",
+      "publisher": "Japanese Journal of Radiology / Springer",
+      "kind": "guideline",
+      "points": "長期透析・eGFR 30未満・急性腎不全ではガドリニウム造影剤を避け代替を優先、NSFの病態、現行製剤ではリスクが非常に低いこと"
+    },
+    {
+      "id": "SRC10",
+      "title": "腎障害患者におけるガドリニウム造影剤使用に関するガイドライン（第2版：2009年9月2日改訂）",
+      "url": "https://cdn.jsn.or.jp/jsn_new/news/guideline_nsf_090902.pdf",
+      "publisher": "日本医学放射線学会・日本腎臓学会 NSFとガドリニウム造影剤使用に関する合同委員会",
+      "kind": "guideline",
+      "points": "原則としてガドリニウム造影剤を使用せず代替すべき病態（長期透析・GFR 30未満・急性腎不全）、NSFの症状と予後"
+    },
+    {
+      "id": "SRC11",
+      "title": "Peripheral artery disease in patients with persistent claudication after lumbar spine surgery: a primary care reassessment framework",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13536036/",
+      "publisher": "PMC",
+      "kind": "review",
+      "points": "神経性跛行は座位・腰椎前屈で軽快し歩行距離が変動、血管性は再現性のある距離で出現し安静で軽快、脈拍異常・冷感を伴うという鑑別"
+    },
+    {
+      "id": "SRC12",
+      "title": "Anatomy, Bony Pelvis and Lower Limb: Arteries (StatPearls)",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK544319/",
+      "publisher": "NCBI Bookshelf",
+      "kind": "review",
+      "points": "総腸骨動脈が内・外腸骨動脈に分かれ、外腸骨動脈が大腿動脈へ続く解剖、大腿深動脈など下肢動脈の連続性"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

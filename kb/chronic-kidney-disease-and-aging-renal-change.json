@@ -1,0 +1,489 @@
+{
+  "conceptId": "chronic-kidney-disease-and-aging-renal-change",
+  "nameJa": "慢性腎臓病と加齢性腎変化",
+  "nameEn": "Chronic Kidney Disease and Age-Related Renal Change",
+  "questionIds": [
+    "medical-111-B-036",
+    "medical-116-B-008",
+    "medical-120-A-008",
+    "medical-120-B-005",
+    "medical-120-D-040",
+    "medical-120-E-018"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "慢性腎臓病の定義",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "CKDは、尿異常・画像診断・血液検査・病理診断などで腎障害が明らかである状態、またはGFRが60 mL/分/1.73 m²未満の状態のいずれか一方または両方が3か月を超えて持続する場合に診断する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "CKDの診断には蛋白尿が必須ではなく、蛋白尿がなくても、GFR低下や画像・病理などで示される腎障害が3か月を超えて持続すればCKDとなり得る。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "CKDの腎障害所見とは、健康に影響する腎臓の構造または機能の異常を示す所見であり、尿沈渣異常、尿細管障害による電解質その他の異常、病理組織異常、画像上の形態異常、腎移植の既往などを含む。血清クレアチニン高値や筋肉量の影響で過小推算されたeGFRcrだけでは、真のGFR低下が持続していることを確認したことにはならず、腎障害または妥当に評価されたGFRの低下を3か月を超えて確認する必要がある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "日本腎臓学会『エビデンスに基づくCKD診療ガイドライン2023』では、健康に影響する腎障害の指標として、蛋白尿0.15 g/24時間以上または0.15 g/gCr以上、あるいはアルブミン尿30 mg/24時間以上または尿アルブミン/Cr比30 mg/gCr以上を挙げ、これらを含む腎障害所見またはGFR 60 mL/分/1.73 m²未満のいずれか一方または両方が3か月を超えて持続する場合をCKDとする。尿アルブミン/Cr比30 mg/gCr以上は重症度分類のA2開始値でもあるが、ここでは診断上の腎障害所見として明示する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "加齢性腎変化",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "健康な加齢では集団として腎重量・腎皮質厚・機能ネフロン数の減少、腎皮質の萎縮、尿細管萎縮、間質線維化、小動脈硬化がみられるが、その程度や経過には個人差があり、すべての個人で一律に同じ速度で進行するわけではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "加齢に伴い、集団として全節性糸球体硬化の程度および硬化糸球体数は増加するが、個人差がある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "加齢に伴い、集団として腎血流量・有効腎血漿流量と総GFRは低下する傾向があるが、個人ごとの程度や経過にはばらつきがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "加齢に伴い、集団として尿の濃縮力および希釈力は低下する傾向があるが、個人差がある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "高齢者では、血漿浸透圧の上昇などの浸透圧刺激に対する口渇感と飲水応答が鈍くなる傾向があり、尿濃縮力の低下と相まって脱水・高浸透圧を来しやすい。これは平常時の口渇の有無ではなく、体液変化に対する反応性の低下を指す。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "高齢者では、摂取量低下や体液喪失時に腎がナトリウム排泄を抑えて保持する応答が低下する傾向がある。これは平常時のナトリウム排泄量が一律に多いことを意味せず、体液・ナトリウム欠乏時の調節能の低下を指す。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "加齢に伴い、除脂肪量・筋肉量の減少を背景に総体水分量が減少し、集団として細胞内液量も減少する傾向がある。ただし測定法や個人差があり、すべての高齢者で同じ程度に減少するとは限らない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "関連因子と疫学的意義",
+      "statements": [
+        {
+          "id": "C12",
+          "text": "CKDの発症・進展には加齢、高血圧、糖尿病、肥満、喫煙などが関連する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "日本腎臓学会は、保存期CKD患者数の増加要因の一つとして人口の高齢化を挙げている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症状",
+      "statements": [
+        {
+          "id": "C14",
+          "text": "CKDは初期には無症状であることが多く、進行すると易疲労感、浮腫、倦怠感、呼吸困難などが出現し得る。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "examinations",
+      "title": "腎機能評価",
+      "statements": [
+        {
+          "id": "C15",
+          "text": "CKDの腎機能評価にはGFRを用い、18歳以上の日本人成人の日常診療では血清クレアチニン、年齢、性別から算出する日本腎臓学会（JSN）eGFRcrを基本的に用いる。小児への外挿はできず、急性腎障害など血清クレアチニンが急変する非定常状態では通常のeGFRcrを定常状態のGFRとして解釈することに制約がある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "筋肉量が多い人やアスリートでは血清クレアチニンが高くなりやすく、クレアチニンに基づくeGFRcrは実際の腎機能より低く推算されることがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "血清シスタチンCは筋肉量の影響を受けにくいため、筋肉量が標準と大きく異なりeGFRcrの正確性に懸念がある場合には、シスタチンCに基づくeGFRcysを参考にして腎機能を総合的に評価する。ただしシスタチンCも甲状腺機能異常、喫煙、炎症、脂肪量、妊娠、免疫抑制薬・グルココルチコイド投与などの非GFR決定因子や非定常状態の影響を受けるため、eGFRcrとeGFRcysが乖離した場合は双方の交絡因子を確認し、診断や治療が左右される場合には採用するガイドラインの版に従って実測GFRなどの追加評価を検討する。KDIGO 2024では、eGFRcrの正確性に懸念がありGFRが診療判断（CKDの診断・病期分類、薬剤用量など）に影響する場合は、クレアチニンとシスタチンCを組み合わせたeGFRcr-cysを用い、さらに高い精度が治療判断に必要なら外因性濾過マーカーのクリアランスによる実測GFRを検討する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "蛋白尿・アルブミン尿はCKDの診断および重症度評価に重要であり、経過観察でも定期的に評価する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "CKDの重症度分類",
+      "statements": [
+        {
+          "id": "C19",
+          "text": "CKDの重症度は、原因疾患、GFR区分、蛋白尿またはアルブミン尿区分を組み合わせて評価する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "GFR区分はG1が90以上、G2が60～89、G3aが45～59、G3bが30～44、G4が15～29、G5が15未満 mL/分/1.73 m²である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "非糖尿病関連腎疾患などでは、蛋白尿区分A1は尿蛋白0.15 g/gCr未満、A2は0.15～0.49 g/gCr、A3は0.50 g/gCr以上である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "日本腎臓学会『エビデンスに基づくCKD診療ガイドライン2023』の重症度分類では、糖尿病性腎臓病は尿アルブミン/Cr比を用い、A1は30 mg/gCr未満、A2は30～299 mg/gCr、A3は300 mg/gCr以上とする。一方、高血圧性腎硬化症、腎炎、多発性嚢胞腎、移植腎、原因不明、その他では尿蛋白/Cr比を用い、A1は0.15 g/gCr未満、A2は0.15～0.49 g/gCr、A3は0.50 g/gCr以上とする。尿蛋白/Cr比の閾値を尿アルブミン/Cr比にそのまま流用してはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "38歳男性の問題例では、筋肉量が多いため血清クレアチニン由来eGFRが低く推算され得る一方、シスタチンC由来eGFRが正常で尿異常・画像異常もなく、前年からシスタチンCもほぼ不変であるため、クレアチニン値だけでCKDや腎機能悪化と判断せず、腎機能に異常はないと説明するのが適切である。第120回医師国家試験の公式正答もdである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "同症例では、尿蛋白/Cr比0.03 g/gCr、潜血陰性、沈渣異常なし、超音波で腎形態異常なしであり、腎生検で原因を調べる目安となる蛋白尿0.5 g/日以上または蛋白尿・血尿の併存を認めない。蛋白制限食を開始する根拠となるCKD所見も、単純CTで追加評価すべき構造異常の疑いも、CKD患者として数か月ごとの腎機能検査を要する所見も提示されていない。したがって、これらを選ばずdを選ぶ。ただし、蛋白尿0.5 g/日以上または蛋白尿・血尿の併存は一般的な検討目安にすぎず、これらを欠いても、腎機能が悪化している場合、急速な腎機能低下、全身性疾患に伴う腎障害の疑い、原因不明の腎不全（腎萎縮がない場合を含む）などでは腎生検を考慮し得る。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prognosis",
+      "title": "予後と心血管リスク",
+      "statements": [
+        {
+          "id": "C25",
+          "text": "CKDでは末期腎不全だけでなく、心筋梗塞や脳卒中などの心血管疾患および死亡のリスクが上昇する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "心血管疾患および死亡のリスクは、腎機能が低いほど、また蛋白尿が多いほど高くなる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "management",
+      "title": "管理上の要点",
+      "statements": [
+        {
+          "id": "C27",
+          "text": "CKDと診断された患者は無症状でも進行し得るため、蛋白尿・アルブミン尿と腎機能を定期的に評価するが、評価頻度はGFR区分、蛋白尿・アルブミン尿区分、進行リスクおよび経過に応じて決める。CKDと診断されていない症例にこの定期評価の原則をそのまま適用して、数か月ごとの検査が必須だと解釈してはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "高齢者では、加齢の寄与を評価することと、採用した診断基準でCKDに該当するかを判定することを区別する。高齢であること自体は診断閾値の例外ではなく、持続するGFR 60 mL/分/1.73 m²未満は蛋白尿がなくてもCKDの基準を満たし得る一方、純粋な加齢によるGFR低下例を腎疾患による進行性CKDと同一視しない。検査・治療では疾患だけでなくQOL、生命予後、治療による益と害を考慮する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "CKDの重症度分類",
+      "points": "CKDの重症度は体重や血清クレアチニン単独ではなく、GFR区分と蛋白尿・アルブミン尿区分を組み合わせて評価する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "蛋白尿",
+      "points": "蛋白尿陽性は重要な腎障害所見だが、CKD診断に必須ではない。腎障害所見がない場合は、GFR低下のみが60 mL/分/1.73 m²未満で3か月を超えて持続するときにCKDであり、G1（90以上）・G2（60～89）にあることだけではCKDの診断基準を満たさない。なお、蛋白尿とアルブミン尿は同じ閾値を用いず、原因疾患に応じた区分を使う。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "喫煙・年齢",
+      "points": "喫煙および加齢はCKDの発症・進展に関連するため、「喫煙は関連しない」「年齢は関連しない」は誤りである。",
+      "sourceIds": [
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "CKDの初期症状",
+      "points": "CKDは初期には無症状であることが多く、「初期から自覚症状が現れることが多い」は誤りである。",
+      "sourceIds": [
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "筋肉量とクレアチニン",
+      "points": "筋力トレーニングなどで筋肉量が多い場合、血清クレアチニン由来eGFRは低く推算され得るため、シスタチンC由来eGFRを併用して判断する。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "加齢性腎変化",
+      "points": "加齢では集団として腎容積・腎重量、腎血漿流量、GFR、尿濃縮力は低下し、硬化糸球体数は増加する傾向があるが、程度や経過には個人差があり、健常者で一律に同じ変化が進行するわけではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "高齢者の口渇・ナトリウム保持・細胞内液",
+      "points": "高齢者では高浸透圧刺激に対する口渇・飲水応答と、体液喪失時の腎ナトリウム保持応答が低下し、除脂肪量・筋肉量の減少に伴い細胞内液量も減少する傾向がある。したがって「尿濃縮力だけが低下し、口渇やNa保持能は保たれる」「細胞内液量は増加する」とする対比は不適切だが、平常時のNa排泄量が常に多いという意味ではない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC9",
+        "SRC10"
+      ]
+    },
+    {
+      "topic": "腎生検の検討条件",
+      "points": "蛋白尿0.5 g/日程度以上または蛋白尿・血尿の併存は検討の目安だが、陰性なら常に不要という意味ではない。蛋白尿・血尿がなくても腎機能悪化、急速な腎機能低下、全身性疾患に伴う腎障害、原因不明の腎不全（腎萎縮がない場合を含む）では考慮し得る。",
+      "sourceIds": [
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "eGFRcrとeGFRcysの乖離",
+      "points": "eGFRcrの正確性に懸念があり診療判断に影響する場合、KDIGO 2024はeGFRcr-cysを優先し、さらに高い精度が必要なら実測GFRを検討する。eGFRcys単独、eGFRcr-cys、実測GFRは状況や非GFR決定因子に応じて使い分けるため、乖離を理由に直ちに一方だけを採用するわけではない。",
+      "sourceIds": [
+        "SRC7"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "本ファイルでは、日本腎臓学会『エビデンスに基づくCKD診療ガイドライン2023』を診断・重症度分類・腎機能評価の基準とした。",
+    "CKDの定義やGFR・蛋白尿区分はガイドライン改訂で変更され得るため、過去の試験問題を解説する際も、出題時点の基準と最新ガイドラインの差を確認する必要がある。",
+    "第120回医師国家試験の加齢性腎変化の選択肢は、加齢による腎血流量・GFR・尿濃縮力の低下と硬化糸球体数の増加という、現在も維持されている基本生理学的知識に基づく。",
+    "medical-111-B-036（第111回、2017年）の加齢生理の設問は、CKD診断基準の改訂に依存せず、高齢者の高浸透圧刺激に対する口渇反応低下、体液喪失時の腎ナトリウム保持能低下、尿濃縮力低下、細胞内液量減少という体液生理として対応する。第111回の公式正答値表ではB036はAEと示されている（SRC11）。",
+    "medical-116-B-008（第116回、2022年）も加齢性腎変化を問う設問として、後年のCKDアルブミン尿閾値改訂を遡及適用して判定する問題ではない。第116回の公式正答値表ではB008はBと示されている（SRC12）。",
+    "日本腎臓学会2023は2018年版までのCKD診断基準を踏襲しつつ、蛋白尿0.15 g/gCr以上（アルブミン尿30 mg/gCr以上）を診断上の腎障害指標として明記した。第111回・第116回の加齢生理の正誤判定とは論点が異なるため、問題IDごとに時代差を区別する。",
+    "eGFRの使い分けは、既存のKDIGO 2012（SRC5）から現行のKDIGO 2024（SRC7）で、eGFRcrが不正確で診療判断に影響する場合のeGFRcr-cys、さらに高精度が必要な場合の実測GFRという流れが明示された。過去問の当時の標準と現行標準を混同しない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "エビデンスに基づくCKD診療ガイドライン2023",
+      "url": "https://cdn.jsn.or.jp/medic/guideline/pdf/guide/001-294.pdf",
+      "publisher": "日本腎臓学会",
+      "kind": "guideline",
+      "points": "CKDの定義、GFR・蛋白尿による重症度分類、JSN eGFRcr/eGFRcys、筋肉量がeGFRcrに及ぼす影響、CKDと心血管疾患、高齢者の加齢性腎変化を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "慢性腎臓病（CKD）における治療と仕事の両立に関する手引き：慢性腎臓病（CKD）に関する基礎知識",
+      "url": "https://www.mhlw.go.jp/content/CKD_ryoritsu-shien_manuel.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "CKDの定義、GFR・蛋白尿による重症度分類、初期無症状、心血管疾患リスク、喫煙・加齢などの関連因子を支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "高齢者の腎障害：腎の老化と腎機能",
+      "url": "https://www.jstage.jst.go.jp/article/geriatrics/55/3/55_55.338/_pdf/-char/ja",
+      "publisher": "日本老年医学会",
+      "kind": "society",
+      "points": "加齢による腎形態の縮小、糸球体硬化、腎血漿流量・GFR・尿濃縮力の低下、筋肉量がクレアチニン由来eGFRに及ぼす影響を支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "第120回医師国家試験問題冊子（D問題）",
+      "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp260424-01d_01.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "medical-120-D-040の症例本文と選択肢d（腎機能に異常はないと説明する）を支持する。公式正答値はS8で確認する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "KDIGO 2012 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
+      "url": "https://kdigo.org/wp-content/uploads/2017/02/KDIGO_2012_CKD_GL.pdf",
+      "publisher": "Kidney Disease: Improving Global Outcomes (KDIGO)",
+      "kind": "guideline",
+      "points": "クレアチニン・シスタチンCによるGFR推算の誤差要因として、急性腎障害などの非定常状態、甲状腺機能異常、コルチコステロイド投与等を支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "腎生検を受けられる患者さんへ ～よくある質問～（腎生検ガイドブック）",
+      "url": "https://jsn.or.jp/data/kidneybiopsy_GB0223.pdf",
+      "publisher": "日本腎臓学会",
+      "kind": "guideline",
+      "points": "持続蛋白尿0.5 g/日程度以上、蛋白尿・血尿併存に加え、蛋白尿・血尿がなくても腎機能悪化、急速な腎機能低下、全身性疾患に伴う腎障害、原因不明腎不全などで腎生検を検討することを支持する。"
+    },
+    {
+      "id": "SRC7",
+      "title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
+      "url": "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf",
+      "publisher": "Kidney Disease: Improving Global Outcomes (KDIGO)",
+      "kind": "guideline",
+      "points": "eGFRcrの正確性に懸念がありGFRが臨床判断に影響する場合のeGFRcr-cys使用、さらに高精度が必要な場合の実測GFRを支持する。"
+    },
+    {
+      "id": "SRC8",
+      "title": "第120回医師国家試験 正答値表",
+      "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp260424-01seitou.pdf#page=2",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "medical-120-D-040の公式正答がdであることを支持する。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Hormones and Aging: An Endocrine Society Scientific Statement",
+      "url": "https://academic.oup.com/jcem/article/108/8/1835/7192004",
+      "publisher": "The Endocrine Society / Journal of Clinical Endocrinology & Metabolism",
+      "kind": "scientific-statement",
+      "points": "高齢者では血漿浸透圧上昇に対する口渇感・適切な飲水応答が低下することを支持する。"
+    },
+    {
+      "id": "SRC10",
+      "title": "Total Body Water and Intracellular Water Relationships with Muscle Strength, Frailty and Functional Performance in an Elderly Population",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30569076/",
+      "publisher": "The journal of nutrition, health & aging",
+      "kind": "peer-reviewed",
+      "points": "高齢者では総体水分量と細胞内水分が低下する傾向を支持する。"
+    },
+    {
+      "id": "SRC11",
+      "title": "第111回医師国家試験 正答値表",
+      "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-01seitou.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "medical-111-B-036の公式正答値AEを支持する。"
+    },
+    {
+      "id": "SRC12",
+      "title": "第116回医師国家試験 正答値表",
+      "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp220421-01seitou.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "medical-116-B-008の公式正答値Bを支持する。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-10",
+  "verificationState": "AI調査（出典つき文単位データ）"
+}

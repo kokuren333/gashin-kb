@@ -1,0 +1,354 @@
+{
+  "conceptId": "critical-laboratory-values",
+  "nameJa": "パニック値と緊急対応",
+  "nameEn": "Critical Laboratory Values and Emergency Response",
+  "questionIds": [
+    "medical-112-E-021",
+    "medical-114-E-042"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "パニック値の定義と運用",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "パニック値（critical value）は、施設がパニック値として定めた検査項目・報告条件に該当し、放置すると重大な病態の見逃しや予後悪化につながるため、担当医への迅速かつ確実な報告が必要な検査値である。基準範囲からの極端な逸脱はJSLM提言の定義要素の一つだが、それだけで全国一律に判定するものではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "パニック値の項目・閾値・緊急報告体制は全国一律ではなく、診療科医師、検査部門、医療安全部門が協働して各医療機関の実情に応じて設定する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "パニック値の連絡を受けた担当医は、検査値を確認し、対応内容・対応までの時間・転帰を診療録に記録することが推奨される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "代表的なパニック値の判定",
+      "statements": [
+        {
+          "id": "C4",
+          "text": "日本臨床検査医学会の2021年提言書・別表「Critical Value（いわゆるパニック値）の例」では、白血球数は1,500/μL未満、pHは7.20未満、カリウム（K）は高値欄に7.0 mmol/L、カルシウム（Ca）は高値欄に12.0 mg/dLが例示されている。JSLM別表はK 7.0 mmol/Lについて不等号を明記していないため、この表だけから7.0ちょうどを含むと断定しない。Caの表記も測定法（総Ca・補正Ca・イオン化Ca）を区別した患者評価基準ではなく、施設の緊急報告項目・条件を設定するための例示である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "第112回問題では、白血球750/μLと動脈血pH 7.18はJSLM別表の低値例より低く、血清Ca 14.2 mg/dLは高値例12.0 mg/dLを上回る。血清K 7.0 mEq/LはJSLM別表の高値欄の例示値と同値だが、同表は境界値を含むか明記していない。山口大学病院の手引き第6版は入院Kを7.0 mmol/L超と設定しており、境界値の扱いは施設条件に依存し得る。したがって、表の判定は「本問での扱い」としてKを別表の高値欄と同値の例示値と注記し、JSLM別表に総コレステロールの項目がないことおよび厚生労働省の公式正答表に基づき、同問の試験上の正答はeとする。ただし、Ca 14.2 mg/dLが総Ca・補正Ca・イオン化Caのいずれかは問題文の例示だけでは確定せず、実臨床の報告判定は施設が採用する測定項目・報告条件に依存する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "第112回医師国家試験の公式正答値表は、問E021の正答をEと示しているが、正答の判定理由は示していない。したがって、eを正答とする公式試験結果の根拠は厚生労働省の正答値表で確認し、JSLM 2021年提言書の別表は、各選択肢の値を後年に示されたCritical Valueの例と照合する補助資料として扱う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "JSLM別表では、Critical Value（いわゆるパニック値）の例（脚注#1）と、その中でも特に緊急対応を要し直ちに担当医へ報告する項目の例（脚注#2）が区別されている。Ca 12.0 mg/dL以上は前者の例として掲載されるが、後者を示す丸印は付されていない。したがって、パニック値の例に該当することと、別表上の『特に直ちに報告する項目の例』に該当することは同義ではなく、実際の報告は施設が定めた項目・条件に従う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "山口大学病院の検査室手引きでは、外来のパニック値としてK 6.0 mmol/L超、pH 7.2未満を設定しており、施設ごとに閾値が異なり得ることを示す。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "JSLM別表のK高値欄は「7.0 mmol/L」と数値のみを示し、7.0 mmol/Lちょうどを含むか、不等号が7.0超を意味するかを明記していない。これに対し、山口大学医学部附属病院の手引き第6版はKのパニック値を外来>6.0 mmol/L、入院>7.0 mmol/Lと明記している。したがって、K 7.0 mEq/Lの境界値を一般の施設運用へそのまま適用せず、本問ではJSLM別表の高値欄の例示値と同値として扱う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "高カリウム血症と腎機能低下",
+      "statements": [
+        {
+          "id": "C10",
+          "text": "成人を対象とするUK Kidney Associationの分類では、高カリウム血症を血清K 5.5 mmol/L以上とし、5.5〜5.9を軽症、6.0〜6.4を中等症、6.5以上を重症とする。ここでのKの単位はmmol/Lで、K⁺のような一価イオンでは数値上mEq/Lと等しい。これは高K血症の重症度分類であり、各施設の検査室が定めるパニック値・緊急報告閾値とは用途が異なる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "腎機能低下や乏尿・無尿ではK排泄が低下し、高カリウム血症を来し得る。急性腎障害には腎前性・腎性・腎後性の原因があり、尿路閉塞による急性腎後性障害も含まれる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "高K血症の心毒性は血清K値だけでは予測できず、重症高K血症でも心電図が正常なことがある。したがって正常心電図だけで真の高K血症を除外せず、重症値では緊急評価が必要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "K 7.2 mEq/L時の初期評価",
+      "statements": [
+        {
+          "id": "C13",
+          "text": "UKKA 14.1は入院中の成人で血清K 6.0 mmol/L以上なら緊急12誘導心電図を実施し、高K血症性変化を評価するよう推奨している。第114回のような外来処置中の患者にはこの入院患者向け文言を機械的に限定適用せず、K 7.2 mEq/L、腎機能低下、排尿停止、徐脈という臨床像では、外来であっても直ちに緊急評価・医療機関での対応へ移行する判断を要する。UKKA 4.1も地域で検出したK 6.5 mmol/L以上を緊急病院評価の対象としている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "UKKA 14.2は成人急性期診療で、血清K 6.5 mmol/L以上、12誘導心電図に高K血症性変化がある場合、またはK 6.0〜6.4 mmol/Lでも全身状態不良・急速上昇が予想される場合に、少なくとも3誘導の持続心電図監視を推奨している。したがってK 7.2 mEq/Lの本症例では、まず緊急12誘導心電図を行い、その後も持続監視を行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "高K血症の心電図異常として、徐脈、QRS幅延長、正弦波様波形などがあり、心停止に先行し得る。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "UKKA 26.1〜26.2は、重症高K血症または高K血症を示唆する心電図変化では確認を待たず緊急治療・持続監視を行う考え方を示す。溶血、強い駆血・クレンチング、点滴ライン混入など検体異常が疑われ、臨床像と値が大きく食い違う場合も、正常心電図だけで否定せず、心電図評価と並行して適切な部位・方法で速やかに確認採血する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "緊急対応の優先順位",
+      "statements": [
+        {
+          "id": "C17",
+          "text": "重症高K血症（K 6.5 mmol/L以上）または重症高K血症を示唆する心電図変化がある場合は、緊急治療が推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "重症高K血症では、UKKA 26.1〜26.2に沿って心電図評価・持続心電図監視を行いながら、施設の高K血症緊急治療プロトコルに従う。検体異常が疑われる場合の確認採血は心電図・監視・緊急対応と並行し、腎不全、乏尿性急性腎障害、または内科的治療不応例では、UKKAの紹介・治療施設に関する節も踏まえて早期に腎臓専門医へ相談する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "本症例では膀胱膨満を伴う尿閉が疑われ、尿道カテーテル留置を決めて処置中だったと読めるが、留置完了やその後の実測尿量は問題文から確認できない。したがって腎での尿産生低下や尿量基準によるAKI病期を確定せず、K 7.2 mEq/Lの報告時点では、カテーテル留置の成否にかかわらず、原因検索の画像検査より心毒性評価としての緊急12誘導心電図を優先する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "総コレステロール320 mg/dL",
+      "points": "高値ではあるが、日本臨床検査医学会のcritical value例示表に含まれる緊急報告項目ではない。脂質異常症の評価・治療対象となり得ることと、直ちに生命危機を示すパニック値であることは別である。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "白血球750/μL",
+      "points": "重度の白血球減少であり、例示されたcritical value下限1,500/μL未満を下回る。発熱性好中球減少症の診断には好中球数、発熱、背景疾患などが必要であり、白血球総数だけで発熱性好中球減少症とは診断しない。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "動脈血pH 7.18",
+      "points": "例示されたcritical value下限7.20未満に該当する。動脈血ガス分析は酸塩基平衡や換気・酸素化の評価に有用だが、本症例で既に血清K 7.2 mEq/Lが判明しているため、最初に選ぶ検査は心電図である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "血清Ca 14.2 mg/dL",
+      "points": "JSLM別表のCritical Valueの例として示された高値12.0 mg/dL以上には該当するため、施設設定によってはパニック値となり得る。一方、同表で『特に緊急報告項目の例』を示す丸印はCaには付されていないため、パニック値の例に該当することだけから直ちに報告対象と一般化しない。提示症例のCaは8.4 mg/dLであり、緊急対応の主因ではない。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "パニック値と特に直ちに報告する項目の区別",
+      "points": "JSLM別表は、パニック値全体の例と、そのうち特に緊急対応を要するため直ちに担当医へ報告する項目の例を分けている。Caは前者には載るが後者の丸印はなく、本問は『異常値のうちどれがパニック値に該当するか』を問うもので、実際の報告は施設が定めた項目と条件に従う。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "腹部CT",
+      "points": "尿閉・膀胱拡張の原因検索には有用となり得るが、重症高K血症ではまず心電図による心毒性評価と持続監視を優先する。画像検査を先行して心電図評価を遅らせない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "膀胱鏡検査",
+      "points": "膀胱鏡は尿閉の原因、血尿、下部尿路病変の精査に用いられ得るが、K 7.2 mEq/Lの重症高K血症に対する初期検査ではない。尿路閉塞が疑われる場合の緊急課題は尿路ドレナージと腎機能・電解質の評価である。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "動脈血ガス分析",
+      "points": "酸塩基平衡や呼吸状態の評価には適するが、提示症例では重症高K血症が明らかであり、心毒性を直接評価する心電図を先行する。動脈血ガス分析を選んでも、心電図の代替にはならない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "部位を変えての静脈採血",
+      "points": "溶血、採血手技、点滴ライン混入などによる偽性高K血症が疑われる場合には再採血を検討する。K 7.2 mEq/Lかつ腎機能低下・排尿停止・徐脈を伴う本症例では、確認採血を待たず心電図評価と緊急対応を開始し、適切な検体での再検はそれらと並行して行う。正常心電図だけでは真の重症高K血症を除外できない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "尿閉・無尿と急性腎障害",
+      "points": "無尿は急性腎障害の重症所見となり得るが、無尿の原因は腎実質障害だけでなく完全尿路閉塞でも生じる。膀胱拡張がある本症例では閉塞解除を進めつつ、同時に重症高K血症の心電図評価を行う。",
+      "sourceIds": [
+        "SRC5"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第112回は2018年、第114回は2020年の出題であり、日本臨床検査医学会の『臨床検査「パニック値」運用に関する提言書』は2021年12月25日発行で、両問の出題後である。したがって同提言書は出題当時の直接資料ではなく、後年の運用整理・代表例による裏付けとして使用する。出題時点の全国一律の閾値をこの提言書から遡って断定しない。",
+    "第112回の公式正答値表（厚生労働省）は問E021をEと示すが、判定理由は掲載していない。2021年JSLM提言書の別表は第112回後に公表されたため、2018年の公式判定理由を示す資料ではなく、各選択肢の値を後年のCritical Valueの例と照合する補助資料として用いる。",
+    "JSLM提言書の別表（PDF p.4、脚注#1/#2）は白血球1,500/μL、pH 7.20、K 7.0 mmol/L、Ca 12.0 mg/dLをCritical Valueの『例』として示す一方、特に直ちに報告する項目の例は丸印で別掲しており、Caには丸印がない。緊急報告項目の選択・基準値設定は医療機関ごとに行うため、第112回の判定は試験上の代表例に限定し、Caを一律の直ちに報告する値や総Ca・補正Ca・イオン化Caの臨床評価基準へ一般化しない。",
+    "第114回の高K血症の出題時点（2020年）に対して、旧UKKA 2020年版・2022年改訂PDFの当時の版本文は本調査の公開取得環境で安定して取得できなかったため、当時版の逐語的な節番号までは断定しない。現在取得できたUKKA現行ウェブ版は、14.1（入院患者K≥6.0の12誘導ECG）、14.2（K≥6.5、ECG変化、またはK 6.0〜6.4で全身状態不良・急速上昇予想時の持続監視）、26.1〜26.2（重症例の緊急治療・持続監視・確認前対応）、4.1（地域でK≥6.5の緊急病院評価）であり、本問の緊急評価の根拠はこの現行版の範囲に限定する。現行ページの公開日は2024年10月27日、ページ更新日は2026年である。",
+    "KDIGO 2012 AKIガイドラインの2.1.1〜2.1.2は血清Crまたは尿量による診断・病期分類を示し、本文p.13は無尿が尿路閉塞でも生じ得ると記載する。したがって第114回の『尿道カテーテル留置を決めて処置中』という情報だけから、留置完了後の無尿やAKI病期を確定しない。2026年のAKI/AKD更新案は最終版として確定した資料を本調査では確認できないため、AKI基準の主張は確定済み2012年版に限定した。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "臨床検査「パニック値」運用に関する提言書",
+      "url": "https://www.jslm.org/committees/team_med/panic_2021.pdf",
+      "publisher": "一般社団法人 日本臨床検査医学会",
+      "kind": "primary",
+      "points": "JSLMの一次提言書。本文1頁（定義）、本文2頁の提言1)・5)、PDF p.4の別表と脚注#1/#2が、定義、施設ごとの設定、報告・記録体制、白血球・K・Ca・pHの数値例を直接支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "検査室利用の手引き 第6版",
+      "url": "https://ds.cc.yamaguchi-u.ac.jp/~jnaka/kensabu/pdf_files/tebiki_20220401.pdf",
+      "publisher": "山口大学医学部附属病院 検査部",
+      "kind": "official",
+      "points": "施設独自のパニック値設定、K・pHの閾値、パニック値報告時の再検、偽性高K血症につながる採血要因を支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "UK Kidney Association Clinical Practice Guideline: Treatment of Acute Hyperkalaemia in Adults, Guidelines 14.1–14.2",
+      "url": "https://guidelines.ukkidney.org/hyperkalaemia/11-1-ii-hyperkalaemia-in-hospital/11-1-2-ii-hyperkalaemia-in-hospital-14-1-14-2/",
+      "publisher": "UK Kidney Association",
+      "kind": "guideline",
+      "points": "現行ウェブ版Guideline 14.1（本文のGuideline 14.1）と14.2（Guideline 14.2）が、成人入院患者のK 6.0 mmol/L以上での緊急12誘導心電図、K 6.5 mmol/L以上・ECG変化・K 6.0〜6.4 mmol/Lで全身状態不良/急速上昇予想時の持続監視を直接支持する。重症度の区分は現行版の定義・要約節と併読する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "UK Kidney Association Clinical Practice Guideline: Treatment of Acute Hyperkalaemia in Adults, Guidelines 26.1–26.2",
+      "url": "https://guidelines.ukkidney.org/hyperkalaemia/12-1-hyperkalaemia-in-resuscitation-guidelines-23-27/12-1-4-iii-hyperkalaemia-in-resuscitation-guidelines-26-1-26-2/",
+      "publisher": "UK Kidney Association",
+      "kind": "guideline",
+      "points": "現行ウェブ版Guideline 26.1（重症K≥6.5または重症を示唆するECG変化で緊急治療）と26.2（重症例の持続監視）、そのRationale（正常ECGでも除外できない、緊急ECGと確認採血を行う、疑いが強ければ確認前治療を考慮）を直接支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "KDIGO Clinical Practice Guideline for Acute Kidney Injury",
+      "url": "https://kdigo.org/wp-content/uploads/2019/01/KDIGO-2012-AKI-Guideline-English.pdf",
+      "publisher": "Kidney Disease: Improving Global Outcomes",
+      "kind": "guideline",
+      "points": "AKIの診断・重症度分類、乏尿・無尿の基準、急性腎障害に腎後性尿路閉塞が含まれることを支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Treatment of acute hyperkalaemia in adults (2026 updated guideline PDF)",
+      "url": "https://guidelines.ukkidney.org/wp-content/uploads/2026/06/FINAL-VERSION-UKKA-CLINICAL-PRACTICE-GUIDELINE-MANAGEMENT-OF-HYPERKALAEMIA-IN-ADULTS-UPDATED-JULY-2026.pdf",
+      "publisher": "UK Kidney Association",
+      "kind": "guideline",
+      "points": "2026年更新PDFの該当節（Section II 11.1.2, Guidelines 14.1–14.2、Section III 12.1.4, Guidelines 26.1–26.2）を版追跡用に記録する。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Indication for assessment in hospital (Guidelines 4.1–4.2)",
+      "url": "https://guidelines.ukkidney.org/hyperkalaemia/10-1-i-hyperkalaemia-in-the-community-guidelines-1-1-12-1/10-1-4-i-hyperkalaemia-in-the-community-guidelines-4-1-4-2/",
+      "publisher": "UK Kidney Association",
+      "kind": "guideline",
+      "points": "現行ウェブ版Guideline 4.1が、地域で検出した血清K≥6.5 mmol/Lの患者に緊急病院評価を推奨することを支持する。"
+    },
+    {
+      "id": "SRC8",
+      "title": "第112回医師国家試験 正答値表",
+      "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-01seitou.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "厚生労働省の公式正答値表。第112回の問E021をEと示すが、正答理由や各選択肢の判定根拠は記載していない。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

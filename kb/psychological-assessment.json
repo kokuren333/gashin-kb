@@ -1,0 +1,234 @@
+{
+  "conceptId": "psychological-assessment",
+  "nameJa": "心理学的検査",
+  "nameEn": "Psychological assessment",
+  "questionIds": [
+    "medical-112-F-008"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "心理学的検査の回答形式",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "心理学的検査には、対象者自身が質問項目に回答する自記式検査、検査者が課題を提示して反応を評価する検査、養育者や検査者が対象者を評価する他者評定式検査がある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "自記式検査の必須条件は対象者本人が回答することであり、回答の提示・記録を本人が紙面に記入することまでを定義上の必須条件としない。これに対し、養育者や検査者が対象者について評定する形式は他者評定式（間接法）である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "各検査の分類",
+      "statements": [
+        {
+          "id": "C3",
+          "text": "状態特性不安検査（State-Trait Anxiety Inventory：STAI）は、状態不安と特性不安を対象者自身が回答する自記式の不安検査であり、選択肢cが正しい。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "Rorschachテストは、インクブロットに対する反応を検査者が一定の手続で収集・解釈する投影法による人格評価法であり、自記式検査ではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "津守・稲毛式乳幼児精神発達診断は、0〜7歳を一つの質問紙で測定する検査ではなく、年齢区分に応じた質問紙・診断法を用いる。出版社案内では、質問紙は1〜12か月用、1〜3才用、3〜7才用に分かれ、3〜7才用には津守・磯部の『乳幼児精神発達診断法 3才〜7才まで』が対応する。母親・主な養育者への質問や保育者による評価を利用する発達検査であり、子ども本人の自記式心理検査ではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC9",
+            "SRC10",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "Mini-Mental State Examination（MMSE）は、見当識、記憶、計算、言語、構成などの認知機能を、臨床家が患者に課題を提示して得た反応で評価する認知機能スクリーニング検査であり、本人が質問紙に回答する自記式検査ではない。実施・採点手続の詳細は使用する版・施設の実施資料に従う。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC7",
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "Brief Psychiatric Rating Scale（BPRS）は、対象者本人の回答を得点化する自記式ではなく、検査者が精神症状の重症度を評定する他者評定式尺度である。日本精神科評価尺度研究会が説明する慶大版はOverall版と同一の18項目で、各項目を1（症状なし）〜7（最重度）の7段階で評価する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC8"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "Rorschachテスト",
+      "points": "STAIは対象者が質問に回答する自記式検査であるのに対し、Rorschachは検査者が反応を収集・解釈する投影法による人格評価である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "津守・稲毛式発達検査",
+      "points": "津守・稲毛式は乳幼児本人の自記式検査ではなく、母親または主な養育者への質問や保育者の評価を利用して、運動・探索・社会・生活習慣・言語の5領域の発達を評価する間接的な発達検査である。0〜7歳は年齢別資料を合わせた範囲で、1〜12か月、1〜3才、3〜7才の質問紙に分かれ、3〜7才は津守・磯部の診断法に対応する。",
+      "sourceIds": [
+        "SRC3",
+        "SRC9",
+        "SRC10",
+        "SRC11"
+      ]
+    },
+    {
+      "topic": "Mini-Mental State Examination（MMSE）",
+      "points": "STAIが不安という心理状態・性格傾向を本人の回答で測定するのに対し、MMSEは検査者が認知課題を提示し、対象者の遂行結果を採点する認知機能スクリーニング検査である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC7",
+        "SRC12"
+      ]
+    },
+    {
+      "topic": "Brief Psychiatric Rating Scale（BPRS）",
+      "points": "STAIは自記式の不安検査であるのに対し、BPRSは精神症状の重症度を検査者が評定する他者評定式の精神症状評価尺度である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC8"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第112回（2018年頃）から現在まで、STAIを自記式検査、Rorschachを投影法、津守・稲毛式を養育者・保育者の情報を用いる発達検査、MMSEを臨床家が課題を提示する認知機能検査、BPRSを検査者評定尺度とする基本的分類は、今回確認した公開資料の範囲では正答判定に影響する変更を確認できない。",
+    "津守・稲毛式について、現在の出版社カタログは質問紙を1〜12か月、1〜3才、3〜7才に分け、3〜7才用の診断法を津守・磯部著として案内している。出題当時の版と現在の出版物の同一性・改訂履歴を示す公開された最新版マニュアル本文までは確認できないため、ここでは年齢区分と回答者・評価者の形式に主張を限定する。",
+    "BPRSの項目数・採点範囲は日本精神科評価尺度研究会が説明する慶大版（Overall版と同一項目）に限定した。MMSEは1975年の原著で臨床家による認知状態評価法として確認したが、現行の日本語版の実施・採点マニュアル本文は公開情報として全文確認できないため、版ごとの細かな採点法やカットオフは記載しない。",
+    "Rorschachには包括システムやRorschach Performance Assessment System（R-PAS）などの実施・解釈体系があるが、いずれも対象者本人が質問紙に回答する自記式検査とは異なる。",
+    "日本語版STAIの最新版マニュアルおよび津守・稲毛式、MMSEの最新版実施マニュアル本文は、今回の公開情報調査では全文を確認できなかった。そのため、版ごとの細かな適用年齢、採点法、標準化値については記載せず、検査形式の分類に主張を限定した。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "State-Trait Anxiety Inventory for Adults",
+      "url": "https://doi.org/10.1037/t06496-000",
+      "publisher": "American Psychological Association",
+      "kind": "primary",
+      "points": "成人用STAIの検査資料。状態不安・特性不安を測定する自己評価式検査であることを支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "The Effect of CS Administration or an R-Optimized Alternative on Potential Projective Material in Rorschach Responses From Six Studies and a Meta-Analysis of Their Findings",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30142303/",
+      "publisher": "Journal of Personality Assessment / PubMed",
+      "kind": "primary",
+      "points": "Rorschachの実施手続および投影的反応を扱う研究であり、Rorschachが検査者による反応収集・解釈を伴う方法であることを支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "津守・稲毛式乳幼児精神発達診断",
+      "url": "https://saccess55.co.jp/kobetu/detail/tumori.html",
+      "publisher": "サクセス・ベル株式会社",
+      "kind": "secondary",
+      "points": "0〜7歳対象、3種類の質問紙、母親または主な養育者への質問、5つの発達領域による評価であることを支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "発達検査",
+      "url": "https://ocw.nagoya-u.jp/files/250/lec_note6.pdf",
+      "publisher": "名古屋大学 OpenCourseWare",
+      "kind": "society",
+      "points": "発達検査における直接検査と、養育者への質問に基づく間接検査の区別を支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Differences in self-reported orofacial pain and daily activities between children surveyed in metropolitan and provincial areas of Japan",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43052909/",
+      "publisher": "BMC Oral Health / PubMed",
+      "kind": "primary",
+      "points": "STAIを自己報告による状態・特性不安の測定に用いていることを支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Critical review of the use of the Rorschach in European courts",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35755154/",
+      "publisher": "Journal of Personality Assessment / PubMed",
+      "kind": "review",
+      "points": "Rorschachを投影的人格検査の代表例として扱っていることを支持する。"
+    },
+    {
+      "id": "SRC7",
+      "title": "A practical method for grading the cognitive state of patients for the clinician",
+      "url": "https://doi.org/10.1016/0022-3956(75)90026-6",
+      "publisher": "Journal of Psychiatric Research",
+      "kind": "primary",
+      "points": "MMSEの原著。臨床家が患者の認知状態を評価する方法であることを支持する。"
+    },
+    {
+      "id": "SRC8",
+      "title": "BPRS（Brief Psychiatric Rating Scale）",
+      "url": "https://jsprs.org/scales/bprs.html",
+      "publisher": "一般社団法人 日本精神科評価尺度研究会",
+      "kind": "society",
+      "points": "BPRSが精神疾患全般を対象とする18項目の評価尺度で、各項目を1〜7点で評定することを支持する。"
+    },
+    {
+      "id": "SRC9",
+      "title": "乳幼児精神発達質問紙 1〜3才まで",
+      "url": "https://www.dainippon-tosho.co.jp/books/product/11317/",
+      "publisher": "大日本図書",
+      "kind": "publisher",
+      "points": "出版社案内が1〜3才用質問紙を示し、0〜3歳の発達月齢を採点できることを説明している。関連資料として1〜12か月用、3〜7才用の質問紙も案内している。"
+    },
+    {
+      "id": "SRC10",
+      "title": "乳幼児精神発達質問紙 3〜7才まで",
+      "url": "https://www.dainippon-tosho.co.jp/books/product/11318/",
+      "publisher": "大日本図書",
+      "kind": "publisher",
+      "points": "出版社案内が3〜7歳用質問紙を示し、幼稚園・保育園の先生によるクラス評価に言及している。"
+    },
+    {
+      "id": "SRC11",
+      "title": "乳幼児精神発達診断法 3才〜7才まで",
+      "url": "https://www.dainippon-tosho.co.jp/books/product/11303/",
+      "publisher": "大日本図書",
+      "kind": "publisher",
+      "points": "津守真・磯部景子著の3〜7才用診断法であり、年齢別質問紙の使用、面接・質問、記入、結果整理の手続きを案内している。"
+    },
+    {
+      "id": "SRC12",
+      "title": "A practical method for grading the cognitive state of patients for the clinician",
+      "url": "https://europepmc.org/article/MED/1202204",
+      "publisher": "Journal of Psychiatric Research / Europe PMC",
+      "kind": "primary",
+      "points": "Folstein、Folstein、McHughによる1975年のMMSE原著の書誌情報と、臨床家が患者の認知状態を評価する方法であることを支持する。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-10",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

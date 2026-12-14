@@ -1,0 +1,556 @@
+{
+  "conceptId": "bacterial-community-acquired-pneumonia",
+  "nameJa": "市中肺炎の起炎菌と治療（細菌性・非定型）",
+  "nameEn": "Bacterial Community-Acquired Pneumonia: Pathogens and Treatment",
+  "questionIds": [
+    "medical-111-I-066",
+    "medical-112-A-037",
+    "medical-113-D-061",
+    "medical-114-D-067",
+    "medical-116-A-053",
+    "medical-117-D-030",
+    "medical-117-D-069",
+    "medical-120-D-073"
+  ],
+  "sections": [
+    {
+      "type": "definition_severity",
+      "title": "定義・重症度・治療の場",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "市中肺炎（CAP）は病院外で日常生活をしている人に発症する肺炎で、院内肺炎と医療・介護関連肺炎（NHCAP）を含まない。介護施設入所者に発症した肺炎は、日本の分類ではNHCAPとして耐性菌リスクを別に評価する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "A-DROPは年齢（男性70歳以上・女性75歳以上）、脱水（BUN 21 mg/dL以上または脱水）、呼吸（SpO2 90％以下）、意識変容、収縮期血圧90 mmHg以下の5項目で評価し、0項目が軽症、1〜2項目が中等症、3項目が重症、4〜5項目が超重症である。ショックがあれば1項目でも超重症とする。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "CRPや白血球数、糖尿病の有無、軽度の肝酵素上昇はA-DROPの項目ではない。52歳で意識清明、SpO2 97％、血圧140/86 mmHg、経口摂取可能な肺炎球菌性肺炎は、CRP 10.6 mg/dLや糖尿病があってもA-DROP 0点の軽症に分類され、外来治療が選択肢になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "治療の場は重症度スコアだけで決めず、経口摂取・服薬の可否、酸素需要、併存症の安定性、自宅での経過観察や再診の可否を含めて判断する。低血圧、頻呼吸、低酸素血症、意識変容があれば入院と早期治療を優先する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "ATS/IDSAの重症CAPは、昇圧薬を要する敗血症性ショックまたは人工呼吸を要する呼吸不全の大基準1つ、あるいは呼吸数30/分以上、多葉性浸潤影、意識障害、尿毒症、低血圧など小基準3つ以上で定義される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "typical_pathogens",
+      "title": "定型細菌性肺炎の起炎菌",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "CAPでまず考慮すべき定型細菌は肺炎球菌であり、インフルエンザ菌、モラクセラ・カタラーリス、黄色ブドウ球菌、クレブシエラなどの腸内細菌も起炎菌になる。慢性肺疾患・COPDではインフルエンザ菌とモラクセラの頻度が上がる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "肺炎球菌性肺炎は悪寒戦慄を伴う急な発熱、膿性痰、胸痛、coarse crackles、大葉性浸潤影を呈しやすく、喀痰Gram染色ではGram陽性双球菌（ランセット状双球菌）を認める。尿中肺炎球菌抗原陽性は診断を支持する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "黄色ブドウ球菌肺炎はインフルエンザ後や菌血症に伴い、Gram陽性球菌のブドウ状集塊、空洞・壊死性病変を伴うことがある。MRSAカバーは既往のMRSA分離、最近の入院と静注抗菌薬、Gram染色所見などのリスクで判断し、全例にバンコマイシンを加えない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "クレブシエラ肺炎は糖尿病やアルコール多飲者で上葉の浸潤影・空洞を伴うことがあり、Gram染色ではGram陰性桿菌を示す。セフトリアキソンなど第3世代セフェムが有効なことが多いが、ESBL産生株では感受性確認が必要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "緑膿菌は通常のCAPではまれだが、気管支拡張症などの構造的肺疾患、慢性の喀痰、介護施設入所、過去の緑膿菌分離、最近の広域抗菌薬使用があると考慮する。Gram染色でGram陰性桿菌が優位なら、ピペラシリンなど抗緑膿菌活性のあるβ-ラクタムが候補になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "肺結核は数週単位の咳嗽、体重減少、寝汗、上葉優位の空洞性病変が手がかりで、急性の大葉性肺炎とは経過が異なる。疑えば空気感染対策のうえ喀痰抗酸菌塗抹・核酸増幅検査・培養を行う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "atypical_pathogens",
+      "title": "非定型肺炎",
+      "statements": [
+        {
+          "id": "C12",
+          "text": "非定型肺炎の鑑別項目は、60歳未満、基礎疾患がないか軽微、頑固な咳嗽、胸部聴診所見が乏しい、痰がないか迅速検査で起炎菌が証明されない、白血球数10,000/μL未満の6項目である。該当が多いほどマイコプラズマなどの非定型病原体を考える。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "肺炎マイコプラズマは若年者で流行・集団発生し、乾性で頑固な咳嗽、発熱、聴診所見に乏しい浸潤影、白血球数正常〜軽度上昇を呈する。同僚など周囲の類似症状は重要な手がかりである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "マイコプラズマは細胞壁を持たないためGram染色で見えず、ペニシリン系・セフェム系・カルバペネム系などのβ-ラクタム系は無効である。治療はマクロライド系、テトラサイクリン系（ドキシサイクリン等）、成人のフルオロキノロン系から選ぶ。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "クラミジア・ニューモニエも非定型肺炎を起こし、マクロライド系やテトラサイクリン系が有効である。β-ラクタム単剤で改善しない肺炎では非定型病原体の再評価が必要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "レジオネラ肺炎は水系曝露、重症化、低ナトリウム血症、下痢、意識障害、肝酵素上昇を伴うことがあり、Gram染色では染まりにくい。尿中レジオネラ抗原や核酸検査を行い、レボフロキサシンやアジスロマイシンなど細胞内移行のよい薬剤で治療する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "東アジアではマクロライド耐性マイコプラズマが問題となり、マクロライド投与後も解熱・改善が得られなければ、ドキシサイクリンなどへの変更を検討する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnostics",
+      "title": "原因菌検索",
+      "statements": [
+        {
+          "id": "C18",
+          "text": "重症CAPや敗血症が疑われる場合は、抗菌薬投与を遅らせない範囲で、投与前に血液培養2セット以上と喀痰Gram染色・培養を採取する。投与後の血液培養は検出率が下がる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "喀痰Gram染色は起炎菌の形態（双球菌、ブドウ状集塊、Gram陰性桿菌・球桿菌など）を迅速に示し、経験的治療の絞り込みに有用である。良質な喀痰かどうか（好中球が多く扁平上皮細胞が少ないか）もあわせて評価する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "尿中肺炎球菌抗原と尿中レジオネラ抗原は迅速診断の補助になるが、陰性でも各病原体を完全には否定できない。レジオネラ尿中抗原は主にL. pneumophila血清群1を検出する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "Grocott染色（GMS染色）は真菌やニューモシスチスを染める特殊染色、血中アスペルギルス抗原（ガラクトマンナン）は侵襲性アスペルギルス症の検査であり、長期好中球減少、血液悪性腫瘍、移植、免疫抑制など高リスク宿主で意味を持つ。通常の細菌性CAPの初期検査ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "血中サイトメガロウイルス抗原（抗原血症検査）は移植後など細胞性免疫不全患者のCMV感染症評価に用いるもので、免疫正常者の市中肺炎で治療方針決定のためにまず行う検査ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "インフルエンザやSARS-CoV-2など呼吸器ウイルスの検査は流行期に行い、陽性でも細菌性肺炎の合併を臨床像から判断する。ウイルス陽性だけで重症肺炎の抗菌薬を中止しない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC11"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "empiric_treatment",
+      "title": "経験的治療",
+      "statements": [
+        {
+          "id": "C24",
+          "text": "細菌性肺炎が疑われ敗血症・低血圧を伴う場合は、培養採取後すみやかに経験的抗菌薬を開始し、薬剤感受性結果を待って無治療で経過観察しない。結果判明後に狭域化（de-escalation）する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "入院を要する非重症CAPの標準治療は、スルバクタム・アンピシリンやセフトリアキソンなどのβ-ラクタム＋マクロライド、または呼吸器フルオロキノロン単剤である。重症CAPではβ-ラクタム＋マクロライド、またはβ-ラクタム＋呼吸器フルオロキノロンの併用が推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "膿性痰、白血球著増、Gram染色で定型細菌が示唆される場合はβ-ラクタムを軸にする。レボフロキサシンは非定型病原体も含め広くカバーするが、定型細菌性肺炎でβ-ラクタムが使える場面では、耐性・副作用・適正使用の観点からβ-ラクタムが優先されることが多い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "セフトリアキソンは肺炎球菌（ペニシリン耐性株を含む多く）、インフルエンザ菌、モラクセラ、非ESBLのクレブシエラなどをカバーする第3世代セフェムである。一方、緑膿菌、MRSA、マイコプラズマなどの非定型病原体には無効である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "セファゾリンはMSSAやレンサ球菌に有効な第1世代セフェムだが、インフルエンザ菌やモラクセラへの活性は不十分で、COPD合併肺炎の経験的治療の第一選択にはならない。ベンジルペニシリンは感受性肺炎球菌には狭域で有効だが、感受性不明の重症例やGram陰性菌が疑われる場合の経験的治療には不足する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "クリンダマイシンは嫌気性菌や一部のGram陽性球菌、毒素産生抑制に用いるが、好気性Gram陰性桿菌（緑膿菌、インフルエンザ菌、クレブシエラ）には無効である。誤嚥が疑われても通常のCAP治療への嫌気性菌カバー追加はルーチンではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "ゲンタマイシンなどアミノグリコシドはGram陰性菌に活性を持つが、肺炎球菌や非定型病原体をカバーせず、肺移行や腎毒性・耳毒性の問題から肺炎の単剤経験的治療には用いない。アムホテリシンBは抗真菌薬であり、真菌感染の根拠がない細菌性肺炎には使わない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8",
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "dosing_pkpd",
+      "title": "投与法・PK/PD",
+      "statements": [
+        {
+          "id": "C31",
+          "text": "β-ラクタム系抗菌薬は時間依存性で、効果は血中濃度がMICを超えている時間の割合（%T>MIC）と相関する。1日量が同じなら、1回投与より2回、2回より3回に分割した方が%T>MICが長くなりやすい。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "スルバクタム・アンピシリン静注は肺炎に対して点滴静注で投与する。経口のスルタミシリンや筋注は、入院を要する急性肺炎で同量を投与する方法として適切ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "現在の添付文書ではスルバクタム・アンピシリンの肺炎に対する通常用量は1日6 gを2回に分けて投与し、重症感染症では1回3 g・1日4回（1日12 g）まで増量できる。分割回数を増やす判断は腎機能と総量をあわせて行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C34",
+          "text": "アミノグリコシドやフルオロキノロンは濃度依存性の要素が強く、β-ラクタムとは投与設計の考え方が異なる。薬剤ごとにPK/PD指標に合わせた用量・間隔を選ぶ。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "定型肺炎 vs 非定型肺炎",
+      "points": "膿性痰、白血球著増、coarse crackles、大葉性浸潤影は定型細菌性肺炎を示唆しβ-ラクタムが軸になる。若年、乾性咳嗽、聴診所見乏しい、白血球正常、集団発生は非定型肺炎を示唆しマクロライド／テトラサイクリン系を選ぶ。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "肺炎球菌 vs 黄色ブドウ球菌",
+      "points": "肺炎球菌はGram陽性双球菌で大葉性肺炎、黄色ブドウ球菌はGram陽性球菌のブドウ状集塊でインフルエンザ後・空洞性病変を伴いやすい。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "肺炎球菌 vs クレブシエラ",
+      "points": "肺炎球菌はGram陽性双球菌、クレブシエラはGram陰性桿菌。糖尿病・アルコール多飲と上葉病変はクレブシエラを支持する。",
+      "sourceIds": [
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "マイコプラズマ vs レジオネラ",
+      "points": "どちらもβ-ラクタム無効。マイコプラズマは若年・乾性咳嗽・集団発生で比較的軽症、レジオネラは水系曝露・低Na血症・下痢・重症化が手がかりで尿中抗原検査とレボフロキサシン／アジスロマイシンが重要。",
+      "sourceIds": [
+        "SRC5",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "A-DROP 0点 vs CRP高値",
+      "points": "CRPや白血球数はA-DROPに入らない。バイタルと意識、酸素化、経口摂取が保たれていれば、炎症反応が高くても軽症として外来治療が可能である。",
+      "sourceIds": [
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "糖尿病・肝酵素上昇 vs 重症度",
+      "points": "糖尿病は肺炎のリスク因子だが、それだけで入院・ICUの根拠にはならない。軽度肝酵素上昇も同様で、重症度はA-DROPと全身状態で判断する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "血液培養・喀痰Gram染色 vs 真菌・CMV検査",
+      "points": "重症CAPでは抗菌薬前に血液培養と喀痰Gram染色を行う。Grocott染色、アスペルギルス抗原、CMV抗原は免疫不全宿主を想定した検査で、通常のCAP初期検査ではない。",
+      "sourceIds": [
+        "SRC4",
+        "SRC10"
+      ]
+    },
+    {
+      "topic": "スルバクタム・アンピシリン vs レボフロキサシン",
+      "points": "前者は定型細菌と嫌気性菌を含むβ-ラクタムで、定型肺炎の軸になる。後者は非定型病原体も含む広域薬だが、β-ラクタムが使える定型肺炎では適正使用上β-ラクタムが優先されやすい。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "セフトリアキソン vs セファゾリン",
+      "points": "セフトリアキソンはインフルエンザ菌・モラクセラ・肺炎球菌をカバーしCOPD合併肺炎に適する。セファゾリンはMSSA向きでGram陰性菌カバーが不足する。",
+      "sourceIds": [
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "セフトリアキソン vs ベンジルペニシリン",
+      "points": "ベンジルペニシリンは感受性肺炎球菌に狭域で有効だが、感受性不明時やインフルエンザ菌などGram陰性菌が疑われる経験的治療ではセフトリアキソンが広い。",
+      "sourceIds": [
+        "SRC3",
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "ピペラシリン vs バンコマイシン／クリンダマイシン",
+      "points": "Gram陰性桿菌・緑膿菌が疑われればピペラシリン。バンコマイシンはMRSAなどGram陽性菌、クリンダマイシンは嫌気性菌・Gram陽性菌向けで、好気性Gram陰性桿菌には無効である。",
+      "sourceIds": [
+        "SRC8",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "1日1回 vs 1日3回分割（β-ラクタム）",
+      "points": "β-ラクタムは時間依存性のため、同じ1日量でも分割回数が多いほど%T>MICが延びる。濃度依存性薬剤とは設計が逆になる。",
+      "sourceIds": [
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "マクロライド／テトラサイクリン vs β-ラクタム／アミノグリコシド（マイコプラズマ）",
+      "points": "細胞壁のないマイコプラズマにはβ-ラクタムが無効で、アミノグリコシドも適さない。マクロライド系とテトラサイクリン系が有効な選択肢である。",
+      "sourceIds": [
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "CAP vs NHCAP",
+      "points": "介護施設入所者の肺炎はNHCAPに分類され、緑膿菌など耐性菌リスクを評価する。ただし全例に広域抗菌薬を使うのではなく、重症度とリスク因子で狭域／広域を使い分ける。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第111回（2017年）・第112回（2018年）は成人肺炎診療ガイドライン2017の時代で、A-DROPと定型／非定型肺炎の鑑別に基づく抗菌薬選択が軸であった。ATS/IDSAのCAPガイドライン改訂は2019年で、第111・112回出題時点には存在しなかった。",
+    "第113回（2019年）以降もA-DROPの骨格は変わらず、CRPや糖尿病だけで入院を決めない点は2024年版でも維持されている。2024年版は誤嚥性肺炎とウイルス性肺炎の領域を新設し、できるだけ狭域抗菌薬で治療する流れを強めた。",
+    "スルバクタム・アンピシリンは2017年に高用量（1日12 gまで）が承認され、現行添付文書の通常用量は肺炎で1日6 g・2回分割である。第112回の「1日量同一なら3回分割」はPK/PD（%T>MIC）の原理を問うもので、添付文書の通常分割とは区別して理解する。",
+    "米国のHCAP（医療ケア関連肺炎）概念はATS/IDSA 2019で廃止され、MRSA・緑膿菌カバーは既往分離や最近の入院＋静注抗菌薬などのリスクで判断するようになった。日本ではNHCAPの枠組みが2024年版でも残るが、重症度と耐性菌リスク因子で狭域／広域を使い分ける方向に整理されている（第116回は介護施設入所でNHCAPに該当する）。",
+    "第117回（2023年）時点では重症CAPへのステロイドはルーチン推奨ではなかったが、ATS 2025年更新ではインフルエンザ肺炎を除く重症CAPへの全身ステロイドが提案され、非重症では5日未満（最短3日）の抗菌薬期間も提案された。第120回（2026年）はこの更新後の出題である。",
+    "COVID-19流行後はインフルエンザ・SARS-CoV-2など呼吸器ウイルス検査が肺炎診療の初期評価に組み込まれ、2024年版ガイドラインにもウイルス性肺炎の領域が新設された。第120回でウイルス抗原陰性が明示されるのはこの時代背景を反映する。",
+    "マクロライド耐性マイコプラズマは東アジアで高頻度とされ、2010年代以降の日本ではマクロライド無効例へのテトラサイクリン系・フルオロキノロン系への変更が実地で重視されるようになった。第120回でマクロライド系とテトラサイクリン系の両方が正答になるのはこのためである。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "成人肺炎診療ガイドライン2024",
+      "url": "https://jrs.or.jp/publication/file/adult_pneumonia_2024v5.pdf",
+      "publisher": "日本呼吸器学会",
+      "kind": "guideline",
+      "points": "CAP/NHCAP/HAPの定義、A-DROP、非定型肺炎の鑑別、狭域抗菌薬を軸とする治療、誤嚥性肺炎・ウイルス性肺炎の新設"
+    },
+    {
+      "id": "SRC2",
+      "title": "成人肺炎診療ガイドライン2017 ポケット版",
+      "url": "https://www.jrs.or.jp/publication/file/adult_pneumonia_p.pdf",
+      "publisher": "日本呼吸器学会",
+      "kind": "guideline",
+      "points": "A-DROPの定義（年齢・脱水・呼吸・意識・血圧、軽症0項目〜超重症4-5項目、ショックは超重症）、非定型肺炎鑑別6項目、CAPの基本的特徴"
+    },
+    {
+      "id": "SRC3",
+      "title": "Diagnosis and Treatment of Adults with Community-acquired Pneumonia. An Official Clinical Practice Guideline of the ATS and IDSA. Am J Respir Crit Care Med 2019;200:e45-e67",
+      "url": "https://pmc.ncbi.nlm.nih.gov:443/articles/PMC6812437/",
+      "publisher": "American Thoracic Society / Infectious Diseases Society of America (PMC)",
+      "kind": "guideline",
+      "points": "重症CAP基準、重症例での血液培養・喀痰Gram染色/培養・尿中抗原、入院非重症はβ-ラクタム＋マクロライドまたは呼吸器フルオロキノロン、重症はβ-ラクタム＋マクロライドまたはβ-ラクタム＋フルオロキノロン、MRSA/緑膿菌リスク評価"
+    },
+    {
+      "id": "SRC4",
+      "title": "日本版敗血症診療ガイドライン2024（J-SSCG2024）",
+      "url": "https://jsicm.org/pdf/cq/J-SSCG2024/J-SSCG2024_Main.pdf",
+      "publisher": "日本集中治療医学会・日本救急医学会",
+      "kind": "guideline",
+      "points": "抗菌薬投与前に血液培養2セット以上、感染部位の培養も投与前、Gram染色は経験的抗菌薬選択に有用、抗菌薬は可及的早期に開始"
+    },
+    {
+      "id": "SRC5",
+      "title": "Clinical Care of Mycoplasma pneumoniae Infection",
+      "url": "https://portugues.cdc.gov/mycoplasma/hcp/clinical-care/index.html",
+      "publisher": "CDC",
+      "kind": "official",
+      "points": "マイコプラズマは細胞壁がなくβ-ラクタム無効、治療はマクロライド／テトラサイクリン／フルオロキノロン、マクロライド無効時はドキシサイクリン等を考慮"
+    },
+    {
+      "id": "SRC6",
+      "title": "ピシリバクタ静注用（スルバクタム・アンピシリン）個別薬剤情報",
+      "url": "https://shinryohoshu.mhlw.go.jp/shinryohoshu/yakuzaiMenu/doYakuzaiInfoKobetsu&6139504F1103",
+      "publisher": "厚生労働省 診療報酬情報提供サービス",
+      "kind": "official",
+      "points": "肺炎では1日6 gを2回に分けて静注・点滴静注、重症感染症では1回3 g・1日4回（1日12 g）まで増量可"
+    },
+    {
+      "id": "SRC7",
+      "title": "Calculated initial parenteral treatment of bacterial infections: Pharmacokinetics and pharmacodynamics (PEG guideline chapter)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7186811/",
+      "publisher": "PMC / GMS Infectious Diseases",
+      "kind": "guideline",
+      "points": "β-ラクタムは時間依存性で%T>MICが効果指標、アミノグリコシド・フルオロキノロンは濃度依存性でCmax/MICやAUC/MICが指標"
+    },
+    {
+      "id": "SRC8",
+      "title": "Management of Adults With Hospital-acquired and Ventilator-associated Pneumonia: 2016 Clinical Practice Guidelines by IDSA and ATS",
+      "url": "https://www.idsociety.org/globalassets/idsa/practice-guidelines/management-of-adults-with-hospital-acquired-and-ventilator-associated-pneumonia-2016-clinical-practice-guidelines-by-the-infectious-diseases-society-of-america-and-the-american-thoracic-society.pdf",
+      "publisher": "Infectious Diseases Society of America",
+      "kind": "guideline",
+      "points": "緑膿菌カバーの考え方、代替薬がある場合はアミノグリコシドを避ける、アミノグリコシド単剤治療の回避"
+    },
+    {
+      "id": "SRC9",
+      "title": "Guidelines for the management of adults with community acquired pneumonia（Table 5: empirical inhospital treatment）",
+      "url": "https://publications.ersnet.org/highwire/markup/item_fulltext/456511",
+      "publisher": "European Respiratory Society",
+      "kind": "guideline",
+      "points": "慢性肺疾患ではインフルエンザ菌・モラクセラを考慮し第2/3世代セフェム等、重症CAPではセフォタキシム/セフトリアキソン＋マクロライド等"
+    },
+    {
+      "id": "SRC10",
+      "title": "Practice Guidelines for the Diagnosis and Management of Aspergillosis: 2016 Update by IDSA（Executive Summary）",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4967611/",
+      "publisher": "Infectious Diseases Society of America (PMC)",
+      "kind": "guideline",
+      "points": "侵襲性アスペルギルス症は長期好中球減少・移植・血液悪性腫瘍など免疫不全宿主が対象、血清/BALガラクトマンナンは特定集団で有用、組織・体液の病理/細胞診と培養"
+    },
+    {
+      "id": "SRC11",
+      "title": "Diagnosis and Management of Community-acquired Pneumonia: An Official American Thoracic Society Clinical Practice Guideline (2025)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40679934/",
+      "publisher": "American Thoracic Society (PubMed)",
+      "kind": "guideline",
+      "points": "肺エコー、呼吸器ウイルス陽性時の経験的抗菌薬、抗菌薬投与期間（非重症は5日未満も可、重症は5日以上）、重症CAPへの全身ステロイドに関する2025年更新"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

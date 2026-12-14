@@ -1,0 +1,543 @@
+{
+  "conceptId": "pulmonary-thromboembolism-diagnosis-risk",
+  "nameJa": "肺血栓塞栓症の診断とリスク",
+  "nameEn": "Pulmonary Thromboembolism Diagnosis and Risk",
+  "questionIds": [
+    "medical-111-A-035",
+    "medical-113-C-057",
+    "medical-113-C-058",
+    "medical-113-C-059",
+    "medical-114-D-069",
+    "medical-116-B-026",
+    "medical-120-D-067"
+  ],
+  "sections": [
+    {
+      "type": "definition_risk",
+      "title": "定義・危険因子",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "急性肺血栓塞栓症（PTE）は、多くは下肢・骨盤の深部静脈血栓（DVT）が遊離して肺動脈を閉塞する病態で、DVTと合わせて静脈血栓塞栓症（VTE）と扱う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "VTEの基盤はVirchowの三徴、すなわち血流うっ滞、血管内皮障害、凝固亢進である。長時間の不動・座位、臥床、手術・外傷、肥満、高齢などがうっ滞・内皮障害側の因子になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC6",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "悪性腫瘍は凝固亢進を介する代表的なVTE危険因子で、転移性・進行期でリスクが高く、肺癌は高リスクの癌種に含まれる。臨床病期IV期の非小細胞肺癌はPTEのリスクファクターである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC6",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "大手術後、とくに骨盤内手術（子宮摘出術など）や脊椎手術の術後早期に離床・体位変換した際の突然の呼吸困難は、術後VTE・PTEをまず疑う典型的な発症様式である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "車中での睡眠など数日にわたる長時間の不動・座位と肥満は、DVT形成とPTE発症の背景になる。第111回症例（69歳女性、BMI約31.6、車中泊）や第113回症例（BMI約33.6の肥満）はこの型である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "喘息そのもの、2週間前のインフルエンザワクチン接種、築年数の古い木造住宅、鳥の飼育は、ガイドラインのVTE危険因子一覧に挙がる代表的因子ではない。古い木造住宅・鳥飼育は過敏性肺炎の抗原曝露として意味を持つ。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6",
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "presentation_pathophysiology",
+      "title": "症状・病態生理・身体所見",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "PTEに特異的な症状・所見はなく、突然の呼吸困難と胸痛が多く、頻呼吸・頻脈、低酸素血症を伴う。咳嗽、血痰、失神、冷汗などもありうるが、症状が乏しいこともある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "肺動脈閉塞で換気は保たれるのに血流が途絶える肺胞が増え、死腔換気と換気血流比不均等により低酸素血症とA-aDO2開大が生じ、呼吸刺激で過換気・低炭酸ガス血症・呼吸性アルカローシスになりやすい。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "胸部X線写真と呼吸音は正常なことが多く、正常でもPTEを否定できない。説明のつかない低酸素血症と正常な胸部X線の組み合わせは、むしろPTEを疑う手がかりになる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "肺血管床の閉塞が進むと肺血管抵抗と右室後負荷が上がり、右室拡大・心室中隔の扁平化・左室圧排が生じて左室充満と心拍出量が低下する。Ⅱ音肺動脈成分の亢進、頸静脈怒張は右心負荷・肺高血圧を示唆する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "重症PTEでは急性右心不全から低血圧・ショック・意識障害に至る。収縮期血圧90 mmHg未満、または基礎値から40 mmHg以上の低下は血行動態不安定（高リスク）の目安である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "PTEの胸痛は末梢塞栓による胸膜刺激や、中心性塞栓での右室虚血で生じ、急性冠症候群や大動脈解離との鑑別が要る。胸部圧痛がなく呼吸性変動もない突然の胸痛・呼吸困難は筋骨格系疼痛らしくない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis_tests",
+      "title": "診断検査の使い分け",
+      "statements": [
+        {
+          "id": "C13",
+          "text": "安定した患者では、まずWellsスコアや改訂ジュネーブスコアで検査前臨床的確率を推定し、低〜中等度（高くない）確率ではDダイマーで否定診断を行い、否定できない場合や高確率では造影CTへ進むのが標準的な診断手順である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "Dダイマーは陰性的中率が高く正常なら急性VTEの可能性は下がるが、手術後・癌・感染・高齢などでも上昇するため陽性だけでPTEを確定できない。高確率例ではDダイマー陰性でも否定できず画像診断を優先する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "胸部造影CT（CT肺動脈造影）はPTE確定診断の中心で、MDCTの感度は約83％、特異度は約96％と報告される。肺動脈内の陰影欠損を直接示し、右心負荷や下肢DVTの評価、他疾患の除外も同時に行える。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "心エコーでは右室拡大、McConnell徴候、60/60徴候（右室右房間圧較差60 mmHg未満かつ右室流出路駆出血流加速時間60 ms未満）、中隔扁平化、右心系血栓などが右心負荷所見として特異度は高いが感度は低く、所見がなくてもPTEを否定できない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "血行動態不安定・ショック例では、ベッドサイド心エコーで右心負荷を評価して他疾患と鑑別しつつ、可能な限り速やかに造影CTで確定する。第114回のように低血圧例で必要な検査は造影CTと心エコーの2つである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "動脈血ガス分析は低酸素血症、A-aDO2開大、低炭酸ガス血症の確認と重症度・呼吸管理の評価に有用だが、それだけでPTEを確定も否定もできない。人工呼吸下でFiO2 0.8でもPaO2 95 Torrなら著しいガス交換障害を示す。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "肺拡散能（DLco）は肺胞・毛細血管のガス交換面をみる呼吸機能検査で、間質性肺疾患や肺気腫、慢性肺血管疾患の評価に用いる。急性PTEの診断手順には含まれず、急性期の呼吸困難・胸痛の診断的有用性は低い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "胸部MRI（MR肺動脈造影）は感度や実施可能性、判定不能例の多さからPTE診断の第一選択ではなく、造影CTも肺換気血流シンチグラフィもできない場合の代替に限られる。FDG-PET/CTは腫瘍などの糖代謝をみる検査で急性PTEの確定診断には用いない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "ecg_shock_severity",
+      "title": "心電図・ショック・重症度",
+      "statements": [
+        {
+          "id": "C21",
+          "text": "PTEの心電図所見は非特異的で、最も多いのは洞性頻脈である。S1Q3T3、右室ストレイン、新規の不完全右脚ブロックなどもみられるが、正常心電図や正常電気軸でもPTEは否定できない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "正常電気軸とは前額面QRS軸がおおむね−30度から+90度の範囲にあることをいう。第113回C-057の心電図は洞性頻脈を伴っても軸は正常範囲であり、右軸偏位を必須としない点が判別点である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "心房粗動は鋸歯状の粗動波と規則的な心房活動を示す上室性頻拍、デルタ波は副伝導路による早期興奮（WPW症候群）でPR短縮とQRS起始部の緩やかな立ち上がりを示す所見であり、いずれもPTEの典型的心電図所見ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "完全左脚ブロックはQRS幅120 ms以上で左室の伝導遅延を示す所見であり、PTEでみられうるのは右心負荷による右脚ブロック側である。QT短縮もPTEの特徴的所見ではなく、高カルシウム血症や先天性QT短縮症候群などを考える。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "ショックは機序で低容量性（出血性を含む）、心原性、閉塞性、血液分布異常性（敗血症性・アナフィラキシーを含む）に分ける。大量PTEは肺循環の閉塞による閉塞性ショックであり、頸静脈怒張と低血圧、意識障害を伴う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC10",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "確定後の重症度は、ショック・低血圧の有無、PESI/sPESI、画像上の右室機能不全、心臓バイオマーカー（トロポニン、BNP/NT-proBNP）で高・中高・中低・低リスクに分ける。トロポニンは診断ではなく右室障害と予後の指標である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3",
+            "SRC5",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "differentials_cases",
+      "title": "鑑別疾患と症例の読み方",
+      "statements": [
+        {
+          "id": "C27",
+          "text": "冠動脈造影は急性冠症候群の確定・治療のための検査で、PTEの確定診断には用いない。心筋トロポニン陰性、洞性頻脈のみの心電図、右心負荷所見がそろえば、冠動脈ではなく肺動脈の評価が優先される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "呼吸機能検査と運動負荷心電図は、安定した慢性呼吸器疾患や虚血性心疾患の評価に用いる検査であり、急性の呼吸困難・低酸素血症でPTEが疑われる場面の確定診断にはならず、運動負荷は不安定例では危険でもある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "頭部MRIは意識障害の頭蓋内原因を探る検査だが、術後突然の呼吸困難・胸痛・低血圧・Dダイマー著明高値（第114回は30.6 μg/mL、基準1.0以下）では、まずPTEによる循環・呼吸不全を確定することが先である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "気管支喘息は発作性の喘鳴・咳嗽と可逆性気流閉塞が中心で、吸入薬で改善しない突然の呼吸困難、呼吸音異常なし、術後3日目という経過は喘息よりPTEに合う。気道異物は誤嚥の契機と局所的な呼吸音変化・喘鳴を伴いやすい。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "急性左心不全は肺うっ血・肺水腫による湿性ラ音、起座呼吸、胸部X線のうっ血影を伴いやすい。呼吸音に異常がなく術後早期に突然発症した呼吸困難・頻脈・低酸素血症は左心不全よりPTEを支持する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "特発性肺線維症は慢性進行性の労作時呼吸困難と乾性咳嗽、fine crackles、ばち指、画像の蜂巣肺を示す間質性肺疾患で、術後3日目に突然発症する病態ではない。DLco低下はIPFなど間質性肺疾患の評価で意味を持つ。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "陰性は低〜中等度確率例でPTE否定に有用。陽性は手術後・癌・感染・高齢でも上がるため確定には使えず造影CTへ進む。高確率例では陰性でも否定できない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC5"
+      ],
+      "topic": "Dダイマー陰性 vs 陽性"
+    },
+    {
+      "points": "造影CTは肺動脈内血栓を直接示す確定診断の中心（感度約83％・特異度約96％）。心エコーは右心負荷の評価と不安定例のベッドサイド鑑別・重症度判定に有用だが、感度が低く陰性で否定できない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC5"
+      ],
+      "topic": "造影CT vs 心エコー"
+    },
+    {
+      "points": "DLcoは間質性肺疾患・肺気腫・慢性肺血管疾患の拡散障害をみる検査で急性PTE診断には有用性が低い。動脈血ガスは低酸素血症・A-aDO2開大・低炭酸ガス血症の確認と呼吸管理に有用だが確定診断にはならない。",
+      "sourceIds": [
+        "SRC5",
+        "SRC9"
+      ],
+      "topic": "DLco vs 動脈血ガス分析"
+    },
+    {
+      "points": "MR肺動脈造影は感度・実施可能性・判定不能率の点で第一選択にならず、CTもシンチグラフィもできない場合の代替。急性期の確定は造影CTが標準である。",
+      "sourceIds": [
+        "SRC5"
+      ],
+      "topic": "胸部MRI vs 造影CT"
+    },
+    {
+      "points": "FDG-PET/CTは糖代謝の亢進をみる腫瘍・炎症の検査で、急性PTEの血栓そのものの確定には用いない。肺動脈の陰影欠損を示す造影CTが確定検査である。",
+      "sourceIds": [
+        "SRC5"
+      ],
+      "topic": "FDG-PET/CT vs 造影CT"
+    },
+    {
+      "points": "冠動脈造影は急性冠症候群用。トロポニン陰性で右心負荷が主体なら、評価対象は冠動脈ではなく肺動脈（造影CT）と右心（心エコー）である。",
+      "sourceIds": [
+        "SRC2",
+        "SRC5"
+      ],
+      "topic": "冠動脈造影 vs 肺動脈評価"
+    },
+    {
+      "points": "どちらも安定した慢性疾患の評価用で、急性呼吸困難・低酸素血症の確定診断にはならない。運動負荷は血行動態不安定例では行わない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ],
+      "topic": "呼吸機能検査・運動負荷心電図 vs 急性期検査"
+    },
+    {
+      "points": "PTEで最も多い心電図所見は洞性頻脈で、軸が正常でもよい。S1Q3T3や右脚ブロックは右心負荷を示唆するが感度・特異度とも限られ、なくても否定できない。",
+      "sourceIds": [
+        "SRC5"
+      ],
+      "topic": "正常電気軸・洞性頻脈 vs S1Q3T3"
+    },
+    {
+      "points": "心房粗動は鋸歯状粗動波、デルタ波はWPWの早期興奮所見。どちらもPTEの典型的所見ではなく、図にその波形があるかで判別する。",
+      "sourceIds": [
+        "SRC5"
+      ],
+      "topic": "心房粗動・デルタ波 vs PTEの心電図"
+    },
+    {
+      "points": "PTEの右心負荷でみられうるのは新規の（不完全）右脚ブロック。QRS幅120 ms以上の完全左脚ブロックは左室伝導障害の所見でPTEの特徴ではない。QT短縮も同様に非典型的である。",
+      "sourceIds": [
+        "SRC5"
+      ],
+      "topic": "完全左脚ブロック vs 右脚ブロック"
+    },
+    {
+      "points": "大量PTEは肺循環閉塞による閉塞性ショックで頸静脈が怒張する。出血性は循環血液量減少で頸静脈は虚脱しやすく、心原性は左室ポンプ不全で肺うっ血を伴いやすい。",
+      "sourceIds": [
+        "SRC5",
+        "SRC10"
+      ],
+      "topic": "閉塞性ショック vs 心原性・出血性ショック"
+    },
+    {
+      "points": "敗血症性・アナフィラキシーは血管拡張による血液分布異常性ショックで、感染徴候やアレルゲン曝露・皮膚症状などを伴う。右心拡大と頸静脈怒張を伴う急変は閉塞性である。",
+      "sourceIds": [
+        "SRC10",
+        "SRC11"
+      ],
+      "topic": "閉塞性ショック vs 敗血症性・アナフィラキシーショック"
+    },
+    {
+      "points": "術後数日、呼吸音異常なし、頻脈・低酸素血症の突然発症はPTE。喘息は喘鳴と可逆性、左心不全は湿性ラ音と肺うっ血、IPFは慢性経過とfine crackles、気道異物は誤嚥契機と局所所見が判別点になる。",
+      "sourceIds": [
+        "SRC5",
+        "SRC9"
+      ],
+      "topic": "術後突然の呼吸困難：PTE vs 喘息・左心不全・IPF・気道異物"
+    },
+    {
+      "points": "進行期悪性腫瘍は凝固亢進によるVTE危険因子。喘息、インフルエンザワクチン接種、古い木造住宅、鳥飼育はVTEの代表的危険因子ではなく、住居・鳥は過敏性肺炎の抗原曝露として読む。",
+      "sourceIds": [
+        "SRC5",
+        "SRC6",
+        "SRC8"
+      ],
+      "topic": "癌 vs 喘息・ワクチン・住居・鳥飼育のリスク"
+    }
+  ],
+  "eraConsiderations": [
+    "第111回（2017年）時点では日本循環器学会の肺血栓塞栓症・深部静脈血栓症ガイドライン2017年改訂版が骨格であり、臨床的確率評価、Dダイマーによる否定、造影CTによる確定、心エコーによる右心負荷評価という診断手順は現行と共通する。",
+    "第113回（2019年）・第114回（2020年）はESC 2019年ガイドラインの公表時期に重なる。血行動態不安定の定義、高・中高・中低・低リスクの4層分類、年齢調整Dダイマー（50歳超で年齢×10 μg/L）が整理されたが、出題の判別点である造影CT・心エコー・閉塞性ショックの理解は変わらない。",
+    "第116回（2022年）でも術後PTEの症例像と鑑別は不変である。DOACの普及など治療面の変化は本概念の診断・リスクの判別には影響しない。",
+    "第120回（2026年）時点では2025年改訂版ガイドライン（日本循環器学会／日本肺高血圧・肺循環学会、2025年3月29日発行）が現行であり、重症度と誘因の評価が明確化された。癌を代表とする持続性誘因、手術・不動などの一過性誘因という枠組みは、リスクファクター問題の読み方と整合する。",
+    "Dダイマーの基準値は測定法により異なるため、本概念では症例に示された基準（1.0 μg/mL以下）と実測値（30.6、4.4 μg/mL）の対比で読む。年齢調整カットオフはESC 2019以降の考え方であり、111回当時の固定カットオフ運用と混同しない。",
+    "心電図の正常電気軸、洞性頻脈優位、S1Q3T3の限界、ショックの機序分類、DLcoが急性PTE診断に有用でない点は、111〜120回を通じて変わっていない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "2025年改訂版 肺血栓塞栓症・深部静脈血栓症および肺高血圧症に関するガイドライン",
+      "url": "https://www.j-circ.or.jp/cms/wp-content/uploads/2025/03/JCS2025_Tamura.pdf",
+      "publisher": "日本循環器学会／日本肺高血圧・肺循環学会",
+      "kind": "guideline",
+      "points": "VTEの定義・危険因子、診断フローチャート、重症度分類、がん関連VTE、周術期予防。2025年3月29日発行の全文PDFをfetch確認"
+    },
+    {
+      "id": "SRC2",
+      "title": "Diagnosis of venous thromboembolism: 2025 Guideline on the Management of Pulmonary Thromboembolism, Deep Venous Thrombosis, and Pulmonary Hypertension",
+      "url": "https://www.jstage.jst.go.jp/article/jjsth/36/6/36_2025_JJTH_36_6_737-743/_html/-char/en",
+      "publisher": "日本血栓止血学会誌（J-STAGE）",
+      "kind": "society",
+      "points": "臨床的確率10/30/65％、Dダイマー否定診断、MDCT感度約83％・特異度96％、心エコーの右室拡大・McConnell徴候・60/60徴候、PESIと4層リスク分類。全文fetch確認"
+    },
+    {
+      "id": "SRC3",
+      "title": "2019 ESC Guidelines for the Diagnosis and Management of Acute PE",
+      "url": "https://www.ACC.org/latest-in-cardiology/articles/2020/07/10/08/44/2019-esc-guidelines-for-the-diagnosis-and-management-of-acute-pe",
+      "publisher": "American College of Cardiology",
+      "kind": "society",
+      "points": "ESC 2019の要約。検査前確率、Dダイマー感度95％と年齢調整カットオフ、高確率ではCTPA優先、心エコー単独で否定不可、血行動態不安定の定義。検索結果で存在確認、fetchは429のため未取得"
+    },
+    {
+      "id": "SRC4",
+      "title": "Management of acute pulmonary embolism 2019: what is new in the updated European guidelines?",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7467952/",
+      "publisher": "PMC / Internal and Emergency Medicine",
+      "kind": "review",
+      "points": "ESC 2019改訂点の総説。診断アルゴリズムの精緻化、年齢調整・YEARSモデル、右室評価の位置づけ。検索結果で存在確認、fetchは429のため未取得"
+    },
+    {
+      "id": "SRC5",
+      "title": "Acute Pulmonary Embolism",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK560551/",
+      "publisher": "StatPearls / NCBI Bookshelf",
+      "kind": "review",
+      "points": "Virchowの三徴、危険因子（不動・手術・悪性腫瘍・肥満）、病態生理、動脈血ガス、Dダイマー、ECG、CTPA感度83％・特異度96％、MR肺動脈造影が第一選択でないこと、心エコー、閉塞性ショック。全文fetch確認"
+    },
+    {
+      "id": "SRC6",
+      "title": "深部静脈血栓症および肺塞栓症の危険因子",
+      "url": "https://www.msdmanuals.com/ja-jp/professional/multimedia/table/深部静脈血栓症および肺塞栓症の危険因子",
+      "publisher": "MSDマニュアル プロフェッショナル版",
+      "kind": "reference",
+      "points": "危険因子一覧。癌、長時間不動、肥満、手術・外傷、血栓性素因など。検索結果で存在確認"
+    },
+    {
+      "id": "SRC7",
+      "title": "Malignant tumor is the greatest risk factor for pulmonary embolism in hospitalized patients: a single-center study",
+      "url": "https://link.springer.com/article/10.1186/s12959-021-00334-2",
+      "publisher": "Thrombosis Journal / Springer Nature",
+      "kind": "study",
+      "points": "入院患者50,621例中PTE 179例、92％に危険因子があり悪性腫瘍が最多、肺癌が最多の癌種。検索結果で存在確認、fetchは429のため未取得"
+    },
+    {
+      "id": "SRC8",
+      "title": "Japanese clinical practice guide 2022 for hypersensitivity pneumonitis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37931427/",
+      "publisher": "PubMed / Respiratory Investigation（日本呼吸器学会）",
+      "kind": "guideline",
+      "points": "日本の過敏性肺炎は夏型・住居関連・鳥関連などが主要型で、鳥特異的IgGとTrichosporon asahii抗体が保険適用。住居・鳥飼育は過敏性肺炎の曝露として読む根拠。検索結果で存在確認"
+    },
+    {
+      "id": "SRC9",
+      "title": "特発性肺線維症の診断と治療",
+      "url": "https://www.jstage.jst.go.jp/article/naika/96/3/96_557/_pdf",
+      "publisher": "日本内科学会雑誌（J-STAGE）",
+      "kind": "review",
+      "points": "IPFは息切れ・乾性咳嗽、fine crackles、ばち指、びまん性間質影、拘束性障害と%DLCO低下、蜂巣肺を示す。検索結果で存在確認"
+    },
+    {
+      "id": "SRC10",
+      "title": "Assessment of shock",
+      "url": "https://bestpractice.bmj.com/topics/en-us/779/pdf/779/Evaluation%20of%20shock.pdf",
+      "publisher": "BMJ Best Practice",
+      "kind": "reference",
+      "points": "ショックの4分類（低容量性・心原性・閉塞性・血液分布異常性）、閉塞性は肺塞栓など血流・充満の閉塞による。検索結果で存在確認"
+    },
+    {
+      "id": "SRC11",
+      "title": "Distributive Shock",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK470316/",
+      "publisher": "StatPearls / NCBI Bookshelf",
+      "kind": "review",
+      "points": "血液分布異常性ショックは血管拡張によるもので、救急では敗血症とアナフィラキシーが主な原因。検索結果で存在確認"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

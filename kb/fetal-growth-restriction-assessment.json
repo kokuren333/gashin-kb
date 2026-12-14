@@ -1,0 +1,534 @@
+{
+  "conceptId": "fetal-growth-restriction-assessment",
+  "nameJa": "胎児発育不全の評価",
+  "nameEn": "Assessment of Fetal Growth Restriction",
+  "questionIds": [
+    "medical-111-D-009",
+    "medical-116-C-053",
+    "medical-117-F-052",
+    "medical-119-C-048"
+  ],
+  "sections": [
+    {
+      "type": "definition_and_etiology",
+      "title": "定義と原因",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "日本では推定胎児体重が妊娠週数の基準値に対して-1.5SD未満の場合に胎児発育不全と診断する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "国際的には推定胎児体重または腹囲が10パーセンタイル未満をSGAとし、3パーセンタイル未満、発育速度の低下、ドプラ異常などを加えて病的なFGRを判定する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "SGAのすべてが病的ではなく、体質的に小さい胎児が含まれる。大きさだけでなく発育の推移と胎盤・胎児循環の評価で病的かどうかを分ける。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "正確な妊娠週数の確定が発育評価の前提であり、週数がずれると発育不全の判定自体が誤る。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "胎盤機能不全が最も多い原因だが、染色体異常・先天奇形・胎内感染など胎児側要因、母体疾患、喫煙なども原因になる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "32週未満を早発型、32週以降を遅発型とする分類が国際的に用いられ、病態とドプラ所見の現れ方が異なる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology_brain_sparing",
+      "title": "胎盤機能不全の病態と血流再分配",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "胎盤機能不全では栄養・酸素供給の不足により、まず肝グリコーゲン貯蔵と皮下脂肪が減少し、腹囲の発育が早期から抑制される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "低酸素への適応として血流は脳・冠動脈・副腎へ優先的に再分配され、これをbrain-sparing effectという。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "頭部発育は脳血流再分配により比較的保たれるため、大横径が正常範囲でも腹囲だけが大きく低下する不均衡な計測値になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "腎臓への血流は再分配で低下し、胎児尿産生が減るため羊水量が減少する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "中大脳動脈は拡張して血管抵抗が下がるため、PI・RIは低下する。中大脳動脈RIの上昇はbrain-sparingと逆向きである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "胎盤血管抵抗が上がると臍帯動脈PIが上昇し、進行すると拡張末期血流の途絶、さらに逆流がみられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "脳胎盤比（中大脳動脈PI÷臍帯動脈PI）の低下は血流再分配を示し、遅発型FGRの判定材料になる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "ultrasound_and_doppler",
+      "title": "超音波計測とドプラ評価",
+      "statements": [
+        {
+          "id": "C14",
+          "text": "推定胎児体重・腹囲の経時的推移で発育速度を評価し、一時点の小ささだけで病態を決めない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "臍帯動脈ドプラは胎盤機能不全の評価と経過観察の中心であり、拡張末期血流の途絶・逆流は重症化のサインである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "子宮動脈ドプラの高抵抗は胎盤形成不全を反映し、発育不全や妊娠高血圧症候群の予測・病態評価に用いられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "静脈管のa波消失・逆流は心機能低下やアシデミアに近づいた段階を示唆する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "胎児貧血が疑われる場合は中大脳動脈最高収縮期血流速度で評価し、brain-sparingの中大脳動脈PI低下とは指標が異なる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "早発型、形態異常や羊水過多を伴う場合、胎盤性で説明できない場合は、染色体検査や感染精査の対象になる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "fetal_wellbeing_assessment",
+      "title": "胎児健常性評価",
+      "statements": [
+        {
+          "id": "C20",
+          "text": "biophysical profileは胎児呼吸様運動、胎動、筋緊張、羊水量、胎児心拍数反応性の5項目で健常性を評価する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "胎児呼吸様運動は中枢機能を反映し、低酸素で比較的早期に消失するため健常性評価の項目になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "羊水過少はAFI 5cm以下、または最大羊水ポケット2cm未満で判定する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "反応性のある胎児心拍数パターンは低酸素血症をほぼ否定するが、一過性頻脈が長時間みられない場合は追加の健常性評価が必要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "biophysical profileの低得点は胎児pH低下と関連し、得点が低いほどアシデミアの可能性が高まる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "羊水過少を伴う発育不全では、精査検査より先に胎児心拍数モニタリングなどで現在の健常性を評価する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "胎盤の厚さは健常性評価の標準項目ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "management_principles",
+      "title": "管理の原則",
+      "statements": [
+        {
+          "id": "C27",
+          "text": "管理の柱は、発育・ドプラ・羊水量・心拍数モニタリングによる経過観察と、胎児の成熟と子宮内環境の悪化を天秤にかけた娩出時期の決定である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "シルデナフィルや安静は胎児発育不全の子宮内治療として推奨されない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "臍帯動脈拡張末期血流の途絶・逆流、静脈管異常、biophysical profile悪化、反復する徐脈などは娩出を早める判断材料になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "均衡型・不均衡型の区別は予後予測に有用でないため、現代のガイドラインでは分類として使うべきでないとされる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "75g経口ブドウ糖負荷試験やHTLV検査などのスクリーニング項目は、発育不全と羊水過少を認めた場面の急性評価の代替にはならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC6",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "胎児MRIは形態異常の精査手段であり、発育不全の健常性評価そのものではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "胎盤機能不全では肝グリコーゲンと皮下脂肪の減少を反映して腹囲が早期に小さくなり、頭部は脳血流再分配で比較的保たれる。",
+      "sourceIds": [
+        "SRC3",
+        "SRC10"
+      ],
+      "topic": "肝臓・腹囲 vs 頭部"
+    },
+    {
+      "points": "低酸素への適応では脳・冠動脈・副腎へ血流が優先され、腎血流は低下する。腎血流増加は再分配の向きと逆である。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "脳・心臓・副腎 vs 腎臓・消化管"
+    },
+    {
+      "points": "brain-sparingでは中大脳動脈が拡張してPIが低下し、胎盤血管抵抗の上昇では臍帯動脈PIが上昇する。両者は逆向きの変化である。",
+      "sourceIds": [
+        "SRC3",
+        "SRC10"
+      ],
+      "topic": "中大脳動脈PI低下 vs 臍帯動脈PI上昇"
+    },
+    {
+      "points": "胎児貧血の評価は中大脳動脈最高収縮期血流速度の上昇で行い、脳血流再分配は中大脳動脈PI低下で捉える。同じ中大脳動脈でも指標が異なる。",
+      "sourceIds": [
+        "SRC3",
+        "SRC9"
+      ],
+      "topic": "脳血流再分配 vs 胎児貧血"
+    },
+    {
+      "points": "血流再分配は低酸素への代償であり、それ自体はアシデミアの成立を意味しない。アシデミアが進むと胎児心拍数変動やbiophysical profileが悪化する。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "適応的再分配 vs アシデミア"
+    },
+    {
+      "points": "SGAは大きさが基準未満という記述であり、体質的に小さいだけのこともある。FGRは病的要因で発育ポテンシャルに達しない状態で、ドプラ異常や発育速度低下を伴うことがある。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4",
+        "SRC5"
+      ],
+      "topic": "SGA vs FGR"
+    },
+    {
+      "points": "古典的には早期から全体が小さい均衡型は染色体異常・胎内感染など胎児側要因、不均衡型は胎盤機能不全と結び付けられてきた。ただし現代のガイドラインではこの分類だけで原因や予後を決めない。",
+      "sourceIds": [
+        "SRC4",
+        "SRC10"
+      ],
+      "topic": "均衡型 vs 不均衡型"
+    },
+    {
+      "points": "32週未満の早発型は胎盤形成異常と臍帯動脈ドプラ異常が目立ちやすく、32週以降の遅発型は臍帯動脈ドプラが正常でも脳胎盤比低下などで現れることがある。",
+      "sourceIds": [
+        "SRC3",
+        "SRC5"
+      ],
+      "topic": "早発型 vs 遅発型"
+    },
+    {
+      "points": "羊水量は胎児尿産生を介して慢性的な胎盤機能を反映し健常性評価の項目になる。胎盤の厚さはbiophysical profileの項目ではない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC7"
+      ],
+      "topic": "羊水ポケット vs 胎盤の厚さ"
+    },
+    {
+      "points": "呼吸様運動は胎児の中枢機能を反映する健常性評価項目である。子宮動脈ドプラは主として胎盤形成不全の予測・病態評価に用い、急性の健常性判定の中心ではない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC7"
+      ],
+      "topic": "胎児呼吸様運動 vs 子宮動脈血流"
+    },
+    {
+      "points": "推定胎児体重とその推移は発育不全の程度と速度を示すが、現在の酸素化そのものではない。心拍数モニタリング、羊水量、呼吸様運動などと組み合わせる。",
+      "sourceIds": [
+        "SRC3",
+        "SRC6"
+      ],
+      "topic": "推定胎児体重 vs 一時点の健常性"
+    },
+    {
+      "points": "AFI 5cm以下は羊水過少の基準に当てはまり、緊急の健常性評価を要する。AFI 6cmはその基準より上だが、発育不全の文脈では減少傾向として経過を追う。",
+      "sourceIds": [
+        "SRC8"
+      ],
+      "topic": "AFI 3cm vs AFI 6cm"
+    },
+    {
+      "points": "羊水過少を伴う発育不全では、まず現在の胎児健常性を心拍数モニタリングで評価する。羊水検査は遺伝・感染の精査、MRIは形態異常の精査が主目的で、急性評価の代替にはならない。",
+      "sourceIds": [
+        "SRC5",
+        "SRC6"
+      ],
+      "topic": "胎児心拍数モニタリング vs 羊水検査・胎児MRI"
+    },
+    {
+      "points": "75g経口ブドウ糖負荷試験とHTLV検査は妊娠中のスクリーニング項目であり、34週で羊水過少を伴う発育不全の次に行う急性評価ではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ],
+      "topic": "75gOGTT・HTLV検査 vs 急性評価"
+    },
+    {
+      "points": "40分以上一過性頻脈がなければnonreactiveとして追加評価が必要だが、基線細変動が中等度に保たれていることは重篤なアシデミアを直ちには示さない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC7"
+      ],
+      "topic": "一過性頻脈なし vs 基線細変動中等度"
+    }
+  ],
+  "eraConsiderations": [
+    "第111回（2017年）・第116回（2022年）の不均衡型・brain-sparingという古典的病態理解は、現行のISUOG・RCOGガイドラインでも血流再分配として維持されている。",
+    "日本の診断基準は推定胎児体重-1.5SD未満であり、国際的な10パーセンタイル未満（約-1.28SD）やドプラを含むDelphi基準とは閾値が異なる。第116回・第117回のSD表記は日本基準で読む。",
+    "均衡型・不均衡型の分類は原因推定の手がかりとして出題されるが、RCOG 2024年版は予後予測には有用でなく分類として使うべきでないとしている。",
+    "子宮動脈・中大脳動脈・静脈管ドプラの管理上の位置付けはガイドライン間で差がある。SMFMは臍帯動脈ドプラを中心とし他血管のルーチン使用に慎重で、ISUOGは脳胎盤比を含む複合評価を用いる。",
+    "第119回（2025年）の羊水過少を伴う症例でも、まず胎児健常性を評価するという原則は時代を問わず変わらない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "産婦人科診療ガイドライン 産科編 2014",
+      "url": "http://www.jaog.or.jp/wp/wp-content/uploads/2017/01/img-31020320.pdf",
+      "publisher": "日本産科婦人科学会・日本産婦人科医会",
+      "kind": "guideline",
+      "points": "CQ307-1胎児発育不全のスクリーニング、CQ307-2胎児発育不全の取り扱いを含む産科診療ガイドライン"
+    },
+    {
+      "id": "SRC2",
+      "title": "Doppler-inclusive reclassification of fetal growth restriction based on Japanese criterion",
+      "url": "https://link.springer.com/article/10.1007/s10396-025-01565-w",
+      "publisher": "Springer / Journal of Medical Ultrasonics",
+      "kind": "review",
+      "points": "日本の診断基準は推定胎児体重-1.5SD未満であり、国際基準は発育・ドプラ・発育時期で分類すること、brain-sparingはbiophysical profile悪化に先行すること"
+    },
+    {
+      "id": "SRC3",
+      "title": "ISUOG Practice Guidelines: diagnosis and management of small-for-gestational-age fetus and fetal growth restriction",
+      "url": "https://www.isuog.org/static/b2aa3fb4-031e-4d84-b7246d613a466884/ISUOG-Practice-Guidelines-diagnosis-and-management-of-small-for-gestational-age-fetus-and-fetal-growth-restriction.pdf",
+      "publisher": "International Society of Ultrasound in Obstetrics and Gynecology",
+      "kind": "guideline",
+      "points": "SGAとFGRの定義、早発型・遅発型、臍帯動脈・子宮動脈・中大脳動脈・静脈管ドプラ、brain-sparing、biophysical profileと胎児pHの関連"
+    },
+    {
+      "id": "SRC4",
+      "title": "Investigation and Care of a Small-for-Gestational-Age Fetus and a Growth Restricted Fetus (Green-top Guideline No. 31)",
+      "url": "https://obgyn.onlinelibrary.wiley.com/doi/10.1111/1471-0528.17814",
+      "publisher": "Royal College of Obstetricians and Gynaecologists / BJOG",
+      "kind": "guideline",
+      "points": "SGA・FGRの定義、Delphi基準、均衡型・不均衡型分類は予後予測に有用でなく使うべきでないこと、原因の分類"
+    },
+    {
+      "id": "SRC5",
+      "title": "Guideline No. 442: Fetal Growth Restriction: Screening, Diagnosis, and Management in Singleton Pregnancies",
+      "url": "https://www.jogc.com/article/S1701-2163(23)00396-1/abstract",
+      "publisher": "Society of Obstetricians and Gynaecologists of Canada / JOGC",
+      "kind": "guideline",
+      "points": "早発型・遅発型のDelphi基準、原因精査、遺伝相談と羊水検査の適応、ドプラ中心の経過観察"
+    },
+    {
+      "id": "SRC6",
+      "title": "SMFM Consult Series #52: Diagnosis and management of fetal growth restriction",
+      "url": "https://usafp.org/wp-content/uploads/2023/04/Obstetrical-Updates.pdf",
+      "publisher": "Society for Maternal-Fetal Medicine",
+      "kind": "guideline",
+      "points": "FGRの定義（推定胎児体重または腹囲10パーセンタイル未満）、臍帯動脈ドプラによる経過観察、シルデナフィル・安静を推奨しないこと"
+    },
+    {
+      "id": "SRC7",
+      "title": "Biophysical Profile: Purpose, Test & Score",
+      "url": "https://my.clevelandclinic.org/health/diagnostics/21013-biophysical-profile&rut=31b72ea13f616a4cf73f841e5250fb720ee1e238417e41aeadc29c41112ada12",
+      "publisher": "Cleveland Clinic",
+      "kind": "review",
+      "points": "biophysical profileの項目（呼吸様運動・胎動・筋緊張・羊水量・心拍数反応性）と各項目の基準"
+    },
+    {
+      "id": "SRC8",
+      "title": "Oligohydramnios",
+      "url": "https://www.statpearls.com/point-of-care/26154",
+      "publisher": "StatPearls / NCBI Bookshelf",
+      "kind": "review",
+      "points": "羊水過少の定義はAFI 5cm以下または最大羊水ポケット2cm未満、正常AFIの範囲"
+    },
+    {
+      "id": "SRC9",
+      "title": "SMFM Clinical Guideline #8: The fetus at risk for anemia–diagnosis and management",
+      "url": "https://www.ajog.org/article/S0002-9378(15)00203-3/abstract",
+      "publisher": "Society for Maternal-Fetal Medicine / American Journal of Obstetrics & Gynecology",
+      "kind": "guideline",
+      "points": "胎児貧血の検出には中大脳動脈最高収縮期血流速度を用いること、重症貧血リスクの閾値"
+    },
+    {
+      "id": "SRC10",
+      "title": "子宮内胎児発育遅延の診断および管理指針",
+      "url": "https://kagawa-u.repo.nii.ac.jp/record/4934/files/AA11572125_7_1.pdf",
+      "publisher": "香川大学医学部母子科学講座周産期学婦人科学",
+      "kind": "review",
+      "points": "推定胎児体重の基準値表、brain-sparing effectで中大脳動脈PIが異常低値を示すこと、羊水過少時の入院管理"
+    },
+    {
+      "id": "SRC11",
+      "title": "Guidelines for obstetrical practice in Japan: JSOG and JAOG 2020 edition",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36251613/",
+      "publisher": "PubMed / Journal of Obstetrics and Gynaecology Research",
+      "kind": "guideline",
+      "points": "日本産科婦人科学会・日本産婦人科医会の産科診療ガイドライン2020年版の位置付け"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

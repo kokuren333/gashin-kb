@@ -1,0 +1,539 @@
+{
+  "conceptId": "radiation-pneumonitis",
+  "nameJa": "放射線肺炎",
+  "nameEn": "Radiation Pneumonitis",
+  "questionIds": [
+    "medical-111-E-041",
+    "medical-112-F-047",
+    "medical-115-F-041",
+    "medical-116-F-047",
+    "medical-120-C-051"
+  ],
+  "sections": [
+    {
+      "type": "definition_timing",
+      "title": "定義・発症時期・病態",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "放射線肺炎は胸部放射線療法による放射線誘発性肺障害の亜急性炎症期で、肺癌・乳癌・食道癌などへの照射後に生じる用量制限毒性である。晩期の放射線肺線維症とは時期と可逆性が異なる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "発症は通常、照射終了後1〜6か月、多くは3か月以内（およそ4〜12週）である。治療終了2〜3か月後に乾性咳嗽・労作時呼吸困難が出る経過が典型で、照射中〜直後の食道炎・皮膚炎より遅い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "肺線維症は6〜12か月以降に顕在化し6〜24か月かけて進行・安定化する。線維化が確立するとステロイドで戻らず、肺炎期の早期認識が重要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "病態は肺胞上皮・血管内皮障害から炎症性サイトカイン放出、間質・肺胞腔への炎症細胞浸潤と滲出を経る。照射野外にもリンパ球性肺胞炎が広がることがあり、陰影が照射野をやや越えても直ちに否定できない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "多くは無症状で画像のみの変化にとどまる。有症状例では持続する乾性咳嗽、労作時〜安静時呼吸困難、微熱、胸部不快感・胸膜痛、易疲労感が中心で、膿性痰や高熱は目立たない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imaging_diagnosis",
+      "title": "画像・診断の決め手",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "診断は、照射からの時間的関係、症状、照射野・線量分布に一致する画像所見を組み合わせ、感染・腫瘍進行・心不全などを除外して行う臨床診断である。単独で確定・除外できる血液検査はない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "CTでは照射野に一致するすりガラス影〜浸潤影（コンソリデーション）が特徴で、解剖学的区域・葉の境界を越えて直線的・幾何学的な辺縁を示すことが細菌性肺炎や癌性リンパ管症との鑑別点になる。線量分布図との重ね合わせが有用である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "胸部X線でも照射野に限局する浸潤影、air bronchogram、時に胸水・無気肺をみるが、CT（HRCT）の方が感度が高く、再発・感染との鑑別にも有用である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "CRP・LDの軽度上昇はありうるが非特異的で、白血球増多や高熱を欠くことが多い。BNP正常は肺水腫を、好酸球正常は好酸球性肺炎を、β-D-グルカン正常はニューモシスチス肺炎をそれぞれ否定的にする補助所見である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "重症度はCTCAE／RTOGで評価する。Grade 1は無症状・画像のみ、Grade 2は症状あり、Grade 3は日常生活制限・酸素必要、Grade 4は生命を脅かす呼吸不全が目安である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "呼吸機能では肺活量・拡散能（DLCO）の低下と低酸素血症を来しうる。DLCOの経時低下は早期の予測・モニタリング指標になりうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "risk_dose",
+      "title": "危険因子・線量体積・治療法との関係",
+      "statements": [
+        {
+          "id": "C12",
+          "text": "リスクは腫瘍への処方線量そのものより、正常肺の線量体積で決まる。平均肺線量（MLD）と20 Gy以上照射される肺容積割合（V20）が代表的予測因子で、目安としてV20 30%・MLD 20 Gyが用いられてきた。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "同時化学放射線療法は放射線肺炎のリスクを高める。限局型小細胞肺癌では早期同時併用が標準だが、その分、肺毒性の監視が必要になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "既存の間質性肺疾患（特に特発性肺線維症）、高齢、大きな腫瘍、肺機能低下、喫煙歴などは重症化の危険因子である。間質性肺疾患合併では照射野外へ広がる致死的肺炎も起こりうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "定位放射線治療（SBRT／SABR）は手術不能なI期非小細胞肺癌の根治的選択肢で、照射容積が小さいため重症肺炎は比較的少ないが、放射線肺炎は依然として最も注意すべき有害事象の一つである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC6",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "照射技術の進歩（3D-CRT→IMRT／VMAT、画像誘導、陽子線）で重症肺毒性は減ってきたが、完全には消えない。免疫チェックポイント阻害薬の地固め療法併用時代には、薬剤性肺炎との重なりも鑑別に入る。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "臨床的に有意な放射線肺炎は根治的胸部照射後およそ5〜20%程度にみられ、重症（Grade 3以上）は数%程度とされる。頻度は線量体積・併用療法・対象集団で大きく変わる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "management",
+      "title": "対応：経過観察かステロイドか",
+      "statements": [
+        {
+          "id": "C18",
+          "text": "無症状（Grade 1）では治療せず経過観察が原則で、短期間後の胸部X線・CTで推移を確認する。画像変化だけを理由にステロイドパルス、抗菌薬、化学療法・放射線療法の追加を行わない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "症状のある放射線肺炎では、感染と腫瘍進行を除外したうえで全身性コルチコステロイドが標準治療である。プレドニゾロン換算で中等量〜高用量から開始し、数週間〜数か月かけて緩徐に漸減する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "ステロイドを急に中止すると反跳（リバウンド）で肺炎が再燃・重症化し、線維化のリスクも上がるため、漸減はゆっくり行い再燃徴候を監視する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "重症例では入院、酸素投与、呼吸管理を行い、長期高用量ステロイドではニューモシスチス肺炎予防など日和見感染対策を検討する。ステロイド抵抗例では専門医管理下で免疫抑制薬追加が検討される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "抗菌薬は細菌感染が疑われる場合に用いるもので、放射線肺炎そのものの治療ではない。予防的抗菌薬は感染高リスク例など限られた状況で検討される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "放射線肺炎を疑ったら追加照射は行わない。照射の追加は肺障害を悪化させる方向であり、腫瘍再発と誤認して化学療法・放射線療法を追加しないことが重要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "differential",
+      "title": "鑑別診断",
+      "statements": [
+        {
+          "id": "C24",
+          "text": "細菌性肺炎は発熱、膿性痰、白血球・CRPの著明上昇、区域性浸潤影が中心で、照射野・線量分布に一致する幾何学的分布や、照射後1〜6か月という時間関係を説明できない場合は放射線肺炎を優先する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "癌性リンパ管症はリンパ管に沿う小葉間隔壁肥厚・結節影が両側性・びまん性に広がり、進行する呼吸困難を来す。照射野に限局し直線的辺縁を持つ陰影とは分布が異なる。CEA正常域も補助所見になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "肺水腫は心不全徴候、両側性陰影、胸水、BNP上昇を伴う。BNPが正常で陰影が照射野に限局すれば肺水腫は考えにくい。人工弁置換後でも、症状不変・酸素化良好なら直ちに心不全増悪とはしない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "膿胸は胸腔内の感染で、発熱・胸痛と胸水貯留が主体であり、肺実質の照射野一致性浸潤影とは病変の場が異なる。診断・治療は胸水評価とドレナージが中心になる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "好酸球性肺炎は末梢血・気管支肺胞洗浄液の好酸球増多が手がかりで、好酸球2%程度の正常値では否定的である。ニューモシスチス肺炎は免疫抑制下でびまん性すりガラス影、β-D-グルカン上昇、LD上昇を伴いやすく、β-D-グルカン正常・照射野限局性陰影では否定的である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "薬剤性肺炎（化学療法・免疫療法）や腫瘍再発も鑑別に入る。陰影が照射野外にびまん性なら薬剤性、結節の増大やリンパ節腫大が主体なら再発を疑い、必要に応じて気管支鏡・生検で確認する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other_toxicities",
+      "title": "他の放射線・化学療法有害事象との時期の違い",
+      "statements": [
+        {
+          "id": "C30",
+          "text": "放射線食道炎と放射線皮膚炎は照射中〜照射直後（数週間以内）に現れる急性反応が中心で、治療終了3か月後に新たに最も起こりやすい有害事象ではない。食道炎は嚥下痛、皮膚炎は照射野の発赤・びらんとして現れる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "脱毛と血球減少は主として抗癌化学療法の有害事象で、放射線治療単独（定位照射など）の終了3か月後の合併症としては考えにくい。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "胸部放射線治療の合併症として国試で問われる中心は肺炎（放射線肺炎）である。心肥大、乳び胸、上肢浮腫、反回神経麻痺は主として手術・腫瘍浸潤・リンパ節郭清などによるもので、I期肺癌への放射線治療の典型的合併症ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "心臓への放射線障害（心膜炎・冠動脈疾患など）は晩期障害として知られるが、「心肥大」がI期肺癌放射線治療の合併症として問われる形ではない。乳び胸は胸管損傷、上肢浮腫は腋窩郭清や上大静脈症候群、反回神経麻痺は縦隔手術・腫瘍浸潤が主な機序である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC10"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "発症時期：放射線肺炎 vs 食道炎・皮膚炎",
+      "points": "肺炎は終了後1〜6か月（多くは3か月以内）、食道炎・皮膚炎は照射中〜直後の急性反応。終了3か月後の有害事象は肺炎。",
+      "sourceIds": [
+        "SRC1",
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "放射線肺炎 vs 肺線維症",
+      "points": "肺炎は亜急性炎症でステロイド反応性、線維症は6か月以降の晩期変化で不可逆的。",
+      "sourceIds": [
+        "SRC2",
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "無症状Grade 1 vs 有症状Grade 2以上",
+      "points": "無症状は経過観察＋画像再検、有症状は感染除外後にステロイド。画像のみでパルス療法はしない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "ステロイド漸減 vs 急な中止",
+      "points": "数週間〜数か月の緩徐漸減が原則。急な中止は反跳・再燃を招く。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "照射野一致性陰影 vs 細菌性肺炎",
+      "points": "直線的辺縁で線量分布に一致し乾性咳嗽・微熱程度なら放射線肺炎。発熱・膿性痰・白血球増多・区域性陰影なら細菌性。",
+      "sourceIds": [
+        "SRC1",
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "放射線肺炎 vs 癌性リンパ管症",
+      "points": "前者は照射野限局、後者は両側びまん性の隔壁肥厚・結節影。分布が決め手。",
+      "sourceIds": [
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "放射線肺炎 vs 肺水腫",
+      "points": "BNP正常・片側照射野限局なら放射線肺炎。BNP上昇・両側陰影・胸水・心不全徴候なら肺水腫。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "放射線肺炎 vs 膿胸",
+      "points": "肺炎は肺実質、膿胸は胸腔内感染で胸水が主体。病変の場が異なる。",
+      "sourceIds": [
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "放射線肺炎 vs 好酸球性肺炎",
+      "points": "好酸球増多がなければ好酸球性肺炎は否定的。照射歴と線量分布一致が放射線肺炎を支持。",
+      "sourceIds": [
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "放射線肺炎 vs ニューモシスチス肺炎",
+      "points": "β-D-グルカン正常・照射野限局なら放射線肺炎。免疫抑制下のびまん性すりガラス影・β-D-グルカン上昇ならPCP。",
+      "sourceIds": [
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "脱毛・血球減少 vs 放射線肺炎",
+      "points": "脱毛・血球減少は化学療法の毒性。放射線単独終了3か月後の代表的合併症は肺炎。",
+      "sourceIds": [
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "肺炎 vs 心肥大・乳び胸・上肢浮腫・反回神経麻痺",
+      "points": "I期肺癌放射線治療の合併症は肺炎。他は手術・腫瘍浸潤・郭清などの機序。",
+      "sourceIds": [
+        "SRC2",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "追加治療 vs 経過観察（112回型）",
+      "points": "症状不変・酸素化良好で照射野一致性陰影なら経過観察＋再撮影。抗菌薬・化学療法追加・照射追加・パルスはいずれも不適切。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "V20・MLD vs 処方線量",
+      "points": "肺毒性は腫瘍処方線量より正常肺の線量体積（V20、平均肺線量）で予測される。",
+      "sourceIds": [
+        "SRC3"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第111回（2017年）・第112回（2018年）時点でも、照射後数か月の乾性咳嗽＋照射野一致性陰影＝放射線肺炎、無症状例は経過観察、という骨格は現行と共通する。",
+    "第115回（2021年）・第116回（2022年）のI期肺癌への放射線治療（定位照射を含む）は、手術不能例の根治的選択肢として定着した時期の出題で、合併症として肺炎を問う形が定番化している。",
+    "化学放射線療法後のデュルバルマブ地固め療法（PACIFIC試験、2017年以降）が広がり、現行では放射線肺炎と免疫関連肺炎の重なり・鑑別が臨床上の論点に加わったが、国試の基本鑑別（時期・照射野・BNP・好酸球・β-D-グルカン）は変わらない。",
+    "照射技術はIMRT／VMAT・画像誘導・陽子線へ進み重症肺炎は減少傾向だが、V20・平均肺線量による線量体積管理と間質性肺疾患合併例の注意は一貫している。",
+    "第120回（2026年）では線量分布図とCTを並べて照射野一致性を読ませる形式で、画像と検査値（BNP・好酸球・β-D-グルカン）による除外鑑別がより明示的に問われている。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Radiation-Induced Lung Injury: Prevention, Diagnostics and Therapy in the Era of the COVID-19 Pandemic. J Clin Med 2022;11:5713",
+      "url": "https://www.mdpi.com/2077-0383/11/19/5713",
+      "publisher": "MDPI",
+      "kind": "review",
+      "points": "照射終了後1〜6か月（多くは3か月以内）に発症、乾性咳嗽・呼吸困難・微熱、照射野のすりガラス影／浸潤影、確定できる血液検査なし、無症状は経過観察・有症状はステロイド緩徐漸減と反跳、予防的抗菌薬の位置づけ"
+    },
+    {
+      "id": "SRC2",
+      "title": "Käsmann et al. Radiation-induced lung toxicity – cellular and molecular mechanisms of pathogenesis, management, and literature review. Radiat Oncol 2020;15:214",
+      "url": "https://naulon.app/papers/doi/10.1186/s13014-020-01654-9",
+      "publisher": "Radiation Oncology / PMC",
+      "kind": "review",
+      "points": "放射線肺炎10〜30%、照射後1〜6か月、CTが好適な画像検査で照射野に限局、RTOG／CTCAE重症度、線維症は6〜12か月以降、照射技術と頻度の関係"
+    },
+    {
+      "id": "SRC3",
+      "title": "Final toxicity results of a radiation-dose escalation study in NSCLC: predictors for radiation pneumonitis and fibrosis (PubMed 16647222)",
+      "url": "https://www.ncbi.nlm.nih.gov/pubmed/16647222",
+      "publisher": "PubMed",
+      "kind": "primary",
+      "points": "肺毒性は処方線量でなく平均肺線量・V20・NTCPと有意に関連、V20 30%・MLD 20 Gyがカットオフの目安"
+    },
+    {
+      "id": "SRC4",
+      "title": "HyTEC: Organs at Risk Considerations for Thoracic SBRT – What Is Safe for Lung Parenchyma? Int J Radiat Oncol Biol Phys 2021;110:172-187",
+      "url": "https://staging-www.aapm.org/pubs/protected_files/HyTEC/21/HyTEC_14_NTCP_Lung.pdf",
+      "publisher": "AAPM / HyTEC",
+      "kind": "guideline",
+      "points": "SBRT後の肺毒性と線量体積、間質性肺疾患が特に強い危険因子、平均肺線量・V20の目安"
+    },
+    {
+      "id": "SRC5",
+      "title": "Simple Factors Associated With Radiation-Induced Lung Toxicity After SBRT of the Thorax: Pooled Analysis of 88 Studies. Int J Radiat Oncol Biol Phys 2016;95:1357-1366",
+      "url": "https://hub.hku.hk/handle/10722/267057",
+      "publisher": "HKU Scholars Hub",
+      "kind": "primary",
+      "points": "SBRT後Grade 2以上肺毒性9.1%・Grade 3以上1.8%、高齢・大きな腫瘍・V20・平均肺線量が危険因子"
+    },
+    {
+      "id": "SRC6",
+      "title": "肺癌診療ガイドライン2021年版 第1部（Ⅲ〜Ⅴ）小細胞肺癌・定位照射",
+      "url": "http://www.jsco-cpg.jp/lung-cancer/guideline1-02/",
+      "publisher": "日本癌治療学会がん診療ガイドライン掲載サイト",
+      "kind": "guideline",
+      "points": "限局型小細胞肺癌は化学放射線療法同時併用が標準、手術不能I期には定位照射が選択肢（検索スニペットで確認、現在サイトはリニューアル告知へ移行）"
+    },
+    {
+      "id": "SRC7",
+      "title": "成人肺炎診療ガイドライン2024",
+      "url": "https://jrs.or.jp/publication/file/adult_pneumonia_2024v5.pdf",
+      "publisher": "日本呼吸器学会",
+      "kind": "guideline",
+      "points": "細菌性肺炎・非定型肺炎の鑑別、免疫抑制下肺炎（ニューモシスチス等）の位置づけ"
+    },
+    {
+      "id": "SRC8",
+      "title": "British Thoracic Society Guideline for pleural disease",
+      "url": "https://www.brit-thoracic.org.uk/clinical-resources/guidelines/pleural-disease-full-guideline/",
+      "publisher": "British Thoracic Society",
+      "kind": "guideline",
+      "points": "膿胸など胸膜感染の診断・管理（胸水評価・ドレナージ中心）"
+    },
+    {
+      "id": "SRC9",
+      "title": "Drug-induced lung disease（Oxford Textbook of Medicine 抜粋：放射線肺障害）",
+      "url": "https://docs.emlenotes.com/books/oxford-im/page/181413-drug-induced-lung-disease-4272-sj-bour",
+      "publisher": "Oxford Medicine notes",
+      "kind": "review",
+      "points": "照射後約2か月で咳嗽・呼吸困難・発熱、線維化は約6か月から6〜24か月、CTがX線より感度高く再発・感染との鑑別に有用、有症状例にプレドニゾロン40〜60mgから漸減"
+    },
+    {
+      "id": "SRC10",
+      "title": "肺癌診療ガイドライン2025年版 第1部 肺癌の診断",
+      "url": "https://www.haigan.gr.jp/publication/guideline/examination/2025/1/1/250101010100.html",
+      "publisher": "日本肺癌学会",
+      "kind": "guideline",
+      "points": "肺癌の検出・診断の枠組み（既存KBで検証済みURLを再利用）"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

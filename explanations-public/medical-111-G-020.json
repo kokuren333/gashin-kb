@@ -1,0 +1,108 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 111,
+    "block": "G",
+    "number": 20,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/111-G-020",
+    "sourcePdf": "tp170425-01g_01.pdf",
+    "sourcePdfSha256": "95610276c70621acf85dce54fca2b8f6e573bb5dc24ee6b14b6d32a2a4d5ee0a",
+    "sourcePdfPages": [
+      13,
+      13
+    ]
+  },
+  "kbConceptId": "androgen-physiology",
+  "kbSha": "pending-merge",
+  "summary": "副腎アンドロゲン（DHEA、DHEA-S、アンドロステンジオン）はコレステロールから合成される。他の選択肢は、LHの標的、GnRHの標的、ARの局在、5α還元酵素の作用がそれぞれ誤り。",
+  "keyPoints": [
+    "LHの標的はLeydig細胞、FSHの標的はSertoli細胞。GnRHの標的は下垂体前葉。",
+    "5α還元酵素はテストステロンをより強力なDHTへ変換する。不活化酵素ではない。",
+    "古典的ARは細胞内の核内受容体型転写因子で、膜蛋白ではない。"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "incorrect",
+      "reason": "LHの直接の標的は精巣のLeydig細胞で、テストステロン産生を促す。Sertoli細胞に直接作用するのはFSHである。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "incorrect",
+      "reason": "GnRHの直接の標的は下垂体前葉のゴナドトロフで、LH・FSHの分泌を促す。Leydig細胞に直接作用するのは下垂体から出たLHである。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "label": "c",
+      "verdict": "incorrect",
+      "reason": "古典的ARはステロイド核内受容体ファミリーに属する細胞内の転写因子である。アンドロゲンが結合すると核へ移行し、遺伝子転写を調節する。膜関連の非ゲノム性シグナルの報告はあるが、典型的なARを膜蛋白とする記述は誤りである。",
+      "sourceIds": [
+        "SRC2"
+      ]
+    },
+    {
+      "label": "d",
+      "verdict": "incorrect",
+      "reason": "5α還元酵素はテストステロンをDHTへ変換する。DHTはテストステロンより強力なアンドロゲンなので、これは不活化ではなく活性の増強である。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "correct",
+      "reason": "副腎皮質網状帯のDHEA、DHEA-S、アンドロステンジオンなどは、他のステロイドホルモンと同じくコレステロールからプレグネノロンを経て合成される。これらは末梢でテストステロンやDHTに変換され得る。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4"
+      ]
+    }
+  ],
+  "aiAdvice": "この問題は「誰が誰に作用するか」を一本の流れで言えれば解けます。GnRH→下垂体前葉→LH(Leydig細胞)・FSH(Sertoli細胞)の順に口頭で説明する練習をしておくと、a・bの引っかけに迷いません。cとdも、ARは細胞内の転写因子、5α還元酵素はDHTへの変換酵素と対で覚えておくと取りこぼしにくくなります。",
+  "yomimono": "男性ホルモンの問題は、「どの細胞にどのホルモンが効くか」を整理できるかが鍵になる。GnRHは下垂体前葉に作用してLHとFSHの分泌を促し、LHはLeydig細胞でテストステロン合成を、FSHはSertoli細胞の機能を支える。指令は一段ずつ下りていくと考えると覚えやすい。ARは細胞内の転写因子で、結合後に核へ移行する。5α還元酵素はテストステロンをより強力なDHTへ変える酵素である。副腎のDHEAなども、他のステロイドと同様にコレステロールからプレグネノロンを経て作られる。近年は副腎由来の11-酸素化アンドロゲンも注目されており、副腎アンドロゲンを一律に弱いものと見なさない流れもある。",
+  "tables": [
+    {
+      "title": "男性ホルモン系の「作用点」整理",
+      "columns": [
+        "因子",
+        "主な直接の作用先",
+        "作用"
+      ],
+      "rows": [
+        [
+          "GnRH",
+          "下垂体前葉",
+          "LH・FSH分泌を促す"
+        ],
+        [
+          "LH",
+          "Leydig細胞",
+          "テストステロン合成を促す"
+        ],
+        [
+          "FSH",
+          "Sertoli細胞",
+          "精子形成・Sertoli細胞機能を調節する"
+        ],
+        [
+          "アンドロゲン受容体(古典的AR)",
+          "細胞内(核内受容体型転写因子)",
+          "結合後に核へ移行し遺伝子転写を調節する"
+        ],
+        [
+          "5α還元酵素",
+          "テストステロン",
+          "より強力なDHTへ変換する"
+        ]
+      ]
+    }
+  ],
+  "eraNote": "",
+  "correctionHistory": []
+}

@@ -1,0 +1,107 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 119,
+    "block": "E",
+    "number": 35,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/119-E-035",
+    "sourcePdf": "tp250428-01e_01.pdf",
+    "sourcePdfSha256": "5cf3c795caf3027fcfe81b5b1e5dd0cbe3c679159e08a3b67f2b71fdb0bdbb21",
+    "sourcePdfPages": [
+      20,
+      20
+    ]
+  },
+  "kbConceptId": "pneumonia-severity-classification",
+  "kbSha": "pending-merge",
+  "summary": "この症例は意識障害・脱水・SpO2 90%でA-DROP 3点の重症。年齢と血圧は加点外で、入院を決める追加要素はSpO2 90%(④)。",
+  "keyPoints": [
+    "A-DROPの5項目は年齢(男性70歳以上)・脱水・SpO2 90%以下(またはPaO2 60 Torr以下)・意識障害・収縮期血圧90以下。",
+    "3点は重症に分類される。治療の場は点数に加え、経口摂取、社会的背景、基礎疾患、敗血症の有無も合わせて決める。",
+    "発熱・頻脈・crackles・家族内発症は診断や曝露の情報であり、A-DROPの加点項目ではない。"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "incorrect",
+      "reason": "57歳の男性は、A-DROPの年齢基準(男性70歳以上)を満たさず加点されない。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "incorrect",
+      "reason": "同居家族の発熱・咳嗽は感染曝露の情報で、重症度や入院判断の項目ではない。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "label": "c",
+      "verdict": "incorrect",
+      "reason": "収縮期血圧110 mmHgは90 mmHgを超えるため加点されない。体温・脈拍・呼吸数28/分もA-DROPの項目ではない(CURB-65でも呼吸数は30/分以上が基準)。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    },
+    {
+      "label": "d",
+      "verdict": "correct",
+      "reason": "SpO2 90%(room air)はA-DROPのRespiration(SpO2 90%以下)に該当する。意識障害・脱水と合わせて3点で重症となり、入院が必要と判断する。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "incorrect",
+      "reason": "右胸部のcoarse cracklesは肺炎の局所所見で診断には役立つが、A-DROPの重症度項目ではない。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    }
+  ],
+  "aiAdvice": "重症度の問題は、問題文の所見を一つずつ「A-DROPの5項目のどれか」に当てはめると迷いません。発熱や頻脈、crackles、呼吸数は目立ちますが、点数には入りません。まず5項目（年齢・脱水・SpO2・意識・血圧）を暗唱し、症例ではそれぞれの閾値と照らしてください。",
+  "yomimono": "肺炎と聞くと、まず抗菌薬を何にするかを考えがちです。しかしその前に「この人をどこで診るか」という判断があります。日本呼吸器学会のA-DROPは、年齢、脱水、SpO2、意識、血圧の5項目を1点ずつ数える簡便な指標です。CURB-65の呼吸数を酸素化に置き換え、年齢基準を男性70歳・女性75歳に分けた日本版にあたります。本症例は57歳で血圧も保たれていますが、意識障害と脱水とSpO2 90%で3点、重症に入ります。呼吸数28や発熱、crackles、家族内発症は目を引きますが、点数には入りません。ただし点数は目安で、経口摂取や社会的背景、基礎疾患、敗血症の有無も合わせて治療の場を決めます。",
+  "tables": [
+    {
+      "title": "A-DROPとCURB-65の比較",
+      "columns": [
+        "項目",
+        "A-DROP",
+        "CURB-65"
+      ],
+      "rows": [
+        [
+          "年齢",
+          "男性70歳以上・女性75歳以上",
+          "65歳以上"
+        ],
+        [
+          "脱水・尿素窒素",
+          "BUN 21 mg/dL以上または脱水",
+          "尿素窒素上昇"
+        ],
+        [
+          "呼吸",
+          "SpO2 90%以下またはPaO2 60 Torr以下",
+          "呼吸数30/分以上"
+        ],
+        [
+          "意識",
+          "意識障害",
+          "意識障害"
+        ],
+        [
+          "血圧",
+          "収縮期90 mmHg以下",
+          "収縮期90未満または拡張期60以下"
+        ]
+      ]
+    }
+  ],
+  "eraNote": "",
+  "correctionHistory": []
+}

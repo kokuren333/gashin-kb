@@ -1,0 +1,517 @@
+{
+  "conceptId": "thrombotic-thrombocytopenic-purpura",
+  "nameJa": "血栓性血小板減少性紫斑病（TTP）",
+  "nameEn": "Thrombotic thrombocytopenic purpura",
+  "questionIds": [
+    "medical-114-A-035",
+    "medical-115-A-009",
+    "medical-116-A-037"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "疾患概念",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "TTPは、全身の微小血管に血小板血栓が形成される血栓性微小血管症（TMA）であり、微小血管障害性溶血性貧血、血小板減少、臓器障害を呈する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "TTPには、ADAMTS13遺伝子異常による先天性TTP（Upshaw-Schulman症候群）と、ADAMTS13自己抗体による後天性TTPがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態",
+      "statements": [
+        {
+          "id": "C3",
+          "text": "ADAMTS13はvon Willebrand因子（VWF）の超高分子量マルチマーを切断する酵素であり、その活性が著減すると超高分子量VWFが蓄積し、高ずり応力下で血小板血栓を形成する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "後天性TTPでは、ADAMTS13活性を阻害するインヒビターまたはADAMTS13に結合してクリアランスを促進する自己抗体が関与する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "微小血管内の血小板血栓により赤血球が機械的に破壊され、末梢血塗抹で破砕赤血球を認める微小血管障害性溶血性貧血となる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "疫学",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "TTPは希少疾患であり、ADAMTS13活性5％未満で診断した海外報告では発症頻度は年間100万人当たり1.74人である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "ADAMTS13活性著減例の海外報告では発症年齢中央値は36〜51歳、女性比率は65〜100％で、日本のADAMTS13活性5％未満例では年齢中央値54歳、女性比率55％である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症状・検査所見",
+      "statements": [
+        {
+          "id": "C8",
+          "text": "古典的5徴候は、血小板減少、微小血管障害性溶血性貧血、腎機能障害、発熱、動揺性精神神経症状であるが、5徴候がすべて揃う必要はない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "血小板減少は通常高度で、血小板数1〜3万/μLの症例が多く、日本人集計の中央値は約1万/μLである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "溶血性貧血では、破砕赤血球、間接ビリルビン高値、LD高値、網赤血球増加、ハプトグロビン著減を認め、直接クームス試験は通常陰性である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "医師国家試験第114回A35の末梢血塗抹像では、中央付近から右上にかけて角張った三角形状またはヘルメット状の赤血球片がみられ、破砕赤血球として微小血管障害性溶血を支持する。ただし、画像所見だけでTTPを確定するものではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "医師国家試験第116回A37の末梢血塗抹像でも、中央左の三角形の赤血球断片や中央右の切れ込みを伴うヘルメット状赤血球がみられ、破砕赤血球として微小血管障害性溶血を支持する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "腎障害は軽度から中等度まで幅があるが、血液透析を要する重症急性腎不全ではTTPよりHUSを疑う。ただし、高度の腎障害だけでTTPを除外してはならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "精神神経症状は、頭痛、せん妄、錯乱、意識障害、麻痺、けいれんなど多様で、改善と増悪を繰り返す動揺性が特徴である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断",
+      "statements": [
+        {
+          "id": "C15",
+          "text": "原因不明の血小板減少と微小血管障害性溶血性貧血を認めた場合はTTPを疑い、ADAMTS13活性、インヒビターまたは抗ADAMTS13抗体を測定する。ADAMTS13検体は、血漿交換療法または血漿製剤投与の開始前に採取する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "ADAMTS13検体を採取した後は、結果を待たず、後天性TTPの臨床的疑いが強い場合には血漿交換療法と免疫抑制療法を開始する。これは単なる血小板減少と溶血だけでなく、原因不明の血小板減少、微小血管障害性溶血、TMAを示唆する臨床所見を伴う場合の緊急対応である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "2026年改訂ガイドでは、原因不明の血小板減少と溶血性貧血を呈する患者でADAMTS13活性10％未満かつADAMTS13自己抗体陽性であることを後天性TTPの診断要件とする。インヒビター陰性でも結合抗体などの自己抗体が存在し得る。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "ADAMTS13活性10％未満で自己抗体が陰性または未測定の場合、後天性TTPを確定することはできず、インヒビターの再検、結合抗体の評価、経時的活性測定、家族・両親の検査を考慮する。ADAMTS13遺伝子異常が疑われる場合は遺伝子解析で先天性TTPを確定する。臨床的に後天性TTPの疑いが強い急性期には、病型確定を待たずに後天性TTPとして緊急治療を開始する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "ADAMTS13活性はTTPを確定するための検査であり、ハプトグロビンは溶血を示す補助検査であってTTP特異的ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "破砕赤血球はTMAを支持するが、TTP以外のTMA、DIC、機械的溶血でも出現し、TTPでも初期または一部症例では目立たないことがある。したがって、破砕赤血球の有無だけでTTPを確定または除外しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "TTPではPTとAPTTは正常であることが多く、フィブリノゲンとアンチトロンビンは保たれ、FDPやD-dimerの上昇は軽度にとどまることが多い。ただし、これらの検査が正常に近いことだけでDICを単独で除外することはできず、基礎疾患、臨床経過、他の凝固・線溶所見と併せて判断する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "DICではPT・APTT延長、フィブリノゲン低下、FDP・D-dimer高値を伴いやすく、TTPとの鑑別に凝固検査が有用であるが、所見は重症度や病期により重なり得る。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C23",
+          "text": "後天性TTPを臨床的に強く疑った場合は、ADAMTS13活性の結果を待たず、できるだけ早期に血漿交換療法を開始する。血漿交換の開始遅延は予後を悪化させ得る。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "後天性TTPの急性期血漿交換は新鮮凍結血漿を置換液として行い、ADAMTS13を補充し、自己抗体や異常VWFを除去する。2026年改訂ガイドの推奨度は1Aである。これは後天性TTPの急性期治療に関する推奨であり、先天性TTPではADAMTS13補充療法として血漿製剤または遺伝子組換えADAMTS13製剤を用いる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "後天性TTPの急性期では、血漿交換にコルチコステロイドを併用し、カプラシズマブも併用する。カプラシズマブは国内承認上、後天性TTPに対し、成人および12歳以上かつ体重40kg以上の小児で、血漿交換と併用して使用する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "カプラシズマブは出血を助長し得るため、投与前に出血リスクを評価する。臨床的に重大な活動性出血は国内添付文書上の禁忌であり、侵襲的処置や抗凝固薬・抗血小板薬の併用時も出血リスクと利益を個別に評価する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "TTPでは予防的な血小板輸血は血小板血栓を増悪させる危険があるため避け、致死的出血などの例外に限って考慮する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "リツキシマブは血漿交換の代替となる初期治療ではない。国内ガイドでは、血漿交換5回以上でも血小板が回復しない難治例、早期再発例などの急性期併用、または寛解期にADAMTS13活性が10％未満に著減した後天性TTPの再発予防で検討される。急性期後天性TTPへの使用および寛解期の再発予防は、国内では保険適用外とされる範囲がある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prognosis",
+      "title": "予後",
+      "statements": [
+        {
+          "id": "C29",
+          "text": "無治療TTPは極めて予後不良で、過去には90％以上が死亡したが、血漿交換導入後は約80％の生存率が得られている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "ADAMTS13活性10％未満のTTPでは、高クレアチニン値やADAMTS13インヒビター2BU/mL以上が予後不良因子として報告されている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "鑑別上の要点",
+      "statements": [
+        {
+          "id": "C31",
+          "text": "STEC-HUSは志賀毒素産生大腸菌感染によるTMAで、便培養、志賀毒素検出、抗LPS IgM抗体などで診断する。TTPではADAMTS13活性著減が診断の中心となる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "Evans症候群は自己免疫性溶血性貧血と免疫性血小板減少症の合併で、通常は直接クームス陽性である。TTPでは微小血管障害性溶血とADAMTS13活性著減が重要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "異常ヘモグロビン症、遺伝性球状赤血球症、自己免疫性溶血性貧血、発作性寒冷血色素尿症はいずれも溶血性貧血を来し得るが、TTPのような血小板消費性微小血管血栓による破砕赤血球症候群とは病態が異なる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4",
+            "SRC5",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C34",
+          "text": "自己免疫性溶血性貧血は赤血球膜抗原に対する自己抗体による免疫性溶血で、発作性寒冷血色素尿症ではDonath-Landsteiner抗体による補体介在性溶血を認める。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C35",
+          "text": "遺伝性球状赤血球症は赤血球膜異常による先天性溶血性貧血であり、異常ヘモグロビン症はヘモグロビン異常による先天性疾患である。いずれもTTPの診断マーカーであるADAMTS13活性著減を示す疾患ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC7"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "ハプトグロビン・ADAMTS13活性",
+      "points": "ハプトグロビン低下は血管内溶血を示す補助所見で、自己免疫性溶血や機械的溶血でも低下し得る。一方、原因不明の血小板減少と微小血管障害性溶血を伴う患者でTTPを確定する最重要検査はADAMTS13活性であり、著減は10％未満である。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "FDP・PT-INRとDIC",
+      "points": "FDPはDICで高値になりやすいが、TTPでは正常または軽度上昇にとどまることが多い。PT-INRはDICでは延長しやすいが、TTPではPT・APTTが正常であることが多い。ただし、凝固検査だけでDICを除外しない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "出血時間",
+      "points": "出血時間は血小板機能や一次止血の評価に用いられる旧来の検査であり、ADAMTS13欠損によるTTPの確定検査ではない。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "赤血球破砕症候群の鑑別",
+      "points": "破砕赤血球はTTPを含むTMA、DIC、機械的溶血などでも出現し、TTPでも初期には目立たない場合がある。したがって、破砕赤血球は微小血管障害性溶血を支持するが、TTPの確定所見ではない。異常ヘモグロビン症、遺伝性球状赤血球症、自己免疫性溶血性貧血、発作性寒冷血色素尿症は溶血性貧血を来すが、TTPとは溶血機序が異なる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4",
+        "SRC5",
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "血漿交換療法",
+      "points": "血漿交換は、後天性TTPを臨床的に疑った時点でADAMTS13活性結果を待たずに開始する標準急性期治療である。血漿交換を行わない抗菌薬、ヘパリン、トロンボポエチン受容体作動薬は、TTPのADAMTS13異常と微小血栓形成を是正する標準初期治療ではない。先天性TTPでは、血漿交換ではなくADAMTS13補充療法が基本となる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "血小板製剤輸血",
+      "points": "TTPでは予防的血小板輸血は血栓症を増悪させ得るため避ける。致死的出血などの例外を除き、血小板数が低いことだけを理由に輸血しない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "後天性TTPと先天性TTP",
+      "points": "ADAMTS13活性10％未満だけでは後天性と先天性を区別できない。自己抗体陽性は後天性を支持するが、インヒビター陰性でも結合抗体を伴う後天性TTPがあり得る。自己抗体が陰性または未測定で先天性が疑われる場合は、再検、家族評価、ADAMTS13遺伝子解析で病型を確定する。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "カプラシズマブの適用範囲",
+      "points": "カプラシズマブは国内承認上、後天性TTPに対する薬剤であり、成人および12歳以上かつ体重40kg以上の小児に、血漿交換と併用して使用する。先天性TTPのADAMTS13補充療法の代替ではない。重大な活動性出血では禁忌である。",
+      "sourceIds": [
+        "SRC9"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第114回（2020年）頃は、ADAMTS13活性5％未満を用いる旧来の診断基準・解説が残っていたが、2020〜2023年の改訂以降、日本の指定難病診断基準および現行ガイドではADAMTS13活性10％未満がTTP診断の基準となっている（出典: SRC1、SRC3、SRC6）。第114回A35は検査項目・末梢血塗抹像を問う設問であり、5％未満から10％未満への閾値変遷は公式正答に影響しない（出典: SRC1）。",
+    "第115回（2021年）頃の赤血球破砕症候群の理解では、破砕赤血球はTMAを示唆する重要所見だが、TTPに特異的ではないという位置づけが維持されている。現在も、ADAMTS13活性、自己抗体、臨床像を併せて病型を判断する（出典: SRC1、SRC3）。",
+    "第116回（2022年）試験時点では、後天性TTPの急性期治療として血漿交換療法が標準であり、カプラシズマブは日本で2022年9月に承認され、販売開始は2022年12月であった。したがって、第116回A37の血漿交換療法は、承認前後の時期差にかかわらず正解となる基本治療であり、現在も後天性TTPの推奨度1Aの治療である（出典: SRC1、SRC9、SRC11）。",
+    "2023年ガイドでは、後天性TTPの急性期に血漿交換、コルチコステロイド、カプラシズマブを併用する治療が示された。2026年改訂版では、カプラシズマブについて後天性TTP、血漿交換併用、国内承認年齢・体重条件、出血リスクを明確化している（出典: SRC1、SRC3、SRC9）。",
+    "2026年改訂版は研究班公式ページから本文PDFを取得して確認した。ガイド本文は2025年12月時点の国内カプラシズマブ投与について血漿交換併用が必須であると記載している。2026年版の公開時期は同公式ページの掲載情報に基づく（出典: SRC1）。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "血栓性血小板減少性紫斑病（TTP）診療ガイド2026 改訂版",
+      "url": "https://ketsuekigyoko.org/wp-content/uploads/2026/12/59d97c2ef1c7256054cc45671a502a38.pdf",
+      "publisher": "厚生労働科学研究費補助金 難治性疾患政策研究事業 血液凝固異常症等に関する研究班TTPグループ",
+      "kind": "guideline",
+      "points": "2026年版本文。TTPの定義、ADAMTS13活性10％未満、自己抗体・結合抗体、破砕赤血球の限界、DIC・HUS鑑別、後天性TTPの血漿交換1A、カプラシズマブ1A、リツキシマブ、先天性TTPの遺伝子解析・補充療法を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "一般社団法人日本血栓止血学会 VWD/TMA部会",
+      "url": "https://www.jsth.org/wordpress/com/c1/c1-10/",
+      "publisher": "日本血栓止血学会",
+      "kind": "society",
+      "points": "2023年時点で、後天性TTPに対する血漿交換・免疫抑制療法・カプラシズマブの併用が標準治療として確立したことを支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "血栓性血小板減少性紫斑病診療ガイド2023",
+      "url": "https://www.jstage.jst.go.jp/article/rinketsu/64/6/64_445/_article/-char/ja",
+      "publisher": "血液凝固異常症等に関する研究班TTPグループ・日本血液学会",
+      "kind": "guideline",
+      "points": "2023年版TTP診療ガイドの書誌情報、改訂内容、2023年時点の診断・治療方針を支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "血液専門医研修カリキュラム：異常ヘモグロビン症・TTP",
+      "url": "https://www.jshem.or.jp/uploads/files/ketuekisenmoni_kensyuCurriculum20221021.pdf",
+      "publisher": "日本血液学会",
+      "kind": "society",
+      "points": "異常ヘモグロビン症、TTPの病態・診断・血漿交換・血小板輸血回避に関する教育上の基本事項を支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "自己免疫性溶血性貧血に関する厚生労働省資料",
+      "url": "https://www.mhlw.go.jp/stf/shingi2/0000205197_00024.html",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "自己免疫性溶血性貧血、寒冷凝集素症、発作性寒冷血色素尿症の免疫性溶血機序を支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "血栓性血小板減少性紫斑病（TTP）診断基準・概要",
+      "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000089887.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "旧来のTTP診断基準、ADAMTS13活性5％未満、古典的5徴候、MAHA、DICとの凝固検査上の対比を支持する。"
+    },
+    {
+      "id": "SRC7",
+      "title": "指定難病・遺伝性溶血性貧血に関する資料",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82ab4429&dataType=0&pageNo=5",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "遺伝性球状赤血球症および異常ヘモグロビン症が先天性溶血性貧血に分類されることを支持する。"
+    },
+    {
+      "id": "SRC8",
+      "title": "ISTH guidelines for the diagnosis of thrombotic thrombocytopenic purpura",
+      "url": "https://www.jthjournal.org/article/S1538-7836%2822%2901178-3/fulltext",
+      "publisher": "International Society on Thrombosis and Haemostasis",
+      "kind": "guideline",
+      "points": "血漿交換または血液製剤投与前のADAMTS13検体採取、結果を待たない血漿交換・ステロイド開始、臨床的疑いに基づく緊急対応を支持する。"
+    },
+    {
+      "id": "SRC9",
+      "title": "PMDA 医療用医薬品情報：カブリビ注射用10mg",
+      "url": "https://www.pmda.go.jp/PmdaSearch/rdDetail/iyaku/3399415D1027_1?user=1",
+      "publisher": "独立行政法人医薬品医療機器総合機構",
+      "kind": "official",
+      "points": "国内添付文書。効能・効果は後天性TTP、成人および12歳以上かつ体重40kg以上の小児への用法、血漿交換併用、出血に関する警告・禁忌を支持する。"
+    },
+    {
+      "id": "SRC10",
+      "title": "カブリビ注射用10mg 添付文書",
+      "url": "https://pro.campus.sanofi/dam/jcr%3Ac3fd40d4-ac51-4303-9789-aa6deb88cf84/cablivi.pdf",
+      "publisher": "サノフィ株式会社・PMDA公開添付文書",
+      "kind": "official",
+      "points": "重大な活動性出血を禁忌とする警告、出血リスク、抗凝固薬・抗血小板薬併用時の注意を支持する。"
+    },
+    {
+      "id": "SRC11",
+      "title": "カプラシズマブ審議結果報告書",
+      "url": "https://www.pmda.go.jp/drugs/2022/P20221011001/780069000_30400AMX00437_A100_1.pdf",
+      "publisher": "独立行政法人医薬品医療機器総合機構",
+      "kind": "official",
+      "points": "カプラシズマブの国内承認審査資料。2022年の国内承認時期と後天性TTPに対する有効性・安全性評価を支持する。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（公開資料を実取得して確認、人間による十分な検証は未実施）"
+}

@@ -1,0 +1,536 @@
+{
+  "conceptId": "neonatal-hypoglycemia-and-jitteriness",
+  "nameJa": "新生児低血糖",
+  "nameEn": "Neonatal Hypoglycemia and Jitteriness",
+  "questionIds": [
+    "medical-112-C-033",
+    "medical-113-C-053",
+    "medical-117-D-049",
+    "medical-118-D-075"
+  ],
+  "sections": [
+    {
+      "type": "principles_and_risk_factors",
+      "title": "生理的移行とリスク因子",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "出生直後は母体からのブドウ糖供給が途絶え、グリコーゲン分解・糖新生・脂肪酸酸化とケトン体産生への移行が起こる。健康な正期産児でも生後1〜2時間に血糖が30mg/dL程度まで下がることがあり、多くは一過性で無症状の生理的適応である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "低血糖のリスクが高いのは、SGA児、糖尿病母体児、LGA児・巨大児、後期早産児、周産期ストレスや仮死のあった児である。無症状でもスクリーニング対象になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "SGAは出生体重が在胎期間別標準値の10パーセンタイル未満、LGAは90パーセンタイル以上と定義される。在胎40週で2,000gはSGA、在胎38週で4,100gや在胎37週で4,000gはLGA・巨大児に相当する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "新生児低血糖の主な機序は、グリコーゲン貯蔵の不足、授乳の遅延・哺乳不足、高インスリン血症である。SGA児では貯蔵不足、糖尿病母体児では高インスリン血症が中心になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "健康でリスクのない正期産児への一律の血糖測定は推奨されない。測定はリスク児と症状のある児に絞ることで、不要な介入と母子分離を避ける。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "生後24〜48時間の移行期の低血糖と、生後3日以降に持続・再発する低血糖は区別する。後者は先天性高インスリン血症、内分泌疾患、代謝異常などの精査対象である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "重度・遷延性の低血糖は痙攣や脳傷害につながりうるため、リスク児では症状が出る前の早期発見と予防が重視される。ただし脳傷害を予測する単一の血糖値や持続時間は確立していない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms_and_jitteriness",
+      "title": "症状とjitteriness",
+      "statements": [
+        {
+          "id": "C8",
+          "text": "低血糖の徴候は非特異的で、多くは無症状である。症状が出る場合は手足の小刻みな震え（jitteriness）、哺乳不良、嗜眠、易刺激性、筋緊張低下、低体温、頻呼吸・無呼吸、チアノーゼ発作、痙攣などがみられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC7",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "震え・発汗・頻脈はアドレナリン作用による徴候、痙攣・昏睡・無呼吸・徐脈は中枢神経系の糖不足による徴候と整理される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "生後数時間の新生児が四肢を小刻みに震わせることを頻回に繰り返す場合、筋緊張や原始反射が正常でも低血糖をまず疑って血糖を測定する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "低血糖の徴候は仮死、敗血症、低カルシウム血症、薬物離脱などでもみられるため、血糖が正常で症状が続く場合はこれらの原因も評価する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "症状のある児では、リスク因子の有無にかかわらず直ちに血糖を測定する。検査の簡便さと治療の緊急性から、心エコー・頭部画像・血液ガスなどより血糖測定が先になることが多い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "血糖補正後に震えなどの症状が消失することは、低血糖が症状の原因であったことを支持する。補正しても症状が続く場合は別の原因を探る。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7",
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "thresholds_and_screening",
+      "title": "閾値とスクリーニング",
+      "statements": [
+        {
+          "id": "C14",
+          "text": "正常と異常を分ける単一の血糖値は確立しておらず、一般に用いられる47mg/dL未満という定義にも厳密な科学的根拠はない。介入の判断は症状・生後時間・リスクに応じた運用閾値で行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "AAPの運用では、症状のある児で40mg/dL未満なら静脈内ブドウ糖投与を検討し、無症状のリスク児では生後0〜4時間で25mg/dL未満、4〜24時間で35mg/dL未満が静注検討の目安になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "PESの枠組みでは、生後48時間までは50mg/dL以上、48時間以降は60mg/dL以上を維持目標とし、持続性低血糖疾患の見落としを防ぐ側に閾値を置く。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "MSDマニュアルでは、症状のある正期産児で40mg/dL未満、生後24〜48時間の無症状の正期産児で45mg/dL未満、生後48時間以内の早期産児で30mg/dL未満が低血糖の目安とされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "日本の施設スクリーニングでは45mg/dL未満を低血糖と定義し、生後1時間・2時間・4時間や哺乳前に測定する運用が報告されている。SGA児・後期早産児は生後24時間まで、LGA児・糖尿病母体児は生後12時間まで測定を続ける例がある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "リスク児の血糖測定は生後数時間以内に開始し、哺乳前を中心に複数回の哺乳サイクルにわたって続ける。1回の正常値だけで終了せず、症状出現時には再測定する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "簡易血糖測定は低値域で誤差がありうるため、治療判断に影響する低値は可能な範囲で検査室測定と照合する。ただし症状がある場合や著しい低値では確認を待って治療を遅らせない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "mechanisms_idm_sga_lga",
+      "title": "糖尿病母体児・SGA・巨大児の機序",
+      "statements": [
+        {
+          "id": "C21",
+          "text": "母体高血糖ではブドウ糖が胎盤を通過して胎児高血糖となり、胎児の膵β細胞が刺激されて高インスリン血症になる。出生後に母体からの糖供給が途絶えてもインスリン分泌が続くため、生後1〜2時間を中心に低血糖が起こる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "胎児高インスリン血症は脂肪蓄積と成長促進を起こし、巨大児・LGAの原因になる。巨大児そのものが糖尿病母体児でなくても低血糖スクリーニングの対象になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "糖尿病母体児では多血症・過粘稠、高ビリルビン血症、低カルシウム血症、低マグネシウム血症、呼吸障害、肥厚性心筋症も合併しうる。赤い皮膚と末梢性チアノーゼは多血症の手がかりになる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "SGA児では肝グリコーゲン貯蔵と脂肪量が少なく、糖新生の基質も不足するため、哺乳が遅れると低血糖になりやすい。体温維持不良も糖消費を増やして悪化因子になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "スクリーニング対象には、母体糖尿病、SGA・出生体重2,500g未満、LGA・巨大児、早産、低体温、哺乳不良、蘇生を要した児、多血症、症状のある児が含まれる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "高インスリン血症ではケトン体産生も抑制され、脳の代替燃料が得られないため、同じ血糖値でも神経学的リスクが高くなりうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment_and_gir",
+      "title": "治療と糖投与速度の計算",
+      "statements": [
+        {
+          "id": "C27",
+          "text": "無症状で軽度の低血糖では早期・頻回の哺乳が基本であり、母乳哺育の確立を妨げないよう配慮する。哺乳後に血糖を再測定して回復を確認する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "症状を伴う低血糖、哺乳で回復しない低血糖、25mg/dLのような著しい低値では、10%ブドウ糖液の静脈内投与を検討する。経腸哺乳のみに頼らない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "糖投与速度（GIR）はmg/kg/分で表す。10%ブドウ糖液は100mg/mLであり、投与量（mL/時間）＝GIR（mg/kg/分）×体重（kg）×60÷100で求める。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "体重4,000gの児に10%ブドウ糖液を4mg/kg/分で投与する場合、必要量は4×4.0×60＝960mg/時間であり、100mg/mLで割って9.6mL/時間になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "静注開始後は血糖を繰り返し測定し、目標域を維持できるよう投与速度を調整する。急な中止は反跳性低血糖を招きうるため、哺乳の確立に合わせて漸減する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "通常の移行期を超えて高用量の糖投与が必要な場合や生後48〜72時間以降も低血糖が続く場合は、持続性低血糖疾患の精査と専門医への相談を検討する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "在胎40週で2,000gはSGAに相当しグリコーゲン貯蔵不足が主因となる。巨大児・糖尿病母体児では高インスリン血症が主因であり、機序は逆でも生後数時間の血糖測定が最優先である点は共通する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4",
+        "SRC6"
+      ],
+      "topic": "SGAの低血糖 vs 巨大児・糖尿病母体児の低血糖"
+    },
+    {
+      "points": "小刻みな四肢の震え（jitteriness）は低血糖のアドレナリン作用による徴候の一つである。痙攣は眼球偏位・無呼吸・意識変化を伴いやすく、刺激で誘発され抱っこや屈曲で抑えられる震えとは区別するが、まず血糖を測って低血糖を除外する。",
+      "sourceIds": [
+        "SRC4",
+        "SRC7",
+        "SRC8"
+      ],
+      "topic": "jitteriness vs 痙攣発作"
+    },
+    {
+      "points": "正常なMoro反射は音や頭部支持の変化で両腕が開いてから抱え込む一過性の動きである。安静時に頻回に繰り返す小刻みな震えはMoro反射では説明できず、低血糖などの代謝異常を疑う。",
+      "sourceIds": [
+        "SRC4",
+        "SRC8"
+      ],
+      "topic": "Moro反射正常 vs 繰り返す震え"
+    },
+    {
+      "points": "糖尿病母体児では肥厚性心筋症や先天性心疾患の頻度が上がるが、心雑音がなくSpO2正常で震えが主徴候の生後1〜2時間では、緊急性と簡便さから血糖測定が心エコーより先である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC9"
+      ],
+      "topic": "血糖測定 vs 心エコー（糖尿病母体児）"
+    },
+    {
+      "points": "呼吸数・SpO2が正常で呼吸窮迫やチアノーゼの持続がない場合、血液ガスで酸塩基平衡をみるより低血糖の確認が先である。無呼吸・チアノーゼ発作・呼吸窮迫があれば血液ガスや呼吸評価の優先度が上がる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "血糖測定 vs 血液ガス分析"
+    },
+    {
+      "points": "生後1〜2時間の黄疸は通常まだ顕在化しておらず、ビリルビン測定は震えの原因検索にならない。多血症に伴う高ビリルビン血症はその後の経過で問題になる。",
+      "sourceIds": [
+        "SRC9",
+        "SRC10"
+      ],
+      "topic": "血糖測定 vs ビリルビン測定（生後早期）"
+    },
+    {
+      "points": "呼吸音正常・腹部所見に乏しく嘔吐や腹部膨満の進行がない場合、胸腹部X線は震えの第一選択検査ではない。呼吸窮迫、腹部膨満の増悪、胆汁性嘔吐があれば画像検査の優先度が上がる。",
+      "sourceIds": [
+        "SRC4",
+        "SRC10"
+      ],
+      "topic": "血糖測定 vs 胸腹部X線"
+    },
+    {
+      "points": "大泉門平坦で筋緊張・原始反射が正常、仮死の経過もない震えでは、頭部MRIや頭部超音波より血糖測定が先である。痙攣の持続、意識障害、大泉門膨隆があれば頭蓋内病変の評価を並行する。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "血糖測定 vs 頭部画像検査"
+    },
+    {
+      "points": "筋緊張正常でMoro反射が対称に出現する震えは末梢神経障害のパターンではなく、神経伝導検査の適応ではない。低血糖・低カルシウム血症など代謝性原因を先に除外する。",
+      "sourceIds": [
+        "SRC4",
+        "SRC9"
+      ],
+      "topic": "血糖測定 vs 神経伝導検査"
+    },
+    {
+      "points": "生後1時間58mg/dLは介入閾値を上回っていても、その後に震えが出現すれば症状出現時点での再測定が必要である。糖尿病母体児の低血糖は生後1〜2時間を中心に進行しうるため、1回の正常値で経過観察を終えない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "1回の正常血糖 vs 症状出現時の再測定"
+    },
+    {
+      "points": "皮膚が赤く末梢性チアノーゼを伴う巨大児では多血症・過粘稠が背景にありうるが、直ちに測るべきは血糖である。中心性チアノーゼやSpO2低下があれば心肺疾患の評価が優先される。",
+      "sourceIds": [
+        "SRC5",
+        "SRC9"
+      ],
+      "topic": "末梢性チアノーゼ・多血症様所見 vs 中心性チアノーゼ"
+    },
+    {
+      "points": "無症状のリスク児では哺乳と再測定で経過をみる余地があるが、震えなどの症状を伴う低血糖や25mg/dLのような低値では経腸哺乳のみに頼らずブドウ糖静注を検討する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3",
+        "SRC4"
+      ],
+      "topic": "哺乳で経過観察 vs ブドウ糖静注"
+    },
+    {
+      "points": "10%ブドウ糖液は100mg/mLである。4,000g児に4mg/kg/分は16mg/分＝960mg/時間となり、9.6mL/時間である。mL/kg/時間と混同すると桁がずれるため、mgへの換算を先に行う。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4"
+      ],
+      "topic": "GIR計算：mg/kg/分 vs mL/時間"
+    },
+    {
+      "points": "低血糖の閾値は単一の定義値ではなく、症状の有無・生後時間・リスクで変わる運用閾値である。25mg/dLはどの基準でも介入域であり、58mg/dLは無症状なら経過観察域でも症状出現時は再評価の対象になる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC5"
+      ],
+      "topic": "25mg/dL vs 58mg/dLの解釈"
+    },
+    {
+      "points": "低カルシウム血症・低マグネシウム血症も糖尿病母体児で震えや痙攣の原因になるが、頻度と緊急性から血糖測定が先である。血糖が正常で震えが続く場合にカルシウム等を測る。",
+      "sourceIds": [
+        "SRC4",
+        "SRC9"
+      ],
+      "topic": "低血糖 vs 低カルシウム血症（震えの原因）"
+    }
+  ],
+  "eraConsiderations": [
+    "第112回（2018年）・第113回（2019年）・第117回（2023年）・第118回（2024年）のいずれも、SGA・巨大児・糖尿病母体児というリスク因子と生後数時間の震えから血糖測定を選ぶ、あるいは糖投与速度を計算させる出題であり、AAP 2011年臨床報告とPES 2015年勧告の枠組みと整合する。",
+    "AAPの2011年臨床報告は公表後5年で自動失効し改訂審査中と表示されているが、リスク児のスクリーニングと運用閾値の考え方はABM臨床プロトコル2021年改訂など後続ガイドラインにも引き継がれている。",
+    "低血糖の数値閾値は時代と学会で異なり、AAPの運用閾値（無症状では生後0〜4時間25mg/dL未満、4〜24時間35mg/dL未満で静注検討）とPESの目標（生後48時間までは50mg/dL以上、以降60mg/dL以上）は目的が異なる。単一の定義値を暗記するより症状・生後時間・リスクで判断する方向に整理されてきた。",
+    "口腔内40%ブドウ糖ゲルは海外ガイドラインで無症状リスク児の第一選択として普及しつつあるが、日本の国試出題では哺乳と10%ブドウ糖液静注、糖投与速度の計算が中心であり、ゲルの扱いは施設・国で差がある。",
+    "妊娠糖尿病の診断基準は2010年のIADPSG基準採用以降に国際的に統一方向へ進んだが、妊娠中に初めて発見された明らかな糖尿病（overt diabetes in pregnancy）は妊娠糖尿病とは区別され、児の低血糖リスク評価では母体の高血糖の程度と時期が重要である。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Postnatal Glucose Homeostasis in Late-Preterm and Term Infants",
+      "url": "https://publications.aap.org/pediatrics/article/127/3/e20103851/65026/Postnatal-Glucose-Homeostasis-in-Late-Preterm-and",
+      "publisher": "American Academy of Pediatrics (Pediatrics)",
+      "kind": "guideline",
+      "points": "単一の定義値では正常と異常を分けられないこと、生後1〜2時間に30mg/dL程度の生理的低下、SGA・糖尿病母体児・後期早産児が主なスクリーニング対象であること、症状時40mg/dL未満・無症状では生後時間別の25/35mg/dLという運用閾値"
+    },
+    {
+      "id": "SRC2",
+      "title": "Recommendations from the Pediatric Endocrine Society for Evaluation and Management of Persistent Hypoglycemia in Neonates, Infants, and Children",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11891912/",
+      "publisher": "Pediatric Endocrine Society (Journal of Pediatrics)",
+      "kind": "guideline",
+      "points": "生後24〜48時間は移行期で血糖が低めであること、生後3日以降に持続・初発する低血糖は精査対象であること、持続性低血糖の原因として高インスリン血症・内分泌・代謝異常"
+    },
+    {
+      "id": "SRC3",
+      "title": "ABM Clinical Protocol #1: Guidelines for Glucose Monitoring and Treatment of Hypoglycemia in Term and Late Preterm Neonates, Revised 2021",
+      "url": "https://www.bfmed.org/assets/Protocol%20%231.pdf",
+      "publisher": "Academy of Breastfeeding Medicine (Breastfeeding Medicine)",
+      "kind": "guideline",
+      "points": "移行性低血糖と持続性病態の区別、リスク児の血糖モニタリング、早期哺乳、ブドウ糖ゲルと静脈内ブドウ糖療法の位置づけ、母乳哺育の維持"
+    },
+    {
+      "id": "SRC4",
+      "title": "新生児低血糖",
+      "url": "https://www.msdmanuals.com/ja-jp/professional/19-%E5%B0%8F%E5%85%90%E7%A7%91/%E6%96%B0%E7%94%9F%E5%85%90%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E4%BB%A3%E8%AC%9D-%E9%9B%BB%E8%A7%A3%E8%B3%AA-%E3%81%8A%E3%82%88%E3%81%B3%E4%B8%AD%E6%AF%92%E6%80%A7%E9%9A%9C%E5%AE%B3/%E6%96%B0%E7%94%9F%E5%85%90%E4%BD%8E%E8%A1%80%E7%B3%96",
+      "publisher": "MSDマニュアル プロフェッショナル版",
+      "kind": "review",
+      "points": "症状のある正期産児40mg/dL未満・無症状24〜48時間45mg/dL未満・早期産児30mg/dL未満という目安、危険因子（未熟性・SGA・母体糖尿病・周産期仮死）、震え・哺乳不良・無呼吸・痙攣などの徴候、治療は経腸栄養またはブドウ糖静注"
+    },
+    {
+      "id": "SRC5",
+      "title": "Comparison of international guidelines for screening and management of neonatal hypoglycemia (Table 1)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10285477/table/T1/",
+      "publisher": "Frontiers in Endocrinology (PMC)",
+      "kind": "review",
+      "points": "各国ガイドラインの比較表：スクリーニング対象（早産、SGA・2,500g未満、LGA・巨大児、低体温、哺乳不良、多血症、症状のある児、母体糖尿病）、初回測定時期、47mg/dLなどの閾値、静注開始基準"
+    },
+    {
+      "id": "SRC6",
+      "title": "新生児低血糖症のスクリーニング",
+      "url": "https://www.jstage.jst.go.jp/article/iwateishi/78/1/78_17/_pdf/-char/en",
+      "publisher": "岩手医学雑誌 (J-STAGE)",
+      "kind": "review",
+      "points": "SGAは10パーセンタイル未満・LGAは90パーセンタイル以上、45mg/dL未満を新生児低血糖と定義、生後1・2・4時間と哺乳前の測定、SGA・後期早産は24時間まで・LGA・糖尿病母体児は12時間までの測定運用、25mg/dL未満や症状出現時は静注とNICU搬送を検討"
+    },
+    {
+      "id": "SRC7",
+      "title": "Neonatal Hypoglycemia (Patient Resource)",
+      "url": "https://pedsendo.org/patient-resource/neonatal-hypoglycemia/",
+      "publisher": "Pediatric Endocrine Society",
+      "kind": "official",
+      "points": "低血糖を示唆する徴候として震え、哺乳不良、速い呼吸・無呼吸、易刺激性、発汗、過度の眠気、筋緊張低下、低体温、痙攣。治療は哺乳または静脈内ブドウ糖"
+    },
+    {
+      "id": "SRC8",
+      "title": "新生児の低血糖（日本語版患者向け資料）",
+      "url": "https://www.bfmed.org/assets/PatientHandouts/Hypoglycemia_Japanese.pdf",
+      "publisher": "Academy of Breastfeeding Medicine",
+      "kind": "official",
+      "points": "糖尿病母体児は血糖確認の対象であること、手足の小刻みな震え・哺乳力低下・速い呼吸・皮膚蒼白が症状であること、早期頻回哺乳と肌と肌のふれあいが血糖維持に役立つこと"
+    },
+    {
+      "id": "SRC9",
+      "title": "Infants of diabetic mothers. Fetal and neonatal pathophysiology",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6384922/",
+      "publisher": "PubMed (Clinics in Perinatology)",
+      "kind": "review",
+      "points": "母体から胎児への糖流入増加による胎児高血糖・高インスリン血症、巨大児、出生後の低血糖（高インスリン血症・低グルカゴン血症）、多血症、高ビリルビン血症、低カルシウム・低マグネシウム血症、心肥厚"
+    },
+    {
+      "id": "SRC10",
+      "title": "Hypoglycemia in a Newborn Baby",
+      "url": "https://www.urmc.rochester.edu/encyclopedia/content?contenttypeid=90&contentid=P01961",
+      "publisher": "URochester Medicine (Health Encyclopedia)",
+      "kind": "official",
+      "points": "新生児低血糖の症状として震え、チアノーゼ、無呼吸・速い呼吸、低体温、筋緊張低下、哺乳不良、嗜眠、痙攣。治療は速効性ブドウ糖源の投与と早期哺乳"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

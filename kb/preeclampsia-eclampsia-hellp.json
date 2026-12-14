@@ -1,0 +1,511 @@
+{
+  "conceptId": "preeclampsia-eclampsia-hellp",
+  "nameJa": "妊娠高血圧症候群・子癇・HELLP症候群",
+  "nameEn": "Preeclampsia, Eclampsia and HELLP Syndrome",
+  "questionIds": [
+    "medical-111-A-026",
+    "medical-113-B-035",
+    "medical-113-E-033",
+    "medical-115-D-042",
+    "medical-117-B-009",
+    "medical-118-B-040",
+    "medical-118-C-045",
+    "medical-119-E-031"
+  ],
+  "sections": [
+    {
+      "type": "definition_classification",
+      "title": "定義・病型分類",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "妊娠高血圧症候群（HDP）は妊娠時に高血圧を認める病態の総称で、高血圧は収縮期140 mmHg以上または拡張期90 mmHg以上をいう。2018年改定で高血圧合併妊娠（慢性高血圧）も病型に含まれた。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "妊娠高血圧腎症（preeclampsia）は、妊娠20週以降に初めて高血圧を発症し、蛋白尿を伴うもの、または蛋白尿がなくても肝・腎・神経・血液などの母体臓器障害あるいは子宮胎盤機能不全を伴うものをいう。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "妊娠高血圧（gestational hypertension）は妊娠20週以降に初めて高血圧を発症し、蛋白尿・臓器障害・子宮胎盤機能不全を伴わないものである。蛋白尿（尿蛋白/Cr比0.9〜2.4 g/gCrなど）があれば妊娠高血圧ではなく妊娠高血圧腎症になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "高血圧合併妊娠は妊娠前または妊娠20週までに高血圧が存在するもの、加重型妊娠高血圧腎症は既存の高血圧・蛋白尿・腎疾患に妊娠20週以降、蛋白尿の出現・増悪や臓器障害が加わるものである。妊娠中期まで正常で後期に初発すれば加重型とはしない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "有意な蛋白尿は24時間尿蛋白300 mg以上、随時尿の尿蛋白/Cr比0.3 g/gCr以上が目安である。試験紙2＋〜3＋は定量（尿蛋白/Cr比）で裏づけると診断が固まる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC6",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "浮腫は妊婦に非特異的で、現行の診断基準・重症度判定には含まれない。浮腫が目立っても、それだけで妊娠高血圧腎症の診断や重症化の指標にはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "severe_features_hellp",
+      "title": "重症化・HELLP症候群",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "重症高血圧は収縮期160 mmHg以上または拡張期110 mmHg以上であり、臓器障害を伴う妊娠高血圧腎症も重症として扱う。蛋白尿の量の多寡は現行基準では重症度判定に用いない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "重症化の指標には血小板減少、肝酵素上昇（AST・ALT＞40 IU/L）、進行性腎障害（Cr＞1.0 mg/dL）、神経症状（頑固な頭痛・視覚障害・子癇）、肺水腫、子宮胎盤機能不全（胎児発育不全・臍帯血流異常）がある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "血小板減少は重症化の代表的指標である。日本の2018年基準では15万/μL未満が母体臓器障害（血液凝固障害）の目安で、ACOGの重症所見は10万/μL未満と閾値が異なる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "HELLP症候群は溶血（Hemolysis）・肝酵素上昇（Elevated Liver enzymes）・血小板減少（Low Platelet）の三徴で、Sibai基準ではAST 70 U/L以上、LDH 600 U/L以上、血小板10万/μL以下、間接ビリルビン上昇・破砕赤血球などの溶血所見を用いる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "心窩部痛・右季肋部痛、悪心、頭痛、眼華閃発（視覚異常）は肝被膜の伸展や脳血管障害を反映する前駆症状で、HELLP症候群・子癇の切迫を疑い、血圧が140/90 mmHg程度でも血液検査を急ぐ。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "AST・ALT・LDが正常で血小板が18万〜23万/μL程度なら、蛋白尿と高血圧があってもHELLP症候群とは診断せず、妊娠高血圧腎症（血圧160/100 mmHgなら重症域）とする。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "HELLP症候群では血小板数は低下し、AST・LDは上昇する。血管透過性亢進と血管内脱水でヘマトクリットはむしろ上昇（血液濃縮）しやすく、尿蛋白/Cr比も上昇する方向である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "eclampsia_pres",
+      "title": "子癇・PRES",
+      "statements": [
+        {
+          "id": "C14",
+          "text": "子癇は妊娠20週以降（産褥期を含む）に、てんかんなど他の原因では説明できない全身けいれん発作を起こす病態で、重症妊娠高血圧腎症に合併することが多い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "子癇では頭部MRI FLAIR像で頭頂葉・後頭葉皮質下を中心とする血管原性浮腫（PRES：可逆性後白質脳症症候群）が高頻度にみられ、血圧上昇と血管内皮障害による脳血管自動調節の破綻が関与する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "子癇発作時の第一選択薬は硫酸マグネシウムで、発作の治療と再発予防の両方に用いる。ベンゾジアゼピンやフェニトインは予防効果で硫酸マグネシウムに劣り、第一選択にはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "硫酸マグネシウムには降圧作用がほとんどないため、190/120 mmHgのような重症高血圧にはニカルジピン静注などの降圧薬を別に併用する。マグネシウム開始後も血圧が重症域なら降圧が次の手になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "硫酸マグネシウム投与中は膝蓋腱反射・呼吸数・尿量・血中Mg濃度を監視する。過量では腱反射消失、呼吸抑制、心停止に至り、拮抗薬はグルコン酸カルシウムである。腎排泄のため尿量低下時は蓄積に注意する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "evaluation",
+      "title": "評価・検査の優先順位",
+      "statements": [
+        {
+          "id": "C19",
+          "text": "心窩部痛・悪心を訴える妊娠後期の妊婦では、HELLP症候群を念頭に血算（血小板・Hb）・血液生化学（AST・ALT・LD・Cr・ビリルビン）・尿蛋白定量を優先する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "腹部超音波検査は肝腫大・肝被膜下血腫、腹水、胎児発育や羊水量の評価に有用で、上腹部痛の鑑別として優先度が高い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "ノンストレステスト（NST）や胎児心拍数陣痛図で胎児の健常性（reassuring）と子宮収縮の有無を評価することは、娩出時期の判断に直結するため優先度が高い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "上部消化管内視鏡検査は、妊娠後期の心窩部痛でHELLP症候群が疑われる場面では優先度が低い。鎮静・体位の負担があり、まず血液検査・超音波・胎児評価で母児の危険を除外する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "推定胎児体重の低下（−1.5 SDなど）や臍帯血流異常は子宮胎盤機能不全を示し、蛋白尿がなくても妊娠高血圧腎症の診断根拠になりうる。胎児発育不全は重症化・娩出判断の要素である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療・避けるべき薬剤",
+      "statements": [
+        {
+          "id": "C24",
+          "text": "根本治療は妊娠の終結（胎盤の娩出）であり、妊娠週数と母児の状態（重症高血圧のコントロール不能、子癇、HELLP症候群、常位胎盤早期剝離、胎児機能不全）から娩出時期を決める。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "重症高血圧（160/110 mmHg以上が反復）では入院管理のうえ降圧療法を行い、子癇前駆症状や反復する重症高血圧では硫酸マグネシウムで子癇を予防するのが日本の原則である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "降圧薬はニカルジピン静注、ヒドララジン、ラベタロール、ニフェジピン、メチルドパなどから状況に応じて選ぶ。急激な降圧は子宮胎盤血流を落とすため、目標は重症域を脱する範囲で慎重に行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "ループ利尿薬（フロセミド）は肺水腫・心不全を合併した場合を除き原則使わない。血管内はむしろ脱水・濃縮しており、利尿は胎盤血流をさらに落とす。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "β2刺激薬（塩酸リトドリン）は子宮収縮抑制薬で、収縮がなければ適応がなく、頻脈・肺水腫の副作用があり重症妊娠高血圧症候群では避ける。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "ドパミン受容体作動薬（ブロモクリプチンなど）は高プロラクチン血症や乳汁分泌抑制の薬で妊娠高血圧腎症の治療薬ではなく、血圧上昇・脳卒中の報告があり避ける。ドパミン自体も昇圧方向で子癇の治療にはならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "ヘパリン静注はDICや血栓症の適応がなければ子癇・PRESの治療にならず出血リスクを増やす。マニトールもPRESの血管原性浮腫に対する標準治療ではなく、降圧と硫酸マグネシウムが中心である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC8"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "妊娠高血圧 vs 妊娠高血圧腎症",
+      "points": "どちらも妊娠20週以降の初発高血圧。蛋白尿・臓器障害・子宮胎盤機能不全のいずれかを伴えば妊娠高血圧腎症、伴わなければ妊娠高血圧。尿蛋白/Cr比0.9〜2.4は前者。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "高血圧合併妊娠 vs 加重型妊娠高血圧腎症",
+      "points": "高血圧合併妊娠は妊娠前〜20週までの高血圧のみ。加重型は既存の高血圧・蛋白尿・腎疾患に20週以降、蛋白尿出現・増悪や臓器障害が加わったもの。後期初発はどちらでもない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "妊娠高血圧腎症 vs HELLP症候群",
+      "points": "妊娠高血圧腎症は高血圧＋蛋白尿/臓器障害。HELLPは溶血・AST70以上/LDH600以上・血小板10万以下がそろう病態。AST15・血小板23万ならHELLPではない。",
+      "sourceIds": [
+        "SRC5",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "重症高血圧 vs 蛋白尿の量",
+      "points": "重症は160/110 mmHg以上または臓器障害で判定し、蛋白尿の量は現行基準では重症度に用いない。尿蛋白/Cr比の低下は重症化の指標にならない。",
+      "sourceIds": [
+        "SRC4",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "浮腫 vs 血小板減少",
+      "points": "浮腫は非特異的で診断・重症度基準に含まれない。血小板減少（日本基準15万未満が臓器障害、ACOG重症所見10万未満）は重症化の指標である。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "硫酸マグネシウム vs 降圧薬",
+      "points": "硫酸マグネシウムは子癇の予防・治療が目的で降圧作用はほぼない。重症高血圧にはニカルジピン静注などの降圧薬を併用する。両者は役割が違う。",
+      "sourceIds": [
+        "SRC2",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "硫酸マグネシウム vs ベンゾジアゼピン",
+      "points": "子癇予防・治療の第一選択は硫酸マグネシウム。ベンゾジアゼピン系抗不安薬は不安による血圧上昇の治療ではなく、発作予防効果もマグネシウムに劣る。",
+      "sourceIds": [
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "硫酸マグネシウム中毒 vs グルコン酸カルシウム",
+      "points": "グルコン酸カルシウムはマグネシウム中毒（腱反射消失・呼吸抑制）の拮抗薬であり、子癇発作そのものの第一選択ではない。発作時はまず硫酸マグネシウム。",
+      "sourceIds": [
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "フロセミド vs ニカルジピン",
+      "points": "フロセミドは肺水腫・心不全合併時のみで、血管内脱水の妊娠高血圧腎症では胎盤血流を落とす。ニカルジピン静注は重症高血圧の降圧に用いる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "リトドリン（β2刺激薬） vs 硫酸マグネシウム",
+      "points": "リトドリンは子宮収縮抑制薬で収縮がなければ適応がなく肺水腫を招きうる。硫酸マグネシウムは子癇予防薬で、重症妊娠高血圧腎症で投与する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "心窩部痛の検査：血液検査・超音波・NST vs 上部消化管内視鏡",
+      "points": "HELLP疑いでは血算・生化学、肝被膜下血腫を見る腹部超音波、胎児評価のNSTが優先。上部消化管内視鏡は優先度が低い。",
+      "sourceIds": [
+        "SRC5",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "HELLPで下がるもの vs 上がるもの",
+      "points": "下がるのは血小板数。AST・LD・尿蛋白/Cr比は上がり、ヘマトクリットは血液濃縮で上がりやすい。",
+      "sourceIds": [
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "子癇・PRESの治療：降圧＋マグネシウム vs ヘパリン・マニトール",
+      "points": "中心は硫酸マグネシウムによる発作予防とニカルジピン等による降圧。ヘパリンは血栓・DIC適応がなければ不要で出血リスク、マニトールは標準治療でない。",
+      "sourceIds": [
+        "SRC6",
+        "SRC8"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第111回（2017年）出題時点では2018年改定前であり、病型は妊娠高血圧・妊娠高血圧腎症・加重型・子癇が中心で、高血圧合併妊娠（慢性高血圧）は妊娠高血圧症候群の病型に含まれていなかった。蛋白尿の量（2 g/日以上）が重症判定に用いられていた時期である。",
+    "2018年に日本妊娠高血圧学会・日本産科婦人科学会が定義・分類を改定し、慢性高血圧を加え、蛋白尿がなくても母体臓器障害・子宮胎盤機能不全があれば妊娠高血圧腎症とし、蛋白尿の量を重症度判定から外した。第113回（2019年）以降の問題はこの枠組みで解く。",
+    "浮腫は旧来の妊娠中毒症の三徴（高血圧・蛋白尿・浮腫）の一つだったが、現行基準では診断・重症度の基準に含まれない。第117回（2023年）の「下腿浮腫の悪化」が誤りになるのはこのためである。",
+    "血小板の閾値は基準により異なる。日本2018年基準・ISSHPは15万/μL未満を臓器障害とし、ACOG 2020の重症所見は10万/μL未満、HELLP症候群のSibai基準も10万/μL以下である。問題文の血小板18万〜23万はどの基準でもHELLP・臓器障害に当たらない。",
+    "カルシウム拮抗薬の扱いは時代で変わった。日本では妊娠20週未満の使用が長く禁忌とされ、ニフェジピン・アムロジピンの妊婦禁忌は2022年12月に解除されたが、ニカルジピン注射薬はそれ以前から重症高血圧に使用可能であった。第111回のニカルジピン静注が正答になる背景である。",
+    "産婦人科診療ガイドライン産科編は2023年版が現行で、妊娠高血圧症候群の診療指針2021（日本妊娠高血圧学会）と併せて、重症高血圧への降圧、硫酸マグネシウムによる子癇予防、娩出時期の判断という骨格は111〜119回を通じて一貫している。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "妊娠高血圧症候群の診療指針2021 -Best Practice Guide-",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I031515962",
+      "publisher": "日本妊娠高血圧学会（メジカルビュー社）／国立国会図書館サーチ書誌",
+      "kind": "guideline",
+      "points": "日本妊娠高血圧学会編集の診療指針2021（2018年定義・分類改定を反映）。利尿薬・β2刺激薬・ドパミン作動薬を避ける判断、娩出時期、検査優先順位の根拠として引用"
+    },
+    {
+      "id": "SRC2",
+      "title": "Metoki H et al. Hypertensive disorders of pregnancy: definition, management, and out-of-office blood pressure measurement. Hypertens Res 2022",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9207424/",
+      "publisher": "Japanese Society of Hypertension / PMC",
+      "kind": "review",
+      "points": "2018年改定で慢性高血圧を含む4病型、妊娠高血圧腎症は高血圧＋蛋白尿/臓器障害/子宮胎盤機能不全、日本では160/110以上で入院・降圧、反復する重症高血圧や子癇前駆症状で硫酸マグネシウム投与、Ca拮抗薬の20週未満禁忌の経緯"
+    },
+    {
+      "id": "SRC3",
+      "title": "A survey by the Japan Society for the Study of Hypertension in Pregnancy (JSSHP) for revised definitions and classifications of hypertensive disorders of pregnancy in Japan in 2018",
+      "url": "https://www.jstage.jst.go.jp/article/jsshp/14/1/14_HRP2025-009/_html/-char/en",
+      "publisher": "日本妊娠高血圧学会誌（J-STAGE）",
+      "kind": "society",
+      "points": "2018年改定の内容（慢性高血圧追加、臓器障害・子宮胎盤機能不全を診断/重症基準へ）、血小板15万未満（日本・ISSHP）と10万未満（ACOG）の閾値差、AST/ALT＞40、Cr＞1.0の現行値"
+    },
+    {
+      "id": "SRC4",
+      "title": "第73回日本産科婦人科学会学術講演会 専攻医教育プログラム3：周産期（妊娠高血圧症候群）",
+      "url": "http://www.congre.co.jp/jsog2021/data/handout/3-2.pdf",
+      "publisher": "日本産科婦人科学会",
+      "kind": "society",
+      "points": "妊娠高血圧腎症の定義（20週以降の高血圧＋蛋白尿、または蛋白尿なしでも肝・腎・神経・血液の臓器障害や胎盤機能不全）、重症は160/110以上または臓器障害、蛋白尿の多寡は重症判定に用いない、浮腫・蛋白尿単独は除外"
+    },
+    {
+      "id": "SRC5",
+      "title": "HELLP症候群診断基準検討小委員会・報告（日本妊娠中毒症学会）",
+      "url": "https://dl.ndl.go.jp/view/prepareDownload?itemId=info%3Andljp%2Fpid%2F10869462&contentNo=1",
+      "publisher": "日本妊娠中毒症学会／国立国会図書館デジタルコレクション",
+      "kind": "society",
+      "points": "Sibai基準：AST70 U/L以上、LDH600 U/L以上、血小板10万/μL以下、溶血（間接ビリルビン1.2 mg/dL以上・破砕赤血球）。上腹部痛・心窩部痛では肝機能・血小板検査を行う"
+    },
+    {
+      "id": "SRC6",
+      "title": "Gestational Hypertension and Preeclampsia: ACOG Practice Bulletin, Number 222. Obstet Gynecol 2020;135:e237-e260",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32443079/",
+      "publisher": "American College of Obstetricians and Gynecologists / PubMed",
+      "kind": "guideline",
+      "points": "重症所見（160/110以上、血小板10万未満、肝酵素2倍以上、Cr1.1超、肺水腫、頭痛・視覚障害）、子癇の定義、硫酸マグネシウムが子癇予防・治療の第一選択、重症高血圧への速やかな降圧"
+    },
+    {
+      "id": "SRC7",
+      "title": "Preeclampsia: Contemporary Concepts in Pathophysiology, Risk Stratification, Prevention and Monitoring（ISSHP 2021定義の整理）",
+      "url": "https://mdpi-res.com/d_attachment/jcm/jcm-15-01944/article_deploy/jcm-15-01944.pdf?version=1772618727",
+      "publisher": "MDPI Journal of Clinical Medicine",
+      "kind": "review",
+      "points": "ISSHP 2021：20週以降の高血圧＋蛋白尿または臓器障害（血小板15万未満、AST/ALT＞40、Cr1.0以上、神経症状、肺水腫）/子宮胎盤機能不全。蛋白尿300 mg/日・尿蛋白/Cr比0.3"
+    },
+    {
+      "id": "SRC8",
+      "title": "子癇・子癇前症の頭部MRI｜PRESの頻度と分布、拡散強調像、出血・RCVSの合併",
+      "url": "https://xn--o1qq22cjlllou16giuj.jp/archives/69846",
+      "publisher": "画像診断まとめ（レビュー）",
+      "kind": "review",
+      "points": "子癇ではPRESの血管原性浮腫が高頻度（研究により64.7〜97.9%）、FLAIRで頭頂葉・後頭葉皮質下中心の高信号。子癇は高血圧・蛋白尿が先行確認されない例もある"
+    },
+    {
+      "id": "SRC9",
+      "title": "専攻医教育プログラム6：妊娠高血圧症候群（日本産科婦人科学会雑誌2014）",
+      "url": "https://dl.ndl.go.jp/view/prepareDownload?contentNo=1&itemId=info%3Andljp%2Fpid%2F10729702",
+      "publisher": "日本産科婦人科学会／国立国会図書館デジタルコレクション",
+      "kind": "society",
+      "points": "子癇では脳の血管浮腫がMRIで確認できる、重症妊娠高血圧腎症・子癇・HELLPでは急速遂娩が唯一の治療、子癇再発防止に硫酸マグネシウム静注、重症高血圧に降圧剤"
+    },
+    {
+      "id": "SRC10",
+      "title": "妊娠高血圧症候群",
+      "url": "https://www.matsuyama.jrc.or.jp/aboutus/fields/ob-gyn/target/target04/",
+      "publisher": "松山赤十字病院 産婦人科",
+      "kind": "official",
+      "points": "病型の平易な定義（20週以降高血圧のみ＝妊娠高血圧、高血圧＋蛋白尿＝妊娠高血圧腎症、140/90・重症160/110）、根本治療はなく母児状態で妊娠帰結を判断する"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

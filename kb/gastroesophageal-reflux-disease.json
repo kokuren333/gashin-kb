@@ -1,0 +1,569 @@
+{
+  "conceptId": "gastroesophageal-reflux-disease",
+  "nameJa": "胃食道逆流症・逆流性食道炎",
+  "nameEn": "Gastroesophageal Reflux Disease and Reflux Esophagitis",
+  "questionIds": [
+    "medical-112-E-019",
+    "medical-115-A-050",
+    "medical-115-D-053",
+    "medical-115-F-052",
+    "medical-116-A-007",
+    "medical-117-A-014",
+    "medical-120-A-012"
+  ],
+  "sections": [
+    {
+      "type": "definition_classification",
+      "title": "定義・分類",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "胃食道逆流症（GERD）は、胃内容物の食道への逆流により、煩わしい症状、食道粘膜傷害、またはその両方を来す病態である。粘膜傷害を伴うものが逆流性食道炎（RE）、症状のみで粘膜傷害を認めないものが非びらん性胃食道逆流症（NERD）である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "NERDは内視鏡でびらん・潰瘍などの粘膜傷害がないにもかかわらず胸やけなどの逆流症状を呈する。第115回A-050の48歳女性は胸やけが3か月続き内視鏡で粘膜傷害を認めない像が示されるためNERDに合致し、粘膜傷害を必須とする逆流性食道炎ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "臨床上のNERDには、異常な酸曝露による真のNERD、酸曝露は正常だが少量の酸・非酸逆流で症状が出る逆流過敏症、逆流と無関係な機能性胸やけが混在しうる。Rome IVではびらん性食道炎・NERD・逆流過敏症・機能性胸やけに分けて考える。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "Barrett食道は胃から連続して食道へ伸びる円柱上皮（Barrett粘膜）を有する食道であり、日本の定義では腸上皮化生の有無を問わない。正常な扁平上皮で粘膜傷害もない内視鏡像はBarrett食道ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "症状の強さと内視鏡的粘膜傷害の重症度は必ずしも相関しない。強い胸やけでも内視鏡正常（NERD）があり、逆に重症逆流性食道炎でも症状が乏しいことがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology_triggers",
+      "title": "病態・誘因",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "酸性逆流の主機序は、一過性下部食道括約筋弛緩（TLESR）、腹圧上昇、下部食道括約筋（LES）圧低下である。食道裂孔ヘルニアは逆流増加と酸クリアランス遅延を来し、食道運動障害も酸曝露を増やす。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "過食は胃の伸展によりTLESRを誘発し逆流を増やす。高脂肪食は胃排出遅延やLES圧低下を介して胸やけを誘発しやすく、就寝前2〜3時間以内の食事も避けるよう勧められる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "肥満は腹腔内圧上昇と食道裂孔ヘルニアを介してGERDの危険因子であり、過体重・肥満者では減量が症状改善に推奨される。第115回D-053の50歳男性は身長165cm・体重85kgでBMI約31.2kg/m2の肥満である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "前屈姿勢は腹圧を高め重力による酸クリアランスを失わせるため胸やけを誘発する。一方、通常の運動は過食・肥満・高脂肪食・前屈に比べ胸やけの誘因となりにくい。ただし食直後の過度な運動や前屈を伴う運動は逆流を誘発しうるため、ACGは過度な運動の回避を弱い根拠で挙げている。第112回E-019はこの相対比較で運動が正答になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "高齢と亀背（脊柱後弯）は日本人高齢者のGERD危険因子である。重度脊柱後弯48例の検討では70.8％に食道粘膜傷害、64.9％に食道裂孔ヘルニアを認め、後弯による腹圧上昇と裂孔ヘルニアが機序と考えられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "カルシウム拮抗薬はLESの平滑筋を弛緩させLES圧を低下させるため逆流を誘発しうる。抗コリン薬、ベンゾジアゼピン、硝酸薬などもLES圧を下げる薬剤として知られる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "萎縮性胃炎は逆流性食道炎の誘因とならない。H. pylori感染に伴う胃粘膜萎縮で酸分泌が低下し、むしろGERDに対して保護的に働く。内視鏡的萎縮が進むほどGERDのオッズ比は低下し、最も進んだO3では0.28であった。第116回A-007の正答は萎縮性胃炎である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "喫煙と飲酒はGERD症状を悪化させうる因子であり、ACGは禁煙と誘発食品の回避を勧める。第115回D-053では喫煙40本/日を30年間、飲酒日本酒3合/日を30年間という背景も逆流を助長する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症状・食道外症状",
+      "statements": [
+        {
+          "id": "C14",
+          "text": "GERDの典型的症状は胸やけと呑酸（酸っぱいものが上がってくる感じ、逆流感）である。胸やけは胸骨後部の焼けるような不快感で、食後・臥位・前屈で悪化しやすい。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "非心臓性胸痛はGERDの非典型的症状として生じうる。ただし胸痛ではまず心疾患を除外し、心疾患が否定された場合に内視鏡や逆流モニタリングでGERDを客観的に評価する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "食道外症状として慢性咳嗽、気管支喘息の悪化、喉頭炎（咽頭痛・嗄声）、睡眠障害、歯の酸蝕が挙げられる。第117回A-014で胸痛・呑酸・咽頭痛・慢性咳嗽はいずれもGERDで生じうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "下痢はGERDの症状として生じにくい。GERDは上部消化管の逆流病態であり、下痢は感染性腸炎・炎症性腸疾患・薬剤性など下部消化管の病態を考える。第117回A-014の正答は下痢である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "成人のGERDでみられる症状として咳嗽は食道外症状の代表である。第120回A-012では咳嗽が正答であり、過食は症状ではなく誘因、喘鳴・呼吸困難は喘息や心肺疾患を示唆する所見、動悸はGERDの症状ではない。GERDが喘息を悪化させることはあっても、喘鳴そのものをGERDの典型的症状とはしない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断・内視鏡・モニタリング",
+      "statements": [
+        {
+          "id": "C19",
+          "text": "逆流性食道炎の内視鏡重症度はLos Angeles分類で評価する。Grade Aは5mm以下の粘膜傷害、Grade Bは5mmを超え粘膜ヒダ頂部間を結ばないもの、Grade Cは2つ以上のヒダ頂部間を結ぶが全周の75％未満、Grade Dは全周の75％以上である。日本のガイドラインではA・Bを軽症、C・Dを重症とする。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "Lyonコンセンサス2.0では、LA分類Grade B・C・Dの食道炎、Barrett食道、消化性狭窄、酸曝露時間（AET）6％超がGERDの確定的証拠である。AET 4％未満は病的逆流を否定し、4〜6％は境界域で、逆流回数80回/日超や平均夜間基線インピーダンス（MNBI）1500Ω未満などが支持所見になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "食道pHモニタリング（インピーダンス-pHを含む）は逆流負荷と症状との関連を確認できる唯一の検査だが、全例に必須ではない。内視鏡で重症逆流性食道炎（LA C・D）や長節Barrett食道が明らかな場合は診断目的のモニタリングは勧められず、診断が不確かで内視鏡に客観的証拠がない場合や治療抵抗例で用いる。第115回D-053でpHモニタリング必須は誤りである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "好酸球性食道炎は嚥下困難・食物嵌頓などの食道機能障害症状を呈し、内視鏡で浮腫・輪状溝（rings）・白斑（exudates）・縦走溝（furrows）・狭窄を認め、生検で高倍率1視野あたり好酸球15個以上が診断基準である。少なくとも2部位から計6個以上の生検が勧められる。胸やけのみで内視鏡正常の第115回A-050とは合わない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "食道アカラシアはLES弛緩不全と食道蠕動障害による運動障害で、固形物・液体双方の嚥下困難、未消化物の逆流、胸痛、体重減少を呈する。酸分泌抑制薬に反応しない逆流症状ではアカラシアを疑い、食道内圧検査で診断する。胸やけのみで嚥下困難のない症例とは合わない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "下部食道憩室（横隔膜上憩室）は食道運動障害に伴うことが多い解剖学的所見であり、逆流性食道炎の通常の所見ではない。第115回D-053の内視鏡像は下部食道の粘膜傷害を示すもので、憩室の存在を意味しない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment_adult",
+      "title": "成人の治療・生活指導",
+      "statements": [
+        {
+          "id": "C25",
+          "text": "酸分泌抑制薬がGERD治療の中心である。日本のガイドラインでは軽症逆流性食道炎（LA A・B）の初期治療にPPI標準量またはボノプラザン20mg、重症（LA C・D）にボノプラザン20mgを4週間、NERDにPPIを4週間が勧められる。第115回D-053で酸分泌抑制薬の適応となるが正答である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "警告症状のない典型的胸やけ・呑酸では、ACGは食前1日1回のPPIを8週間試す経験的治療を勧める。PPIは食前30〜60分に服用し、就寝時服用より症状コントロールに優れる。PPI抵抗性GERDは標準量PPIを8週間服用しても粘膜傷害が治癒しない、または症状が十分改善しない状態と定義される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "夜間症状にはベッドの頭側を挙上することが勧められる。足を上げて寝る（頭低位）は逆流を助長するため勧められない。第115回D-053の「足を上げて寝る」は誤りで、正しくは頭側挙上である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "バルーン拡張術（空気圧拡張術）は食道アカラシアに対するLES破壊的治療であり、逆流性食道炎の治療ではない。消化性狭窄による嚥下困難では内視鏡的拡張が用いられることがあるが、狭窄のない逆流性食道炎にバルーン拡張は必要ない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "生活指導として減量、就寝前2〜3時間の食事回避、禁煙、誘発食品（高脂肪食など）の回避、夜間症状への頭側挙上が挙げられる。薬物治療抵抗例や長期維持が必要な例、食道外症状を伴う例では抗逆流手術も選択肢になる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pediatric_infant",
+      "title": "乳児の胃食道逆流",
+      "statements": [
+        {
+          "id": "C30",
+          "text": "乳児の胃食道逆流はLESの未熟さ、比較的多い哺乳量、胃排出の遅さにより生理的にも起こり、哺乳後の嘔吐や溢乳としてよくみられる。体重増加が良好で合併症のないものはhappy spitterと呼ばれる。第115回F-052の日齢25女児は14日間で3100gから3520gへ420g、すなわち約30g/日の体重増加があり、電解質も正常で脱水所見もない。この経過は生理的逆流と整合するが、判断は体重と電解質の経過によるもので、画像所見と合わせても病名は確定しない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "乳児では哺乳後1時間の右側臥位が胃排出を促進する可能性がある。根拠は健常な早産児10例の小規模研究に限られる。右側臥位先行では胃排出時間が37.0分と左側臥位先行の61.2分より短く、その後左側臥位に変えると後半の液状逆流が減った。右側臥位自体は左側臥位より液状逆流が多く（中央値9.5回/時 vs 2.0回/時）、胃排出促進と逆流抑制は別の効果として区別する。本問（第115回F-052）の公式正答は右側臥位保持（e）である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "肥厚性幽門狭窄症は生後3〜6週に多く（12週以降はまれ）、噴出性嘔吐を来す。進行すると体重増加が止まり、脱水や低クロール性代謝性アルカローシスを伴う。診断は腹部超音波検査で、典型例では幽門筋肥厚4mm以上（正常は3mm未満）と幽門管長16mm以上が目安とされる。治療は水分・電解質の是正後の幽門筋切開術である。体重増加が良好で電解質も正常な第115回F-052は、脱水・アルカローシス・体重増加停止を欠き、典型像とは異なる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "体重増加良好な生理的逆流では経管栄養・静脈栄養・制吐薬は不要であり、経口哺乳を継続しながら体位の工夫と経過観察を行う。制吐薬は乳児逆流の標準治療ではなく、栄養経路の変更は哺乳不能や体重増加不良がある場合に検討する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C34",
+          "text": "本問の別冊No.10の上部消化管造影では、造影剤は胃から幽門を通って十二指腸・小腸へ流れており、食道への逆流は写っていない。幽門狭窄を示す所見（string sign・railroad track sign）は読み取れない。一方で胃の位置と形が通常と異なって見えるため、画像だけで生理的逆流と断定せず、体重・電解質・脱水の経過と合わせて判断する。胃の位置異常の鑑別は残る。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC12"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "逆流性食道炎は内視鏡で粘膜傷害（びらん・潰瘍）を認める。NERDは胸やけなどの症状があるが粘膜傷害を認めない。第115回A-050は内視鏡正常でNERD、第115回D-053は粘膜傷害を伴う逆流性食道炎の像である。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "逆流性食道炎 vs NERD"
+    },
+    {
+      "points": "真のNERDは異常な酸曝露による。逆流過敏症は酸曝露正常だが逆流と症状が関連し、機能性胸やけは逆流と無関係である。臨床上のNERDにはこの3者が混在し、モニタリングで区別する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "NERD vs 機能性胸やけ・逆流過敏症"
+    },
+    {
+      "points": "Barrett食道は胃から連続する円柱上皮が食道へ伸びた状態で、日本では腸上皮化生の有無を問わない。扁平上皮のみの正常像や、粘膜傷害のない像はBarrett食道ではない。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "Barrett食道 vs 正常食道"
+    },
+    {
+      "points": "好酸球性食道炎は嚥下困難・食物嵌頓が中心で、rings・furrows・exudates・浮腫・狭窄を認め、生検で好酸球15個/高倍率視野以上。GERDは胸やけ・呑酸が中心で下部食道の粘膜傷害または正常像を呈する。",
+      "sourceIds": [
+        "SRC9",
+        "SRC1"
+      ],
+      "topic": "好酸球性食道炎 vs GERD"
+    },
+    {
+      "points": "アカラシアはLES弛緩不全と蠕動消失で固形物・液体双方の嚥下困難と未消化物逆流を呈し、バルーン拡張・筋層切開・POEMが治療。GERDはLES圧低下やTLESRによる酸逆流で胸やけが中心、酸分泌抑制薬が治療。",
+      "sourceIds": [
+        "SRC8",
+        "SRC1"
+      ],
+      "topic": "食道アカラシア vs GERD"
+    },
+    {
+      "points": "過食は胃伸展でTLESRを、高脂肪食は胃排出遅延を、前屈は腹圧上昇と重力喪失を介して胸やけを誘発する。通常の運動はこれらに比べ誘因となりにくいが、食直後の過度な運動は逆流を誘発しうる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC5"
+      ],
+      "topic": "過食・高脂肪食・前屈 vs 運動"
+    },
+    {
+      "points": "肥満は腹圧上昇、高齢・亀背は裂孔ヘルニアと腹圧、カルシウム拮抗薬はLES弛緩で逆流を誘発する。萎縮性胃炎は酸分泌低下でむしろ保護的であり誘因とならない。",
+      "sourceIds": [
+        "SRC5",
+        "SRC6",
+        "SRC7"
+      ],
+      "topic": "肥満・高齢・亀背・カルシウム拮抗薬 vs 萎縮性胃炎"
+    },
+    {
+      "points": "胸痛は非心臓性胸痛、呑酸は典型的症状、咽頭痛は喉頭炎、慢性咳嗽は食道外症状としてGERDで生じうる。下痢はGERDの症状ではない。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "胸痛・呑酸・咽頭痛・慢性咳嗽 vs 下痢"
+    },
+    {
+      "points": "咳嗽はGERDの食道外症状として確立している。喘鳴・呼吸困難は喘息や心肺疾患、動悸は循環器疾患を示唆し、GERDの典型的症状ではない。GERDが喘息を悪化させることと喘鳴自体がGERD症状であることは別である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "咳嗽 vs 喘鳴・呼吸困難・動悸"
+    },
+    {
+      "points": "過食は胸やけの誘因にはなるが、GERDでみられる症状ではない。第112回E-019では誘因として正しい側、第120回A-012では症状として誤りの側に置かれる。",
+      "sourceIds": [
+        "SRC5",
+        "SRC1"
+      ],
+      "topic": "過食（誘因） vs 過食（症状）"
+    },
+    {
+      "points": "夜間逆流にはベッド頭側の挙上が勧められる。足を上げる頭低位は重力で逆流を助長するため誤りである。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "頭側挙上 vs 足を上げて寝る"
+    },
+    {
+      "points": "内視鏡で重症食道炎やBarrett食道が明らかなら診断目的のモニタリングは不要。診断不確かで内視鏡正常な場合、治療抵抗例、手術前評価で選択的に行う。AET 6％超が確定的、4％未満が否定的である。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "pHモニタリング必須 vs 選択的実施"
+    },
+    {
+      "points": "逆流性食道炎にはPPI・ボノプラザンなどの酸分泌抑制薬が適応。バルーン拡張はアカラシアのLES治療や消化性狭窄の拡張に用い、狭窄のない逆流性食道炎には必要ない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC8"
+      ],
+      "topic": "酸分泌抑制薬 vs バルーン拡張術"
+    },
+    {
+      "points": "生理的逆流は哺乳後の溢乳・嘔吐で体重増加が良好、電解質正常で、体位の工夫と経過観察が中心。肥厚性幽門狭窄症は生後数週の噴出性嘔吐、体重増加停止、脱水・低クロール性アルカローシスを呈し、超音波で幽門筋肥厚と管延長を認め、治療は幽門筋切開術である。",
+      "sourceIds": [
+        "SRC11",
+        "SRC12"
+      ],
+      "topic": "乳児生理的逆流 vs 肥厚性幽門狭窄症"
+    },
+    {
+      "points": "右側臥位は胃排出を速めるが液状逆流は左側臥位より多い。健常早産児10例の研究では、哺乳後1時間右側臥位で排出を促し、その後左側臥位で逆流を減らす方法が示された。研究は小規模で、正期産乳児への一般化には限界がある。",
+      "sourceIds": [
+        "SRC10"
+      ],
+      "topic": "右側臥位（胃排出促進） vs 左側臥位（逆流減少）"
+    }
+  ],
+  "eraConsiderations": [
+    "第112回（2018年）・第115〜117回・第120回を通じて、GERDを逆流性食道炎とNERDに分け、胸やけ・呑酸を典型的症状、慢性咳嗽・喉頭炎・非心臓性胸痛を非典型的・食道外症状とする骨格は変わっていない。",
+    "日本のGERD診療ガイドラインは2009年初版、2015年第2版、2021年第3版と改訂され、第3版でボノプラザン（P-CAB）が重症逆流性食道炎の初期・維持治療、軽症の初期治療に位置づけられた。PPI中心だった出題初期と比べ、現在は酸分泌抑制薬としてPPIとP-CABの両方が選択肢になる。",
+    "ACGガイドライン2022年版では、警告症状のない典型的症状に8週間の経験的PPI、就寝前2〜3時間の食事回避、頭側挙上、減量・禁煙が勧められ、過度な運動の回避は弱い根拠の生活指導として挙げられている。第112回E-019の「運動は誘因となりにくい」は通常の運動についての相対比較であり、食直後の激しい運動まで否定するものではない。",
+    "Lyonコンセンサス2.0（2024年）ではLA分類Grade BもGERDの確定的証拠に加わり、AET 6％超が確定的、4％未満が否定的と整理された。Grade A単独は確定的証拠にならない点は、出題期間の教科書的理解より厳密化されている。",
+    "乳児の体位については、第115回F-052の右側臥位保持が胃排出促進の観点で正答とされたが、現代の小児GERDガイドラインでは睡眠時の体位療法は推奨されず、SIDS予防のため睡眠は仰臥位が原則である。覚醒時・監視下の哺乳後体位の工夫と睡眠体位を区別する必要がある。",
+    "好酸球性食道炎は2025年のACGガイドライン更新で、PPI試験を診断要件から外し、症状＋生検好酸球15個/高倍率視野以上で診断する形に整理された。出題時点でも嚥下困難と特徴的内視鏡像・生検が鑑別の核である点は共通する。",
+    "H. pylori感染率低下と酸分泌亢進、食生活の欧米化により日本のGERD有病率は1990年代末から増加し、逆流性食道炎は一般成人の約10％と推定される。萎縮性胃炎が保護的であるという第116回A-007の論点はこの疫学と整合する。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Evidence-based clinical practice guidelines for gastroesophageal reflux disease 2021",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8938399/",
+      "publisher": "Japanese Society of Gastroenterology / Journal of Gastroenterology (PMC)",
+      "kind": "guideline",
+      "points": "GERD定義とRE/NERD分類、Barrett食道の日本定義、TLESR・腹圧・LES圧低下・裂孔ヘルニアの病態、胸やけ・呑酸と食道外症状（慢性咳嗽・喘息・喉頭炎・歯酸蝕）、LA分類と軽症A・B/重症C・D、PPI・ボノプラザンの位置づけ、PPI抵抗性の定義（標準量8週）、有病率約10％とH. pylori減少"
+    },
+    {
+      "id": "SRC2",
+      "title": "ACG Clinical Guideline: Guidelines for the Diagnosis and Management of Gastroesophageal Reflux Disease",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8754510/",
+      "publisher": "American College of Gastroenterology / PMC",
+      "kind": "guideline",
+      "points": "典型的症状に8週間経験的PPI、PPI食前30〜60分、減量・就寝前2〜3時間食事回避・禁煙・誘発食品回避・頭側挙上、LA C・Dではモニタリング不要で長期維持または手術、食道外症状では非GERD原因の評価を先行、生活指導表で脂肪食回避と過度な運動回避"
+    },
+    {
+      "id": "SRC3",
+      "title": "Updates to the Modern Diagnosis of GERD: Lyon Consensus 2.0（要約）",
+      "url": "https://med.emory.edu/departments/medicine/_documents/nasser.gerd.lyon.pdf",
+      "publisher": "Emory University School of Medicine",
+      "kind": "consensus_summary",
+      "points": "AET 6％超が確定的、4％未満が否定的、逆流回数80回/日超とMNBI 1500Ω未満が支持所見、LA Grade Bが確定的証拠に加わったこと"
+    },
+    {
+      "id": "SRC4",
+      "title": "Development and Validation of Deep Learning Models for the Multiclassification of Reflux Esophagitis Based on the Los Angeles Classification",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9966565/",
+      "publisher": "PMC",
+      "kind": "review",
+      "points": "LA分類の定義：Aは5mm以下、Bは5mm超でヒダ間を結ばない、Cはヒダ間を結ぶが全周75％未満、Dは全周75％以上。軽症A・Bと重症C・Dの区分"
+    },
+    {
+      "id": "SRC5",
+      "title": "Epidemiology, Causes, and Management of Gastro-esophageal Reflux Disease: A Systematic Review",
+      "url": "https://sports_medicine.cureus.com/articles/191968-epidemiology-causes-and-management-of-gastro-esophageal-reflux-disease-a-systematic-review.pdf",
+      "publisher": "Cureus",
+      "kind": "systematic_review",
+      "points": "肥満・腹圧上昇・裂孔ヘルニア・加齢・喫煙・飲酒が危険因子、カルシウム拮抗薬などがLES圧とTLESRに影響、NERD・びらん性食道炎・Barrett食道の分類"
+    },
+    {
+      "id": "SRC6",
+      "title": "Efficacy of Surgical Spinal Correction in Patients With Severe Spinal Kyphotic Deformity for Gastroesophageal Reflux Disease（学会抄録）",
+      "url": "https://www.gastrojournal.org/article/S0016-5085(14)60593-X/pdf",
+      "publisher": "Gastroenterology",
+      "kind": "conference_abstract",
+      "points": "日本人高齢者のGERD危険因子として脊柱後弯・低身長・裂孔ヘルニア・H. pylori陰性、重度後弯48例で粘膜傷害70.8％・裂孔ヘルニア64.9％"
+    },
+    {
+      "id": "SRC7",
+      "title": "Inverse correlation between gastroesophageal reflux disease and atrophic gastritis assessed by endoscopy and serology",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8900577/",
+      "publisher": "World Journal of Gastroenterology / PMC",
+      "kind": "original_article",
+      "points": "萎縮性胃炎の進展とGERD発生・重症度が逆相関し、O3でオッズ比0.28、血清学的萎縮で0.49。H. pyloriによる胃粘膜萎縮がGERDに保護的"
+    },
+    {
+      "id": "SRC8",
+      "title": "ACG Clinical Guidelines: Diagnosis and Management of Achalasia",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9896940",
+      "publisher": "American College of Gastroenterology / PMC",
+      "kind": "guideline",
+      "points": "アカラシアは蠕動障害とLES弛緩不全、固形物・液体双方の嚥下困難と逆流・胸痛、酸分泌抑制薬無効例で疑う、空気圧バルーン拡張・筋層切開・POEMが根治的治療"
+    },
+    {
+      "id": "SRC9",
+      "title": "ACG Clinical Guideline: Diagnosis and Management of Eosinophilic Esophagitis",
+      "url": "https://giinstitute.com/wp-content/uploads/2026/02/ACG-Clinical-Guideline-Diagnosis-and-Management-of-EoE.pdf",
+      "publisher": "American College of Gastroenterology",
+      "kind": "guideline",
+      "points": "好酸球性食道炎は食道機能障害症状と生検好酸球15個/高倍率視野以上で診断、浮腫・rings・exudates・furrows・狭窄のEREFS評価、2部位以上から計6個以上の生検"
+    },
+    {
+      "id": "SRC10",
+      "title": "Effect of body position changes on postprandial gastroesophageal reflux and gastric emptying in the healthy premature neonate",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18035135/",
+      "publisher": "Journal of Pediatrics（PubMed PMID 18035135。NCBI efetchで要旨を確認）",
+      "kind": "original_article",
+      "points": "健常早産児（n=10）の研究：右側臥位は左側臥位より液状逆流が多い（中央値9.5 vs 2.0回/時）、右側臥位先行で胃排出37.0分 vs 左側臥位先行61.2分、1時間後に左側臥位へ変えると後半の逆流が減る。小規模研究であり正期産乳児への一般化は限られる。"
+    },
+    {
+      "id": "SRC11",
+      "title": "Pediatric Gastroesophageal Reflux Disease (GERD): A Literature Review",
+      "url": "https://apghn.com/index.php/journal/article/download/40/57",
+      "publisher": "Asia Pacific Gastroenterology and Hepatology News",
+      "kind": "review",
+      "points": "乳児の生理的逆流とhappy spitter、LES未熟・哺乳量・胃排出遅延、右側臥位で胃排出促進後に左側臥位で逆流減少、体位療法の限界"
+    },
+    {
+      "id": "SRC12",
+      "title": "Pyloric Stenosis Clinical Pathway",
+      "url": "https://www.hopkinsmedicine.org/-/media/files/allchildrens/clinical-pathways/pyloric-stenosis-3_24_26.pdf",
+      "publisher": "Johns Hopkins All Children's Hospital",
+      "kind": "clinical_pathway",
+      "points": "肥厚性幽門狭窄症は生後2〜8週の噴水状非胆汁性嘔吐、低クロール・低カリウム性代謝性アルカローシス、超音波で幽門筋厚3mm超・幽門管長15mm以上"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）。乳児セクションは残存指摘（画像から生理的逆流と断定）に対応して修正済み。"
+}

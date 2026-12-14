@@ -1,0 +1,217 @@
+{
+  "conceptId": "hepatic-metabolism",
+  "nameJa": "肝臓の代謝",
+  "nameEn": "Hepatic Metabolism",
+  "questionIds": [
+    "medical-115-C-012"
+  ],
+  "sections": [
+    {
+      "type": "pathophysiology",
+      "title": "糖・アミノ酸代謝",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "アラニンはアミノ基転移反応によりピルビン酸となり、肝臓で糖新生に利用される。したがって、選択肢aは正しい。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "糖新生は主に肝臓で行われ、基質にはピルビン酸、乳酸、グリセロール、アラニンなどが含まれる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "非代償性肝硬変を含む慢性肝疾患では、典型的な代謝パターンとして血漿中の分岐鎖アミノ酸が低下し、芳香族アミノ酸は上昇（少なくとも相対的に増加）する。したがって、Fischer比（分岐鎖アミノ酸／芳香族アミノ酸）は低下するが、比の低下だけから芳香族アミノ酸の絶対濃度上昇を判定することはできない。非代償性肝硬変で芳香族アミノ酸が低下するという選択肢cは、この典型的傾向に反するため誤りである。ただし、これは個々の患者に必ずみられる所見を意味しない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC6",
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "尿素回路とアンモニア代謝",
+      "statements": [
+        {
+          "id": "C4",
+          "text": "アミノ酸分解で生じるアンモニアの窒素は、肝臓の尿素回路で尿素に変換され、尿中へ排泄される。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "尿素回路はTCA回路とは別個の代謝経路である。したがって、アンモニアがTCAサイクルで尿素に変換されるという選択肢dは誤りである。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "脂質・胆汁酸代謝",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "胆汁酸は主としてコレステロールを前駆体として肝臓で合成される。中性脂肪から合成されるわけではないため、選択肢bは誤りである。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "ビリルビン代謝",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "非抱合型ビリルビンは肝細胞内でUDP-グルクロン酸転移酵素によりグルクロン酸抱合を受け、抱合型ビリルビンとなる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "ビリルビンのグルクロン酸抱合は水溶性を高め、胆汁中への排泄を可能にする。脂溶性になるという選択肢eは誤りである。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "アラニンと糖新生",
+      "points": "アラニンは糖新生の基質となる。一方、アミノ酸の窒素部分は尿素回路で処理され、炭素骨格とは別に代謝される。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "胆汁酸と中性脂肪",
+      "points": "胆汁酸の主要な前駆体はコレステロールであり、中性脂肪ではない。中性脂肪はリパーゼにより脂肪酸とモノアシルグリセロールなどに分解される。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "肝硬変とアミノ酸組成",
+      "points": "非代償性肝硬変を含む慢性肝疾患の典型的パターンでは、血漿芳香族アミノ酸は上昇または相対的増加、分岐鎖アミノ酸は低下する。Fischer比の低下はこの比率の変化を示すが、それだけで芳香族アミノ酸の絶対濃度上昇を証明するものではない。したがって、選択肢cの『芳香族アミノ酸が低下する』は逆である。ただし、個々の患者に必ずみられる所見ではない。",
+      "sourceIds": [
+        "SRC6",
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "アンモニアとTCA回路",
+      "points": "アンモニアから尿素をつくるのは尿素回路であり、TCA回路ではない。TCA回路はアセチルCoAの酸化を担うエネルギー代謝経路である。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "非抱合型・抱合型ビリルビン",
+      "points": "非抱合型ビリルビンは脂溶性でアルブミンと結合して運ばれる。グルクロン酸抱合後の抱合型ビリルビンは水溶性となり、胆汁へ排泄されるため、選択肢eの『脂溶性になる』は誤りである。",
+      "sourceIds": [
+        "SRC5"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第115回は2021年実施であり、当時は日本肝臓学会の肝硬変診療ガイドライン2020（改訂第3版）が標準的な国内ガイドラインであった。",
+    "日本肝臓学会公式サイトでは、肝硬変診療ガイドライン2020は2026年改訂第4版へ改訂されたと案内されている。2026年版本文は会員専用であり、本調査では公開されている公式案内と2021年公開の英語版・関連論文を確認した。",
+    "第115回（2021年）の選択肢cの判定は、2021年公開の肝硬変診療ガイドライン英語版と、慢性肝疾患でBCAA低下・AAA上昇を記載した査読レビュー、および非代償性肝硬変を対象に含む査読研究に基づく。2026年改訂第4版の本文は会員専用で公開確認できないため、同版がこの基礎的アミノ酸パターンの記載を変更したとは断定せず、2021年時点で確認できた範囲に主張を限定する。",
+    "アラニンの糖新生利用、胆汁酸のコレステロール由来、アンモニアの尿素回路、ビリルビンのグルクロン酸抱合という基礎生化学的事実は、2017〜2026年の間で本質的な変更はない。",
+    "本問題は治療用量、禁忌、診断閾値、緊急対応を問うものではないため、高リスクの治療推奨は記載していない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Anatomy and Physiology 2e, 24.2 Carbohydrate Metabolism; 24.4 Protein Metabolism",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/24-2-carbohydrate-metabolism",
+      "publisher": "OpenStax, Rice University",
+      "kind": "official",
+      "points": "アラニンを含む基質からの糖新生、肝臓での糖新生、尿素回路による窒素処理を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "肝硬変診療ガイドライン",
+      "url": "https://www.jsh.or.jp/medical/guidelines/jsh_guidlines/",
+      "publisher": "日本肝臓学会",
+      "kind": "guideline",
+      "points": "日本肝臓学会の肝硬変診療ガイドラインの版情報および2020年版から2026年版への改訂状況を支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Evidence-based clinical practice guidelines for liver cirrhosis 2020",
+      "url": "https://link.springer.com/article/10.1007/s00535-021-01788-x",
+      "publisher": "Japanese Society of Gastroenterology / Japanese Society of Hepato-Biliary-Pancreatic Surgery",
+      "kind": "guideline",
+      "points": "肝硬変におけるアミノ酸代謝異常、分岐鎖アミノ酸・芳香族アミノ酸の不均衡、および肝性脳症関連の代謝異常を支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "The enzymes, regulation, and genetics of bile acid synthesis",
+      "url": "https://doi.org/10.1146/annurev.biochem.72.121801.161712",
+      "publisher": "Annual Review of Biochemistry",
+      "kind": "review",
+      "points": "胆汁酸がコレステロールを前駆体として肝臓で合成されることを支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Bilirubin Metabolism",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK549796/",
+      "publisher": "StatPearls Publishing / National Center for Biotechnology Information",
+      "kind": "review",
+      "points": "非抱合型ビリルビンのグルクロン酸抱合、抱合型ビリルビンの水溶性および胆汁排泄を支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Role of branched-chain amino acids in management of cirrhosis and hepatocellular carcinoma",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19125941/",
+      "publisher": "World Journal of Gastroenterology / PubMed",
+      "kind": "peer_reviewed",
+      "points": "慢性肝疾患の特徴として、血漿分岐鎖アミノ酸低下と血漿芳香族アミノ酸上昇を記載し、Fischer比がBCAA/AAA比であることを支持する。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Protein tolerance to standard and high protein meals in patients with liver cirrhosis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28588751/",
+      "publisher": "World Journal of Hepatology / PubMed",
+      "kind": "peer_reviewed",
+      "points": "非代償性肝硬変患者を対象に含み、血漿アミノ酸応答とBCAA/AAA比を評価した研究である。非代償性肝硬変を含む対象範囲の確認と、食後のアミノ酸変化が基礎濃度・比率とは別に解釈されるべきことを支持する。"
+    },
+    {
+      "id": "SRC8",
+      "title": "24.4 Protein Metabolism",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/24-4-protein-metabolism",
+      "publisher": "OpenStax, Rice University",
+      "kind": "official",
+      "points": "尿素回路がアンモニウムから尿素を産生する代謝経路であることを、該当章本文への直接参照で支持する。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-10",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

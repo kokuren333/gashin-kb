@@ -1,0 +1,531 @@
+{
+  "conceptId": "ebm-and-clinical-guidelines",
+  "nameJa": "EBMと診療ガイドライン",
+  "nameEn": "Evidence-Based Medicine and Clinical Practice Guidelines",
+  "questionIds": [
+    "medical-112-E-024",
+    "medical-112-E-043",
+    "medical-113-B-016",
+    "medical-119-B-002",
+    "medical-120-B-050"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "EBMと診療ガイドラインの定義",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "EBM（根拠に基づいた医療）は、現在の最良の研究根拠を、個々の患者の診療判断に良心的・明示的・思慮深く用いることであり、研究根拠だけを機械的に当てはめることではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "EBMの実践は、最良の研究根拠、臨床家の専門性・臨床経験、患者の価値観・希望・置かれた状況を統合して意思決定することである。経験は統合要素の一つだが、個人の経験だけに依存した判断はEBMではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC8",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "診療ガイドラインは、特定の臨床状況について、系統的に収集・吟味された根拠と利益・害・負担等の評価に基づき、患者と医療者の意思決定を支援するために作成される推奨の集合である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "診療ガイドラインは、症例報告を新たに集積して作るものではない。臨床疑問ごとに既存研究を系統的に検索・評価し（システマティックレビュー等）、推奨へつなげるのが基本である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "ガイドラインの推奨は、患者と医療者の意思決定の材料の一つとして利用するものであり、個々の患者への最終判断を置き換える絶対的な命令ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "推奨と異なる治療を選んだこと自体が、直ちに患者へ危険が及ぶことや不適切な診療を意味するわけではない。患者の状態・併存疾患・希望等により、理由をもって異なる選択が妥当な場合がある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "ebm_steps_pico",
+      "title": "EBMの実践過程とPICO",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "EBMの実践過程は一般に、①患者の問題の定式化、②文献情報の収集、③文献の批判的吟味、④患者への適用、⑤過程・結果の評価、という段階で説明される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "問題の定式化ではPICOを用いる：P＝対象患者・問題（Patient/Problem）、I＝介入（Intervention）、C＝対照（Comparison）、O＝結果（Outcome）である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "PICOのOutcomeには、介入の利益と害の両面を含む、患者にとって重要な結果を設定する。死亡・発症・入院・症状・生活の質・有害事象などが典型である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "高血圧と心房細動を合併した脳出血後の患者で抗凝固薬再開（I）と中止（C）を比べる場合、Outcomeとして脳梗塞発症率の低下、出血の増加、生命予後の延長、入院機会の減少はいずれも適切である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "抗凝固薬は血栓塞栓症の予防を目的とする薬であり、心房細動そのものを治す治療ではない。したがって上記PICOで「心房細動の改善」はOutcomeとして適さない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "文献の批判的吟味では、研究の妥当性（バイアスの有無）、結果の大きさと精度、自分の患者への適用可能性を評価する。新しい・単施設であることだけでは根拠の強さは決まらない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "患者への適用では、研究対象と目の前の患者の類似性、利益と害・負担の釣り合い、患者の価値観・希望を踏まえて統合する。評価段階では自分の実践過程と結果を振り返る。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3",
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "recommendations",
+      "title": "推奨の強さと表現（GRADE・Minds）",
+      "statements": [
+        {
+          "id": "C14",
+          "text": "GRADE等では推奨の強さを主に「強い推奨」と「弱い（条件付き）推奨」に分け、実施する方向と実施しない方向の両方にそれぞれ強い・弱いがありうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "「〜しないことを推奨する」「〜は行わないほうがよい」という、介入を行わない方向の推奨も存在する。推奨は常に行う方向とは限らない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "強い推奨は、望ましい結果が望ましくない結果を明らかに上回る（またはその逆）という確信が大きいことを示し、大多数の患者ではその選択が妥当とされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "弱い（条件付き）推奨は、利益と害の釣り合いが拮抗する、根拠の確実性が低い、患者の価値観によるばらつきが大きい等の場合に出され、患者ごとの希望確認と共同意思決定が特に重要になる。弱い推奨だから診療に用いてはならない、ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "推奨の強さは、利益・害・負担のバランス、根拠の確実性、患者の価値観・希望のばらつき、資源・費用・実施可能性・公平性等を総合して決まる。根拠の確実性（高・中・低・非常に低）と推奨の強さは別の概念である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "強い推奨に反する診療が一切許されないわけではない。強い推奨でも、明確で説得力のある理由（禁忌、併存疾患、患者の希望等）があれば別の選択がありうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "ガイドラインと推奨は、新しい根拠の蓄積に応じて改訂・更新される。「推奨の内容は5年間変更されない」という固定期間の決まりはない。利用時は版・発行年・更新状況を確認する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "applicability",
+      "title": "適用可能性・併存疾患・共同意思決定",
+      "statements": [
+        {
+          "id": "C21",
+          "text": "推奨は対象として想定された患者集団に対するものであり、当該疾患の患者全員に同一の推奨をそのまま適用できるわけではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "併存疾患が多い患者ほど、単一疾患を想定した推奨の適用は難しくなる。疾患間の相互作用、薬剤の相互作用、余命・治療負担、優先順位を個別に検討する必要がある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "臨床試験の対象から高齢者・重度併存疾患・腎機能障害等が除外されていることがあり、そのような患者への外挿には不確実性が伴う。適用可能性の吟味がEBMの必須段階である理由である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "弱い推奨では患者の選択が価値観により分かれることが前提であり、医療者は患者が自分の価値観に沿った決定をできるよう支援しなければならない。意思決定支援ツールが有用な場合がある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "ガイドラインから逸脱する場合は、その理由（患者の状態・希望・併存疾患等）を説明し記録することが、機械的遵守よりもEBMの趣旨にかなう。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "複数のガイドラインの推奨が競合する多疾患併存患者では、各推奨を単純に積み重ねるのではなく、患者にとっての優先順位と全体の利益・害で統合判断する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "evidence_hierarchy_sources",
+      "title": "根拠の階層と情報源の選択",
+      "statements": [
+        {
+          "id": "C27",
+          "text": "治療効果に関する根拠の階層では、一般にシステマティックレビュー／メタアナリシスが最上位、次いでランダム化比較試験、観察研究（コホート・症例対照等）、症例報告・症例集積、専門家の意見の順に位置づけられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "症例報告は稀な病態や新たな有害事象の気づきには有用だが、対照がなくバイアスを受けやすいため、治療方針の根拠としては弱い。研究会での症例報告も同様である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "最新の単施設研究論文は、症例数が少なく対象が偏りうるうえ未検証であることが多く、系統的に根拠を統合した診療ガイドラインより方針判断の情報源として優先されるわけではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "他の患者の体験記や医師が発信するソーシャル・メディアは、個人の経験・意見の域を出ず、系統的検索・批判的吟味・利益と害の評価を経ていないため、方針判断の最も適切な情報源にはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "今後の方針を判断する情報源として最も適切なのは、根拠を系統的に統合し推奨として提示した診療ガイドラインである。ただし版の新しさと目の前の患者への適用可能性は確認する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "階層は絶対ではなく、疑問の種類（治療・診断・予後・害）により適した研究デザインが異なる。また質の低いシステマティックレビューやバイアスの大きい試験は、階層上位でも確実性が下がりうる（GRADEの評価）。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC7"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "EBMは研究根拠・臨床経験・患者の価値観の統合であり、経験は要素の一つ。個人の経験に依存した判断だけではEBMの実践過程に含まれない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC8"
+      ],
+      "topic": "EBM vs 経験のみの判断"
+    },
+    {
+      "points": "ガイドラインは臨床疑問ごとの系統的検索・吟味と利益・害評価から推奨を作る。症例報告を新たに集積して作るものではなく、症例報告は根拠階層の下位にある。",
+      "sourceIds": [
+        "SRC1",
+        "SRC7"
+      ],
+      "topic": "ガイドライン vs 症例報告の集積"
+    },
+    {
+      "points": "推奨は患者と医療者の意思決定の材料の一つ。全患者への同一適用や、逸脱＝危険・禁止という理解は誤り。",
+      "sourceIds": [
+        "SRC5",
+        "SRC6"
+      ],
+      "topic": "意思決定の材料 vs 絶対的命令"
+    },
+    {
+      "points": "強い推奨は利益が害を明らかに上回り大多数に妥当。弱い推奨は釣り合いが拮抗・確実性が低い・価値観で分かれる場合で、共同意思決定が鍵。弱い＝使用禁止ではない。",
+      "sourceIds": [
+        "SRC5",
+        "SRC6"
+      ],
+      "topic": "強い推奨 vs 弱い推奨"
+    },
+    {
+      "points": "推奨には実施する方向と実施しない方向があり、「行わないほうがよい」という推奨も正式に存在する。各方向に強い・弱いがある。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ],
+      "topic": "行う推奨 vs 行わない推奨"
+    },
+    {
+      "points": "確実性は効果推定への信頼度（高〜非常に低）。推奨の強さは確実性に加え利益・害、価値観、資源等で決まるため、両者は一致しないことがある。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5"
+      ],
+      "topic": "根拠の確実性 vs 推奨の強さ"
+    },
+    {
+      "points": "併存疾患が多いほど単一疾患想定の推奨は適用しにくく、相互作用・負担・優先順位の個別検討が要る。逆の記述は誤り。",
+      "sourceIds": [
+        "SRC5",
+        "SRC6"
+      ],
+      "topic": "併存疾患が多い vs 少ない患者への適用"
+    },
+    {
+      "points": "抗凝固薬再開のOutcomeは脳梗塞減少・出血増加・予後・入院など患者重要結果。心房細動の改善は抗凝固薬の目的でなく不適。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "PICOのOutcome：患者重要結果 vs 疾患そのものの改善"
+    },
+    {
+      "points": "Outcomeには利益（脳梗塞低下・予後延長）だけでなく害（出血増加）も含める。片方だけでは推奨判断ができない。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5"
+      ],
+      "topic": "利益のOutcome vs 害のOutcome"
+    },
+    {
+      "points": "吟味は妥当性・効果の大きさ・適用可能性で行う。最新・単施設という属性だけでは根拠は強くならない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC7"
+      ],
+      "topic": "批判的吟味 vs 新しさ・単施設"
+    },
+    {
+      "points": "ガイドラインは系統的統合と利益・害評価を経た推奨。体験記や医師のSNS発信は個人の経験・意見で、方針判断の最優先情報源にならない。",
+      "sourceIds": [
+        "SRC7",
+        "SRC9"
+      ],
+      "topic": "ガイドライン vs 体験記・SNS"
+    },
+    {
+      "points": "前者は既存研究を系統的に統合し階層最上位、後者は対照のない記述で下位。稀な事象の気づきには症例報告にも役割がある。",
+      "sourceIds": [
+        "SRC7",
+        "SRC9"
+      ],
+      "topic": "システマティックレビュー vs 症例報告"
+    },
+    {
+      "points": "推奨は新根拠で改訂・更新される。5年間変更されないという決まりはなく、版と発行年を確認する。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "推奨の固定 vs 改訂"
+    },
+    {
+      "points": "定式化・収集・批判的吟味・適用・評価が実践過程。個人の経験に依存した判断は含まれないが、臨床経験そのものは適用段階で統合される。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3",
+        "SRC8"
+      ],
+      "topic": "EBMの5段階 vs 個人の経験"
+    }
+  ],
+  "eraConsiderations": [
+    "第112回（2018年）・第113回（2019年）時点で、Minds診療ガイドライン作成マニュアル2017がGRADEに基づく強い／弱い推奨と実施・非実施の表現を整理しており、両回の出題はこの枠組みと一致する。",
+    "EBMの5段階（定式化・収集・批判的吟味・適用・評価）とPICOは1990年代以来の古典的枠組みで、第112回・第119回（2025年）を通じて骨格は変わっていない。",
+    "第119回（2025年）でも「個人の経験に依存した判断」はEBM過程に含まれないものとして問われており、経験を統合要素としつつ経験のみへの依存を否定する整理は一貫している。",
+    "第120回（2026年）の情報源問題では、体験記・症例報告・単施設論文・SNSとガイドラインの比較が問われた。SNS発信が日常化した時代でも、系統的統合を経たガイドラインが優先される原則は変わらない。",
+    "GRADEは2025年にCore GRADEとして再整理され、強い推奨は原則として確実性が高・中の場合、確実性が低い場合は原則条件付き推奨とする考え方が明示された。推奨の強さと確実性を分ける原則自体は従来どおりである。",
+    "多疾患併存・高齢患者への単一疾患ガイドライン適用の限界は近年ますます強調されており、併存疾患が多いほど適用しやすいという記述は時代を問わず誤りである。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "診療ガイドライン作成マニュアル 2017 第5章 推奨",
+      "url": "https://minds.jcqhc.or.jp/docs/materials/minds/old-minds-manual/2017/manual_5_2017.pdf",
+      "publisher": "Minds（日本医療機能評価機構）",
+      "kind": "guideline",
+      "points": "強い／弱い推奨と実施する・実施しない方向の表現、推奨決定の合意形成、ガイドライン作成の方法論"
+    },
+    {
+      "id": "SRC2",
+      "title": "Evidence Based Medicine (EBM): EBM Principles",
+      "url": "https://aub.edu.lb.libguides.com/c.php?g=276507&p=1843030",
+      "publisher": "American University of Beirut LibGuides",
+      "kind": "official",
+      "points": "EBMの5段階、PICO、批判的吟味の観点、根拠レベル"
+    },
+    {
+      "id": "SRC3",
+      "title": "Orthopaedic Surgery: Evidence Based Medicine",
+      "url": "https://mcw.libguides.com/c.php?g=862391&p=6201586",
+      "publisher": "Medical College of Wisconsin LibGuides",
+      "kind": "official",
+      "points": "問題定式化・文献検索・批判的吟味・適用の段階、PICO、患者の価値観への適合"
+    },
+    {
+      "id": "SRC4",
+      "title": "Core GRADE 7: principles for moving from evidence to recommendations and decisions (BMJ 2025)",
+      "url": "https://www.bmj.com/content/bmj/389/bmj-2024-083867.full.pdf",
+      "publisher": "BMJ",
+      "kind": "guideline",
+      "points": "利益・害・負担、確実性、価値観・希望、費用・実施可能性・公平性から強い／条件付き推奨を決める原則、患者重要Outcome"
+    },
+    {
+      "id": "SRC5",
+      "title": "Going from evidence to recommendations (GRADE Working Group, BMJ 2008)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2376019/",
+      "publisher": "BMJ / PMC",
+      "kind": "guideline",
+      "points": "強い推奨と弱い推奨の意味、弱い推奨では患者の価値観に応じた選択支援が必要、推奨強度を決める要因"
+    },
+    {
+      "id": "SRC6",
+      "title": "GRADE Recommendation Rating and Definitions",
+      "url": "https://www.andeal.org/grade-rating",
+      "publisher": "Academy of Nutrition and Dietetics Evidence Analysis Library",
+      "kind": "guideline",
+      "points": "確実性の4段階、強い／弱い推奨が患者・臨床家・政策決定者にとって持つ含意"
+    },
+    {
+      "id": "SRC7",
+      "title": "Hierarchy of Evidence Within the Medical Literature (Hospital Pediatrics 2022)",
+      "url": "https://publications.aap.org/hospitalpediatrics/article/12/8/745/188605/Hierarchy-of-Evidence-Within-the-Medical?autologincheck=redirected",
+      "publisher": "American Academy of Pediatrics",
+      "kind": "official",
+      "points": "専門家意見・症例報告から観察研究、RCT、システマティックレビュー／メタアナリシスまでの根拠階層と各デザインの限界"
+    },
+    {
+      "id": "SRC8",
+      "title": "Evidence-based medicine and clinical practice",
+      "url": "https://www.ama.ba/index.php/ama/article/download/41/37",
+      "publisher": "Acta Medica Academica",
+      "kind": "official",
+      "points": "EBMの定義、研究根拠・臨床専門性・患者の価値観の統合、PICOを含む5段階"
+    },
+    {
+      "id": "SRC9",
+      "title": "Hierarchy of Evidence & Study Types",
+      "url": "https://libguides.nus.edu.sg/c.php?g=145717&p=6862533",
+      "publisher": "National University of Singapore LibGuides",
+      "kind": "official",
+      "points": "根拠ピラミッド（システマティックレビュー最上位、症例報告・専門家意見は下位）、疑問の種類と研究デザインの対応"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

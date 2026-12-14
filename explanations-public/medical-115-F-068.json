@@ -1,0 +1,117 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 115,
+    "block": "F",
+    "number": 68,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/115-F-068",
+    "sourcePdf": "tp210416-01f_01.pdf",
+    "sourcePdfSha256": "6c3731e98de073ceb41fe6579c9e09512e5c0939df7edc080cf467aec9cfdb36",
+    "sourcePdfPages": [
+      40,
+      41
+    ]
+  },
+  "kbConceptId": "hiv-infection",
+  "kbSha": "pending-merge",
+  "summary": "初回の抗HIV療法は、INSTI 1剤＋NRTI 2剤が基本。単剤やNRTIのみの2剤・3剤は抗ウイルス作用が劣るため初回には用いない。",
+  "keyPoints": [
+    "初回推奨の型はINSTI＋NRTI 2剤、cobi併用PI＋NRTI 2剤、NNRTI＋NRTI 2剤など。いずれもNRTIだけの組み合わせではない。",
+    "この症例はCD4 126/mm3で呼吸不全を伴う肺病変がある。CD4数にかかわらず速やかな開始が原則だが、日和見疾患の治療優先や免疫再構築症候群の懸念があればそちらを優先する。",
+    "この患者のHBs抗原・HBc抗体は陰性。ただし抗HIV療法の開始前には、B型肝炎の合併・既往の確認が必要である。"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "incorrect",
+      "reason": "PI単剤は単剤治療にあたり、初回治療として行ってはならない。PIを初回に使う場合も、cobiでブーストしたPI 1剤にNRTI 2剤を組み合わせる。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "incorrect",
+      "reason": "NRTI 2剤のみの併用は抗ウイルス作用が劣り、初回治療として行ってはならない。この患者は耐性検査陰性だが、INSTIなどの第3の薬剤を欠く組み合わせは選べない。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "label": "c",
+      "verdict": "incorrect",
+      "reason": "NRTI 3剤のみの併用も抗ウイルス作用が劣り、初回治療として行ってはならない。薬剤数が3剤でも、INSTI・cobi併用PI・NNRTIのいずれかの軸となる薬剤を含まなければ推奨型にならない。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "label": "d",
+      "verdict": "correct",
+      "reason": "INSTI 1剤とNRTI 2剤の併用（BIC/TAF/FTC、DTG＋TAF/FTCなど）は、大部分のHIV感染者に推奨される初回治療である。この患者はHBVの合併がなく、薬剤耐性検査も陰性であり、この型の使用を妨げる事情はない。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "incorrect",
+      "reason": "ノイラミニダーゼ阻害薬はA型・B型インフルエンザの治療薬で、抗HIV薬の分類に含まれない。HIV増殖を抑える作用機序を持たない。",
+      "sourceIds": [
+        "SRC5",
+        "SRC1"
+      ]
+    }
+  ],
+  "aiAdvice": "この問題は「薬の数」ではなく「どの系統を含むか」で解く問題です。初回は INSTI・cobi併用PI・NNRTI のいずれかの軸に NRTI 2剤を組み合わせる、と型で覚えておくと、b・c のようなNRTIだけの組み合わせは迷わず除外できます。肺病変があって焦る場面でも、まず耐性検査や B型肝炎の確認といった治療前の手順を落とさないようにしましょう。",
+  "yomimono": "かつてHIV治療は「CD4がいくつになったら始めるか」が議論の中心でした。現在のガイドラインは、START・TEMPRANOなどの試験を経て、CD4数に関わらず可及的速やかな開始を推奨しています。ただし、重篤なエイズ指標疾患の治療を優先する場合や、免疫再構築症候群が危惧される場合は、そちらが先です。もう一つの変化は「何を使うか」です。単剤やNRTI 2剤・3剤は抗ウイルス作用が劣るため初回には行ってはならず、INSTI・cobi併用PI・NNRTIのいずれかを軸に組みます。2020年にはDTG/3TCの2剤療法も承認されましたが、B型肝炎の合併がなく、HIV RNA量が50万コピー/mL未満で、耐性検査でDTGと3TCに耐性がないことが条件です。「薬の数」ではなく「どの軸の薬を含むか」で整理すると覚えやすくなります。",
+  "tables": [
+    {
+      "title": "初回抗HIV療法の組み合わせ（本問の選択肢との対応）",
+      "columns": [
+        "組み合わせ",
+        "初回治療としての扱い",
+        "本問の選択肢"
+      ],
+      "rows": [
+        [
+          "INSTI 1剤＋NRTI 2剤",
+          "推奨（BIC/TAF/FTC、DTG＋TAF/FTCなど）",
+          "d（正答）"
+        ],
+        [
+          "cobi併用PI 1剤＋NRTI 2剤",
+          "推奨型の一つ",
+          "—"
+        ],
+        [
+          "NNRTI 1剤＋NRTI 2剤",
+          "推奨型の一つ",
+          "—"
+        ],
+        [
+          "PI単剤などの単剤治療",
+          "行ってはならない（抗ウイルス作用が劣る）",
+          "a"
+        ],
+        [
+          "NRTI 2剤のみ",
+          "行ってはならない（抗ウイルス作用が劣る）",
+          "b"
+        ],
+        [
+          "NRTI 3剤のみ",
+          "行ってはならない（抗ウイルス作用が劣る）",
+          "c"
+        ],
+        [
+          "ノイラミニダーゼ阻害薬＋NRTI 2剤",
+          "抗HIV薬の分類に含まれない（インフルエンザ治療薬）",
+          "e"
+        ]
+      ]
+    }
+  ],
+  "eraNote": "",
+  "correctionHistory": []
+}

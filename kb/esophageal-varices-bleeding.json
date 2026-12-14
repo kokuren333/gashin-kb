@@ -1,0 +1,534 @@
+{
+  "conceptId": "esophageal-varices-bleeding",
+  "nameJa": "食道静脈瘤・静脈瘤出血",
+  "nameEn": "Esophageal Varices and Variceal Bleeding",
+  "questionIds": [
+    "medical-112-C-052",
+    "medical-114-E-040",
+    "medical-114-F-058",
+    "medical-115-C-038",
+    "medical-119-A-038",
+    "medical-120-F-015"
+  ],
+  "sections": [
+    {
+      "type": "pathophysiology_diagnosis",
+      "title": "病態と内視鏡所見",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "食道静脈瘤は門脈圧亢進症で発達する門脈大循環側副血行路であり、肝硬変では肝内血管抵抗の上昇と内臓血流増加が門脈圧を上げる。破裂は肝硬変の非代償化イベントの一つである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "臨床的に有意な門脈圧亢進症（CSPH）は肝静脈圧較差（HVPG）10mmHg以上で定義され、腹水・静脈瘤出血・顕性肝性脳症などの非代償化は通常この水準以上で起こる。内視鏡で食道胃静脈瘤を認めること自体もCSPHの指標になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "吐血・黒色便に加え、黄疸、腹水・波動、下腿浮腫、脾腫、血小板減少、低アルブミン血症、PT-INR延長がそろえば、肝硬変・門脈圧亢進症に伴う静脈瘤出血を強く疑う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "日本の内視鏡所見記載では形態F1（直線状・細い）、F2（連珠状・中等度）、F3（結節状・大きい）と発赤所見（red color sign：RCサイン）を評価する。血マメ様（hematocystic spot）、ミミズ腫れ様、チェリーレッドスポット様の発赤は壁が薄く破裂危険が高いサインである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "中等度〜大型（F2以上）の食道静脈瘤、または大きさによらずRCサイン陽性の静脈瘤は出血高危険群であり、出血していなくても予防的治療の適応になる。数珠状＋血マメ様RCサインはその典型である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "静脈瘤の診断と出血源確認の中心は上部消化管内視鏡である。吐血例では循環動態を立て直したうえで、来院から12時間以内の内視鏡評価が推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "acute_resuscitation",
+      "title": "急性出血の初動（蘇生が先）",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "頻脈・低血圧・冷汗・意識障害を伴う吐血は出血性ショックであり、まず気道・呼吸・循環の評価と太い静脈路確保、輸液による循環動態の回復が最優先である。内視鏡止血は蘇生と並行・蘇生後に行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "輸液・輸血は過剰にしない。赤血球輸血は制限的戦略が原則で、血行動態が安定した上部消化管出血ではHb 7g/dL以下を目安に輸血し、目標は7〜9g/dL程度とする。過量輸血・輸液は門脈圧を上げ再出血を招く。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "静脈瘤出血が疑われたら内視鏡前から血管作動薬（テルリプレシン、オクトレオチド、ソマトスタチンなど）を開始し、確認後は最大5日程度継続する。門脈流入血流を減らして止血を助ける。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "肝硬変の急性静脈瘤出血では、感染予防のための抗菌薬投与（例：セフトリアキソン1g/日、最大7日程度）が治療の integral な一部であり、発熱がなくても開始する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "PT-INR延長や血小板減少だけを理由に新鮮凍結血漿・血小板を一律投与しない。肝硬変ではPT-INRは凝固状態の信頼できる指標でなく、容量負荷が門脈圧を上げるおそれがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "胃管留置・腹腔穿刺・尿道カテーテルはショックの初動ではない。胃管は誤嚥や静脈瘤損傷の危険があり蘇生に優先せず、腹腔穿刺は腹水感染（SBP）評価など循環が安定してから、尿道カテーテルは尿量モニタリングの補助である。心停止でなければAED装着も初動にならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC9"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "endoscopic_treatment",
+      "title": "内視鏡治療：結紮術（EVL）と硬化療法（EIS）",
+      "statements": [
+        {
+          "id": "C13",
+          "text": "内視鏡的静脈瘤結紮術（EVL、結紮術）はOリングで静脈瘤を機械的に縛って血流を遮断する方法で、急性食道静脈瘤出血の内視鏡治療の第一選択である。手技が簡便で、肝機能低下例でも比較的安全に行える。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "内視鏡的硬化療法（EIS）は硬化剤（エタノールアミンオレエートなど）を静脈瘤内・周囲に注入して血栓化・線維化させる方法で、供血路まで閉塞できるため再発が少ない反面、緊急止血ではEVLより再出血・合併症が多いとされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "日本では緊急止血はEVLが第一選択、待機的・予防的治療ではEISとEVLの両方が用いられ、肝予備能（Child-Pugh C、総ビリルビン高値など）や症例に応じて使い分ける。日本の肝硬変診療ガイドライン2020もEVLとEISの両者を提案している。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "したがって日本の国家試験では、出血した食道静脈瘤の治療として結紮術と硬化療法の両方が適切な選択肢になりうる（2つ選べ形式）。国際的には急性期の第一選択は結紮術で、硬化療法は代替・第二選択の位置づけである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "クリッピングは潰瘍の露出血管など非静脈瘤性出血の止血法であり、静脈瘤出血の標準治療ではない。内視鏡的粘膜下層剝離術（ESD）は早期癌などの腫瘍性病変の切除法で、静脈瘤に行えば大出血を招く。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "静脈瘤そのものの生検は出血を誘発する危険があり行わない。トロンビン末散布などの局所散布は静脈瘤の確実な止血・予防法ではなく、プロトンポンプ阻害薬の経口投与だけでは高危険静脈瘤の破裂予防にも止血にもならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prophylaxis",
+      "title": "一次・二次予防",
+      "statements": [
+        {
+          "id": "C19",
+          "text": "出血既往がなくてもF2以上またはRCサイン陽性の高危険静脈瘤では予防治療を行う。日本ではEIS／EVLが中心で、数珠状（F2）＋血マメ様RCサインなら内視鏡的静脈瘤硬化療法は適切な対応である（結紮術も適応だが選択肢にない場合は硬化療法を選ぶ）。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "国際的には、臨床的に有意な門脈圧亢進症のある代償性肝硬変では非選択的β遮断薬（カルベジロールが推奨される）が非代償化・初回出血の予防に用いられ、β遮断薬が使えない高危険静脈瘤では結紮術が予防的内視鏡治療の選択である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "一度出血した静脈瘤は再出血率が高いため、止血後は二次予防が必須である。国際的標準は非選択的β遮断薬＋静脈瘤消失までの反復結紮術であり、日本ではEIS／EVLによる消失と経過観察が中心になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "予防的結紮術は静脈瘤が消失するまで2〜4週ごとに繰り返し、その後は再発監視の内視鏡を行う。門脈圧亢進が残る限り静脈瘤は再発しうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "プロトンポンプ阻害薬は静脈瘤出血の予防薬ではなく、内視鏡で静脈瘤出血と確認されれば明確な適応がない限り中止が原則とされる。酸分泌抑制は潰瘍出血の治療であって静脈瘤治療の代替ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "rescue_refractory",
+      "title": "難治例・救済治療（SBチューブ、ステント、BRTO、手術）",
+      "statements": [
+        {
+          "id": "C24",
+          "text": "Sengstaken-Blakemoreチューブ（SBチューブ）によるバルーン圧迫止血は、内視鏡止血が不成功な場合に次の治療への橋渡し（bridge）として一時的に使うもので、通常の第一選択ではない。誤嚥・食道損傷などの合併症に注意する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "自己拡張型金属ステント（SEMS）留置も、血管作動薬と内視鏡治療でも止まらない難治性食道静脈瘤出血で、TIPSなど確定的治療への橋渡しとして使う救済策であり、通常の出血や予防治療の第一選択ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "バルーン閉塞下逆行性経静脈塞栓術（BRTO）は、胃腎シャントなどを介して胃静脈瘤（とくに孤立性胃静脈瘤）を塞栓する治療であり、食道静脈瘤出血の治療ではない。コントロールできない食道静脈瘤出血がある場合、BRTO単独は禁忌とされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "再出血高危険群（Child-Pugh Cで13点以下、Child-Pugh Bで7点超かつ内視鏡で活動性出血など）では、止血成功後72時間以内（できれば24時間以内）の先行的TIPSが国際的に推奨される。ただし日本ではTIPSの実施施設・保険適用が限られ、IVRや内視鏡治療の組み合わせが用いられることが多い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "開腹止血術（食道離断術、Hassab手術、シャント手術など）は侵襲が大きく、内視鏡治療が第一選択の現在では難治例・再発例など限られた場面の選択肢であり、急性出血の第一選択ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "encephalopathy_death_certificate",
+      "title": "肝性脳症の誘因検索と死亡診断書",
+      "statements": [
+        {
+          "id": "C29",
+          "text": "肝硬変患者の傾眠・asterixis・高アンモニア血症は肝性脳症を示し、消化管出血はその重要な誘因である。血液が腸管内で分解されてアンモニア負荷が増えるため、黒色便がなくてもHb低下があれば上部消化管出血（静脈瘤再出血を含む）を疑って上部消化管内視鏡で確認する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "肝性脳症の誘因検索では、出血源確認が腫瘍の精査より優先される。AFP上昇や画像で肝細胞癌が疑われても、FDG-PETや腹腔動脈造影は脳症の急性期に次に行う検査ではなく、ERCPは胆道閉塞が示唆されない限り適応でなく、下部消化管内視鏡は上部出血が疑われる場面の第一選択ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "死亡診断書のⅠ欄は、最も死亡に影響を与えた傷病を医学的因果関係の順に書く。（ア）は直接死因、（イ）は（ア）の原因、（ウ）は（イ）の原因という連鎖で記入し、心不全・呼吸不全など終末期の状態は書かない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "慢性C型肝炎→肝硬変→食道静脈瘤破裂・出血で死亡した例では、直接死因（ア）は食道静脈瘤（破裂・出血）であり、肝硬変と慢性C型肝炎はその原因として続く欄に書く。高血圧症・脂質異常症のように直接死因に関係しないが経過に影響した傷病はⅡ欄である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "急性出血の第一選択はEVL（簡便、合併症が少ない）。EISは緊急では再出血・合併症がやや多く第二選択だが、日本の試験では両方とも適切な治療として選ばれうる。",
+      "sourceIds": [
+        "SRC5",
+        "SRC3"
+      ],
+      "topic": "EVL（結紮術） vs EIS（硬化療法）：緊急"
+    },
+    {
+      "points": "EISは供血路まで閉塞でき再発が少なく日本で待機治療の中心の一つ。EVLは肝予備能低下例でも安全だが供血路が残り再発が多い。日本では両者を使い分け、併用（地固め）も行われる。",
+      "sourceIds": [
+        "SRC5",
+        "SRC4"
+      ],
+      "topic": "EVL vs EIS：待機・予防"
+    },
+    {
+      "points": "食道静脈瘤はEVLが中心。胃穹窿部の孤立性胃静脈瘤はシアノアクリレート注入やBRTOが中心で、BRTOを食道静脈瘤出血に使うのは誤り。",
+      "sourceIds": [
+        "SRC3",
+        "SRC7"
+      ],
+      "topic": "食道静脈瘤 vs 胃静脈瘤の治療"
+    },
+    {
+      "points": "SBチューブ圧迫と金属ステントは内視鏡止血不成功時の橋渡し救済策。通常の出血で最初から使うものではなく、蘇生＋血管作動薬＋抗菌薬＋EVLが標準である。",
+      "sourceIds": [
+        "SRC6",
+        "SRC1"
+      ],
+      "topic": "SBチューブ・ステント vs 第一選択治療"
+    },
+    {
+      "points": "ショックでは輸液による循環回復が先で、内視鏡は蘇生後12時間以内。逆に安定例で内視鏡を遅らせるのも誤りで、蘇生と並行して準備する。",
+      "sourceIds": [
+        "SRC3",
+        "SRC9"
+      ],
+      "topic": "輸液（蘇生） vs 内視鏡止血の順序"
+    },
+    {
+      "points": "Hb目標7〜9g/dL程度の制限的輸血が原則。過量の輸液・輸血・FFPは門脈圧を上げ再出血と死亡を増やす。",
+      "sourceIds": [
+        "SRC3",
+        "SRC1"
+      ],
+      "topic": "制限的輸血 vs 大量輸血"
+    },
+    {
+      "points": "前者は出血高危険で予防治療適応。後者は経過観察・β遮断薬などが中心で、直ちに内視鏡治療とはならない。数珠状＋血マメ様は前者の典型。",
+      "sourceIds": [
+        "SRC5",
+        "SRC3"
+      ],
+      "topic": "RCサイン陽性・F2以上 vs F1・RC陰性"
+    },
+    {
+      "points": "クリッピングは潰瘍露出血管、ESDは腫瘍切除、生検は組織診断の手技。いずれも静脈瘤に行うと大出血の危険があり、静脈瘤治療はEVL／EISである。",
+      "sourceIds": [
+        "SRC3",
+        "SRC5"
+      ],
+      "topic": "クリッピング・ESD・生検 vs 静脈瘤治療"
+    },
+    {
+      "points": "PPIは潰瘍出血の薬で静脈瘤の止血・予防にならず、トロンビン散布も確実な静脈瘤止血法ではない。血管作動薬＋抗菌薬＋EVLが標準。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "PPI・トロンビン散布 vs 静脈瘤止血"
+    },
+    {
+      "points": "BRTOはシャントを塞いで胃静脈瘤を消す（門脈圧は上がりうる）。TIPSは門脈大循環シャントを作って門脈圧を下げる（肝性脳症が増えうる）。適応が正反対に近い。",
+      "sourceIds": [
+        "SRC7",
+        "SRC5"
+      ],
+      "topic": "BRTO vs TIPS"
+    },
+    {
+      "points": "食道離断・Hassab・シャント手術は難治・再発例の選択肢で侵襲が大きい。急性出血の第一選択は内視鏡治療である。",
+      "sourceIds": [
+        "SRC5",
+        "SRC6"
+      ],
+      "topic": "開腹手術 vs 内視鏡治療"
+    },
+    {
+      "points": "Hb低下を伴う脳症では上部消化管出血の確認（上部内視鏡）が先。AFP上昇があってもFDG-PET・血管造影は急性期の次の一手ではない。",
+      "sourceIds": [
+        "SRC4",
+        "SRC3"
+      ],
+      "topic": "肝性脳症の誘因検索 vs 腫瘍精査"
+    },
+    {
+      "points": "直接死因（ア）は食道静脈瘤破裂・出血、その原因として肝硬変、さらに慢性C型肝炎と連鎖を書く。高血圧・脂質異常症はⅡ欄で、直接死因ではない。",
+      "sourceIds": [
+        "SRC8"
+      ],
+      "topic": "直接死因 vs 原死因・併存症（死亡診断書）"
+    },
+    {
+      "points": "日本はEIS／EVLによる内視鏡的消失が中心。欧米（Baveno VII・AASLD・ESGE）はカルベジロールなど非選択的β遮断薬を前面に出し、使えない場合や二次予防でEVLを組み合わせる。",
+      "sourceIds": [
+        "SRC5",
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "日本 vs 欧米の予防戦略"
+    }
+  ],
+  "eraConsiderations": [
+    "第112回（2018年）・第114回（2020年）・第115回（2021年）の出題時点ではBaveno VI／AASLD 2017が国際標準で、Baveno VII（2022年）、ESGEガイドライン（2022年）、AASLD Practice Guidance（2024年）はその後の改訂である。蘇生→血管作動薬・抗菌薬→12時間以内内視鏡→EVLという骨格は一貫している。",
+    "日本の肝硬変診療ガイドライン2020（日本消化器病学会・日本肝臓学会合同）でもEVLとEISの両者が提案され、日本の試験で結紮術と硬化療法の両方が正答になる背景である。欧米では急性期第一選択はEVLに一本化されている。",
+    "BRTOは日本で開発され、エタノールアミンオレエートを用いる手技は2018年に保険収載された。適応は胃静脈瘤であり、第119回（2025年）でも食道静脈瘤出血の誤選択肢として使われている。",
+    "TIPSは欧米で先行的・救済治療として位置づけが強まったが、日本では実施施設と保険適用が限られ、IVR（経皮経肝的塞栓術など）や内視鏡治療の組み合わせが用いられることが多い。第120回（2026年）時点でもこの地域差は残る。",
+    "C型肝炎は直接作用型抗ウイルス薬（DAA）で治癒可能になったが、肝硬変・門脈圧亢進症が進んだ例ではウイルス排除後も静脈瘤・肝細胞癌の監視が続く。AFP上昇例で腫瘍精査と出血源検索の優先順位を問う構図はこの時代背景にある。",
+    "死亡診断書のⅠ欄（ア）直接死因から因果連鎖を書く形式は長年共通しており、第115回（2021年）の直接死因＝食道静脈瘤という判定は現行様式でも変わらない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Baveno VII - Renewing consensus in portal hypertension (J Hepatol 2022;76:959-974)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35120736/",
+      "publisher": "Journal of Hepatology / PubMed",
+      "kind": "guideline",
+      "points": "門脈圧亢進症の国際コンセンサス。急性静脈瘤出血では制限的輸血、血管作動薬、抗菌薬、蘇生後12時間以内の内視鏡と結紮術、難治例ではバルーン圧迫・ステントを橋渡しとし、PPIは適応がなければ内視鏡後に中止する"
+    },
+    {
+      "id": "SRC2",
+      "title": "AASLD Practice Guidance on risk stratification and management of portal hypertension and varices in cirrhosis (Hepatology 2024;79:1180-1211)",
+      "url": "https://aeeh.es/wp-content/uploads/2026/04/aasld_practice_guidance_on_risk_stratification_and.22.pdf",
+      "publisher": "American Association for the Study of Liver Diseases",
+      "kind": "guideline",
+      "points": "CSPHはHVPG 10mmHg以上、静脈瘤の存在自体がCSPHの指標。非代償化は腹水・静脈瘤出血・顕性肝性脳症。カルベジロールなど非選択的β遮断薬による予防、急性出血と再出血予防の管理"
+    },
+    {
+      "id": "SRC3",
+      "title": "Endoscopic diagnosis and management of esophagogastric variceal hemorrhage: ESGE Guideline (Endoscopy 2022)",
+      "url": "https://www.thieme-connect.de/products/ejournals/html/10.1055/a-1939-4887?id=&lang=de",
+      "publisher": "European Society of Gastrointestinal Endoscopy",
+      "kind": "guideline",
+      "points": "制限的輸血（Hb 7g/dL以下で輸血、目標7-9g/dL）、血管作動薬は来院時開始し最大5日、抗菌薬予防、蘇生後12時間以内の内視鏡、急性食道静脈瘤出血には結紮術、高危険群では72時間以内の先行的TIPS、胃静脈瘤ではシアノアクリレート／BRTO、二次予防はβ遮断薬＋結紮術"
+    },
+    {
+      "id": "SRC4",
+      "title": "Evidence-based clinical practice guidelines for Liver Cirrhosis 2020 (J Gastroenterol 2021;56:593-619)",
+      "url": "https://link.springer.com/article/10.1007/s00535-021-01788-x",
+      "publisher": "日本消化器病学会・日本肝臓学会",
+      "kind": "guideline",
+      "points": "日本の肝硬変診療ガイドライン2020の英語ダイジェスト。消化管出血・肝性脳症を含む合併症管理、食道静脈瘤出血への血管作動薬、EVLとEISの両者の提案、孤立性胃静脈瘤の再出血予防にBRTO"
+    },
+    {
+      "id": "SRC5",
+      "title": "Management Strategies for Refractory Esophageal Varices (DEN Open 2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12177223/",
+      "publisher": "日本消化器内視鏡学会 / PMC",
+      "kind": "review",
+      "points": "EVLは破裂の第一選択、EISは供血路閉塞で再発が少なく日本で待機治療の中心、緊急では再出血・合併症が多い。日本の適応は中等度〜大型またはRCサイン陽性。日本・AASLD・Baveno VIIの比較表、手術・ステント・バルーン圧迫の位置づけ、日本でTIPSが限られる事情"
+    },
+    {
+      "id": "SRC6",
+      "title": "Treatment Modalities for Bleeding Esophagogastric Varices (J Nippon Med Sch 2012;79:19-30)",
+      "url": "https://www.jstage.jst.go.jp/article/jnms/79/1/79_1_19/_article/-char/en",
+      "publisher": "日本医科大学 / J-STAGE",
+      "kind": "review",
+      "points": "日本門脈圧亢進症学会の所見分類、出血性食道静脈瘤には結紮術、内視鏡止血不成功時はSBチューブを一時的橋渡しに使う、胃静脈瘤には組織接着剤とBRTO、再出血予防の重要性"
+    },
+    {
+      "id": "SRC7",
+      "title": "Balloon-occluded retrograde transvenous obliteration for treatment of gastric varices (World J Hepatol 2021)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8239489/",
+      "publisher": "PMC",
+      "kind": "review",
+      "points": "BRTOの適応は胃静脈瘤出血とシャントによる難治性肝性脳症。コントロールできない食道静脈瘤出血はBRTO単独の禁忌。食道静脈瘤と胃静脈瘤の血行動態の違い、2018年の保険収載"
+    },
+    {
+      "id": "SRC8",
+      "title": "死亡診断書（死体検案書）様式・記入の注意",
+      "url": "https://www.mhlw.go.jp/toukei/manual/dl/manual_r040225.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "Ⅰ欄（ア）直接死因、（イ）（ア）の原因、（ウ）（イ）の原因と医学的因果関係の順に書く。Ⅱ欄は直接死因に関係しないが経過に影響した傷病。心不全・呼吸不全など終末期の状態は書かない"
+    },
+    {
+      "id": "SRC9",
+      "title": "Endoscopic treatment of variceal upper gastrointestinal bleeding: ESGE Cascade Guideline (Endosc Int Open 2020)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7329372/",
+      "publisher": "European Society of Gastrointestinal Endoscopy / PMC",
+      "kind": "guideline",
+      "points": "蘇生の目的は組織灌流の維持、輸血はHb 7-8g/dL目標で保守的に、PT-INRは肝硬変の凝固状態の指標として信頼できない、抗菌薬予防は入院時から開始する"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

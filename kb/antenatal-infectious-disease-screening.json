@@ -1,0 +1,254 @@
+{
+  "conceptId": "antenatal-infectious-disease-screening",
+  "nameJa": "妊娠中の感染症スクリーニング",
+  "nameEn": "Antenatal Infectious Disease Screening",
+  "questionIds": [
+    "medical-113-C-039"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "妊娠初期の標準的感染症検査",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "日本の妊娠初期の標準的な血液検査には、B型肝炎抗原、C型肝炎抗体、HIV抗体、梅毒血清反応、風疹ウイルス抗体が含まれる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "梅毒血清反応は妊娠初期に実施する標準的検査であり、初回妊婦健診で省略する説明は不適切である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "GBS・風疹・肝炎ウイルスの判定",
+      "statements": [
+        {
+          "id": "C3",
+          "text": "GBS検査は妊娠初期の血液検査ではなく、妊娠後期に腟入口部と肛門（直腸）から採取した検体の培養検査として行う。日本の公的基準では妊娠33〜37週であり、第113回出題時に参照できた日本産科婦人科学会の産科編2017では妊娠35〜37週相当の推奨であった。いずれも妊娠11週の初期血液検査には含まれない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "妊娠初期健診で風疹抗体が陽性（既存免疫を示す検査結果）であることだけでは、先天性風疹症候群を意味しない。ただし急性感染を疑う場合は、抗体の種類、採血時期、抗体価の推移を含めて評価する。先天性風疹症候群のリスクは妊娠週数で変化し、妊娠初期、特に20週以前の母体風疹感染で胎児感染が起きた場合に高くなる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "妊娠中の風疹抗体検査で低抗体価と判定された場合（測定法・施設の判定基準に従う）は感染予防に努め、風疹ワクチンまたはMRワクチンは妊娠中には接種せず、妊娠前または分娩後の接種を検討する。妊娠していない時期に接種した場合は、接種後約2か月は妊娠を避ける。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "妊婦健診ではB型肝炎はHBs抗原、C型肝炎はHCV抗体を検査する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "母子感染予防",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "HBs抗原陽性妊婦から出生した児には、B型肝炎母子感染予防として抗HBsヒト免疫グロブリン（HBIG）を出生後できるだけ早期に投与し、初回投与は生後12時間以内が望ましいが、期限としては原則として生後5日以内である。B型肝炎ワクチンも併用する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC7",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "HBIGはB型肝炎ウイルスに対する受動免疫であり、B型肝炎ワクチンによる能動免疫と併用して、HBs抗原陽性妊婦から出生した児の母子感染を予防する。現行の公的スケジュールでは、HBワクチン初回も生後12時間以内を目安とし、HBIG初回は生後5日以内（生後12時間以内が望ましい）と整理されている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC7",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "母体のHCV抗体陽性は過去または現在の感染を示し得るが、抗体陽性だけでは母体の現在の感染も出生児の感染も確定しない。児の感染は児自身の検査で評価する。C型肝炎には有効な予防ワクチンが現在存在しないため、HCV抗体陽性妊婦から出生した児にC型肝炎ワクチンを接種するという説明は不適切である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "梅毒",
+      "points": "梅毒血清反応は妊娠初期の標準検査であり、省略しない。スクリーニング陽性は感染確定と同義ではないため、トレポネーマ検査と定量的非トレポネーマ検査、既往治療歴・病期を確認する。感染が確認され、十分な既往治療が確認できない妊婦は病期に応じたペニシリン治療の対象となり、胎児・新生児への対応も行う。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC11"
+      ]
+    },
+    {
+      "topic": "B群レンサ球菌（GBS）",
+      "points": "GBSは初期血液検査項目ではない。妊娠後期に腟入口部と肛門（直腸）から採取した検体で保菌を確認する。今回妊娠中の尿培養でGBSが検出された場合または前児に侵襲性GBS感染症の既往がある場合は、通常の後期スクリーニングを待たず分娩時予防の適応となる。保菌状態不明時は、早産（37週未満）、破水18時間以上、母体発熱38℃以上などの分娩時リスクがあれば分娩時抗菌薬予防を行う。一方、陣痛開始前かつ未破水の予定帝王切開では、GBS保菌状態にかかわらずGBS予防目的の分娩時抗菌薬は通常不要である（帝王切開手術そのものの周術期予防抗菌薬は別）。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3",
+        "SRC10"
+      ]
+    },
+    {
+      "topic": "風疹",
+      "points": "風疹抗体検査は妊娠初期に既存免疫を評価するために行うが、抗体陽性だけで先天性風疹症候群を意味しない。急性感染を疑う場合は抗体の種類・採血時期・抗体価の推移を評価する。リスクは妊娠週数で変化し、妊娠初期（特に20週以前）の母体感染が問題となる。低抗体価なら妊娠中は感染予防、妊娠前または分娩後のワクチン接種を検討する。",
+      "sourceIds": [
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "C型肝炎ウイルス（HCV）",
+      "points": "HCV抗体陽性の母体は過去または現在の感染を示し得るが、抗体陽性だけで母体の現在の感染や出生児の感染は確定しない。母体の現在の感染はHCV RNAで確認し、児の感染も児自身の検査で評価する。HCVに対する有効なワクチンはないため、母体抗体陽性を理由に出生児へHCVワクチンを接種するという説明は誤りである。",
+      "sourceIds": [
+        "SRC1",
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "B型肝炎ウイルス（HBV）",
+      "points": "HBs抗原陽性妊婦の児には、HBIGのみでなくB型肝炎ワクチンも併用する。HBIGの初回投与は生後12時間以内が望ましいが、原則として生後5日以内という期限と区別する。ただし、選択肢eの『抗HBsヒト免疫グロブリンを投与する』という内容自体は正しいため、正答となる。",
+      "sourceIds": [
+        "SRC6",
+        "SRC7",
+        "SRC9"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第113回当時の日本の産婦人科診療では、妊娠初期に梅毒、HBs抗原、HCV抗体、HIV抗体、風疹抗体などを検査し、GBSは妊娠後期に培養検査を行う整理が標準的であった。",
+    "第113回出題時に参照できた日本産科婦人科学会『産婦人科診療ガイドライン―産科編2017』ではGBS培養を妊娠35〜37週相当とする記載があり、現行の厚生労働省の妊婦健診基準は妊娠33〜37週としている。日本産婦人科医会の現行解説ページは取得時に503で本文の版・改訂日を確認できなかったため、現行学会確定版のCQ番号・本文に基づく主張には限定していない。",
+    "厚生労働省の妊婦健康診査に関する基準・通知は改訂されており、2020年改正資料ではHBs抗原、HCV抗体、風疹抗体、HTLV-1抗体などの結果把握による母子感染予防対策が明記されている。",
+    "B型肝炎母子感染予防では、出生直後のHBIGとB型肝炎ワクチン併用が基本である。2025年6月30日版の国立健康危機管理研究機構の予防接種スケジュールは、HBIG初回を生後5日以内（生後12時間以内が望ましい）、HBワクチン初回を生後12時間以内を目安としており、1995年の厚生省事業通知や定期接種化審議資料だけではこの現行の時間差を示せない。",
+    "GBS分娩時予防の例外条件は、出題当時の日本資料と現行の海外公式ガイドラインで用語・週数表現が異なり得る。ここでは検体部位、GBS尿培養陽性、前児の侵襲性GBS感染症、保菌状態不明時の分娩時リスク、陣痛前かつ未破水の予定帝王切開の例外を、取得確認できたCDC 2010公式ガイドラインで補った。",
+    "風疹について厚生労働省Q&Aは20週以前の感染リスク、低抗体価妊婦への感染予防・産後接種、妊娠中の接種不可、接種後約2か月の避妊を示すが、低抗体価の数値は測定法ごとの施設判定に委ねており、この資料では特定の抗体価閾値を断定していない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "妊婦健康診査で実施する標準的な審査項目について",
+      "url": "https://www.mhlw.go.jp/file/04-Houdouhappyou-11908000-Koyoukintoujidoukateikyoku-Boshihokenka/koumoku.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "妊娠初期のB型肝炎抗原、C型肝炎抗体、HIV抗体、梅毒血清反応、風疹ウイルス抗体、および妊娠後期のGBS検査を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "妊婦に対する健康診査についての望ましい基準",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82ab4662&dataType=0&pageNo=1",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "妊婦健診におけるB型肝炎抗原、C型肝炎抗体、梅毒血清反応、風疹抗体、GBS検査の実施時期を支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "産婦人科診療ガイドライン―産科編：CQ37 B群溶血性レンサ球菌（GBS）保菌診断と取り扱い",
+      "url": "https://www.jsog.or.jp/news/pdf/guideline16_AUG2007.pdf",
+      "publisher": "日本産科婦人科学会",
+      "kind": "guideline",
+      "points": "GBSを妊娠33〜37週に腟周辺培養で検査し、陽性妊婦などで分娩時予防を行うことを支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "風しんに関するQ&A",
+      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/rubella_qa.html",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "妊娠初期の風疹感染による先天性風疹症候群、低抗体価妊婦への対応、妊娠中の風疹・MRワクチン禁忌を支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "肝炎ウイルス検査",
+      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/kanen/kangan/hepatitis_kensa.html",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "B型・C型肝炎ウイルス検査が妊婦健診でも実施されることを支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "B型肝炎母子感染防止事業の実施について",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00ta1815&dataType=1&pageNo=1",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "HBs抗原陽性妊婦から出生した乳児への抗HBsヒト免疫グロブリン投与とB型肝炎ワクチン投与を支持する。"
+    },
+    {
+      "id": "SRC7",
+      "title": "B型肝炎ウイルス母子感染予防の対象者の取扱いについて",
+      "url": "https://www.mhlw.go.jp/content/10906000/001637331.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "母子感染予防では生後早期のB型肝炎ワクチン開始と抗HBs人免疫グロブリン併用が必要であることを支持する。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Hepatitis C",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/hepatitis-c",
+      "publisher": "World Health Organization",
+      "kind": "official",
+      "points": "C型肝炎には現在有効なワクチンが存在しないことを支持する。"
+    },
+    {
+      "id": "SRC9",
+      "title": "予防接種スケジュール（2025年6月30日版）",
+      "url": "https://idsc.nih.go.jp/immunization/schedule/currently/JP20250630_02.pdf",
+      "publisher": "国立健康危機管理研究機構",
+      "kind": "official",
+      "points": "B型肝炎母子感染予防について、HBワクチン初回は生後12時間以内を目安、HBIG初回は生後5日以内（生後12時間以内が望ましい）とし、両者の併用を示す。"
+    },
+    {
+      "id": "SRC10",
+      "title": "Prevention of Perinatal Group B Streptococcal Disease: Revised Guidelines from CDC, 2010",
+      "url": "https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5910a1.htm",
+      "publisher": "Centers for Disease Control and Prevention",
+      "kind": "guideline",
+      "points": "GBS検体を腟と直腸から採取すること、妊娠35〜37週の培養、今回妊娠中のGBS尿培養陽性・前児の侵襲性GBS感染症、保菌状態不明時の早産・18時間以上の破水・38℃以上の発熱、陣痛前かつ未破水の予定帝王切開ではGBS目的の分娩時予防を行わない例外を支持する。"
+    },
+    {
+      "id": "SRC11",
+      "title": "Syphilis During Pregnancy: STI Treatment Guidelines, 2021",
+      "url": "https://www.cdc.gov/std/treatment-guidelines/syphilis-pregnancy.htm",
+      "publisher": "Centers for Disease Control and Prevention",
+      "kind": "guideline",
+      "points": "妊娠初回の血清学的スクリーニング、陽性トレポネーマ検査後の定量的非トレポネーマ検査と追加確認、既往治療歴・病期に基づく評価、感染妊婦への病期別ペニシリン治療を支持する。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-10",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

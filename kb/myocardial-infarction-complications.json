@@ -1,0 +1,556 @@
+{
+  "conceptId": "myocardial-infarction-complications",
+  "nameJa": "急性心筋梗塞の合併症",
+  "nameEn": "Complications of Acute Myocardial Infarction",
+  "questionIds": [
+    "medical-111-A-058",
+    "medical-112-A-012",
+    "medical-113-A-005",
+    "medical-115-D-067",
+    "medical-117-A-029",
+    "medical-118-D-013"
+  ],
+  "sections": [
+    {
+      "type": "overview_timing",
+      "title": "全体像・時期による整理",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "急性心筋梗塞の合併症は、発症直後の電気的合併症（心室細動・徐脈・房室ブロック）と心原性ショック、数日後の機械的合併症（乳頭筋断裂・心室中隔穿孔・左室自由壁破裂）、1〜数週後の心膜炎・Dressler症候群などに時期で分けると整理しやすい。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "機械的合併症の代表は乳頭筋断裂による急性僧帽弁逆流、心室中隔穿孔（心室中隔欠損）、左室自由壁破裂、仮性心室瘤である。再灌流療法の普及で頻度は低下したが、発症すれば死亡率は依然高い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "乳頭筋断裂・心室中隔穿孔・自由壁破裂はいずれも貫壁性梗塞後3〜5日頃に多い。壊死心筋がマクロファージにより除去され、瘢痕化による強度回復がまだ不十分な時期に一致する。ただし発症24時間以内や1週間以降にも起こりうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "梗塞後数日で突然の血圧低下、肺水腫、新規収縮期雑音、頸静脈怒張、心停止様の循環虚脱が出現したら機械的合併症を疑い、緊急心エコーで確認する。心エコーは機械的合併症確認に有用だが、STEMIで再灌流を遅らせてはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "新規収縮期雑音の最強点は鑑別の手がかりになる。乳頭筋断裂による僧帽弁逆流は心尖部、心室中隔穿孔は第4肋間胸骨左縁で最強となることが多い。ただし雑音の性状だけで確定せず心エコーが必須である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "arrhythmia",
+      "title": "不整脈・伝導障害",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "心室細動・持続性心室頻拍は急性心筋梗塞早期、とくに発症直後から48時間以内に起こりやすく、院外・院内心臓突然死の主因である。モニター装着と除細動器の即時使用可能状態が重要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "下壁梗塞では右冠動脈が洞結節・房室結節を栄養することが多いため、洞性徐脈、洞停止、房室ブロックを生じやすい。迷走神経緊張も関与し、多くは一過性である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "房室ブロックは前壁梗塞より下壁梗塞で生じやすい。下壁梗塞の完全房室ブロックは房室結節レベルの障害で補充調律が比較的安定し一過性のことが多いのに対し、前壁梗塞では中隔壊死によるHis-Purkinje系障害で予後不良となりやすい。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "洞停止は洞結節機能障害として急性冠症候群に合併しうる。下壁梗塞の初期に洞停止・完全房室ブロック・心室細動を警戒するのが第111回の要点であり、単発の上室性期外収縮は同等の致死的合併症ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "上室性期外収縮は心筋梗塞でもみられうるが、通常は血行動態を直ちに破綻させる合併症ではなく、専門医へ引き継ぐまでの特に注意すべき合併症としては心室細動・洞停止・完全房室ブロックが優先される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "発作性上室性頻拍も虚血・心房負荷で起こりうるが、急性心筋梗塞の代表的致死性不整脈は心室頻拍・心室細動であり、上室頻拍は心房細動ほど典型的合併症として扱われない。血行動態不安定なら同期カルディオバージョンを検討する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "vsr_papillary",
+      "title": "心室中隔穿孔・乳頭筋断裂",
+      "statements": [
+        {
+          "id": "C12",
+          "text": "心室中隔穿孔では左室から右室への左右短絡により、突然の収縮期雑音（しばしば振戦を伴う）、肺うっ血、右心不全、心原性ショックを来す。カラードプラ心エコーで中隔欠損と左右短絡血流を確認する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "心室中隔穿孔の雑音は第4肋間胸骨左縁で最強となることが多く、心尖部の僧帽弁逆流雑音と区別する手がかりになる。右心カテーテルでは右房から右室・肺動脈にかけて酸素飽和度のstep-upを認める。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "前壁梗塞では心尖部寄りの中隔穿孔、下壁梗塞では基部・後部の中隔穿孔が多く、後者は複雑な形態で右室梗塞を伴いやすく予後が悪い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "心室中隔穿孔の根治は外科的閉鎖が基本だが、手術困難例・術後残存短絡・亜急性期の症例などで経皮的カテーテル閉鎖（オクルーダー）が考慮される。したがって「カテーテル治療が考慮される」は正しい。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "乳頭筋断裂では急性重症僧帽弁逆流により、突然の肺水腫、泡沫状ピンク色痰、低血圧・ショックを来す。左室駆出率が保たれていても起こり、心エコーで左房へ逸脱する断裂乳頭筋と高度僧帽弁逆流を認める。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "乳頭筋断裂は前乳頭筋（前外側乳頭筋）より後乳頭筋（後内側乳頭筋）に多い。後内側乳頭筋は後下行枝からの単一支配を受けやすく、前外側乳頭筋は左前下行枝と左回旋枝の二重支配を受けるためである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "乳頭筋断裂は下壁・側壁梗塞後に多く、梗塞自体が小さくても起こりうる。急性僧帽弁逆流では左房圧が急上昇するため、雑音が弱い、あるいは聴取しにくい場合もある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "発症3日目に収縮期雑音が突然出現したら、心室中隔穿孔と乳頭筋断裂が二大鑑別である。自由壁破裂は主として心タンポナーデと循環虚脱を来し、新規収縮期雑音の原因としては典型的でない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "free_wall_tamponade",
+      "title": "自由壁破裂・心タンポナーデ",
+      "statements": [
+        {
+          "id": "C20",
+          "text": "左室自由壁破裂は壊死した自由壁が破れて心膜腔へ出血し、心タンポナーデ、無脈性電気活動、急速な循環虚脱を来す最も重篤な機械的合併症の一つである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "心破裂のblow-out型は心筋全層に大きな欠損を生じ急速に出血する型で、oozing型（小さな亀裂から緩徐に漏れる型）より予後不良である。手術に到達する時間的猶予が極めて短い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "自由壁破裂の心エコー所見は心膜液貯留（血性心膜液）であり、貯留量が少なくても右室拡張早期虚脱は心タンポナーデの指標になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "心タンポナーデは自由壁破裂の結果として急性心筋梗塞後の機械的合併症に含めて扱われる。心膜液が心腔を圧迫して拡張期充満が障害され、血圧低下・頸静脈怒張・奇脈を来す。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "仮性心室瘤は自由壁破裂が心膜・血栓で被包化された状態で、真性心室瘤（瘢痕化した心筋壁の膨隆）と異なり壁に心筋を含まず再破裂リスクが高い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pericarditis_differential",
+      "title": "心膜炎・Dressler症候群・鑑別",
+      "statements": [
+        {
+          "id": "C25",
+          "text": "Dressler症候群（心筋梗塞後症候群）は壊死心筋に対する自己免疫反応によると考えられる遅発性心膜炎で、通常は梗塞後1〜6週頃（2〜8週とも記載）に発熱、胸痛、心膜摩擦音、心膜液貯留を来す。発症1年以降に生じやすいという記載は誤りである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "早期梗塞後心膜炎は貫壁性梗塞後2〜3日頃に心膜痛と摩擦音で出現するのに対し、Dressler症候群は通常第2〜3週以降に出現する遅発型である。時期で区別する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "急性大動脈弁閉鎖不全症は急性心筋梗塞の機械的合併症ではない。大動脈解離が大動脈弁輪・弁尖を巻き込む場合や感染性心内膜炎で生じるもので、収縮期雑音ではなく拡張期雑音を呈する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "解離性大動脈瘤（大動脈解離）は急性心筋梗塞と鑑別すべき胸痛疾患であり、冠動脈入口部を巻き込めば心筋梗塞を合併しうるが、梗塞後3日目の新規収縮期雑音の原因としては心室中隔穿孔・乳頭筋断裂が優先される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "左室流出路狭窄は、梗塞後の残存基部心筋の過収縮と僧帽弁前尖の収縮期前方運動による動的閉塞として稀に起こり、乳頭筋断裂や中隔穿孔に似た雑音・低血圧を呈しうる。ただし構造的破裂ではなく、第118回では古典的機械的合併症（中隔穿孔・急性僧帽弁閉鎖不全・心タンポナーデ）には含められていない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "感染性心内膜炎は発熱、菌血症、疣贅、弁破壊による逆流を来すが、梗塞後3日目に左房内へ逸脱する構造物と高度僧帽弁逆流が突然出現した場合は乳頭筋断裂が第一に考えられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "management",
+      "title": "対応の原則",
+      "statements": [
+        {
+          "id": "C31",
+          "text": "機械的合併症が疑われれば緊急心エコーと心臓外科・循環器内科による集学的評価を行い、血行動態を安定化させつつ緊急手術を検討する。乳頭筋断裂・自由壁破裂は原則として緊急外科修復が根治である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "大動脈内バルーンパンピングなどの機械的循環補助や血管拡張薬・強心薬は、手術・カテーテル閉鎖までの橋渡しであり、破裂そのものを修復するものではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3",
+            "SRC8"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "中隔穿孔は第4肋間胸骨左縁最強で振戦を伴いやすい。乳頭筋断裂の僧帽弁逆流は心尖部最強で腋窩へ放散するが、急性期は雑音が弱いこともある。確定は心エコー。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "心室中隔穿孔 vs 乳頭筋断裂（雑音）"
+    },
+    {
+      "points": "中隔穿孔は左右短絡による肺血流増加と右心負荷、右室酸素飽和度step-up。乳頭筋断裂は急性僧帽弁逆流による左房圧急上昇と肺水腫、肺動脈楔入圧の巨大v波。",
+      "sourceIds": [
+        "SRC3",
+        "SRC8"
+      ],
+      "topic": "心室中隔穿孔 vs 乳頭筋断裂（病態）"
+    },
+    {
+      "points": "後内側は後下行枝の単一支配で断裂しやすく下壁梗塞に合併。前外側は左前下行枝＋左回旋枝の二重支配で断裂は少ない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4"
+      ],
+      "topic": "後内側乳頭筋 vs 前外側乳頭筋"
+    },
+    {
+      "points": "自由壁破裂は心膜腔への出血でタンポナーデと循環虚脱が主。新規収縮期雑音が主徴候なのは中隔穿孔と乳頭筋断裂。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "自由壁破裂 vs 中隔穿孔・乳頭筋断裂"
+    },
+    {
+      "points": "blow-out型は大きな全層欠損から急速出血し予後不良。oozing型は小さな亀裂からの緩徐な漏出で血栓・癒着により一時的に封じられることがある。",
+      "sourceIds": [
+        "SRC3",
+        "SRC9"
+      ],
+      "topic": "blow-out型 vs oozing型自由壁破裂"
+    },
+    {
+      "points": "下壁は右冠動脈による房室結節虚血と迷走神経緊張で頻度が高く一過性が多い。前壁は中隔壊死によるHis-Purkinje障害で頻度は低いが重症・永続的になりやすい。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ],
+      "topic": "下壁梗塞の房室ブロック vs 前壁梗塞の房室ブロック"
+    },
+    {
+      "points": "心室細動は早期の致死的合併症で除細動が必要。上室性期外収縮は通常無害で、発作性上室頻拍も梗塞の代表的致死性不整脈ではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC5"
+      ],
+      "topic": "心室細動 vs 上室性期外収縮・発作性上室頻拍"
+    },
+    {
+      "points": "下壁梗塞では洞結節・房室結節虚血により洞停止と完全房室ブロックを警戒する。単発の上室性期外収縮は同等の警戒対象ではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ],
+      "topic": "洞停止・完全房室ブロック vs 上室性期外収縮"
+    },
+    {
+      "points": "早期型は梗塞後2〜3日の線維素性心膜炎。Dressler症候群は1〜6週頃の自己免疫性遅発性心膜炎で発熱・心膜液を伴う。1年以降ではない。",
+      "sourceIds": [
+        "SRC6",
+        "SRC7"
+      ],
+      "topic": "早期梗塞後心膜炎 vs Dressler症候群"
+    },
+    {
+      "points": "急性僧帽弁閉鎖不全は乳頭筋断裂による機械的合併症で収縮期雑音と肺水腫。急性大動脈弁閉鎖不全は大動脈解離や感染性心内膜炎による拡張期雑音で、梗塞の機械的合併症ではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "急性僧帽弁閉鎖不全 vs 急性大動脈弁閉鎖不全"
+    },
+    {
+      "points": "タンポナーデは自由壁破裂による血性心膜液の圧迫で機械的合併症に含まれる。流出路狭窄は過収縮と僧帽弁前方運動による動的閉塞で構造的破裂ではなく、輸液とβ遮断で改善しうる。",
+      "sourceIds": [
+        "SRC3",
+        "SRC10"
+      ],
+      "topic": "心タンポナーデ vs 左室流出路狭窄"
+    },
+    {
+      "points": "再閉塞は前壁の再虚血・胸痛・ST再上昇と左室収縮低下を来す。駆出率が保たれ左房へ逸脱する構造物と新規高度僧帽弁逆流があれば乳頭筋断裂。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "乳頭筋断裂 vs 左前下行枝再閉塞"
+    },
+    {
+      "points": "感染性心内膜炎は発熱・菌血症・疣贅と弁破壊が経過を伴って進む。梗塞後数日で突然の肺水腫と逸脱する乳頭筋があれば断裂が優先される。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "乳頭筋断裂 vs 感染性心内膜炎"
+    },
+    {
+      "points": "外科閉鎖が基本で緊急手術が推奨される。カテーテル閉鎖は手術困難例、亜急性期、術後残存短絡などで考慮される選択肢であり、早期施行の死亡率は高い。",
+      "sourceIds": [
+        "SRC3",
+        "SRC8"
+      ],
+      "topic": "心室中隔穿孔の外科閉鎖 vs カテーテル閉鎖"
+    }
+  ],
+  "eraConsiderations": [
+    "第111回（2017年）・第112回（2018年）時点の日本の指針は、ST上昇型急性心筋梗塞ガイドラインと非ST上昇型急性冠症候群ガイドラインが別々に存在した時期である。統合された急性冠症候群ガイドライン（2018年改訂版）は2019年3月に発行された。",
+    "第113回（2019年）以降はJCS急性冠症候群ガイドライン2018年改訂版が国内の骨格となり、収縮期雑音の最強点、心エコーによる機械的合併症確認、緊急修復手術の考え方が明記されている。",
+    "欧州ではESC STEMIガイドライン2017、NSTE-ACSガイドライン2020を経て、2023年に急性冠症候群ガイドラインとして統合された。第117回（2023年）・第118回（2024年）はこの移行期に当たるが、機械的合併症の分類と緊急心エコー・外科相談の原則は変わっていない。",
+    "AHAの機械的合併症に関する科学的声明は2021年に公表され、乳頭筋断裂・心室中隔欠損・自由壁破裂・仮性瘤の時期（多くは3〜5日）と治療を整理した。第115回（2021年）以降の出題背景と一致する。",
+    "心室中隔穿孔の経皮的閉鎖は2010年代から手術代替・補完として報告が蓄積し、第113回（2019年）時点で「カテーテル治療が考慮される」は正しい記述であった。2024年のACCコンセンサスでも外科・経皮的閉鎖の両方が根治的選択肢とされている。",
+    "再灌流療法（primary PCI）の普及により機械的合併症の頻度は1％未満まで低下したが死亡率は低下しておらず、近年の出題でも稀だが致死的な合併症として問われ続けている。Dressler症候群も再灌流時代には稀になったが、発症時期（数週）の知識は不変である。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "急性冠症候群ガイドライン（2018年改訂版）JCS 2018 Guideline on Diagnosis and Treatment of Acute Coronary Syndrome",
+      "url": "https://jscvs.or.jp/wp-content/uploads/JCS2018_kimura.pdf",
+      "publisher": "日本循環器学会ほか合同研究班",
+      "kind": "guideline",
+      "points": "収縮期雑音の最強点（僧帽弁逆流は心尖部、中隔穿孔は第4肋間胸骨左縁）、心エコーによる機械的合併症確認、自由壁破裂と心膜液・右室虚脱、乳頭筋断裂の可動性塊状エコー、機械的合併症への緊急修復手術と同時CABG考慮、下壁梗塞の迷走神経緊張"
+    },
+    {
+      "id": "SRC2",
+      "title": "2023 ESC Guidelines for the management of acute coronary syndromes",
+      "url": "https://www.uniklinik-ulm.de/fileadmin/default/09_Sonstige/Klinische-Chemie/Downloads/ESC_Guideline_ACS_2023.pdf",
+      "publisher": "European Society of Cardiology / European Heart Journal",
+      "kind": "guideline",
+      "points": "機械的合併症疑い・心原性ショックでの緊急心エコー、機械的合併症では緊急冠動脈造影と外科相談、生命を脅かす不整脈の管理"
+    },
+    {
+      "id": "SRC3",
+      "title": "Mechanical Complications of Acute Myocardial Infarction: A Scientific Statement From the American Heart Association (Circulation 2021)",
+      "url": "https://pmc.ncbi.nlm.nih.gov:443/articles/PMC9364424/",
+      "publisher": "American Heart Association / PMC",
+      "kind": "guideline",
+      "points": "乳頭筋断裂・心室中隔欠損・自由壁破裂はいずれも3〜5日頃、乳頭筋断裂は下壁・側壁梗塞と急性肺水腫・ショック、中隔欠損は左右短絡と酸素飽和度step-up、自由壁破裂はタンポナーデで死亡率50％超、仮性瘤は数週〜数年"
+    },
+    {
+      "id": "SRC4",
+      "title": "Untangling Mechanical Complications of Acute Myocardial Infarction",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12046754/",
+      "publisher": "JACC: Case Reports / PMC",
+      "kind": "review",
+      "points": "再灌流時代の頻度（STEMIで中隔破裂0.21％、乳頭筋断裂0.05％、自由壁破裂0.01％）、死亡率は低下していないこと、後乳頭筋断裂と重症僧帽弁逆流"
+    },
+    {
+      "id": "SRC5",
+      "title": "Tachyarrhythmias, bradyarrhythmias and acute coronary syndromes",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2884444/",
+      "publisher": "Annals of Cardiac Anaesthesia / PMC",
+      "kind": "review",
+      "points": "洞結節機能障害は洞性徐脈・洞停止として現れる、完全房室ブロックは下後壁梗塞で一過性・前壁梗塞で永続的、心室頻拍・細動による突然死、除細動が治療の要"
+    },
+    {
+      "id": "SRC6",
+      "title": "Dressler's Syndrome as a Late Complication of Myocardial Infarction: A Case Report",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39421078/",
+      "publisher": "PubMed",
+      "kind": "primary",
+      "points": "Dressler症候群は通常梗塞後1〜6週で発症する二次性心膜炎"
+    },
+    {
+      "id": "SRC7",
+      "title": "Pericardial involvement in acute myocardial infarction (Cardiology Clinics 1990)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2249214/",
+      "publisher": "PubMed",
+      "kind": "review",
+      "points": "早期梗塞後心膜炎は2〜3日目、Dressler症候群は通常第2〜3週、遅くとも数か月、発熱・胸痛・摩擦音・心膜液、稀にタンポナーデ"
+    },
+    {
+      "id": "SRC8",
+      "title": "Management of MI-Related Ventricular Septal Defect: Key Points (ACC clinical consensus statement summary)",
+      "url": "https://www.acc.org/Latest-in-Cardiology/ten-points-to-remember/2024/07/01/14/35/ventricular-septal-defect-complicating",
+      "publisher": "American College of Cardiology",
+      "kind": "guideline",
+      "points": "心筋梗塞後中隔欠損は外科修復または経皮的閉鎖が根治的治療、内科治療は橋渡し、心エコーが第一選択の検査"
+    },
+    {
+      "id": "SRC9",
+      "title": "Blow-out left ventricular free wall rupture after myocardial infarction",
+      "url": "https://academic.oup.com/ehjcr/article/6/5/ytac167/6574591?utm_id=97758_v0_s00_e0_tv4",
+      "publisher": "European Heart Journal - Case Reports / Oxford Academic",
+      "kind": "primary",
+      "points": "blow-out型は全層の大きな欠損で心膜腔と自由に交通し、oozing型より死亡率と手術合併症率が高い"
+    },
+    {
+      "id": "SRC10",
+      "title": "Left ventricular outflow tract obstruction following primary percutaneous coronary intervention",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3760584/",
+      "publisher": "European Heart Journal: Acute Cardiovascular Care / PMC",
+      "kind": "primary",
+      "points": "動的左室流出路閉塞は心筋梗塞の稀な合併症で乳頭筋断裂・中隔穿孔に似るが外科手術は不要で、輸液負荷とβ遮断に反応する"
+    },
+    {
+      "id": "SRC11",
+      "title": "Cardiac rupture after ST-elevation myocardial infarction: a 'Stitch' in time?",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9344415/",
+      "publisher": "PMC",
+      "kind": "review",
+      "points": "心破裂は発症後24〜96時間に多い、乳頭筋断裂は後内側乳頭筋の単一血流支配のため下壁・側壁梗塞に多い、中隔破裂は3〜5日で前壁梗塞に多い"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

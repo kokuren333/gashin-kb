@@ -1,0 +1,108 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 114,
+    "block": "A",
+    "number": 49,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/114-A-049",
+    "sourcePdf": "tp200421-01a_01.pdf",
+    "sourcePdfSha256": "6a6e6fe59ed3d1c01091dc793c2d9dc1a6be33f5502c85907dd3175d1d168fa6",
+    "sourcePdfPages": [
+      41,
+      41
+    ]
+  },
+  "kbConceptId": "idiopathic-interstitial-pneumonia-ipf",
+  "kbSha": "pending-merge",
+  "summary": "労作時呼吸困難・両背側fine crackles・SpO2低下と、CTの胸膜直下の蜂巣肺からIPF（UIPパターン）を考える。CTでは蜂巣肺に加えて両側に広範なすりガラス陰影を伴い、2週間での増悪と合わせてIPFの急性増悪を疑う状況で、早急な評価・治療を要する。ガス交換障害でA-aDO2は開大する。",
+  "keyPoints": [
+    "この症例の画像診断の核は、CTで両側の胸膜直下・肺底部優位に見える蜂巣肺（UIPパターン）。さらに両側に広範なすりガラス陰影を伴い、2週間での増悪と合わせて急性増悪を疑う。",
+    "IPFは拘束性換気障害で、一秒率は低下しない。低下は閉塞性障害を示す。",
+    "間質性肺炎マーカー（KL-6・SP-D・LDH）は上昇方向で、低下は予想されない。"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "incorrect",
+      "reason": "この症例はUIPパターンのIPFが疑われ、拘束性障害では一秒率は正常〜高値になる。一秒率低下は閉塞性障害（COPD・喘息）の所見である。",
+      "sourceIds": [
+        "SRC5",
+        "SRC6"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "incorrect",
+      "reason": "この症例ではSpO2 88%の低酸素血症が主体である。IPFの主体はA-aDO2開大を伴う低酸素血症であり、PaCO2上昇は典型所見ではない。",
+      "sourceIds": [
+        "SRC3"
+      ]
+    },
+    {
+      "label": "c",
+      "verdict": "correct",
+      "reason": "線維化による拡散障害と換気血流不均等のため、room airでSpO2 88%の低酸素血症となり、A-aDO2は開大する。この症例で認められる可能性が高い所見である。",
+      "sourceIds": [
+        "SRC3",
+        "SRC5"
+      ]
+    },
+    {
+      "label": "d",
+      "verdict": "incorrect",
+      "reason": "LDHは間質性肺炎で上昇しうるマーカーであり、IPFが疑われるこの症例で低下は予想されない。",
+      "sourceIds": [
+        "SRC3"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "incorrect",
+      "reason": "SP-Dは間質性肺炎で上昇するマーカーで、この症例で低下は予想されない。KL-6・SP-A・LDHとともに上昇方向で評価する。",
+      "sourceIds": [
+        "SRC3"
+      ]
+    }
+  ],
+  "aiAdvice": "画像を見たら、まず「下肺・胸膜直下の蜂巣肺ならUIP、つまりIPF」と決めてしまいましょう。そのあとは各検査値の動く方向を一つずつ当てはめるだけです。一秒率は低下せず、PaCO2上昇は典型所見でなく、マーカーは上昇、A-aDO2は開大する、という流れで整理しておくと迷いません。",
+  "yomimono": "呼吸が苦しく、SpO2も低い。IPFでは線維化で肺胞隔壁が厚くなり、毛細血管床も減るため、ガス交換の効率が落ちて酸素の取り込みが追いつかなくなる。この「酸素が入らない」状態を数字で表したものがA-aDO2の開大である。指定難病の診断基準でも、低酸素血症や拡散障害が評価項目に並んでいる。IPFの主体は低酸素血症（A-aDO2開大）であり、PaCO2上昇は典型所見ではない。本問のSpO2 88%を見てPaCO2上昇を選びたくなっても、まずはガス交換の障害という入口の所見を押さえておきたい。",
+  "tables": [
+    {
+      "title": "IPFで予想される検査値の方向（この問題の選択肢に対応）",
+      "columns": [
+        "項目",
+        "IPFでの方向",
+        "選択肢"
+      ],
+      "rows": [
+        [
+          "一秒率",
+          "低下しない（正常〜高値）",
+          "a"
+        ],
+        [
+          "PaCO2",
+          "上昇は典型所見ではない（主体は低酸素血症）",
+          "b"
+        ],
+        [
+          "A-aDO2",
+          "開大",
+          "c（正解）"
+        ],
+        [
+          "血清LDH",
+          "上昇方向",
+          "d"
+        ],
+        [
+          "血中SP-D",
+          "上昇方向",
+          "e"
+        ]
+      ]
+    }
+  ],
+  "eraNote": "",
+  "correctionHistory": []
+}

@@ -1,0 +1,102 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 111,
+    "block": "F",
+    "number": 13,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/111-F-013",
+    "sourcePdf": "tp170425-01f_01.pdf",
+    "sourcePdfSha256": "395df2deb8720e916549fd42090536e963a0a31be50c57cb340d40220cbfe1f7",
+    "sourcePdfPages": [
+      9,
+      9
+    ]
+  },
+  "kbConceptId": "malaria",
+  "kbSha": "pending-merge",
+  "summary": "マラリアの確定診断は、血液の薄層・厚層塗抹標本をギムザ系染色（May-Giemsa染色）して原虫を顕微鏡で確認する方法である。",
+  "keyPoints": [
+    "血液塗抹のギムザ系染色鏡検がマラリア診断の標準で、薄層・厚層の両標本を用いる。",
+    "原虫の種の確認にはPCR法が有用である。"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "incorrect",
+      "reason": "Gram染色は細菌をグラム陽性・陰性に分類する染色であり、血液中のマラリア原虫の確認には用いない。",
+      "sourceIds": [
+        "SRC8"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "incorrect",
+      "reason": "Grocott染色は、血液寄生虫の検出染色として挙げられるライト-ギムザ系の染色には該当せず、マラリア原虫の確認には用いない。",
+      "sourceIds": [
+        "SRC8"
+      ]
+    },
+    {
+      "label": "c",
+      "verdict": "correct",
+      "reason": "血液塗抹をギムザ系染色して原虫を顕微鏡で確認する方法がマラリアの確定診断の標準であり、May-Giemsa染色はこれに当たる。",
+      "sourceIds": [
+        "SRC3",
+        "SRC5",
+        "SRC8"
+      ]
+    },
+    {
+      "label": "d",
+      "verdict": "incorrect",
+      "reason": "Papanicolaou染色は、血液寄生虫の検出染色として挙げられるライト-ギムザ系の染色には該当せず、血液塗抹での原虫確認には用いない。",
+      "sourceIds": [
+        "SRC8"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "incorrect",
+      "reason": "Ziehl-Neelsen染色は抗酸菌（Mycobacterium属）の検出に用いる染色であり、マラリア原虫の確認には用いない。",
+      "sourceIds": [
+        "SRC8"
+      ]
+    }
+  ],
+  "aiAdvice": "染色法の問題は、「何を染める染色か」を用途とセットで覚えると迷いません。血液中の寄生虫ならギムザ系、細菌ならGram、抗酸菌ならZiehl-Neelsenと整理しておけば、マラリアは1問分の得点源になります。",
+  "yomimono": "マラリアは、血液を塗ったスライドを染めて顕微鏡で原虫を探すという、シンプルな方法で診断する感染症です。確定診断の標準は、薄層と厚層の2種類の血液塗抹標本をギムザ染色して観察する方法で、原虫の種の確認にはPCRが役立ちます。迅速診断キットは顕微鏡診断を補助する位置づけです。流行地への渡航歴があり、突然の悪寒戦慄を伴う発熱があれば、まず検査を考えます。熱帯熱マラリアは治療が遅れると短期間で重症化し、死に至ることもあるため、疑ったら早く塗抹標本を確認することが大切です。染色名は用途とセットで覚えておくと迷いません。",
+  "tables": [
+    {
+      "title": "感染症診断で用いる染色と対象",
+      "columns": [
+        "染色",
+        "主な対象",
+        "マラリア原虫の確認"
+      ],
+      "rows": [
+        [
+          "Gram染色",
+          "細菌（グラム陽性・陰性の分類）",
+          "用いない"
+        ],
+        [
+          "Ziehl-Neelsen染色（抗酸菌染色）",
+          "抗酸菌（Mycobacterium属）",
+          "用いない"
+        ],
+        [
+          "ライト-ギムザ／ギムザ系染色（May-Giemsa染色）",
+          "血液中の寄生虫など",
+          "用いる（血液塗抹の鏡検が標準）"
+        ],
+        [
+          "Grocott染色・Papanicolaou染色",
+          "血液寄生虫の検出染色としては挙げられない",
+          "用いない"
+        ]
+      ]
+    }
+  ],
+  "eraNote": "",
+  "correctionHistory": []
+}

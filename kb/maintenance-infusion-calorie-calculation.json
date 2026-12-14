@@ -1,0 +1,150 @@
+{
+  "conceptId": "maintenance-infusion-calorie-calculation",
+  "nameJa": "維持輸液のエネルギー計算",
+  "nameEn": "Maintenance Infusion Calorie Calculation",
+  "questionIds": [
+    "medical-114-C-024"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "維持輸液中のエネルギー計算",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "この設問の『グルコース5.0％』は質量／容量百分率（w/v：5.0 g/100 mL）として扱うため、500 mL中にはグルコース25 gが含まれる。実際の製剤では、製品表示の濃度・成分表示を優先する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "糖質のエネルギー換算係数は約4 kcal/gである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "したがって、この設問の条件（グルコース5.0％＝5.0 g/100 mL）に、設問上の糖質換算係数4 kcal/gを適用すると、500 mLの輸液のエネルギー量は25 g×4 kcal/g＝100 kcalとなる。正答はcである。製剤の表示熱量を実測・表示値として求める場合は、個別製品の表示を参照する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "Na＋、K＋、Cl−などの電解質量は、この設問で問う糖質由来のエネルギー量の計算には加算しない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "維持輸液としての位置づけ",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "維持輸液は、水分・電解質の補給または維持を目的とし、糖質を含む製剤では同時にエネルギーを補給する。日本緩和医療学会の『終末期がん患者の輸液療法に関するガイドライン2013年版』が対象とする生命予後約1か月の終末期がん患者に関する背景知識として、同ガイドライン表3には、5〜10％維持液の製剤例としてNa 35 mEq/L、K 20 mEq/Lが示されている。この数値を年齢・病態・全ての維持輸液製剤に共通する推奨組成とはみなさない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "25 kcal（選択肢a）",
+      "points": "500 mL中のグルコース量を6.25 g相当として計算した値であり、5.0％を5 g/100 mLと読む正しい濃度換算から外れる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "50 kcal（選択肢b）",
+      "points": "グルコース量25 gに対して2 kcal/gを乗じた値に相当するが、糖質の標準的なエネルギー換算係数は約4 kcal/gである。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "200 kcal（選択肢d）",
+      "points": "グルコース25 gに対して8 kcal/gを乗じた値、または500 mL中のグルコース量を50 gと誤認した値に相当する。糖質の換算係数は約4 kcal/gであり、5.0％は5 g/100 mLである。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "400 kcal（選択肢e）",
+      "points": "グルコース25 gに対して16 kcal/gを乗じた値、または500 mL中のグルコース量を100 gと誤認した値に相当し、濃度・換算係数のいずれからも導かれない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "製剤表示上のカロリー値との違い",
+      "points": "S3の個別製剤は、5％製剤について100 mL中にデキストロース一水和物5 g、表示熱量170 kcal/L（500 mL換算85 kcal）としているため、この表示値は設問の計算値100 kcalとは一致しない。S3は一水和物の質量表示と表示熱量を示すが、その差を一水和物の質量だけに帰す換算式までは示していない。したがって、製剤表示値と設問上の計算値を混同せず、この設問では明示されたグルコース5.0％（w/v）に設問上の糖質換算係数4 kcal/gを適用する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第114回は2020年の出題であり、出題時点の厚生労働省『日本人の食事摂取基準（2020年版）』本文にも、Atwater係数として炭水化物4 kcal/gが明記されている（SRC4）。現行の『日本人の食事摂取基準（2025年版）』でも炭水化物4 kcal/gであり（SRC1）、今回確認した範囲では、正答cに必要な計算上の換算係数は2020年版から2025年版で変わっていない。",
+    "維持輸液の電解質組成について今回確認できた学会ガイドラインは日本緩和医療学会の2013年版であり、維持液の背景知識としてNa約35 mEq/L、K約20 mEq/Lなどを示す。一般輸液製剤の製品規格や添付文書は製品ごとに改訂され得るため、個別製剤の組成・カロリー表示を現在の標準として一般化してはいけない。",
+    "出題時期の全てのガイドライン版本文や各製品の旧ラベルを直接比較したわけではないため、2017〜2026年の各年度で全ての製剤表示・維持液組成が同一であったとは断定しない。2020年版と2025年版で確認できたのは、食事由来の炭水化物の概算換算係数4 kcal/gであり、個別注射製剤の表示熱量を保証するものではない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "日本人の食事摂取基準（2025年版）1 エネルギー・栄養素",
+      "url": "https://www.mhlw.go.jp/content/10904750/001316585.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "Atwater係数として、炭水化物4 kcal/gを示す。糖質は約4 kcal/gのエネルギーを産生する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "終末期がん患者の輸液療法に関するガイドライン2013年版",
+      "url": "https://jspm.ne.jp/files/guideline/glhyd2013.pdf",
+      "publisher": "日本緩和医療学会",
+      "kind": "guideline",
+      "points": "維持輸液の背景知識として、維持液の電解質組成および糖・電解質輸液の位置づけを示す。"
+    },
+    {
+      "id": "SRC3",
+      "title": "DEXTROSE injection, solution",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=32132016-1870-481b-9816-e11beb03ca0b&version=1",
+      "publisher": "U.S. National Library of Medicine / DailyMed",
+      "kind": "official",
+      "points": "個別の5％デキストロース注射液について、100 mL中にデキストロース一水和物5 g、表示熱量170 kcal/Lを示す。したがって500 mLでは表示熱量85 kcalとなるが、ラベルは一水和物の質量表示と表示熱量を示すだけで、差の換算式を明示していない。"
+    },
+    {
+      "id": "SRC4",
+      "title": "日本人の食事摂取基準（2020年版）",
+      "url": "https://www.mhlw.go.jp/content/10904750/000586553.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "2020年版本文のエネルギー換算係数で、Atwater係数として炭水化物4 kcal/gを示し、炭水化物の換算係数に4 kcal/gを用いると記載する。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

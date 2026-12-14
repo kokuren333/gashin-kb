@@ -1,0 +1,247 @@
+{
+  "conceptId": "hypertension-history-taking",
+  "nameJa": "高血圧患者の初診時問診",
+  "nameEn": "Initial History Taking for Hypertension",
+  "questionIds": [
+    "medical-120-E-020"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "初診時問診の目的",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "血圧高値を主訴に受診し高血圧の診断がまだ確定していない患者を含め、初診時には、血圧高値を最初に指摘された時期・状況（健診、診察、自己測定など）、過去および現在の血圧値、持続期間・程度・経過を把握し、再測定や家庭血圧を含む血圧評価につなげる。同時に、二次性高血圧の可能性、心血管危険因子・臓器障害・心血管疾患の有無、生活習慣および薬物治療の必要性を評価する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "高血圧は自覚症状に乏しいことが多いため、症状の有無だけでなく、家族歴、生活習慣、睡眠、既往歴および服薬歴を系統的に聴取する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "標準的な問診項目",
+      "statements": [
+        {
+          "id": "C3",
+          "text": "飲酒歴は血圧上昇に関係する生活習慣因子であり、飲酒量・頻度を初診時に確認する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "運動習慣は、頻度や強度を含めて確認すべき生活習慣項目である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "睡眠時間・睡眠の質に加え、睡眠中のいびきや無呼吸を確認することは、睡眠時無呼吸症候群を示唆する所見を把握するために重要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "高血圧の家族歴は、糖尿病・心血管疾患などの家族歴とともに確認し、可能であれば発症年齢も聴取する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "通常の初診で、提示された5項目（飲酒、運動、睡眠中のいびき、高血圧の家族歴、渡航歴）を血圧高値の評価という目的で比較した場合、渡航歴は日本高血圧学会の標準的な病歴聴取項目に含まれず、他の4項目より優先度が低い。感染症など別の主訴・症候がある場合はこの比較を適用しない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "二次性高血圧を示唆する問診",
+      "statements": [
+        {
+          "id": "C8",
+          "text": "睡眠中のいびき、家族が気づく無呼吸、日中の眠気、早朝頭痛、集中力低下などは睡眠時無呼吸症候群を疑う手掛かりとなる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "血尿・蛋白尿・夜間頻尿、発作性頭痛・動悸・発汗、筋力低下などは、腎疾患や内分泌性高血圧などの二次性高血圧を示唆し得るため、病歴に応じて確認する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "二次性高血圧を評価する際は、薬剤群名だけで一括して判断せず、使用薬の成分・製品名、開始・増量時期、使用量・期間と血圧上昇の経過を照合する。確認対象には、非ステロイド性抗炎症薬、糖質コルチコイド、甘草（glycyrrhizin）含有の漢方薬・製剤、経口避妊薬、シクロスポリン、タクロリムス、エリスロポエチン、分子標的薬など、血圧上昇に関係し得る具体的な薬剤・成分が含まれる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "生活習慣評価との関係",
+      "statements": [
+        {
+          "id": "C11",
+          "text": "飲酒、運動、食事、喫煙、睡眠、体重変化および心理的ストレスの評価は、生活習慣修正の計画に必要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "初診時には生活習慣の評価と並行して、過去および現在の血圧、降圧薬の使用歴、薬効、副作用および服薬状況を確認する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "飲酒歴",
+      "points": "飲酒は高血圧の発症・悪化に関係する生活習慣因子であり、初診時に確認する。したがって優先度は低くない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "運動習慣",
+      "points": "運動の頻度・強度は標準的な生活習慣問診項目であり、生活習慣修正の方針決定に必要である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "睡眠中のいびき",
+      "points": "いびきや家族が気づく無呼吸は睡眠時無呼吸症候群の手掛かりであり、二次性高血圧の評価に関連する。単なる睡眠習慣の質問ではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "高血圧の家族歴",
+      "points": "高血圧、糖尿病、心血管疾患などの家族歴と発症年齢は、遺伝的素因および心血管リスク評価に関係するため確認する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "渡航歴",
+      "points": "渡航歴は感染症など別の主訴・症候の評価では重要になり得るが、血圧高値を主訴とする患者の標準的な高血圧初診問診の中核項目ではないため、提示選択肢の中では優先度が低い。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "血圧上昇に関係し得る薬剤",
+      "points": "『漢方薬』『免疫抑制薬』という群名を使用しただけで全製品が血圧を上げると判断するのは不適切である。JSH2025が例示するのは甘草（glycyrrhizin）含有製剤、糖質コルチコイド、シクロスポリン、タクロリムスなどであり、患者が実際に使用する成分・製品名と開始時期を確認し、血圧上昇の経過と照合する。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第111回（2017年）・第112回（2018年）の出題時点では、JSH2014が直前の国内標準であり、JSH2019発行前である。したがって、この2回についてJSH2019を当時の標準として一括適用しない。",
+    "第113回（2019年）〜第119回（2025年）の出題時期には、発行後は日本高血圧学会『高血圧治療ガイドライン2019』が国内標準であった。JSH2019のTable 2-8（PDF p.1260）およびChapter 2, §6-1の本文（PDF pp.1261–1262）には、過去血圧・検出状況、家族歴、運動、睡眠、飲酒、いびき・無呼吸、薬剤使用歴が示されている。",
+    "日本高血圧学会『高血圧管理・治療ガイドライン2025』は2025年8月29日に発行され、JSH2019を改訂した。JSH2025のChapter 5, §4-1（PDF p.37）およびTable 5-7（同頁）でも、初回に気づいた時期・状況、家族歴、運動、睡眠、飲酒、いびき・無呼吸、薬剤歴が示され、基本構造は維持されている。",
+    "本問の第120回（2026年）時点ではJSH2025が最新の国内ガイドラインである。設問の問診項目の判定範囲ではJSH2019とJSH2025の差は実質的にないが、薬剤の例示はJSH2025で甘草（glycyrrhizin）、糖質コルチコイド、シクロスポリン、タクロリムスなど、より具体化されている（JSH2025 Chapter 15, §4、PDF pp.140–141）。",
+    "渡航歴を高血圧初診の標準問診項目として扱う記載は、JSH2019 Table 2-8およびJSH2025 Table 5-7に認められなかった。これは通常の血圧高値評価についての限定であり、感染症など別の主訴・症候の評価における渡航歴の有用性を否定しない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "高血圧管理・治療ガイドライン2025",
+      "url": "https://www.jpnsh.jp/guideline.html",
+      "publisher": "日本高血圧学会",
+      "kind": "guideline",
+      "points": "日本高血圧学会公式ガイドライン案内。JSH2025の発行情報の確認に使用。問診項目の本文・表の追跡はS2の公開本文・PDFを使用。"
+    },
+    {
+      "id": "SRC2",
+      "title": "The Japanese Society of Hypertension Guidelines for the management of elevated blood pressure and hypertension 2025 (JSH2025)",
+      "url": "https://www.nature.com/articles/s41440-025-02462-y",
+      "publisher": "The Japanese Society of Hypertension / Hypertension Research",
+      "kind": "guideline",
+      "points": "JSH2025公開本文・PDF。Chapter 5, §4-1 Medical historyおよびTable 5-7（PDF p.37）に、初回検出時の状況、家族歴、生活習慣、睡眠時無呼吸、腎疾患症状、薬剤歴を記載。薬剤誘発性高血圧はChapter 15, §4（PDF pp.140–141）でNSAIDs、甘草/glycyrrhizin、糖質コルチコイド、シクロスポリン、タクロリムス、経口避妊薬等を例示。"
+    },
+    {
+      "id": "SRC3",
+      "title": "The Japanese Society of Hypertension Guidelines for the Management of Hypertension (JSH 2019)",
+      "url": "https://www.nature.com/articles/s41440-019-0284-9",
+      "publisher": "The Japanese Society of Hypertension / Hypertension Research",
+      "kind": "guideline",
+      "points": "JSH2019公開本文・PDF。Table 2-8 Points regarding medical history（PDF p.1260）とChapter 2, §6-1 History taking（PDF pp.1261–1262）に、過去血圧・検出状況、家族歴、運動、睡眠、飲酒、いびき・無呼吸、NSAIDs・漢方薬・経口避妊薬・免疫抑制薬等の使用歴を記載。"
+    },
+    {
+      "id": "SRC4",
+      "title": "高血圧｜生活習慣病などの情報（e-ヘルスネット）",
+      "url": "https://kennet.mhlw.go.jp/information/information/metabolic/m-05-003.html",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "高血圧に関連する生活・環境要因として運動不足、睡眠不足、過剰飲酒、ストレスなどを説明。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-10",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

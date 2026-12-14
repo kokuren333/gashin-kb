@@ -1,0 +1,374 @@
+{
+  "conceptId": "mediastinal-mass-airway-obstruction",
+  "nameJa": "縦隔腫瘤による気道閉塞",
+  "nameEn": "Airway obstruction due to mediastinal mass",
+  "questionIds": [
+    "medical-118-D-042"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "概念",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "縦隔腫瘤症候群は、縦隔腫瘤が気管・気管支、心臓または大血管を圧迫し、呼吸・循環障害を来す病態である。特に前縦隔腫瘤では小児でも気管気管支系を圧迫し得る。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "小児の前縦隔腫瘤の代表的原因にはリンパ腫、胚細胞腫瘍、胸腺関連腫瘤などがあり、縦隔の部位により鑑別疾患が異なる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態生理",
+      "statements": [
+        {
+          "id": "C3",
+          "text": "腫瘤による気道閉塞は、気管・主気管支の外部圧迫に加え、仰臥位、鎮静、筋弛緩、全身麻酔導入による気道・呼吸筋緊張の低下で急速に悪化し得る。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "仰臥位では腫瘤の重力による圧迫が増し、呼吸困難、低酸素血症、stridorが急速に悪化し得る。座位など、患者が最も呼吸しやすい体位を維持することが重要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "陽圧換気や挿管後には、気道開存性の変化、静脈還流低下、心拍出量低下により、気道閉塞または循環虚脱が悪化することがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "背景疾患",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "小児で前縦隔腫瘤と白血球増多、末梢血芽球、リンパ節腫脹を伴う場合、T細胞性急性リンパ性白血病（T-ALL）またはTリンパ芽球性リンパ腫を重要な鑑別とする。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "T-ALLでは診断時に縦隔腫瘤を認めることがあり、縦隔腫瘤の有無自体は予後因子として確立していない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症状・危険徴候",
+      "statements": [
+        {
+          "id": "C8",
+          "text": "呼吸器症状には咳嗽、呼吸困難、stridor、嗄声があり、仰臥位での悪化は腫瘤による気道圧迫を示唆する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "座位で改善し仰臥位で急速にチアノーゼ・低酸素血症が出現する場合、体位依存性の重度気道閉塞を考え、仰臥位への移行や不要な鎮静を避ける。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "stridor、起坐呼吸、失神、上大静脈症候群の徴候、気道狭窄を伴う画像所見は、処置・麻酔時の心肺合併症リスクを高める所見である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断",
+      "statements": [
+        {
+          "id": "C11",
+          "text": "胸部エックス線で縦隔陰影の拡大を認め、呼吸困難やstridorを伴う場合は、縦隔腫瘤による気道圧迫を疑う。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "造影CTは腫瘤の部位・大きさ、気管気管支狭窄、心臓・大血管への圧迫を評価する主要な画像検査である。ただし、重症の気道閉塞では検査のために仰臥位や鎮静を強いることが危険になり得る。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "末梢血中の芽球、白血球増多、リンパ節腫脹、前縦隔腫瘤の組合せは、T-ALLまたはTリンパ芽球性リンパ腫を示唆するが、確定には血液・骨髄検査、フローサイトメトリーなどが必要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "緊急対応",
+      "statements": [
+        {
+          "id": "C14",
+          "text": "重度の低酸素血症、チアノーゼ、呼吸困難の進行を認める場合は、座位など呼吸が維持できる体位で酸素投与を行い、緊急の気道確保を準備する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "本症例のように座位・酸素投与でも低酸素血症、チアノーゼ、呼吸仕事量増加、意識障害または循環不安定が持続・進行する場合は、気管挿管による気道確保を直ちに行う段階である。一方、座位で酸素化と呼吸状態が改善し循環が安定している場合は、最適体位と自発呼吸を維持し、厳重監視下で熟練チーム、気管支鏡、外科的気道確保・ECMO等を含む救命計画を準備しながら、挿管の必要性を再評価する段階であり、仰臥位で一度悪化したことだけで無条件に即時挿管を決めない。挿管が必要な場合も、鎮静・筋弛緩・陽圧換気による悪化リスクを考慮し、熟練した麻酔・集中治療・小児科・外科チームで可能な限り自発呼吸と最適体位を維持しながら行う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC6",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "診断目的の生検や腫瘤切除を先行させると、鎮静・仰臥位・麻酔導入を契機に急性気道閉塞を来し得るため、まず呼吸・循環の安定化を優先する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "処置前に、症状、体位依存性、CT上の気管・気管支・分岐部・大血管圧迫、循環予備能を評価し、挿管後にチューブ先端を圧迫部位より遠位へ進められるか、硬性気管支鏡・外科的気道確保・体外式膜型人工肺を含む救命計画と専門チームを準備する。実際に気管支鏡や体外式膜型人工肺を使用するのは、体位調整・酸素投与・自発呼吸維持や、挿管・陽圧換気による一時的対応では酸素化または循環を維持できない、あるいは気道閉塞がチューブ先端より遠位の気管・主気管支・分岐部にあり挿管で換気を確保できない場合など、救命上必要な段階である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC6",
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "選択肢判定に必要な対比",
+      "statements": [
+        {
+          "id": "C18",
+          "text": "気管支拡張薬は気管支平滑筋収縮による喘鳴には有用だが、縦隔腫瘤による固定性の外部気道圧迫やstridorを解除する治療ではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "胸腔穿刺は胸水など胸膜腔の液体を評価・排液する処置であり、気胸、特に緊張性気胸では針・カテーテルによる脱気または胸腔ドレナージが別の適応となる。いずれも胸部画像で示された縦隔腫瘤そのものによる気管・気管支圧迫を解除する処置ではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "開胸手術は腫瘤の切除・診断目的の処置であり、急性気道閉塞に対する初期対応ではない。麻酔・仰臥位・手術操作が気道閉塞を悪化させる危険がある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "座位の継続は一時的な呼吸状態の改善に有用だが、著明な低酸素血症やチアノーゼが出現した患者を帰宅させる対応ではなく、緊急の気道・呼吸管理が必要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "気管挿管",
+      "points": "第118回D042の公式正答はB（気管挿管）である。ただし実臨床では、座位・酸素投与で改善して循環が安定している間は厳重監視下で挿管等の気道確保を準備し、低酸素血症・チアノーゼ・呼吸仕事量増加・意識または循環の悪化が持続・進行する場合に直ちに挿管へ進む。挿管時も仰臥位、鎮静、筋弛緩、陽圧換気が閉塞や循環虚脱を悪化させ得るため、体位と自発呼吸を可能な限り維持する。なお、圧迫部位がチューブ先端より遠位の気管、主気管支または分岐部にある場合、挿管に成功しても換気を確保できず、硬性気管支鏡やECMO等が必要になり得る。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC5",
+        "SRC6",
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "開胸手術",
+      "points": "腫瘤切除や診断目的の開胸手術は原因治療であり、急性呼吸不全の初期対応ではない。麻酔導入・仰臥位への変更が危険で、まず気道・呼吸・循環を安定化する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "気管支鏡・体外式膜型人工肺",
+      "points": "処置前に、体位依存性、症状、CT上の気管・気管支・分岐部・大血管圧迫と循環予備能を評価し、硬性気管支鏡・外科的気道確保・ECMOを含む救命計画と専門チームを準備する。実際の使用は、体位調整・酸素投与・自発呼吸維持または挿管・陽圧換気で酸素化・循環を維持できない場合、あるいは圧迫がチューブ先端より遠位で挿管しても換気できない場合など、救命上必要な段階に限られる。小児の症例報告は救命可能性を示すが、一般的な一律適応を確立するものではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC6",
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "胸腔穿刺",
+      "points": "胸腔穿刺は胸水など胸膜腔の液体を評価・排液する処置であり、緊張性気胸など胸膜腔の空気による病態では針・カテーテルによる脱気または胸腔ドレナージが別の適応となる。これらはいずれも縦隔腫瘤そのものによる気管・気管支圧迫を解除する処置ではない。",
+      "sourceIds": [
+        "SRC4",
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "気管支拡張薬吸入",
+      "points": "気管支平滑筋収縮による喘鳴には用いるが、腫瘤による固定性の外部圧迫性狭窄やstridorを解除しない。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "座位で帰宅",
+      "points": "座位は体位依存性閉塞を一時的に軽減し得るが、著明な低酸素血症・チアノーゼ・呼吸困難の進行例では帰宅させず、緊急気道管理を行う。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "T-ALL/Tリンパ芽球性リンパ腫",
+      "points": "小児の前縦隔腫瘤に白血球増多、末梢血芽球、リンパ節腫脹を伴う場合はT-ALLまたはTリンパ芽球性リンパ腫を考える。腫瘤そのものによる気道圧迫が、緊急時の主な問題である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第118回（2024年）の公式正答資料は厚生労働省『第118回医師国家試験正答値表』で、D042はB（気管挿管）である。問題文の臨床場面に対する試験上の正答を示す資料であり、個々の患者の挿管適応を定める診療ガイドラインではない。",
+    "第118回の出題時点（2024年）にも、小児前縦隔腫瘤では体位依存性の気道閉塞、鎮静・全身麻酔による悪化を警戒し、可能なら自発呼吸と最適体位を維持し、気管支鏡を含む救命計画を準備する考え方が公表されていた（小児レビュー、2021年；小児麻酔レビュー、2022年）。したがって、これらは出題後に新たに生じた推奨というより、出題時点の正答を実臨床の条件付き判断に具体化したものである。",
+    "現在（2026年12月）入手できた資料では、縦隔腫瘤患者の周術期管理について日本の単一の最新診療ガイドライン本文を確認できなかった。したがって、挿管時の自発呼吸維持、陽圧換気・筋弛緩への注意、ECMOを含む多職種準備は、2021〜2026年の国際的な査読レビュー、小児施設ガイドライン、および症例報告に基づく。ECMOの実際の使用条件は施設の設備・専門チーム・患者の気道閉塞および循環不全の状況に依存し、一般的な小児全体への一律適応を意味しない。",
+    "近年のレビューでは、従来の『全身麻酔下で挿管して処置する』という一律の考え方から、症状・画像によるリスク層別化、最適体位、自発呼吸の維持、硬性気管支鏡・集中治療・心臓胸部外科・ECMOを含む多職種計画へ重点が移っている。圧迫が気管分岐部または主気管支より遠位に及ぶ場合は、挿管だけで換気できないという解剖学的例外も、2021年の小児レビューおよび小児症例報告で確認できる。",
+    "T-ALLにおける縦隔腫瘤の予後的意義について、NCI PDQは縦隔腫瘤の有無および腫瘤退縮速度に予後的意義はないとしている。これは疾患全体の予後に関する記載であり、急性気道閉塞の重症度を否定するものではない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Preoperative and anesthetic management of high-risk cardiovascular complications of mediastinal masses: a narrative review",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13346010/",
+      "publisher": "AME Publications, Mediastinum",
+      "kind": "review",
+      "points": "縦隔腫瘤の鑑別、呼吸器症状、仰臥位・麻酔・筋弛緩による悪化、陽圧換気・挿管のリスク、体位と多職種管理。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Emergency application of extracorporeal membrane oxygenation in a pediatric case of sudden airway collapse due to anterior mediastinal mass: A case report and review of literature",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10198319/",
+      "publisher": "Turkish Association of Trauma and Emergency Surgery, Turkish Journal of Emergency Surgery",
+      "kind": "primary",
+      "points": "小児前縦隔腫瘤における診断・麻酔・生検後の急性気道閉塞、仰臥位による圧迫、挿管困難、ECMOによる救命例。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Childhood Acute Lymphoblastic Leukemia Treatment (PDQ®)–Health Professional Version",
+      "url": "https://www.cancer.gov/types/leukemia/hp/child-all-treatment-pdq",
+      "publisher": "National Cancer Institute, National Institutes of Health",
+      "kind": "official",
+      "points": "小児T-ALLの臨床的特徴、白血球増多・縦隔腫瘤、縦隔腫瘤の予後的意義に関する公的情報。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Thoracentesis",
+      "url": "https://www.merckmanuals.com/professional/pulmonary-disorders/mediastinal-and-pleural-disorders/thoracentesis",
+      "publisher": "Merck Manual Professional Edition",
+      "kind": "review",
+      "points": "胸腔穿刺が胸膜腔の液体貯留などを対象とする手技であること。"
+    },
+    {
+      "id": "SRC5",
+      "title": "第118回 医師国家試験 正答値表",
+      "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-01seitou.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "第118回（2024年）D042の公式正答がBであること。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Anterior mediastinal masses in children",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7808048/",
+      "publisher": "BJA Education / PubMed Central",
+      "kind": "review",
+      "points": "小児前縦隔腫瘤のリスク評価、仰臥位・麻酔による悪化、自発呼吸維持、硬性気管支鏡・ECMOの準備、気管分岐部以遠の閉塞では単肺換気等が必要になり得ること。2021年公開の小児対象レビュー。"
+    },
+    {
+      "id": "SRC7",
+      "title": "ANTERIOR MEDIASTINAL MASS: GETTING THE DIAGNOSIS GUIDELINE",
+      "url": "https://achpccg.com/wp-content/uploads/2024/02/tms-picuc-physician-anterior-mediastinal-mass-guideline.pdf",
+      "publisher": "Pediatric Critical Care guideline, Allegheny Health Network / PCCG",
+      "kind": "guideline",
+      "points": "2024年更新の小児前縦隔腫瘤診断・生検時リスク管理指針。高リスク例での全身麻酔・陽圧換気・筋弛緩への注意、挿管時の自発呼吸維持、気管支鏡・救命計画の準備。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Pneumothorax",
+      "url": "https://www.merckmanuals.com/professional/pulmonary-disorders/pleural-and-mediastinal-disorders/pneumothorax",
+      "publisher": "Merck Manual Professional Edition",
+      "kind": "review",
+      "points": "気胸、特に緊張性気胸に対する脱気・胸腔ドレナージが胸膜腔の空気を対象とすること。胸水に対する胸腔穿刺とは適応が異なる。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-10",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

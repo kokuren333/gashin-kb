@@ -1,0 +1,637 @@
+{
+  "conceptId": "primary-hyperparathyroidism",
+  "nameJa": "原発性副甲状腺機能亢進症",
+  "nameEn": "Primary Hyperparathyroidism",
+  "questionIds": [
+    "medical-115-A-073",
+    "medical-118-A-023",
+    "medical-119-A-054"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・原因・疫学",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "原発性副甲状腺機能亢進症（PHPT）は、副甲状腺自体の異常によりPTHが自律的に過剰分泌され、高カルシウム血症を来す疾患である。低Ca血症への代償としてPTHが上がる二次性とは区別する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "原因は単腺の良性腺腫が80%以上、多腺性過形成が約10%、副甲状腺癌は約1%とされる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "男女比は約1:3で閉経後女性に好発する。現在は健診等の生化学検査で偶然見つかる無症候例が多い。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "過形成・多腺病変ではMEN1やMEN2Aなどの遺伝性疾患を考える。第5回国際ワークショップは、30歳未満、多腺病変（病歴・画像）、家族歴、症候群性疾患の所見がある場合に遺伝学的評価を考慮するとしている。MEN1では副甲状腺病変が約95%に認められる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態生理：PTHの作用",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "PTHは骨吸収を促進して骨からCaとリンを血中へ動員する。持続的なPTH過剰では骨形成も連動して亢進するが、骨吸収が骨形成を上回り骨密度は低下する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "PTHは腎遠位尿細管でCa再吸収を促進する一方、近位尿細管でリン再吸収を抑制する（NaPi-II阻害）。したがって尿中リン再吸収率（%TRP）やTmP/GFRは低下し、血清リンは低値〜低正常になりやすい（正常のこともある）。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "PTHは腎の1α-水酸化酵素を刺激して活性型ビタミンD〔1,25(OH)2D〕産生を増やし、腸管からのCa・リン吸収を促進する。PHPTでは活性型ビタミンDは低下ではなく上昇〜高値の方向とされるが、個々の症例の数値は一様ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "遠位尿細管でのCa再吸収促進にもかかわらず、高Ca血症で濾過Ca量が増えるため、尿中Ca排泄量・排泄率は増加しやすい。高Ca尿症は尿路結石・腎石灰化の危険因子であるが、全例で高Ca尿症を示すわけではない。尿中Caは腎機能低下やビタミンD欠乏で低く出ることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "PTHは近位尿細管での重炭酸再吸収に作用しうるが、その根拠は主に動物・細胞データである。ヒトPHPTで典型的な酸塩基異常（アシドーシスまたはアルカローシス）は定まっておらず、判別には用いない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "骨代謝回転の亢進を反映して血清ALP（骨型ALP）は正常〜高値であり、低値が特徴ではない。ビタミンD不足・欠乏が併存するとPTH・Ca・ALPはさらに高く、リンは低くなりやすい。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical",
+      "title": "臨床像",
+      "statements": [
+        {
+          "id": "C11",
+          "text": "古典的には尿路結石・腎石灰化、骨病変・骨折、消化器症状（食欲不振・悪心・便秘・腹痛）、多尿・口渇・脱水、倦怠感や精神神経症状を呈しうるが、軽症では無症状のことが多い。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "日本内分泌外科学会ガイドライン2025は高Ca血症を、軽度（正常上限超〜上限+1mg/dL未満）、中等度（上限+1mg/dL以上〜14mg/dL未満）、高度（14mg/dL以上）に分類して用いる。副甲状腺クリーゼはPTH依存性の高度高Ca血症（>14mg/dL）に多臓器不全の徴候を伴う状態である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "症候性PHPTは線維性骨炎や骨折、慢性腎臓病、腎結石・腎石灰化など明らかな骨・腎合併症を伴う型、無症候性は生化学検査で見つかり自覚症状のない型、正Ca血症性はCa正常でPTHのみ高い型に分けられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "検査・診断",
+      "statements": [
+        {
+          "id": "C14",
+          "text": "診断は生化学的診断である。アルブミン補正Caが高値で、intact PTHが高値、または高Caにもかかわらず抑制されない正常値（不適切正常）であることを、2週間以上あけて2回確認するのが第5回国際ワークショップの定義である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "補正Caの計算は、日本では透析患者を対象とした2006年の指針でも用いられているPayne式（補正Ca(mg/dL)=実測Ca+(4−アルブミンg/dL)、Alb<4.0で補正）が基本で、米国骨代謝学会式は係数0.8を掛ける（国際WSも同式を記載）。例えば実測Ca 11.2mg/dL・アルブミン3.7g/dLなら、Payne式で11.5mg/dL、0.8式で約11.4mg/dLとなり、12.5mg/dLにはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC2",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "評価項目は補正Ca（必要時イオン化Ca）、リン、intact PTH、25(OH)D、クレアチニン/eGFR、24時間尿中Ca、骨密度、腎画像である。尿中Caの評価は、国際WSが24時間尿中Caとクレアチニンクリアランス比を用い、NICE NG132は24時間尿中Caまたはランダム比のいずれかを選ぶなど、ガイドラインにより手法の推奨が異なる。25(OH)D不足はPTHをさらに上げ、尿中Caを下げるため解釈に影響する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "骨密度は腰椎・大腿骨近位部（大腿骨頸部を含む）・橈骨遠位1/3の3部位で測る。PHPTでは皮質骨の割合が高い橈骨遠位1/3で低下が目立ちやすく、海綿骨が主体の腰椎は相対的に保たれやすい。大腿骨頸部は皮質骨と海綿骨の両方を含む部位であり、部位ごとの低下の程度は一律ではない。大腿骨頸部骨密度低値はPHPTに合致する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "頸部超音波、99mTc-MIBIシンチグラフィ、4D-CTなどの画像は診断のためではなく、手術を前提とした病変の局在診断のために行う。画像で局在がつかなくても手術候補から外れるわけではなく、経験豊富な術者が術中補助手段を使える条件で判断する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "正Ca血症性PHPTは、補正Caとイオン化Caがともに正常で、intact PTH高値が3〜6か月にわたり2回以上あり、ビタミンD欠乏・腎機能低下（eGFR<60）・サイアザイドやリチウム等の薬剤の影響を除外して診断する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "頸部超音波では、典型的な副甲状腺腺腫は通常の副甲状腺の位置（甲状腺の背側や下方）に、境界明瞭で楕円形・均一な低エコー腫瘤として描出され、極性血管（ポーラーベッセル）を伴うことが多い。甲状腺結節や甲状腺のびまん性腫大が併存すると、背側の腫大腺の同定は困難になる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "99mTc-MIBIの二相法（早期は約10〜30分、遅延は約90〜150分）では、早期像で甲状腺と腫大副甲状腺の両方に集積し、遅延像では甲状腺から洗い出される一方、副甲状腺腺腫には集積が残る。甲状腺結節に集積する例や、橋本病・バセドウ病で甲状腺全体に強く集積・遺残する例では局在が困難になる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "腎結石・腎石灰化は単純CTまたは超音波で評価する（上腹部単純CTは腎結石評価目的）。PHPT患者の約15〜20%に腎結石がみられる。4D-CTでは副甲状腺病変は動脈相で増強され、遅延相で洗い出される所見として描出されることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "differential",
+      "title": "鑑別",
+      "statements": [
+        {
+          "id": "C23",
+          "text": "家族性低カルシウム尿性高カルシウム血症（FHH）はCa感知受容体等の遺伝子異常で高Ca・PTH不適切正常を示すが、尿中Ca排泄が低い。24時間Ca/Crクリアランス比<0.01でFHHを疑う（FHHの70〜80%がこの範囲）。ただしPHPTの最大20%も<0.01を示し、FHHの最大10%は>0.02を示す。両者とも約40%は0.01〜0.02の境界域に入るため、比のみで確定せず遺伝学的評価を用いる。遺伝学的にFHHが確定した場合、手術は多くで禁忌とされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "二次性副甲状腺機能亢進症は慢性腎臓病やビタミンD欠乏など副甲状腺外の原因でPTHが代償性に上がる病態で、血清Caは低値〜正常であり、腎不全ではリン高値・活性型ビタミンD低下を伴う。PHPTの高Ca・低リン傾向と対照的である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "悪性腫瘍に伴う液性高Ca血症（HHM）は腫瘍が産生するPTHrPによる異所性ホルモン産生で、intact PTHは抑制され、1,25(OH)2Dは変動しうるが上昇しにくい。PHPT自体は副甲状腺の腺腫・過形成・癌によるもので、異所性PTH産生はきわめて稀な鑑別にとどまる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "副甲状腺機能低下症は低Ca・高リン・PTH低値〜不適切正常で、慢性経過では白内障や基底核石灰化などを合併しうる。白内障を合併しやすいのはPHPTではなく副甲状腺機能低下症（低Ca血症）側である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "骨軟化症は骨石灰化障害で、低リン血症または低Ca血症と高骨型ALP血症、骨痛・筋力低下、Looser's zone（偽骨折）を特徴とし、ビタミンD欠乏やFGF23過剰などが原因である。日本の診断マニュアルではPHPTは骨軟化症診断で除外すべき疾患に挙げられており、PHPTの骨病変は全身性骨軟化症ではなく骨密度低下・線維性骨炎である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "MEN1は副甲状腺機能亢進症（約95%）・膵消化管神経内分泌腫瘍（約59%）・下垂体前葉腫瘍（約50%）、MEN2Aは甲状腺髄様癌・褐色細胞腫・副甲状腺機能亢進症（約11%）の組み合わせである。MEN2Aで高Ca血症に関わるのは副甲状腺病変であり、甲状腺髄様癌そのものを高Ca血症の原因とする根拠はない。MEN2Bでは副甲状腺サーベイランスは不要とされる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "サイアザイド系利尿薬やリチウムは高Ca血症とPTH上昇の鑑別・増悪因子になる。副甲状腺癌では腫瘤触知、著明な高Ca・高PTH、線維性骨炎、ALP高値などが疑う手がかりになる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C30",
+          "text": "根治治療は腫大した副甲状腺の摘出術のみである（国内ガイドラインも手術を唯一の根治的治療とする）。症候性例では手術が適応となり、無症候性でも手術は治癒をもたらす選択肢として推奨される（基準は次項）。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "無症候性でも次のいずれかがあれば手術が推奨される（第5回国際ワークショップ2022）：補正Caが正常上限を1mg/dL超上回る、椎体骨折またはいずれかの部位で骨密度Tスコア≦−2.5、eGFR/クレアチニンクリアランス<60mL/min、腎結石・腎石灰化、24時間尿中Ca>250mg/日（女性）・>300mg/日（男性）、年齢<50歳。国内2025ガイドラインは、Ca上限+1mg/dL超・骨密度T<−2.5・50歳未満を推奨、eGFR<60と偶発的に見つかった腎結石を提案とし、高Ca尿症は手術適応の判断材料にしないことを提案している。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "単腺腺腫（局在診断で単腺腫大を疑う場合）では病変腺のみの摘出（minimally invasive・片側検索）を推奨し、術中PTH測定を提案する。散発性過形成の術式は症例ごとに検討し、MEN1では本邦で全摘＋胸腺舌部切除＋自家移植が普及、欧米では亜全摘が一般的である。術後6か月以内の高Ca血症は持続性、6か月を超えて出現すれば再発と定義される。術後は低Ca血症（hungry boneを含む）に注意する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "手術しない場合はCa摂取を制限せず通常の栄養推奨量（IOM基準）を守り、25(OH)D>30ng/mLを目安にビタミンD不足を補う。Ca制限やビタミンD不足はPTH分泌を刺激する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C34",
+          "text": "非手術例の薬物療法では、カルシミメティクス（シナカルセト等）が血清CaとPTHを下げるが骨密度は上げず尿中Caも変えない（国内2025）。骨密度を上げる目的ではアレンドロネートまたはデノスマブを用いうる（国際WS）。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C35",
+          "text": "副甲状腺クリーゼ（PTH依存性の高度高Ca血症＞14mg/dLに多臓器不全の徴候を伴う）では、生理食塩水を中心とした補液、カルシトニン、ゾレドロン酸などの一般的治療にカルシミメティクスを加え、Caと全身状態の安定後に病的副甲状腺摘出を行う。ループ利尿薬は十分な補液の後に用いる（文献要約）。進行性の急性腎障害を伴う高度高Ca血症では緊急透析を考慮する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": [
+        "PHPT：高Ca、リン低値〜低正常、PTH高値〜不適切正常、1,25(OH)2D上昇方向",
+        "二次性（腎不全）：Ca低値〜正常、リン高値、PTH高値、1,25(OH)2D低下",
+        "二次性（ビタミンD欠乏）：Ca低値〜正常、25(OH)D低値、PTH高値"
+      ],
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "PHPT vs 二次性副甲状腺機能亢進症"
+    },
+    {
+      "points": [
+        "ともに高Ca＋PTH不適切正常",
+        "PHPT：尿中Ca排泄増加しやすい、結石・骨病変あり",
+        "FHH：尿中Ca排泄低下。24時間Ca/Crクリアランス比<0.01でFHHを疑う（FHHの70〜80%がこの範囲）。ただしPHPTの最大20%も<0.01、FHHの最大10%は>0.02、両者とも約40%は0.01〜0.02の境界域",
+        "FHH：通常無症状、若年・家族歴が手掛かり。遺伝学的にFHHが確定すれば手術は多くで禁忌。NICE NG132は尿中Ca評価に24時間尿中Caまたはランダム比のいずれかを選択肢とする"
+      ],
+      "sourceIds": [
+        "SRC2",
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "PHPT vs FHH"
+    },
+    {
+      "points": [
+        "PHPT：副甲状腺腺腫等からPTH自体が過剰、intact PTH高値、1,25(OH)2D上昇方向、経過は緩徐",
+        "HHM：腫瘍の異所性PTHrP産生、intact PTH抑制、1,25(OH)2Dは上昇しにくい、進行癌で急速"
+      ],
+      "sourceIds": [
+        "SRC8",
+        "SRC2"
+      ],
+      "topic": "PHPT vs 悪性腫瘍の液性高Ca血症（PTHrP）"
+    },
+    {
+      "points": [
+        "PHPT：高Ca、低リン傾向、PTH高値、結石・骨密度低下",
+        "副甲状腺機能低下症：低Ca、高リン、PTH低値。慢性経過で白内障（報告例で約50%）や基底核石灰化を合併しうる"
+      ],
+      "sourceIds": [
+        "SRC6",
+        "SRC1"
+      ],
+      "topic": "PHPT vs 副甲状腺機能低下症"
+    },
+    {
+      "points": [
+        "PHPT：皮質骨優位の骨密度低下、重症では線維性骨炎・褐色腫・骨膜下吸収、ALP正常〜高値",
+        "骨軟化症：石灰化障害、低リンまたは低Ca、高骨型ALP、骨痛・筋力低下、Looser's zone",
+        "骨粗鬆症：骨量低下だがCa・リン・ALP・PTHは通常正常"
+      ],
+      "sourceIds": [
+        "SRC2",
+        "SRC7"
+      ],
+      "topic": "PHPTの骨病変 vs 骨軟化症 vs 骨粗鬆症"
+    },
+    {
+      "points": [
+        "PTHの遠位尿細管作用はCa再吸収促進だが、濾過量増加が勝つためPHPTでは尿中Ca排泄は増加しやすい",
+        "尿中Ca減少はFHH、サイアザイド・リチウム投与（尿中Ca測定の信頼性低下）、ビタミンD欠乏・CKDを考える"
+      ],
+      "sourceIds": [
+        "SRC2",
+        "SRC5",
+        "SRC1"
+      ],
+      "topic": "尿中Caの向き"
+    },
+    {
+      "points": [
+        "PTH過剰：近位尿細管リン再吸収抑制（NaPi-II阻害）→%TRP・TmP/GFR低下→血清リン低下方向",
+        "%TRP上昇はPTH不足（副甲状腺機能低下症）側の所見"
+      ],
+      "sourceIds": [
+        "SRC5",
+        "SRC6"
+      ],
+      "topic": "リンの向き（%TRP）"
+    },
+    {
+      "points": [
+        "PHPT：PTHが1α-水酸化酵素を刺激し1,25(OH)2D上昇方向",
+        "腎不全の二次性・HHM：1,25(OH)2D低下〜上昇しにくい",
+        "ビタミンD欠乏の判定は1,25(OH)2Dではなく25(OH)D低値で行う"
+      ],
+      "sourceIds": [
+        "SRC5",
+        "SRC8",
+        "SRC1"
+      ],
+      "topic": "活性型ビタミンDの向き"
+    },
+    {
+      "points": [
+        "PTHの近位尿細管への作用（NHE3抑制による重炭酸再吸収低下など）は動物・細胞データが中心",
+        "ヒトPHPTの酸塩基異常は典型像が定まっておらず、代謝性アルカローシスを判別根拠としない"
+      ],
+      "sourceIds": [
+        "SRC5"
+      ],
+      "topic": "酸塩基平衡"
+    },
+    {
+      "points": [
+        "MEN1：PHPT約95%（多腺・過形成優位）、膵消化管神経内分泌腫瘍約59%、下垂体前葉腫瘍約50%",
+        "MEN2A：甲状腺髄様癌＋褐色細胞腫＋PHPT（約11%、多腺、過形成優位）。MEN2Aで高Ca血症に関わるのは副甲状腺病変",
+        "MEN2B：副甲状腺サーベイランスは不要とされる"
+      ],
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "MEN1 vs MEN2A（MEN2B含む）"
+    },
+    {
+      "points": [
+        "腺腫：単腺、80%以上、病変腺摘出（単腺病変を疑う場合は片側のminimally invasive手術を推奨）",
+        "過形成：多腺、約10%、MENに多い、術式は症例ごと（MEN1では本邦で全摘＋胸腺舌部切除＋自家移植が普及）",
+        "癌：約1%、血清Ca 12〜14mg/dL超・PTH正常上限4倍超またはintact PTH 560pg/mL超、線維性骨炎・触知腫瘤・不整形の腫瘤で疑う。病理診断が基準"
+      ],
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "腺腫 vs 過形成 vs 癌"
+    },
+    {
+      "points": [
+        "超音波・MIBI・4D-CTは局在診断用であり、存在診断はCaとPTHの生化学で行う",
+        "画像陰性でもPHPTは否定されず、経験豊富な術者が術中補助手段を使える条件で手術候補にしうる"
+      ],
+      "sourceIds": [
+        "SRC2",
+        "SRC1"
+      ],
+      "topic": "画像の役割"
+    },
+    {
+      "points": [
+        "腫瘤3cm・血清Ca 13.2mg/dLの組み合わせは、Caが12〜14mg/dLの境界域にあるためCa単独では癌と判定できない",
+        "癌を強く示唆する所見（触知腫瘤、線維性骨炎、不整形の腫瘤、PTH正常上限4倍超）の有無と病理診断で腺腫と区別する"
+      ],
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "副甲状腺癌 vs 腺腫（腫瘤径3cm・Ca 13.2の組み合わせ）"
+    }
+  ],
+  "eraConsiderations": [
+    "第111〜120回（2017〜2026年）の出題期間中、国際基準は第4回国際ワークショップ（2014年）から第5回（2022年）へ移行した。第115回時点では第4回基準が現行で、第118・119回時点では第5回基準が現行である。",
+    "無症候性PHPTの手術基準のうち尿中Caは、第4回では24時間尿中Ca>400mg/日かつ結石リスク増加を伴う場合（S1本文の記載）、第5回（2022年）では女性>250mg/日・男性>300mg/日へ改訂された。Ca>正常上限+1mg/dL、Tスコア≦−2.5、eGFR<60、年齢<50歳の骨格・腎・年齢基準は概ね継続している。",
+    "日本では長くPHPT単独の国内ガイドラインがなく国際ワークショップ基準が参照されてきた。日本内分泌外科学会「副甲状腺機能亢進症診療ガイドライン2025」は2025年5月に公開された（PDF作成日2025-05-16）。そのため第115・118回の出題時点は当然、第119回（2025年2月実施）の時点でも国内ガイドラインは未公開で、以後が参照対象となる。",
+    "国内2025と第5回国際WSの手術基準には相違がある。高Ca尿症は国内では手術適応の判断材料にしないことを提案（国際WSは基準の一つ）、骨密度は国内T<−2.5・国際T≤−2.5、eGFR低下は国内では提案・国際では推奨。出題で基準を問われた場合は版を明示する。",
+    "補正Ca式は日本では係数1のPayne式（透析指針2006年版での記載）、米国では係数0.8の式（国際WSの記載）が併用されてきた。どちらの式でも第115回の補正Caは約11.4〜11.5mg/dLで結論は変わらない。",
+    "シナカルセトは2014年から、エボカルセトは2019年から日本でPHPTに保険適用となった（S1本文）。カルシミメティクスはCaを下げるが骨密度を上げないという位置づけは出題期間を通じて一貫している。",
+    "AAESガイドライン（2016年、JAMA Surg）は国内ガイドラインの参考文献に掲載されている。NICE NG132（2019年）は推奨1.2.2で尿中Ca評価の方法を選択肢として示す。いずれも出題期間を通じて参照可能だった。手術が唯一の根治治療である点、画像は局在診断用である点は期間を通じて不変である。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "副甲状腺機能亢進症診療ガイドライン2025",
+      "url": "https://jaes.umin.jp/files/news20250519.pdf",
+      "publisher": "日本内分泌外科学会",
+      "kind": "guideline",
+      "points": [
+        "本文PDF（329頁、日本内分泌外科学会、2025年5月公開）",
+        "CQ3-1〜3-2-8の手術推奨（Ca>上限+1推奨、T<−2.5推奨、50歳未満推奨、eGFR<60提案、腎結石提案、高Ca尿症は判断材料にしない提案）",
+        "高Ca血症の重症度分類（軽度・中等度・高度14mg/dL）",
+        "副甲状腺クリーゼCQ5（補液・カルシトニン・ゾレドロン酸・カルシミメティクス・緊急透析）",
+        "局在診断（US第一選択、MIBI washout、4D-CT、画像陰性の扱い）",
+        "遺伝性PHPT（MEN1 PHPT94.4%、MEN2A PHPT11%、MEN2Bの扱い）",
+        "副甲状腺癌の血液所見カットオフ（Ca 12〜14、PTH正常上限4倍・560pg/mL）",
+        "FHH鑑別（24h-CCCR）、シナカルセト2014年・エボカルセト2019年の保険適用"
+      ]
+    },
+    {
+      "id": "SRC2",
+      "title": "Evaluation and Management of Primary Hyperparathyroidism: Summary Statement and Guidelines from the Fifth International Workshop (J Bone Miner Res 2022;37:2293-2314)",
+      "url": "https://eprints.whiterose.ac.uk/207937/1/J%20of%20Bone%20%20%20Mineral%20Res%20-%202022%20-%20Bilezikian%20-%20Evaluation%20and%20Management%20of%20Primary%20Hyperparathyroidism%20%20Summary%20Statement.pdf",
+      "publisher": "American Society for Bone and Mineral Research",
+      "kind": "guideline",
+      "points": [
+        "診断定義（補正Ca高値＋PTH高値/不適切正常を2週間以上あけて2回）",
+        "1.3 正Ca血症性PHPT：3〜6か月で2回以上、二次性を除外",
+        "FHH比：<0.01で70〜80%、PHPTの最大20%が<0.01、FHHの最大10%が>0.02、約40%が0.01〜0.02",
+        "手術基準（Ca>ULN+1、T≤−2.5、eGFR<60、腎結石、尿中Ca 250/300、年齢<50）",
+        "3部位DXA（腰椎・大腿骨・橈骨遠位1/3）と皮質骨優位の骨密度低下パターン",
+        "画像は局在診断用（超音波・MIBI・4D-CT）",
+        "非手術管理（25(OH)D>30ng/mL、Ca摂取はIOM基準、アレンドロネート/デノスマブ）"
+      ]
+    },
+    {
+      "id": "SRC3",
+      "title": "Hyperparathyroidism (primary): diagnosis, assessment and initial management (NICE guideline NG132, 2019)",
+      "url": "https://www.nice.org.uk/guidance/ng132/chapter/Recommendations",
+      "publisher": "National Institute for Health and Care Excellence",
+      "kind": "guideline",
+      "points": [
+        "推奨1.2.1：PHPTが疑われる場合のビタミンD測定",
+        "推奨1.2.2：FHH除外のための尿中Ca評価（24時間尿中Ca・ランダムCa/Cr比・ランダムCa/Cr clearance比のいずれか）",
+        "推奨1.2.3：診断確定後の評価（eGFR/Cr、腰椎・橈骨遠位・股関節のDXA、腎超音波）"
+      ]
+    },
+    {
+      "id": "SRC4",
+      "title": "透析患者における二次性副甲状腺機能亢進症治療ガイドライン（透析会誌 39(10):1435-1455, 2006）",
+      "url": "https://www.jsdt.or.jp/tools/file/download.cgi/7/pdf6.pdf",
+      "publisher": "日本透析医学会",
+      "kind": "guideline",
+      "points": [
+        "Payne式：補正Ca=実測Ca+(4−Alb)（Alb<4.0のみ補正）",
+        "米国骨代謝学会式は係数0.8であることの記載",
+        "適用範囲：透析患者の二次性副甲状腺機能亢進症（2006年版）。非透析PHPTへの適用は同式の一般的使用に限る"
+      ]
+    },
+    {
+      "id": "SRC5",
+      "title": "Lee JJ, Plain A, Beggs MR, et al. Effects of phospho- and calciotropic hormones on electrolyte transport in the proximal tubule. F1000Research 2017, 6(F1000 Faculty Rev):1797",
+      "url": "https://f1000research.com/articles/6-1797/v1",
+      "publisher": "F1000Research",
+      "kind": "review",
+      "points": [
+        "PTHの腎作用：遠位Ca再吸収促進、近位NaPi-II阻害によるリン排泄増加",
+        "PTHによる1α-水酸化酵素刺激と1,25(OH)2D産生",
+        "PTHのNHE3抑制と重炭酸再吸収への作用は動物・細胞データ中心（アルカリ尿の報告を含む）"
+      ]
+    },
+    {
+      "id": "SRC6",
+      "title": "Standards of care for hypoparathyroidism in adults: a Canadian and International Consensus (Eur J Endocrinol 2018;180(3):P1-P22)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6365672/",
+      "publisher": "European Journal of Endocrinology",
+      "kind": "guideline",
+      "points": [
+        "副甲状腺機能低下症は低Ca・高リン・PTH低値",
+        "慢性副甲状腺機能低下症の白内障（報告約50%）・基底核石灰化",
+        "MEN・PHPTとの比較の基礎情報"
+      ]
+    },
+    {
+      "id": "SRC7",
+      "title": "くる病・骨軟化症の診断マニュアル（2015）",
+      "url": "https://jsbmr.umin.jp/guide/pdf/ricketsmanual2015.pdf",
+      "publisher": "日本内分泌学会・日本骨代謝学会",
+      "kind": "society",
+      "points": [
+        "骨軟化症は石灰化障害、低リン/低Ca＋高骨型ALP、Looser's zone",
+        "除外すべき疾患にPHPTが含まれる（くる病・骨軟化症の診断マニュアル）"
+      ]
+    },
+    {
+      "id": "SRC8",
+      "title": "Cancer-related hypercalcemia and potential treatments (Front Endocrinol 2023;14:1039490)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10073684/",
+      "publisher": "Frontiers in Endocrinology",
+      "kind": "review",
+      "points": [
+        "HHMは腫瘍産生PTHrPが最多機序",
+        "intact PTH抑制、PTHrPは1,25(OH)2D産生を刺激しにくい",
+        "進行癌で多い"
+      ]
+    },
+    {
+      "id": "SRC9",
+      "title": "Preoperative Localization for Primary Hyperparathyroidism: A Clinical Review (Biomedicines 2021;9(4):390)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8067482/",
+      "publisher": "Biomedicines (MDPI)",
+      "kind": "review",
+      "points": [
+        "超音波：典型的な副甲状腺腺腫は境界明瞭・楕円形・均一な低エコー腫瘤で、極性血管を伴う",
+        "MIBI二相法：早期10〜30分・遅延90〜150分、甲状腺からの洗い出しと腺腫への残存",
+        "4D-CT：動脈相での増強と遅延相での洗い出し（症例図の所見）"
+      ]
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11); 監査指摘の補完 claude-haiku-5-5 (2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（監査指摘を一次資料で再確認済み。人間による検証は未実施）"
+}

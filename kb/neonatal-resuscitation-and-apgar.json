@@ -1,0 +1,550 @@
+{
+  "conceptId": "neonatal-resuscitation-and-apgar",
+  "nameJa": "新生児蘇生とApgarスコア",
+  "nameEn": "Neonatal Resuscitation and Apgar Score",
+  "questionIds": [
+    "medical-111-E-058",
+    "medical-112-D-038",
+    "medical-112-F-057",
+    "medical-113-F-059",
+    "medical-114-E-027",
+    "medical-117-F-036",
+    "medical-120-D-038"
+  ],
+  "sections": [
+    {
+      "type": "apgar_scoring",
+      "title": "Apgarスコアの採点",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "Apgarスコアは皮膚色・心拍数・刺激に対する反応（反射の興奮性）・筋緊張・呼吸の5項目を各0〜2点で採点し、出生後1分と5分に記録する。5分値が7点未満なら20分まで5分ごとに繰り返す。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "心拍数は、聴取できなければ0点、100/分未満は1点、100/分以上は2点である。6秒間に12回なら12×10＝120/分で2点になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "呼吸は、無呼吸0点、弱い・不規則な呼吸や弱い啼泣1点、良好な呼吸・強い啼泣2点である。採点は呼吸数そのものより呼吸努力と啼泣で決まるため、呼吸数70/分でも有効な自発呼吸があれば2点になりうるが、多呼吸自体は呼吸障害として別に評価する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "筋緊張は、だらりとして無力なら0点、四肢の屈曲が少しあれば1点、活発に動かせば2点である。刺激に対する反応は、無反応0点、顔をしかめるだけなら1点、泣く・咳・くしゃみなどの強い反応なら2点である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "皮膚色は、全身チアノーゼまたは蒼白0点、体幹はピンク色で四肢末梢だけ青い場合1点、全身ピンク色2点である。皮膚に付着した胎便は皮膚色の項目ではなく、暗紫色の全身チアノーゼがあれば0点である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "第113回F-059の5分値は、全身チアノーゼ0点、心拍140/分2点、呼吸2点、強い咳嗽反射2点、手足をバタバタ動かす筋緊張2点で合計8点である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "第117回F-036の1分値は、心拍120/分2点、強い啼泣2点、活発な四肢運動2点、咳嗽反射2点、全身暗紫色0点で合計8点である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "apgar_interpretation",
+      "title": "Apgarスコアの解釈と限界",
+      "statements": [
+        {
+          "id": "C8",
+          "text": "正期産・後期早産児の5分Apgarスコアは7〜10点が安心できる範囲、4〜6点が中等度異常、0〜3点が低値とされる。1分値と5分値の変化は蘇生への反応の指標になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "Apgarスコアはその時点の生理状態と蘇生への反応を表す略記であり、個々の児の死亡や神経学的転帰・今後の発達を予測するために用いてはならない。低値でも大半は脳性麻痺にならず、5分値が良好でも正常発達は保証されない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "Apgarスコア単独で仮死（asphyxia）を診断したり、蘇生の要否・手順・開始時期を決めたりしない。蘇生は1分スコアの採点を待たず、呼吸と心拍の評価で開始する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "スコアは在胎週数・出生体重、母体への鎮静薬・麻酔、先天異常、外傷、感染、循環血液量減少や蘇生処置そのものに影響される。蘇生中に付けたスコアは自発呼吸している児のスコアと同等ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "第111回E-058で5分後に全身ピンク色、心拍140/分、強く泣き四肢をよく動かす所見は、その時点で酸素化と末梢循環が良好であることを示す。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "5分時点でピンク色でも呼吸器疾患や先天性心疾患は否定できない。新生児一過性多呼吸・呼吸窮迫症候群・胎便吸引症候群などは経過で明らかになり、先天性心疾患の児も出生直後は元気に見えることがあるため、呼吸観察・SpO2・診察や必要に応じ心エコーで評価する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "ncpr_initial_ventilation",
+      "title": "NCPRの初期処置と人工呼吸",
+      "statements": [
+        {
+          "id": "C14",
+          "text": "蘇生が必要な児では、保温、気道確保の体位、皮膚乾燥と刺激、必要時の気道吸引を出生後60秒以内の初期処置として行い、概ね30秒後に呼吸と心拍で評価する。ルーチンの口腔・鼻腔吸引や胎便混濁児へのルーチンの気管内吸引は行わない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "初期処置後も自発呼吸がない（喘ぎ呼吸を含む）か心拍が100/分未満なら、バッグバルブマスクなどによる人工呼吸（陽圧換気）を遅滞なく開始する。回数は40〜60/分で、正期産・正期産に近い児では空気で開始し、胸の上がりと心拍の上昇で有効性を確認する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "人工呼吸の適応は「無呼吸または心拍100/分未満」のどちらか一方でよい。第114回E-027のように心拍110/分でも30秒時点で自発呼吸がなければ、まずバッグバルブマスクによる人工呼吸を行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "第112回D-038のように心拍60/分で無呼吸・無反応の児に30秒時点で自発呼吸がなければ、足底・背部刺激の継続ではなくバッグバルブマスク換気を開始する。刺激は初期処置の一部であり、人工呼吸開始を遅らせる理由にならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "CPAPは、自発呼吸があり心拍100/分以上で、努力呼吸またはチアノーゼ（酸素化不良）がある安定化の流れで、SpO2モニターを付けて必要時に用いる。無呼吸の児の換気の代わりにはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "気管挿管はマスク換気が有効なら最初に行う処置ではない。換気が適切でない場合はマスクの密着・体位・換気圧などを是正し、それでも有効な換気が得られない場合や胸骨圧迫・薬物投与が必要な場合に代替エアウェイとして検討する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "目標SpO2の目安は生後1分60％以上、3分70％以上、5分80％以上、10分90％以上であり、酸素はSpO2を見て調節する。チアノーゼの見え方は還元型ヘモグロビン濃度に左右され、全身チアノーゼと酸素化不良は同義ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "ncpr_compressions_drugs_recovery",
+      "title": "胸骨圧迫・薬物・回復の順序",
+      "statements": [
+        {
+          "id": "C21",
+          "text": "胸骨圧迫は、有効な人工呼吸を30秒以上行っても心拍が60/分未満の場合に、酸素を用いた人工呼吸と連動して開始する。比は胸骨圧迫3：人工呼吸1で、1分間に圧迫90回・換気30回が目安である。換気が不適切なら圧迫へ進まず、まず有効な換気を確保する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "心拍60/分ちょうどで、まだ有効な人工呼吸を行っていない段階では胸骨圧迫から始めない。新生児蘇生の中心は肺の膨張と換気であり、心拍数の上昇が有効な換気と蘇生への反応の最も重要な指標である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "有効な人工呼吸と胸骨圧迫でも心拍60/分未満が続けばアドレナリン投与を検討し、静脈内投与0.01〜0.03 mg/kgが第一選択である。換気と圧迫を中断してまで行う処置ではなく、人工呼吸の前に投与する薬でもない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "静脈路確保は、人工呼吸と胸骨圧迫に反応せずアドレナリンや容量負荷が必要な場合の経路として行い、臍帯静脈が推奨される。無呼吸児で静脈路確保を人工呼吸より優先しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "生理食塩液などの循環血液量増量は、失血が疑われ蘇生に反応しない場合に10 mL/kgを5〜10分かけて静脈内投与する。出血の根拠がない児へのルーチンの容量負荷や、人工呼吸前の投与は行わない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "Apgarスコア0点から蘇生で回復する過程では、まず心拍が出現・上昇して心拍の項目が1点以上になり、呼吸・筋緊張・反射の回復が続き、皮膚色のピンク化は遅れやすい。したがって最初に1点以上になる項目は心拍である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "心拍が60/分以上に回復したら胸骨圧迫を中止して人工呼吸に戻り、心拍100/分以上と自発呼吸の確立を目指して評価を続ける。反応が悪い場合はまず換気の有効性を再確認し、気胸・失血・先天性心疾患などの原因も検索する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "hie_hypothermia_differentials",
+      "title": "低酸素性虚血性脳症と低体温療法・鑑別治療",
+      "statements": [
+        {
+          "id": "C28",
+          "text": "新生児低体温療法の日本基準Aは、在胎36週以上で、生後10分のApgarスコア5点以下、10分以上の持続的蘇生、生後60分以内の血液ガスpH 7.0未満、base deficit 16 mmol/L以上のいずれかを満たすことである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "基準Bは中等症から重症の脳症で、意識障害（傾眠・鈍麻・昏睡）に加え、筋緊張低下、異常反射、吸啜の低下・消失、臨床的けいれんのいずれかを認めることである。基準A・Bを満たせば、可能であればaEEGでも評価する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "除外基準には、冷却開始時点で生後6時間超、在胎36週未満、出生体重1,800 g未満、大きな奇形、必要な体制が整えられない場合などがある。適応児は標準プロトコールに従い生後6時間以内に開始できる施設で治療する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "第120回D-038は在胎39週5日・3,300 g、Apgarスコア1点（1分）・3点（5分）・5点（10分）、臍帯動脈血pH 6.9、傾眠・筋緊張低下・吸啜消失があり、生後30分時点で基準A・Bを満たすため低体温療法が適切である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "交換輸血は重症高ビリルビン血症や溶血性疾患などでビリルビン・抗体を除去する治療であり、HIEそのものの治療ではない。一酸化窒素吸入は肺高血圧を伴う低酸素性呼吸不全（新生児遷延性肺高血圧症など）で酸素化を改善する治療であり、FiO2 0.3でSpO2 96％の本症例の主治療ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "胸腔ドレナージは、換気や循環を障害する気胸・緊張性気胸や有意な胸水などに対する処置であり、気胸所見のないHIEには行わない。肺サーファクタント気管内投与はサーファクタント欠乏による呼吸窮迫症候群（主に早産児）が対象であり、正期産のHIEで努力呼吸があるだけでは適応にならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9",
+            "SRC11",
+            "SRC7"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "人工呼吸 vs CPAP",
+      "points": "無呼吸・喘ぎ呼吸または心拍100/分未満では人工呼吸。自発呼吸があり心拍100/分以上で努力呼吸・チアノーゼがある場合にCPAPを検討する。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "人工呼吸 vs 皮膚刺激の継続",
+      "points": "乾燥・刺激は初期処置。30秒時点で無呼吸なら刺激を続けて様子を見ず、バッグバルブマスク換気へ進む。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "心拍100/分未満 vs 60/分未満",
+      "points": "100/分未満は人工呼吸開始の閾値。60/分未満は有効な人工呼吸を30秒以上行っても続く場合に胸骨圧迫を追加する閾値。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "胸骨圧迫の前後",
+      "points": "まず有効な換気を確保する。換気不十分なまま圧迫しても肺が膨らまず、心拍回復につながらない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "アドレナリン vs 生理食塩液",
+      "points": "アドレナリンは換気＋圧迫でも心拍60/分未満の場合。生理食塩液の容量負荷は失血が疑われ反応しない場合で、どちらも人工呼吸より先ではない。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "バッグバルブマスク vs 気管挿管",
+      "points": "まずマスク換気。密着・体位・圧を是正しても換気できない場合や圧迫・薬物が必要な場合に挿管を検討する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "皮膚色0点・1点・2点",
+      "points": "全身チアノーゼ・蒼白0点、体幹ピンクで四肢末梢のみ青い1点、全身ピンク2点。胎便の付着は採点項目ではない。",
+      "sourceIds": [
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "心拍の数え方",
+      "points": "6秒間の回数を10倍する。12回なら120/分で2点、80/分なら1点、140/分なら2点。",
+      "sourceIds": [
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "呼吸数 vs 呼吸努力",
+      "points": "Apgarの呼吸は努力と啼泣で採点する。呼吸数70/分の多呼吸は呼吸障害の評価対象だが、それだけで呼吸項目が減点されるわけではない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "筋緊張・反射の1点 vs 2点",
+      "points": "顔をしかめるだけ・少し屈曲するだけは1点。強く泣く・咳をする、活発に動かす場合は2点、だらりとして無反応は0点。",
+      "sourceIds": [
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "5分値良好 vs 疾患の否定",
+      "points": "全身ピンクで心拍140/分ならその時点の酸素化・末梢循環は良好。しかし呼吸器疾患・先天性心疾患の否定や正常発達の保証にはならない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC10"
+      ]
+    },
+    {
+      "topic": "Apgarスコア vs 蘇生の判断",
+      "points": "スコアは状態と反応の記録であり、蘇生開始を1分まで待つ根拠にしない。判断は呼吸と心拍で行う。",
+      "sourceIds": [
+        "SRC3",
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "回復順序：心拍 vs 皮膚色",
+      "points": "有効な換気への反応はまず心拍上昇として現れ、皮膚色の改善は遅れる。Apgar 0点から最初に1点以上になるのは心拍。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "低体温療法 vs 他の新生児治療",
+      "points": "在胎36週以上・重度アシドーシスや10分Apgar 5点以下・中等症以上の脳症では6時間以内の低体温療法。交換輸血は重症高ビリルビン血症、iNOは肺高血圧を伴う低酸素性呼吸不全、ドレナージは気胸等、サーファクタントはRDSが対象。",
+      "sourceIds": [
+        "SRC5",
+        "SRC7",
+        "SRC8",
+        "SRC9",
+        "SRC11"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第111回（2017年）・第112回（2018年）・第113回（2019年）はJRC蘇生ガイドライン2015（NCPR 2015）時代、第114回（2020年）は2020年版公表前後の時期にあたる。JRC 2020はNCPRアルゴリズムについて2015年版から本質的な変更は行わなかったと明記しており、無呼吸または心拍100/分未満で人工呼吸、有効な換気後も心拍60/分未満で胸骨圧迫という骨格は全期間共通である。",
+    "2020年版での主な表記変更は、安定化の流れで努力呼吸またはチアノーゼのどちらか一方でもCPAP・酸素投与の評価に進むこと、胸骨圧迫時の酸素投与の明記、アドレナリンの独立表記などであり、無呼吸児にCPAPではなく人工呼吸を行う判断は変わらない。第117回（2023年）・第120回（2026年）は2020年版の時代である。",
+    "Apgarスコアの5項目・1分と5分の記録・個々の転帰を予測しないという位置づけは、AAP/ACOGの2015年Committee Opinion No. 644でも従来どおりであり、111〜120回を通じて採点法と解釈の限界は変わっていない。",
+    "新生児低体温療法の日本のエントリー基準（在胎36週以上、10分Apgar 5点以下やpH 7.0未満などの基準A、中等症以上の脳症の基準B、生後6時間以内開始、出生体重1,800 g未満などの除外）はCONSENSUS2010に基づく実践マニュアル以来の標準プロトコールとしてレジストリでも遵守されており、第120回の症例判定はこの基準で一貫する。",
+    "胎便混濁児へのルーチンの気管内吸引は2015年以降推奨されず2020年版でもルーチンの直接喉頭展開を行わない方向が強まったが、本概念の出題（皮膚への胎便付着、吸引による咳嗽反射の確認）では採点・蘇生手順の結論に影響しない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "JRC蘇生ガイドライン2020 第4章 新生児の蘇生（NCPR）",
+      "url": "https://www.jrc-cpr.org/wp-content/uploads/2022/07/JRC_0231-0263_Neo.pdf",
+      "publisher": "日本蘇生協議会（JRC）",
+      "kind": "guideline",
+      "points": "NCPRアルゴリズム2020、初期処置、無呼吸または心拍100/分未満で人工呼吸40〜60/分、有効な換気30秒後も心拍60/分未満で胸骨圧迫3:1、アドレナリン静注0.01〜0.03mg/kg、失血時の生理食塩液10mL/kg、CPAPは自発呼吸あり心拍100/分以上、目標SpO2 1分60％・3分70％・5分80％・10分90％、在胎36週以上の中等度〜重度HIEで低体温療法検討。2015年版から本質的変更なしと明記"
+    },
+    {
+      "id": "SRC2",
+      "title": "Part 5: Neonatal Resuscitation: 2020 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care",
+      "url": "https://www.ahajournals.org/doi/abs/10.1161/CIR.0000000000000902",
+      "publisher": "American Heart Association / American Academy of Pediatrics (Circulation)",
+      "kind": "guideline",
+      "points": "肺の膨張と換気が最優先、心拍数の上昇が有効な換気と蘇生への反応の最も重要な指標、換気是正後の心拍反応不良で胸骨圧迫、圧迫への反応不良で静注アドレナリン、失血が疑われれば容量負荷"
+    },
+    {
+      "id": "SRC3",
+      "title": "Committee Opinion No. 644: The Apgar Score",
+      "url": "https://journals.lww.com/greenjournal/fulltext/10.1097/aog.0000000000001108~committee-opinion-no-644-the-apgar-score",
+      "publisher": "American College of Obstetricians and Gynecologists / American Academy of Pediatrics (Obstetrics & Gynecology)",
+      "kind": "society",
+      "points": "5項目各0〜2点、1分・5分に記録し7点未満は20分まで5分ごと、5分値7〜10安心・4〜6中等度異常・0〜3低値、個々の死亡・神経転帰を予測しない、単独で仮死と診断しない、蘇生手順を決めるものではなく1分スコア前に蘇生開始、影響因子と限界"
+    },
+    {
+      "id": "SRC4",
+      "title": "The Apgar Score",
+      "url": "https://publications.aap.org/pediatrics/article/117/4/1444/70944/The-Apgar-Score?autologincheck=redirected",
+      "publisher": "American Academy of Pediatrics (Pediatrics)",
+      "kind": "society",
+      "points": "Apgarスコアは状態と蘇生への反応の略記、神経転帰予測への誤用、仮死診断には単独で不十分、蘇生中のスコアは自発呼吸児と同等でない、5分値とその変化が反応の指標"
+    },
+    {
+      "id": "SRC5",
+      "title": "CONSENSUS2010に基づく新生児低体温療法実践マニュアル 訂正（エントリー基準フローチャート）",
+      "url": "https://tokyo-igakusha.co.jp/asset/errata/0569-5H23.pdf",
+      "publisher": "東京医学社",
+      "kind": "manual",
+      "points": "基準A：在胎36週以上かつ10分Apgar 5点以下・10分以上の持続的蘇生・60分以内pH 7.0未満・base deficit 16mmol/L以上のいずれか。基準B：意識障害＋筋緊張低下・異常反射・吸啜低下消失・けいれんのいずれか。aEEG評価が望ましい。除外：生後6時間超、在胎36週未満、出生体重1,800g未満、大きな奇形、体制不足など"
+    },
+    {
+      "id": "SRC6",
+      "title": "Therapeutic hypothermia for neonatal encephalopathy: a report from the first 3 years of the Baby Cooling Registry of Japan",
+      "url": "https://www.natureasia.com/ja-jp/srep/abstracts/84374",
+      "publisher": "Scientific Reports / Nature Portfolio",
+      "kind": "registry",
+      "points": "日本レジストリ485例の96.5％が在胎36週以上、99.4％が出生体重1,800g以上、標準冷却プロトコールが遵守されていたこと、中等度〜重度新生児脳症への低体温療法の位置づけ"
+    },
+    {
+      "id": "SRC7",
+      "title": "日本産科婦人科学会雑誌第64巻第3号 研修コーナー（異常新生児）",
+      "url": "https://fa.kyorin.co.jp/jsog/readPDF.php?file=64/3/06403N0051.pdf",
+      "publisher": "日本産科婦人科学会",
+      "kind": "society",
+      "points": "呼吸窮迫症候群は肺サーファクタント不足で人工サーファクタント投与、新生児黄疸の治療に光線療法・交換輸血、中心性チアノーゼの鑑別に胎便吸引症候群・先天性心疾患など"
+    },
+    {
+      "id": "SRC8",
+      "title": "When to say no to inhaled nitric oxide in neonates?",
+      "url": "https://pmc.ncbi.nlm.nih.gov:443/articles/PMC11867762/",
+      "publisher": "Seminars in Fetal and Neonatal Medicine / PMC",
+      "kind": "review",
+      "points": "吸入一酸化窒素は在胎34週超の正期産・近正期産児で、肺高血圧の臨床的・心エコー的根拠を伴う低酸素性呼吸不全が適応。肺高血圧のない肺実質疾患へのルーチン使用は推奨されない"
+    },
+    {
+      "id": "SRC9",
+      "title": "Predictors of chest drainage of pneumothorax in neonates",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7326378/",
+      "publisher": "Brazilian Journal of Medical and Biological Research / PMC",
+      "kind": "review",
+      "points": "新生児気胸に対する胸腔ドレナージの予測因子、大きな緊張性気胸は胸腔内圧上昇と心拍出量低下を来すこと、呼吸窮迫や血液ガス悪化時の穿刺・ドレーン検討"
+    },
+    {
+      "id": "SRC10",
+      "title": "Congenital Heart Disease: Expanding Newborn Screening Guidelines",
+      "url": "https://www.heart.org/en/-/media/Files/About-Us/Policy-Research/Fact-Sheets/CVD-Management/CHD-Newborn-Screening.pdf?sc_lang=en",
+      "publisher": "American Heart Association",
+      "kind": "society",
+      "points": "重症先天性心疾患の児は出生時に元気に見え、診断前に退院しうること、パルスオキシメトリーによる新生児スクリーニングと追加検査の必要性"
+    },
+    {
+      "id": "SRC11",
+      "title": "Diagnosis and management of neonatal respiratory distress syndrome in Japan: A national survey",
+      "url": "https://www.pediatr-neonatol.com/article/S1875-9572(22)00196-6/fulltext",
+      "publisher": "Pediatrics & Neonatology",
+      "kind": "survey",
+      "points": "RDSは肺サーファクタント欠乏で特徴づけられ早産児に多いこと、日本では胸部X線やstable microbubble rating等を根拠にサーファクタント投与が判断されること"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

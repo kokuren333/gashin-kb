@@ -1,0 +1,556 @@
+{
+  "conceptId": "helicobacter-pylori-eradication",
+  "nameJa": "Helicobacter pylori感染・除菌療法",
+  "nameEn": "Helicobacter pylori Infection and Eradication Therapy",
+  "questionIds": [
+    "medical-111-I-022",
+    "medical-114-F-070",
+    "medical-114-F-071",
+    "medical-117-D-050",
+    "medical-119-D-062"
+  ],
+  "sections": [
+    {
+      "type": "overview_indications",
+      "title": "感染の意義と除菌適応",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "Helicobacter pylori（H. pylori）は胃粘膜に持続感染して慢性胃炎を起こし、胃・十二指腸潰瘍、胃癌、胃MALTリンパ腫などの原因となる。感染が確認されれば、原則として除菌治療の適応を検討する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "日本のガイドラインでは、H. pylori感染症はすべて除菌適応であるという基本方針が2024年改訂版でも維持された。胃潰瘍・十二指腸潰瘍、早期胃癌内視鏡治療後、萎縮性胃炎などは代表的な対象である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "非出血性で合併症のない胃潰瘍の除菌は通常、外来での経口治療で足り、入院加療は必須ではない。出血・穿孔・狭窄など合併症があれば別途その管理が必要になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "感染診断",
+      "statements": [
+        {
+          "id": "C4",
+          "text": "感染診断には、内視鏡生検を用いる迅速ウレアーゼ試験・鏡検・培養・核酸増幅と、生検を要しない尿素呼気試験・便中抗原・抗体測定がある。目的と状況に応じて使い分ける。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "尿素呼気試験と便中抗原測定は現在の活動性感染を反映する非侵襲的検査であり、感染診断にも除菌判定にも使える。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "血中抗体は過去の感染でも陽性が持続しうるため、活動性感染の確定や除菌判定には不向きである。2024年日本のガイドライン改訂では血清抗体単独での感染診断が否定された。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "迅速ウレアーゼ試験・培養・鏡検は生検を要し、除菌判定だけのために通常は選ばない。培養は薬剤感受性試験に有用だが、判定に時間を要し施設も限られる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "空腹時痛を繰り返す若年〜中年者で内視鏡に十二指腸潰瘍を認めれば、次にH. pylori感染の有無を確認するのが筋であり、尿素呼気試験はその非侵襲的手段になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "eradication_regimen_japan",
+      "title": "日本の除菌レジメン",
+      "statements": [
+        {
+          "id": "C9",
+          "text": "日本の一次除菌は、酸分泌抑制薬1剤＋抗菌薬2剤（アモキシシリン＋クラリスロマイシン）の3剤併用を1日2回、7日間経口投与するのが標準である。NSAIDと抗菌薬3種ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC8",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "酸分泌抑制薬はプロトンポンプ阻害薬（PPI）またはカリウムイオン競合型酸分泌抑制薬（P-CAB、ボノプラザン）であり、一次除菌ではボノプラザン併用がPPI併用より除菌率が高いとして推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "一次除菌不成功時の二次除菌では、クラリスロマイシンをメトロニダゾールに替えた3剤併用（酸分泌抑制薬＋アモキシシリン＋メトロニダゾール）を1日2回7日間行うのが日本の保険診療の枠組みである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "除菌は静脈内投与で行う治療ではなく、経口薬の内服で完結する。1日3回・1か月間という処方説明は日本の標準レジメンと異なる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "抗菌薬1剤のみ、あるいは酸分泌抑制薬のみでは除菌は成立しない。単剤投与は効果が乏しいだけでなく耐性化の懸念もある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "adverse_effects_counseling",
+      "title": "副作用と服薬指導",
+      "statements": [
+        {
+          "id": "C14",
+          "text": "除菌治療の副作用として下痢・軟便、味覚異常、腹部不快感などがみられ、皮疹など過敏症状も起こりうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "軽い軟便程度で自己中断すると除菌率が下がるため、事前に起こりうる症状と対処を説明し、原則として7日間飲み切るよう指導する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "ただし「副作用が出ても我慢して続けよ」と一律に指示するのは不適切である。発疹・発熱・呼吸困難・強い下痢などでは中止して速やかに受診・相談するよう伝える。ショック・アナフィラキシーや重症薬疹では投与中止と適切な処置が必要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "test_of_cure",
+      "title": "除菌判定",
+      "statements": [
+        {
+          "id": "C17",
+          "text": "除菌判定は、治療薬終了後少なくとも4週間以上あけて行う。早すぎると菌が一時的に抑制されただけでも陰性化して偽陰性になる。2か月後の判定は時期として妥当である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "除菌判定の第一選択は尿素呼気試験であり、便中H. pylori抗原測定も適切な方法である。いずれも活動性感染を反映する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "血中抗体測定は除菌成功後も長期間陽性が残るため、除菌判定には使えない。抗体陽性の持続をもって除菌失敗と判断してはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "培養法や迅速ウレアーゼ試験は生検を要する侵襲的検査であり、除菌判定の通常の手段ではない。内視鏡を別目的で行う場合に併用されることはある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "判定で陽性（除菌不成功）なら、抗菌薬の組合せを替えた二次除菌など次の治療を検討する。症状の改善だけでは除菌成功とはいえない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "post_eradication_followup",
+      "title": "除菌後の経過観察と胃癌リスク",
+      "statements": [
+        {
+          "id": "C22",
+          "text": "除菌成功後も、感染期間に生じた萎縮性胃炎・腸上皮化生などの粘膜変化は残り、胃癌発生リスクは低下するものの消失しない。「除菌すれば胃癌は発生しなくなる」は誤りである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "したがって除菌成功後も定期的な上部消化管内視鏡検査による経過観察が必要である。間隔は萎縮の程度や胃癌治療歴などのリスクに応じて個別に決める。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "早期胃癌の内視鏡的治癒切除後では、異時性多発胃癌の発見を目的に年1回程度（ガイドラインにより1〜2回）の内視鏡経過観察が推奨され、除菌後もこの観察は続ける。1〜2年に1度の内視鏡という説明は適切な範囲である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "除菌成功後に粘膜保護薬を一律に継続投与する必要はない。潰瘍治癒や症状に応じた酸分泌抑制は別途判断するが、除菌後の必須治療ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "penicillin_allergy",
+      "title": "ペニシリンアレルギー疑いへの対応",
+      "statements": [
+        {
+          "id": "C26",
+          "text": "アモキシシリンはペニシリン系抗菌薬であり、日本の一次・二次除菌レジメンの要である。ペニシリンアレルギーが疑われる患者に、そのまま標準レジメンを投与してはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "小児期に呼吸困難で救急搬送・入院したという病歴は、アナフィラキシーを含む重篤な即時型反応の可能性があり、高リスクとして扱う。自己申告の「アレルギーであろう」をそのまま確定とも否定ともせず、精査する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "ペニシリンアレルギーの精査は、反応の内容・時期・治療歴・その後の耐容歴を詳しく聴取し、リスク層別化のうえ、必要に応じて専門医による皮膚テストや監視下の負荷試験などを行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "自己申告のペニシリンアレルギーの多くは精査で否定され、ラベルを外せることが知られている。精査で否定されれば標準除菌が可能になり、真のアレルギーと判明すれば代替レジメンを専門的に検討する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "アレルギー疑いのままマクロライド単独や酸分泌抑制薬単独に落とすのは除菌として不十分であり、迅速ウレアーゼ試験の再検査は既に陽性が判明している本例の意思決定に寄与しない。現時点の適切な対応はペニシリンアレルギーの精査である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "differential_and_other_tests",
+      "title": "鑑別と他検査の位置づけ",
+      "statements": [
+        {
+          "id": "C31",
+          "text": "ヒスタミンH2受容体拮抗薬は酸分泌抑制効果がPPIやP-CABより弱く、H. pylori陽性胃潰瘍の第一選択ではない。除菌と強力な酸分泌抑制が治療の柱である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "NSAIDは胃・十二指腸潰瘍の原因薬剤であり、除菌レジメンの構成薬ではない。NSAID内服歴は潰瘍の病因評価として確認し、必要なら中止や胃粘膜保護・酸分泌抑制を検討する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "血中ガストリン測定は、難治性・多発性潰瘍や下痢を伴うZollinger-Ellison症候群（ガストリノーマ）が疑われる場合の検査であり、通常の十二指腸潰瘍でH. pylori確認より先に行う検査ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "除菌レジメン vs NSAID＋抗菌薬3種",
+      "points": "標準は酸分泌抑制薬1剤＋抗菌薬2剤の3剤併用。NSAIDは潰瘍の原因薬で除菌薬ではなく、抗菌薬3種という組合せも日本の標準ではない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "1日2回7日間 vs 1日3回1か月",
+      "points": "日本の一次・二次除菌はいずれも1日2回・7日間。海外（ACG）では14日間が推奨されるレジメンもあり、期間は地域のガイドラインで異なる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "経口 vs 静脈内投与",
+      "points": "除菌は経口薬で完結し外来治療が通常。静脈内投与や入院は非出血性潰瘍の除菌に必須ではない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "PPI／P-CAB vs H2受容体拮抗薬",
+      "points": "酸分泌抑制はPPIまたはボノプラザン（P-CAB）が柱で、一次除菌ではボノプラザンの優位が示された。H2拮抗薬は第一選択ではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "一次除菌 vs 二次除菌",
+      "points": "一次はアモキシシリン＋クラリスロマイシン、失敗時の二次はクラリスロマイシンをメトロニダゾールに替える。いずれも酸分泌抑制薬を併用する。",
+      "sourceIds": [
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "尿素呼気試験・便中抗原 vs 血中抗体",
+      "points": "前二者は活動性感染を反映し除菌判定に使える。抗体は除菌後も持続陽性となり判定に使えない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "生検を要する検査 vs 非侵襲的検査",
+      "points": "迅速ウレアーゼ・培養・鏡検は生検が必要で、除菌判定だけの目的では通常選ばない。培養は感受性試験目的で価値がある。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "判定時期：4週間以上後 vs 直後",
+      "points": "終了直後は菌抑制による偽陰性がありうる。少なくとも4週間あけ、2か月後でも問題ない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "軽い副作用の継続 vs 重い副作用の中止・受診",
+      "points": "軽い軟便では飲み切りを促すが、皮疹・発熱・呼吸困難などでは我慢させず中止・相談させる。一律の「我慢して続けよ」は誤り。",
+      "sourceIds": [
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "除菌で胃癌リスク低下 vs リスク消失",
+      "points": "除菌は胃癌発生を有意に減らすがゼロにはならない。萎縮などの背景粘膜が残るため内視鏡観察を続ける。",
+      "sourceIds": [
+        "SRC6",
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "除菌後の内視鏡観察 vs 粘膜保護薬の継続",
+      "points": "除菌後に必要なのは定期内視鏡による経過観察であり、粘膜保護薬の一律継続ではない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "ペニシリンアレルギー精査 vs そのまま投与",
+      "points": "呼吸困難・救急搬送歴は高リスクで、アモキシシリン含有レジメンをそのまま投与しない。精査で否定できれば標準治療が可能になる。",
+      "sourceIds": [
+        "SRC7",
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "単剤投与 vs 3剤併用",
+      "points": "マクロライド単独・酸分泌抑制薬単独では除菌できない。アレルギー疑いでも単剤に落とさず、精査してから方針を決める。",
+      "sourceIds": [
+        "SRC1",
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "H. pylori確認 vs ガストリン測定・画像検査",
+      "points": "通常の十二指腸潰瘍ではまずH. pylori感染確認（尿素呼気試験等）。ガストリンはZollinger-Ellison症候群疑い、MRI・PET・超音波内視鏡は腫瘍等の疑いがある場合の検査。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第111回（2017年）当時、日本では2013年にH. pylori胃炎への除菌が保険適用となり、PPIまたは2015年発売のボノプラザンを用いた3剤併用7日間が標準だった。H2拮抗薬が第一選択でない点、除菌後も内視鏡観察が必要な点は当時から一貫する。",
+    "第114回（2020年）の説明問題は、NSAID＋抗菌薬3種・1日3回1か月・副作用を我慢・胃癌は発生しなくなる、という4つの誤りと、1〜2年に1度の内視鏡という正しい説明の判別である。除菌判定に尿素呼気試験と便中抗原を選ぶ点も当時から不変である。",
+    "消化性潰瘍診療ガイドライン2020（改訂第3版）で、一次除菌にボノプラザン使用が強く推奨された。第117回（2023年）でも十二指腸潰瘍ではまずH. pylori確認が筋である。",
+    "日本ヘリコバクター学会ガイドラインは2016年改訂版の後、2024年に改訂され、血清抗体単独での感染診断の否定、核酸増幅法の追加、薬剤感受性試験の推奨、P-CABの位置づけが更新された。第119回（2025年）のペニシリンアレルギー精査という正答は、この時代でも標準レジメンの要がアモキシシリンであることを前提とする。",
+    "海外ではACGガイドライン2024が14日間のビスマス4剤併用などを推奨し、日本の7日間3剤併用と期間・構成が異なる。クラリスロマイシン耐性率の地域差が背景にあり、出題の文脈（日本の保険診療）で判断する必要がある。",
+    "除菌による胃癌予防効果は、早期胃癌内視鏡治療後の異時性胃癌減少を示した日本のランダム化試験（Fukaseら、2008年）以降、メタアナリシスでも一貫して示されているが、リスク消失ではないため経過観察の推奨は変わっていない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Guidelines for the management of Helicobacter pylori infection in Japan: 2024 revised edition",
+      "url": "https://link.springer.com/article/10.1007/s00535-026-02379-4",
+      "publisher": "Journal of Gastroenterology / Springer Nature Link",
+      "kind": "guideline",
+      "points": "日本ヘリコバクター学会2024年改訂版。全H. pylori感染症が除菌適応、核酸増幅法の追加、一次除菌でP-CABがPPIより優れる、薬剤感受性試験の推奨、早期除菌による胃癌予防"
+    },
+    {
+      "id": "SRC2",
+      "title": "消化性潰瘍診療ガイドライン2020（改訂第3版）",
+      "url": "https://www.jsge.or.jp/committees/guideline/guideline/pdf/syoukasei2020_2.pdf",
+      "publisher": "日本消化器病学会",
+      "kind": "guideline",
+      "points": "一次除菌はPPIまたはボノプラザン＋アモキシシリン＋クラリスロマイシン7日間、ボノプラザン使用を強く推奨、二次除菌の位置づけ、NSAID潰瘍の扱い"
+    },
+    {
+      "id": "SRC3",
+      "title": "Management of Helicobacter pylori infection: the Maastricht VI/Florence consensus report",
+      "url": "https://gut.bmj.com/content/gutjnl/71/9/1724.full.pdf",
+      "publisher": "Gut (BMJ)",
+      "kind": "guideline",
+      "points": "H. pylori胃炎は感染症であり感染者は治療対象、診断法の使い分け、萎縮が胃癌リスクの主要決定因子、除菌判定は活動性感染を反映する検査で"
+    },
+    {
+      "id": "SRC4",
+      "title": "ACG Clinical Guideline: Treatment of Helicobacter pylori Infection (Chey et al., Am J Gastroenterol 2024)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov:443/39626064/",
+      "publisher": "PubMed",
+      "kind": "guideline",
+      "points": "治療後は全例で除菌判定（test of cure）が必要、海外では14日間レジメンが推奨されること、ペニシリンアレルギーの有無で代替レジメンが変わること"
+    },
+    {
+      "id": "SRC5",
+      "title": "H. pylori感染の診断と治療のガイドライン2024改訂版：改訂のポイントと実臨床への応用",
+      "url": "https://www.jstage.jst.go.jp/article/jga/10/1/10_14/_article/-char/ja",
+      "publisher": "J-STAGE（日本消化管学会誌）",
+      "kind": "review",
+      "points": "2024年改訂で血清抗体単独での感染診断が否定された、胃液PCRによる感染診断とクラリスロマイシン耐性同時判定、感受性に基づく個別化治療"
+    },
+    {
+      "id": "SRC6",
+      "title": "The relationship between the eradication of Helicobacter pylori and the occurrence of stomach cancer: an updated meta-analysis and systemic review",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12010618/",
+      "publisher": "PMC (BMC Gastroenterology 2025)",
+      "kind": "primary",
+      "points": "除菌で胃癌リスクが有意に低下（RR 0.61）、内視鏡的切除後ではさらに低下が大きいが、発生がゼロになるわけではない"
+    },
+    {
+      "id": "SRC7",
+      "title": "Penicillin Allergy Evaluation Should Be Performed Proactively in Patients with a Penicillin Allergy Label – A Position Statement of the AAAAI",
+      "url": "https://education.aaaai.org/sites/default/files/media/2023-09/Penicillin-Allergy-Position-Statement_Approved-08-31-2023.pdf",
+      "publisher": "American Academy of Allergy, Asthma & Immunology",
+      "kind": "guideline",
+      "points": "自己申告のペニシリンアレルギーの大半は精査で否定されラベルを外せる、リスク層別化と皮膚テスト・負荷試験による評価、低リスクと高リスクの区別"
+    },
+    {
+      "id": "SRC8",
+      "title": "ボノサップパック400・800 添付文書",
+      "url": "https://cdn.medley.life/uploads/medicines/prescription/pdf/400256_6199104X1023_1_19.pdf",
+      "publisher": "武田薬品工業（Medley掲載の電子添文）",
+      "kind": "official",
+      "points": "ボノプラザン＋アモキシシリン＋クラリスロマイシンを1日2回7日間経口投与、下痢10.6%等の副作用、ショック・アナフィラキシーや重症薬疹では中止して処置、成分過敏症は禁忌"
+    },
+    {
+      "id": "SRC9",
+      "title": "胃癌に対するESD/EMRガイドライン（第2版）",
+      "url": "https://www.jstage.jst.go.jp/article/gee/62/2/62_273/_html/-char/ja",
+      "publisher": "J-STAGE（日本消化器内視鏡学会誌）",
+      "kind": "guideline",
+      "points": "早期胃癌内視鏡治療後は異時性多発胃癌発見のため年1回程度の内視鏡経過観察、H. pylori陽性例では除菌推奨、除菌後も定期内視鏡が必要"
+    },
+    {
+      "id": "SRC10",
+      "title": "Evidence-based clinical practice guidelines for peptic ulcer disease 2020（英訳版）",
+      "url": "https://doi.org/10.1007/s00535-021-01769-0",
+      "publisher": "DOI / Journal of Gastroenterology",
+      "kind": "guideline",
+      "points": "消化性潰瘍ガイドライン2020英訳。一次除菌にボノプラザン＋抗菌薬、二次にPPIまたはボノプラザン＋抗菌薬、NSAID潰瘍ではNSAID中止とPPI"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

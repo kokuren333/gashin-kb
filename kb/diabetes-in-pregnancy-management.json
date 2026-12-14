@@ -1,0 +1,552 @@
+{
+  "conceptId": "diabetes-in-pregnancy-management",
+  "nameJa": "妊娠糖尿病・糖尿病合併妊娠",
+  "nameEn": "Diabetes in Pregnancy: Gestational Diabetes and Pregestational Diabetes Management",
+  "questionIds": [
+    "medical-116-B-033",
+    "medical-118-E-034",
+    "medical-119-B-029",
+    "medical-120-D-070"
+  ],
+  "sections": [
+    {
+      "type": "classification_and_diagnosis",
+      "title": "分類と診断基準",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "妊娠中に取り扱う糖代謝異常は、妊娠糖尿病、妊娠中の明らかな糖尿病、糖尿病合併妊娠の3つに分類される。妊娠糖尿病は妊娠中にはじめて発見または発症した糖尿病に至っていない糖代謝異常で、妊娠中の明らかな糖尿病と糖尿病合併妊娠を含めない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "妊娠糖尿病は75g OGTTで空腹時血糖92mg/dL以上、1時間値180mg/dL以上、2時間値153mg/dL以上のいずれか1点以上を満たした場合に診断する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "妊娠中の明らかな糖尿病は空腹時血糖126mg/dL以上またはHbA1c 6.5%以上のいずれかを満たした場合に診断する。妊娠前に見逃されていた糖尿病や妊娠中に発症した1型糖尿病も含まれ、分娩後に診断の再確認が必要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "随時血糖200mg/dL以上あるいは75g OGTT 2時間値200mg/dL以上の場合は、妊娠中の明らかな糖尿病の存在を念頭に置き、空腹時血糖126mg/dL以上またはHbA1c 6.5%以上の基準を満たすか確認する。負荷後血糖は妊娠後期の生理的インスリン抵抗性で高くなるため、非妊娠時の糖尿病診断基準をそのまま当てはめない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "糖尿病合併妊娠は、妊娠前にすでに診断されている糖尿病と、確実な糖尿病網膜症があるものを指す。既に糖尿病と診断され治療中の妊婦に、耐糖能診断のための75g OGTTは行わない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "尿糖陽性は腎の糖排泄閾値の変化でも起こりうるため、それだけでは糖代謝異常の診断根拠にならない。分類は血漿血糖値、HbA1c、75g OGTTの結果で行う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "妊娠初期の軽度高血糖への介入効果は確立しておらず、妊娠初期スクリーニングは妊娠中の明らかな糖尿病の発見に重点を置く。妊娠中期の診断基準は妊娠後半期のOGTT結果に基づいて定められたものである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "screening_and_complications",
+      "title": "スクリーニングと母児合併症",
+      "statements": [
+        {
+          "id": "C8",
+          "text": "糖代謝異常のスクリーニングは全妊婦を対象に妊娠初期および妊娠中期24〜28週に行う。日本では二段階法が用いられ、初期は随時血糖、中期は50g GCTあるいは随時血糖でスクリーニングし、陽性者に75g OGTTなどの診断検査を行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "妊娠糖尿病のリスク因子には、妊娠糖尿病の既往、肥満、糖尿病の家族歴、年齢、多胎妊娠、多嚢胞性卵巣症候群、巨大児分娩の既往などがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "母体高血糖は胎児高血糖と胎児高インスリン血症を介して巨大児・在胎不当過大児、肩甲難産、帝王切開、妊娠高血圧症候群、早産、新生児低血糖などのリスクを高める。母体血糖値と有害転帰の関連は連続的で、明確な閾値は存在しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "妊娠糖尿病への治療介入（食事指導、血糖自己測定、必要時のインスリン）は、巨大児、肩甲難産、妊娠高血圧症候群や重篤な周産期合併症のリスクを低下させる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "糖尿病合併妊娠では流産、先天異常、胎児死亡に加え、網膜症・腎症の悪化や妊娠高血圧症候群のリスクが問題になる。妊娠前から合併症の評価と管理を行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "糖代謝異常妊婦では定期的に超音波検査で胎児発育と羊水量を評価し、巨大児や肩甲難産のリスクに注意する。分娩後はインスリン必要量が急速に低下するため、血糖値を見ながら用量を調整する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "glycemic_targets_and_monitoring",
+      "title": "血糖管理目標とモニタリング",
+      "statements": [
+        {
+          "id": "C14",
+          "text": "妊娠中の血糖管理目標は、空腹時血糖95mg/dL未満、食後1時間血糖140mg/dL未満または食後2時間血糖120mg/dL未満である。低血糖を避けながら、可能な限り正常耐糖能妊婦の日内血糖変動に近づける。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "妊娠中のHbA1c目標は6.0%未満が理想的だが、重症低血糖のリスクなどを考慮して6.5%未満に緩和することが許容され、患者ごとに設定する。HbA1cは補助指標であり、日々の血糖値を優先する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "血糖管理には血糖自己測定（SMBG）で早朝空腹時・食前・食後・眠前の日内変動を把握することが重要である。糖尿病合併妊娠では食前血糖の確認も行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "新たに明らかな高血糖が判明した場合は、日内変動を測定して血糖パターンを把握し、食事療法の内容とインスリン療法の要否・用量を決定する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "妊娠の進行に伴いインスリン抵抗性が増大し、インスリン必要量は次第に増加する。妊娠中期以降は血糖値の推移に応じた用量調整が必要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "食事療法で血糖が目標値に管理できてもケトン体が陽性の場合は、過剰な食事制限によるエネルギー不足を疑い、カロリー増加とインスリン治療を検討する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "食事・運動・薬物療法",
+      "statements": [
+        {
+          "id": "C20",
+          "text": "妊娠糖尿病の治療は食事療法と運動療法から開始し、血糖自己測定で目標達成を確認する。食事・運動療法で目標血糖値が達成できない場合はインスリン療法を開始する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "妊娠中の必要エネルギー量は目標体重（標準体重＝身長（m）²×22）に基づく基本量に妊娠時期別の付加量を加えて決める。非肥満妊婦では初期＋50kcal・中期＋250kcal・後期＋450kcalの付加が一般的で、肥満妊婦（非妊娠時BMI 25以上）では原則として付加量を加えない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "食事療法の目的は胎児の健全な発育と母体の血糖コントロール、適正な体重増加であり、過度なエネルギー・糖質制限はケトン体産生を招くため避ける。食後高血糖を抑えるために4〜6回の分割食が用いられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "妊娠中は適正な体重増加を目指し、減量を目標にしない。体重増加が少なすぎると低出生体重児や早産、多すぎると巨大児や帝王切開のリスクが高まる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "産科的問題がなければ妊娠中の運動は勧められ、血糖コントロールの改善と過度な体重増加の抑制に役立つ。運動療法は妊娠12週以降の単胎で妊娠経過が正常、切迫早産や産科的合併症がないことが条件となる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "妊娠中の薬物療法は、通常胎盤を通過しないインスリンが第一選択である。経口血糖降下薬は胎盤移行性や児への長期安全性の情報不足から、日本では妊娠中の標準治療とされず、インスリンから経口薬へ変更しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "メトホルミンは妊娠初期の使用と先天異常の関連が否定的とされる一方、日本の添付文書では妊娠中は禁忌であり、妊娠が成立したら中止してインスリン療法を検討するのが原則である。その他の経口血糖降下薬は十分な規模の報告がない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "インスリン療法では超速効型インスリンで食後の追加分泌を補充し、空腹時血糖が高い場合は基礎インスリンも補充する。厳格な管理には血糖自己測定を併用した強化インスリン療法が望ましい。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pregestational_and_postpartum",
+      "title": "糖尿病合併妊娠と産後フォローアップ",
+      "statements": [
+        {
+          "id": "C28",
+          "text": "1型・2型糖尿病における妊娠前の血糖コントロール（プレコンセプションケア）は母児の予後を改善し、先天異常、胎児発育不全、早産、周産期死亡を低下させる。妊娠前HbA1cは低血糖を避けつつ可能な限り正常に近く、6.5%未満が望ましい。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "先天異常（無脳症、先天性心疾患、尾部退行症候群など）のリスクは器官形成期である妊娠初期のHbA1c上昇に比例して高まる。妊娠前後HbA1c 6.9%未満では先天異常の頻度は背景集団と有意差がなく、良好管理ではリスクは非糖尿病に近づくがゼロにはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "胎児形態異常の超音波検出率は異常の種類と検査時期により異なり、妊娠初期の主要異常の検出率は約46%とされる。超音波検査で全ての形態異常が分かるとは説明できない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "糖尿病合併妊娠では妊娠前から葉酸サプリメント1日400μgの摂取が勧められ、網膜症・腎症・高血圧・肥満などの併存症の評価と管理を妊娠前から行う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "妊娠糖尿病既往女性では産後6〜12週に75g OGTTを行い、非妊娠時の糖尿病診断基準で糖代謝異常を再評価する。妊娠中の明らかな糖尿病でも産後に診断の再確認が必要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "妊娠糖尿病の既往は将来の2型糖尿病発症の高リスク因子であり、産後OGTTが正常でもその後1〜3年ごとの定期的な糖代謝評価と生活習慣の管理を続ける。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "妊娠糖尿病は75g OGTTで空腹時92・1時間180・2時間153mg/dLのいずれか1点以上。妊娠中の明らかな糖尿病は空腹時126mg/dL以上またはHbA1c 6.5%以上で、糖尿病合併妊娠は妊娠前から診断されている糖尿病（確実な糖尿病網膜症を含む）を指す。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "3分類：妊娠糖尿病 vs 妊娠中の明らかな糖尿病 vs 糖尿病合併妊娠"
+    },
+    {
+      "points": "空腹時132mg/dLは126mg/dL以上を満たすため妊娠中の明らかな糖尿病に分類され、診断のための75g OGTTは不要である。随時血糖やOGTT 2時間値が200mg/dL以上の場合は、それだけで確定せず空腹時血糖かHbA1cで確認する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "空腹時126mg/dL以上 vs 負荷後200mg/dL以上"
+    },
+    {
+      "points": "OGTT 112/218/202mg/dLは3点とも妊娠糖尿病基準を満たす。2時間値202mg/dLは200mg/dL以上だが、空腹時126mg/dL以上・HbA1c 6.5%以上の確認がなければ妊娠中の明らかな糖尿病とは確定しない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "OGTT 3点陽性・2時間値202mg/dLの分類"
+    },
+    {
+      "points": "OGTT 90/184/148mg/dLは1時間値184mg/dLの1点のみが基準以上でも妊娠糖尿病である。旧基準のように2点以上は不要で、空腹時と2時間値が基準未満でも診断は成立する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "1点陽性（1時間値のみ）でも妊娠糖尿病"
+    },
+    {
+      "points": "診断閾値は空腹時92・1時間180・2時間153mg/dL以上、管理目標は空腹時95mg/dL未満・食後1時間140mg/dL未満・食後2時間120mg/dL未満である。診断の92と目標の95、診断の153と目標の120を取り違えない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "診断閾値 vs 血糖管理目標"
+    },
+    {
+      "points": "食後2時間の目標は120mg/dL未満であり、150mg/dL未満は緩すぎる。食後1時間で評価する場合は140mg/dL未満を用い、測定時点と目標値を対応させる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "食後2時間150mg/dL未満 vs 120mg/dL未満"
+    },
+    {
+      "points": "妊娠初期スクリーニングは妊娠中の明らかな糖尿病の発見が主目的で、妊娠中期24〜28週はインスリン抵抗性増大に伴う妊娠糖尿病の診断が主目的である。初期陰性でも中期の再スクリーニングが必要である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ],
+      "topic": "妊娠初期スクリーニング vs 中期24〜28週スクリーニング"
+    },
+    {
+      "points": "尿糖は腎の糖排泄閾値の変化でも陽性になりうるため診断根拠にはならず、血漿血糖・HbA1c・75g OGTTで分類する。尿蛋白陰性・軽度浮腫のみでは妊娠高血圧腎症とも診断しない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "尿糖陽性 vs 血糖値による診断"
+    },
+    {
+      "points": "食事・運動で目標に達しない場合の薬物療法は、胎盤を通常通過しないインスリンが第一選択である。経口血糖降下薬は日本では妊娠中の標準治療ではなく、インスリンから経口薬へ変更しない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "インスリン vs 経口血糖降下薬"
+    },
+    {
+      "points": "明らかな高血糖が判明した直後は、日内変動（食前・食後・眠前など）を把握して食事療法とインスリン要否・用量を決める。血糖パターンを知らないまま一律に強化インスリンを開始するのとは異なるが、ケトーシスや著明高血糖では迅速なインスリン治療が優先される。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ],
+      "topic": "まず日内変動測定 vs 直ちに強化インスリン"
+    },
+    {
+      "points": "産科的禁忌がなければ運動は勧められ、血糖コントロールと過度な体重増加の抑制に役立つ。切迫早産・前置胎盤・妊娠高血圧症候群など運動を制限すべき状態では個別に判断する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "運動を勧める vs 運動を勧めない"
+    },
+    {
+      "points": "妊娠中は適正な体重増加を目指し、減量を目標にしない。体重増加が少なすぎると低出生体重児・早産のリスクが高まり、多すぎると巨大児・帝王切開のリスクが高まる。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "適正な体重増加 vs 減量指導"
+    },
+    {
+      "points": "非肥満妊婦の摂取エネルギーは標準体重×30kcalを基本に妊娠時期別の付加量を加えるため、非妊婦と同量ではない。肥満妊婦では原則として付加量を加えない。身長158cmでは標準体重約55kgで基本量は約1,650kcalとなり、1,200kcalは著しく不足する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ],
+      "topic": "エネルギー付加あり vs 非妊婦と同量・1,200kcal"
+    },
+    {
+      "points": "妊娠前からHbA1c 6.0%程度に良好に管理されていれば先天異常リスクは非糖尿病に近づくが、ゼロにはならない。超音波検査は形態異常の検出に有用でも全ての異常を検出できるわけではない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC9",
+        "SRC10"
+      ],
+      "topic": "良好管理での先天異常リスク vs 超音波で全て分かる"
+    },
+    {
+      "points": "妊娠糖尿病・妊娠中の明らかな糖尿病では産後6〜12週に75g OGTTで非妊娠時の基準により再評価する。産後に血糖が正常化しても将来の2型糖尿病リスクは高いため、その後も定期的に評価する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "産後6〜12週OGTT vs 産後は経過観察のみ"
+    }
+  ],
+  "eraConsiderations": [
+    "第116回（2022年）〜第120回（2026年）の出題は、2010年7月から運用され2015年8月に3学会で統一された現行診断基準（空腹時92・1時間180・2時間153mg/dLの1点以上）に基づく。1984年の旧基準（100・180・150mg/dLの2点以上）とは異なる。",
+    "2015年統一基準で「high risk GDM」の病名表記は削除された。OGTT 2時間値200mg/dL以上のみでは妊娠中の明らかな糖尿病と確定せず、空腹時血糖またはHbA1cによる確認が必要という扱いは現行基準でも同じである。",
+    "HbA1cはNGSP値で表記される（旧JDS値に0.4%を加えた値）。妊娠中の明らかな糖尿病のHbA1c 6.5%以上はNGSP値であり、旧資料のJDS値6.1%以上と同等である。",
+    "食事エネルギー付加量は資料の年代で異なる。産婦人科診療ガイドライン産科編2011由来の例では非肥満妊婦は標準体重×30＋200kcal、糖尿病診療ガイドライン2024では食事摂取基準に準拠し初期＋50・中期＋250・後期＋450kcalが一般的とされる。いずれでも非妊婦と同量ではなく、1,200kcalは不足する。",
+    "経口血糖降下薬の扱いは国で異なる。英国などではメトホルミンの妊娠中使用が認められる場合があるが、日本の添付文書では妊娠中は禁忌とされ、国内の標準はインスリンである。海外ガイドラインの経口薬容認を日本の出題にそのまま当てはめない。",
+    "産後再評価の時期は日本では産後6〜12週の75g OGTTが推奨され、ADAは4〜12週とする。産褥6週間後の再検は日本の推奨範囲内である。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "糖尿病診療ガイドライン2024 第17章 妊婦の糖代謝異常",
+      "url": "https://www.jds.or.jp/uploads/files/publications/gl2024/17.pdf",
+      "publisher": "日本糖尿病学会",
+      "kind": "guideline",
+      "points": "第17章「妊婦の糖代謝異常」：3分類と診断基準、スクリーニング（初期・中期24〜28週、二段階法）、血糖管理目標（空腹時95・食後1時間140・食後2時間120mg/dL未満、HbA1c 6.0〜6.5%未満）、食事エネルギー付加量と分割食、運動療法の条件、インスリン第一選択と経口薬の扱い、妊娠前管理、産後6〜12週75g OGTTと将来の2型糖尿病リスク"
+    },
+    {
+      "id": "SRC2",
+      "title": "妊娠中の糖代謝異常と診断基準の統一化について",
+      "url": "https://www.jsog.or.jp/news/pdf/tounyou_20150801.pdf",
+      "publisher": "日本糖尿病・妊娠学会／日本糖尿病学会合同委員会（日本産科婦人科学会掲載）",
+      "kind": "guideline",
+      "points": "3学会統一診断基準（2015年8月）：妊娠糖尿病（92/180/153mg/dLの1点以上）、妊娠中の明らかな糖尿病（空腹時126mg/dL以上またはHbA1c 6.5%以上、負荷後200mg/dL以上では空腹時血糖かHbA1cで確認）、糖尿病合併妊娠の定義、high risk GDM表記の削除、産後の再評価"
+    },
+    {
+      "id": "SRC3",
+      "title": "15. Management of Diabetes in Pregnancy: Standards of Care in Diabetes—2026",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690181/",
+      "publisher": "American Diabetes Association",
+      "kind": "guideline",
+      "points": "妊娠前HbA1c 6.5%未満と先天異常リスク、血糖目標（空腹時95・食後1時間140・食後2時間120mg/dL未満、HbA1c 6%未満理想）、食事・身体活動（週150分の中等度有酸素運動）から開始する治療、産後4〜12週75g OGTTと1〜3年ごとの継続スクリーニング"
+    },
+    {
+      "id": "SRC4",
+      "title": "International Association of Diabetes and Pregnancy Study Groups Recommendations on the Diagnosis and Classification of Hyperglycemia in Pregnancy",
+      "url": "https://pmc.ncbi.nlm.nih.gov:443/articles/PMC2827530/",
+      "publisher": "International Association of Diabetes and Pregnancy Study Groups Consensus Panel (Diabetes Care)",
+      "kind": "guideline",
+      "points": "IADPSG勧告：HAPO研究に基づく妊娠糖尿病診断閾値（92/180/153mg/dL、1点以上）と妊娠中の明らかな糖尿病の閾値（空腹時126mg/dL、HbA1c 6.5%、随時200mg/dL＋確認）、母体血糖と有害転帰の連続的関連"
+    },
+    {
+      "id": "SRC5",
+      "title": "Gestational Diabetes Mellitus (Practice Bulletin No. 190)",
+      "url": "https://www.acog.org/clinical/guidance/practice-bulletin/2018/02/gestational-diabetes-mellitus/",
+      "publisher": "American College of Obstetricians and Gynecologists",
+      "kind": "guideline",
+      "points": "妊娠糖尿病の管理に関するPractice Bulletin（薬物療法に関する暫定更新を含む）。公開ページは抄録のみのため、具体的数値はADA・日本ガイドラインで裏付けた"
+    },
+    {
+      "id": "SRC6",
+      "title": "糖尿病合併妊娠・妊娠糖尿病 定義の変更（日本産科婦人科学会雑誌 65巻1号）",
+      "url": "https://fa.kyorin.co.jp/jsog/readPDF.php?file=65/1/06501N0003.pdf",
+      "publisher": "日本産科婦人科学会",
+      "kind": "review",
+      "points": "日本産科婦人科学会雑誌の総説：新旧診断基準、スクリーニング（初期随時血糖、中期24〜28週随時血糖か50g GCT）、産後6〜12週OGTT、1日7回SMBGと管理目標、食事療法例（非肥満は標準体重×30＋200kcal、肥満は標準体重×30kcal、標準体重＝身長²×22、4〜6分割食、ケトン体陽性時の対応）、インスリン治療と胎児発育の超音波評価"
+    },
+    {
+      "id": "SRC7",
+      "title": "Effect of treatment of gestational diabetes mellitus on pregnancy outcomes",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15951574/",
+      "publisher": "The New England Journal of Medicine (PubMed)",
+      "kind": "review",
+      "points": "ACHOIS無作為化試験：妊娠糖尿病への治療介入（食事指導、血糖自己測定、必要時インスリン）で重篤な周産期合併症が1% vs 4%に低下"
+    },
+    {
+      "id": "SRC8",
+      "title": "Hyperglycemia and adverse pregnancy outcomes",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18463375/",
+      "publisher": "The New England Journal of Medicine (PubMed)",
+      "kind": "review",
+      "points": "HAPO研究：75g OGTTの空腹時・1時間・2時間血糖と出生体重90パーセンタイル超、臍帯血Cペプチド、初回帝王切開、新生児低血糖との連続的関連（明確な閾値なし）"
+    },
+    {
+      "id": "SRC9",
+      "title": "Systematic review of first-trimester ultrasound screening for detection of fetal structural anomalies and factors that affect screening performance",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27546497/",
+      "publisher": "Ultrasound in Obstetrics & Gynecology (PubMed)",
+      "kind": "review",
+      "points": "妊娠初期超音波スクリーニングの系統的レビュー：主要異常の検出率46.1%、全異常32.4%（低リスク集団）で、超音波で全ての形態異常は検出できない"
+    },
+    {
+      "id": "SRC10",
+      "title": "Peri-Conceptional A1C and Risk of Serious Adverse Pregnancy Outcome in 933 Women With Type 1 Diabetes",
+      "url": "https://diabetesjournals.org/care/article/32/6/1046/28054/Peri-Conceptional-A1C-and-Risk-of-Serious-Adverse",
+      "publisher": "Diabetes Care (American Diabetes Association)",
+      "kind": "review",
+      "points": "1型糖尿病933妊娠の前向き研究：妊娠前後HbA1c 6.9%未満では先天異常3.9% vs 背景2.8%で有意差なし、HbA1c上昇に伴い重篤な有害転帰リスクが増加し10.4%超で16%"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

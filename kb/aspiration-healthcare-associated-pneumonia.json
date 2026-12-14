@@ -1,0 +1,523 @@
+{
+  "conceptId": "aspiration-healthcare-associated-pneumonia",
+  "nameJa": "誤嚥性肺炎・医療介護関連肺炎",
+  "nameEn": "Aspiration Pneumonia and Nursing and Healthcare-Associated Pneumonia",
+  "questionIds": [
+    "medical-111-A-052",
+    "medical-111-G-066",
+    "medical-111-G-067",
+    "medical-112-D-054",
+    "medical-112-E-048",
+    "medical-112-F-064",
+    "medical-115-E-046",
+    "medical-118-A-031"
+  ],
+  "sections": [
+    {
+      "type": "definition_classification",
+      "title": "定義・分類（CAP／NHCAP／HAPと誤嚥）",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "医療・介護関連肺炎（NHCAP）は、長期療養型病床群もしくは介護施設への入所、過去90日以内の退院、介護を必要とする高齢者・身体障害者、通院での継続的な血管内治療（透析・抗菌薬・化学療法・免疫抑制薬など）のいずれかを満たす、院内肺炎以外の肺炎である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "市中肺炎（CAP）は病院外で日常生活をしている人に発症し、NHCAPと院内肺炎を含まない。院内肺炎（HAP）は入院48時間以上経過して新たに出現した肺炎である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "誤嚥性肺炎は発症機序による分類であり、CAP・NHCAP・HAPという発症場所・医療介護背景による分類と排他的ではない。特別養護老人ホーム入所中の脳梗塞後遺症患者の肺炎は、NHCAPかつ誤嚥性肺炎になりうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "日本のNHCAPは、耐性菌リスクだけを強調した米国の旧HCAP概念とは異なり、高齢・ADL低下・嚥下障害・誤嚥と重なる患者群を捉える概念として、成人肺炎診療ガイドライン2024でも残された。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "誤嚥性肺炎は、細菌で定着した口腔・咽頭分泌物や胃内容物の下気道への流入による感染である。これに対し誤嚥性肺臓炎は、主に酸性胃内容物による化学的炎症であり、両者は経過と治療が異なる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC6",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "臨床的に「誤嚥性肺炎」と呼ばれる病態には、細菌性誤嚥性肺炎のほか、化学性肺臓炎やびまん性嚥下性細気管支炎が混在しうる。発熱だけで一律に細菌感染と決めつけず、誤嚥の状況・画像・炎症所見で鑑別する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology_risk",
+      "title": "病態・危険因子・再発リスク薬",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "誤嚥の危険因子には、脳血管障害、神経変性・神経筋疾患、認知症、意識障害、嚥下障害、胃食道逆流、嘔吐、経管栄養、口腔衛生不良、低栄養、ADL低下がある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "意識障害では嚥下・咳反射と声門閉鎖が障害され、吐物や口腔分泌物を誤嚥しやすくなる。過量服薬後の意識障害、嘔吐後の咳嗽、口腔内吐物残渣は誤嚥を強く示唆する手がかりである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "ベンゾジアゼピン系を含む睡眠薬・鎮静薬は、意識レベルと咳・嚥下などの防御反射を低下させ、誤嚥性肺炎のリスクを高める。抗精神病薬も同様に注意すべき薬剤である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "胃瘻栄養でも誤嚥はなくならない。唾液の誤嚥に加え、胃内容物の逆流・嘔吐による誤嚥が起こりうるため、胃瘻造設だけで肺炎再発予防が完結したとは考えない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "カルシウム拮抗薬や酸分泌抑制薬などは逆流・胃内細菌叢を介して誤嚥リスクに関与しうるが、防御反射を直接抑える睡眠薬ほど再発リスク薬として典型的ではない。去痰薬や腸管蠕動改善薬は通常、誤嚥を増やす薬ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "幽門狭窄などで胃内容物が貯留した患者が嘔吐した後に咳嗽と下肺野浸潤影を呈すれば、胃内容物の誤嚥による肺炎を考える。経口摂取や経口補液はさらなる誤嚥の危険がある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical_imaging",
+      "title": "臨床所見・画像・縦隔気腫",
+      "statements": [
+        {
+          "id": "C13",
+          "text": "誤嚥性肺炎では発熱、咳嗽、呼吸困難、意識障害の悪化を呈し、聴診でcoarse crackles、浸潤・無気肺を反映する呼吸音減弱、打診で濁音を認めうる。高齢者では発熱や咳嗽が目立たないこともある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "誤嚥物の分布は重力依存性で、立位・座位では下葉底区、仰臥位では上葉後区や下葉上区に多い。右主気管支は左より太く短く垂直に近いため右肺、とくに右下肺野に多いが、大量誤嚥では両肺浸潤影になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "皮下握雪感は皮下気腫の所見であり、誤嚥性肺炎そのものの所見ではない。皮下気腫は気胸、縦隔気腫、食道・気道損傷、ガス産生性軟部組織感染などを考えさせる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "激しい咳嗽や嘔吐で肺胞が破れ、空気が肺間質を経て縦隔へ達するMacklin効果により縦隔気腫を生じうる。一方、嘔吐後の縦隔気腫では食道破裂も重要な鑑別であり、画像と経過で除外が必要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "空洞は壊死した肺組織が排出されてできた空洞性病変で、肺膿瘍・結核・真菌感染・悪性腫瘍などでみる。急性誤嚥直後の両肺浸潤影と縦隔気腫の組合せとは異なる画像概念である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "蜂巣肺は、主に胸膜下・肺底部に集簇する嚢胞状透亮像で、通常型間質性肺炎パターンの慢性線維化所見である。急性の発熱・浸潤影を説明する所見ではなく、間質性肺炎の慢性像として区別する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "microbiology_treatment",
+      "title": "原因菌・抗菌薬治療・術前対応",
+      "statements": [
+        {
+          "id": "C19",
+          "text": "成人肺炎診療ガイドライン2024の系統的レビューでは、NHCAPの検出微生物は肺炎球菌12.4％が最頻で、次いで肺炎桿菌7.4％、MRSA5.9％、緑膿菌5.0％、インフルエンザ菌4.9％であった。介護施設入所者でも肺炎球菌が最も可能性が高い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "Staphylococcus epidermidisは皮膚常在菌で、喀痰から検出されても汚染の可能性が高く、通常の肺炎原因菌として最頻ではない。大腸菌や緑膿菌は背景や耐性菌リスクで考慮するが、NHCAP全体では肺炎球菌より頻度が低い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "細菌性誤嚥性肺炎・NHCAPの治療の中心は、重症度と耐性菌リスクに応じた抗菌薬である。2024年ガイドラインはNHCAPで緑膿菌をカバーする広域抗菌薬をルーチンに投与しないことを弱く推奨し、狭域化を志向する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "誤嚥性肺炎で嫌気性菌カバーを常に追加すべきかは、2024年ガイドラインでも推奨決定不能（中立）であり、肺膿瘍・膿胸・重度歯周病など嫌気性菌が疑われる状況で個別に判断する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "免疫グロブリン製剤は敗血症でもルーチン使用が推奨されず、活性化プロテインCやサーファクタントも成人の誤嚥性肺炎の標準治療ではない。免疫抑制薬は感染を悪化させうるため、肺炎治療薬として投与しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "手術予定患者に誤嚥性肺炎を合併したら、待機手術は肺炎が安定するまで延期し、抗菌薬の経静脈投与など肺炎治療を優先する。Hb 9.2 g/dL程度の貧血だけで輸血を急ぐ根拠にはならず、絶食・摂取不良下でスルホニル尿素薬を増量すると低血糖リスクが高まる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prevention_multidisciplinary",
+      "title": "予防・多職種連携",
+      "statements": [
+        {
+          "id": "C25",
+          "text": "誤嚥性肺炎の予防は単一職種では完結せず、嚥下機能、栄養、口腔衛生、姿勢・離床、薬剤見直しを多職種で評価する。成人肺炎診療ガイドライン2024は肺炎予防に口腔ケアを弱く推奨する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "言語聴覚士は嚥下機能評価と摂食嚥下訓練、食形態・とろみ・姿勢の調整に関わる。むせ、残存歯のう歯、口腔乾燥がある高齢肺炎患者では早期から関与が期待される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "歯科衛生士は口腔ケア、う歯・歯周病など口腔内細菌負荷の軽減に関わる。口腔衛生不良は誤嚥物の細菌量を増やし、肺炎リスクを高める。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "管理栄養士は低栄養の評価、必要栄養量、嚥下機能に合わせた食形態や栄養投与方法の調整に関わる。低栄養・低アルブミン血症はNHCAPや誤嚥性肺炎の予後・耐性菌リスクとも関連する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC6",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "理学療法士は離床・体位調整、呼吸理学療法、筋力・活動性維持を通じて排痰と誤嚥予防、廃用予防に関わる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "臨床工学技士は人工呼吸器・透析装置など生命維持管理装置の操作・保守が中心であり、人工呼吸器などの医療機器管理が不要な現時点の誤嚥性肺炎サポートでは、他の4職種に比べて直接関与しない。呼吸不全で人工呼吸管理になれば関与しうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "CAPは病院外で日常生活を送る人の肺炎でNHCAP・HAPを含まない。介護施設入所、90日以内の退院、介護を要する高齢者、継続的血管内治療のいずれかがあればNHCAPである。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "CAP vs NHCAP"
+    },
+    {
+      "points": "NHCAPは医療・介護背景をもつ人の病院外発症肺炎、HAPは入院48時間以上経過後の新規肺炎。施設から来院した肺炎を院内肺炎とは呼ばない。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "NHCAP vs HAP"
+    },
+    {
+      "points": "誤嚥性肺炎は機序、NHCAPは発症背景の分類で重なりうる。特養入所＋脳梗塞後遺症＋右下肺野浸潤影では両方に該当する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "誤嚥性肺炎 vs NHCAP"
+    },
+    {
+      "points": "前者は細菌感染で抗菌薬が中心、後者は酸性胃内容物による化学的炎症で、まず支持療法と経過観察が中心になりうる。ただし二次感染や鑑別困難例では抗菌薬を要する。",
+      "sourceIds": [
+        "SRC4",
+        "SRC6"
+      ],
+      "topic": "誤嚥性肺炎 vs 誤嚥性肺臓炎"
+    },
+    {
+      "points": "蜂巣肺は胸膜下・底部優位の慢性線維化像。急性発熱と下肺野浸潤影、嚥下障害背景は誤嚥性肺炎を示し、間質性肺炎とは経過・画像が異なる。",
+      "sourceIds": [
+        "SRC4",
+        "SRC10"
+      ],
+      "topic": "間質性肺炎・蜂巣肺 vs 誤嚥性肺炎"
+    },
+    {
+      "points": "右下肺野は誤嚥の好発部位だが必須ではない。吐血・嘔吐時の大量誤嚥では両肺の重力依存部に浸潤影が広がりうる。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "右下肺野浸潤影 vs 両肺浸潤影"
+    },
+    {
+      "points": "縦隔気腫は縦隔内の空気、皮下握雪感は皮下気腫を触知する所見。どちらも誤嚥性肺炎そのものの所見ではなく、咳嗽・嘔吐による肺胞破裂や食道損傷などを考える。",
+      "sourceIds": [
+        "SRC8"
+      ],
+      "topic": "縦隔気腫 vs 皮下握雪感"
+    },
+    {
+      "points": "空洞は壊死組織排出後の空洞、蜂巣肺は集簇する嚢胞状透亮像の慢性線維化、無気肺は肺容量減少を伴う含気低下。急性誤嚥の両肺浸潤影とは区別する。",
+      "sourceIds": [
+        "SRC4",
+        "SRC10"
+      ],
+      "topic": "空洞形成 vs 蜂巣肺 vs 無気肺"
+    },
+    {
+      "points": "睡眠薬は意識と防御反射を直接抑えるため再発リスクが高い。カルシウム拮抗薬や酸分泌抑制系の胃粘膜保護薬は逆流・胃内細菌叢を介する関与はありうるが、選択肢中では睡眠薬が最も典型的である。",
+      "sourceIds": [
+        "SRC5",
+        "SRC7"
+      ],
+      "topic": "睡眠薬 vs カルシウム拮抗薬・胃粘膜保護薬"
+    },
+    {
+      "points": "去痰薬は排痰、腸管蠕動改善薬は胃排出・逆流軽減の方向に働きうる。睡眠薬は嚥下・咳反射を抑えて誤嚥を増やす方向である。",
+      "sourceIds": [
+        "SRC5"
+      ],
+      "topic": "去痰薬・腸管蠕動改善薬 vs 睡眠薬"
+    },
+    {
+      "points": "NHCAPでも最頻は肺炎球菌12.4％で、MRSA5.9％、緑膿菌5.0％はそれより低い。施設入所だけで緑膿菌・MRSAを最頻と決めつけない。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "肺炎球菌 vs 緑膿菌・MRSA"
+    },
+    {
+      "points": "細菌性肺炎の標準治療は抗菌薬。免疫グロブリンは敗血症でもルーチン非推奨、活性化プロテインCとサーファクタントは成人誤嚥性肺炎の標準治療でなく、免疫抑制薬は感染を悪化させうる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC9"
+      ],
+      "topic": "抗菌薬 vs 免疫グロブリン・活性化プロテインC・サーファクタント・免疫抑制薬"
+    },
+    {
+      "points": "幽門狭窄で嘔吐後に誤嚥した患者では経口補液が再誤嚥を招き、胃瘻造設は急性肺炎治療ではない。手術延期下で抗菌薬経静脈投与により肺炎を治療する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "経口補液・胃瘻造設 vs 抗菌薬経静脈投与（術前肺炎）"
+    },
+    {
+      "points": "管理栄養士・言語聴覚士・歯科衛生士・理学療法士は栄養、嚥下、口腔、離床・排痰に直接関わる。臨床工学技士は人工呼吸器等の機器管理が中心で、現時点では直接関与しない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ],
+      "topic": "多職種連携の4職種 vs 臨床工学技士"
+    }
+  ],
+  "eraConsiderations": [
+    "第111回（2017年）・第112回（2018年）出題時点の現行指針は、CAP・HAP・NHCAPを統合した成人肺炎診療ガイドライン2017である。NHCAPの定義と誤嚥リスク評価を冒頭に置く枠組みはこの時期に確立していた。",
+    "米国では旧HCAP概念が2016年のHAP/VAPガイドライン以降に外されたが、日本では超高齢社会と高齢者肺炎の多さを理由に、成人肺炎診療ガイドライン2024でもNHCAPが残された。海外のHCAP廃止を日本のNHCAP廃止と混同しない。",
+    "2024年版は2017年版に比べ、NHCAP・HAPで必要以上に広域な抗菌薬を避け、耐性菌リスクに応じた狭域治療を志向する。施設入所だけで抗緑膿菌薬や抗MRSA薬を一律に使う考え方は弱まった。",
+    "2024年版では誤嚥性肺炎の領域が新設され、口腔ケアの推奨（CQ20、弱い推奨）も明示された。第118回（2024年）の多職種連携問題はこの流れと一致する。",
+    "嫌気性菌カバーについては、かつて誤嚥性肺炎では当然視されたが、原因菌の理解が好気性菌中心へ移り、2024年版でも一律カバーの推奨は決定不能（中立）である。",
+    "活性化プロテインC（drotrecogin alfa）は有効性が確認できず2011年に市場撤退しており、第111回出題時点でも肺炎・敗血症の標準治療ではなかった。免疫グロブリンも2021年の敗血症ガイドラインでルーチン使用に反対する弱い推奨である。",
+    "第115回（2021年）の皮下握雪感や第111回の縦隔気腫は、誤嚥性肺炎の所見そのものではなく空気漏出の所見である。嘔吐後の縦隔気腫では食道破裂の除外が時代を通じて重要である。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "成人肺炎診療ガイドライン2024",
+      "url": "https://jrs.or.jp/publication/file/adult_pneumonia_2024v5.pdf",
+      "publisher": "日本呼吸器学会",
+      "kind": "guideline",
+      "points": "CAP・NHCAP・HAPの定義（NHCAPは施設入所・90日以内退院・介護を要する高齢者・継続的血管内治療）、NHCAP検出菌は肺炎球菌12.4％が最頻、NHCAPで抗緑膿菌広域薬をルーチン投与しない弱い推奨、誤嚥性肺炎の嫌気性菌カバーは決定不能、口腔ケアを弱く推奨"
+    },
+    {
+      "id": "SRC2",
+      "title": "成人肺炎診療ガイドライン2017ポケット版",
+      "url": "https://www.jrs.or.jp/publication/file/adult_pneumonia_p.pdf",
+      "publisher": "日本呼吸器学会",
+      "kind": "guideline",
+      "points": "CAP・HAP・NHCAP統合、HAP/NHCAP評価の冒頭で誤嚥リスクを判断、脳血管障害・意識障害・認知症・胃食道逆流など嚥下障害を来しやすい病態、NHCAPと誤嚥性肺炎の重なり"
+    },
+    {
+      "id": "SRC3",
+      "title": "The JRS guideline for the management of pneumonia in adults 2024. Respir Investig 2025;63:811-828",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40614556/",
+      "publisher": "PubMed / Japanese Respiratory Society",
+      "kind": "guideline",
+      "points": "2024年版は2024年4月公表、米国でHCAP概念がなくなっても日本ではNHCAPを残し、抗菌薬適正使用と高齢者肺炎対策（ワクチン・リハビリ・口腔ケア）を重視"
+    },
+    {
+      "id": "SRC4",
+      "title": "Mandell LA, Niederman MS. Aspiration Pneumonia. N Engl J Med 2019;380:651-663",
+      "url": "https://www.nejm.org/doi/full/10.1056/NEJMra1714562",
+      "publisher": "New England Journal of Medicine",
+      "kind": "review",
+      "points": "誤嚥性肺炎は感染、誤嚥性肺臓炎は化学的炎症。診断は誤嚥の病歴・危険因子・重力依存部（仰臥位で上葉後区・下葉上区、立位で下葉底区）の浸潤影、原因菌は嫌気性菌中心から好気性菌中心へ変化"
+    },
+    {
+      "id": "SRC5",
+      "title": "Medications to Modify Aspiration Risk: Those That Add to Risk and Those That May Reduce Risk",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39454640/",
+      "publisher": "PubMed",
+      "kind": "review",
+      "points": "ベンゾジアゼピンと抗精神病薬は咳・嚥下などの防御反射に影響して誤嚥リスクを高める代表薬、PPIは胃内細菌叢・運動を介する群、高リスク者では可能な限り中止を検討"
+    },
+    {
+      "id": "SRC6",
+      "title": "野原幹司. 誤嚥性肺炎の予防. 日本呼吸ケア・リハビリテーション学会誌 2020;29:78-80",
+      "url": "https://www.jstage.jst.go.jp/article/jsrcr/29/1/29_78/_html/-char/en",
+      "publisher": "J-STAGE / 日本呼吸ケア・リハビリテーション学会",
+      "kind": "review",
+      "points": "臨床的誤嚥性肺炎には細菌性肺炎・化学性肺臓炎・びまん性嚥下性細気管支炎が混在し、予防・治療は嚥下・栄養・リハビリ・口腔衛生・食事内容の視点から多職種で取り組む"
+    },
+    {
+      "id": "SRC7",
+      "title": "Evidence-Based Best Practices for Managing Aspiration Risk (Revised 12.2023)",
+      "url": "https://www.hhs.texas.gov/sites/default/files/documents/ebbp-aspiration-risk.pdf",
+      "publisher": "Texas Health and Human Services",
+      "kind": "official",
+      "points": "誤嚥危険因子（脳卒中・意識変化・嘔吐・胃瘻栄養・仰臥位など）、言語聴覚・栄養・歯科評価、ベンゾジアゼピンやカルシウム拮抗薬など逆流・鎮静に関わる薬剤見直し"
+    },
+    {
+      "id": "SRC8",
+      "title": "Spontaneous pneumomediastinum. CMAJ 2009;181:E276",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2789148/",
+      "publisher": "PMC / Canadian Medical Association Journal",
+      "kind": "primary",
+      "points": "咳嗽・嘔吐など胸腔内圧上昇で肺胞が破れ空気が縦隔・皮下へ達し、皮下気腫の握雪感を呈する。嘔吐後の食道破裂（Boerhaave症候群）との鑑別にCTが有用"
+    },
+    {
+      "id": "SRC9",
+      "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021",
+      "url": "https://www.australiansepsisnetwork.net.au/wp-content/uploads/2024/05/surviving_sepsis_campaign__international.21.pdf",
+      "publisher": "Society of Critical Care Medicine / European Society of Intensive Care Medicine",
+      "kind": "guideline",
+      "points": "敗血症では早期抗菌薬が中心、静注免疫グロブリンのルーチン使用に反対する弱い推奨、輸血は制限的戦略"
+    },
+    {
+      "id": "SRC10",
+      "title": "The revised ATS/ERS/JRS/ALAT diagnostic criteria for idiopathic pulmonary fibrosis: practical implications. Respir Res 2013;14 Suppl 1:S2",
+      "url": "https://link.springer.com/article/10.1186/1465-9921-14-S1-S2",
+      "publisher": "Springer / Respiratory Research",
+      "kind": "review",
+      "points": "蜂巣肺は主に胸膜下に集簇する嚢胞状透亮像で、UIPパターンの特異的所見。両側・胸膜下・底部優位の網状影とともに慢性線維化を示す"
+    },
+    {
+      "id": "SRC11",
+      "title": "Diagnosis, treatment, and infection control of hospital-acquired and nursing- and healthcare-associated pneumonia",
+      "url": "https://www.jstage.jst.go.jp/article/jiaio/4/4/4_177/_article/-char/en",
+      "publisher": "J-STAGE",
+      "kind": "review",
+      "points": "2024年ガイドラインはCAP・NHCAP・HAPの3分類を維持し、重症度と耐性菌リスクが低ければ狭域抗菌薬を推奨する方向へ転換"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

@@ -1,0 +1,561 @@
+{
+  "conceptId": "traumatic-hemopneumothorax",
+  "nameJa": "外傷性血気胸と胸部外傷",
+  "nameEn": "Traumatic Hemopneumothorax and Chest Trauma",
+  "questionIds": [
+    "medical-114-D-073",
+    "medical-117-B-049",
+    "medical-117-E-047",
+    "medical-118-B-035",
+    "medical-119-C-065",
+    "medical-119-C-066",
+    "medical-119-C-067",
+    "medical-119-D-060"
+  ],
+  "sections": [
+    {
+      "type": "definition_primary_survey",
+      "title": "定義・primary surveyでの位置づけ",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "外傷性血気胸は、胸部外傷により胸腔内に血液と空気が貯留した状態であり、血胸単独・気胸単独と連続した病態として扱う。肺虚脱による低酸素血症と、胸腔内出血による出血性ショックが同時に進みうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "JATECのprimary surveyではA（気道）→B（呼吸）→C（循環）の順に、致死的胸部外傷を理学的所見とモニターで評価しながら蘇生処置を並行する。ABCが不安定なままCTへ進むことは危険であり、安定化が先である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "primary surveyで見逃してはならない致死的胸部外傷には、緊張性気胸、開放性気胸、大量血胸、動揺胸郭（フレイルチェスト）と肺挫傷、心タンポナーデが含まれる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "胸部外傷の身体所見は、視診（胸郭膨隆・奇異呼吸・皮下出血）、触診（皮下気腫の握雪感・圧痛・気管偏位）、打診（気胸で鼓音、血胸で濁音）、聴診（呼吸音減弱・消失）を左右比較して読む。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "頸静脈怒張は緊張性気胸と心タンポナーデの両方で起こりうる閉塞性ショックの所見であり、それだけでは両者を鑑別できない。片側の鼓音・呼吸音消失・胸郭膨隆・気管偏位があれば緊張性気胸を優先する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "tension_pneumothorax",
+      "title": "緊張性気胸の診断と脱気",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "緊張性気胸は一方向弁により胸腔内圧が上昇し、縦隔偏位と静脈還流低下から閉塞性ショックと重度低酸素血症を来す。血行動態不安定または重度呼吸障害を伴えば臨床診断であり、画像確認を待たずに脱気する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "緊張性気胸の典型所見は、患側胸郭膨隆、呼吸音消失、打診鼓音、皮下気腫、頸静脈怒張、気管の健側偏位、頻脈・低血圧・低酸素血症である。すべての所見がそろう必要はなく、気管偏位は遅い所見である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "緊急脱気は太い留置針による胸腔穿刺（従来は第2〜3肋間鎖骨中線外側、近年は第4〜5肋間前腋窩線も用いられる）で行い、直ちに胸腔ドレナージへ移行する。穿刺は一時的処置であり、ドレーン留置で完結させる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC10",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "NICE NG39は、緊張性気胸の脱気を画像より先に行うのは血行動態不安定または重度呼吸障害がある場合とし、手技は開放的胸腔開窓（finger thoracostomy）に続く胸腔ドレーンを推奨する。穿刺針の閉塞・短さによる脱気失敗に注意する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "未脱気の気胸に陽圧換気（気管挿管後の人工呼吸やNPPV）を加えると胸腔内圧がさらに上がり緊張性気胸が悪化しうる。発声可能で気道開通していれば、挿管・陽圧換気より脱気が優先される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "昇圧薬・輸血・中心静脈カテーテルは緊張性気胸の閉塞性ショックの根本治療にならない。輸液・輸血は並行する蘇生として行うが、脱気を遅らせる理由にはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "hemothorax_drainage",
+      "title": "血胸・血気胸と胸腔ドレナージ",
+      "statements": [
+        {
+          "id": "C12",
+          "text": "血胸では患側呼吸音減弱と打診濁音を呈し、胸部X線で肺虚脱と胸腔内液体貯留（胸水様陰影）を示す。血痰は肺挫傷・気道損傷の合併を示唆しうるが、血胸そのものの所見ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "EASTガイドラインは、大きさにかかわらずすべての血胸でドレナージを検討し、初回ドレナージは胸腔ドレーン（tube thoracostomy）で行うとしている。血胸では細いチューブは血塊で閉塞しやすく、太めのドレーンが用いられてきた。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "ドレーン挿入部位は第4〜5肋間の前腋窩線〜中腋窩線の間（safe triangle）が標準であり、鈍的に胸膜を貫き指で癒着の有無を確認してからチューブを進める。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "大量血胸で開胸止血を検討する目安は、ドレーン初回排液約1,500 mL、または200 mL/時程度の持続排液、持続する輸血需要・血行動態不安定である。EASTは絶対量より患者の生理学的状態を手術適応の主軸とする。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "経過中に胸腔内液体貯留が増加し、頻脈・低血圧・呼吸数増加・SpO2低下が進む場合は、出血の持続による血胸増大を考え、経過観察でなく胸腔ドレーン挿入と排液量の監視、輸血準備へ進む。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "ドレナージ後も残存血胸が持続する場合は、2本目のドレーン追加より早期VATS（入院3〜7日以内）が推奨される。残存血腫は感染・膿胸の温床になる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imaging",
+      "title": "画像診断の選択（X線・eFAST・CT）",
+      "statements": [
+        {
+          "id": "C18",
+          "text": "primary surveyの胸部X線は大量血胸、広範な肺挫傷、多発肋骨骨折、気胸の有無、チューブ位置の確認に用いる。仰臥位では血胸は肺野全体の透過性低下、気胸はdeep sulcus signなど間接所見で現れうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "eFAST（肺エコー含む）は気胸・胸水・心嚢液をベッドサイドで迅速に評価でき、lung sliding消失は気胸を示唆する。ただし陰性でも気胸は否定できず、皮下気腫や肥満で精度が落ちる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "蘇生に反応し血行動態が保たれた胸部外傷では、造影CTが肺挫傷・血気胸・肋骨骨折・縦隔・大血管損傷の評価に最も有用であり、NICEも重度呼吸障害がなく蘇生に反応する成人で即時CTを考慮するとしている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "胸部MRI、FDG-PET、肺血流シンチグラフィ、肺動脈造影は急性胸部外傷の初期評価に用いない。時間がかかり、血気胸・肺挫傷・骨折の迅速な全体像が得られず、蘇生を遅らせる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "CTでは気胸（胸腔内空気と肺虚脱）、肺挫傷（受傷部に一致する斑状〜浸潤影）、肋骨骨折（骨皮質の不連続）、縦隔気腫（縦隔内空気）、気管断裂（気道壁不連続・気管周囲空気）を区別して読む。ドレナージ後でも残存気胸・肺挫傷・骨折は認められうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "contusion_rib_airway",
+      "title": "肺挫傷・肋骨骨折・気管気管支損傷・縦隔気腫",
+      "statements": [
+        {
+          "id": "C23",
+          "text": "肺挫傷は鈍的胸部外傷で肺実質に出血・浮腫を生じる損傷で、血痰、低酸素血症、CTでの斑状影を呈し、24〜48時間で悪化して肺炎・ARDSへ進みうる。治療は酸素投与、適切な鎮痛、呼吸理学療法が中心で、ステロイドは推奨されない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "肋骨骨折は鈍的胸部外傷で最も多い損傷であり、疼痛による換気低下から無気肺・肺炎・呼吸不全を招く。特に高齢者・多発骨折では監視下入院と積極的鎮痛（区域麻酔含む）が重要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC12",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "動揺胸郭（フレイルチェスト）は複数肋骨の2か所以上骨折で胸壁の一部が奇異運動する状態で、呼吸不全の主因は胸壁運動そのものより合併する肺挫傷と疼痛である。呼吸不全がなければ予防的挿管は避け、鎮痛とCPAP等の非侵襲的補助を検討する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "肋骨固定術（外科的安定化）は、重度動揺胸郭で人工呼吸器離脱困難な場合や他理由で開胸する場合などに検討される選択肢であり、気胸・血胸の初期治療としてドレナージより先に行うものではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "気管・気管支損傷は稀だが致死的で、多くは気管分岐部から2.5 cm以内に起こる。皮下気腫、縦隔気腫、気胸、血痰、ドレナージ後も持続する大量気漏・肺再膨張不良が手がかりとなり、確定診断は気管支鏡による直接観察である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "縦隔気腫は縦隔内への空気貯留で、気道損傷・食道損傷・肺胞破裂などから生じる。皮下気腫を伴うことが多いが、皮下気腫があること自体は縦隔気腫や気管断裂の確定にはならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "differential_management",
+      "title": "鑑別と各治療の位置づけ",
+      "statements": [
+        {
+          "id": "C29",
+          "text": "心タンポナーデは心嚢内血液による拡張障害で、Beck三徴（低血圧・頸静脈怒張・心音減弱）はそろわないことが多い。FASTで心嚢液を確認し、不安定なら手術的解除が本治療で、心嚢穿刺は手術までの橋渡しに限られる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "大動脈解離では急性期に降圧と心拍数コントロール（β遮断薬を先行させる）が治療の柱になるが、これは解離が画像で確認された場合の話であり、血胸増大によるショックにβ遮断薬を使うと代償性頻脈を抑えて悪化させる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "NPPV・マスクCPAPは、意識清明で協力可能な肺挫傷・動揺胸郭の呼吸不全に試行しうるが、未治療の気胸・緊張性気胸では陽圧が病態を悪化させるため、ドレナージ前の代替治療にはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "低体温は外傷死の三徴（低体温・凝固異常・アシドーシス）の一角であり、保温・加温が原則である。低体温療法は胸部外傷の初期治療ではなく、浸透圧利尿薬は頭蓋内圧亢進など別適応の薬剤である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "乳酸リンゲル液などの晶質液大量投与だけでは緊張性気胸の閉塞や胸腔内出血は解決しない。輸液は蘇生の一部だが、脱気・ドレナージ・止血・輸血と組み合わせ、過剰輸液による希釈性凝固障害にも注意する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "緊張性気胸 vs 大量血胸",
+      "points": "緊張性気胸は鼓音・胸郭膨隆・頸静脈怒張・気管偏位を伴う閉塞性ショックで即時脱気。大量血胸は濁音・呼吸音減弱で出血性ショックが主体、ドレナージと輸血・止血が軸。両者は血気胸として合併しうる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "緊張性気胸 vs 心タンポナーデ",
+      "points": "どちらも低血圧と頸静脈怒張を呈する。片側鼓音・呼吸音消失・気管偏位は緊張性気胸、心音減弱とFAST心嚢液はタンポナーデ。治療は脱気か心嚢解除かで正反対に近い。",
+      "sourceIds": [
+        "SRC2",
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "胸腔穿刺 vs 胸腔ドレナージ",
+      "points": "穿刺は緊張性気胸の緊急脱気として最速だが一時的で閉塞しうる。ドレナージは持続的脱気と排液量監視を担う確定処置で、穿刺後は直ちにドレーンへ移行する。",
+      "sourceIds": [
+        "SRC3",
+        "SRC10"
+      ]
+    },
+    {
+      "topic": "気管挿管・陽圧換気 vs 脱気の順序",
+      "points": "気道閉塞や換気不全では挿管が必要だが、未脱気の緊張性気胸に陽圧を加えると悪化する。発声可能で気道開通していれば脱気が先。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "NPPV vs 胸腔ドレナージ",
+      "points": "NPPV/CPAPは肺挫傷・動揺胸郭の呼吸補助にはなりうるが、気胸・血胸の貯留そのものは除けない。未治療気胸への陽圧は緊張化の危険があり、ドレナージが先。",
+      "sourceIds": [
+        "SRC5",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "胸部CT vs 胸部X線・eFAST",
+      "points": "X線とeFASTはprimary surveyの迅速評価、CTは安定化後の詳細評価。血行動態不安定・重度呼吸障害ではCTへ行かずベッドサイドで処置する。",
+      "sourceIds": [
+        "SRC3",
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "胸部CT vs MRI・FDG-PET・肺血流シンチ",
+      "points": "急性胸部外傷では造影CTが血気胸・肺挫傷・骨折・大血管を一度に評価できる。MRI・PET・シンチは時間と適応の面で初期評価に不適。",
+      "sourceIds": [
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "肺挫傷 vs 気胸の身体所見",
+      "points": "肺挫傷は血痰と低酸素、聴診では呼吸音減弱や水泡音、打診は正常〜濁音寄り。気胸は呼吸音減弱に鼓音が加わる。呼気延長やwheezesは閉塞性肺疾患の所見で外傷の主所見ではない。",
+      "sourceIds": [
+        "SRC5",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "血胸の濁音 vs 気胸の鼓音",
+      "points": "胸腔内に液体（血液）が貯まれば濁音、空気が貯まれば鼓音。血気胸では部位により両者が混在し、呼吸音減弱は共通する。",
+      "sourceIds": [
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "肋骨骨折 vs 動揺胸郭",
+      "points": "単純な肋骨骨折は鎮痛と呼吸管理が中心。動揺胸郭は複数肋骨2か所以上骨折で奇異呼吸を呈し、肺挫傷合併と呼吸不全に注意、固定術は離脱困難例などで検討。",
+      "sourceIds": [
+        "SRC12",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "気管断裂 vs 縦隔気腫 vs 皮下気腫",
+      "points": "皮下気腫は空気が皮下に広がった所見、縦隔気腫は縦隔内空気、気管断裂は気道壁の損傷そのもの。前二者は後者の手がかりにはなるが確定所見ではなく、確定は気管支鏡。",
+      "sourceIds": [
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "開胸止血術 vs 胸腔ドレナージ",
+      "points": "大多数の血胸はドレナージで管理でき、開胸は初回排液約1,500 mL・持続大量排液・不安定など限られた場合。安定した気胸・血胸でいきなり開胸はしない。",
+      "sourceIds": [
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "大動脈解離のβ遮断薬 vs 血胸ショック",
+      "points": "解離では心拍数・血圧コントロールが治療だが、出血性ショックの頻脈は代償反応でありβ遮断で抑えると悪化する。画像で病態を確定してから使う。",
+      "sourceIds": [
+        "SRC11"
+      ]
+    },
+    {
+      "topic": "心嚢ドレナージ vs 胸腔ドレナージ",
+      "points": "心嚢ドレナージ（穿刺）はタンポナーデの橋渡し、胸腔ドレナージは気胸・血胸の治療。頸静脈怒張があっても片側鼓音・皮下気腫があれば胸腔側を先に処置する。",
+      "sourceIds": [
+        "SRC8",
+        "SRC2"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第114回（2020年）出題時点の国内標準は外傷初期診療ガイドラインJATEC改訂第5版（2016年）であり、改訂第6版は2021年2月刊行である。緊張性気胸を臨床診断で即時脱気し、ABC安定化前にCTへ行かない骨格は両版で共通する。",
+    "第117回（2023年）・第118回（2024年）・第119回（2025年）はJATEC改訂第6版（2021年）の時代であり、肺エコー（eFAST）の位置づけが第5版より明確化されている。",
+    "緊張性気胸の穿刺部位は、従来の第2肋間鎖骨中線から、胸壁厚による失敗を避けるため第4〜5肋間前腋窩線を推奨する流れ（ATLS第10版以降、NICE NG39の開放的胸腔開窓推奨）が進んだ。国試選択肢は部位を問わず「胸腔穿刺」が正答になる形で出題されている。",
+    "EAST血胸・潜在性気胸ガイドラインは2011年、肺挫傷・動揺胸郭ガイドラインは2012年と古いが、ドレナージ適応・開胸目安（初回約1,500 mL）・予防的挿管回避・鎮痛重視の骨格は出題期間を通じて維持されている。",
+    "WSES-AAST胸部外傷ガイドラインは2025年10月公表で第119回（2025年2月）より後であり、出題根拠ではなく現行の整理として参照した。",
+    "肋骨固定術は動揺胸郭を中心にエビデンスが蓄積しつつあるが、出題期間を通じて「気胸・血胸の初期治療はドレナージ、固定術は選択的」という位置づけは変わっていない。",
+    "111〜120回を通じ、急性胸部外傷の初期評価にMRI・FDG-PET・肺血流シンチグラフィ・肺動脈造影を置く標準はなく、安定例の造影CTと不安定例の臨床診断＋即時処置が一貫した軸である。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "外傷初期診療ガイドラインJATEC 改訂第6版",
+      "url": "https://ci.nii.ac.jp/ncid/BC05829026.amp",
+      "publisher": "日本外傷学会・日本救急医学会監修／へるす出版（2021）",
+      "kind": "guideline",
+      "points": "primary surveyのABCDアプローチ、致死的胸部外傷の評価と蘇生、ABC安定化前のCT回避、肺エコーの位置づけ。第5版は2016年刊行"
+    },
+    {
+      "id": "SRC2",
+      "title": "Primary surveyの呼吸と致死的胸部外傷（救急医学講義資料）",
+      "url": "https://www.wakayama-med.ac.jp/med/eccm/assets/images/library/er_morning/06.pdf",
+      "publisher": "和歌山県立医科大学",
+      "kind": "official",
+      "points": "緊張性気胸の理学的所見（胸郭膨隆・鼓音・頸静脈怒張・気管偏位・皮下気腫）、胸腔穿刺（第2〜3肋間、18G以上）後に直ちにドレナージ、ドレーン部位第4〜5肋間前〜中腋窩線、血胸では太めのチューブ"
+    },
+    {
+      "id": "SRC3",
+      "title": "Major trauma: assessment and initial management (NG39)",
+      "url": "https://www.nice.org.uk:443/guidance/NG39/chapter/recommendations",
+      "publisher": "NICE",
+      "kind": "guideline",
+      "points": "緊張性気胸は臨床評価で診断、脱気は血行動態不安定または重度呼吸障害で画像より先、開放的胸腔開窓＋ドレーン、eFAST陰性で気胸否定不可、安定例では即時CTを考慮"
+    },
+    {
+      "id": "SRC4",
+      "title": "Practice Management Guidelines for Management of Hemothorax and Occult Pneumothorax (EAST, J Trauma 2011;70:510-518)",
+      "url": "https://www.east.org/Content/documents/practicemanagementguidelines/Practice%20Management%20Guidelines%20for%20Management%20of%20Hemothorax%20and%20Occult%20Pneumothorax.pdf",
+      "publisher": "Eastern Association for the Surgery of Trauma",
+      "kind": "guideline",
+      "points": "すべての血胸でドレナージ検討、初回は胸腔ドレーン、手術適応は生理学的状態が主軸で24時間1,500 mLは外科的探索を考慮、残存血胸は2本目ドレーンより早期VATS、超音波で気胸・胸水を同定可"
+    },
+    {
+      "id": "SRC5",
+      "title": "Management of Pulmonary Contusion and Flail Chest: EAST Practice Management Guideline (J Trauma Acute Care Surg 2012;73:S351-361)",
+      "url": "https://www.east.org/education-resources/practice-management-guidelines/archived/pulmonary-contusion-and-flail-chest-management",
+      "publisher": "Eastern Association for the Surgery of Trauma",
+      "kind": "guideline",
+      "points": "過剰な輸液制限をしない、呼吸不全なき予防的人工呼吸回避、最適鎮痛と呼吸理学療法、意識清明例でマスクCPAP試行、ステロイド不使用、動揺胸郭固定は離脱困難例等で検討"
+    },
+    {
+      "id": "SRC6",
+      "title": "Thoracic trauma WSES-AAST guidelines (World J Emerg Surg 2025;20:78)",
+      "url": "https://pmc.ncbi.nlm.nih.gov:443/articles/PMC12522690/",
+      "publisher": "World Society of Emergency Surgery / AAST",
+      "kind": "guideline",
+      "points": "胸部外傷の現行整理：肺挫傷・肋骨骨折・血気胸・緊張性気胸を含む重症度評価（Thoracic Trauma Severity Score等）。2025年10月公表で出題後の資料"
+    },
+    {
+      "id": "SRC7",
+      "title": "Tracheobronchial Injuries",
+      "url": "https://www.aast.org/asset/7732926C%2DC54C%2D46EA%2D9C330309A1855947/?noRedirect=true",
+      "publisher": "American Association for the Surgery of Trauma (AAST)",
+      "kind": "society",
+      "points": "気管気管支損傷は分岐部2.5 cm以内が約3/4、皮下気腫・気胸・縦隔気腫・血痰が手がかり、胸部X線・CTに加え気管支鏡が診断の要"
+    },
+    {
+      "id": "SRC8",
+      "title": "Cardiac Tamponade",
+      "url": "https://www.aast.org/asset/EBAF2571%2D6A30%2D41B0%2DA97ECDBE40A3BED1/?noRedirect=true",
+      "publisher": "American Association for the Surgery of Trauma (AAST)",
+      "kind": "society",
+      "points": "Beck三徴は約80%でそろわない、FASTで心嚢液確認、穿通性外傷に多く、心嚢穿刺は橋渡しで手術的解除が本治療"
+    },
+    {
+      "id": "SRC9",
+      "title": "ACR Appropriateness Criteria: Major Blunt Trauma",
+      "url": "https://widionline.xray.ufl.edu/admin/getmedia/08fe99fc-ba95-4032-ab8d-6b665c2e1320/Major-Blunt-Trauma_1.pdf",
+      "publisher": "American College of Radiology",
+      "kind": "guideline",
+      "points": "不安定例は外傷シリーズX線とFASTがUsually Appropriate、安定例は造影全身CTがUsually Appropriate。MRI・PET・シンチは急性外傷初期評価の選択肢にない"
+    },
+    {
+      "id": "SRC10",
+      "title": "手技：胸腔穿刺およびドレナージ（日本内科学会雑誌 2013;102:1243-1247）",
+      "url": "https://www.jstage.jst.go.jp/article/naika/102/5/102_1243/_article/-char/ja/",
+      "publisher": "日本内科学会",
+      "kind": "review",
+      "points": "緊張性気胸・血気胸・閉塞性ショックに対する胸腔穿刺とドレナージの手技と適応"
+    },
+    {
+      "id": "SRC11",
+      "title": "大動脈瘤・大動脈解離診療ガイドライン（2011年改訂版）",
+      "url": "https://jscvs.or.jp/wp-content/uploads/JCS2011_takamoto_h.pdf",
+      "publisher": "日本循環器学会ほか合同研究班",
+      "kind": "guideline",
+      "points": "急性大動脈解離では降圧と並行しβ遮断薬で心拍数を積極的にコントロール（急性期60/分未満の報告）、血圧管理目標100〜120 mmHg。2020年改訂版あり"
+    },
+    {
+      "id": "SRC12",
+      "title": "The ideal methods for the management of rib fractures (J Thorac Dis)",
+      "url": "https://jtd.amegroups.org/article/view/28672/21068",
+      "publisher": "Journal of Thoracic Disease",
+      "kind": "review",
+      "points": "肋骨骨折管理の4領域（損傷制御・疼痛管理・固定選択・QOL）、動揺胸郭の呼吸障害の主因は肺挫傷と疼痛、EAST 2012・WTA 2017アルゴリズムの整理"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

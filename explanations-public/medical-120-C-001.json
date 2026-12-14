@@ -1,0 +1,98 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 120,
+    "block": "C",
+    "number": 1,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/120-C-001",
+    "sourcePdf": "tp260424-01c_01.pdf",
+    "sourcePdfSha256": "74c9532c30535a06b520cc0b5256c69c60625ceef27c3ee385a07cba905b206a",
+    "sourcePdfPages": [
+      5,
+      5
+    ]
+  },
+  "kbConceptId": "hiv-infection",
+  "kbSha": "pending-merge",
+  "summary": "HIVの主な標的はCD4陽性Tリンパ球（とマクロファージ系細胞）。gp120がCD4と補受容体CCR5/CXCR4に結合して侵入する。",
+  "keyPoints": [
+    "侵入にはCD4と補受容体（CCR5またはCXCR4）の両方が必要",
+    "好酸球・好中球・好塩基球（顆粒球系）は主な標的として挙げられていない",
+    "Kupffer細胞はマクロファージ系で感染しうるが、主な標的はCD4陽性Tリンパ球"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "incorrect",
+      "reason": "好酸球は、HIVの主な標的であるCD4陽性Tリンパ球やマクロファージ系の細胞には含まれない。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "incorrect",
+      "reason": "好中球も主な標的の記述に含まれない顆粒球であり、HIV感染の主座ではない。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "label": "c",
+      "verdict": "incorrect",
+      "reason": "好塩基球も同様に顆粒球系で、HIVの主な標的細胞として挙げられていない。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "label": "d",
+      "verdict": "correct",
+      "reason": "HIVはgp120がCD4に結合し、続いてCCR5またはCXCR4を介して侵入するため、CD4陽性Tリンパ球が主な標的となる。リンパ球が正答。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "incorrect",
+      "reason": "Kupffer細胞は肝臓の組織マクロファージで、CD4とCCR5/CXCR4を発現しHIVに感染しうる。ただし主な標的として位置づけられるのはCD4陽性Tリンパ球であり、「主に」感染する細胞を問う本問では選べない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4",
+        "SRC1"
+      ]
+    }
+  ],
+  "aiAdvice": "この問題は「HIVはCD4を目印に入る」と一文で押さえれば即答できます。Kupffer細胞のように感染しうる細胞が選択肢に出ても、「主に」と問われているので、まずCD4陽性Tリンパ球を思い出しましょう。",
+  "yomimono": "HIVは「目印」を頼りに細胞へ入ります。ウイルス表面のgp120がまずCD4に結合し、続いて補受容体のCCR5またはCXCR4に結合して膜融合が起こります。CD4を持つ細胞が入口になるわけです。粘膜から入ったウイルスは、数日のうちに主に消化管のリンパ組織のCD4陽性細胞で増えます。感染からおよそ11日目までは血中のHIV RNAが検出されません。CD4陽性Tリンパ球が減ると免疫力が落ち、ガイドラインの目安ではCD4が200/μL未満で日和見疾患のリスクが高まります。選択肢eのKupffer細胞のように、CD4と補受容体を持てば感染しうる細胞は他にもあります。それでも「主に」と問われたら、答えはCD4陽性Tリンパ球です。",
+  "tables": [
+    {
+      "title": "HIVの標的細胞と本問の選択肢",
+      "columns": [
+        "細胞",
+        "本問での位置づけ",
+        "判別点"
+      ],
+      "rows": [
+        [
+          "CD4陽性Tリンパ球（d）",
+          "主な標的",
+          "gp120がCD4に結合し、CCR5/CXCR4を介して侵入する"
+        ],
+        [
+          "Kupffer細胞（e）",
+          "感染しうるが主標的ではない",
+          "肝臓の組織マクロファージ。CD4とCCR5/CXCR4を発現する"
+        ],
+        [
+          "好酸球・好中球・好塩基球（a〜c）",
+          "主な標的として挙げられていない",
+          "HIVの主な標的細胞の記述に含まれない顆粒球系の細胞"
+        ]
+      ]
+    }
+  ],
+  "eraNote": "",
+  "correctionHistory": []
+}

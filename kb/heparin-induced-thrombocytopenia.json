@@ -1,0 +1,568 @@
+{
+  "conceptId": "heparin-induced-thrombocytopenia",
+  "nameJa": "ヘパリン起因性血小板減少症",
+  "nameEn": "Heparin-induced thrombocytopenia",
+  "questionIds": [
+    "medical-120-A-055"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "ヘパリン起因性血小板減少症（HIT）は、ヘパリン曝露後に血小板減少を来す免疫性副作用であり、血栓症を伴う場合はHIT with thrombosis（HITT）と呼ばれる。血栓症はHITの必須所見ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "HITでは血小板減少そのものよりも、動脈・静脈血栓症、カテーテル血栓、皮膚壊死などの血栓性合併症が問題となる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "HITはヘパリン曝露後の免疫性血小板減少であり、血栓症は必須所見ではない。血栓症を伴う場合をHIT with thrombosis（HITT）と呼び、血栓症を伴わない急性HITもある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態",
+      "statements": [
+        {
+          "id": "C4",
+          "text": "ヘパリンと血小板第4因子（PF4）の複合体に対する抗PF4/ヘパリン抗体が産生され、抗体が血小板や単球のFcγRIIAなどを介して細胞を活性化し、トロンビン産生を増加させる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "血小板は活性化・消費されて減少する一方、凝固亢進により血栓症を生じるため、HITは主に血栓形成性の病態である。ただし、個々の患者で出血が起こり得ないことを意味せず、活動性出血や出血高リスクは抗凝固強度・血小板輸血の判断に影響する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "HITの主病態は血栓形成性だが、個々の患者で出血が起こり得ないことを意味しない。活動性出血または出血高リスクでは、抗凝固薬の強度や血小板輸血の要否を個別に判断する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "古典的なType I HITはヘパリン開始1〜2日後の軽度血小板減少で、通常は血栓症を伴わず自然軽快する。一方、重篤な免疫性HITはType II HITに相当する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "疫学・発症時期",
+      "statements": [
+        {
+          "id": "C8",
+          "text": "通常発症型HITは、初回または明らかな既往のないヘパリン投与では、開始後5〜14日に血小板減少または血栓症を生じる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "過去100日以内にヘパリン曝露がある患者では、抗体が残存しているため、再投与後数分〜24時間以内に血小板減少を来す急速発症型HITが起こり得る。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "4Tsの発症時期評価では、過去30日以内のヘパリン曝露後1日以内の血小板減少は2点、過去31〜100日の曝露後1日以内の低下は1点として扱う。したがって、100日以内の再曝露を一括して同じ点数とはしない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "未分画ヘパリンは低分子ヘパリンよりHIT発症リスクが高いが、HITが疑われる場合は未分画ヘパリン・低分子ヘパリンを含め、ヘパリン製剤全般を中止する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "臨床像",
+      "statements": [
+        {
+          "id": "C12",
+          "text": "血小板数は典型的にはヘパリン投与前値から30〜50％減少し、重度の血小板減少や出血傾向は通常目立たない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "4Tsの血小板減少項目は最低値だけでなくヘパリン投与前値からの低下率で採点し、50％を超える低下で最低値が20×10^3/μL以上なら2点、30〜50％の低下または最低値が10〜19×10^3/μLなら1点、最低値が10×10^3/μL未満なら0点とする。したがって、典型的な30〜50％を超える低下もHITを支持し得る。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "第120回A55の症例では、血小板数4.1万/μLという一時点の値だけから投与前値との差や血小板減少率は確定できず、低下開始日も不明であるため、正確な4Tsの血小板減少・時期の点数や「7日後の急激な低下」そのものは断定できない。ヘパリン曝露後の経過、新規脳静脈洞血栓症、血小板減少が記載されていることがHIT抗体測定を選ぶ根拠となる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "HITの血栓症は静脈血栓症が動脈血栓症より多いが、脳静脈洞血栓症、脳梗塞、心筋梗塞、肺塞栓症、四肢虚血など動静脈のいずれにも生じ得る。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "ヘパリン皮下注射部位の有痛性紅斑・皮膚壊死、透析回路やカテーテル内の血栓形成もHITを示唆する所見である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "対象症例は、問題文にヘパリン曝露後の血小板減少、脳静脈洞血栓症、頭痛・嘔吐・構音障害が記載されており、通常発症型HITに血栓症を合併したHITTが疑われる。ただし、血小板数4.1万/μLは一時点の値で、投与前値・低下開始日が示されない限り、正確な低下率や「7日後の急激な低下」は確定できない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断",
+      "statements": [
+        {
+          "id": "C18",
+          "text": "HITを疑う臨床評価には4Tsスコアを用いる。4Tsは血小板減少の程度、発症時期、血栓症またはその他のHIT所見、血小板減少の他の原因の有無を評価する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "日本血栓止血学会ガイドラインでは、4Tsスコア0〜3点はHITの可能性が低く、4点以上はHITの可能性があるため、HIT抗体検査を含む評価を行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "評価に必要な情報が揃い、4Tsスコアが0〜3点と信頼できる低確率例では、通常はHIT抗体検査や経験的な非ヘパリン抗凝固療法を行わない。情報欠落・不正確さで低スコアの信頼性が低い場合は、欠落情報を補って再採点し、検査を考慮し、臨床経過が変化すれば再評価する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "4TsスコアでHITが疑われる場合は、抗PF4/ヘパリン抗体を免疫学的測定法で測定し、陽性なら可能な施設では血小板活性化能をみる機能的測定法を追加する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "抗PF4/ヘパリン抗体陽性だけではHITを確定できない。抗体陽性者のすべてが血小板活性化や血栓症を発症するわけではないため、臨床所見と機能的測定法を組み合わせて判断する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "ASH 2018では、高い4Tsスコアと強陽性の免疫測定がそろう場合、機能的測定を省略してHITと判断し得る。一方、機能的測定が陰性でも測定法の種類や事前確率によって偽陰性があり得るため、4Tsの再評価、免疫測定の再検査・別法、機能的測定の再検討が必要となる場合がある。日本血栓止血学会2021年版は、免疫測定陽性では可能なら機能的測定を行い、高4Tsかつ高力価なら機能的測定なしの診断も可としている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "対象症例では、HIT抗体測定が血栓症の原因検索として最も適切であり、公式正答はbである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC6",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "破砕赤血球を認めず、貧血も明らかでなく、PT-INRとAPTTが大きく延長していないことは、微小血管性溶血性貧血を主体とするTTPや典型的DICよりHITを支持する所見である。ただし、これらの所見だけでTTPやDICを完全に除外することはできない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "TTPでは血小板減少に加えて微小血管性溶血性貧血、破砕赤血球、LDH上昇などを認め、後天性TTPでは抗ADAMTS13抗体または著明なADAMTS13活性低下の評価が診断に用いられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "TTPの評価ではADAMTS13活性は欠乏の有無、抗ADAMTS13自己抗体は後天性免疫性機序を評価する。PT・APTTがほぼ正常でもTTPを除外できず、Hb 12.5 g/dLだけでは溶血の有無を判定できない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7",
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C28",
+          "text": "4Tsスコア4点以上など中間〜高確率のHITを臨床的に疑った時点では、検査結果を待たずにすべてのヘパリン曝露を中止し、非ヘパリン抗凝固薬を開始する。4Ts 0〜3点と信頼できる低確率例には、この対応を一律には適用しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC6",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "ヘパリン中止と非ヘパリン抗凝固薬開始は、低確率例に一律適用するものではない。日本血栓止血学会2021年版は4Ts 4点以上など臨床的にHITを疑う時点を目安とし、ASH 2018は中間確率で出血高リスクかつ治療量の別適応がない場合、検査結果を待つ間は予防量を提案し、それ以外の中間確率例と高確率例では治療量を提案する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "急性期HITでは、血小板数が回復するまでワルファリンを開始しない。治療薬の選択は病期、腎機能・肝機能、出血リスク、循環動態、手術やPCIの必要性を考慮して行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "急性HITの発症時にワルファリンを服用中なら、ASH 2018ではワルファリンを中止し、非ヘパリン抗凝固薬の開始と同時に静注ビタミンKを投与する。ワルファリンを新規開始する場合は、少なくとも血小板数が通常15万/μL以上に回復してからとする。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "日本血栓止血学会ガイドラインでは、急性期の非ヘパリン抗凝固薬としてアルガトロバンなどを位置付けているが、薬剤選択・投与量・モニタリングは個々の患者背景と適用するガイドライン版に依存する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "出血リスクが高くないHIT患者への予防的血小板輸血は推奨されず、血小板輸血は重大な出血や侵襲的処置など、明確な適応がある場合に限って検討する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C34",
+          "text": "ASH 2018では、平均的な出血リスクの急性HIT/HITTにroutineの血小板輸血を行わないことを提案するが、活動性出血または出血高リスクでは選択肢となり得る。血小板輸血は血栓リスクとのバランスを含めて個別に判断する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C35",
+          "text": "HIT既往患者の心血管手術では、疑診中・急性期のヘパリン中止と、既往だけで永久にヘパリンを禁止することを区別する。日本血栓止血学会2021年版は、手術を亜急性期HIT Bまたは遠隔期まで延期できる場合は延期し、その病期では術中に限るヘパリン使用を提案する一方、急性期・亜急性期HIT Aで延期できない場合は術中アルガトロバンまたは血漿交換併用下の術中ヘパリンを考慮する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC1",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prognosis",
+      "title": "予後",
+      "statements": [
+        {
+          "id": "C36",
+          "text": "HITでは血小板数が回復しても血栓症リスクがしばらく持続するため、血小板数の回復のみを治療終了の根拠としてはならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C37",
+          "text": "未治療の中間〜高確率HITは高率に血栓塞栓症を合併し得るため、4Tsや出血リスクを評価したうえで、疑った段階でヘパリン中止と適切な強度の代替抗凝固療法を開始することが重要である。信頼できる低確率例では検査・治療を一律に開始しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "選択肢の鑑別",
+      "statements": [
+        {
+          "id": "C38",
+          "text": "骨髄穿刺は、白血病、骨髄異形成症候群、再生不良性貧血、骨髄浸潤など、造血障害や血液腫瘍が疑われる場合の検査であり、ヘパリン投与後の血小板減少と血栓症を説明する第一選択検査ではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C39",
+          "text": "第VIII因子活性測定は血友病Aなどの凝固因子異常、または後天性血友病Aの評価に用いる検査であり、HIT抗体を検出する検査ではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C40",
+          "text": "尿素呼気試験は、13C標識尿素を用いて胃内Helicobacter pyloriのウレアーゼ活性を検出する検査であり、HITや脳静脈洞血栓症の原因検索には用いない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C41",
+          "text": "尿素呼気試験はHITの検査ではないが、血小板減少一般と無関係とまではいえない。H. pylori関連免疫性血小板減少症（ITP）が疑われる場面では、H. pylori感染の評価に用いられ得る。一方、ヘパリン曝露後の血栓性血小板減少と脳静脈洞血栓症を呈す本例では、HIT抗体測定が優先される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C42",
+          "text": "第VIII因子活性は血友病A・後天性血友病Aなど出血性凝固因子異常の評価であり、本例の急性血栓症と血小板減少の原因検索の優先検査ではない。ただし、出血症状やAPTT延長があれば別個の凝固異常を評価する余地はある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C43",
+          "text": "抗ADAMTS13抗体測定は、ADAMTS13活性低下を病態とするTTPの評価に用いる検査であり、HITの診断検査ではない。対象症例では破砕赤血球を認めないこともTTPよりHITを支持する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "TTP・抗ADAMTS13抗体",
+      "points": "TTPは血小板減少、微小血管性溶血性貧血、破砕赤血球、LDH上昇などを主体とし、抗ADAMTS13抗体またはADAMTS13活性低下を評価する。HITはヘパリン曝露後の時間経過、血小板減少、血栓症、抗PF4/ヘパリン抗体で評価する。対象症例では破砕赤血球を認めないため、eよりbが適切である。",
+      "sourceIds": [
+        "SRC5",
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "骨髄穿刺",
+      "points": "骨髄穿刺は造血低下、白血病、骨髄異形成症候群、骨髄浸潤などを疑う場合に行う。HITは骨髄産生不全ではなく、抗PF4/ヘパリン抗体による血小板活性化・消費で起こるため、aは第一選択ではない。",
+      "sourceIds": [
+        "SRC5",
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "第VIII因子活性測定",
+      "points": "第VIII因子活性測定は血友病Aや後天性血友病Aなどの凝固因子異常の評価であり、血栓性血小板減少症であるHITの原因検索にはならない。HITではAPTTが必ずしも延長するわけではない。",
+      "sourceIds": [
+        "SRC9",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "尿素呼気試験",
+      "points": "尿素呼気試験はH. pylori感染の診断・除菌判定に用いる呼気検査であり、H. pylori関連ITPの評価では意味を持ち得る。しかし、本例のようなヘパリン曝露後の血栓性血小板減少・脳静脈洞血栓症の原因検索ではなく、cは誤りである。",
+      "sourceIds": [
+        "SRC10"
+      ]
+    },
+    {
+      "topic": "DIC",
+      "points": "DICでも血小板減少と血栓症を来し得るが、一般にPT・APTT、フィブリノゲン、FDP/Dダイマーなどを総合して消費性凝固障害を評価する。正常に近いPT・APTTやフィブリノゲン高値だけではDICを除外できず、HIT関連DICを合併する例外もある。TTPもPT・APTTがほぼ正常となり得るため、これらの凝固検査だけでTTPを除外できない。",
+      "sourceIds": [
+        "SRC5",
+        "SRC6"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第111〜120回（2017〜2026年頃）の日本の試験対策では、ヘパリン投与後の血小板減少、血栓症の有無、抗PF4/ヘパリン抗体、4Tsによる検査選択が基本事項である。第120回A55は検査選択を問うため、ヘパリン中止・アルガトロバン開始を低確率例を含めて一律に正答根拠としない。",
+    "日本血栓止血学会の『ヘパリン起因性血小板減少症の診断・治療ガイドライン』は2021年版（血栓止血誌2021;32:737-782）を確認した。2026年12月時点で、同学会のより新しい改訂本文を確認できなかったため、日本の推奨は2021年版の範囲に限定して記載した。",
+    "国際的にはASHのHITガイドラインは2018年版であり、2023年に英国血液学会の第三版が公表され、機能的検査、DOAC、IVIg、血漿交換などの扱いが更新された。ただし本ファイルでは、用量や適応条件が版・患者背景に依存する高リスク情報を必要最小限に限定した。",
+    "第120回の試験日程は2026年2月であり、2026年5月オンライン公開・同年9月刊行のAATS 2026心臓手術特化コンセンサスは出題後の資料である。これは心臓手術を受けるHIT患者に限定した現在の追加情報であり、一般HITや第120回A55の公式正答を遡って変更する根拠にはしない。",
+    "古い厚生労働省の重篤副作用疾患別対応マニュアルではType I/Type II分類や発症頻度の記載があるが、現在の臨床診断では4Tsスコア、抗PF4/ヘパリン抗体、必要時の機能的測定法を組み合わせる日本血栓止血学会2021年版を優先した。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "ASH 2018 guidelines for management of venous thromboembolism: heparin-induced thrombocytopenia",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6258919/",
+      "publisher": "American Society of Hematology",
+      "kind": "guideline",
+      "points": "4Tsの情報欠落時の扱い、低・中・高確率別の検査・非ヘパリン抗凝固薬強度、免疫測定と機能的測定、ワルファリン・ビタミンK、血小板輸血、心臓手術を含むHIT管理を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "第120回医師国家試験 正答値表",
+      "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken01/dl/seitou.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "第120回A055の正答がBであることを直接確認できる公式正答値表。"
+    },
+    {
+      "id": "SRC3",
+      "title": "2026 American Association for Thoracic Surgery Expert Consensus Document: Diagnosis and management of heparin-induced thrombocytopenia in patients who undergo cardiac surgery",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42092507/",
+      "publisher": "American Association for Thoracic Surgery; Journal of Thoracic and Cardiovascular Surgery",
+      "kind": "consensus",
+      "points": "心臓手術を受けるHIT患者に限定した2026年コンセンサス。2026年2月の第120回出題後に公開されたため、現在の心臓手術特化情報としてのみ参照する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Sequential eradication of Helicobacter pylori as a treatment for immune thrombocytopenia in patients with moderate thrombocytopenia: a multicenter prospective randomized phase 3 study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35643952/",
+      "publisher": "Annals of Hematology",
+      "kind": "peer_reviewed",
+      "points": "H. pylori除菌と免疫性血小板減少症の関係を検討した査読論文。尿素呼気試験がHIT検査ではない一方、H. pylori関連ITPの評価という別の文脈があることを支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "ヘパリン起因性血小板減少症の診断・治療ガイドライン",
+      "url": "https://jsth.org/pdf/oyakudachi/202208_19.pdf",
+      "publisher": "日本血栓止血学会",
+      "kind": "guideline",
+      "points": "HITの定義・病態、発症時期、症状、4Tsスコア、抗PF4/ヘパリン抗体・機能的測定法、ヘパリン中止、非ヘパリン抗凝固薬、血小板輸血、TTP等との鑑別を支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "重篤副作用疾患別対応マニュアル ヘパリン起因性血小板減少症（HIT）令和4年2月改定",
+      "url": "https://www.mhlw.go.jp/topics/2006/11/tp1122-1f.html",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "HITの一般向け・医療者向け症状、発症時期、血栓症、鑑別、ヘパリン中止と代替抗凝固療法を支持する。"
+    },
+    {
+      "id": "SRC7",
+      "title": "血栓性血小板減少性紫斑病の診断の手引き",
+      "url": "https://www.mhlw.go.jp/file/05-Shingikai-12404000-Hokenkyoku-Iryouka/0000029106.pdf",
+      "publisher": "厚生労働省・関連研究班",
+      "kind": "official",
+      "points": "TTPにおける血栓性微小血管障害、破砕赤血球、ADAMTS13活性測定の位置付けを支持する。"
+    },
+    {
+      "id": "SRC8",
+      "title": "血小板減少をきたす他の疾患",
+      "url": "https://www.mhlw.go.jp/content/10900000/001625741.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "血小板減少の鑑別疾患と、造血障害・血液疾患で骨髄検査を考慮することを支持する。"
+    },
+    {
+      "id": "SRC9",
+      "title": "血友病A 診断の手引き",
+      "url": "https://www.shouman.jp/disease/instructions/09_21_040/",
+      "publisher": "日本小児血液・がん学会／小児慢性特定疾病情報センター",
+      "kind": "society",
+      "points": "第VIII因子活性低下が血友病Aの確定診断に用いられることを支持する。"
+    },
+    {
+      "id": "SRC10",
+      "title": "尿素呼気試験",
+      "url": "https://www.clinlab.med.keio.ac.jp/info/info1_1b.php",
+      "publisher": "慶應義塾大学病院臨床検査科",
+      "kind": "society",
+      "points": "13C尿素とH. pyloriのウレアーゼ活性を利用した検査であることを支持する。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-10",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

@@ -1,0 +1,247 @@
+{
+  "conceptId": "histopathology-specimen-fixation",
+  "nameJa": "病理組織検体の固定",
+  "nameEn": "Histopathology Specimen Fixation",
+  "questionIds": [
+    "medical-113-B-015"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "病理組織検体の固定",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "内視鏡下生検などで採取した組織をH-E染色による永久標本として提出する場合、採取後は可及的速やかに固定液へ浸漬する。標準的な固定液は10％中性緩衝ホルマリンである。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "日本病理学会の規程では、10％ホルマリンは約3.7％ホルムアルデヒドに相当し、固定液のpHと濃度を適切に管理する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "固定の目的は、採取後の自己融解・腐敗を抑制し、細胞・組織構築をできるだけ生体内に近い状態で保存して、病理組織診断に適した標本を作製することである。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "固定からH-E標本作製までの工程",
+      "statements": [
+        {
+          "id": "C4",
+          "text": "通常のパラフィン包埋標本では、固定後に脱水、透徹、パラフィン浸透・包埋、薄切、染色の順に処理する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "パラフィンは水と混和しないため、固定直後の組織をパラフィンに直接浸すことはできず、脱水と透徹を経てからパラフィン包埋を行う。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "固定を遅らせると自己融解や乾燥などによる形態変化が進み、H-E染色による観察の質が低下し得る。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "内視鏡下生検検体の取り扱い",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "通常のH-E染色による永久標本（ホルマリン固定パラフィン包埋標本）を作製する目的で、内視鏡的に採取された比較的小型の組織や生検検体は、採取後速やかに固定液へ浸漬して固定することが推奨される。特殊検査・研究などで未固定検体、専用の輸送媒体または別の固定液が指定されている場合は、その検査手順を優先する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "内視鏡生検検体を通常のH-E病理診断用永久標本にする場合、採取直後に浸すべきものはホルマリン溶液であり、選択肢ではeが正しい。ただし、微生物検査・凍結保存・その他の特殊検査を予定して専用の輸送媒体や未固定提出が指定されている検体は、ホルマリンに入れず、施設の検査手順に従って速やかに搬送する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3",
+            "SRC4",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "固定液・包埋剤の識別",
+      "statements": [
+        {
+          "id": "C9",
+          "text": "蒸留水や生理食塩水は組織を固定する液ではない。日本病理学会も、生理食塩水は組織固定・保存に適さず、通常のH-E永久標本用検体を原則として浸さないよう説明している。ただし、特殊検査の手順で未固定提出が指定される場合や、固定液を直ちに加えられない場合の乾燥防止として短時間湿潤を保つ場合は、検査手順に従い、速やかに搬送する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "パラフィンは固定液ではなく、固定・脱水・透徹後に組織へ浸透させて硬化させる包埋媒体である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "酢酸溶液単独や重曹水は、通常のH-E永久標本で用いる標準的な固定液ではない。標準的な routine 固定には中性緩衝ホルマリンを用いる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "蒸留水",
+      "points": "蒸留水は固定液ではなく、採取直後の組織を浸漬する標準液ではない。水系液に置いた組織は、その後に脱水・透徹を行う必要があり、直ちに固定する目的を満たさない。特殊検査で専用媒体が指定される場合は、その手順を優先する。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3",
+        "SRC4",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "重曹水",
+      "points": "重曹水は日本病理学会が示す標準固定液である10％中性緩衝ホルマリンに該当せず、通常のH-E病理組織標本の固定液として選択しない。",
+      "sourceIds": [
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "酢酸溶液",
+      "points": "酢酸溶液単独は通常のH-E永久標本における標準固定液ではない。特殊な複合固定液や脱灰関連の処理で酸が用いられる場合はあるが、内視鏡生検検体を採取直後に浸す標準的選択肢ではない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "パラフィン",
+      "points": "パラフィンは固定液ではなく包埋媒体である。固定後に脱水・透徹を行った組織へ浸透させ、薄切可能なブロックを作製するために用いる。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "ホルマリン溶液",
+      "points": "通常のH-E永久標本では10％中性緩衝ホルマリンが代表的な固定液であり、採取後速やかに浸漬する。したがって本問題ではeが正答となる。ただし、微生物検査・凍結保存・その他の特殊検査で未固定検体や専用の輸送媒体・固定液が指定される場合は、ホルマリン固定を一律に行わず、その検査手順を優先する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC3",
+        "SRC4",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "未固定検体・専用輸送媒体",
+      "points": "採取した組織を通常のH-E永久標本にする場合は速やかに適切な固定液へ入れるが、固定液の影響を受ける特殊検査が予定されている場合は、検査依頼内容に応じて未固定のまま、または指定された輸送媒体・固定液で、速やかに検査部門へ搬送する。固定液を直ちに加えられない未固定組織は、乾燥を避けて湿潤を保ち、できるだけ早く搬送するという扱いが示されている。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第113回（2019年頃）の出題時点には、日本病理学会『ゲノム診療用病理組織検体取扱い規程』初版（平成29年7月31日付）が公開されており、生検組織は速やかに固定液へ浸漬して固定する旨が示されていた。したがって、通常のH-E永久標本にホルマリン固定を選ぶという本問題の基本判定は当時の標準にも基づく。",
+    "現在の公開版として確認できた日本病理学会・日本臨床検査医学会『がんゲノム検査全般に関する指針』2022年3月第1.0版は、内視鏡等検体・生検検体の速やかな固定、10％（3.7％ホルムアルデヒド）中性緩衝ホルマリン、固定液管理を記載している。日本病理学会はさらに『ゲノム研究用病理組織検体取扱い規程 第2版』を令和7年7月1日に発出しているが、これは研究用規程であり、通常のH-E診断における単純な固定液選択を直接置き換えるものではない。",
+    "2025年改訂のCollege of American Pathologists『Practical Guide to Specimen Handling in Surgical Pathology』Version 12.0 revised March 2025では、10％中性緩衝ホルマリンを推奨しつつ、特殊検査で固定液が影響する場合は例外とし、未固定検体は速やかに搬送・冷蔵し、適切な固定液に入れるまで湿潤を保つ扱いを示している。",
+    "固定時間の具体的推奨は検体の種類、厚さ、目的とガイドライン版により異なるため、本問題の正誤判定には必要な範囲に限定した。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "ホルムアルデヒドQ&A",
+      "url": "https://www.pathology.or.jp/jigyou/question.html",
+      "publisher": "一般社団法人 日本病理学会",
+      "kind": "society",
+      "points": "採取組織は速やかにホルマリン等固定液へ浸漬すること、生理食塩水は通常の組織固定・保存に適さないことを支持する。ただし、乾燥防止のため短時間湿潤を保つ例外と、特殊検査の指定を妨げない。"
+    },
+    {
+      "id": "SRC2",
+      "title": "がんゲノム検査全般に関する指針（2022年3月 第1.0版）：検体管理プロセス",
+      "url": "https://www.pathology.or.jp/news/genomu_shishin_saishu.pdf",
+      "publisher": "一般社団法人 日本病理学会・日本臨床検査医学会",
+      "kind": "guideline",
+      "points": "日本病理学会・日本臨床検査医学会の2022年3月第1.0版指針。内視鏡検体・生検検体の速やかな固定、10％中性緩衝ホルマリン、3.7％ホルムアルデヒド、固定液管理を支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Practical Guide to Specimen Handling in Surgical Pathology（Version 12.0, revised March 2025）",
+      "url": "https://www.cap.org/wp-content/uploads/documents/Practical_Guide_to_Specimen_Handling_in_Surgical_Pathology_2025.pdf",
+      "publisher": "College of American Pathologists",
+      "kind": "guideline",
+      "points": "Version 12.0 revised March 2025。10％中性緩衝ホルマリンを推奨固定液とし、特殊検査で固定液の影響がある場合の例外、未固定検体の速やかな搬送・冷蔵・湿潤保持を含む検体処理の標準化を支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Histologic: Chapter 1—Overview of Tissue Preparation and Staining for Microscopy",
+      "url": "https://peir.path.uab.edu/index.php?title=Histologic%3AChapter_1",
+      "publisher": "University of Alabama at Birmingham, Pathology Education Instructional Resource",
+      "kind": "society",
+      "points": "固定、脱水、透徹、パラフィン包埋、薄切、H-E染色の基本工程と、ホルマリン固定の位置付けを支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Tips and Tricks for Better Histology Results",
+      "url": "https://www.med.upenn.edu/pcmd/histologycore-histologytips",
+      "publisher": "University of Pennsylvania Perelman School of Medicine",
+      "kind": "society",
+      "points": "パラフィン包埋前の脱水・透徹・パラフィン浸透の工程、および水とパラフィンが混和しないことを支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "ゲノム診療用病理組織検体取扱い規程（初版、平成29年7月31日）",
+      "url": "https://pathology.or.jp/news/pdf/genome_kitei_170915.pdf",
+      "publisher": "一般社団法人 日本病理学会",
+      "kind": "guideline",
+      "points": "第113回（2019年頃）の出題時点に公開されていた初版。生検により採取された組織は速やかに固定液へ浸漬し固定すること、通常のFFPE病理診断の位置付けを支持する。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

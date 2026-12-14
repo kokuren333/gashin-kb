@@ -1,0 +1,517 @@
+{
+  "conceptId": "randomized-controlled-trials",
+  "nameJa": "ランダム化比較試験と介入研究",
+  "nameEn": "Randomized Controlled Trials and Interventional Studies",
+  "questionIds": [
+    "medical-112-B-010",
+    "medical-113-B-047",
+    "medical-114-E-017",
+    "medical-115-B-006",
+    "medical-117-E-001",
+    "medical-118-B-009"
+  ],
+  "sections": [
+    {
+      "type": "design_classification",
+      "title": "研究デザインの分類：介入研究と観察研究",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "介入研究は、研究者が対象者に治療・予防などの介入を割り当ててその効果を評価する研究である。ランダム化比較試験〈RCT〉はその代表である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "横断研究は、ある一時点で曝露と疾病の有無を同時に調べる観察研究であり、介入は行わない。有病率の把握に適する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "コホート研究は、曝露の有無で分けた集団を追跡して疾病発生を比べる観察研究である。研究者が曝露を割り当てるわけではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "症例対照研究は、疾病のある症例群とない対照群で過去の曝露を比べる観察研究である。まれな疾患の研究に効率がよい。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "ケースシリーズ研究は、ある疾患・治療を受けた症例を集めて記述する研究で、通常は比較対照群を持たない観察的・記述的研究である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "メタ分析〈メタアナリシス〉は複数の研究結果を統計学的に統合する手法であり、個々のRCTの研究デザインの一種ではない。系統的レビューと並んでRCTより上位のエビデンスとして扱われる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "randomization_validity",
+      "title": "ランダム割付・交絡・妥当性",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "ランダム割付の目的は、既知・未知の予後因子（交絡因子）を群間で偏りなく分布させ、選択バイアスを減らすことである。症例数を少なくするためではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "適切に実施されたRCTは、未測定の交絡因子についても期待値として群間バランスが保たれる点が観察研究と決定的に異なる。ただし個々の試験で完全な一致が保証されるわけではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "内的妥当性とは、その研究内での群間差が介入によるものといえる程度であり、RCTはランダム化により内的妥当性が高い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "外的妥当性（一般化可能性）は、厳しい適格基準や特殊な実施環境のため、RCTで必ずしも高いとはいえない。結果を実臨床の患者集団へ当てはめられるかは別途検討する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "ランダム化の質は、予測不能な割付順序の生成と、登録担当者への割付の隠蔽（allocation concealment）で決まる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "治療効果の検証では、一般にRCTは症例対照研究よりエビデンスレベルが高い。観察研究では交絡の影響がより大きい。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "blinding_placebo_phase",
+      "title": "盲検化・プラセボ・臨床試験の相",
+      "statements": [
+        {
+          "id": "C13",
+          "text": "二重盲検はRCTの必須要件ではない。手術・生活習慣介入など盲検化できない介入では非盲検（オープンラベル）RCTが行われ、誰が盲検化されたかを報告する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "盲検化は割付後のバイアス（実施・評価の偏り）を減らすための工夫であり、ランダム割付そのものとは別の概念である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "プラセボの使用は現在も禁止されていない。ただし倫理的制約があり、証明された有効な介入がある場合はそれとの比較が原則で、プラセボは条件を満たす場合にのみ許容される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "第1相臨床試験は主に少数の健康成人等で安全性・忍容性・薬物動態をみる段階であり、RCTによる有効性検証は主に第2相・第3相で行われる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "有病率の低い（まれな）疾患では、RCTは必要な症例・イベント数の確保が難しく適さないことが多い。まれな疾患には症例対照研究が効率的である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sample_size_itt",
+      "title": "症例数設定とITT解析",
+      "statements": [
+        {
+          "id": "C18",
+          "text": "症例数設定には、検出したい治療効果の大きさ（群間の差）の推定が必要である。効果が小さいほど必要症例数は大きくなる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "症例数計算の要素には、各群のアウトカムの推定値（目標とする差）、有意水準α、検出力（1−β）などが含まれる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "Intention to treat〈ITT〉解析は、実際に受けた治療ではなく、ランダムに割り付けられた群に基づいて解析する原則である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "ITTはランダム化による群間バランスを保ち、脱落・クロスオーバーによるバイアスを避けるために用いられる。実際に受けた治療で分ける解析はas-treated解析である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "ICH E9は臨床試験の統計的原則を示し、E9(R1)では治療効果として何を推定するか（estimand）と中間事象の扱いを事前に明確化することが求められる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "evidence_limits",
+      "title": "エビデンスレベルとRCTの限界",
+      "statements": [
+        {
+          "id": "C23",
+          "text": "治療効果に関するエビデンス階層では、RCTの系統的レビューが最上位、次いで個々のRCT、その下に非ランダム化コホート、症例対照・ケースシリーズが位置づけられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "RCTでも、脱落・不遵守・評価バイアス・選択的報告があれば結果は歪む。デザイン名だけで無条件に信頼できるわけではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "CONSORT声明はRCTの報告の質を高めるためのチェックリストとフローダイアグラムであり、割付方法・盲検化・症例数・解析対象などを透明に報告させる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "RCTは費用・時間・倫理的制約が大きく、すべての疑問に実施できるわけではない。有害な曝露を割り当てる研究は倫理的に許されない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "観察研究は交絡の影響を受けやすいが、まれな疾患・長期の有害事象・実臨床での一般化可能性の検討では重要な役割を持つ。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "survival_curve",
+      "title": "生存曲線（Kaplan-Meier曲線）の読み方",
+      "statements": [
+        {
+          "id": "C28",
+          "text": "生存曲線では、横軸が時間、縦軸が生存率であり、ある時点での生存率は、その時点の横軸から曲線まで上がり、縦軸の値を読む。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "生存期間の中央値は、生存率が50％になる時点であり、縦軸50％の水平線と曲線の交点から横軸へ下ろして読む。平均生存期間ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "曲線が観察期間内に50％まで下がらなければ、中央値は未到達（推定不能）である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "Kaplan-Meier法は打ち切り（censoring）を考慮して生存率を推定する階段状の曲線であり、イベント発生時点で段が下がる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "2群の曲線の見かけの差だけで延命効果を断定はできない。差の大きさに加え、統計学的検定・信頼区間・症例数などを踏まえて判断する。第113回B47では別冊図の読み取りで正しいのはB群2か月生存率約90％のみである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC2"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "研究者が介入を割り当てるのが介入研究（RCT等）、割り当てずに観察するのが観察研究（横断・コホート・症例対照・ケースシリーズ）。",
+      "sourceIds": [
+        "SRC1",
+        "SRC9"
+      ],
+      "topic": "介入研究 vs 観察研究"
+    },
+    {
+      "points": "横断研究は一時点で曝露と疾病を同時測定し有病率をみる。コホート研究は曝露群・非曝露群を追跡し発生率を比べる。",
+      "sourceIds": [
+        "SRC8",
+        "SRC9"
+      ],
+      "topic": "横断研究 vs コホート研究"
+    },
+    {
+      "points": "コホートは曝露から疾病へ前向きに追う。症例対照は疾病の有無から過去の曝露を遡るため、まれな疾患に効率がよい。",
+      "sourceIds": [
+        "SRC8"
+      ],
+      "topic": "コホート研究 vs 症例対照研究"
+    },
+    {
+      "points": "ケースシリーズは比較対照のない症例の集積記述。RCTは対照群へのランダム割付で介入効果を比較する。",
+      "sourceIds": [
+        "SRC8"
+      ],
+      "topic": "ケースシリーズ vs RCT"
+    },
+    {
+      "points": "RCTは個々の介入研究。メタ分析は複数研究の結果を統合する手法で、RCTの一種ではない。",
+      "sourceIds": [
+        "SRC8"
+      ],
+      "topic": "RCT vs メタ分析"
+    },
+    {
+      "points": "ランダム割付は割付時の選択バイアスと交絡を減らす。盲検化は割付後の実施・評価バイアスを減らす。両者は別概念で、二重盲検はRCTの必須要件ではない。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "ランダム割付 vs 盲検化"
+    },
+    {
+      "points": "RCTは内的妥当性が高い一方、適格基準が厳しく外的妥当性（一般化可能性）は必ずしも高くない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "内的妥当性 vs 外的妥当性"
+    },
+    {
+      "points": "観察研究は測定した交絡因子しか調整できない。RCTのランダム化は未知・未測定の因子も期待値としてバランスさせる。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "測定済み交絡 vs 未測定交絡"
+    },
+    {
+      "points": "プラセボは禁止ではない。有効な標準治療がある場合はそれとの比較が原則で、プラセボは証明された介入がない場合や、方法論上必要で重篤な害の追加リスクがない場合に許容される。",
+      "sourceIds": [
+        "SRC5"
+      ],
+      "topic": "プラセボ禁止 vs 条件付き許容"
+    },
+    {
+      "points": "ランダム割付は交絡と選択バイアスを減らすためであり、必要症例数を減らす手段ではない。症例数は効果の大きさ・α・検出力で決まる。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "ランダム割付の目的 vs 症例数削減"
+    },
+    {
+      "points": "ITTは割り付けられた群で解析する。実際に受けた治療で分けるのはas-treated解析で、ランダム化の利点を損なう。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "ITT解析 vs as-treated解析"
+    },
+    {
+      "points": "第1相は安全性・忍容性・薬物動態が主目的で少人数。有効性をRCTで検証するのは主に第2相・第3相である。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "第1相 vs 第2・3相"
+    },
+    {
+      "points": "有病率の低い疾患ではRCTは症例・イベント確保が困難。症例から始める症例対照研究が効率的である。",
+      "sourceIds": [
+        "SRC8"
+      ],
+      "topic": "まれな疾患：症例対照 vs RCT"
+    },
+    {
+      "points": "時点生存率は横軸の時点から曲線の縦軸値を読む。中央値は縦軸50％から曲線との交点を経て横軸の時間を読む。軸の向きを取り違えない。",
+      "sourceIds": [
+        "SRC7"
+      ],
+      "topic": "生存率の読み取り vs 中央値の読み取り"
+    }
+  ],
+  "eraConsiderations": [
+    "第112回（2018年）・第117回（2023年）とも「介入研究はRCT、横断・コホート・症例対照・ケースシリーズは観察研究」という分類の骨格は変わっていない。",
+    "CONSORT 2010声明は出題期間を通じてRCT報告の標準であり、盲検化は「実施した場合に誰が盲検化されたか」を報告する項目で、必須要件とはされていない。",
+    "プラセボの倫理的扱いはヘルシンキ宣言（2013年改訂、2024年改訂でも同旨）で条件付き許容とされ、「現在では禁止」という選択肢は時代を通じて誤りである。",
+    "ICH E9（1998年）の統計的原則に加え、2019年のE9(R1)でestimandの概念が導入されたが、ITT＝割付群に基づく解析という国試レベルの定義は変わっていない。",
+    "第113回（2019年）B47は別冊の生存曲線図の読み取り問題であり、図そのものは本KBの入力テキストに含まれていない。時点生存率と中央値の読み方を身につけ、図で実測して判断する必要がある。",
+    "エビデンス階層の整理（OCEBM 2011等）ではRCTが症例対照研究より上位に位置づけられ、第118回（2024年）でもこの判別が問われた。ただし個別研究の質による格下げはありうる。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "CONSORT 2010 statement: Updated guidelines for reporting parallel group randomised trials",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3043330/",
+      "publisher": "PubMed Central (PMC)",
+      "kind": "guideline",
+      "points": "RCT報告のチェックリスト。症例数の決め方、ランダム化、盲検化（実施した場合）、一般化可能性の報告項目"
+    },
+    {
+      "id": "SRC2",
+      "title": "CONSORT 2010 Explanation and Elaboration: updated guidelines for reporting parallel group randomised trials",
+      "url": "https://pmc.ncbi.nlm.nih.gov:443/articles/PMC2844943/",
+      "publisher": "BMJ / PubMed Central (PMC)",
+      "kind": "guideline",
+      "points": "ランダム化は既知・未知の予後因子をバランスさせ選択バイアスを減らす。症例数計算の要素（目標とする差・α・検出力）。ITTは割付群で解析。盲検化は割付後バイアス対策"
+    },
+    {
+      "id": "SRC3",
+      "title": "Efficacy Guidelines (ICH E9 Statistical Principles for Clinical Trials)",
+      "url": "https://admin.ich.org/page/efficacy-guidelines",
+      "publisher": "ICH (International Council for Harmonisation)",
+      "kind": "official",
+      "points": "ICH E9は臨床試験の設計・実施・安全性・報告に関する有効性ガイドライン群の一つとして掲載されている"
+    },
+    {
+      "id": "SRC4",
+      "title": "ICH E9(R1) Estimands and Sensitivity Analysis in Clinical Trials Training Material",
+      "url": "https://database.ich.org/sites/default/files/E9(R1)%20Training%20Material%20-%20PDF_0.pdf",
+      "publisher": "ICH",
+      "kind": "official",
+      "points": "estimandは試験目的が問う臨床的疑問を反映した治療効果の精密な記述。中間事象の扱いを事前に定める"
+    },
+    {
+      "id": "SRC5",
+      "title": "WMA Declaration of Helsinki – Ethical Principles for Medical Research Involving Human Participants",
+      "url": "https://www.wma.net/policies-post/wma-declaration-of-helsinki/",
+      "publisher": "World Medical Association",
+      "kind": "official",
+      "points": "第33項：新介入は最良の証明された介入と比較するのが原則。証明された介入がない場合、または方法論上必要で重篤・不可逆な害の追加リスクがない場合にプラセボが許容される"
+    },
+    {
+      "id": "SRC6",
+      "title": "Step 3: Clinical Research",
+      "url": "https://www.fda.gov/patients/drug-development-process/step-3-clinical-research?fbclid=IwAR3OylY50TOdiYDBxsUG7fdbgBwrY1ojFUr7Qz6RVu1z_ABqQJhZxZlJrTk%2F",
+      "publisher": "U.S. Food and Drug Administration (FDA)",
+      "kind": "official",
+      "points": "第1相は20〜100人の健康成人等で安全性と用量、第2相は有効性と副作用をみる段階という相の整理"
+    },
+    {
+      "id": "SRC7",
+      "title": "Understanding survival analysis: Kaplan-Meier estimate",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3059453/",
+      "publisher": "PubMed Central (PMC)",
+      "kind": "review",
+      "points": "Kaplan-Meier曲線は生存確率を時間で表す。生存率が0.50になる時間が生存期間の中央値"
+    },
+    {
+      "id": "SRC8",
+      "title": "Oxford Centre for Evidence-Based Medicine 2011 Levels of Evidence (Table 1)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13681304/table/T1/",
+      "publisher": "PubMed Central (PMC)",
+      "kind": "guideline",
+      "points": "治療効果ではRCTの系統的レビューが最上位、次いでRCT、非ランダム化コホート、症例対照・ケースシリーズの順"
+    },
+    {
+      "id": "SRC9",
+      "title": "倫理指針から見た研究の種類と必要な手続きについて",
+      "url": "https://jhep.jp/jhep/rinri/pdf/rinrishishin_procedure.pdf",
+      "publisher": "日本肝臓学会 (jhep.jp)",
+      "kind": "guideline",
+      "points": "観察研究と介入研究（臨床研究法の対象・対象外）の区分、研究種類ごとの手続きの整理"
+    },
+    {
+      "id": "SRC10",
+      "title": "臨床研究等提出・公開システム（jRCT）登録例",
+      "url": "https://jrct.mhlw.go.jp/latest-detail/jRCTs071220008",
+      "publisher": "厚生労働省 jRCT",
+      "kind": "official",
+      "points": "介入研究の登録項目として無作為化・盲検化（非盲検）・プラセボの有無が個別に記録される実例。盲検化・プラセボが介入研究の必須要素でないことの傍証"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

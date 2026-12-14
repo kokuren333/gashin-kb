@@ -1,0 +1,112 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 120,
+    "block": "F",
+    "number": 34,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/120-F-034",
+    "sourcePdf": "tp260424-01f_01.pdf",
+    "sourcePdfSha256": "dd8bc56975518b7eaa9c44da1005eb6a1550a8b2f9fb41d17d78154e02f89fa7",
+    "sourcePdfPages": [
+      18,
+      18
+    ]
+  },
+  "kbConceptId": "who-and-international-health-organizations",
+  "kbSha": "pending-merge",
+  "summary": "WHOが策定・公表する分類はICD（疾病・死因）とICF（生活機能と障害）。TNM・NYHA・GCSはWHO策定ではない。",
+  "keyPoints": [
+    "この問題の判別軸は「WHO-FICの参照分類（ICD・ICF・ICHI）に含まれるか」である。",
+    "ICDは疾病・死因のコード化、ICFは心身機能・活動・参加・環境因子による生活機能と障害の記述と、役割が異なる。",
+    "TNM（がん病期）・NYHA（心不全の機能分類）・GCS（意識レベル）は、臨床で使う分類・尺度だがWHO由来ではない。"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "incorrect",
+      "reason": "TNM分類は原発腫瘍・所属リンパ節・遠隔転移によるがんの病期分類で、UICC／AJCCの系統である。WHO-FICの参照分類には含まれない。",
+      "sourceIds": [
+        "SRC5"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "incorrect",
+      "reason": "NYHA心機能分類は心不全患者の自覚症状によるI〜IV度の機能分類で、ニューヨーク心臓協会に由来する。WHOが策定したものではない。",
+      "sourceIds": [
+        "SRC5"
+      ]
+    },
+    {
+      "label": "c",
+      "verdict": "correct",
+      "reason": "ICDはWHOが策定・公表し、疾病・傷害・死因を国際共通のコードで記録・比較するための分類で、WHO-FICの参照分類の一つである。",
+      "sourceIds": [
+        "SRC5"
+      ]
+    },
+    {
+      "label": "d",
+      "verdict": "correct",
+      "reason": "ICFはWHOが策定・公表し、心身機能・身体構造・活動・参加と環境因子から生活機能と障害を記述する分類で、2001年に世界保健総会で承認された。",
+      "sourceIds": [
+        "SRC5"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "incorrect",
+      "reason": "GCSは1974年にTeasdaleとJennettが記述した、開眼・言語・運動の3要素からなる意識レベル評価尺度であり、WHOの分類ではない。",
+      "sourceIds": [
+        "SRC6"
+      ]
+    }
+  ],
+  "aiAdvice": "「誰が作った分類か」を問う問題は、臨床での使用頻度では判別できません。まずWHO-FICの参照分類（ICD・ICF・ICHI）を軸に覚えてください。TNMはがん病期、NYHAは心不全、GCSは意識レベルと、使う場面ごとに由来する団体も分けておくと、直前の見直しでも迷いません。",
+  "yomimono": "ICDとICFは、同じWHOの分類でも見ている対象が違います。どちらもWHO-FICの参照分類で、もう一つがICHIです。ICDは疾病・傷害・死因をコードで記録・比較するための分類で、現行はICD-11です。一方ICFは、心身機能・身体構造・活動・参加に環境因子を加えて、生活機能と障害を記述します。2001年の世界保健総会で承認されました。同じ脳卒中の患者でも、ICDは診断名を、ICFは歩行や仕事への復帰、段差の有無といった暮らしの側面を描きます。ちなみにGCSは1974年にTeasdaleとJennettが記述した尺度で、名前に地名があっても国際機関の分類ではありません。",
+  "tables": [
+    {
+      "title": "この問題の5つの分類・尺度の整理",
+      "columns": [
+        "分類・尺度",
+        "何を表すか",
+        "由来・策定",
+        "WHO策定か"
+      ],
+      "rows": [
+        [
+          "ICD",
+          "疾病・傷害・死因のコード化",
+          "WHO（WHO-FICの参照分類）",
+          "○"
+        ],
+        [
+          "ICF",
+          "心身機能・活動・参加・環境因子による生活機能と障害",
+          "WHO（2001年世界保健総会で承認）",
+          "○"
+        ],
+        [
+          "TNM分類",
+          "原発腫瘍・所属リンパ節・遠隔転移によるがんの病期",
+          "UICC／AJCCの系統",
+          "×"
+        ],
+        [
+          "NYHA心機能分類",
+          "心不全患者の自覚症状によるI〜IV度の機能分類",
+          "ニューヨーク心臓協会",
+          "×"
+        ],
+        [
+          "GCS",
+          "開眼・言語・運動による意識レベル評価",
+          "1974年にTeasdaleとJennettが記述",
+          "×"
+        ]
+      ]
+    }
+  ],
+  "eraNote": "",
+  "correctionHistory": []
+}

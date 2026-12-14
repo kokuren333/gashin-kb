@@ -1,0 +1,550 @@
+{
+  "conceptId": "nsclc-staging-and-surgery",
+  "nameJa": "非小細胞肺癌の病期診断と外科治療",
+  "nameEn": "Staging and Surgical Treatment of Non-Small Cell Lung Cancer",
+  "questionIds": [
+    "medical-111-A-051",
+    "medical-113-A-029",
+    "medical-113-D-019",
+    "medical-115-C-042",
+    "medical-119-A-062",
+    "medical-117-F-048"
+  ],
+  "sections": [
+    {
+      "type": "staging_workup",
+      "title": "病期診断：T・N・Mを分けて評価する",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "非小細胞肺癌の治療方針は組織診断に加え、原発巣の大きさ・浸潤（T）、所属リンパ節転移（N）、遠隔転移（M）からなる臨床病期と、患者の耐術能・全身状態で決まる。病期が手術適応を、耐術能が実際に切除できるかを左右する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "胸部造影CT（高分解能CT併用）は腫瘍径、存在部位、隣接臓器浸潤、無気肺・閉塞性肺炎、リンパ節腫大をみる病期診断の基本検査である。CTで短径1cm以上のリンパ節を転移陽性とみなすことが多いが、感度・特異度は十分でなく、大きさだけでN因子を確定しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "FDG-PET/CTは縦隔リンパ節転移と遠隔転移の検索に有用で、根治治療を考える症例では病期診断に用いる。ただし炎症でも集積し、小病変や低集積腫瘍では偽陰性がありうるため、治療方針を変える異常集積は病理学的確認を検討する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "脳は肺癌の転移好発部位であり、根治的治療を検討する症例では頭部MRIで脳転移の有無を確認する。脳転移があれば原則として遠隔転移（M1）として扱い、局所根治手術のみでは治療戦略が成立しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "N因子は、同側肺門・肺内リンパ節がN1、同側縦隔・気管分岐下リンパ節がN2、対側縦隔・対側肺門・鎖骨上窩などがN3である。縦隔リンパ節腫大がなくPETでも異常集積がなければ臨床的N0を考え、切除可能性が高まる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "画像で縦隔リンパ節転移が疑われ、その結果で手術適応が変わる場合は、EBUS-TBNAやEUS-FNA、縦隔鏡などで病理学的に確認する。末梢腫瘍でCT・PETともリンパ節転移を疑わなければ、侵襲的縦隔病期診断を省略して手術へ進むことがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "腫瘍マーカー（CEA、CYFRA21-1など）は偽陽性・偽陰性があり、肺癌の検出や病期決定の主検査にはならない。質的診断の補助、治療効果・再発のモニタリングに用いるもので、手術適応決定のために呼吸機能検査より優先されることはない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "operability",
+      "title": "耐術能評価：呼吸機能検査が要",
+      "statements": [
+        {
+          "id": "C8",
+          "text": "肺切除の適応決定では、呼吸機能検査や循環機能検査、血液・生化学所見、年齢などを総合的に評価する。画像で切除可能に見えても、切除後に残る肺機能が不足すれば手術はできない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "術前生理学的評価は心血管評価とスパイロメトリ（FEV1）から始め、DLCOも測定する。切除範囲から術後予測肺機能（ppoFEV1、ppoDLCO）を算出し、%ppoFEV1と%ppoDLCOがともに60%超なら解剖学的切除の低リスクとされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "ppoFEV1またはppoDLCOが30〜60%では階段昇降やシャトルウォークなどの低負荷運動試験、30%未満や運動試験不良では心肺運動負荷試験（CPET）で最大酸素摂取量を評価する。VO2 peak 10mL/kg/min未満は大手術の高リスクである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "健診発見・PETで原発巣以外に異常集積のない腺癌で治療方針を決める段階では、まず呼吸機能検査で葉切除に耐えられるかを確認する。腫瘍マーカー、嚥下機能検査、喀痰培養、腹部超音波は、この局面の決定打にならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "腹部超音波は肝・副腎転移検索の補助にはなりうるが、FDG-PETで全身検索済みの症例で治療方針決定の必須検査ではない。喀痰培養は感染が疑われる場合、嚥下機能検査は嚥下障害がある場合の検査である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "高齢であること自体は手術禁忌ではない。年齢、併存症、PS、呼吸・循環機能、切除範囲を合わせて判断し、73歳でも耐術能が保たれていれば根治切除の対象になる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "surgical_extent",
+      "title": "切除範囲：葉切除＋リンパ節郭清が標準",
+      "statements": [
+        {
+          "id": "C14",
+          "text": "臨床病期I〜II期の非小細胞肺癌で肺切除可能な患者には外科切除が強く推奨される。限局し、リンパ節・遠隔転移のない症例で、放射線療法単独や化学療法単独を第一選択にしない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "標準手術は肺葉切除に系統的リンパ節郭清（またはサンプリング）を伴う術式である。リンパ節郭清は予後改善そのものより正確な病理病期診断に資し、術後治療の要否判断に必要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "臨床病期IA3〜II期では肺葉以上の切除が強く推奨される。径2.5cmの充実性腫瘍（T1c、N0M0ならIA3期）では、腫瘍核出術や部分切除では切除縁とリンパ節評価が不十分で第一選択にならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "縮小手術（区域切除）が標準に並ぶのは、径2cm以下の末梢小型肺癌である。JCOG0802では径2cm以下・充実成分比0.5超の末梢NSCLCで区域切除の5年生存率が葉切除を上回ったが、局所再発は区域切除で多かった。径2.5cmの腫瘍にそのまま外挿しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "楔状切除・部分切除・腫瘍核出は、標準手術ができない患者の縮小手術としては意義があるが、耐術能のある患者の根治術式としては局所再発の面で劣る。『小さく切るほどよい』わけではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "肺全摘術は腫瘍が主気管支・肺門に及ぶなど葉切除で根治切除できない場合の術式で、左上葉に限局した2.5cm腫瘍に全摘を行うのは過大侵襲であり、術後肺機能と合併症の面で不利である。必要最小限で根治できる範囲を切るのが原則である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "切除不能・手術不能の早期肺癌では定位放射線治療（SBRT）などが選択肢になるが、それは耐術能や併存症で手術できない場合の代替である。手術可能な早期癌で放射線・化学放射線を手術より優先しない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "anatomy_lobes",
+      "title": "肺葉の解剖と病変の局在",
+      "statements": [
+        {
+          "id": "C21",
+          "text": "右肺は上葉・中葉・下葉の3葉、左肺は上葉・下葉の2葉からなる。右では水平裂（小葉間裂）が上葉と中葉を、斜裂（大葉間裂）が上・中葉と下葉を分ける。左では斜裂が上葉と下葉を分ける。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "画像で病変の発生部位を判定するときは、葉間裂との位置関係と支配気管支を手がかりにする。下葉は斜裂の後下方に広がり、背面・横隔膜側に位置する病変は下葉病変であることが多い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "胸膜発生の病変は肺実質内ではなく胸膜に沿った病変として描出され、後縦隔病変は脊椎傍・縦隔内に位置する。肺野内の腫瘤影を胸膜や後縦隔の病変と混同しない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC12",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "ild_perioperative",
+      "title": "間質性肺炎合併例の周術期管理",
+      "statements": [
+        {
+          "id": "C24",
+          "text": "間質性肺疾患（ILD）合併肺癌では、術後肺炎、間質性肺炎の急性増悪、呼吸不全のリスクが高く、術後死亡率も高い。ILDは肺機能が保たれていても肺切除の強いリスク因子である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "術後間質性肺炎急性増悪は致死的になりうる合併症で、既往の急性増悪、UIPパターン、切除範囲、術中・術後の高濃度酸素や感染などが誘因として議論される。手術の選択肢を提示する際はこのリスクを説明する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "間質性肺炎合併例では切除により肺機能がさらに低下し、術後に在宅酸素療法が必要になるリスクがある。切除範囲を必要最小限にすることと、術後呼吸状態の見通しを事前に共有することが重要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "術前禁煙指導は肺切除の周術期管理の基本で、理想的には術前4週間以上の禁煙が望ましい。喫煙再開例では再禁煙を指導し、術後も禁煙を継続させる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC11",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "術後早期離床は無気肺・肺炎・静脈血栓塞栓症の予防に有効で、ERASの主要項目である。一方、SpO2 95%（室内気）で低酸素血症のない患者に術前から酸素療法を行う適応はなく、むしろ不要な高濃度酸素は避ける。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC11",
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "stage3_chemoradiation",
+      "title": "III期と化学放射線療法",
+      "statements": [
+        {
+          "id": "C29",
+          "text": "臨床病期IIIA期は一様ではなく、切除可能なN2やT4N0-1など手術を含む集学的治療を検討する群と、切除不能で根治的化学放射線療法を行う群がある。cN2の治療方針は外科・内科・放射線治療医の集学的検討で決める。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "切除不能局所進行（III期）非小細胞肺癌では、同時化学放射線療法が標準である。放射線療法単独に比べ、化学療法併用は全生存期間を改善する（メタアナリシスで死亡ハザード比約0.72）。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "化学療法併用の意義は生命予後の改善であり、白血球減少の抑制や放射線肺炎・食道炎・皮膚炎の予防ではない。むしろ骨髄抑制、食道炎などの有害事象は併用で増えるため、支持療法と経過観察が必要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "同時化学放射線療法後に進行のない切除不能III期では、デュルバルマブによる地固め療法が全生存期間を延長した（PACIFIC試験）。現代のIII期治療は化学放射線で終わらず、免疫療法の地固めまで含めて計画する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "化学放射線療法は局所制御と微小転移制御の両方を狙う治療であり、手術可能な早期癌の代替ではない。逆に切除不能III期で放射線単独に留めるのは、予後改善の機会を逃すことになる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC1"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "手術 vs 放射線・化学療法単独（早期）",
+      "points": "リンパ節・遠隔転移のない切除可能早期NSCLCは外科切除が第一選択。放射線・化学療法単独は手術不能例や進行例の治療。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "葉切除 vs 部分切除・核出",
+      "points": "耐術能のある患者の標準は葉切除＋リンパ節郭清。部分切除・核出は切除縁とリンパ節評価が不十分で局所再発が多い。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "区域切除の適応：2cm以下 vs 2.5cm",
+      "points": "JCOG0802の区域切除優位は径2cm以下末梢癌の結果。2.5cm充実性腫瘍（IA3）は葉切除が標準。",
+      "sourceIds": [
+        "SRC5",
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "葉切除 vs 肺全摘",
+      "points": "限局病変に全摘は過大侵襲。根治できる必要最小限の範囲を切る。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "リンパ節郭清の意義",
+      "points": "予後改善そのものより正確な病理病期診断と術後治療判断のため。省略すると病期が分からない。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "呼吸機能検査 vs 腫瘍マーカー",
+      "points": "手術適応決定は呼吸機能（FEV1・DLCO・ppo）で決まる。腫瘍マーカーは病期・適応決定の主検査ではない。",
+      "sourceIds": [
+        "SRC6",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "PET陰性リンパ節 vs 病理確認",
+      "points": "CT・PETで縦隔転移を疑わなければ手術へ。疑いが強く方針が変わる場合はEBUS-TBNA等で確認する。",
+      "sourceIds": [
+        "SRC2",
+        "SRC10"
+      ]
+    },
+    {
+      "topic": "N1 vs N2 vs N3",
+      "points": "同側肺門=N1、同側縦隔=N2、対側・鎖骨上=N3。N2は集学的検討、N3は原則手術対象外。",
+      "sourceIds": [
+        "SRC4",
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "間質性肺炎合併：手術可否とリスク",
+      "points": "手術自体は選択肢だが急性増悪・呼吸不全・在宅酸素のリスク説明が必須。リスクがあることと禁忌であることは別。",
+      "sourceIds": [
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "術前酸素療法 vs 早期離床・禁煙",
+      "points": "低酸素血症がなければ術前酸素は不要。禁煙指導と術後早期離床は周術期管理の基本。",
+      "sourceIds": [
+        "SRC11"
+      ]
+    },
+    {
+      "topic": "化学放射線併用の意義 vs 有害事象",
+      "points": "併用で生存は延びるが骨髄抑制・食道炎は増える。副作用予防のための併用ではない。",
+      "sourceIds": [
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "IIIA期：手術を含む治療 vs 根治的化学放射線",
+      "points": "IIIAは heterogeneous。切除可能性とN2の程度で集学的に振り分ける。",
+      "sourceIds": [
+        "SRC1",
+        "SRC10"
+      ]
+    },
+    {
+      "topic": "右下葉 vs 右中葉・胸膜・後縦隔",
+      "points": "斜裂の後下方・横隔膜側が下葉。中葉は水平裂の下・前面、胸膜病変は胸膜沿い、後縦隔は脊椎傍。",
+      "sourceIds": [
+        "SRC12"
+      ]
+    },
+    {
+      "topic": "高齢 vs 手術禁忌",
+      "points": "年齢単独では禁忌にならない。呼吸・循環機能と併存症で総合判断する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第111回（2017年）・第113回（2019年）はTNM第8版の時代で、葉切除＋縦隔リンパ節郭清が早期NSCLCの標準、PET・頭部MRIによる病期診断と呼吸機能による耐術能評価という骨格は現行ガイドラインと共通する。",
+    "JCOG0802（2022年）とCALGB140503により径2cm以下末梢癌では区域切除・縮小手術の位置づけが上がったが、第119回（2025年）の2.5cm充実性腫瘍はその適応外で、葉切除が正答であり続ける。縮小手術の拡大を無条件に外挿しないことが現代の論点である。",
+    "切除不能III期ではPACIFIC試験（2017〜2018年）以降、同時化学放射線後のデュルバルマブ地固めが標準に加わった。第117回（2023年）で問われた『化学療法併用の意義＝生命予後改善』はその前提となる古典的知見である。",
+    "TNM分類は2025年から第9版となり、N2が単一ステーション（N2a）と複数ステーション（N2b）に、M1cがM1c1/M1c2に細分された。T因子は第8版から変更がなく、径2.5cm=T1cなどの判定は変わらない。",
+    "周術期薬物療法（術前化学免疫療法、術後標的療法・免疫療法）はII〜III期を中心に進歩したが、IA期で手術が第一選択である点は変わらない。病期とバイオマーカーで集学的に決める時代になっている。",
+    "間質性肺炎合併例の急性増悪リスクは時代を通じて変わらない論点で、抗線維化薬や周術期管理の研究が進んでも、リスク説明・禁煙・早期離床・不要な酸素回避という基本は維持される。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "肺癌診療ガイドライン2024年版 II.非小細胞肺癌 外科治療",
+      "url": "https://www.haigan.gr.jp/publication/guideline/examination/2024/1/2/240102010100.html",
+      "publisher": "日本肺癌学会",
+      "kind": "guideline",
+      "points": "I-II期は外科切除強推奨、耐術能は呼吸・循環機能等を総合評価、IA3-II期は肺葉以上切除、IA1-2期の縮小手術、リンパ節郭清・サンプリング、cN2は集学的検討、術後禁煙"
+    },
+    {
+      "id": "SRC2",
+      "title": "肺癌診療ガイドライン2024年版 I.肺癌の診断 病期診断",
+      "url": "https://www.haigan.gr.jp/publication/guideline/examination/2024/1/1/240101050100.html",
+      "publisher": "日本肺癌学会",
+      "kind": "guideline",
+      "points": "CTがT因子診断の基本、FDG-PET/CTのN・M因子診断、CT短径1cm基準の感度59%・特異度78%、PET/CTのN因子感度77.4%・特異度90.1%"
+    },
+    {
+      "id": "SRC3",
+      "title": "肺癌診療ガイドライン2025年版 I.肺癌の診断 検出方法（腫瘍マーカーCQ）",
+      "url": "https://www.haigan.gr.jp/publication/guideline/examination/2025/1/1/250101010100.html",
+      "publisher": "日本肺癌学会",
+      "kind": "guideline",
+      "points": "腫瘍マーカーは偽陽性・偽陰性があり検出目的では行わないことを弱く推奨、質的診断補助・治療効果モニタリング・再発診断補助"
+    },
+    {
+      "id": "SRC4",
+      "title": "Lung cancer (staging - IASLC 9th edition)",
+      "url": "https://radiopaedia.org/articles/lung-cancer-staging-iaslc-9th-edition",
+      "publisher": "Radiopaedia",
+      "kind": "reference",
+      "points": "TNM第9版（2025年〜）：Tは第8版から変更なし、N1同側肺門、N2同側縦隔（N2a単一・N2b複数ステーション）、N3対側・鎖骨上、M1c細分"
+    },
+    {
+      "id": "SRC5",
+      "title": "Segmentectomy versus lobectomy in small-sized peripheral NSCLC (JCOG0802/WJOG4607L). Lancet 2022;399:1607-1617",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35461558/",
+      "publisher": "PubMed",
+      "kind": "rct",
+      "points": "径2cm以下・CTR>0.5末梢NSCLCで区域切除5年OS 94.3% vs 葉切除91.1%、局所再発は区域切除10.5% vs 5.4%"
+    },
+    {
+      "id": "SRC6",
+      "title": "Physiologic evaluation of the patient with lung cancer being considered for resectional surgery: ACCP guidelines 3rd ed. Chest 2013",
+      "url": "http://pubmed.ncbi.nlm.nih.gov/23649437/?dopt=Abstract",
+      "publisher": "PubMed",
+      "kind": "guideline",
+      "points": "心血管評価とFEV1・DLCO、ppo算出、%ppo両者>60%低リスク、30-60%低負荷運動試験、<30%はCPET、VO2peak<10高リスク"
+    },
+    {
+      "id": "SRC7",
+      "title": "Efficacy of chemoradiotherapy versus radiation alone in inoperable locally advanced NSCLC: meta-analysis. Medicine 2019;98:e16167",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31277121/",
+      "publisher": "PubMed",
+      "kind": "meta-analysis",
+      "points": "切除不能III期で同時化学放射線は放射線単独より全生存改善（HR 0.72）、PFSも改善"
+    },
+    {
+      "id": "SRC8",
+      "title": "Association Between Interstitial Lung Disease and Outcomes After Lung Cancer Resection. Ann Thorac Surg",
+      "url": "https://www.annalsthoracicsurgery.org/article/S0003-4975(23)00568-4/fulltext",
+      "publisher": "Annals of Thoracic Surgery",
+      "kind": "cohort",
+      "points": "ILD合併は術後死亡5.1% vs 1.2%、ARDS増加、調整後も死亡の強い予測因子（OR 3.94）、肺機能正常でもリスク"
+    },
+    {
+      "id": "SRC9",
+      "title": "Overall Survival with Durvalumab after Chemoradiotherapy in Stage III NSCLC (PACIFIC). NEJM 2018;379:2342-2350",
+      "url": "https://www.ncbi.nlm.nih.gov/pubmed/30280658",
+      "publisher": "PubMed",
+      "kind": "rct",
+      "points": "切除不能III期・化学放射線後デュルバルマブ地固めで全生存延長（HR 0.68）"
+    },
+    {
+      "id": "SRC10",
+      "title": "Early stage and locally advanced (non-metastatic) NSCLC: ESMO Clinical Practice Guidelines",
+      "url": "https://www.annalsofoncology.org/article/S0923-7534(19)39654-1/fulltext",
+      "publisher": "Annals of Oncology",
+      "kind": "guideline",
+      "points": "PETによる縦隔・遠隔転移評価、異常所見の生検確認、I-II期標準は葉切除＋系統的リンパ節郭清"
+    },
+    {
+      "id": "SRC11",
+      "title": "Guidelines for enhanced recovery after lung surgery: ERAS Society and ESTS. Eur J Cardiothorac Surg 2019",
+      "url": "https://doi.org/10.1093/ejcts/ezy301",
+      "publisher": "Oxford Academic / DOI",
+      "kind": "guideline",
+      "points": "術前禁煙、栄養・プレハビリ、術後早期離床、早期ドレーン抜去など45項目のERAS推奨"
+    },
+    {
+      "id": "SRC12",
+      "title": "Sectional Anatomy Quiz - V: pulmonary fissures and lobes on CT",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6994773/",
+      "publisher": "PMC",
+      "kind": "reference",
+      "points": "右肺3葉・左肺2葉、斜裂と水平裂の位置関係、CTでの葉間裂と各葉の同定"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

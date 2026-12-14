@@ -1,0 +1,249 @@
+{
+  "conceptId": "specimen-volume-effect-on-coagulation-tests",
+  "nameJa": "検体量不足が凝固検査に及ぼす影響",
+  "nameEn": "Specimen Volume Effects on Coagulation Tests",
+  "questionIds": [
+    "medical-115-B-020"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "検体量不足の基本",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "凝固検査用採血管では、3.13〜3.2%クエン酸ナトリウムと血液を原則1:9で混合する必要がある。採血量が不足するとクエン酸の相対量が増え、規定された血液・抗凝固剤比が崩れる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "APTTはクエン酸加血漿に試薬とカルシウムを加えて凝固時間を測定する検査であり、検体中のクエン酸量と再カルシウム化条件の影響を受ける。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "APTTが延長する機序",
+      "statements": [
+        {
+          "id": "C3",
+          "text": "クエン酸採血管の血液量が不足すると、相対的に過剰なクエン酸が試薬添加後のカルシウムを結合し、凝固反応の再カルシウム化を妨げるため、APTTは偽性に延長する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "検体量不足による影響は採血管の充填率、クエン酸濃度、採血管の形状、試薬および測定法に依存するため、一定の採血量不足が常に同じ大きさの誤差を生じるとは限らない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "一般にAPTTは検体量不足に敏感で、Adcockらの一次研究では、標準採血管を3.8%クエン酸ナトリウムで使用した場合、APTTは100%充填に対して充填率90%未満で統計学的有意差を示した。研究は健常者および経口抗凝固薬使用者の検体を用い、3.0〜5.0 mLの採血管を比較したものであり、約89%という値はこの条件の境界をレビュー等が近似的に表現したものにすぎない。これは統計学的差の閾値であって、すべての採血管・試薬・測定系に適用できる臨床的受入閾値ではない。なお、3.2%クエン酸ではAPTTについて70%と100%充填の間に統計学的有意差を認めなかった。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "ヘマトクリットが55%以上の場合は、全血量に対する血漿量が相対的に少なくなるため、採血量が正常でも血漿・クエン酸比が不足採血に似た状態となり、APTTやPTが偽性延長し得る。この場合は採血前にヘマトクリット値に応じてクエン酸ナトリウム量を調整する。日本検査血液学会関連コンセンサスは55%以上と記載しており、55%ちょうどを含む。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "検査結果の解釈と検体受入",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "クエン酸採血管の充填不足が疑われる場合、得られたAPTT延長を患者の凝固因子欠乏や抗凝固薬の影響と直ちに解釈せず、採血管の種類、充填量、抗凝固剤濃度、検体凝固の有無を確認する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "通常の凝固検査では、日本検査血液学会関連コンセンサスが血液量を公称採血量の±10%以内、すなわち概ね90〜110%とする。これを施設共通の普遍的な臨床閾値とみなすことはできず、これを外れる不足採血検体は再採血・再検査を検討する。施設が例外的に受け入れる場合は、使用する採血管、クエン酸濃度、試薬、測定法および対象検査について施設内検証を行い、患者管理への影響がない範囲を事前に定める必要がある。2024年ICSH勧告の対象はAPTT/PT混合試験であり、その記載を通常のAPTT/PT結果の受入基準へ直接一般化してはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "選択肢の判定に必要な検体の違い",
+      "statements": [
+        {
+          "id": "C9",
+          "text": "白血球数は通常EDTA加全血を用いる血球数算定であり、クエン酸採血管における1:9の血液・抗凝固剤比と再カルシウム化を利用するAPTTとは測定原理が異なる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "ALT、ナトリウム、クレアチニンは通常、生化学検査として血清または適切な血漿を用いて測定され、クエン酸採血管の血液・抗凝固剤比に依存する凝固時間検査ではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "したがって、提示された選択肢のうち、採取血液をクエン酸凝固検査用容器へ分注する際の検体量不足による測定値への影響が最も大きいのはAPTTである。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "ALT",
+      "points": "ALTは通常、生化学検査用の血清または血漿で測定する酵素検査であり、クエン酸の相対過剰による再カルシウム化障害は生じない。検体量不足が全く影響しないという意味ではなく、APTTのような固定された血液・クエン酸比による凝固時間の偽性延長が主問題ではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "白血球数",
+      "points": "白血球数は通常EDTA加全血を用いる血球数算定であり、クエン酸採血管を用いるAPTTとは抗凝固剤と測定原理が異なる。EDTA検体にも採血量や抗凝固剤量の不適切さによる検査誤差はあり得るが、本問の血液・クエン酸比の問題の中心ではない。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "ナトリウム",
+      "points": "ナトリウムは通常、生化学検査用の血清または血漿を用いる電解質測定であり、APTTのようなクエン酸によるカルシウムキレートと再凝固時間の測定ではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "クレアチニン",
+      "points": "クレアチニンは通常、生化学検査用の血清または血漿を用いる腎機能関連検査であり、クエン酸採血管の充填不足による凝固時間の偽性延長を受ける検査ではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "PTとの比較",
+      "points": "検体量不足はPTにも影響し得るが、Adcockらの研究では3.8%クエン酸採血管でPTは80%未満、APTTは90%未満で100%充填との差を認めた。一方、3.2%クエン酸ではPTは60〜100%、APTTは70〜100%の比較で統計学的有意差を認めなかった。この結果は採血管・クエン酸濃度・試薬・測定法に依存し、一般的な受入閾値ではない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC8"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第115回（2021年頃）の出題時点では、日本検査血液学会関連の2016年『凝固検査検体取扱いに関するコンセンサス』に基づき、3.13〜3.2%クエン酸ナトリウム、血液との比率1:9、公称採血量±10%、ヘマトクリット55%以上でのクエン酸量調整が示されていた。S2は55%以上と記載しており、55%ちょうどを含む。",
+    "ICSHの2021年採血勧告（SRC4）は、採血管充填、血液・抗凝固剤比、ヘマトクリットを対象とすることは公開抄録で確認できたが、今回のシェル取得では出版社本文が403で取得できず、80%未満および80〜90%の具体的な受入条件を本文で独立確認できなかった。そのため、それらを現在の通常凝固検査の普遍的閾値として記載しない。",
+    "ICSHの2024年勧告（SRC5）はAPTT/PT混合試験の性能・解釈を対象とする文書であり、通常の凝固検査検体の受入基準へ直接適用できる文書ではない。今回取得できた公開抄録では90%未満不受理の具体的記載を確認できなかったため、その数値を通常検査の勧告として断定しない。",
+    "Adcockらの1998年一次研究（SRC8）が報告した90%未満は、3.8%クエン酸ナトリウムの標準採血管、健常者および経口抗凝固薬使用者、特定のPT/APTT測定条件での統計学的差の境界である。施設の検体受入閾値や現在のすべての測定系へ外挿できない。",
+    "したがって、時代を問わず安定した出題知識は『クエン酸採血管では血液と抗凝固剤の比率を保つ必要があり、不足採血でAPTTが偽性延長する』という原理であり、特定の充填率閾値は採血管、クエン酸濃度、試薬、測定法、対象検査および勧告版を明示して扱うべきである。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "標準採血法ガイドライン GP4-A3",
+      "url": "https://www.jslm.org/books/guideline/2021/GL2021_03.pdf",
+      "publisher": "日本臨床検査標準協議会（JSLM）",
+      "kind": "guideline",
+      "points": "EDTAは血球数算定、クエン酸ナトリウムは凝固・線溶検査に使用し、凝固検査では血液9容対クエン酸1容とする。"
+    },
+    {
+      "id": "SRC2",
+      "title": "血液凝固検査の標準化―凝固検査検体取扱いに関するコンセンサス―",
+      "url": "https://jcls.or.jp/wp-content/uploads/2019/12/d47e4a56bcb25d2419de81c156880783.pdf",
+      "publisher": "日本検査血液学会標準化委員会関連資料",
+      "kind": "society",
+      "points": "3.13〜3.2%クエン酸ナトリウム、血液との比率1:9、公称採血量±10%、ヘマトクリット55%以上ではクエン酸ナトリウム溶液量を調整すると記載する。55%以上のため55%ちょうどを含む。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Pre-analytical issues in the haemostasis laboratory: guidance for the clinical laboratories",
+      "url": "https://link.springer.com/article/10.1186/s12959-016-0123-z",
+      "publisher": "Thrombosis Journal / Springer Nature",
+      "kind": "review",
+      "points": "クエン酸採血管の1:9比、充填不足によるクエン酸相対過剰と凝固時間延長、APTTがPTより充填不足に敏感となり得ることを支持する。ただし、89%という数値の一次研究ではない。"
+    },
+    {
+      "id": "SRC4",
+      "title": "International Council for Standardisation in Haematology (ICSH) recommendations for collection of blood samples for coagulation testing",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/ijlh.13584",
+      "publisher": "International Council for Standardisation in Haematology / International Journal of Laboratory Hematology",
+      "kind": "guideline",
+      "points": "Crossref公開抄録で、血液・抗凝固剤比、採血管充填およびヘマトクリットを対象とする2021年ICSH勧告であることを確認した。出版社本文は今回の取得環境では403となり、80%・90%の具体的閾値は独立確認できなかった。"
+    },
+    {
+      "id": "SRC5",
+      "title": "International Council for Standardization in Haematology (ICSH) recommendations for the performance and interpretation of activated partial thromboplastin time and prothrombin time mixing tests",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/ijlh.14344",
+      "publisher": "International Council for Standardisation in Haematology / International Journal of Laboratory Hematology",
+      "kind": "guideline",
+      "points": "Crossref公開抄録で、APTT/PT混合試験の性能・解釈を対象とする2024年ICSH勧告であることを確認した。通常の凝固検査検体受入基準へ直接一般化しない。"
+    },
+    {
+      "id": "SRC6",
+      "title": "APTT（活性化部分トロンボプラスチン時間）",
+      "url": "https://www.pharm.or.jp/words/word00005.html",
+      "publisher": "日本薬学会",
+      "kind": "society",
+      "points": "APTTがクエン酸加血漿に試薬を加えて内因系凝固の凝固時間を測定する検査であることを支持する。"
+    },
+    {
+      "id": "SRC7",
+      "title": "検体検査の項目一覧",
+      "url": "https://www.seirei.or.jp/mikatahara/department/support/clinical/lists/",
+      "publisher": "聖隷三方原病院",
+      "kind": "official",
+      "points": "ALT、クレアチニン、ナトリウムが血清を用いる生化学検査として扱われることを支持する。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Minimum Specimen Volume Requirements for Routine Coagulation Testing: Dependence on Citrate Concentration",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9576579/",
+      "publisher": "American Journal of Clinical Pathology / Oxford University Press",
+      "kind": "peer-reviewed-primary",
+      "points": "Adcock DM, Kressin DC, Marlar RA. Am J Clin Pathol. 1998;109(5):595-599. DOI:10.1093/ajcp/109.5.595. 標準採血管を3.2%および3.8%クエン酸ナトリウムで3.0〜5.0 mLに変化させ、健常者および経口抗凝固薬使用者のPT/APTTを比較した。3.8%クエン酸ではPTが80%未満、APTTが90%未満で100%充填と統計学的に異なり、3.2%クエン酸ではPTの60〜100%、APTTの70〜100%で統計学的有意差を認めなかった。統計学的差の境界であり、普遍的な検体受入閾値ではない。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（公開一次資料・学会資料をシェルで取得確認。出版社本文が取得できなかったICSH文書については、確認できた抄録の範囲に主張を限定。人間による最終検証は未実施）"
+}

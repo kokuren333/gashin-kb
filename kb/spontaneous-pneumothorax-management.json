@@ -1,0 +1,522 @@
+{
+  "conceptId": "spontaneous-pneumothorax-management",
+  "nameJa": "自然気胸の診断と治療方針",
+  "nameEn": "Spontaneous Pneumothorax Management",
+  "questionIds": [
+    "medical-111-H-037",
+    "medical-111-H-038",
+    "medical-112-D-005",
+    "medical-114-D-044",
+    "medical-116-E-043",
+    "medical-116-E-044",
+    "medical-119-E-049",
+    "medical-119-E-050"
+  ],
+  "sections": [
+    {
+      "type": "definition_classification",
+      "title": "定義・分類・リスク",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "気胸は胸膜腔内に空気が貯留し、正常な胸腔内陰圧が失われて肺が虚脱する状態である。外傷や医療行為によらないものが自然気胸である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "原発性自然気胸（PSP）は臨床的に明らかな基礎肺疾患がない人に起こり、典型的には背が高く痩せた10〜20歳代の若年男性にみられ、肺尖部胸膜下ブレブ・ブラの破裂が関与すると考えられている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "続発性自然気胸（SSP）はCOPD・間質性肺疾患・嚢胞性肺疾患・感染症など基礎肺疾患のある人に起こり、肺予備能が低いため同じ大きさでも原発性より重篤になりやすい。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC2",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "喫煙は原発性自然気胸の主要な危険因子であり、発症後も再発リスクに影響するため禁煙指導が推奨される。ただし喫煙歴そのものは手術適応を決める根拠ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "若年女性の自然気胸では、通常の原発性に加え、リンパ脈管筋腫症（LAM）などのびまん性嚢胞性肺疾患や、子宮内膜症に関連する月経随伴性気胸も基礎病態として考慮する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "緊張性気胸は一方弁機構で胸腔内圧が進行性に上昇し、肺虚脱・縦隔偏位・静脈還流障害から低血圧や心停止を来す病態で、通常の自然気胸とは緊急度が異なる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "presentation_examination",
+      "title": "症状・身体所見",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "典型症状は突然発症する患側の胸膜性胸痛と呼吸困難で、咳を伴うこともある。小さい気胸では無症状のこともある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "古典的身体所見は患側の胸郭拡張低下、打診上の鼓音（過共鳴音）、触覚振盪音低下、呼吸音減弱である。副雑音は通常聴取しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "呼吸音減弱は気胸の代表的所見であるが、胸水でも呼吸音は減弱する。打診が鼓音なら気胸、濁音なら胸水を支持する点が鑑別の要になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "頸静脈怒張、著明な頻脈・低血圧、チアノーゼ、気管の健側偏位は緊張性気胸を疑う所見であり、単純な自然気胸の必須所見ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "皮下気腫による胸部握雪感は気胸に伴いうるが、必須所見ではない。左上肢浮腫や頸静脈怒張を主所見とする病態（上大静脈症候群など）とは分けて考える。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "呼気の延長は喘息・COPDなど閉塞性換気障害の所見であり、気胸の代表的所見ではない。ばち指も気胸自体の所見ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis_imaging",
+      "title": "診断・画像検査",
+      "statements": [
+        {
+          "id": "C13",
+          "text": "安定した患者では立位吸気時の胸部X線が標準的診断法で、壁側胸膜から離れた臓側胸膜線と、その外側の肺紋理消失・肺虚脱を認める。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "胸部X線で多発腫瘤影や浸潤影が主体であれば腫瘍・肺炎などを考え、肋骨骨折は外傷性気胸の原因にはなるが自然気胸の想定所見ではない。胸水では液体貯留と濁音が主体になる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "胸部CTは小さい気胸の検出感度が高く、ブレブ・ブラ、基礎肺疾患、嚢胞性病変の評価や、巨大ブラと気胸の鑑別、手術計画に有用である。X線で気胸を確認した後の病態評価として次に行う検査になりうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "CTは全例に必須ではなく、診断がX線で明確で治療方針が変わらない初回例では省略されることもある。喀痰細胞診・負荷心電図・気管支鏡・呼吸機能検査は、急性気胸の病態確認の第一選択ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "緊張性気胸が臨床的に疑われ循環不安定な場合は、画像確認を待たずに直ちに緊急減圧を行う。安定例のX線・CT確認とは順序が逆になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "経過観察の判断では、症状・バイタル・酸素化に加え、再撮影した胸部X線で気胸が拡大していないことを確認することが重要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "acute_management",
+      "title": "急性期治療：経過観察・脱気・ドレナージ",
+      "statements": [
+        {
+          "id": "C19",
+          "text": "BTS 2023は、症状が軽微（有意な疼痛・息切れがなく生理学的破綻がない）または無症状の成人PSPでは、大きさにかかわらず保存的経過観察を考慮できるとする。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "ERS/EACTS/ESTS 2024も、臨床的に安定し症状軽微なPSPへの保存的治療を条件付きで推奨し、初回PSPの初期治療では胸腔ドレーンより針吸引を強く推奨している。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "中等度〜高度のPSPを対象とした無作為化試験では、保存的観察群の多くが介入なしで経過し、8週以内の肺再膨張は介入群に大きく劣らなかったが、再膨張までの時間は長かった。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "症状があり保存的観察に適さないPSPでは、針吸引、外来管理デバイス（一方向弁付き小口径カテーテル）、または胸腔ドレナージを検討する。外来管理は入院期間を短縮するが有害事象が増えうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "頻呼吸・頻脈を伴い症状が明らかな再発例など、生理学的影響がある気胸では胸腔ドレナージによる脱気が適切な処置になる。血圧が保たれていれば昇圧薬が第一選択にはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "陽圧人工呼吸は胸腔内への空気流入を増やし緊張性気胸を誘発・悪化させうるため、ドレナージなしに気胸患者へ安易に行わない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "抗菌薬や気管支拡張薬吸入は、感染や気管支攣縮が併存しない限り気胸自体の治療にはならない。気管支鏡検査も急性脱気の代替にはならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "recurrence_surgery",
+      "title": "再発予防・手術適応・生活指導",
+      "statements": [
+        {
+          "id": "C26",
+          "text": "同側2回目の気胸、または対側初回の気胸では、再発予防のための待機的手術（胸腔鏡下ブラ切除・胸膜癒着術など）を考慮する。両側の既往がある今回の再発はこの根拠に合致する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "持続するエアリーク、両側気胸、血気胸、緊張性気胸での発症、ダイバー・パイロットなど再発が危険な職業・環境では、初回でも早期手術を検討する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "再発予防を重視する患者では初回PSPでも早期外科介入が条件付きで推奨されるが、安定した初回例全例への緊急胸腔鏡手術が標準ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "手術はブラ切除に胸膜癒着（外科的胸膜癒着・胸膜切除など）を組み合わせることで再発を減らす考え方が基本であり、胸腔鏡アプローチが開胸より好まれることが多い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "気胸がX線で完全消失するまで商業飛行は避け、消失確認後も早期再発を除外するため7日待ってから搭乗するのがBTSの目安である。頻繁な飛行機出張は再発予防相談の材料になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "スキューバダイビングは、確実な再発予防処置がなされた場合を除き、原則として永久に避けるよう指導する。禁煙と、息切れ・胸痛再発時の速やかな受診も退院指導に含める。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "原発性 vs 続発性自然気胸",
+      "points": "原発性は基礎肺疾患のない若年・痩身・男性に多くブレブ破裂が関与する。続発性はCOPD等の基礎疾患があり、肺予備能低下のため小さくても重篤で、介入閾値が下がる。",
+      "sourceIds": [
+        "SRC4",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "気胸の鼓音 vs 胸水の濁音",
+      "points": "どちらも患側呼吸音は減弱する。打診鼓音・胸郭拡張低下は気胸、濁音・液体貯留像は胸水を支持する。",
+      "sourceIds": [
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "肺虚脱 vs 浸潤影・腫瘤影",
+      "points": "気胸のX線は臓側胸膜線の外側に肺紋理のない透亮域と虚脱肺を見る。浸潤影は肺炎、腫瘤影は腫瘍などを考える所見で、急性胸痛・呼吸音減弱・鼓音の説明にはならない。",
+      "sourceIds": [
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "単純気胸 vs 緊張性気胸",
+      "points": "単純気胸では血圧は保たれることが多い。緊張性では低血圧・頸静脈怒張・気管偏位・重度呼吸困難を来し、画像を待たず緊急減圧する。",
+      "sourceIds": [
+        "SRC4",
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "経過観察 vs 脱気介入",
+      "points": "症状軽微・生理学的に安定・X線で拡大なしなら大きさによらず観察を考慮できる。症状が明らか、酸素化不良、拡大、基礎肺疾患があれば針吸引・外来デバイス・ドレナージへ進む。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "針吸引 vs 胸腔ドレナージ",
+      "points": "ERS 2024は初回PSPで針吸引をドレーンより強く推奨する。BTS 2023は保存・外来管理に適さない場合に針吸引またはチューブドレナージを考慮するとし、症例と施設体制で選ぶ。",
+      "sourceIds": [
+        "SRC2",
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "外来管理デバイス vs 入院ドレナージ",
+      "points": "一方向弁付き小口径カテーテルによる外来管理は入院期間を短縮したが、有害事象は多かった。支援体制とフォロー体制がある施設・患者で検討する。",
+      "sourceIds": [
+        "SRC6",
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "初回安定例の緊急手術 vs 再発例の待機手術",
+      "points": "安定した初回例に緊急胸腔鏡手術は標準でない。同側2回目・対側初回・持続エアリーク・高リスク職業では再発予防手術を考慮する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "手術根拠としての既往歴 vs 喫煙・年齢・性別",
+      "points": "若年・男性・喫煙は発症リスク因子だが手術適応そのものではない。両側を含む反復既往が再発予防手術を勧める根拠になる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "胸部CT vs 呼吸機能・気管支鏡",
+      "points": "CTはブレブ・基礎肺疾患・嚢胞性病変と気胸の鑑別に有用。呼吸機能検査は急性期の病態確認ではなく、気管支鏡は脱気や原因検索の第一選択ではない。",
+      "sourceIds": [
+        "SRC9",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "胸腔ドレナージ vs 陽圧呼吸",
+      "points": "ドレナージは胸腔内空気を排出し肺を再膨張させる。陽圧呼吸は空気漏出と緊張化を悪化させうるため、ドレナージなしでは避ける。",
+      "sourceIds": [
+        "SRC4",
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "昇圧薬 vs 脱気",
+      "points": "血圧が保たれた気胸で昇圧薬は原因治療にならない。循環不安定な緊張性気胸でも第一は緊急減圧であり、昇圧薬は補助に過ぎない。",
+      "sourceIds": [
+        "SRC4",
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "飛行機搭乗の可否",
+      "points": "未消失の気胸では飛行を避け、X線で完全消失を確認してから7日待つのがBTSの目安。頻回出張者は再発予防の相談材料になるが、急性期処置の代替ではない。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "胸壁動揺・奇異呼吸 vs 気胸の胸郭運動低下",
+      "points": "胸壁動揺（フレイルチェスト）は複数肋骨の多発骨折で胸壁分節が奇異運動する外傷所見。自然気胸では患側拡張低下と呼吸音減弱・鼓音が中心である。",
+      "sourceIds": [
+        "SRC10",
+        "SRC4"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第111回（2017年）・第112回（2018年）時点ではBTS 2010の大きさ（肺門部で2cm）中心の枠組みとERS 2015声明が主な根拠であり、症状を重視しつつも保存的観察の適応は現在より狭く捉えられがちであった。",
+    "ERS 2015は既に、初回PSPの治療は大きさより症状で決め、無症状例に吸引は不要で、持続・再発例に胸膜癒着を含む根治的治療を行うと述べていた。再発例に手術を勧める111回H-038の骨格はこの時期から一貫する。",
+    "2020年に保存的観察の無作為化試験（NEJM）と外来管理デバイスの無作為化試験（Lancet）が公表され、第114回（2020年）以降は介入一辺倒でない選択肢の根拠が強まった。",
+    "BTS 2023は症状軽微・無症状の成人PSPでは大きさにかかわらず保存的観察を考慮できると明示し、ERS/EACTS/ESTS 2024も安定した症状軽微例の保存的治療と針吸引優先を推奨した。第119回（2025年）の安定・不変例で外来経過観察が正答になるのはこの流れに合致する。",
+    "第116回（2022年）のように頻脈・頻呼吸を伴う症状のある再発例で胸腔ドレナージを選ぶ判断は、保存的観察が広がった現在でも変わらない。変わったのは無症状・軽症例への介入閾値である。",
+    "BTS・ERSの推奨は主に成人を対象とする。第119回の17歳では成人ガイドラインをそのまま当てはめず、安定性・X線不変・フォロー可能性を確認したうえでの外来観察として読む必要がある。",
+    "飛行制限（消失確認後7日）やダイビング回避、禁煙指導はBTS 2010から2023まで方向性が一貫しており、出題期間を通じて大きく変わっていない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Roberts ME et al. British Thoracic Society Guideline for pleural disease. Thorax 2023;78(Suppl 3):s1-s42",
+      "url": "https://thorax.bmj.com/content/78/Suppl_3/s1",
+      "publisher": "British Thoracic Society / Thorax",
+      "kind": "guideline",
+      "points": "症状軽微・無症状PSPは大きさによらず保存的観察可、外来管理・針吸引・ドレナージの位置づけ、同側2回目/対側初回で待機手術考慮、飛行は消失確認後7日、ダイビング回避、禁煙"
+    },
+    {
+      "id": "SRC2",
+      "title": "Walker S et al. Joint ERS/EACTS/ESTS clinical practice guidelines on adults with spontaneous pneumothorax. Eur Respir J 2024;63:2300797",
+      "url": "https://publications.ersnet.org/content/erj/63/5/2300797",
+      "publisher": "European Respiratory Society",
+      "kind": "guideline",
+      "points": "安定し症状軽微なPSPの保存的治療（条件付き）、初回PSPで針吸引をドレーンより強く推奨、外来管理、再発予防重視例の早期手術、原発性/続発性の定義"
+    },
+    {
+      "id": "SRC3",
+      "title": "Tschopp JM et al. ERS task force statement: diagnosis and treatment of primary spontaneous pneumothorax. Eur Respir J 2015;46:321-335",
+      "url": "https://publications.ersnet.org/content/erj/46/2/321?utm_medium=referral&utm_source=r360&utm_campaign=pulmonology",
+      "publisher": "European Respiratory Society",
+      "kind": "guideline",
+      "points": "喫煙が主要危険因子、初回は大きさより症状で治療決定、無症状例に吸引不要、持続・再発例は胸膜癒着を含む根治的治療、VATS優先"
+    },
+    {
+      "id": "SRC4",
+      "title": "気胸 - MSDマニュアル プロフェッショナル版",
+      "url": "https://www.msdmanuals.com/ja-jp/professional/05-肺疾患/縦隔および胸膜の疾患/気胸",
+      "publisher": "MSDマニュアル",
+      "kind": "review",
+      "points": "原発性は痩身若年男性・ブレブ破裂、続発性は基礎肺疾患で重篤、鼓音・呼吸音減弱・触覚振盪低下、立位X線で肺紋理消失、緊張性は画像を待たず減圧、陽圧換気で緊張化"
+    },
+    {
+      "id": "SRC5",
+      "title": "Brown SGA et al. Conservative versus Interventional Treatment for Spontaneous Pneumothorax. N Engl J Med 2020;382:405-415",
+      "url": "https://doi.org/10.1056/NEJMoa1910775",
+      "publisher": "New England Journal of Medicine",
+      "kind": "primary",
+      "points": "中等度〜高度PSP 316例の無作為化試験。保存群84.6%が介入なし、8週再膨張94.4% vs 介入98.5%、有害事象・再発は保存群で少なかった"
+    },
+    {
+      "id": "SRC6",
+      "title": "Hallifax RJ et al. Ambulatory management of primary spontaneous pneumothorax: an open-label, randomised controlled trial. Lancet 2020;396:39-49",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7607300/",
+      "publisher": "The Lancet / PMC",
+      "kind": "primary",
+      "points": "一方向弁付き小口径カテーテル外来管理は入院期間中央値0日 vs 標準4日だが有害事象55% vs 39%と多かった"
+    },
+    {
+      "id": "SRC7",
+      "title": "McKnight CL, Burns B. Pneumothorax. StatPearls (NCBI Bookshelf NBK441885)",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK441885/",
+      "publisher": "NCBI Bookshelf",
+      "kind": "review",
+      "points": "胸膜腔内空気貯留と肺虚脱、緊張性は縦隔偏位・静脈還流障害・低血圧、陽圧換気による緊張化、循環不安定例は画像を待たず減圧"
+    },
+    {
+      "id": "SRC8",
+      "title": "The contemporary management of spontaneous pneumothorax in adults. Breathe 2024 (PMC10790175)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10790175/",
+      "publisher": "PMC",
+      "kind": "review",
+      "points": "BTS 2010の大きさ中心からBTS 2023の症状中心への転換、保存・外来管理、持続エアリークと再発予防の外科紹介"
+    },
+    {
+      "id": "SRC9",
+      "title": "Spontaneous Pneumothorax: A Review of Underlying Etiologies and Diagnostic Imaging Modalities. Tomography 2025;11:125",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41295559/",
+      "publisher": "PubMed",
+      "kind": "review",
+      "points": "続発性の多様な原因（COPD・感染症・間質性・LAM等の嚢胞性疾患・月経随伴性）、X線が初回画像でCTが基礎病態検出に優れる"
+    },
+    {
+      "id": "SRC10",
+      "title": "Flail Chest - MSD Manual Professional Edition",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/thoracic-trauma/flail-chest",
+      "publisher": "MSD Manual",
+      "kind": "review",
+      "points": "フレイルチェストは3本以上の隣接肋骨が2か所以上で骨折し胸壁分節が奇異運動する外傷所見"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

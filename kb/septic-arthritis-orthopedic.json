@@ -1,0 +1,556 @@
+{
+  "conceptId": "septic-arthritis-orthopedic",
+  "nameJa": "化膿性関節炎",
+  "nameEn": "Septic Arthritis",
+  "questionIds": [
+    "medical-114-D-042",
+    "medical-115-C-057",
+    "medical-116-D-038",
+    "medical-119-A-043",
+    "medical-120-D-046"
+  ],
+  "sections": [
+    {
+      "type": "definition_adult_presentation",
+      "title": "定義・成人での臨床像",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "化膿性（細菌性）関節炎は関節腔内の細菌感染で、急性発症の単関節痛・腫脹・発赤・熱感・関節液貯留（膝蓋跳動）と可動域制限を呈し、関節破壊を防ぐため緊急対応を要する。発熱がなくても否定できない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "高齢、糖尿病、関節リウマチ、皮膚感染、人工関節、免疫抑制、関節内注射・手術歴は危険因子である。起炎菌は黄色ブドウ球菌が最多で、連鎖球菌も多く、高齢者・免疫不全者ではグラム陰性桿菌、性的活動性のある若年者では淋菌も考える。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "末梢白血球数・CRP・赤沈は上昇することが多いが特異性はなく、正常でも化膿性関節炎を除外できない。CRPは診断の確定より経過・治療反応のモニタリングに有用である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "発症早期の単純X線は正常でありうる。X線は骨折、変形性関節症、骨髄炎、人工関節などの既存病変のスクリーニングと経過比較の基準として有用で、正常像をもって感染を否定しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "尿酸値が正常でも偽痛風・化膿性関節炎は否定できず、尿所見正常は膝単関節の急性炎症の原因鑑別に決定的ではない。急性単関節炎では関節内病変そのものを評価する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis_synovial_fluid",
+      "title": "関節液検査・画像診断",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "化膿性関節炎が疑われれば、できるだけ早く関節穿刺を行い関節液を採取することが診断の中心である。敗血症・敗血症性ショックでなければ、培養偽陰性を避けるため経験的抗菌薬投与前に関節液と血液培養を採取する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "関節液では、細菌同定（グラム染色・培養）を最優先し、白血球数と好中球分画、結晶の有無を調べる。発熱時や菌血症・敗血症が疑われる場合は血液培養も採取する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "関節液白血球数が50,000/µLを超えれば化膿性関節炎が示唆されるが単独で確定せず、25,000/µL未満でも除外できない。好中球割合が高いほど可能性は上がるが、単一のカットオフで確定・除外はしない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "関節液グラム染色は感度が限られるため陰性でも感染を否定できないが、特異度が高く、グラム陽性球菌などが見えれば早期の経験的治療選択に直結する。培養陰性でも疑いが強ければPCR等の分子検査を考慮する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "黄白色・混濁した関節液は炎症性・化膿性を示唆するが、外観だけで化膿性関節炎と偽痛風などの結晶性関節炎を区別できない。結晶が見つかっても化膿性関節炎は除外されず、両者は併存しうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "超音波は関節液貯留の確認と穿刺ガイドに有用で、とくに股関節・肩関節で重要である。MRIは隣接骨髄炎・膿瘍・炎症範囲の評価に有用だが、緊急の穿刺・ドレナージを遅らせる理由にはならない。CTや関節造影CTは急性単関節炎の第一手ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment_adult",
+      "title": "成人の治療原則",
+      "statements": [
+        {
+          "id": "C12",
+          "text": "治療は、関節液・血液培養採取後の速やかな経験的抗菌薬と、膿・毒素・細菌量と関節内圧を下げるためのドレナージ／洗浄の併用が原則である。抗菌薬だけ、固定だけ、鎮痛だけでは不十分である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "大きな関節では外科的デブリードマンが推奨され、関節鏡視下洗浄が初期治療として適することが多い。滑膜癒着・ポケット形成、軟骨・骨損傷があれば切開による開放性洗浄を考慮する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "敗血症がなければ手術を短時間（目安として24時間以内）遅らせる余地はあるが、その前提は穿刺・洗浄と抗菌薬開始が済んでいることであり、診断未確定のまま抗菌薬や固定で経過を見ることではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "経験的抗菌薬はグラム染色、年齢、危険因子、地域の耐性状況（MRSA等）で選び、培養結果で狭域化する。成人では静注1〜2週後に臨床・炎症反応の改善を見て経口へ切り替え、さらに2〜4週程度継続する考え方が示されている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "感染が否定されていない急性炎症関節への副腎皮質ステロイド関節内投与は行わない。ステロイド関節内注入が有効なのは、感染を除外した偽痛風などの結晶性関節炎や変形性関節症等である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "長期のギプス固定・不動は拘縮・筋萎縮・関節可動域制限を招く。感染が制御されドレーン抜去・創閉鎖後は、できるだけ早期に関節運動を開始する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pediatric_septic_hip",
+      "title": "小児・乳児の化膿性股関節炎",
+      "statements": [
+        {
+          "id": "C18",
+          "text": "乳児の化膿性股関節炎では、発熱・不機嫌に加え、患肢を動かさない仮性麻痺、おむつ交換時の啼泣、他動運動の全方向での疼痛が手がかりになる。股関節は深部にあるため発赤・腫脹が目立たないことがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "小児股関節痛で化膿性関節炎と単純性股関節炎を分けるKocher基準は、38.5℃超の発熱歴、荷重不能、赤沈40mm/時以上、末梢白血球12,000/µL超の4項目で、CairdらはCRP 2.0mg/dL超を加えた。項目数が多いほど可能性は上がるが、絶対的確率や除外基準として使わない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "小児でも血液培養は抗菌薬前に採取し、CRPは初期値と推移で治療反応を見る。単純X線で他疾患を除外し、股関節液貯留の確認には超音波、隣接骨髄炎・膿瘍の評価にはMRIが有用である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "小児の起炎菌は黄色ブドウ球菌が中心で、生後6〜48か月ではKingella kingaeも重要であり通常培養で検出されにくいため分子検査が役立つ。新生児・若年乳児ではB群連鎖球菌や大腸菌なども考え、Hibワクチン普及後はHibの頻度は低下した。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "小児の股関節・肩関節の化膿性関節炎は、関節内圧上昇による骨頭虚血・壊死、成長板損傷、脱臼、隣接骨髄炎の危険が高いため、緊急の切開排膿・洗浄（開放性ドレナージ）と抗菌薬が治療の柱である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "大腿骨近位骨幹端は股関節包内にあり、18か月未満では成長板を貫く血管があるため、骨髄炎と関節炎が互いに波及しやすい。反応不良例では隣接骨髄炎・膿瘍をMRIで再評価し、追加ドレナージを検討する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "小児化膿性関節炎への補助的ステロイド投与は推奨されず、関節内抗菌薬のルーチン使用も推奨されない。NSAID単独、牽引、ギプス固定、装具は感染源コントロールにならず、治療を遅らせる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "重症感・急速進行例では血液培養採取後ただちに経験的抗菌薬を開始し、侵襲的処置を待って抗菌薬を遅らせない。安定例では関節液採取を先行させるが、穿刺・手術自体を先延ばしにしない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "differential_diagnosis",
+      "title": "鑑別疾患",
+      "statements": [
+        {
+          "id": "C26",
+          "text": "偽痛風はピロリン酸カルシウム二水和物（CPPD）結晶沈着による急性関節炎で、高齢者の膝に好発し、発熱・発赤・腫脹を伴って化膿性関節炎と酷似する。半月板などの軟骨石灰化と、関節液中の菱形・桿状で弱い正の複屈折を示すCPP結晶が診断の鍵である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "2023年ACR/EULAR分類基準では、腫脹・圧痛・疼痛のある関節液でCPP結晶を証明することがCPPD病の十分条件の一つである。ただし分類基準は研究用であり、急性期には結晶の有無にかかわらず感染除外が先行する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "半月板断裂は外傷・捻転や加齢変性を背景に、関節裂隙痛、引っかかり、ロッキング、関節水腫を来すが、高熱・発赤・熱感・著明な炎症反応や混濁した関節液を通常伴わない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "特発性膝骨壊死は高齢女性に多く、誘因なく突然の内側膝痛・夜間痛・荷重時痛と内側大腿骨顆の圧痛を示し、早期X線は正常でMRIの骨髄浮腫が診断に有用である。発赤・熱感・混濁関節液は主徴ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "変形性膝関節症は慢性経過で、動作時痛、こわばり、関節裂隙狭小化・骨棘などのX線変化を示し、関節液は通常薄黄色・透明で曳糸性がある。2日で増悪する発赤・熱感・混濁液は変形性関節症だけでは説明しにくい。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "蜂巣炎は皮膚・皮下組織の感染で、境界不明瞭な発赤・熱感・腫脹・疼痛が皮膚所見として広がる。皮膚所見がなく、股関節他動運動の全方向で啼泣し患肢を全く動かさない場合は関節内感染を優先する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "急性白血病は発熱と骨痛で骨関節感染に似ることがあるが、蒼白・出血・肝脾腫や血球減少・芽球出現を伴いやすく、単一股関節に限局した他動痛と好中球優位の著明な炎症反応は化膿性股関節炎をより支持する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "細菌性髄膜炎の乳児では発熱・易刺激性・哺乳不良・嘔吐・大泉門膨隆などが手がかりになる。大泉門が平坦・軟で嘔吐がなく、片側股関節に限局した仮性麻痺と他動痛が主体なら、まず化膿性股関節炎を考える。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C34",
+          "text": "発育性股関節形成不全・股関節脱臼は通常無痛性で、開排制限や脚長差、跛行を示し、発熱や著明な炎症反応を伴わない。リーメンビューゲル装具は生後6か月頃までの発育性股関節形成不全の整復・保持に用いるもので、感染治療ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "化膿性関節炎 vs 偽痛風",
+      "points": "どちらも高齢者の膝に急性の発赤・熱感・腫脹と混濁液を来しうる。偽痛風はCPP結晶と軟骨石灰化、化膿性はグラム染色・培養が鍵。結晶があっても感染は除外できず併存しうるため、両方を可能性として残す。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "化膿性関節炎 vs 変形性膝関節症",
+      "points": "変形性は慢性の動作時痛とX線の裂隙狭小化・骨棘、関節液は薄黄色透明。化膿性は数日で増悪する発赤・熱感・自発痛と炎症反応、混濁液。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "化膿性関節炎 vs 半月板断裂",
+      "points": "半月板断裂は関節裂隙痛・引っかかり・ロッキングが中心で全身炎症に乏しい。発赤・熱感・発熱・混濁液があれば感染・結晶性を優先する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "化膿性関節炎 vs 特発性膝骨壊死",
+      "points": "骨壊死は突然の内側膝痛・夜間痛・内側顆圧痛で早期X線正常、MRI骨髄浮腫。化膿性は発赤・熱感・関節液混濁と炎症反応が主徴。",
+      "sourceIds": [
+        "SRC1",
+        "SRC11"
+      ]
+    },
+    {
+      "topic": "関節液検査 vs 広域抗菌薬先行",
+      "points": "敗血症でなければ穿刺と血液培養を先に行い培養感度を守る。重症・敗血症では培養採取後ただちに抗菌薬を開始し、処置も急ぐ。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "関節液検査 vs 関節造影CT",
+      "points": "急性単関節炎の第一手は穿刺による細胞数・グラム染色・培養・結晶検査。CTは膿瘍や穿刺ガイド等の補助であり、関節造影CTで感染・結晶の鑑別はできない。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "ステロイド関節内投与の適否",
+      "points": "感染未除外の関節には投与しない。感染を除外した偽痛風では関節液排出とステロイド関節内注入が有効。小児化膿性関節炎への補助ステロイドも推奨されない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "ギプス固定・牽引 vs ドレナージ",
+      "points": "固定・牽引は膿を排出せず関節破壊と拘縮を進める。必要なのは洗浄・ドレナージと抗菌薬で、感染制御後は早期運動。",
+      "sourceIds": [
+        "SRC1",
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "乳児化膿性股関節炎 vs 単純性股関節炎",
+      "points": "高熱、荷重・運動拒否、赤沈・白血球・CRPの著明上昇がそろうほど化膿性を支持する（Kocher/Caird）。ただし基準だけで除外せず、液貯留があれば穿刺する。",
+      "sourceIds": [
+        "SRC2",
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "化膿性股関節炎 vs 蜂巣炎",
+      "points": "蜂巣炎は皮膚の発赤・熱感・腫脹が主体。皮膚所見がなく股関節他動運動全方向で啼泣し仮性麻痺があれば関節内感染。鼠径リンパ節腫大はどちらにも伴いうる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "化膿性股関節炎 vs 股関節脱臼（発育性股関節形成不全）",
+      "points": "脱臼・形成不全は無痛性の開排制限・脚長差で発熱・炎症反応なし。発熱・啼泣・仮性麻痺・CRP著増は感染。リーメンビューゲルは形成不全用装具。",
+      "sourceIds": [
+        "SRC2",
+        "SRC10"
+      ]
+    },
+    {
+      "topic": "化膿性股関節炎 vs 細菌性髄膜炎",
+      "points": "髄膜炎は嘔吐・大泉門膨隆・意識/哺乳異常など中枢所見が手がかり。大泉門平坦で片側股関節限局の他動痛・仮性麻痺が主体なら股関節感染を優先する。",
+      "sourceIds": [
+        "SRC2",
+        "SRC12"
+      ]
+    },
+    {
+      "topic": "化膿性股関節炎 vs 急性白血病",
+      "points": "白血病は骨痛・発熱に血球減少・芽球・肝脾腫・出血を伴いやすい。好中球優位の白血球増多、血小板正常〜増加、単関節限局所見は感染を支持する。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "NSAID単独 vs 切開洗浄",
+      "points": "NSAIDは解熱・鎮痛で所見を覆い隠すだけで感染源を除去しない。グラム陽性球菌が見えた乳児股関節炎では緊急切開洗浄と抗菌薬が必要。",
+      "sourceIds": [
+        "SRC2",
+        "SRC8"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第114回（2020年）・第115回（2021年）・第116回（2022年）時点では、EBJISのSANJOガイドライン（2023年）とPIDS/IDSA小児急性細菌性関節炎ガイドライン（2023年公表・2024年誌面掲載）は未刊行であった。ただし「疑えば穿刺」「培養前に抗菌薬を急がない（敗血症を除く）」「股関節は緊急ドレナージ」という骨格は当時も標準的であった。",
+    "PIDS/IDSA小児急性血行性骨髄炎ガイドラインは2021年公表で、第115回前後に登場した。隣接骨髄炎を伴う化膿性関節炎の評価・治療はこのガイドラインと連動する。",
+    "CPPDについては2023年にACR/EULAR分類基準が公表され、第119回（2025年）・第120回（2026年）時点では結晶証明が十分条件として明示されている。日本リウマチ学会の偽痛風解説でも、急性期は化膿性関節炎の除外が前提とされてきた。",
+    "変形性膝関節症診療ガイドラインは日本整形外科学会から2023年に刊行された。第114〜116回時点では旧来の知見が前提だが、慢性経過・X線変化・透明な関節液という鑑別点は変わっていない。",
+    "Hibワクチンと肺炎球菌ワクチンの定期接種化以降、小児化膿性関節炎の起炎菌はHibが減り、黄色ブドウ球菌と、6〜48か月ではKingella kingaeの相対的重要性が増した。第120回で予防接種歴が明記されるのはこの背景による。",
+    "Kingella kingaeは通常培養で検出されにくく、分子検査の普及で認識が進んだ。Kocher基準が作られた1999年当時はKingellaが十分に捉えられておらず、基準の感度・確率をそのまま現在の乳児に当てはめることには限界がある。",
+    "抗菌薬期間については、小児の合併症のない急性細菌性関節炎で10〜14日への短縮が2023年ガイドラインで示されるなど短縮傾向にあるが、緊急ドレナージと初期静注抗菌薬という出題の核心は全回を通じて不変である。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Guideline for management of septic arthritis in native joints (SANJO)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9901514/",
+      "publisher": "European Bone and Joint Infection Society / Journal of Bone and Joint Infection",
+      "kind": "guideline",
+      "points": "疑えば速やかに穿刺、敗血症を除き抗菌薬前に関節液・血液培養、関節液白血球50,000/µL超は示唆的だが確定でなく25,000未満でも除外不可、結晶があっても感染除外不可、グラム染色は感度限定・特異度高、外科的デブリードマンと関節鏡洗浄、早期運動"
+    },
+    {
+      "id": "SRC2",
+      "title": "PIDS/IDSA 2023 Guidelines for Diagnosing and Managing Acute Bacterial Arthritis in Pediatrics",
+      "url": "https://www.idsociety.org/practice-guideline/acute-bacterial-arthritis-in-pediatrics2",
+      "publisher": "Pediatric Infectious Diseases Society / Infectious Diseases Society of America",
+      "kind": "guideline",
+      "points": "抗菌薬前の血液培養と関節穿刺、CRP初期値と推移、X線・超音波・MRIの役割、黄色ブドウ球菌と6〜48か月のKingella kingae、重症例は抗菌薬を遅らせない、補助ステロイド・関節内抗菌薬は推奨せず、合併症なしでは10〜14日も可"
+    },
+    {
+      "id": "SRC3",
+      "title": "PIDS/IDSA Guideline on Diagnosis and Management of Acute Hematogenous Osteomyelitis in Pediatrics (2021)",
+      "url": "https://www.idsociety.org/practice-guideline/bone-and-joint-infections---osteomyelitis",
+      "publisher": "Pediatric Infectious Diseases Society / Infectious Diseases Society of America",
+      "kind": "guideline",
+      "points": "小児急性血行性骨髄炎の血液培養・CRP・X線・MRI、黄色ブドウ球菌を狙う経験的治療、敗血症・急速進行例の早期デブリードマン。隣接骨髄炎を伴う関節炎の管理の基盤"
+    },
+    {
+      "id": "SRC4",
+      "title": "偽痛風",
+      "url": "https://www.ryumachi-jp.com/jcr_wp/media/2021/02/gitsufu.pdf",
+      "publisher": "日本リウマチ学会",
+      "kind": "official",
+      "points": "CPPD結晶沈着、高齢者大関節とくに膝に好発、発熱・腫脹・発赤、半月板石灰化、関節液CPP結晶で確定、急性期は化膿性関節炎・痛風の除外が必要、治療はNSAID・冷却・関節液排出とステロイド関節内注入"
+    },
+    {
+      "id": "SRC5",
+      "title": "2023 ACR/EULAR Classification Criteria for Calcium Pyrophosphate Deposition Disease (Table 2)",
+      "url": "https://pmc.ncbi.nlm.nih.gov:443/articles/PMC10543651/table/T2/",
+      "publisher": "American College of Rheumatology / EULAR (PMC)",
+      "kind": "guideline",
+      "points": "関節痛・腫脹・圧痛が入口基準、症状関節の関節液でCPP結晶証明またはcrowned dens症候群が十分条件、膝は典型部位として重み付け、60歳超発症も項目"
+    },
+    {
+      "id": "SRC6",
+      "title": "変形性膝関節症診療ガイドライン2023",
+      "url": "https://www.joa.or.jp/topics/2023/files/guideline.pdf",
+      "publisher": "日本整形外科学会",
+      "kind": "guideline",
+      "points": "疼痛・硬さ・腫れ、関節穿刺液は薄黄色・透明で曳糸性、X線で関節裂隙狭小化・骨硬化・骨棘、保存療法から手術までの治療体系"
+    },
+    {
+      "id": "SRC7",
+      "title": "The Kocher–Caird Criteria for Pediatric Septic Arthritis of the Hip: Time for a Change in the Kingella Era?",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10974044/",
+      "publisher": "Microorganisms / PMC",
+      "kind": "review",
+      "points": "Kocher 4項目（38.5℃超発熱歴・荷重不能・赤沈40超・白血球12,000超）とCairdのCRP 2.0mg/dL超追加、Kingella時代の偽陰性と検証の限界"
+    },
+    {
+      "id": "SRC8",
+      "title": "Consensus guidelines on the management of musculoskeletal infection affecting children in the UK",
+      "url": "https://boneandjoint.org.uk/article/10.1302/0301-620X.105B7.BJJ-2022-1316.R1",
+      "publisher": "British Society for Children's Orthopaedic Surgery / Bone & Joint Journal",
+      "kind": "guideline",
+      "points": "小児化膿性関節炎では緊急の関節洗浄・ドレナージが標準で必要に応じ反復、隣接骨の骨髄炎を常に考慮、正常CRP・赤沈でも早期感染は除外できない"
+    },
+    {
+      "id": "SRC9",
+      "title": "Septic Arthritis: Diagnosis and Treatment (Am Fam Physician 2021;104:589-597)",
+      "url": "http://aafp.org/afp/2021/1200/p589.pdf",
+      "publisher": "American Academy of Family Physicians",
+      "kind": "review",
+      "points": "急性単関節炎では化膿性関節炎をまず考える、危険因子、身体所見と赤沈・CRPは非特異的、関節液検査が必要、黄色ブドウ球菌と連鎖球菌が最多、関節液採取後に経験的抗菌薬"
+    },
+    {
+      "id": "SRC10",
+      "title": "発育性股関節形成不全（先天性股関節脱臼）Q&A",
+      "url": "https://www.pref.gifu.lg.jp/page/12964.html",
+      "publisher": "岐阜県（希望が丘こども医療福祉センター）",
+      "kind": "official",
+      "points": "リーメンビューゲル（RB）装具の装着期間と外来調整、脱臼していても歩行可能だが跛行・疼痛の原因になること、整復して自分の股関節で歩くことが治療目標"
+    },
+    {
+      "id": "SRC11",
+      "title": "Osteonecrosis of the knee: review",
+      "url": "https://atm.amegroups.org/article/view/5308/html",
+      "publisher": "Annals of Translational Medicine",
+      "kind": "review",
+      "points": "特発性膝骨壊死は60歳以上・女性・片側に多く、内側大腿骨顆の急性内側膝痛・夜間痛・荷重時痛、早期X線は陰性でMRIが有用、変形性関節症・半月板断裂との鑑別"
+    },
+    {
+      "id": "SRC12",
+      "title": "細菌性髄膜炎診療ガイドライン2014",
+      "url": "https://doi.org/10.15106%2F9784524266456",
+      "publisher": "日本神経学会・日本神経治療学会・日本神経感染症学会（南江堂）",
+      "kind": "guideline",
+      "points": "細菌性髄膜炎の疫学・症状・検査・治療を扱う国内ガイドライン。小児例の症状・経過と鑑別疾患のCQを含む"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

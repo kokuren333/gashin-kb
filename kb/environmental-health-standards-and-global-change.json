@@ -1,0 +1,530 @@
+{
+  "conceptId": "environmental-health-standards-and-global-change",
+  "nameJa": "環境基準と地球環境変化の健康影響",
+  "nameEn": "Environmental Standards and Health Effects of Global Environmental Change",
+  "questionIds": [
+    "medical-113-C-010",
+    "medical-114-F-001",
+    "medical-118-C-056",
+    "medical-120-C-005"
+  ],
+  "sections": [
+    {
+      "type": "standards_framework",
+      "title": "基準の体系（環境基準・水質基準・排水基準）",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "環境基準は、環境基本法に基づき、人の健康を保護し生活環境を保全する上で維持されることが望ましい基準として行政上の目標を示すものである。対象は大気・水質・土壌・騒音など媒体ごとに定められる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "水道水の水質基準は水道法第4条に基づく「水質基準に関する省令」で定められ、供給される水道水そのものが適合しなければならない基準である。河川など公共用水域の環境基準とは対象が異なる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "排水基準は水質汚濁防止法に基づき、特定事業場から河川・湖沼・海域等の公共用水域へ排出される排出水に適用される規制基準である。排出する側の水に掛かる点が、受け手の環境そのものの環境基準と異なる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "同じ物質名でも、媒体と制度が違えば基準の有無や値が異なる。鉛・カドミウム・アルキル水銀は水質・土壌の健康項目として扱われても、大気汚染に係る環境基準の対象物質には含まれない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "問題文で基準名を判定するときは、まず「何を測っているか」を特定する。水道水なら水質基準、河川の水そのものなら環境基準、工場から出る排出水なら排水基準である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "「許容基準」は、この水道水と河川の組合せで用いる正式な基準名ではない。水道水の臭気項目は水質基準、河川のBODは環境基準で評価する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "air_quality_standards",
+      "title": "大気汚染に係る環境基準",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "大気汚染に係る環境基準の基本物質は、二酸化硫黄（SO2）、一酸化炭素（CO）、浮遊粒子状物質（SPM）、二酸化窒素（NO2）、光化学オキシダント（Ox）である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "有害大気汚染物質ではベンゼン、トリクロロエチレン、テトラクロロエチレン、ジクロロメタンの4物質に環境基準があり、ダイオキシン類と微小粒子状物質（PM2.5）にも大気の環境基準が定められている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "二酸化硫黄の環境基準は、1時間値の1日平均値が0.04 ppm以下であり、かつ1時間値が0.1 ppm以下であることである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "二酸化窒素は1時間値の1日平均値が0.04〜0.06 ppmのゾーン内またはそれ以下、PM2.5は1年平均値15 μg/m3以下かつ1日平均値35 μg/m3以下が環境基準である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "鉛とカドミウムは、水質汚濁・土壌汚染に係る環境基準の健康項目や水道水質基準には現れるが、大気汚染に係る環境基準の対象物質ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "アルキル水銀は水質・土壌の健康項目で「検出されないこと」とされる物質であり、大気の環境基準対象ではない。ポリビニルアルコールも大気環境基準の対象物質に含まれない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "二酸化硫黄と二酸化窒素は高濃度で呼吸器に影響し、酸性雨の原因物質にもなる。光化学オキシダントは光化学スモッグの原因となり、高濃度では粘膜を刺激して呼吸器へ影響する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "drinking_water_standards",
+      "title": "水道水の水質基準",
+      "statements": [
+        {
+          "id": "C14",
+          "text": "水道水質基準の微生物項目は、一般細菌が1 mLの検水で形成される集落数100以下、大腸菌は検出されないことである。大腸菌に「10コロニー/mL以下」という許容値は設定されていない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "一般細菌100以下は集落数の上限であり、大腸菌の不検出とは意味が違う。大腸菌は糞便汚染の指標として、検出自体が基準不適合になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "基礎的性状では、pH値5.8以上8.6以下、味は異常でないこと、臭気は異常でないこと、色度5度以下、濁度2度以下が水質基準である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "水道水の臭いに関する相談では、臭気（異常でないこと）に加え、カビ臭物質であるジェオスミンと2-メチルイソボルネオール（各0.00001 mg/L以下）も水質基準項目として確認する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "水道水質基準にはカドミウム0.003 mg/L以下、鉛0.01 mg/L以下、水銀及びその化合物0.0005 mg/L以下など重金属項目も含まれる。同じ重金属でも大気基準とは制度が別である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "2026年4月1日施行の水質基準は52項目で、PFOS及びPFOA（0.00005 mg/L以下）が加わっている。第114回当時の51項目とは項目数が異なる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "river_bod_and_effluent",
+      "title": "河川の環境基準とBOD・工場排水",
+      "statements": [
+        {
+          "id": "C20",
+          "text": "水質の環境基準は、全国一律の健康項目と、水域の利水目的に応じた類型ごとに基準値が設定される生活環境項目からなる。BODやCOD、全窒素、全りんは生活環境項目である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "BOD（生物化学的酸素要求量）は、水中の有機物が微生物により分解されるときに消費される酸素量で、河川の有機汚濁を測る指標である。数値が大きいほど河川は汚れている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "河川ではBOD、湖沼・海域ではCOD（化学的酸素要求量）が有機汚濁の代表指標として生活環境項目に用いられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "河川の生活環境項目のBOD基準値は類型で異なり、例えばAA類型1 mg/L以下、A類型2 mg/L以下、B類型3 mg/L以下、C類型5 mg/L以下、D類型8 mg/L以下、E類型10 mg/L以下とされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "上流の食品工場は有機物を多く含む排水を出しうるため河川BOD高値の発生源として疑われるが、河川水そのもののBOD評価は環境基準であり、工場の排出水を測る場合に排水基準が適用される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "排水基準には国の一律基準（有害物質項目とBOD等の生活環境項目）と、都道府県条例による上乗せ基準がある。基準超過のおそれでは改善命令や排出の一時停止命令、超過では罰則の対象になりうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "水道水の臭いが基準値内でも、水源河川のBOD高値は別問題として扱う。前者は水質基準への適合、後者は公共用水域の環境基準に対する汚濁の評価であり、浄水処理で臭気が抑えられていても原水汚濁の調査は必要になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "global_environmental_change",
+      "title": "地球環境変化と健康影響",
+      "statements": [
+        {
+          "id": "C27",
+          "text": "気候変動による気温上昇と降水パターンの変化は、デング熱媒介蚊の生息適地を拡大し、従来は生存に適さなかった地域でも定着を可能にするため、デング熱増加が懸念される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "高温は蚊の発育を速め、吸血頻度を上げ、ウイルス潜伏期間を短くする。豪雨による滞留水はネッタイシマカ等の発生源となり、デング熱伝播を強める。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "クレチン症は重度のヨウ素欠乏による知的障害の極端な形であり、妊娠中のヨウ素不足は母体・胎児の甲状腺機能低下やクレチン症と関連する。海洋汚染の増加による疾患として結び付けるのは誤りである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "酸性雨は二酸化硫黄や窒素酸化物を原因物質とし、森林や湖沼などへ影響を与える。抗酸菌感染症の増加を酸性雨の健康影響として挙げる組合せは正しくない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "成層圏オゾン層の破壊は地表への紫外線（UV-B）到達を増やし、皮膚がんや白内障、免疫低下が懸念される。呼吸器疾患は、むしろ地表付近の光化学オキシダント（オゾン等）の影響として整理する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC7",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "森林減少は温室効果ガス排出や生態系への影響を通じて地球環境変化に寄与するが、「森林面積の減少によるアレルギー疾患の増加」は本問で懸念される代表的組合せではない。花粉等のアレルゲンは高温など気候条件で増えることが指摘される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "環境基準 vs 水質基準",
+      "points": "環境基準は公共用水域や大気など環境そのものの望ましい水準、水質基準は水道法に基づき供給される水道水が適合すべき基準である。水道水の臭気は水質基準で見る。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "環境基準 vs 排水基準",
+      "points": "河川水そのもののBODは環境基準、工場から公共用水域へ出る排出水は排水基準で規制される。測る対象が受け手か排出側かで決まる。",
+      "sourceIds": [
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "水質基準 vs 排水基準",
+      "points": "水質基準は飲む水の安全・性状、排水基準は事業場排出水の規制である。食品工場が上流にあっても、河川の検査結果自体は排水基準で判定しない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "二酸化硫黄 vs 鉛・カドミウム",
+      "points": "SO2は大気環境基準の基本物質。鉛・カドミウムは水質・土壌の健康項目や水道水質基準の物質であり、大気基準対象ではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "アルキル水銀 vs 水銀及びその化合物",
+      "points": "アルキル水銀は水質・土壌健康項目で不検出、水道では水銀及びその化合物0.0005 mg/L以下。いずれも大気環境基準の対象物質ではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "大腸菌 vs 一般細菌",
+      "points": "大腸菌は検出されないこと、一般細菌は1 mL中集落数100以下。前者に10コロニー/mL以下という許容はない。",
+      "sourceIds": [
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "濁度 vs 色度",
+      "points": "水道水質基準で濁度は2度以下、色度は5度以下。数値を取り違えやすい基礎的性状項目である。",
+      "sourceIds": [
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "味・臭気 vs 数値基準",
+      "points": "味と臭気は「異常でないこと」という定性基準であり、pHや濁度のような数値範囲ではない。臭い物質ジェオスミン等には別途数値基準がある。",
+      "sourceIds": [
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "BOD vs COD",
+      "points": "BODは河川の有機汚濁指標、CODは湖沼・海域の有機汚濁指標として生活環境項目に用いられる。",
+      "sourceIds": [
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "健康項目 vs 生活環境項目",
+      "points": "水質環境基準で健康項目はカドミウム等全国一律、生活環境項目はBOD等が利水目的の類型ごとに設定される。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "気候変動・デング熱 vs 海洋汚染・クレチン症",
+      "points": "デング熱は気温・降水で媒介蚊の分布が広がる気候感受性疾患。クレチン症はヨウ素欠乏が原因で海洋汚染とは結び付かない。",
+      "sourceIds": [
+        "SRC5",
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "酸性雨 vs 抗酸菌感染症",
+      "points": "酸性雨の原因物質はSO2・窒素酸化物で影響は森林・湖沼等。抗酸菌感染症増加との組合せは誤り。",
+      "sourceIds": [
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "オゾン層破壊 vs 地表オゾン",
+      "points": "成層圏オゾン層破壊はUV増加で皮膚がん・白内障。地表の光化学オキシダントは粘膜刺激・呼吸器影響。同じオゾンでも場所で意味が逆になる。",
+      "sourceIds": [
+        "SRC6",
+        "SRC7",
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "森林減少 vs アレルギー疾患",
+      "points": "森林減少は温室効果ガスや生態系の問題として重要だが、アレルギー増加の代表的説明は高温等による花粉・アレルゲン増加であり、本問の正しい組合せではない。",
+      "sourceIds": [
+        "SRC10"
+      ]
+    },
+    {
+      "topic": "SPM vs PM2.5",
+      "points": "SPMは粒径10 μm以下の浮遊粒子状物質、PM2.5は2.5 μm粒子を50%分離する装置で採取される微小粒子状物質で、基準値と平均化時間も異なる。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第113回（2019年）・第114回（2020年）時点で大気環境基準の対象物質の骨格（SO2・CO・SPM・NO2・Ox、ベンゼン等4物質、ダイオキシン類、PM2.5）は現在と共通し、鉛・カドミウム・アルキル水銀が大気基準でない点も変わらない。",
+    "光化学オキシダントの環境基準は長く1時間値0.06 ppm以下だったが、2026年1月30日告示でオゾンとして8時間値0.07 ppm以下かつ日最高8時間値の1年平均値0.04 ppm以下へ改定された。旧資料の数値をそのまま現行基準としない。",
+    "水道水質基準は第114回当時51項目だったが、2026年4月1日施行でPFOS及びPFOAが加わり52項目になった。大腸菌不検出、一般細菌100以下、濁度2度以下、pH5.8〜8.6、味・臭気異常でないことは維持されている。",
+    "古い水道資料では微生物指標が大腸菌群数とされていたが、現行は大腸菌（検出されないこと）である。指標名の時代差に注意する。",
+    "第118回（2024年）・第120回（2026年）でも、基準名の判定（水道水＝水質基準、河川＝環境基準、排出水＝排水基準）と、気候変動によるデング熱増加という組合せは一貫している。オゾン層はモントリオール議定書で回復途上にあるが、UVによる皮膚がん・白内障予防の位置づけは変わらない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "大気汚染に係る環境基準",
+      "url": "https://www.env.go.jp/kijun/taiki.html",
+      "publisher": "環境省",
+      "kind": "official",
+      "points": "SO2・CO・SPM・NO2・光化学オキシダント、ベンゼン・トリクロロエチレン・テトラクロロエチレン・ジクロロメタン、ダイオキシン類、PM2.5の環境基準値と告示年。光化学オキシダントは令和8年1月30日告示で8時間値基準へ改定"
+    },
+    {
+      "id": "SRC2",
+      "title": "水質基準項目と基準値（52項目）",
+      "url": "https://www.env.go.jp/water/water_supply/kijun/kijunchi.html",
+      "publisher": "環境省",
+      "kind": "official",
+      "points": "水道法第4条に基づく水質基準。一般細菌100以下、大腸菌検出されないこと、カドミウム・鉛・水銀等の値、ジェオスミン・2-MIB、pH5.8〜8.6、味・臭気異常でないこと、色度5度以下、濁度2度以下、PFOS及びPFOAを含む52項目（令和8年4月1日施行）"
+    },
+    {
+      "id": "SRC3",
+      "title": "水環境用語集",
+      "url": "https://www.pref.hokkaido.lg.jp/ks/jss/khz/mizukankyo/yougo.html",
+      "publisher": "北海道 環境生活部環境保全局循環型社会推進課",
+      "kind": "official",
+      "points": "環境基準の定義、水質健康項目27項目とBOD等の生活環境項目の類型別基準、BODは河川・CODは湖沼海域の有機汚濁指標、排水基準は水質汚濁防止法に基づく特定事業場排出水の規制基準"
+    },
+    {
+      "id": "SRC4",
+      "title": "大気・水・土壌環境に係る基準（参考資料）",
+      "url": "https://assess.env.go.jp/files/0_db/seika/0080_01/1/chap_ss.html",
+      "publisher": "環境省 環境影響評価技術検討会",
+      "kind": "official",
+      "points": "水質・地下水・土壌の健康項目（カドミウム、鉛、総水銀、アルキル水銀検出されないこと等）と、河川生活環境項目の類型別BOD基準値（AA 1〜E 10 mg/L以下）"
+    },
+    {
+      "id": "SRC5",
+      "title": "Factors influencing establishment of dengue fever vectors in urban areas",
+      "url": "https://www.emro.who.int/emhj-volume-31-2025/volume-31-issue-3/factors-influencing-establishment-of-dengue-fever-vectors-in-urban-areas.html",
+      "publisher": "WHO Regional Office for the Eastern Mediterranean",
+      "kind": "official",
+      "points": "気温・降水・湿度がデング熱媒介蚊の発生・生存・定着に影響し、高温で発育と吸血が速まり、気候変動が媒介蚊の生息適地と地理的分布を拡大すること"
+    },
+    {
+      "id": "SRC6",
+      "title": "Ozone and You",
+      "url": "https://ozone.unep.org/ozone-and-you",
+      "publisher": "UNEP Ozone Secretariat",
+      "kind": "official",
+      "points": "成層圏オゾン層はUV-Bを吸収して地表を守ること、フロン等のオゾン層破壊物質がオゾンホールの主因であること"
+    },
+    {
+      "id": "SRC7",
+      "title": "Protecting the ozone layer for people, nature and climate stability",
+      "url": "http://www.unep.org/news-and-stories/speech/protecting-ozone-layer-people-nature-and-climate-stability",
+      "publisher": "UNEP",
+      "kind": "official",
+      "points": "モントリオール議定書によるオゾン層保護が皮膚がん・白内障・眼疾患の予防につながること、オゾン層回復の見通し"
+    },
+    {
+      "id": "SRC8",
+      "title": "Iodine in pregnancy and lactation",
+      "url": "https://www.who.int/tools/elena/bbc/iodine-pregnancy",
+      "publisher": "World Health Organization",
+      "kind": "official",
+      "points": "ヨウ素は甲状腺ホルモン産生に必須で、不足は知的障害やその極端な形であるクレチン症のリスクを高めること、ヨウ素添加塩が予防手段であること"
+    },
+    {
+      "id": "SRC9",
+      "title": "環境基準とその評価方法（参考）",
+      "url": "https://www.env.go.jp/content/900509217.pdf",
+      "publisher": "環境省",
+      "kind": "official",
+      "points": "NO2・SO2は高濃度で呼吸器影響と酸性雨の原因物質、光化学オキシダントは光化学スモッグの原因で粘膜刺激・呼吸器影響、SPMは肺・気管沈着で呼吸器影響、COはヘモグロビン結合で酸素運搬阻害"
+    },
+    {
+      "id": "SRC10",
+      "title": "Protecting Health from Climate Change (Fact Sheet)",
+      "url": "https://www.who.int/docs/default-source/wpro---documents/hae---regional-forum-%282016%29/climatechange-factsheet-rfhe.pdf",
+      "publisher": "World Health Organization",
+      "kind": "official",
+      "points": "気候変動の健康影響、高温でオゾン等汚染物質が増え心血管・呼吸器疾患が増えること、媒介動物関連疾患の増加、森林減少が温室効果ガス排出に寄与すること"
+    },
+    {
+      "id": "SRC11",
+      "title": "水質基準に関する省令",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=79aa4934&dataType=0&pageNo=1",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "水道により供給される水が適合すべき基準として、一般細菌100以下、大腸菌検出されないこと、pH5.8〜8.6、味・臭気異常でないこと、色度5度以下、濁度2度以下を規定"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

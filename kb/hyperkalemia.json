@@ -1,0 +1,362 @@
+{
+  "conceptId": "hyperkalemia",
+  "nameJa": "高カリウム血症",
+  "nameEn": "Hyperkalemia",
+  "questionIds": [
+    "medical-116-A-006",
+    "medical-116-C-068"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・重症度",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "高カリウム血症には普遍的な定義はないが、英国成人を対象とするUK Kidney Association 2026年7月版は血清K値5.5 mmol/L以上を定義上の閾値とし、軽症5.5〜5.9、中等症6.0〜6.4、重症6.5 mmol/L以上に分類している。これは重症度分類であり、個別の治療開始条件や入院適応とは区別する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "血清K 7.6 mEq/Lは重症高カリウム血症に該当し、急性発症では致死性不整脈を生じ得る緊急病態である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態生理",
+      "statements": [
+        {
+          "id": "C3",
+          "text": "血清K濃度は、腎糸球体濾過量、尿細管流量、遠位尿細管へのNa到達量、アルドステロン感受性輸送体の発現・作用などに左右され、腎機能低下、尿流量低下、遠位Na送達低下、アルドステロン作用低下で上昇する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "インスリンはKを細胞内へ移動させ、血清Kを低下させる方向に働くため、インスリンは高カリウム血症の原因薬ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "β2刺激薬はKの細胞内移動を促進し、高カリウム血症の治療に利用されるため、β刺激薬は通常、高カリウム血症の原因ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "成人急性期の治療では、吸入サルブタモールは中等症では補助療法として考慮し、重症では補助療法として用いるが、重症高カリウム血症の単剤治療には用いない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "ループ利尿薬は尿流量と遠位尿細管へのNa送達を増やし、腎からのK排泄を促進するため、一般に高カリウム血症を起こしにくく、むしろ高Kリスクを低下させる方向に働く。ただし、腎K排泄促進を期待できるのは尿量が保たれ、循環血液量低下がない場合に限られ、乏尿・無尿では効果を期待しにくく、脱水時は循環血液量低下や腎機能悪化を助長し得る。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "ACE阻害薬はレニン・アンジオテンシン・アルドステロン系を抑制し、アルドステロン作用を低下させることで腎K排泄を減らし、高カリウム血症を起こし得る。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "NSAIDは腎プロスタグランジン産生を抑制してレニン産生を低下させ、アルドステロン依存性のK排泄を障害し得るため、高カリウム血症の原因となり得る。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "脱水・循環血漿量低下は腎血流、糸球体濾過量、尿流量を低下させ、急性腎障害を介してK排泄を減少させる。NSAIDは脱水時にプロスタグランジン依存性の輸入細動脈拡張を妨げ、ACE阻害薬はアンジオテンシンII依存性の輸出細動脈収縮を弱めるため、両者が重なると糸球体濾過の維持を妨げ、急性腎障害と高K血症が増悪し得る。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症状・心電図",
+      "statements": [
+        {
+          "id": "C11",
+          "text": "高カリウム血症は無症状のこともあるが、筋力低下、知覚異常、徐脈、伝導障害、不整脈を来し得る。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "心電図では尖鋭T波、P波減高、QRS幅延長、伝導ブロック、徐脈、心室性不整脈、重症例ではsine-wave patternを認め得る。ただし心電図所見と血清K値の重症度は必ずしも相関せず、重症高K血症でも心電図が正常なことがあり、正常心電図は不整脈リスクを否定しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "血清K 7.6 mEq/L、脈拍48/分・不整という所見は、重症高K血症による心筋伝導障害を疑わせる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断・原因評価",
+      "statements": [
+        {
+          "id": "C14",
+          "text": "高K血症を認めた場合は、採血溶血などによる偽性高K血症を除外し、血清・血漿の別、採血条件、検査値の再確認と心電図評価を行う。重症値または徐脈・低血圧などを伴う場合は、再採血による確認と12誘導心電図・持続心電図監視を並行して行い、確認結果を待つことで緊急対応を遅らせない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "原因評価では、腎機能、循環血液量、酸塩基平衡、糖尿病・副腎疾患、K摂取量、腎からのK排泄を低下させる薬剤を確認する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "提示症例では、NSAID使用、ACE阻害薬内服、食事・水分摂取不良による脱水、クレアチニン2.4 mg/dLの単回値があり、経過と薬剤曝露から急性腎障害を疑い、それに伴う高K血症を考える。ただし基礎クレアチニン、経時変化、尿量が提示されていないため、急性腎障害を確定したり、既存の慢性腎機能低下の有無を判定したりはできない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "KDIGOのAKI定義は、血清クレアチニンの48時間以内0.3 mg/dL以上の上昇、過去7日以内に基礎値の1.5倍以上への上昇、または6時間以上の尿量0.5 mL/kg/時未満のいずれかであり、単回のクレアチニン値2.4 mg/dLだけではAKIを確定できない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療上の位置づけ",
+      "statements": [
+        {
+          "id": "C18",
+          "text": "UK Kidney Association 2026年7月版では、入院患者の血清K 6.0 mmol/L以上で緊急12誘導心電図を行い、K 6.5 mmol/L以上では最低限の持続心電図監視を推奨している。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "急性高K血症では、心電図所見、血清K値、臨床状態を合わせて判断し、重症例では緊急治療を開始する。心電図が正常でも重症高K血症を除外できない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "drug_safety",
+      "title": "薬剤性高K血症の対比",
+      "statements": [
+        {
+          "id": "C20",
+          "text": "グリチルリチンを含む薬剤では、偽アルドステロン症として低カリウム血症、血圧上昇、Na・体液貯留、浮腫、体重増加が重大な副作用として現れ得る。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "スタチンはこの症例で高K血症を説明する主要薬剤として扱われず、NSAID、ACE阻害薬、脱水・急性腎障害の組合せを優先して考える。ただし、スタチンはまれに横紋筋融解症を介して高K血症や急性腎障害に関与し得るため、筋痛・脱力、CK上昇、ミオグロビン上昇などがある場合は例外として評価する。提示文にはCK・ミオグロビン値や横紋筋融解症を示す所見がない範囲で、スタチンを主因から除外する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC7"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "β刺激薬",
+      "points": "β2刺激薬はKを細胞内へ移動させるため、高K血症の原因ではなく治療側の薬剤である。成人急性期では、吸入サルブタモールは中等症では補助療法として考慮し、重症では補助療法として用いるが、重症時の単剤使用は避ける。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "インスリン",
+      "points": "インスリンは細胞内K取り込みを促進し血清Kを低下させるため、高K血症の原因ではない。",
+      "sourceIds": [
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "ループ利尿薬",
+      "points": "ループ利尿薬は腎K排泄を増やす方向に働くが、尿量が保たれ循環血液量低下がない場合に限って効果を期待しやすい。乏尿・無尿では排泄効果を期待しにくく、脱水時は腎機能悪化を助長し得る。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "グリチルリチン",
+      "points": "グリチルリチンは偽アルドステロン症を介してNa・水貯留、高血圧、低K血症を来し得る薬剤であり、高K血症の典型的原因ではない。",
+      "sourceIds": [
+        "SRC4",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "ACE阻害薬・レニン・アンジオテンシン系抑制薬",
+      "points": "ACE阻害薬、ARB、直接レニン阻害薬などのRAAS抑制薬はアルドステロン作用を低下させ、高K血症の原因となり得る。腎機能低下、糖尿病、脱水、NSAID併用でリスクが高まる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "NSAID",
+      "points": "NSAIDはレニン産生低下と腎血流・糸球体濾過量低下を介してK排泄を障害し得る。脱水時にはプロスタグランジン依存性の輸入細動脈拡張を妨げるため、ACE阻害薬との併用で糸球体濾過低下とAKIを助長し得る。",
+      "sourceIds": [
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "スタチン",
+      "points": "スタチンは通常この症例の高K血症の主要原因ではないが、横紋筋融解症を起こした場合には高K血症やAKIに関与し得る。CK・ミオグロビン上昇などの裏付けがない提示範囲で除外する。",
+      "sourceIds": [
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "スルホニル尿素薬",
+      "points": "スルホニル尿素薬は低血糖の原因薬として重要だが、高K血症の典型的原因薬ではない。提示症例の血糖120 mg/dLからも、主病態は高K血症と腎機能障害である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "ベンゾジアゼピン系睡眠薬",
+      "points": "ベンゾジアゼピン系薬はふらつき・意識障害を来し得るが、腎K排泄を障害する典型的薬剤ではなく、この症例の高K血症の主因とは考えにくい。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第116回は2022年出題であり、当時もACE阻害薬・NSAID・脱水・急性腎障害の組合せによる高K血症という基本病態は現在と同じである。ただし、クレアチニン単回値だけでは当時も現在もAKIを確定できず、KDIGO基準に基づく経時変化または尿量が必要である。",
+    "UK Kidney Associationの2020年版は、2022年にインスリン・グルコース療法の運用に関する改訂が行われ、2023年版ではカルシウム投与、血糖監視、新規K吸着薬、急性期のカルシウムレジニウム位置づけなどが更新された。2026年7月版は現行本文として、定義を5.5 mmol/L以上、重症を6.5 mmol/L以上とし、心電図・持続監視、偽性高K血症、吸入サルブタモールの中等症・重症での補助療法および重症時の単剤回避を明記している。公開された2026年版本文では、2020年から2023年にかけての主な改訂内容は明示されるが、2023年版から2026年版に生じた管理推奨の変更点を独立した一覧としては確認できないため、2026年版については現行本文の記載範囲に限定して引用する。",
+    "KDIGO 2024 CKDガイドラインのPractice Point 3.6.3は、CKD患者のRAAS阻害薬関連高K血症では、可能なら血清K低下策で管理し、直ちに減量・中止しない考え方を示す。Practice Point 3.6.5は、症候性低血圧、医学的治療にもかかわらないコントロール不良高K血症、または重症腎不全で尿毒症状を軽減する必要がある場合にACE阻害薬・ARBの減量・中止を検討するとしている。これはCKD患者を対象とした記載であり、急性重症高K血症や提示症例へそのまま一般化しない。",
+    "UKKA 2026年版は急性疾患、低血容量、AKIの際にはRAAS阻害薬を一時保留する推奨を含むが、KDIGO 2024のPractice Point 3.6.3・3.6.5はCKD患者の慢性管理に関するものであり、両者は対象・臨床状況を区別して適用する。",
+    "日本の高K血症全般を対象とする最新の単独診療ガイドライン本文を確認できなかったため、定義・重症度・緊急性はUK Kidney Association、CKDにおけるRAAS阻害薬管理はKDIGO 2024、AKI診断はKDIGO 2012、グリチルリチンの重大な副作用はPMDA、薬剤機序は査読レビューおよびPubMed収載症例報告に基づく。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Clinical Practice Guideline – Management of Hyperkalaemia in Adults – July 2026",
+      "url": "https://guidelines.ukkidney.org/wp-content/uploads/2026/06/FINAL-VERSION-UKKA-CLINICAL-PRACTICE-GUIDELINE-MANAGEMENT-OF-HYPERKALAEMIA-IN-ADULTS-UPDATED-JULY-2026.pdf",
+      "publisher": "UK Kidney Association",
+      "kind": "guideline",
+      "points": "英国成人の高K血症の定義、軽症・中等症・重症分類、偽性高K血症、緊急12誘導心電図・持続監視、心電図正常時の注意、インスリン・サルブタモール・ループ利尿薬などの急性期管理。2026年7月版本文を直接参照。"
+    },
+    {
+      "id": "SRC2",
+      "title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
+      "url": "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf",
+      "publisher": "KDIGO",
+      "kind": "guideline",
+      "points": "Practice Point 3.6.3および3.6.5を含む、CKD患者のRAAS阻害薬関連高K血症に対するK低下策、減量・中止の条件。CKD対象。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Hyperkalemia: pathophysiology, risk factors and consequences",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6892421/",
+      "publisher": "Nephrology Dialysis Transplantation / Oxford Academic",
+      "kind": "review",
+      "points": "高K血症の腎生理、腎機能低下・アルドステロン作用低下の機序、ACE阻害薬・NSAID・RAAS抑制薬のリスク、ループ利尿薬の作用、心電図病態。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Clinical Risk Factors of Licorice-Induced Pseudoaldosteronism Based on Glycyrrhizin-Metabolite Concentrations: A Narrative Review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34604277/",
+      "publisher": "Journal of Clinical Medicine",
+      "kind": "review",
+      "points": "グリチルリチンによる偽アルドステロン症と低K血症・高血圧の関連。"
+    },
+    {
+      "id": "SRC5",
+      "title": "KDIGO Clinical Practice Guideline for Acute Kidney Injury",
+      "url": "https://kdigo.org/wp-content/uploads/2016/10/KDIGO-2012-AKI-Guideline-English.pdf",
+      "publisher": "KDIGO",
+      "kind": "guideline",
+      "points": "AKIの定義。血清クレアチニンの48時間以内0.3 mg/dL以上の上昇、7日以内の基礎値1.5倍以上への上昇、または6時間以上の尿量0.5 mL/kg/時未満。"
+    },
+    {
+      "id": "SRC6",
+      "title": "医薬品等安全性情報 No.147",
+      "url": "https://www.pmda.go.jp/safety/info-services/drugs/calling-attention/safety-info/0147.html",
+      "publisher": "医薬品医療機器総合機構（PMDA）",
+      "kind": "government",
+      "points": "グリチルリチン関連製剤の重大な副作用として、偽アルドステロン症、低カリウム血症、血圧上昇、Na・体液貯留、浮腫、体重増加、ミオパシー等を記載。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Rhabdomyolysis induced by simvastatin-fluconazole combination",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18481486/",
+      "publisher": "PubMed / Journal of Medical Case Reports",
+      "kind": "case-report",
+      "points": "シンバスタチン関連横紋筋融解症の症例報告。スタチンが横紋筋融解症を介して腎障害や高K血症に関与し得る例外的経路の補足根拠。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-10",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

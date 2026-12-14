@@ -1,0 +1,518 @@
+{
+  "conceptId": "stemi-initial-management-reperfusion",
+  "nameJa": "ST上昇型心筋梗塞の初期対応・再灌流",
+  "nameEn": "Initial Management and Reperfusion in ST-Elevation Myocardial Infarction",
+  "questionIds": [
+    "medical-112-D-053",
+    "medical-113-D-051",
+    "medical-115-A-040",
+    "medical-116-F-048",
+    "medical-119-F-069"
+  ],
+  "sections": [
+    {
+      "type": "diagnosis_and_initial_assessment",
+      "title": "診断と初期評価",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "虚血症状を伴う持続性ST上昇はSTEMIの作業診断であり、心電図は初回医療接触から10分以内に記録・判読する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "STEMIではトロポニンやCKの結果を待たずに再灌流へ進む。発症早期にCKが正常でもSTEMIは否定できない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "STEMIと疑われる患者では、致死性不整脈を検出し速やかに除細動できるよう、できるだけ早く心電図モニタリングを開始する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "静脈路確保は抗血栓薬・鎮痛薬・急変時薬剤の投与経路として初期対応に含まれる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "下壁STEMIでは右側胸部誘導（V4Rなど）で右室梗塞を評価する。V4Rの1mm以上のST上昇は右室梗塞を強く示唆する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "心エコーは診断が不確実な場合や血行動態不安定時に、区域性壁運動異常、右室所見、機械的合併症、肺塞栓や大動脈疾患などの鑑別に有用である。ただし冠動脈閉塞が疑われる場合にカテーテル室への搬送を遅らせてはならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "reperfusion_strategy",
+      "title": "再灌流療法の選択",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "発症12時間以内のSTEMIでは再灌流療法が推奨され、診断から120分以内に実施できる場合はprimary PCIが血栓溶解より優先される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "120分以内にprimary PCIができない場合は、禁忌がなければ発症12時間以内に血栓溶解を行い、診断から10分以内の開始を目標としてPCI可能施設へ搬送する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "心原性ショックを合併した急性心筋梗塞では、PCIまたはCABGによる早期血行再建が推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "日本ではprimary PCIがSTEMIの標準治療であり、心原性ショックでも有効性が示されている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "血栓溶解は出血の危険を伴い、3週間以内の大手術は禁忌・慎重事項に挙がる。術直後のSTEMIでは冠動脈造影からのPCIを優先する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "慢性腎臓病・維持透析患者でも、STEMIの診断・治療戦略は原則として腎機能正常者と同様に適用する。造影への懸念だけで再灌流を遅らせない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "旧来の時間目標として、PCIでは来院からバルーン拡張まで90分以内、血栓溶解では来院から投与開始まで30分以内が用いられてきた。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "initial_pharmacotherapy",
+      "title": "初期薬物療法と禁忌",
+      "statements": [
+        {
+          "id": "C14",
+          "text": "酸素投与はSpO2 90%未満の低酸素血症で推奨される。低酸素のない患者への酸素は臨床的利益がなく推奨されない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "硝酸薬は虚血性胸痛の緩和に用いられるが、低血圧、著しい徐脈・頻脈、右室梗塞、重症大動脈弁狭窄、直近24〜48時間以内のPDE5阻害薬使用では投与しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "PDE5阻害薬と硝酸薬の併用はcGMPを介した過度の血管拡張で重篤な低血圧を招く。シルデナフィル・バルデナフィル後24時間、タダラフィル後48時間は硝酸薬を避ける。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "禁忌がなければACSではアスピリン初期量162〜325mgを早期に経口投与する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "primary PCIに際した抗凝固では未分画ヘパリンが標準であり、抗血小板療法と併せて抗血栓療法を構成する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "アトロピンは症候性徐脈・房室ブロックに対する薬であり、頻脈のSTEMIには適応がない。心拍数上昇は心筋酸素需要を増やし虚血を悪化させうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "電気ショック（除細動）は心室細動や無脈性心室頻拍など致死性不整脈に対する治療であり、脈と血圧が保たれたSTEMIそのものへの治療ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "right_ventricular_infarction",
+      "title": "右室梗塞と血行動態",
+      "statements": [
+        {
+          "id": "C21",
+          "text": "右室梗塞は下壁STEMIに合併しやすく、右冠動脈の右室枝閉塞が主因である。低血圧、頸静脈怒張、肺うっ血の乏しさが手がかりになる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "梗塞した右室は硬く拡張し前負荷依存性になるため、右室充満の低下は左室前負荷と心拍出量の低下を招く。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "右室梗塞では前負荷を下げる硝酸薬、利尿薬、オピオイドを避ける。これらは重篤な低血圧を招きうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "肺が清浄で低血圧の右室梗塞では、等張晶質液（生理食塩液）で右室充満を増やし左室前負荷と心拍出量を保つ。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "右室梗塞への輸液は過量になると右室過伸展と体静脈うっ血を招き左室充満を妨げるため、反応を見ながら量を調整する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "輸液に反応しない右室梗塞の低心拍出では、ドブタミンなどの強心薬が選択肢になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "下壁梗塞では洞結節・房室結節の虚血や迷走神経反射により徐脈・房室ブロックが起こりやすく、房室同期の喪失は右室梗塞の血行動態をさらに悪化させる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "non_priority_tests",
+      "title": "急性期に優先しない検査・処置",
+      "statements": [
+        {
+          "id": "C28",
+          "text": "心臓MRIは梗塞範囲や心筋性状、MINOCAの原因評価に有用だが、進行中のSTEMIで再灌流の代わりにはならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "Holter心電図は長時間の不整脈評価の検査であり、急性STEMIの次に行う対応ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "安静時心筋シンチグラフィは血流欠損を評価できても閉塞血管の同定と再灌流にはならず、急性期の優先検査ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "心嚢穿刺は心嚢液貯留によるタンポナーデの治療であり、区域性壁運動低下を伴う梗塞性ショックの治療ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "肺血流シンチグラフィは肺塞栓の評価検査であり、下大静脈フィルターは塞栓移動の予防器具である。どちらも冠動脈閉塞を開く治療ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "持続する虚血症状とST上昇があれば作業診断はSTEMIであり、トロポニンやCKの上昇を待たずに再灌流へ進む。発症早期はCK正常でもSTEMIを否定できない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "STEMI vs トロポニン上昇待ち"
+    },
+    {
+      "points": "診断から120分以内にprimary PCIが可能ならPCIを優先する。120分以内にPCIできず発症12時間以内で禁忌がなければ、診断後10分以内の血栓溶解開始が目標になる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "primary PCI vs 血栓溶解療法"
+    },
+    {
+      "points": "ショック合併では時間経過や術後であることを理由に再灌流を先送りせず、緊急冠動脈造影とPCIまたはCABGによる早期血行再建が推奨される。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "心原性ショック vs 安定したSTEMI"
+    },
+    {
+      "points": "SpO2 90%未満の低酸素血症では酸素を投与する。低酸素のない患者へのルーチン酸素は臨床的利益がなく推奨されないため、SpO2 94〜98%では酸素よりモニター・静脈路・再灌流準備が中心になる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "酸素投与 vs ルーチン酸素"
+    },
+    {
+      "points": "血圧が保たれた虚血性胸痛では硝酸薬が選択肢になる。低血圧、著しい徐脈・頻脈、右室梗塞、直近24〜48時間以内のPDE5阻害薬使用では投与しない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC7"
+      ],
+      "topic": "硝酸薬が使える胸痛 vs 使えない胸痛"
+    },
+    {
+      "points": "アトロピンは症候性徐脈・房室ブロックに対する薬であり、頻脈で血圧が高いSTEMIの初期対応ではない。心拍数をさらに上げることは心筋酸素需要を増やし虚血を悪化させうる。",
+      "sourceIds": [
+        "SRC5"
+      ],
+      "topic": "アトロピン vs 頻脈のSTEMI"
+    },
+    {
+      "points": "II・III・aVFのST上昇に右側胸部誘導のST上昇、右室壁運動低下、低血圧、肺うっ血の乏しさが加われば右室梗塞合併を考える。右室は前負荷依存性であり硝酸薬・利尿薬で血圧が崩れる。",
+      "sourceIds": [
+        "SRC5",
+        "SRC6"
+      ],
+      "topic": "下壁梗塞 vs 下壁＋右室梗塞"
+    },
+    {
+      "points": "肺が清浄で低血圧の右室梗塞では生理食塩液で前負荷を保つ。左室不全で肺うっ血がある場合の大量輸液はうっ血を悪化させるため、肺所見と右室所見で分ける。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "右室梗塞の輸液 vs 左室不全の輸液"
+    },
+    {
+      "points": "輸液後も低心拍出が続く右室梗塞ではドブタミンなどの強心薬が選択肢になる。前負荷を下げる硝酸薬は逆方向の作用であり避ける。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "ドブタミン vs 硝酸薬（右室梗塞・低血圧）"
+    },
+    {
+      "points": "PDE5阻害薬はcGMP分解を抑え、硝酸薬はcGMP産生を増やすため併用で過度の血管拡張と重篤な低血圧を招く。シルデナフィル・バルデナフィル後24時間、タダラフィル後48時間は硝酸薬を避ける。",
+      "sourceIds": [
+        "SRC2",
+        "SRC7"
+      ],
+      "topic": "PDE5阻害薬服用直後 vs 硝酸薬舌下"
+    },
+    {
+      "points": "大手術直後は血栓溶解による手術部位出血の危険が大きく、3週間以内の大手術は血栓溶解の禁忌・慎重事項に挙がる。再灌流は冠動脈造影からのPCIを優先する。",
+      "sourceIds": [
+        "SRC2",
+        "SRC8"
+      ],
+      "topic": "術直後STEMI：PCI vs t-PA"
+    },
+    {
+      "points": "心嚢穿刺は心嚢液貯留によるタンポナーデの治療であり、壁運動低下とST変化を伴う梗塞性ショックの治療ではない。心エコーで心嚢液と圧排所見があるかで分ける。",
+      "sourceIds": [
+        "SRC2",
+        "SRC5"
+      ],
+      "topic": "心タンポナーデ vs 心筋梗塞性ショック"
+    },
+    {
+      "points": "肺血流シンチグラフィや下大静脈フィルターはSTEMIの再灌流にはならず、ST上昇と区域性壁運動低下がある場合は冠動脈造影を遅らせない。フィルターは塞栓源対策であり急性期の血流再開ではない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC5"
+      ],
+      "topic": "肺血栓塞栓症 vs STEMIの検査選択"
+    },
+    {
+      "points": "維持透析中でもSTEMIの診断・治療戦略は原則として腎機能正常者と同様に適用する。透析直後で溢水所見がなければ緊急透析や利尿薬より冠動脈造影による再灌流が優先される。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "透析患者のSTEMI vs 造影回避・緊急透析"
+    },
+    {
+      "points": "心臓MRI、Holter心電図、安静時心筋シンチグラフィは梗塞範囲・不整脈・虚血評価に有用でも、進行中のSTEMIで閉塞血管を開く検査ではない。急性期は冠動脈造影が診断と治療を兼ねる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC5"
+      ],
+      "topic": "急性期検査 vs 慢性期検査"
+    }
+  ],
+  "eraConsiderations": [
+    "第112回（2018年）時点では酸素・硝酸薬・静脈路・心電図モニターがSTEMI初期対応の定型として出題された。現行ESC 2023／ACC・AHA 2025ではSpO2 90%以上へのルーチン酸素は推奨されないため、酸素の位置づけは時代で変わっているが、アトロピンが不適切である結論は変わらない。",
+    "再灌流の時間目標は表現が更新されている。旧来のdoor-to-balloon 90分以内という目標に加え、ESC 2023ではSTEMI診断から120分以内にprimary PCIが可能かどうかでPCIと血栓溶解を分ける。",
+    "日本ではprimary PCIが標準治療として広く行われ、CVIT 2024コンセンサスも心原性ショックを含めprimary PCIの有効性を前提にしている。血栓溶解はPCIが間に合わない場合の選択肢という位置づけである。",
+    "抗血小板薬の用量・選択は地域差がある。アスピリン初期量162〜325mgはACC/AHAの推奨であり、P2Y12阻害薬は日本と欧米で用量が異なるため、用量を問う場合は日本のガイドライン・添付文書で確認する。",
+    "第119回（2025年）のPDE5阻害薬・右室梗塞・低血圧の重なりは、硝酸薬禁忌を複数同時に問う形である。禁忌の理由は薬剤相互作用、前負荷低下、低血圧の3方向から説明でき、時代によらず結論は安定している。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "急性冠症候群ガイドライン（2018年改訂版）JCS 2018 Guideline on Diagnosis and Treatment of Acute Coronary Syndrome",
+      "url": "https://jscvs.or.jp/wp-content/uploads/JCS2018_kimura.pdf",
+      "publisher": "日本循環器学会ほか合同研究班",
+      "kind": "guideline",
+      "points": "日本の急性冠症候群診療の指針。アスピリン・ヘパリン併用、primary PCI時の未分画ヘパリン使用など抗血栓療法の位置づけ"
+    },
+    {
+      "id": "SRC2",
+      "title": "2023 ESC Guidelines for the management of acute coronary syndromes",
+      "url": "https://academic.oup.com/eurheartj/article/44/38/3720/7243210",
+      "publisher": "European Society of Cardiology",
+      "kind": "guideline",
+      "points": "心電図10分以内、SpO2 90%未満で酸素、硝酸薬禁忌（低血圧・右室梗塞・PDE5阻害薬24〜48時間以内）、診断から120分以内のprimary PCI優先、血栓溶解は診断後10分以内開始、心原性ショックの早期血行再建、慢性腎臓病でも通常と同様の戦略、心電図モニタリングと除細動準備"
+    },
+    {
+      "id": "SRC3",
+      "title": "2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary Syndromes",
+      "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001309",
+      "publisher": "American College of Cardiology / American Heart Associationほか",
+      "kind": "guideline",
+      "points": "ACSの包括的ガイドライン。SpO2 90%未満で酸素・アスピリン初期量162〜325mg・硝酸薬とPDE5阻害薬の間隔など初期治療の推奨"
+    },
+    {
+      "id": "SRC4",
+      "title": "CVIT expert consensus document on primary percutaneous coronary intervention (PCI) for acute coronary syndromes (ACS) in 2024",
+      "url": "https://link.springer.com/article/10.1007/s12928-024-01036-y",
+      "publisher": "Japanese Association of Cardiovascular Intervention and Therapeutics (CVIT)",
+      "kind": "society",
+      "points": "日本におけるprimary PCIがSTEMIの標準治療であること、心原性ショックでも有効なこと、発症12時間以内・診断から120分以内のprimary PCI優先というESC 2023推奨の日本での整理"
+    },
+    {
+      "id": "SRC5",
+      "title": "Inferior Myocardial Infarction (StatPearls)",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/n/statpearls/article-23500/?report=reader",
+      "publisher": "NCBI Bookshelf / StatPearls",
+      "kind": "review",
+      "points": "下壁梗塞の心電図（II・III・aVFのST上昇）、右室合併の頻度、徐脈・房室ブロック、右室梗塞疑いでの硝酸薬回避と輸液、アスピリン162〜325mgとヘパリン、致死性不整脈への除細動"
+    },
+    {
+      "id": "SRC6",
+      "title": "AMI Management of Complications: Right Ventricular Infarction",
+      "url": "https://collaboration.esicm.org/AMI+Management+of+Complications%3A+Complications%3A+Right+Ventricular+Infarction",
+      "publisher": "European Society of Intensive Care Medicine (ESICM)",
+      "kind": "review",
+      "points": "右室梗塞の診断（V4RのST上昇、心エコーの右室収縮低下）、前負荷依存性、硝酸薬・利尿薬・オピオイド回避、生理食塩液による前負荷維持、輸液不応時のドブタミン、過量輸液の注意"
+    },
+    {
+      "id": "SRC7",
+      "title": "UMEM Educational Pearls: Nitrates and PDE5 inhibitors",
+      "url": "https://www.medschool.umaryland.edu/em/cme/umem-educational-pearls/?id=3818",
+      "publisher": "University of Maryland School of Medicine",
+      "kind": "official",
+      "points": "PDE5阻害薬と硝酸薬のcGMPを介した相互作用、シルデナフィル・バルデナフィル後24時間・タダラフィル後48時間は硝酸薬を避けること（急性ACSでも同様）"
+    },
+    {
+      "id": "SRC8",
+      "title": "Table 10: Thrombolytic regimens, doses, and contraindications",
+      "url": "https://publications.ersnet.org/highwire/markup/item_fulltext/560189",
+      "publisher": "European Respiratory Society",
+      "kind": "society",
+      "points": "血栓溶解の禁忌として3週間以内の大手術・外傷・頭部外傷、活動性出血、出血性素因などが挙がること（肺塞栓文脈の表）"
+    },
+    {
+      "id": "SRC9",
+      "title": "急性冠症候群ガイドライン（2020/11/27改訂）",
+      "url": "https://shonan-mc.org/images/guideline/kguide/aecs2020.pdf",
+      "publisher": "湘南地区メディカルコントロール協議会",
+      "kind": "official",
+      "points": "STEMI再灌流の旧来の時間目標（PCIは来院からバルーン拡張まで90分以内、血栓溶解は来院から投与開始まで30分以内）、低酸素血症（SpO2 94%未満）または心不全徴候がある場合の酸素投与とSpO2 94%以上を目標とすること"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}
