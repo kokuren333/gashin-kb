@@ -21,13 +21,22 @@ LEAK_TERMS = ["知識ファイル", "執筆", "査読", "調査役", "監査役"
 def fail(path, msg):
     FAILURES.append(f"{path}: {msg}")
 
-def reader_text(obj):
+# Prose fields only: id/reference fields (sourceIds, questionIds, questionRef,
+# kbConceptId, kbSha, sources) are references, not leaks. A bare S<n> token in
+# prose is flagged for review, not auto-deleted: a legitimate teaching symbol
+# such as S1 (first heart sound) must pass human review (dot seq 6).
+PROSE_KEYS = ("summary", "keyPoints", "aiAdvice", "yomimono", "eraNote",
+              "text", "reason", "explanation", "title", "points",
+              "contrastNotes", "eraConsiderations", "tables", "sections")
+
+def reader_text(obj, key=None):
     if isinstance(obj, str):
-        return obj
+        return obj if key in PROSE_KEYS or key is None else ""
     if isinstance(obj, list):
-        return " ".join(reader_text(x) for x in obj)
+        return " ".join(reader_text(x, key) for x in obj)
     if isinstance(obj, dict):
-        return " ".join(reader_text(v) for k, v in obj.items() if k not in ("sources", "correctionHistory", "_synthetic"))
+        return " ".join(reader_text(v, k) for k, v in obj.items()
+                         if k in PROSE_KEYS or k in ("statements", "optionReasons"))
     return ""
 
 def check_kb(path, d):
