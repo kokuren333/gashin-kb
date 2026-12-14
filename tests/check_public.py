@@ -17,6 +17,8 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 FAILURES = []
 INTERNAL_ID = re.compile(r"\bS\d+\b")
 LEAK_TERMS = ["知識ファイル", "執筆", "査読", "調査役", "監査役"]
+# "査読" is legitimate in 査読研究 / 査読論文 / 査読付き (peer-reviewed).
+ALLOWED_REVIEW = re.compile(r"査読(研究|論文|付き|誌)")
 
 def fail(path, msg):
     FAILURES.append(f"{path}: {msg}")
