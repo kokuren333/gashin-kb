@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Explanation",
+  "type": "object",
+  "required": [
+    "questionId",
+    "summary",
+    "keyPoints",
+    "optionExplanations"
+  ],
+  "properties": {
+    "questionId": {
+      "type": "string"
+    },
+    "summary": {
+      "type": "string",
+      "maxLength": 200
+    },
+    "keyPoints": {
+      "type": "array",
+      "maxItems": 3,
+      "items": {
+        "type": "string"
+      }
+    },
+    "optionExplanations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "label",
+          "explanation"
+        ],
+        "properties": {
+          "label": {
+            "type": "string"
+          },
+          "verdict": {
+            "type": "string"
+          },
+          "explanation": {
+            "type": "string"
+          },
+          "sourceIds": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "aiAdvice": {
+      "type": "string"
+    },
+    "yomimono": {
+      "type": "string"
+    },
+    "tables": {
+      "type": "array"
+    },
+    "eraNote": {
+      "type": "string"
+    }
+  }
+}

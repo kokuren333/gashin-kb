@@ -1,0 +1,146 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Exam session questions",
+  "type": "object",
+  "required": [
+    "examId",
+    "session",
+    "questions"
+  ],
+  "properties": {
+    "examId": {
+      "type": "string"
+    },
+    "session": {
+      "type": "integer"
+    },
+    "questionCount": {
+      "type": "integer"
+    },
+    "questions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "block",
+          "number",
+          "content",
+          "options",
+          "response",
+          "grading"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9-]+$"
+          },
+          "block": {
+            "type": "string"
+          },
+          "number": {
+            "type": "integer"
+          },
+          "content": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "type"
+              ],
+              "properties": {
+                "type": {
+                  "enum": [
+                    "paragraph",
+                    "table",
+                    "figure",
+                    "image",
+                    "list"
+                  ]
+                },
+                "text": {
+                  "type": "string"
+                }
+              },
+              "additionalProperties": true
+            }
+          },
+          "options": {
+            "type": "array",
+            "minItems": 2,
+            "items": {
+              "type": "object",
+              "required": [
+                "label",
+                "blocks"
+              ],
+              "properties": {
+                "label": {
+                  "type": "string"
+                },
+                "blocks": {
+                  "type": "array"
+                }
+              }
+            }
+          },
+          "response": {
+            "type": "object",
+            "properties": {
+              "type": {
+                "type": "string"
+              },
+              "selectCount": {
+                "type": "integer",
+                "minimum": 1
+              }
+            }
+          },
+          "grading": {
+            "type": "object",
+            "properties": {
+              "type": {
+                "type": "string"
+              },
+              "answerLabels": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "anchor": {
+            "type": "object",
+            "properties": {
+              "sourcePdfName": {
+                "type": "string"
+              },
+              "sourcePdfSha256": {
+                "type": "string"
+              },
+              "startPage": {
+                "type": "integer"
+              },
+              "endPage": {
+                "type": "integer"
+              }
+            }
+          },
+          "publicationStatus": {
+            "type": "string"
+          },
+          "uncertainties": {
+            "type": "array"
+          },
+          "printNotes": {
+            "type": "array"
+          },
+          "revision": {
+            "type": "integer"
+          }
+        }
+      }
+    }
+  }
+}

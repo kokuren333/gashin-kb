@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Knowledge file (KB)",
+  "type": "object",
+  "required": [
+    "conceptId",
+    "nameJa",
+    "questionIds",
+    "sections",
+    "sources"
+  ],
+  "properties": {
+    "conceptId": {
+      "type": "string"
+    },
+    "nameJa": {
+      "type": "string"
+    },
+    "nameEn": {
+      "type": "string"
+    },
+    "questionIds": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "sections": {
+      "type": "array"
+    },
+    "contrastNotes": {
+      "type": "array"
+    },
+    "eraConsiderations": {
+      "type": "array"
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "url"
+        ]
+      }
+    },
+    "optionCoverage": {
+      "type": "array"
+    },
+    "researchedBy": {
+      "type": "string"
+    },
+    "researchedAt": {
+      "type": "string"
+    }
+  }
+}
