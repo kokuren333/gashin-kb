@@ -16,9 +16,10 @@ import json, pathlib, re, sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 FAILURES = []
 INTERNAL_ID = re.compile(r"\bS\d+\b")
-LEAK_TERMS = ["知識ファイル", "執筆", "査読", "調査役", "監査役"]
-# "査読" is legitimate in 査読研究 / 査読論文 / 査読付き (peer-reviewed).
-ALLOWED_REVIEW = re.compile(r"査読(?=研究|論文|付き|誌|レビュー|済み|ガイドライン|あり|医学|公開|文献|総説|情報|コホート|教育)")
+LEAK_TERMS = ["知識ファイル", "執筆", "査読者", "調査役", "監査役"]
+# 査読 as an adjective (peer-reviewed) is legitimate; only pipeline usage
+# (査読者, 査読で指摘, 査読の結果, ...) is a process leak.
+PROCESS_REVIEW = re.compile(r"査読(者|で指摘|の指摘|の結果|を経て|を実施|によって)")
 
 def fail(path, msg):
     FAILURES.append(f"{path}: {msg}")
@@ -50,9 +51,11 @@ def check_kb(path, d):
     for s in d.get("sources", []):
         if not s.get("id") or not s.get("url"):
             fail(path, "source without id/url")
-    text = ALLOWED_REVIEW.sub("", reader_text(d))
+    text = reader_text(d)
     if INTERNAL_ID.search(text):
         fail(path, "internal source-ID pattern (S<n>) in reader-facing text")
+    if PROCESS_REVIEW.search(text):
+        fail(path, "process-leak pattern (pipeline review) in reader-facing text")
     for t in LEAK_TERMS:
         if t in text:
             fail(path, f"process-leak term {t!r} in reader-facing text")
@@ -65,9 +68,11 @@ def check_expl(path, d):
         fail(path, "optionExplanations (with option text) must not be public; use optionReasons (label + reason only)")
     if "knowledgeGaps" in d:
         fail(path, "internal-only field knowledgeGaps must not be public")
-    text = ALLOWED_REVIEW.sub("", reader_text(d))
+    text = reader_text(d)
     if INTERNAL_ID.search(text):
         fail(path, "internal source-ID pattern (S<n>) in reader-facing text")
+    if PROCESS_REVIEW.search(text):
+        fail(path, "process-leak pattern (pipeline review) in reader-facing text")
     for t in LEAK_TERMS:
         if t in text:
             fail(path, f"process-leak term {t!r} in reader-facing text")
