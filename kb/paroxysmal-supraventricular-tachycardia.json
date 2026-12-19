@@ -1,0 +1,542 @@
+{
+  "conceptId": "paroxysmal-supraventricular-tachycardia",
+  "nameJa": "発作性上室頻拍",
+  "nameEn": "Paroxysmal Supraventricular Tachycardia",
+  "questionIds": [
+    "medical-112-C-013",
+    "medical-112-D-065",
+    "medical-114-A-031",
+    "medical-114-B-020",
+    "medical-114-D-040",
+    "medical-119-D-069",
+    "medical-120-A-009"
+  ],
+  "sections": [
+    {
+      "type": "definition_mechanism",
+      "title": "定義・機序",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "発作性上室頻拍（PSVT）は、His束分岐部より上位の組織が関与する頻拍が突然始まり突然終わる病態の総称で、代表は房室結節リエントリー性頻拍（AVNRT）と副伝導路を介する房室リエントリー性頻拍（AVRT）である。心房頻拍など非房室結節依存性の上室頻拍も鑑別に入る。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "典型例は規則正しい狭いQRS（120 ms未満）の頻拍で、心拍数はしばしば150〜220/分である。症例の148/分、164/分、168/分、180/分はいずれもこの範囲・近傍で、規則正しさと突然発症の動悸が手がかりになる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "AVNRTでは房室結節内の速伝導路・遅伝導路の二重伝導路でリエントリーが成立し、心房と心室がほぼ同時に興奮するためP波はQRSに埋没するか直後に逆行性P波として現れる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "AVRTでは副伝導路が回路の一部になる。正方向性AVRTは房室結節を順行し副伝導路を逆行するため狭いQRSとなり、逆方向性AVRTは副伝導路を順行するため幅広いQRSとなる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "洞調律時に短いPR間隔とデルタ波（QRS立ち上がりの緩やかな部分）を示す顕性WPWでは、副伝導路の順行伝導による心室早期興奮がある。デルタ波の既往＋突然の狭いQRS頻拍180/分は、AVRTを含む上室頻拍を最も疑う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "潜在性副伝導路は逆行伝導のみで洞調律時にデルタ波を示さないが、正方向性AVRTは起こりうる。デルタ波がないことはAVRTの否定にならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis_differential",
+      "title": "診断・心電図鑑別",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "洞性頻脈は洞結節由来で各QRS前に洞性P波があり、発熱・疼痛・脱水・貧血・甲状腺機能亢進など原因に応じて徐々に増減する。突然始まる規則正しい動悸が年に数回反復する病歴はPSVTらしく、洞性頻脈らしくない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "心室頻拍は通常幅広いQRS（120 ms以上）の頻拍であり、狭いQRSの規則正しい頻拍とは異なる。ただし変行伝導を伴う上室頻拍や逆方向性AVRTは幅広くなりうるため、幅広い頻拍は鑑別がつくまで心室頻拍として扱う原則がある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "心室期外収縮は洞調律中に早期の幅広いQRSが単発・散発するもので、持続する規則正しい狭いQRS頻拍ではない。発作性心房細動はRR間隔が不規則で明瞭なP波を欠くため、脈拍が整であるPSVT症例と区別できる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "洞不全症候群は洞性徐脈・洞停止・徐脈頻脈症候群など徐脈が主であり、完全房室ブロックは心房と心室が解離して心室補充調律は通常徐脈になる。いずれも180/分の狭いQRS頻拍の診断にはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "血行動態が安定していれば、治療前に頻拍中の12誘導心電図を記録することが診断に重要である。RP間隔、逆行性P波の有無、QRS幅、規則性がAVNRT・AVRT・心房頻拍・洞性頻脈の鑑別に使われる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "ATP／アデノシンで房室結節伝導を抑えると、房室結節依存性のAVNRT・AVRTは停止しやすく、心房頻拍・洞性頻脈では心房活動が残って鑑別に役立つ。ただし喘息ではこの薬剤自体を避ける（後述）。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "第114回B-020のような図問題では、持続する規則正しい狭いQRS頻拍であれば発作性上室頻拍を選ぶ。単発の早期幅広いQRSなら心室期外収縮、不規則なら心房細動、各QRS前の洞性P波と緩やかな変動なら洞性頻脈である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "acute_treatment_stable",
+      "title": "安定例の急性期治療",
+      "statements": [
+        {
+          "id": "C14",
+          "text": "急性期はまず血行動態を評価する。意識清明で血圧が保たれた安定例では迷走神経手技が第一選択であり、JCS/JHRS 2020では迷走神経手技は推奨クラスIである。第119回D-069（164/分、血圧120/82 mmHg、喘息あり）で最初に行うのはValsalva手技である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "Valsalva手技は閉じた気道に対して10〜30秒いきんで胸腔内圧を上げ、解除後に迷走神経緊張が高まる。終了直後の下肢挙上（修正Valsalva）で迷走神経効果が増強すると報告されている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "頸動脈洞マッサージも迷走神経手技の一つで、血管雑音がないことを聴診で確認してから片側の頸動脈洞を5〜10秒圧迫する。両側頸動脈に動脈硬化性狭窄を指摘された74歳例では、プラーク塞栓・脳梗塞の危険のため適切でない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "迷走神経手技が無効な安定例では、ATP急速静注が薬剤の第一選択である（日本では適応外使用）。初回5〜10 mg、持続すれば最大20 mgまで反復し、半減期は10秒未満のため末梢静脈からは10〜20 mLの生理食塩水フラッシュを続ける。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "ATPが無効・再発する場合は、ベラパミル5 mgまたはジルチアゼム10 mgを5分かけて静注する非ジヒドロピリジン系カルシウム拮抗薬が次の選択である。ATPとカルシウム拮抗薬のPSVT停止成功率は80〜95％とされる。心不全・左室機能低下例では血行動態悪化に注意する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "ジソピラミドなどI群抗不整脈薬静注は、房室結節依存性回路の逆行性速伝導路や副伝導路を抑えて停止させる選択肢で、JCS/JHRS 2020では推奨クラスIIbである。第114回D-040でジソピラミド投与は「適切でないもの」には当たらない。左室機能低下例では禁忌に注意する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "硝酸薬は狭心症・急性冠症候群の前負荷軽減薬であり房室結節リエントリーを止める薬ではない。アトロピンは迷走神経性徐脈・房室ブロックの薬で、イソプロテレノールはβ刺激で心拍数を上げる薬であり、いずれもPSVT停止には逆効果で、AVNRT誘発を助長しうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "asthma_contraindications",
+      "title": "喘息合併時の薬剤選択",
+      "statements": [
+        {
+          "id": "C21",
+          "text": "ATP／アデノシンは気管支痙攣作用のため気管支喘息患者では避ける。JCS/JHRS 2020はATPについて「喘息患者では禁忌」と明記し、アデノシン添付文書でも気管支収縮性・気管支痙攣性肺疾患（喘息など）は禁忌／使用しないこととされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "β遮断薬は気管支喘息を悪化させうるため、喘息治療中のPSVTで迷走神経刺激が無効な場合の初期治療には選ばない。非選択性β遮断薬は特に避け、心選択性でも選択性は相対的である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "喘息合併PSVTで迷走神経手技が無効な場合、初期治療として適切なのはカルシウム拮抗薬（ベラパミルなど）である。第112回D-065（喘息、148/分、血圧104/52 mmHg）でベラパミル投与とValsalva手技の2つが正答になるのはこのためである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "ジゴキシンは顕性WPWのない例の発作予防として推奨クラスIIbにとどまり、急性期に速やかに停止させる第一選択ではない。硫酸マグネシウムはtorsade de pointesや低マグネシウム血症が主対象で、通常のPSVT停止薬ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "顕性WPWで心房細動を合併した場合は別問題で、房室結節遮断薬（ベラパミル・ジルチアゼム・β遮断薬・ジゴキシン・アデノシン）は副伝導路伝導を相対的に加速して心室細動を招きうるため避ける。洞調律時に早期興奮があるPSVTへの静注ベラパミル／ジルチアゼムは推奨クラスがIIbに下がり慎重投与となる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "unstable_longterm",
+      "title": "不安定例・長期治療・アブレーション",
+      "statements": [
+        {
+          "id": "C26",
+          "text": "低血圧・意識障害・ショック・急性心不全など血行動態が不安定な上室頻拍では、同期下電気的カルディオバージョンで速やかに洞調律へ戻す（推奨クラスI）。安定例にいきなり電気ショックを行うのは第一選択ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "薬剤が無効または禁忌の安定例でも同期下カルディオバージョンは選択肢になるが、喘息例で迷走神経手技が無効な段階の初期治療としては、まずカルシウム拮抗薬が優先され、カルディオバージョンは初期治療の正答にはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "発作が長く急性期治療を要する例では、カテーテルアブレーションが成功率90％以上の根治的治療として発作予防の第一選択である（推奨クラスI）。ただし急性期の初期治療としてその場で行うものではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "アブレーションを希望しない・不成功例の発作予防には、顕性WPWがなければ経口ベラパミル・ジルチアゼム・β遮断薬が推奨クラスI、I群薬やジゴキシンはより低い推奨である。喘息例ではβ遮断薬の気管支痙攣に注意する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sinus_tachycardia_vascular",
+      "title": "洞性頻脈と血管内治療の組合せ",
+      "statements": [
+        {
+          "id": "C30",
+          "text": "通常の洞性頻脈は原因（発熱・脱水・貧血・疼痛・甲状腺機能亢進など）の治療が基本であり、カテーテルアブレーションの適応ではない。不適切洞性頻脈でもアブレーションは再発・ペースメーカ必要などの問題から通常は勧められず、まず可逆的原因の評価・治療と薬物療法が中心である。したがって「洞性頻脈―カテーテルアブレーション」は誤った組合せである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "急性冠症候群では経皮的冠動脈インターベンション（PCI）による血行再建が治療の柱の一つであり、頸動脈狭窄症では症例により頸動脈ステント留置術が血行再建の選択肢になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "腹部大動脈瘤では解剖学的条件が合えばステントグラフト留置術（EVAR）が修復法として用いられ、閉塞性動脈硬化症（下肢動脈疾患）では病変によりステント留置を含む血管内治療が行われる。いずれも疾患と治療の組合せとして正しい。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10",
+            "SRC9"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "PSVTは突然発症・突然停止、規則正しい狭いQRS、P波は埋没／逆行性。洞性頻脈は各QRS前に洞性P波、原因に応じて徐々に増減し、原因治療が基本でアブレーション適応ではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC7"
+      ],
+      "topic": "PSVT vs 洞性頻脈"
+    },
+    {
+      "points": "PSVTは通常QRS 120 ms未満。心室頻拍は通常120 ms以上の幅広いQRS。変行伝導・逆方向性AVRTで幅広くなりうるため、幅広い頻拍は鑑別まで心室頻拍として扱う。",
+      "sourceIds": [
+        "SRC3",
+        "SRC2"
+      ],
+      "topic": "PSVT vs 心室頻拍"
+    },
+    {
+      "points": "PSVTはRR間隔が規則正しい（脈拍整）。心房細動はRR不規則で明瞭なP波を欠く。顕性WPW＋心房細動では房室結節遮断薬を避ける。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "PSVT vs 発作性心房細動"
+    },
+    {
+      "points": "心室期外収縮は単発・散発する早期の幅広いQRS。PSVTは持続する規則正しい狭いQRS頻拍である。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "PSVT vs 心室期外収縮"
+    },
+    {
+      "points": "AVNRTは房室結節内二重伝導路のリエントリーでP波がQRSに埋没しやすい。AVRTは副伝導路が回路に含まれ、正方向性は狭いQRS、逆方向性は幅広いQRS。顕性WPWでは洞調律時にデルタ波が出る。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "AVNRT vs AVRT"
+    },
+    {
+      "points": "どちらも迷走神経手技で安定例の第一選択。Valsalvaは10〜30秒のいきみ＋下肢挙上で増強。頸動脈洞マッサージは雑音・狭窄がないことを確認して片側5〜10秒、両側頸動脈狭窄例では脳梗塞危険のため避ける。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5",
+        "SRC6"
+      ],
+      "topic": "Valsalva手技 vs 頸動脈洞マッサージ"
+    },
+    {
+      "points": "通常はATP急速静注が薬剤第一選択（5〜10 mg、最大20 mg）だが、喘息では気管支痙攣のため禁忌／回避。喘息合併ではベラパミルなどカルシウム拮抗薬が初期治療になる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "ATP／アデノシン vs ベラパミル（喘息）"
+    },
+    {
+      "points": "どちらも房室結節を抑えるが、β遮断薬は喘息を悪化させうる。喘息治療中のPSVTで迷走神経刺激無効時の初期治療はカルシウム拮抗薬である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC11"
+      ],
+      "topic": "β遮断薬 vs カルシウム拮抗薬（喘息）"
+    },
+    {
+      "points": "アトロピンは徐脈・房室ブロック、イソプロテレノールはβ刺激で心拍数増加が目的。どちらもAVNRT誘発を助長しうるためPSVT停止には使わない。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "アトロピン・イソプロテレノール vs 停止薬"
+    },
+    {
+      "points": "硝酸薬は狭心症・急性冠症候群の前負荷軽減薬でリエントリーを止めない。PSVT停止は迷走神経手技、ATP、ベラパミル、I群薬など回路・房室結節に作用する治療である。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "硝酸薬 vs 房室結節遮断薬"
+    },
+    {
+      "points": "ジゴキシンは発作予防で推奨IIb（顕性WPWなし）にとどまり急性停止の第一選択でない。硫酸マグネシウムはtorsade de pointes等が対象で通常のPSVTには使わない。最初はValsalva手技である。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "ジゴキシン・硫酸マグネシウム vs 急性期停止薬"
+    },
+    {
+      "points": "安定例は迷走神経手技→薬剤が先で、いきなりの電気ショックは第一選択でない。不安定例（低血圧・意識障害・ショック等）や薬剤無効・禁忌例では同期下カルディオバージョンが推奨クラスIである。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "安定例 vs 不安定例の電気ショック"
+    },
+    {
+      "points": "アブレーションは成功率90％以上の根治的発作予防で第一選択だが、急性期初期治療ではない。洞性頻脈には通常適応がなく、原因治療が基本である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC7"
+      ],
+      "topic": "急性期治療 vs カテーテルアブレーション"
+    },
+    {
+      "points": "ジソピラミド静注はI群薬として推奨IIbの停止選択肢。両側頸動脈狭窄のある高齢例では頸動脈洞マッサージが塞栓・脳梗塞危険のため「適切でないもの」になる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ],
+      "topic": "ジソピラミド vs 頸動脈洞マッサージ（第114回D-040）"
+    }
+  ],
+  "eraConsiderations": [
+    "第112回（2018年）時点でも、安定したPSVTは迷走神経手技→ATP／ベラパミル、喘息ではATPとβ遮断薬を避けてカルシウム拮抗薬、という骨格は現行と共通する。JCS/JHRS 2020薬物治療ガイドライン（2022年英文版）で迷走神経手技とATPは推奨クラスI、静注ベラパミル／ジルチアゼムはIIa、I群薬静注はIIbと整理された。",
+    "ATPのPSVT停止使用は日本では適応外使用であり、喘息患者では禁忌と明記されている。海外ではアデノシン6 mg→12 mgの急速静注が標準だが、日本の国試ではアデノシン三リン酸（ATP）5〜10 mg・最大20 mgという日本の用量で問われる。",
+    "2019年ESC上室頻拍ガイドラインでは、不適切洞性頻脈に対するベラパミル／ジルチアゼムとカテーテルアブレーションは推奨されなくなり、イバブラジン・β遮断薬が中心になった。第112回C-013の「洞性頻脈―カテーテルアブレーションが誤り」は現行でも変わらない。",
+    "カテーテルアブレーションはAVNRT・AVRTの根治的発作予防として第一選択の位置づけが強まっている（成功率90％以上）。ただし急性期初期治療ではなく、安定例ではまず迷走神経手技と薬剤で停止させる点は112〜120回を通じて不変である。",
+    "修正Valsalva（いきみ直後の仰臥位・下肢挙上）で停止率が上がることが知られ、JCS/JHRS 2020にも下肢挙上による迷走神経効果増強が記載された。第119回D-069・第120回A-009でも、喘息合併ではまず迷走神経手技、無効ならカルシウム拮抗薬という順序が問われている。",
+    "頸動脈洞マッサージは血管雑音・頸動脈狭窄・最近の脳梗塞／TIAがある例では避けるべき手技として一貫しており、両側頸動脈狭窄を明記した第114回D-040はこの禁忌を問う問題である。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "JCS/JHRS 2020 Guideline on Pharmacotherapy of Cardiac Arrhythmias",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9745564/",
+      "publisher": "Japanese Circulation Society / Japanese Heart Rhythm Society (Journal of Arrhythmia, PMC)",
+      "kind": "guideline",
+      "points": "狭いQRS上室頻拍の急性期治療：血行動態評価、迷走神経手技クラスI（Valsalva 10〜30秒・下肢挙上、頸動脈マッサージは雑音確認後片側5〜10秒）、ATP急速静注クラスI（初回5〜10 mg・最大20 mg・半減期10秒未満・フラッシュ10〜20 mL、日本では適応外、喘息では禁忌）、静注ベラパミル5 mg／ジルチアゼム10 mgを5分でIIa、成功率80〜95％、I群薬（ジソピラミド等）静注IIb、不安定例は同期下カルディオバージョンI、アブレーションは成功率90％以上で発作予防I、ジゴキシン予防IIb（顕性WPWなし）、β遮断薬とATPは喘息悪化、アトロピン・イソプロテレノールはAVNRT誘発助長、顕性WPWでは房室結節遮断薬に注意"
+    },
+    {
+      "id": "SRC2",
+      "title": "ESC Guidelines for Management of Supraventricular Tachycardia: Key Points (2019 ESC SVT Guidelines)",
+      "url": "https://www.acc.org/Latest-in-Cardiology/ten-points-to-remember/2019/09/10/12/36/2019-ESC-Guidelines-for-Supraventricular-Tachycardia",
+      "publisher": "American College of Cardiology",
+      "kind": "guideline",
+      "points": "2019 ESC上室頻拍ガイドライン要点：不適切洞性頻脈にベラパミル／ジルチアゼムとアブレーションは非推奨となりイバブラジン・β遮断薬中心、再発性上室頻拍ではアブレーションを初期選択肢として提示、顕性WPWの高リスク所見（最短早期興奮RR間隔250 ms以下等）"
+    },
+    {
+      "id": "SRC3",
+      "title": "Supraventricular Tachycardia",
+      "url": "https://www.statpearls.com/ArticleLibrary/viewarticle/29754",
+      "publisher": "StatPearls",
+      "kind": "review",
+      "points": "上室頻拍は房室結節以上の起源でQRS 120 ms未満、心拍数100/分超・典型的には150〜220/分、AVNRTとAVRTが最多、正方向性AVRTは房室結節順行・副伝導路逆行で狭いQRS、逆方向性は幅広いQRS、洞性頻脈・心室頻拍との鑑別"
+    },
+    {
+      "id": "SRC4",
+      "title": "Adenosine Injection, USP — Prescribing Information (DailyMed)",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=364a4c53-0705-7969-e063-6294a90a1717&type=display",
+      "publisher": "U.S. National Library of Medicine DailyMed / FDA label",
+      "kind": "official",
+      "points": "アデノシンはWPWを含むPSVTの洞調律化が適応。気管支収縮・気管支痙攣（喘息など）では避ける／使用しない、2度・3度房室ブロックと洞不全症候群（ペースメーカなし）は禁忌"
+    },
+    {
+      "id": "SRC5",
+      "title": "Carotid sinus massage is not a benign intervention",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28378703/",
+      "publisher": "PubMed",
+      "kind": "review",
+      "points": "頸動脈洞マッサージの上室頻拍停止率は約20％、神経学的合併症0.2〜1％。過去3か月以内のTIA・脳梗塞、頸動脈雑音がある例では、ドプラで有意狭窄（70％以上）が否定されなければ避ける"
+    },
+    {
+      "id": "SRC6",
+      "title": "Performing Carotid Sinus Massage in Elderly Patients",
+      "url": "https://www.aafp.org/afp/2001/0901/p848",
+      "publisher": "American Family Physician",
+      "kind": "review",
+      "points": "頸動脈洞マッサージの絶対禁忌は3か月以内の心筋梗塞・TIA・脳梗塞など、頸動脈雑音は相対禁忌でドプラ評価が必要。心電図・血圧モニタ下で実施する"
+    },
+    {
+      "id": "SRC7",
+      "title": "Inappropriate sinus tachycardia",
+      "url": "https://academic.oup.com/europace/article/21/2/194/5040287",
+      "publisher": "Europace / Oxford Academic",
+      "kind": "review",
+      "points": "洞性頻脈は運動・不安・疼痛や貧血・脱水・発熱・甲状腺機能亢進など二次的原因で生じ、まず原因評価・治療が必要。不適切洞性頻脈は安静時100/分超または24時間平均90/分超で原因を欠く除外診断、治療はイバブラジン・β遮断薬・カルシウム拮抗薬が中心でアブレーションは通常勧められない"
+    },
+    {
+      "id": "SRC8",
+      "title": "2021 ACC/AHA/SCAI Guideline for Coronary Artery Revascularization",
+      "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001038",
+      "publisher": "American Heart Association (Circulation)",
+      "kind": "guideline",
+      "points": "冠動脈血行再建ガイドライン：STEMI・非ST上昇型急性冠症候群におけるPCIを含む血行再建の位置づけ"
+    },
+    {
+      "id": "SRC9",
+      "title": "2017 ESC Guidelines on the Diagnosis and Treatment of Peripheral Arterial Diseases",
+      "url": "http://academic.oup.com/eurheartj/article/39/9/763/4095038?login=true",
+      "publisher": "European Society of Cardiology / ESVS (European Heart Journal, Oxford Academic)",
+      "kind": "guideline",
+      "points": "頸動脈・下肢動脈など末梢動脈疾患ガイドライン：頸動脈狭窄へのステント留置を含む血行再建、下肢閉塞性動脈硬化症への血管内治療の位置づけ"
+    },
+    {
+      "id": "SRC10",
+      "title": "ESVS 2024 Clinical Practice Guidelines on the Management of Abdominal Aortoiliac Artery Aneurysms — What's New",
+      "url": "https://vascularspecialistonline.com/esvs-2024-clinical-practice-guidelines-on-the-management-of-abdominal-aortoiliac-artery-aneurysms-whats-new/",
+      "publisher": "European Society for Vascular Surgery (Vascular Specialist)",
+      "kind": "guideline",
+      "points": "腹部大動脈瘤の修復閾値は男性55 mm・女性50 mm、待機的修復では解剖学的条件が合えばEVAR（ステントグラフト）が多くの患者で優先される治療法として維持されている"
+    },
+    {
+      "id": "SRC11",
+      "title": "Beta-adrenergic-blocking agents in bronchospastic diseases: a therapeutic dilemma",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10453968/",
+      "publisher": "PubMed",
+      "kind": "review",
+      "points": "非心選択性β遮断薬は喘息患者では少量・点眼でも避ける。心選択性β遮断薬は低用量から監視下で使う場合があるが、気管支痙攣の危険は残る"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

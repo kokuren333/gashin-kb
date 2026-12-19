@@ -1,0 +1,482 @@
+{
+  "conceptId": "renal-glycosuria",
+  "nameJa": "腎性糖尿",
+  "nameEn": "Renal Glycosuria",
+  "questionIds": [
+    "medical-113-C-043"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・腎臓でのグルコース handling",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "腎性糖尿は、血漿血糖値が正常であるにもかかわらず尿中にグルコースが排泄される病態である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "健康な成人では、糸球体でろ過されたグルコースは近位尿細管でほぼ完全に再吸収され、尿中へのグルコース排泄はごく少量にとどまる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "腎臓は1日約180 gのグルコースをろ過しており、その大部分は近位尿細管早期のSGLT2によって再吸収される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "SGLT2はSLC5A2遺伝子にコードされる高容量・低親和性のナトリウム・グルコース共輸送体で、近位尿細管S1およびS2に発現する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "残りのろ過グルコースは近位尿細管後半のSGLT1によって再吸収されるため、SGLT2の機能低下だけではすべてのグルコースが尿中に漏れるわけではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病因・遺伝・経過",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "家族性腎性糖尿は、SLC5A2遺伝子の変異によるSGLT2機能低下が原因となることが多く、孤立性の持続性尿糖を呈し、他の尿細管機能障害を伴わない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "家族性腎性糖尿の遺伝形式は一様ではなく、ヘテロ接合体では軽度の尿糖にとどまることがあり、ホモ接合体や複合ヘテロ接合体では尿糖量が多くなる傾向がある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "孤立性腎性糖尿は無症状で、重篤な後遺症を伴わない良性の病態であり、特異的な治療は必要ない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "腎性糖尿は遺伝性だけでなく、後天性の単独のグルコース輸送欠陥や、他の尿細管疾患に伴って生じることもある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "本問の症例は家族歴に特記すべきことはないとされており、家族性であるかどうかはこの情報だけでは判断できない。遺伝子検査は行われていないため、SLC5A2変異の有無は[?]である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断・OGTTの位置づけ",
+      "statements": [
+        {
+          "id": "C11",
+          "text": "腎性糖尿は典型的には日常の尿検査で尿糖が見つかることがきっかけとなり、高血糖がない状況での尿糖として定義される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "MSDマニュアルでは、腎性糖尿の診断における高血糖の不存在の目安として血清血糖140 mg/dL未満が挙げられている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "一部の専門家は腎性糖尿の診断に経口ブドウ糖負荷試験の結果が正常であることを要求する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "糖尿病の診断基準は、HbA1c 6.5%以上、空腹時血糖126 mg/dL以上、75 g OGTT 2時間値200 mg/dL以上、または随時血糖200 mg/dL以上かつ高血糖症状のいずれかである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "境界型（前糖尿病）は、空腹時血糖100〜125 mg/dL、75 g OGTT 2時間値140〜199 mg/dL、HbA1c 5.7〜6.4%のいずれかで定義される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "入力ファイルには75 g OGTTの数値表が含まれていないため、本問のOGTTの各時点の血糖値は[?]である。正答が対応不要であることと合わせて、OGTTが糖尿病診断基準を満たさなかったものと解釈されるが、数値そのものは未確認である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "differential",
+      "title": "鑑別診断",
+      "statements": [
+        {
+          "id": "C17",
+          "text": "尿糖の最も頻度の高い原因はコントロール不良の糖尿病であり、血糖上昇によりろ過負荷が再吸収能力を上回ると尿糖が出現する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "糖尿病による尿糖では血糖値も上昇しているのに対し、腎性糖尿では血糖値は正常である点が鑑別の要点である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "Fanconi症候群は近位尿細管の全般的な再吸収障害であり、尿糖に加えてリン酸尿、全般性アミノ酸尿、重炭酸の喪失をきたす。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "Fanconi症候群では低リン血症、低カリウム血症、非アニオンギャップ性代謝性アシドーシスなどの血液異常を伴うことが多く、孤立性尿糖のみの腎性糖尿とは異なる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "SGLT2阻害薬は近位尿細管でのグルコース再吸収を阻害し、血糖が正常でも尿糖を生じさせるため、薬剤歴の確認が尿糖の鑑別に重要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "本問の症例では健診で他の異常は認められず、喫煙歴と飲酒歴はなく、身長170 cm・体重62 kgでBMIは約21.5と肥満はなく、糖尿病や全般性尿細管障害を示唆する所見は記載されていない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "management",
+      "title": "対応・治療・予後と注意点",
+      "statements": [
+        {
+          "id": "C23",
+          "text": "孤立性腎性糖尿に対しては治療は不要であり、経過観察が適切な対応である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "α-グルコシダーゼ阻害薬は食後血糖上昇を抑える2型糖尿病の治療薬であり、血糖が正常な腎性糖尿に対する治療ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "糖尿病の食事療法や薬物療法は、糖尿病と診断された患者を対象とするものであり、血糖が正常な孤立性腎性糖尿には適応がない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "尿糖の自己測定は血糖コントロールの指標にはならず、腎性糖尿の管理に必要な対応ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "腎性糖尿であることを本人や医療者が知らないと糖尿病と誤診されるおそれがあり、逆に将来糖尿病を発症した際に腎性糖尿のためと見逃すおそれがあるため、診断名の記録と説明が重要である[?]。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "title": "本問の読解",
+      "statements": [
+        {
+          "id": "C28",
+          "text": "本問は22歳男性で、就職時の健診で尿糖陽性を指摘され、健診では他の異常は認められなかったという症例である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "健診時は朝食後に検査を受けたとされており、食後の尿糖陽性だけでは糖尿病の診断にはならない。糖尿病の診断には空腹時血糖、OGTT、HbA1cなどの基準による評価が必要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "75 g OGTTが実施され、正答が対応は不要であることから、本問では血糖異常のない孤立性尿糖、すなわち腎性糖尿が想定されている。ただしOGTTの数値は入力に含まれていないため、この解釈の数値的裏づけは[?]である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "腎性糖尿 vs 糖尿病による尿糖",
+      "points": "腎性糖尿では血糖値は正常なのに尿糖が出る。糖尿病では血糖上昇によりろ過負荷が再吸収能力を上回って尿糖が出る。尿糖だけを見て糖尿病と決めつけてはならず、血糖値とOGTTで区別する。",
+      "sourceIds": [
+        "SRC2",
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "腎性糖尿 vs 境界型（前糖尿病）",
+      "points": "境界型は空腹時血糖100〜125 mg/dLまたはOGTT 2時間値140〜199 mg/dLで定義される血糖異常である。腎性糖尿では血糖値は正常範囲であり、OGTTも正常である点が異なる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "孤立性腎性糖尿 vs Fanconi症候群",
+      "points": "孤立性腎性糖尿はグルコースのみの再吸収障害で他の尿細管機能は保たれる。Fanconi症候群はグルコースに加えてリン酸、アミノ酸、重炭酸などの再吸収障害を伴い、低リン血症や代謝性アシドーシスをきたす。",
+      "sourceIds": [
+        "SRC5",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "家族性腎性糖尿 vs 散発性・後天性腎性糖尿",
+      "points": "家族性腎性糖尿はSLC5A2変異によるSGLT2機能低下が原因となることが多い。後天性では単独の輸送欠陥や他の尿細管疾患、薬剤が原因となりうる。家族歴がないことは家族性を否定しない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "SGLT2の遺伝的機能低下 vs SGLT2阻害薬",
+      "points": "家族性腎性糖尿はSLC5A2変異によるSGLT2の機能低下で尿糖を生じる。SGLT2阻害薬も同じ輸送体を阻害して尿糖を生じさせるが、薬剤性であり中止により改善しうる点が異なる。いずれも血糖が正常でも尿糖が出る。",
+      "sourceIds": [
+        "SRC3",
+        "SRC2",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "SGLT2 vs SGLT1",
+      "points": "SGLT2は近位尿細管早期でろ過グルコースの大部分を再吸収する高容量の輸送体である。SGLT1は後半で残りを再吸収する高親和性・低容量の輸送体であり、SGLT2が低下しても一部はSGLT1で回収される。",
+      "sourceIds": [
+        "SRC6",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "尿糖陽性 vs 血糖値",
+      "points": "尿糖陽性は尿中にグルコースがあることだけを示し、血糖が高いことを意味しない。血糖値が正常でも腎性糖尿やSGLT2阻害薬で尿糖陽性になる。診断には必ず血糖値の同時評価が必要である。",
+      "sourceIds": [
+        "SRC2",
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "OGTT正常 vs OGTT異常",
+      "points": "OGTTが正常であれば糖尿病や境界型は否定される方向になる。OGTT 2時間値200 mg/dL以上は糖尿病、140〜199 mg/dLは境界型の基準である。腎性糖尿の診断では正常なOGTTが求められることがある。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "対応不要 vs 糖尿病治療の開始",
+      "points": "孤立性腎性糖尿は良性で治療不要である。糖尿病と診断されれば食事療法や薬物療法の対象となる。両者の分かれ目は血糖異常の有無であり、尿糖の有無だけでは決まらない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4",
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "α-グルコシダーゼ阻害薬 vs 対応不要",
+      "points": "α-グルコシダーゼ阻害薬は食後血糖上昇を抑える糖尿病治療薬である。血糖が正常な腎性糖尿では下げるべき血糖がなく、投与の適応はない。",
+      "sourceIds": [
+        "SRC4",
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "食事指導 vs 対応不要",
+      "points": "糖尿病の食事療法は血糖異常がある患者の血糖管理を目的とする。BMI約21.5で血糖が正常な本症例にエネルギー制限の食事指導を行う根拠はない。",
+      "sourceIds": [
+        "SRC4",
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "尿糖自己測定 vs 血糖自己測定",
+      "points": "尿糖自己測定は尿中グルコースをみるもので血糖コントロールの指標にはならない。腎性糖尿では尿糖が持続的に陽性になるため、尿糖測定で病態の改善を追うこともできない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "OGTT再検査 vs 確認検査の原則",
+      "points": "糖尿病診断では明確な高血糖がない場合に確認検査が必要とされるが、これは異常結果を確認するための原則である。既に実施されたOGTTが正常であれば、それを繰り返すことが対応になるわけではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "腎性糖尿 vs 妊娠中の尿糖",
+      "points": "妊娠中は腎血流量の増加や糖再吸収閾値の低下により尿糖が出やすくなることがあるとされるが[?]、本問は22歳男性であり妊娠は鑑別に入らない。",
+      "sourceIds": [
+        "SRC2"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第113回（2019年）出題時、糖尿病の診断基準は空腹時血糖126 mg/dL以上、75 g OGTT 2時間値200 mg/dL以上、HbA1c 6.5%以上であり、ADA 2026年版でもこの枠組みは変わっていない。",
+    "腎性糖尿は良性で治療不要という考え方は出題時も現在も変わっておらず、SGLT2阻害薬の普及により薬剤性尿糖の鑑別がより重要になっている。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "2. Diagnosis and Classification of Diabetes: Standards of Care in Diabetes—2026",
+      "url": "https://diabetesjournals.org/care/article-pdf/49/Supplement_1/S27/848854/dc26s002.pdf",
+      "publisher": "American Diabetes Association",
+      "kind": "guideline",
+      "points": "糖尿病の診断基準（HbA1c 6.5%以上、空腹時血糖126 mg/dL以上、75 g OGTT 2時間値200 mg/dL以上、随時血糖200 mg/dL以上かつ高血糖症状）、境界型の基準、明確な高血糖がない場合の確認検査の必要性、OGTT前の炭水化物摂取条件"
+    },
+    {
+      "id": "SRC2",
+      "title": "Renal Glucosuria",
+      "url": "https://www.msdmanuals.com/professional/nephrology/renal-transport-abnormalities/renal-glucosuria",
+      "publisher": "MSD Manual Professional Edition",
+      "kind": "reference",
+      "points": "高血糖を伴わずに尿中にグルコースが排泄される病態、糖輸送最大量の低下、無症状で重篤な後遺症なし、診断は高血糖のない尿糖（血清血糖140 mg/dL未満）で気づかれること、一部の専門家は正常なOGTTを診断に要求すること、孤立性腎性糖尿は良性で治療不要であること、SGLT2阻害薬による薬剤性尿糖、Fanconi症候群との関連"
+    },
+    {
+      "id": "SRC3",
+      "title": "A novel compound heterozygous mutation in SLC5A2 contributes to familial renal glucosuria in a Chinese family, and a review of the relevant literature",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6472135/",
+      "publisher": "Molecular Medicine Reports / PMC",
+      "kind": "primary",
+      "points": "家族性腎性糖尿は正常血糖にもかかわらず孤立性持続性尿糖を呈し、他の尿細管機能障害を伴わないこと、SLC5A2遺伝子がコードするSGLT2の変異が多数例の原因であること、SGLT2は近位尿細管S1にありグルコース再吸収の大部分を担うこと、一般に良性で特異的治療を要しないこと、86変異の文献レビュー"
+    },
+    {
+      "id": "SRC4",
+      "title": "A consensus statement from the Japan Diabetes Society: a proposed algorithm for pharmacotherapy in people with type 2 diabetes—2nd Edition (English version)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11291844/",
+      "publisher": "Japan Diabetes Society",
+      "kind": "society",
+      "points": "2型糖尿病の薬物療法は個々の病態に応じて薬剤クラスを選択するアルゴリズムであること、α-グルコシダーゼ阻害薬を含む各薬剤クラスの位置づけとアドヒアランス・持続性に関する記載、糖尿病治療は血糖異常がある患者を対象とすること"
+    },
+    {
+      "id": "SRC5",
+      "title": "Fanconi Syndrome",
+      "url": "https://www.statpearls.com/articlelibrary/viewarticle/21622/",
+      "publisher": "StatPearls",
+      "kind": "reference",
+      "points": "Fanconi症候群は近位尿細管の全般的再吸収障害で、グルコース・リン酸・重炭酸・アミノ酸・電解質の尿中喪失をきたすこと、正常血糖での尿糖・全般性アミノ酸尿・低リン血症・代謝性アシドーシスを呈すること、原因治療と電解質・酸塩基補正が管理の中心であること"
+    },
+    {
+      "id": "SRC6",
+      "title": "State-of-the-Art Review: Mechanisms of Action of SGLT2 Inhibitors and Clinical Implications",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11471837",
+      "publisher": "Circulation / PMC",
+      "kind": "primary",
+      "points": "SGLT2は近位尿細管早期でろ過グルコースの大部分を再吸収すること、SGLT2阻害により尿糖が出現し血糖がインスリン非依存性に低下すること、腎臓は1日約180 gのグルコースをろ過すること"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-19)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

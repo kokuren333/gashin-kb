@@ -1,0 +1,494 @@
+{
+  "conceptId": "rheumatoid-arthritis",
+  "nameJa": "関節リウマチ",
+  "nameEn": "Rheumatoid arthritis",
+  "questionIds": [
+    "medical-115-F-049",
+    "medical-118-A-014",
+    "medical-120-B-013"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・基本概念",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "関節リウマチ（RA）は、滑膜炎を主体とする慢性全身性自己免疫疾患で、持続性の炎症性多関節炎、関節破壊、関節外病変をきたし得る。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "典型的には手関節、中手指節関節（MCP関節）、近位指節間関節（PIP関節）などの小関節を左右対称性に侵し、腫脹・圧痛を伴う炎症性多関節炎を呈する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC6",
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態・検査所見",
+      "statements": [
+        {
+          "id": "C3",
+          "text": "RAでは自己抗体としてリウマトイド因子（RF）および抗環状シトルリン化ペプチド抗体（抗CCP抗体、ACPA）が検出される。両者は診断分類に用いられるが、陰性でもRAを否定できない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "抗CCP抗体はRAに比較的特異性が高く、RFとともに血清学的所見として疾患分類・予後評価に利用される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "活動性炎症ではCRPや赤血球沈降速度が上昇し得るが、炎症反応の程度だけでRAを診断することはできない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC6",
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症状・関節外病変",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "RAの関節外病変として、皮下結節、間質性肺疾患・間質性肺炎、強膜炎・上強膜炎、血管炎、胸膜炎、心膜炎、二次性シェーグレン症候群などがみられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "皮下結節は血清反応陽性で関節炎が強いRAに関連してみられる代表的な関節外所見である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "RA関連間質性肺疾患は重要な関節外病変であり、RA患者ではリスク評価や呼吸器症状への注意が必要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断・分類",
+      "statements": [
+        {
+          "id": "C9",
+          "text": "2010 ACR/EULAR分類基準は、少なくとも1関節に明らかな臨床的滑膜炎があり、他疾患でよりよく説明できない患者を対象に、罹患関節数、血清学的検査、急性期反応、症状持続期間を点数化する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "2010 ACR/EULAR分類基準では、関節病変0〜5点、血清学的所見0〜3点、急性期反応0〜1点、症状持続期間0〜1点の合計10点中6点以上をRAに分類する。関節病変は大関節1つで0点、大関節2〜10個で1点、小関節1〜3個で2点、小関節4〜10個で3点、少なくとも1個の小関節を含む11関節以上で5点とする。RFまたはACPAは基準上限値（ULN）以下で0点、ULN超〜3倍以下で2点、3倍超で3点、CRPまたは赤沈のいずれか異常で1点、症状持続6週未満で0点、6週以上で1点である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "2010 ACR/EULAR分類基準は研究・分類のための基準であり、個々の患者の臨床診断を機械的に置き換えるものではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "典型的なRAに合致するびらんが画像で確認される場合、または過去の病歴・治療前記録から過去に分類基準を満たしていたことが確認できる場合は、現在の点数が6点未満でも基準の適用対象を機械的に除外しない。初回評価で6点未満の場合も、病状の進展や新たな検査所見により再評価時に分類基準を満たし得るため、臨床的に疑わしい場合は経過を追って再評価する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "提示例では、左右対称性のMCP関節・手関節・膝関節の腫脹と圧痛、CRP高値、RF陽性、抗CCP抗体陽性から、活動性の血清反応陽性RAが示唆される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C14",
+          "text": "RA治療は、早期から疾患修飾性抗リウマチ薬（DMARD）を用いて寛解または低疾患活動性を目標とし、疾患活動性を定期的に評価して治療を調整する。治療開始後3か月で改善がみられなければ治療を見直し、原則として6か月以内に臨床的寛解または低疾患活動性を達成できない場合は次の治療段階へ進む。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "高力価RFまたはACPA陽性、早期からの骨びらんなどの予後不良因子を有する症例では、関節破壊が進行しやすいため、治療開始早期からより積極的な治療強化を考慮する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "メトトレキサート（MTX）は、禁忌や不適応がない場合のRA薬物治療の中心となる従来型合成DMARDである。妊娠中または妊娠希望、重篤な感染症、重度の腎・肝機能障害、重度の血液障害などでは使用可否を個別に判断し、年齢、腎機能、肺合併症、妊娠希望なども適否の判断に含める。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC11",
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "MTXを使用しにくい、または使用できない場合は、MTX以外の従来型合成DMARDを用いる。MTX単剤で効果不十分な場合には、他の従来型合成DMARDを追加した併用療法も選択肢となる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC11",
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "MTXなどの従来型合成DMARDを適切に使用しても疾患活動性が十分に低下しない場合、疾患活動性、予後不良因子、併存症などを考慮して、生物学的DMARDまたはJAK阻害薬などへの治療強化を検討する。実診療上の『適切な使用』には、推奨範囲内の投与量、忍容性、十分な投与期間、服薬状況、客観的な残存疾患活動性の確認が含まれ、単に増量歴があるだけではMTX最適化を確認したことにならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC12",
+            "SRC13",
+            "SRC14"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "MTX増量後も多発関節炎とCRP高値が持続し、日常生活・就労に支障がある提示例では、半年間の経過観察を続けるより、専門医のもとで生物学的製剤を含む治療強化を検討するのが適切である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC11",
+            "SRC13",
+            "SRC14"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "生物学的DMARDの導入前には、活動性の重篤な感染症、結核、B型肝炎ウイルス感染・既往感染などを評価する。TNF阻害薬では活動性結核を含む重篤な感染症、NYHA III度以上のうっ血性心不全、脱髄疾患などが禁忌・重要な注意事項となるため、薬剤ごとの使用手引きと添付文書に従う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC13"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "JAK阻害薬は、少なくとも1剤の抗リウマチ薬等による適切な治療後も明らかな症状が残り、中等度以上の疾患活動性または進行性骨びらんなどを認める場合に検討する。活動性重篤感染症、活動性結核、薬剤ごとの重度腎・肝機能障害、妊娠・授乳などの禁忌を確認し、結核・B型肝炎、血球減少を含む導入前評価を行う。65歳以上、喫煙歴、心血管イベント・血栓塞栓症リスク、悪性腫瘍の既往がある患者では、JAK阻害薬の選択と継続をベネフィット・リスクで慎重に判断する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC14"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "コルヒチンは痛風発作や痛風の発作予防などに用いられる薬剤であり、MTX不応の活動性RAに対する標準的な疾患修飾治療ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "ステロイドはRAで症状や炎症を一時的に抑える目的に使用されることがあるが、提示例のようなMTX不応例の標準的な長期疾患修飾治療としてステロイドパルス療法を選択するものではない。2024年版アルゴリズムでは、全身投与ステロイドは補助的治療として、早期RAで必要最小量を数か月以内の短期間に限り、可能な限り漸減中止する位置づけである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "免疫グロブリン製剤は、提示例の活動性RAに対する標準的な治療強化薬ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "鑑別との対比",
+      "statements": [
+        {
+          "id": "C25",
+          "text": "骨棘形成は変形性関節症（OA）で代表的な画像所見であり、RAの典型的な関節所見は滑膜炎、関節裂隙狭小化、辺縁びらん、関節周囲骨粗鬆症などである。ただし、RA患者でもOAの併存や二次性の変性変化により骨棘を認め得るため、骨棘の存在だけでRAを否定したり、患者単位で『みられない』と一般化したりしない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8",
+            "SRC7"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "コルヒチン・痛風",
+      "points": "コルヒチンは痛風発作などに用いる薬剤であり、MTX不応の活動性RAに対する標準的な治療強化薬ではない。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "ステロイドパルス療法",
+      "points": "ステロイドはRAで補助的・短期的に用いられることがあるが、通常の活動性RAでMTX不応時に選ぶ標準的な長期疾患修飾治療はDMARDの強化であり、ステロイドパルス療法ではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC11"
+      ]
+    },
+    {
+      "topic": "免疫グロブリン製剤",
+      "points": "免疫グロブリン製剤は、提示された活動性RAの標準的治療アルゴリズムには含まれない。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "経過観察のみ",
+      "points": "活動性関節炎、CRP高値、RF・抗CCP抗体陽性、就労障害が持続しているため、半年間治療を変えずに観察するのではなく、3か月時点で改善を確認し、原則6か月以内に治療目標未達なら治療段階を進める。",
+      "sourceIds": [
+        "SRC1",
+        "SRC11"
+      ]
+    },
+    {
+      "topic": "逆流性食道炎",
+      "points": "逆流性食道炎はRAの代表的な関節外病変ではない。RAの代表的関節外病変は皮下結節、間質性肺疾患、強膜炎・上強膜炎、血管炎などである。",
+      "sourceIds": [
+        "SRC7",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "急速進行性糸球体腎炎",
+      "points": "急速進行性糸球体腎炎はRAの代表的な関節外病変ではない。RAでは腎病変がみられることはあるが、選択肢のような病態は典型的なRA関節外病変として扱わない。",
+      "sourceIds": [
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "変形性関節症",
+      "points": "骨棘形成は変形性関節症の代表的な画像所見であり、RAの典型像ではない。ただしRA患者にOAが併存したり、二次性変性変化が加わったりすれば骨棘を認め得る。",
+      "sourceIds": [
+        "SRC8",
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "RF・抗CCP抗体",
+      "points": "RF陽性および抗CCP抗体陽性はRAを支持する血清学的所見であるが、いずれも単独でRAを確定する検査ではなく、臨床所見と合わせて判断する。",
+      "sourceIds": [
+        "SRC6",
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "生物学的DMARD・JAK阻害薬の導入前評価",
+      "points": "活動性重篤感染症、結核、B型肝炎、血球減少、薬剤ごとの腎・肝機能障害を確認する。JAK阻害薬では高齢、喫煙歴、心血管・血栓塞栓症リスク、悪性腫瘍リスクも選択・継続判断に含める。",
+      "sourceIds": [
+        "SRC13",
+        "SRC14"
+      ]
+    },
+    {
+      "topic": "MTX以外のcsDMARD",
+      "points": "MTXを使用できない場合や使用が難しい場合には、MTX以外の従来型合成DMARDが治療選択肢となる。MTX単剤で効果不十分な場合も、直ちに生物学的DMARDまたはJAK阻害薬へ進むのではなく、他のcsDMARD追加併用を検討し得る。",
+      "sourceIds": [
+        "SRC11",
+        "SRC12"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第115回は2021年2月実施であり、日本リウマチ学会2020年版RA診療ガイドラインの発刊日（2021年4月26日）より前である。したがって出題時点の国内原本として2020年版を直接参照できたとは限らず、後年の2020年版二次出版物による整合性確認と区別する。",
+    "第118回は2024年2月実施であり、日本リウマチ学会2024年版RA診療ガイドラインの発刊日（2024年5月1日）より前である。2025年の英文二次出版物は後年の確認資料であり、出題時点の版切替を示す資料ではないため、第118回の判断は2020年版を中心に行う。",
+    "第120回は2026年出題であり、2024年版ガイドラインの発刊後であるため、2024年版の薬物治療アルゴリズムを参照できる。ただし、今回確認できた最新国内資料は公式発刊ページと公開スライド・二次出版物であり、全文日本語原本の全脚注を取得できたわけではないため、治療に関する記載は確認できたアルゴリズムと使用手引きの範囲に限定する。",
+    "2024年版アルゴリズムでは、治療開始後3か月で改善がなければ見直し、原則6か月以内に臨床的寛解または低疾患活動性を達成できなければ次のフェーズへ進む。MTX使用困難例では他のcsDMARD、MTX不十分反応例では他のcsDMARD併用、さらに目標未達ならbDMARDまたはJAK阻害薬を検討する構造が明示されている。",
+    "関節外病変や骨棘形成との鑑別は、2017〜2026年の出題期間を通じて大きく変わらない基本知識である。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "2024 Update of the Japan College of Rheumatology Clinical Practice Guidelines for the Management of Rheumatoid Arthritis: Secondary publication",
+      "url": "https://doi.org/10.1093/mr/roaf006",
+      "publisher": "Japan College of Rheumatology / Modern Rheumatology / Oxford University Press",
+      "kind": "guideline",
+      "points": "2024年版日本リウマチ学会RA診療ガイドライン。治療目標と薬物治療アルゴリズムの基本構造、MTX、bDMARD、JAK阻害薬などの推奨更新を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Systematic review and meta-analysis for the 2024 update of the Japan College of Rheumatology clinical practice guidelines for the management of rheumatoid arthritis",
+      "url": "https://doi.org/10.1093/mr/roae049",
+      "publisher": "Japan College of Rheumatology / Modern Rheumatology / Oxford University Press",
+      "kind": "guideline",
+      "points": "2024年版ガイドライン改訂に用いられた薬物療法の系統的レビュー。MTX不十分反応例における生物学的DMARD等のエビデンスを支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Non-drug and surgical treatment algorithm and recommendations for the 2020 update of the Japan College of Rheumatology clinical practice guidelines for the management of rheumatoid arthritis",
+      "url": "https://doi.org/10.1093/mr/roac019",
+      "publisher": "Japan College of Rheumatology / Modern Rheumatology / Oxford University Press",
+      "kind": "guideline",
+      "points": "2020年版日本リウマチ学会RA診療ガイドラインの非薬物・外科治療編。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Design of ANCHOR-RA: a multi-national cross-sectional study on screening for interstitial lung disease in patients with rheumatoid arthritis",
+      "url": "https://doi.org/10.1007/s10067-023-06623-7",
+      "publisher": "Clinical Rheumatology / Springer Nature",
+      "kind": "review",
+      "points": "RA関連間質性肺疾患およびRAの関節外病変としての肺病変を支持する。眼・皮膚病変の主根拠には使用しない。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Rheumatoid Arthritis",
+      "url": "https://doi.org/10.1056/NEJMra1004965",
+      "publisher": "New England Journal of Medicine",
+      "kind": "review",
+      "points": "RAの病態、臨床像、血清学的所見、関節外病変、関節破壊の総説。"
+    },
+    {
+      "id": "SRC6",
+      "title": "2010 Rheumatoid arthritis classification criteria: an American College of Rheumatology/European League Against Rheumatism collaborative initiative",
+      "url": "https://doi.org/10.1002/art.27584",
+      "publisher": "American College of Rheumatology / Arthritis & Rheumatology",
+      "kind": "primary",
+      "points": "2010 ACR/EULAR分類基準、適用対象、代替診断の除外、関節数、RF・ACPAの基準上限比、急性期反応、症状持続期間、6/10点閾値、典型的びらん・過去記録・再評価に関する扱いを支持する。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Rheumatoid Arthritis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21247316/",
+      "publisher": "New England Journal of Medicine",
+      "kind": "review",
+      "points": "RAの代表的な炎症性多関節炎、RF・抗CCP抗体、皮下結節、肺・眼などの関節外病変、関節破壊を支持する。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Osteoarthritis: value of imaging and biomarkers",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31626453/",
+      "publisher": "Osteoarthritis and Cartilage",
+      "kind": "review",
+      "points": "変形性関節症の画像評価に関する総説。骨棘形成などOAに特徴的な画像所見との対比に用いる。"
+    },
+    {
+      "id": "SRC9",
+      "title": "関節リウマチにおけるメトトレキサート使用の手引き（2023年改訂）",
+      "url": "https://academic.oup.com/mr/article/34/1/1/7306778",
+      "publisher": "日本リウマチ学会 / Modern Rheumatology / Oxford University Press",
+      "kind": "guideline",
+      "points": "MTXの初期治療上の位置づけ、禁忌・不適応、患者背景に応じた適否判断を支持する。"
+    },
+    {
+      "id": "SRC10",
+      "title": "Drug treatment algorithm and recommendations from the 2020 update of the Japan College of Rheumatology clinical practice guidelines for the management of rheumatoid arthritis—secondary publication",
+      "url": "https://doi.org/10.1093/mr/roac017",
+      "publisher": "Japan College of Rheumatology / Modern Rheumatology / Oxford University Press",
+      "kind": "guideline",
+      "points": "2020年版薬物治療アルゴリズム。csDMARD最適化後の治療強化、bDMARD・JAK阻害薬の位置づけを支持する。"
+    },
+    {
+      "id": "SRC11",
+      "title": "関節リウマチ診療ガイドライン2024改訂",
+      "url": "https://www.shindan.co.jp/view/2633/pageindices/index3.html",
+      "publisher": "一般社団法人日本リウマチ学会",
+      "kind": "guideline",
+      "points": "2024年版薬物治療アルゴリズム。3か月で改善がなければ見直し、原則6か月以内に治療目標未達なら次のフェーズへ進むこと、予後不良因子、MTX困難例での他csDMARD、MTX不十分反応例でのcsDMARD併用、bDMARD・JAK阻害薬、ステロイドの補助的位置づけを支持する。"
+    },
+    {
+      "id": "SRC12",
+      "title": "関節リウマチにおけるメトトレキサート使用の手引き（2023年改訂）",
+      "url": "https://academic.oup.com/mr/article/34/1/1/7306778",
+      "publisher": "日本リウマチ学会 / Modern Rheumatology / Oxford University Press",
+      "kind": "guideline",
+      "points": "MTXの適切な使用、投与継続・忍容性・患者背景の評価、MTX不適応時の治療判断を支持する。"
+    },
+    {
+      "id": "SRC13",
+      "title": "関節リウマチに対するTNF阻害薬使用の手引き（2024年7月改訂）",
+      "url": "https://www.ryumachi-jp.com/pdf/tebiki_tnf_240710.pdf",
+      "publisher": "一般社団法人日本リウマチ学会",
+      "kind": "guideline",
+      "points": "TNF阻害薬の対象患者、活動性重篤感染症・結核・B型肝炎の評価、禁忌、心不全・脱髄疾患などの注意事項を支持する。"
+    },
+    {
+      "id": "SRC14",
+      "title": "関節リウマチに対するヤヌスキナーゼ阻害薬使用の手引き（2025年4月改訂）",
+      "url": "https://www.ryumachi-jp.com/pdf/tebiki_jak_250430.pdf",
+      "publisher": "一般社団法人日本リウマチ学会",
+      "kind": "guideline",
+      "points": "JAK阻害薬の対象患者、疾患活動性の目安、活動性重篤感染症・結核・腎肝機能障害・妊娠授乳などの禁忌、HBV評価、年齢・心血管・血栓・悪性腫瘍リスクを支持する。"
+    },
+    {
+      "id": "SRC15",
+      "title": "関節リウマチ診療ガイドライン2020",
+      "url": "https://www.ryumachi-jp.com/publish/others/ra_gl2020/",
+      "publisher": "一般社団法人日本リウマチ学会",
+      "kind": "guideline",
+      "points": "2020年版国内ガイドラインの公式発刊情報。発刊日は2021年4月26日。"
+    },
+    {
+      "id": "SRC16",
+      "title": "関節リウマチ診療ガイドライン2024改訂",
+      "url": "https://www.ryumachi-jp.com/publish/others/ra_gl2024/",
+      "publisher": "一般社団法人日本リウマチ学会",
+      "kind": "guideline",
+      "points": "2024年版国内ガイドラインの公式発刊情報。発刊日は2024年5月1日。"
+    },
+    {
+      "id": "SRC17",
+      "title": "医師国家試験の施行日程等に関する厚生労働省資料",
+      "url": "https://www.mhlw.go.jp/content/10803000/001674268.pdf#page=4",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "第115回、第118回、第120回医師国家試験の実施時期の確認に用いる。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（公開一次情報をシェル取得して確認。人間による十分な検証は未実施）"
+}

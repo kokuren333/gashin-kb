@@ -1,0 +1,526 @@
+{
+  "conceptId": "observational-study-designs",
+  "nameJa": "観察研究のデザイン",
+  "nameEn": "Observational Study Designs",
+  "questionIds": [
+    "medical-111-B-044",
+    "medical-118-C-053"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "観察研究の全体像",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "観察研究では、研究者は曝露を割り付けたり介入したりせず、自然に生じた曝露と健康転帰を観察して記録する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "実験研究では研究者が介入や曝露を対象者に割り付ける点が、観察研究との根本的な違いである。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "観察研究は記述研究と分析研究に大別される。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "記述研究は、集団における疾病の発生を時間・場所・人の観点から記述し、仮説を生み出すことを主目的とする。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "分析研究は比較群を置き、曝露と疾病の関連を定量化して仮説を検証する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "分析研究のうち、曝露を測定するだけで割り付けを行わないものが分析的観察研究であり、コホート研究・症例対照研究・一部の横断研究が含まれる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "記述疫学と調査の進め方",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "記述疫学は、疾病や健康事象について「何が・どれだけ・いつ・どこで・誰に」起きているかを明らかにする。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "記述疫学では疾病の発生データを時間・場所・人の3軸で整理し、発生パターンを把握する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "記述疫学の目的の一つは、疾病の多い時期・地域・集団を特定し、原因の手がかりを得て検証可能な仮説を作ることである。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "原因究明では通常、まず記述疫学的手法で死亡診断書・診療記録・調査などの既存資料を集めて発生状況を把握し、その後に分析疫学で仮説を検証する順序をとる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "地域の死因別死亡率は人口動態統計などの既存の統計資料から得ることができ、健康影響評価における記述疫学の出発点になる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "記述疫学だけでは曝露と疾病の因果関係を証明することはできない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "コホート研究",
+      "statements": [
+        {
+          "id": "C13",
+          "text": "コホート研究は、疾病のない集団を曝露の有無で分け、時間を追って追跡し、疾病の発生を比較する観察研究である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC5",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "コホート研究は前向きコホート研究と後向きコホート研究に分けられ、区別は調査開始時点に対して集団をいつ同定するかによる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC5",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "前向きコホート研究では、調査開始時に集団を同定し、疾病発症前の曝露状況を測定してから、将来の疾病発生を追跡する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "後向きコホート研究では、人事記録・健康診断結果・医療機関受診記録などの過去の記録から曝露群と非曝露群を同定し、既に生じた疾病発生を調べる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5",
+            "SRC7",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "後向きコホート研究でも分析の方向は曝露から疾病発生へと時間的に前向きであり、疾病の有無で対象を選ぶ症例対照研究とは異なる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "コホート研究では罹患率を直接算出でき、相対危険度・リスク差・寄与割合などを求めることができる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "コホート研究はまれな曝露や複数の転帰の検討に適するが、まれな疾病や長期追跡を要する転帰には非効率で費用がかかる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC7",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "コホート研究の主な弱点は追跡脱落による選択バイアスであり、脱落が曝露群と非曝露群で異なると結果が歪む。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "症例対照研究",
+      "statements": [
+        {
+          "id": "C21",
+          "text": "症例対照研究は、疾病のある者（症例）と疾病のない者（対照）を選び、過去の曝露歴を比較する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC6",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "症例対照研究は疾病から曝露へと時間をさかのぼって調べるため、後向き研究と呼ばれる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "症例対照研究では罹患率や相対危険度を直接算出できず、関連の指標としてオッズ比を用いる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "症例対照研究はまれな疾病や複数の曝露の検討に適し、比較的迅速かつ安価に実施できる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC7",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "症例対照研究の主な弱点は、症例と対照で過去の曝露の思い出し方が異なる想起バイアスと、対照選択における選択バイアスである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC7",
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "横断研究・生態学的研究・症例報告",
+      "statements": [
+        {
+          "id": "C26",
+          "text": "横断研究は、ある一時点で集団の曝露と疾病を同時に測定するスナップショットであり、主として有病率を与える。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC4",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "横断研究では曝露と疾病の時間的前後関係が不明なため、因果関係の推論には弱い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "生態学的研究は集団を分析単位とし、集団レベルの曝露と疾病率の関連をみる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "生態学的研究で得られた集団レベルの関連を個人レベルに当てはめる誤りを生態学的誤謬という。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "症例報告・症例集積研究は比較群をもたず、まれな疾病や新しい疾患像の仮説生成に役立つが、曝露と疾病の関連を定量化することはできない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4",
+            "SRC6"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "観察研究は曝露を割り付けず自然の経過を観察するのに対し、実験研究（無作為化比較試験など）は研究者が曝露・介入を割り付ける。曝露を割り付けない追跡調査は、期間が長くてもコホート研究であり試験ではない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC6"
+      ],
+      "topic": "観察研究 vs 実験研究"
+    },
+    {
+      "points": "記述研究は比較群をもたず発生を時・場所・人で記述して仮説を生む。分析研究は比較群を置いて関連を定量化し仮説を検証する。調査は通常、記述から分析へ進む。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3",
+        "SRC8"
+      ],
+      "topic": "記述研究 vs 分析研究"
+    },
+    {
+      "points": "コホート研究は曝露の有無で対象を選び前方へ追跡し、罹患率と相対危険度を直接得る。症例対照研究は疾病の有無で対象を選び過去の曝露を調べ、指標はオッズ比である。",
+      "sourceIds": [
+        "SRC3",
+        "SRC6",
+        "SRC10"
+      ],
+      "topic": "コホート研究 vs 症例対照研究"
+    },
+    {
+      "points": "前向きは調査開始時に集団を同定し曝露を測定してから追跡する。後向きは過去の記録から曝露群・非曝露群を同定し既に生じた疾病を調べる。両者とも分析方向は曝露から疾病へと前向きである。",
+      "sourceIds": [
+        "SRC5",
+        "SRC7"
+      ],
+      "topic": "前向きコホート研究 vs 後向きコホート研究"
+    },
+    {
+      "points": "後向きコホート研究は曝露の有無で対象を選び、集団全体の罹患率を算出できる。症例対照研究は疾病の有無で対象を選び、罹患率は算出できずオッズ比を用いる。記録を用いる点は共通でも、対象の選び方が異なる。",
+      "sourceIds": [
+        "SRC5",
+        "SRC7"
+      ],
+      "topic": "後向きコホート研究 vs 症例対照研究"
+    },
+    {
+      "points": "横断研究は一時点で曝露と疾病を同時に測定し有病率を与える。コホート研究は曝露を起点に時間を追って追跡し罹患率を与える。横断研究では曝露が疾病に先行したか分からない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC6"
+      ],
+      "topic": "横断研究 vs コホート研究"
+    },
+    {
+      "points": "生態学的研究は集団を分析単位とし集団レベルの関連をみる。個人単位の研究は個人の曝露と疾病を対応づける。集団レベルの関連を個人に当てはめると生態学的誤謬になる。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4"
+      ],
+      "topic": "生態学的研究 vs 個人単位の研究"
+    },
+    {
+      "points": "症例集積研究は比較群をもたない症例の集まりで、仮説生成にとどまる。コホート研究は曝露群と非曝露群の比較群をもち、罹患率の比較ができる。",
+      "sourceIds": [
+        "SRC4",
+        "SRC6"
+      ],
+      "topic": "症例集積研究 vs コホート研究"
+    },
+    {
+      "points": "症例対照研究は疾病を起点に過去の曝露をさかのぼる。横断研究は一時点で曝露と疾病を同時に測る。両者とも曝露と疾病の時間的前後関係の確認は弱いが、症例対照研究はまれな疾病に効率的である。",
+      "sourceIds": [
+        "SRC3",
+        "SRC6"
+      ],
+      "topic": "症例対照研究 vs 横断研究"
+    },
+    {
+      "points": "メタ分析は複数の既存研究の結果を統合する研究統合の手法であり、新たな対象集団を調査する一次研究のデザインではない。単一の職場や地域の調査を指してメタ分析とは呼ばない。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "メタ分析 vs 一次研究"
+    },
+    {
+      "points": "無作為化比較試験は研究者が曝露を無作為に割り付ける実験研究で、既知・未知の交絡を制御できる。コホート研究は曝露を観察するだけで割り付けはなく、交絡の制御は限定的である。",
+      "sourceIds": [
+        "SRC3",
+        "SRC6"
+      ],
+      "topic": "無作為化比較試験 vs コホート研究"
+    },
+    {
+      "points": "罹患率は一定期間に新たに発生した症例の割合で、コホート研究で直接得られる。有病率はある時点に存在する症例の割合で、横断研究で得られる。死亡率は人口動態統計などの既存資料から得られる記述疫学の指標である。",
+      "sourceIds": [
+        "SRC3",
+        "SRC5",
+        "SRC9"
+      ],
+      "topic": "罹患率 vs 有病率"
+    },
+    {
+      "points": "想起バイアスは症例対照研究など後向きの曝露把握で問題となり、前向きコホート研究では曝露を疾病発症前に測定するため回避できる。追跡脱落は前向きコホート研究の主な弱点である。",
+      "sourceIds": [
+        "SRC3",
+        "SRC7",
+        "SRC10"
+      ],
+      "topic": "想起バイアス vs 追跡脱落"
+    },
+    {
+      "points": "健康影響の再評価では、まず既存資料で地域の死亡率など発生状況を調べる記述疫学が第一歩であり、症例対照研究や前向き研究といった分析研究は仮説が立ってから着手する。過去の曝露データが保管されている場合はそれを活用する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC8",
+        "SRC9"
+      ],
+      "topic": "記述疫学の第一歩 vs 分析研究の着手"
+    }
+  ],
+  "eraConsiderations": [
+    "WHO『Basic Epidemiology』第2版（2006年）第3章で示された観察研究の分類（記述研究・生態学的研究・横断研究・症例対照研究・コホート研究）が、現在の教科書や国家試験でも基本形として用いられている。",
+    "後向きコホート研究は historical cohort、non-concurrent prospective cohort、過去起点コホート研究とも呼ばれ、文献や学会により用語が異なる点に注意が必要である。",
+    "メタ分析は一次研究ではなく既存研究の統合であり、近年のエビデンス階層では上位に位置づけられるが、新たな対象集団を調査する研究デザインではない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Principles of Epidemiology in Public Health Practice, Lesson 1, Section 6: Descriptive Epidemiology",
+      "url": "https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson1/section6.html",
+      "publisher": "Centers for Disease Control and Prevention (CDC)",
+      "kind": "official",
+      "points": "記述疫学の定義と目的、時・場所・人による整理、仮説生成へのつながり"
+    },
+    {
+      "id": "SRC2",
+      "title": "Field Epidemiology Manual: Describing Epidemiologic Data",
+      "url": "https://www.cdc.gov/field-epi-manual/php/chapters/describing-epi-data.html",
+      "publisher": "Centers for Disease Control and Prevention (CDC)",
+      "kind": "official",
+      "points": "記述疫学が答える問い（何が・どれだけ・いつ・どこで・誰に）と既存資料の活用"
+    },
+    {
+      "id": "SRC3",
+      "title": "Epidemiology of Study Design",
+      "url": "https://preview.ncbi.nlm.nih.gov/books/NBK470342/",
+      "publisher": "StatPearls, NCBI Bookshelf",
+      "kind": "review",
+      "points": "観察研究と実験研究の区別、コホート・症例対照・横断・生態学的研究の定義、指標（罹患率・オッズ比・相対危険度）、バイアス、エビデンス統合研究との区別"
+    },
+    {
+      "id": "SRC4",
+      "title": "STAT 507 Epidemiological Research Methods, Unit 2: Study Designs and Internal Validity for Health-Related Studies",
+      "url": "https://online.stat.psu.edu/stat507/Unit2",
+      "publisher": "Penn State University",
+      "kind": "review",
+      "points": "症例報告・症例集積研究・生態学的研究・横断研究・症例対照研究・コホート研究の定義と比較"
+    },
+    {
+      "id": "SRC5",
+      "title": "STAT 507 Epidemiological Research Methods, Lesson 6: Cohort Studies",
+      "url": "https://online.stat.psu.edu/stat507/Lesson06",
+      "publisher": "Penn State University",
+      "kind": "review",
+      "points": "前向き・後向きコホート研究の定義と区別、後向きコホート研究と症例対照研究の違い、罹患率・相対危険度の算出"
+    },
+    {
+      "id": "SRC6",
+      "title": "Study designs",
+      "url": "https://www.cebm.ox.ac.uk/resources/ebm-tools/study-designs",
+      "publisher": "Centre for Evidence-Based Medicine, University of Oxford",
+      "kind": "review",
+      "points": "記述研究と分析研究の区別、実験研究と分析的観察研究の区別、研究デザインの見分け方（3つの問い）"
+    },
+    {
+      "id": "SRC7",
+      "title": "Cohort and Case-Control Studies: Strengths, Limitations and Methodological Considerations",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13665617/",
+      "publisher": "Journal of Periodontal Research (PMC)",
+      "kind": "primary",
+      "points": "前向き・後向き・出生コホート研究の区別、後向き研究における研究時間と疫学時間の区別、想起バイアス・追跡脱落・選択バイアス"
+    },
+    {
+      "id": "SRC8",
+      "title": "Epidemiology for the Part-Time Occupational Physician",
+      "url": "https://stacks.cdc.gov/view/cdc/178747/cdc_178747_DS1.pdf",
+      "publisher": "Centers for Disease Control and Prevention (CDC stacks)",
+      "kind": "official",
+      "points": "原因究明はまず記述疫学で既存資料を集め、次に分析疫学で仮説を検証する順序、職業集団における後向き（historical prospective）研究の有用性"
+    },
+    {
+      "id": "SRC9",
+      "title": "平成23年人口動態統計月報年計（概数）の概況 第10表 主な死因の死亡数・死亡率（人口10万対），都道府県別",
+      "url": "https://www.mhlw.go.jp/toukei/saikin/hw/jinkou/geppo/nengai11/toukei10.html",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "死因別・都道府県別の死亡数と死亡率が人口動態統計として公表されていること"
+    },
+    {
+      "id": "SRC10",
+      "title": "内分泌かく乱化学物質の健康影響に関する検討会資料：疫学の研究デザイン総論",
+      "url": "https://www.mhlw.go.jp/shingi/2005/03/dl/s0331-9b1.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "無作為割付臨床試験・前向きコホート研究・後ろ向きコホート研究・症例対照研究・コホート内症例対照研究・断面研究・地域相関研究の日本語による定義と比較"
+    }
+  ],
+  "researchedBy": "Muse survey (wave44)",
+  "researchedAt": "",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

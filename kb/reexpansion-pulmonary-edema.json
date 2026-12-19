@@ -1,0 +1,592 @@
+{
+  "conceptId": "reexpansion-pulmonary-edema",
+  "nameJa": "再膨張性肺水腫",
+  "nameEn": "Reexpansion pulmonary edema",
+  "questionIds": [
+    "medical-112-A-041",
+    "medical-116-A-020"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "再膨張性肺水腫は、気胸や胸水、無気肺などで長期間虚脱していた肺が、胸腔穿刺や胸腔ドレーン挿入などで急速に再膨張した後に生じる、非心原性の片側性肺水腫である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC4",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "本症は急性肺障害の一型として位置づけられ、肺胞毛細血管バリアの透過性亢進が中心的な病態と考えられている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC10",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "水腫は再膨張した肺と同側に生じることが多く、1葉に限局することもあれば、再膨張した肺全体に及ぶこともある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC7",
+            "SRC12",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "まれに両側性や、再膨張した肺と反対側に水腫が生じることも報告されている。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC7",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態生理",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "病態生理は完全には解明されておらず、多因子性と考えられている。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC5",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "虚脱肺の換気と再灌流により炎症反応が生じ、活性酸素種やスーパーオキシドが産生され、肺毛細血管の透過性が亢進すると考えられている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "炎症メディエーターとしてインターロイキン8、ロイコトリエンB4、単球走化性活性化因子などが関与すると報告されている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "急速な再膨張による機械的伸展ストレスが肺胞毛細血管を損傷し、透過性をさらに高める機序も想定されている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "肺毛細血管の静水圧上昇、サーファクタント機能の低下、リンパ排液の障害も、水腫形成に寄与する因子として挙げられている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC10",
+            "SRC9"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "疫学・危険因子",
+      "statements": [
+        {
+          "id": "C10",
+          "text": "胸水や気胸の排液後の発生頻度は、多くの研究で0〜1%程度と報告されており、まれな合併症である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC8",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "185例の大容量胸腔穿刺を前向きに観察した研究では、臨床的再膨張性肺水腫は0.5%、画像のみの異常は2.2%であった。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "肺虚脱の持続が72時間を超えることは、最も重要な危険因子の一つとされている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10",
+            "SRC3",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "大量の胸水・空気の急速な排液、1.5 Lを超える排液量、胸腔内圧が−20 cmH2Oを下回るような強い陰圧の適用が危険因子として挙げられている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "若年者、大きな気胸、糖尿病、慢性低酸素血症も危険因子として報告されているが、証拠の強さは一様ではない[?]。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC6",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症状・身体所見",
+      "statements": [
+        {
+          "id": "C15",
+          "text": "発症は通常、再膨張後24時間以内であり、64%の症例では再膨張後1〜2時間以内に発症すると報告されている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC7",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "主症状は呼吸困難、持続する激しい咳嗽、泡沫状喀痰、胸部不快感である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "身体所見では頻呼吸、頻脈、患側の肺のラ音がみられ、酸素投与に抵抗性の低酸素血症を呈することがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "重症例ではチアノーゼや血圧低下、ショックを呈し、大量の体液が肺内に移動して循環血液量減少を伴うことがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断",
+      "statements": [
+        {
+          "id": "C19",
+          "text": "診断は、肺の再膨張直後に生じた急性の呼吸困難と泡沫状喀痰、同側肺の新規浸潤影という臨床経過と画像所見からなされることが多い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "胸部X線写真では、再膨張した肺に片側性の間質性・肺胞性浸潤影がみられ、通常は診断に有用である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "胸部CTは診断に必須ではないが、鑑別が難しい場合や他の原因を除外する際に役立つことがある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC6",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "心原性肺水腫との鑑別には、心疾患の既往、心臓の大きさ、心エコー所見、ナトリウム利尿ペプチドなどが参考になる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療・予防",
+      "statements": [
+        {
+          "id": "C23",
+          "text": "治療の基本は支持療法であり、酸素投与と循環・呼吸のモニタリングを行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "軽症例では酸素投与のみで改善することがあるが、重症例では気管挿管と陽圧換気が必要になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "重症で進行する低酸素血症に対しては、持続的陽圧換気を含む人工呼吸管理が最も有効な呼吸管理とされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "非侵襲的陽圧換気は軽症から中等症で検討されるが、すでに気管挿管を要する重症例ではそれに代わる第一選択とはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "予防として、1回の胸腔穿刺での排液量を1.5 Lまでに制限し、胸部圧迫感や持続する咳嗽、呼吸困難の悪化があれば直ちに排液を中止することが推奨されている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "胸腔ドレーンの初期管理では、真空ボトルや壁吸引による強い陰圧を避け、重力排液または緩徐な用手吸引を用いることが推奨されている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "利尿薬は、循環血液量減少を悪化させるおそれがあるため、本症では禁忌に近い扱いとされることがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "重症例では輸液や昇圧薬・強心薬による循環サポートが必要になることがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prognosis",
+      "title": "予後",
+      "statements": [
+        {
+          "id": "C31",
+          "text": "多くの患者は5〜7日以内に完全に回復すると報告されている。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "臨床症状は1〜2日で改善することが多いが、画像所見の消失には5〜7日を要することがある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC10",
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "死亡率は報告により異なり、古い集計では最大20%程度とされ、重症例ではショックや死に至ることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7",
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C34",
+          "text": "胸腔穿刺のみに伴う再膨張性肺水腫では、死亡例は報告されていないとする近年の総説もあり、発生状況により予後は異なると考えられる[?]。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC11",
+            "SRC8"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "再膨張性肺水腫は非心原性で同側性・再膨張直後の発症が特徴であるのに対し、心原性肺水腫は左心不全による静水圧上昇が原因で、両側性・肺門部優位の浸潤影、心拡大、頸静脈怒張、利尿薬への反応がみられやすい。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4"
+      ],
+      "topic": "心原性肺水腫との対比"
+    },
+    {
+      "points": "ARDSは両側性陰影と敗血症・肺炎などの全身性侵襲を背景とするびまん性肺障害であるのに対し、再膨張性肺水腫は片側性で、肺再膨張という局所の契機に直結する。",
+      "sourceIds": [
+        "SRC3",
+        "SRC10"
+      ],
+      "topic": "ARDSとの対比"
+    },
+    {
+      "points": "肺炎は発熱、膿性痰、白血球増多やCRP上昇、区域性・葉性の浸潤影を伴う感染性疾患であるのに対し、再膨張性肺水腫は排液直後の泡沫状喀痰と同側の急速な浸潤影が特徴で、感染徴候に乏しいことが多い。",
+      "sourceIds": [
+        "SRC3",
+        "SRC5"
+      ],
+      "topic": "肺炎との対比"
+    },
+    {
+      "points": "無気肺は肺の虚脱そのもので呼吸音減弱と容積減少を来すのに対し、再膨張性肺水腫は肺が再膨張した後に水腫が生じる病態であり、画像上は虚脱の解消後に新規の浸潤影が出現する。",
+      "sourceIds": [
+        "SRC4",
+        "SRC7"
+      ],
+      "topic": "無気肺との対比"
+    },
+    {
+      "points": "肺胞出血は血痰、ヘモグロビン低下、気管支肺胞洗浄での血性回収液の増強が特徴であるのに対し、再膨張性肺水腫の喀痰は泡沫状で血性ではなく、再膨張との時間的関連が決め手になる。",
+      "sourceIds": [
+        "SRC3",
+        "SRC5"
+      ],
+      "topic": "肺胞出血との対比"
+    },
+    {
+      "points": "気胸では呼吸音減弱と胸部X線での肺虚脱・胸膜線がみられるのに対し、再膨張性肺水腫では再膨張した肺に浸潤影が生じ、呼吸音はラ音を伴うことが多い。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5"
+      ],
+      "topic": "気胸再発・持続性気胸との対比"
+    },
+    {
+      "points": "TRALIは輸血後6時間以内の非心原性肺水腫であるのに対し、再膨張性肺水腫は輸血とは無関係に肺再膨張後に生じる。",
+      "sourceIds": [
+        "SRC3",
+        "SRC10"
+      ],
+      "topic": "輸血関連急性肺障害（TRALI）との対比"
+    },
+    {
+      "points": "誤嚥性肺炎は誤嚥の契機と依存部位の浸潤影、発熱・膿性痰を伴うのに対し、再膨張性肺水腫は排液直後の発症と泡沫状喀痰が特徴である。",
+      "sourceIds": [
+        "SRC3",
+        "SRC6"
+      ],
+      "topic": "誤嚥性肺炎との対比"
+    },
+    {
+      "points": "肺塞栓症は突然の胸痛・呼吸困難と低酸素血症を来すが、肺水腫様の同側浸潤影は主徴ではなく、再膨張性肺水腫では排液直後の泡沫状喀痰と浸潤影がみられる。",
+      "sourceIds": [
+        "SRC3",
+        "SRC5"
+      ],
+      "topic": "肺塞栓症との対比"
+    },
+    {
+      "points": "CPPVは気管挿管下の陽圧換気で、重症の低酸素血症に対する確実な陽圧管理が可能であるのに対し、NPPVは非挿管下の補助であり、すでに挿管を要する重症例では第一選択にならない。",
+      "sourceIds": [
+        "SRC4",
+        "SRC6"
+      ],
+      "topic": "持続的陽圧換気（CPPV）と非侵襲的陽圧換気（NPPV）の対比"
+    },
+    {
+      "points": "分離肺換気は左右の肺を別々に換気する救済的手段で、通常の陽圧換気で管理できない難治例に限られるのに対し、再膨張性肺水腫の標準的な呼吸管理は両肺に対する陽圧換気である。",
+      "sourceIds": [
+        "SRC4",
+        "SRC11"
+      ],
+      "topic": "分離肺換気との対比"
+    },
+    {
+      "points": "マスクやTピースによる酸素投与は酸素分圧を上げるが陽圧をかけないため、肺胞の虚脱や水腫によるシャントを改善しにくいのに対し、CPAPやPEEPを伴う陽圧換気は肺胞を開存させ水腫の改善を助ける。",
+      "sourceIds": [
+        "SRC4",
+        "SRC6"
+      ],
+      "topic": "酸素投与のみとの対比"
+    },
+    {
+      "points": "心原性肺水腫では利尿薬が有効なことが多いのに対し、再膨張性肺水腫では体液が肺内に移動して循環血液量が減少していることがあり、利尿薬は悪化させるおそれがあるとされる。",
+      "sourceIds": [
+        "SRC4",
+        "SRC11"
+      ],
+      "topic": "利尿薬使用の対比（心原性肺水腫との治療の違い）"
+    },
+    {
+      "points": "患側を下にする方法はシャント減少を、患側を上にする方法は健側肺への血流配分改善を理由として、それぞれ推奨する文献があり、向きについて一致した結論は得られていない[?]。",
+      "sourceIds": [
+        "SRC4",
+        "SRC11",
+        "SRC6"
+      ],
+      "topic": "側臥位の向きに関する文献の不一致"
+    }
+  ],
+  "eraConsiderations": [
+    "旧来の1.5 L制限は経験則的な上限として広く用いられてきたが、Feller-Kopmanらの前向き研究では排液量や胸腔内圧と臨床的再膨張性肺水腫の発生に明確な関連はみられず、症状や胸腔内圧−20 cmH2Oを目安に排液を続ける考え方も示されている。",
+    "BTS 2023年ガイドラインおよび胸膜手技に関する臨床声明では、1回の胸腔穿刺で1.5 Lまでとし、胸部圧迫感や持続する咳嗽、呼吸困難の悪化があれば直ちに中止すること、真空ボトルや壁吸引を用いないことが改めて明記されている。",
+    "胸腔内圧測定（マノメトリー）は一部の施設で用いられるが、日常診療でのルーチン化はされておらず、排液量の上限を決める万能の指標とはなっていない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "British Thoracic Society Guideline for pleural disease",
+      "url": "https://www.brit-thoracic.org.uk/clinical-resources/guidelines/pleural-disease/",
+      "publisher": "British Thoracic Society",
+      "kind": "guideline",
+      "points": "胸膜疾患のガイドライン。1.5 Lまでの排液制限と、症状出現時の中止、陰圧回避の方針を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "British Thoracic Society clinical statement on pleural procedures",
+      "url": "https://www.brit-thoracic.org.uk/document-library/clinical-statements/pleural-procedures/bts-clinical-statement-on-pleural-procedures/",
+      "publisher": "British Thoracic Society",
+      "kind": "guideline",
+      "points": "胸膜手技の臨床声明。1回1.5 Lまで、胸部圧迫感・持続咳嗽・呼吸困難悪化での即時中止、真空ボトル・壁吸引の不使用を支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Re-expansion pulmonary edema following thoracentesis",
+      "url": "https://www.cmaj.ca/content/182/18/2000.full",
+      "publisher": "Canadian Medical Association Journal",
+      "kind": "review",
+      "points": "発生頻度0〜1%、発症時期、症状、病態生理、支持療法、死亡率を支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Reexpansion pulmonary edema after chest drainage for pneumothorax: A case report and literature overview",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4356048/",
+      "publisher": "PubMed Central",
+      "kind": "primary",
+      "points": "CPAP・PEEPを伴う陽圧換気、利尿薬の禁忌に近い扱い、側臥位、予後を支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Reexpansion pulmonary edema after drainage of pneumothorax",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7606106/",
+      "publisher": "PubMed Central",
+      "kind": "primary",
+      "points": "危険因子、発症時期、支持療法、NIV、PEEP、5〜7日での回復を支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Literature Review: Re-expansion Pulmonary Edema",
+      "url": "https://respiratoryscience.or.id/index.php/journal/article/download/130/67",
+      "publisher": "Respiratory Science",
+      "kind": "review",
+      "points": "病態生理、危険因子、予防、酸素・側臥位・NIV・人工呼吸による支持療法を支持する。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Reexpansion pulmonary edema",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3279931/",
+      "publisher": "PubMed",
+      "kind": "primary",
+      "points": "Mahfoodらの古典的総説。片側性93%、死亡率20%、発症時期、多因子性病態を支持する。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Large-Volume Thoracentesis and the Risk of Reexpansion Pulmonary Edema",
+      "url": "https://pure.johnshopkins.edu/en/publications/large-volume-thoracentesis-and-the-risk-of-reexpansion-pulmonary--5/",
+      "publisher": "Johns Hopkins University",
+      "kind": "primary",
+      "points": "185例の大容量胸腔穿刺での臨床的発生率0.5%、画像のみ2.2%、排液量・胸腔内圧との関連の乏しさを支持する。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Reexpansion pulmonary edema",
+      "url": "https://www.scielo.br/j/jpneu/a/4F83KZW3s69JG4wBpNNbstK/?format=pdf&lang=en",
+      "publisher": "SciELO",
+      "kind": "review",
+      "points": "病態生理、予防の重要性、古典的症例集計を支持する。"
+    },
+    {
+      "id": "SRC10",
+      "title": "Reexpansion pulmonary edema",
+      "url": "https://www.ovid.com/jnls/ijam/fulltext/10.4103/ijam.ijam_98_16~reexpansion-pulmonary-edema",
+      "publisher": "International Journal of Academic Medicine",
+      "kind": "review",
+      "points": "急性肺障害としての位置づけ、72時間超の虚脱、病態生理、経過を支持する。"
+    },
+    {
+      "id": "SRC11",
+      "title": "Does reexpansion pulmonary oedema exist?",
+      "url": "https://academic.oup.com/icvts/article/7/3/532/674283",
+      "publisher": "Oxford Academic",
+      "kind": "primary",
+      "points": "発生率0〜1%、BTSの1.5 L推奨、危険因子、利尿薬の問題を支持する。"
+    },
+    {
+      "id": "SRC12",
+      "title": "Unilobar re-expansion pulmonary oedema following removal of a large intra-thoracic mass",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9794651/",
+      "publisher": "PubMed Central",
+      "kind": "primary",
+      "points": "片側性・1葉性の再膨張性肺水腫、1〜2日の臨床経過と5〜7日での回復を支持する。"
+    }
+  ],
+  "researchedBy": "Muse survey (wave47)",
+  "researchedAt": "",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

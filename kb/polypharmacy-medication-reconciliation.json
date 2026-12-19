@@ -1,0 +1,480 @@
+{
+  "conceptId": "polypharmacy-medication-reconciliation",
+  "nameJa": "ポリファーマシーと服薬調整",
+  "nameEn": "Polypharmacy and Medication Reconciliation",
+  "questionIds": [
+    "medical-111-C-006"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・分類",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "ポリファーマシーとは、一般に多数の薬剤を併用している状態を指し、単なる薬剤数ではなく、必要性・有効性・安全性を踏まえて評価すべき概念である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "ポリファーマシーに世界共通の薬剤数の定義はなく、研究では5剤以上の併用を指すことが多い [?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "適切なポリファーマシー（疾患や病態に応じて必要な多剤併用）と、問題のあるポリファーマシー（適応のない薬剤や有害な相互作用を伴う多剤併用）を区別することが重要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "10剤以上の併用をハイパーポリファーマシーと呼ぶことがあるが、これがポリファーマシーの定義ではない [?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "疫学・背景",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "高齢化と多疾患併存の増加に伴い、多数の薬剤を併用する患者は世界的に増加している。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "複数の医療機関や診療科から処方を受けると、処方内容の重複や相互作用が見落とされやすくなる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "多剤併用は薬物有害事象、転倒、入院、死亡リスクの上昇と関連する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "薬剤関連有害事象の機序・リスク",
+      "statements": [
+        {
+          "id": "C8",
+          "text": "加齢に伴う腎機能・肝機能の低下や体組成の変化により、薬物の体内動態や作用が変わり、有害事象が起こりやすくなる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "薬剤数が増えるほど薬物相互作用の危険が高まり、有害事象を新たな疾患と誤認して薬剤を追加する処方カスケードも起こりやすくなる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "抗コリン作用薬、ベンゾジアゼピン系薬、非ステロイド性抗炎症薬などは高齢者で特に有害事象を起こしやすく、Beers基準では回避または慎重投与が推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "服薬調整（メディケーション・リコンシリエーション）",
+      "statements": [
+        {
+          "id": "C11",
+          "text": "服薬調整（メディケーション・リコンシリエーション）とは、患者が実際に服用している全薬剤の一覧を作成し、処方内容と照合して不一致を解消する正式な手続きである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "服薬調整は入院時・退院時・転院時などケアの移行期に特に重要であり、薬剤の不一致は移行期のほぼ全ての患者に影響しうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "最も正確な服薬歴は、患者・家族への聴取、お薬手帳、残薬の確認、かかりつけ薬局や医療機関からの情報収集を組み合わせて作成する [?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "服薬調整では処方薬だけでなく、市販薬、サプリメント、漢方薬、頓服薬も含めて確認する [?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "服薬調整の結果は、処方医、かかりつけ医、薬剤師など関係者全員で共有し、記録に残す。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "介入：処方見直しと減処方",
+      "statements": [
+        {
+          "id": "C16",
+          "text": "処方見直し（メディケーションレビュー）では、各薬剤の適応、有効性、有害事象、相互作用、患者の意向を系統的に評価する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "不要または有害な薬剤の中止（減処方）は、患者と共有意思決定の上で段階的に行い、中止後の症状変化を観察する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "減処方では、急な中止による離脱症状や原疾患の再燃に注意し、漸減や代替薬への切替えを検討する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "薬剤費の節減は副次的な効果でありうるが、服薬調整の主目的は薬物療法の安全性と有効性の向上である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "患者の生活目標や価値観を踏まえた個別化が重要であり、一律の薬剤数削減を目標にしてはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "多職種連携・情報共有",
+      "statements": [
+        {
+          "id": "C21",
+          "text": "複数科・複数機関の処方を調整するには、かかりつけ医を中心とした情報共有が不可欠である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "薬剤師は処方内容の疑義照会、服薬情報の一元的・継続的把握、薬学的管理・指導を担う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "薬剤師は処方医の同意なく処方薬剤を変更・中止することはできず、疑わしい点があれば処方医に問い合わせて確認しなければならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "医療ソーシャルワーカーの主な役割は社会・経済的支援の調整であり、薬剤内容の確認はその業務ではない [?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "follow-up",
+      "title": "経過観察・フォローアップ",
+      "statements": [
+        {
+          "id": "C25",
+          "text": "服薬調整や減処方の後は、有効性の維持と有害事象の有無を定期的に再評価する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "お薬手帳や服薬情報提供書（トレーシングレポート）などを活用し、医療機関と薬局の間で服薬情報を継続的に共有する [?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "患者・家族への服薬指導（用法・用量、副作用の自覚症状、残薬の扱い）も服薬調整の一環である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pitfalls",
+      "title": "鑑別・誤りやすい点",
+      "statements": [
+        {
+          "id": "C28",
+          "text": "薬剤数が10剤を超えることがポリファーマシーの定義ではない。薬剤数だけで服薬の適否は決まらない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "服薬調整の目的は薬剤費の削減ではなく、安全性・有効性の確保と治療負担の軽減である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "処方の中止は医師の判断・指示によるものであり、薬剤師が単独で決定する業務ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "ポリファーマシーは多数の薬剤を併用している状態全般を指すのに対し、ハイパーポリファーマシーは10剤以上の併用を指して使われることがある呼び方である。ただし10剤という数値はポリファーマシーの定義ではなく、薬剤数だけで服薬の適否は決まらない。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "ポリファーマシー vs ハイパーポリファーマシー"
+    },
+    {
+      "points": "適切なポリファーマシーは、複数の疾患や病態に対して必要な薬剤が処方されている状態である。一方、問題のあるポリファーマシーは、適応のない薬剤や有害な相互作用を伴う薬剤が含まれている状態で、見直しの対象となる。薬剤数だけでは両者を区別できない。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "適切なポリファーマシー vs 問題のあるポリファーマシー"
+    },
+    {
+      "points": "服薬調整は、患者が実際に服用している全薬剤の一覧を作り、処方内容と照合して不一致を解消する手続きである。処方見直しは、各薬剤の適応・有効性・安全性を系統的に評価する臨床的な検討であり、服薬調整の情報を土台にして行われる。",
+      "sourceIds": [
+        "SRC5"
+      ],
+      "topic": "服薬調整 vs 処方見直し"
+    },
+    {
+      "points": "減処方は、不要または有害な薬剤を中止・減量する介入そのものである。服薬調整はその前提となる情報の整理・照合であり、減処方は服薬調整と処方見直しを経て決定される。減処方後も症状の変化を観察する必要がある。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4"
+      ],
+      "topic": "服薬調整 vs 減処方"
+    },
+    {
+      "points": "薬剤師は処方せんに疑わしい点があれば処方医に問い合わせて確認する疑義照会を行うが、処方薬剤の変更や中止そのものは処方医の同意がなければできない。薬剤師の役割は提案と確認であり、処方決定の権限は医師にある。",
+      "sourceIds": [
+        "SRC8"
+      ],
+      "topic": "薬剤師の疑義照会 vs 処方変更の決定"
+    },
+    {
+      "points": "かかりつけ医は患者の全身状態と全処方を把握し、他科・他機関の処方を調整する中心的な役割を担う。かかりつけ薬剤師・薬局は服薬情報を一元的・継続的に把握し、薬学的管理・指導と医療機関への情報提供を行う。両者の連携が服薬調整の基盤となる。",
+      "sourceIds": [
+        "SRC7"
+      ],
+      "topic": "かかりつけ医 vs かかりつけ薬剤師"
+    },
+    {
+      "points": "処方カスケードは、ある薬剤の有害事象を新たな疾患と誤認して、さらに薬剤を追加してしまう連鎖である。新規疾患の発症と見分けるには、症状の出現時期と服薬開始時期の関係を確認し、薬剤性の可能性をまず検討することが重要である。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "処方カスケード vs 新規疾患の発症"
+    },
+    {
+      "points": "服薬アドヒアランス不良は、患者が処方どおりに服用していない状態であり、残薬や自己中断が原因となる。薬剤の有害事象は、服用している薬剤自体が害を及ぼしている状態である。効果不十分や体調不良の訴えでは、飲み忘れと有害事象のどちらかをまず切り分ける。",
+      "sourceIds": [
+        "SRC5"
+      ],
+      "topic": "服薬アドヒアランス不良 vs 薬剤の有害事象"
+    },
+    {
+      "points": "お薬手帳は患者が携帯し、処方内容と服薬履歴を医療機関・薬局間で共有するための記録である。服薬情報提供書は、薬局から医療機関へ患者の服薬状況や残薬、副作用の疑いなどを伝える文書である。両者を併用して情報共有の漏れを減らす。",
+      "sourceIds": [
+        "SRC7"
+      ],
+      "topic": "お薬手帳 vs 服薬情報提供書"
+    },
+    {
+      "points": "入院時の服薬調整は、入院前の服用薬を正確に把握し、入院中の処方へ引き継ぐ手続きである。退院時の服薬調整は、入院中に変更された処方を退院後の処方へ反映させ、かかりつけ医・薬局へ伝える手続きである。どちらも移行期の不一致を防ぐ要である。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "入院時の服薬調整 vs 退院時の服薬調整"
+    },
+    {
+      "points": "Beers基準は、高齢者で避けるべき薬剤や慎重投与すべき薬剤を一覧化した明示的な基準であり、65歳以上の成人を対象とする。一方、患者個別の臨床判断は、患者の病態・生活目標・価値観を踏まえて薬剤の適否を評価する暗黙的な方法である。基準は判断を支援する道具であり、判断そのものに取って代わるものではない。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "Beers基準 vs 患者個別の臨床判断"
+    },
+    {
+      "points": "薬剤費の削減は、不要な薬剤を中止した結果として生じうる副次的な効果である。服薬調整の主目的は、薬物療法の安全性と有効性を高め、治療負担を軽減することであり、費用削減を主目的に薬剤数を減らすことは適切ではない。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "薬剤費削減 vs 安全性・有効性の向上"
+    },
+    {
+      "points": "多剤併用による転倒は、鎮静薬や降圧薬などによるふらつき・起立性低血圧が原因で起こる。加齢や疾患による転倒は、筋力低下や神経疾患などが原因となる。転倒の背景に薬剤が関与していないか、服薬内容の確認が鑑別に役立つ。",
+      "sourceIds": [
+        "SRC3",
+        "SRC6"
+      ],
+      "topic": "多剤併用による転倒 vs 加齢・疾患による転倒"
+    },
+    {
+      "points": "処方薬だけを確認すると、市販薬やサプリメント、漢方薬、頓服薬による相互作用や重複投与を見落とす。服薬調整では、処方薬以外の服用物も含めて全て聴取することが求められる。",
+      "sourceIds": [
+        "SRC5"
+      ],
+      "topic": "頓服薬・市販薬の見落とし vs 処方薬のみの確認"
+    }
+  ],
+  "eraConsiderations": [
+    "第111回（2017年）出題時、WHOのMedication Without Harm（2017年）とNICE NG5（2015年）は既に服薬調整と処方見直しの重要性を示しており、本問の正答は現在も変わらない。",
+    "AGS Beers基準は2023年に更新されたが、薬剤師が単独で処方を変更できないこと、かかりつけ医との情報共有が不可欠であること、ポリファーマシーに薬剤数の定義がないことといった本問の要点は変わらない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "WHO launches global effort to halve medication-related errors in 5 years",
+      "url": "https://www.who.int/news/item/29-03-2017-who-launches-global-effort-to-halve-medication-related-errors-in-5-years",
+      "publisher": "World Health Organization（WHO）",
+      "kind": "official",
+      "points": "WHO「WHO launches global effort to halve medication-related errors in 5 years」（2017年）。Medication Without Harm の開始、服薬エラーは世界で年間420億米ドルの費用、複数医療提供者が関与する際の連携不全が有害事象の主因、優先課題として複数疾患で多数の薬剤を服用する患者とケア移行期の患者を挙げる"
+    },
+    {
+      "id": "SRC2",
+      "title": "Medication safety in transitions of care",
+      "url": "https://www.who.int/publications/i/item/WHO-UHC-SDS-2019.9",
+      "publisher": "World Health Organization（WHO）",
+      "kind": "official",
+      "points": "WHO「Medication safety in transitions of care」（WHO/UHC/SDS/2019.9、2019年）。ケア移行期（入院・退院など）の薬剤の不一致はほぼ全ての患者に影響する、移行期の服薬安全を優先課題とする、正式な構造化されたプロセス・情報の質と入手可能性・患者家族との協働が改善の鍵"
+    },
+    {
+      "id": "SRC3",
+      "title": "Medication safety in polypharmacy: technical report",
+      "url": "https://www.who.int/publications/i/item/WHO-UHC-SDS-2019.11",
+      "publisher": "World Health Organization（WHO）",
+      "kind": "official",
+      "points": "WHO「Medication safety in polypharmacy: technical report」（WHO/UHC/SDS/2019.11、2019年）。高齢化と多疾患併存で多剤併用が増加、本人中心のアプローチで薬剤の適切性を確保すること、処方見直しの優先順位付け、患者の役割、多職種チームの重要性、系統的なアプローチのツールと事例"
+    },
+    {
+      "id": "SRC4",
+      "title": "Multimorbidity: clinical assessment and management",
+      "url": "https://www.nice.org.uk/guidance/ng56",
+      "publisher": "National Institute for Health and Care Excellence（NICE）",
+      "kind": "guideline",
+      "points": "NICE NG56「Multimorbidity: clinical assessment and management」（2016年）。多疾患併存の成人を対象に、ポリファーマシーと通院負担を含む治療負担の軽減と予定外受診の削減、患者の価値観や治療優先順位に基づく共有意思決定、多職種によるアプローチ"
+    },
+    {
+      "id": "SRC5",
+      "title": "Medicines optimisation: the safe and effective use of medicines to enable the best possible outcomes",
+      "url": "https://www.nice.org.uk/guidance/ng5",
+      "publisher": "National Institute for Health and Care Excellence（NICE）",
+      "kind": "guideline",
+      "points": "NICE NG5「Medicines optimisation: the safe and effective use of medicines to enable the best possible outcomes」（2015年）。1剤以上の薬剤を服用する人を対象に、服薬調整（medicines reconciliation）と処方見直し（medication review）の推奨、ケア移行時の薬剤関連コミュニケーション体制、患者意思決定支援"
+    },
+    {
+      "id": "SRC6",
+      "title": "American Geriatrics Society 2023 updated AGS Beers Criteria for potentially inappropriate medication use in older adults",
+      "url": "https://agsjournals.onlinelibrary.wiley.com/doi/10.1111/jgs.18372",
+      "publisher": "American Geriatrics Society（AGS）",
+      "kind": "guideline",
+      "points": "AGS「American Geriatrics Society 2023 updated AGS Beers Criteria for potentially inappropriate medication use in older adults」（J Am Geriatr Soc 2023）。65歳以上の成人を対象とする潜在的に不適切な薬剤の明示的リスト、5分類（回避すべき薬剤、特定疾患で不適切な薬剤、慎重投与すべき薬剤、薬物相互作用、腎機能に応じた用量調整）、共有意思決定の支援としての位置付け、減処方における患者・家族の関与の重要性"
+    },
+    {
+      "id": "SRC7",
+      "title": "「患者のための薬局ビジョン」～「門前」から「かかりつけ」、そして「地域」へ～ を策定しました",
+      "url": "https://www.mhlw.go.jp/stf/houdou/0000102179.html",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "厚生労働省「『患者のための薬局ビジョン』～『門前』から『かかりつけ』、そして『地域』へ～を策定しました」（2015年10月23日）。服薬情報の一元的・継続的把握とそれに基づく薬学的管理・指導、24時間対応・在宅対応、医療機関等との連携、かかりつけ薬剤師・薬局への再編"
+    },
+    {
+      "id": "SRC8",
+      "title": "薬剤師法",
+      "url": "https://laws.e-gov.go.jp/law/335AC0000000146",
+      "publisher": "e-Gov法令検索（デジタル庁）",
+      "kind": "law",
+      "points": "薬剤師法（昭和35年法律第146号、e-Gov法令検索）。第23条第2項：薬剤師は処方医の同意を得た場合を除き処方せん記載の医薬品を変更して調剤してはならない。第24条：処方せん中に疑わしい点があるときは処方医に問い合わせて確かめた後でなければ調剤してはならない。第25条の2：調剤した薬剤の適正な使用のため必要な情報提供と薬学的知見に基づく指導、使用状況の継続的・的確な把握"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

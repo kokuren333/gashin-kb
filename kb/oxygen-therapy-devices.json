@@ -1,0 +1,526 @@
+{
+  "conceptId": "oxygen-therapy-devices",
+  "nameJa": "酸素投与器具・方法と流量",
+  "nameEn": "Oxygen delivery devices and flow rates",
+  "questionIds": [
+    "medical-112-B-011",
+    "medical-115-C-004"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・基本概念",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "FiO2（吸入酸素濃度）とは、吸入する気体に占める酸素の割合であり、室内気では約21%である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "酸素療法は低酸素血症を是正し組織の傷害を防ぐ治療であり、呼吸困難そのものに対する治療ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "酸素は薬物として扱われ、目標とするSpO2範囲を定めて処方し、モニタリングしながら流量・器具を調整する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "酸素投与器具は低流量システムと高流量システムに大別される。低流量システムでは供給される酸素量が患者の吸気需要を下回るため、FiO2は1回換気量や呼吸数に依存して変動する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "高流量システムは患者の吸気需要を満たす流量を供給するため、設定したFiO2が低流量システムより安定する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "鼻カニューラと簡易マスク",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "鼻カニューラは通常1〜6 L/分で使用し、FiO2の目安は約24〜44%である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "鼻カニューラでは1 L/分増やすごとにFiO2が約4%上昇する目安がある。1 L/分で約24%、2 L/分で約28%、4 L/分で約36%、6 L/分で約44%である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC7",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "鼻カニューラで6 L/分を超える流量は通常推奨されない。FiO2の上昇はあまり期待できず、鼻粘膜への刺激が強い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "口呼吸が主体の患者では鼻カニューラの効果が低下するため、鼻カニューラは推奨できない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "簡易マスク（フェイスマスク）は通常5〜8 L/分で使用し、FiO2の目安は40〜60%である。BTSガイドラインでは5〜10 L/分とされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "簡易マスクを5 L/分未満で使用してはならない。マスク内に呼気がたまり再吸入することでCO2が蓄積する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "簡易マスクでは低濃度酸素の投与はできず、FiO2は40%以上になる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "リザーバー付きマスク・ベンチュリーマスク・高流量鼻カニューラ",
+      "statements": [
+        {
+          "id": "C13",
+          "text": "リザーバー付きマスクは6 L/分以上で使用し、リザーバーバッグが十分に膨らんでいる状態で装着する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC5",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "リザーバー付きマスクのFiO2の目安は6 L/分で約60%であり、流量を増やすと上昇する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "リザーバー付きマスク10 L/分ではFiO2は90%以上が目安とされる。添付文書の実測値では小児用10 L/分で92%、成人用12 L/分で93%である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "リザーバー付きマスクには一方向弁付きの非再呼吸式と弁なしの部分再呼吸式があり、非再呼吸式の方が高濃度が得られる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "重症例やSpO2が85%未満の患者では、初期対応としてリザーバー付きマスク15 L/分が推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "リザーバー付きマスクは低流量システムの中で最も高いFiO2が得られる器具である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "ベンチュリーマスクはアダプターで設定したFiO2を正確に供給する高流量システムであり、FiO2の目安は約50%までである。COPDなどCO2貯留リスクのある患者では24%や28%の低濃度設定が用いられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "高流量鼻カニューラは加温・加湿した高流量酸素（40〜60 L/分）を専用鼻カニューラで投与し、FiO2と流量を独立に設定できる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "高流量鼻カニューラは急性呼吸不全（肺炎、ARDS、抜管後など）で挿管回避を目的に用いられ、早期開始が推奨される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "高流量鼻カニューラでは換気補助はできないため、患者自身の換気が維持されていることが適応の前提である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "モニタリングと目標値",
+      "statements": [
+        {
+          "id": "C23",
+          "text": "酸素療法の目標SpO2は、多くの急性期患者で94〜98%、高CO2血症リスクのある患者では88〜92%である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "酸素投与中はSpO2と投与器具・流量を観察チャートに記録し、目標範囲を維持するよう調整する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "動脈血ガス分析はSpO2を補完し、特にCO2貯留リスクのある患者ではPaCO2とpHの確認が必要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "酸素投与の効果判定にはSpO2や動脈血ガスを用い、流量・器具の目安値だけに頼ってはならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "安全性・合併症・在宅酸素療法",
+      "statements": [
+        {
+          "id": "C27",
+          "text": "鼻カニューラで4 L/分以上の流量で使用する場合は加湿を検討する。AARCガイドラインも4 L/分を超える流量での加湿の考慮を推奨している。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "高CO2血症を伴うII型呼吸不全では、過剰な酸素投与によりCO2ナルコーシスが引き起こされるリスクがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "酸素には引火の危険があるため、たばこなどの火気を遠ざける必要がある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "酸素療法に絶対的な禁忌はないが、過剰な酸素投与は避けなければならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "過剰な酸素投与は急性期患者の予後を悪化させうるため、必要最小限の酸素で目標SpO2を維持する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "在宅酸素療法の保険適用には高度慢性呼吸不全（PaO2 55 Torr以下など）、肺高血圧症、慢性心不全、チアノーゼ型先天性心疾患、重度の群発頭痛といった基準がある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "リザーバー付き鼻カニューラは約7 L/分までで約50%のFiO2が得られ、在宅酸素療法での酸素の節約に有用とされる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C34",
+          "text": "開放型酸素マスクは約10 L/分で約60%のFiO2が得られ、圧迫感が少なく飲水や会話がしやすい。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "鼻カニューラは1〜6 L/分でFiO2約24〜44%、食事・会話が可能で低濃度酸素に適する。簡易マスクは5〜8 L/分でFiO2 40〜60%、低濃度投与はできず、5 L/分未満では呼気の再吸入が問題になる。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "鼻カニューラ vs 簡易マスク"
+    },
+    {
+      "points": "簡易マスクのFiO2上限は約60%だが、リザーバー付きマスクは6 L/分で約60%、10 L/分で90%以上と低流量システムで最も高濃度が得られる。ただしリザーバー付きマスクはバッグを膨らませておく必要があり、顔への密着が悪いと濃度が保てない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC5"
+      ],
+      "topic": "簡易マスク vs リザーバー付きマスク"
+    },
+    {
+      "points": "リザーバー付きマスクは高濃度（90%以上）が得られるがFiO2は呼吸パターンで変動する。ベンチュリーマスクはFiO2上限が約50%と低いが、設定した濃度を正確に供給できるため、CO2貯留リスクのある患者の管理に適する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "リザーバー付きマスク vs ベンチュリーマスク"
+    },
+    {
+      "points": "低流量システム（鼻カニューラ、簡易マスク、リザーバー付きマスク）ではFiO2が1回換気量や呼吸数で変動し、値はあくまで目安である。高流量システム（ベンチュリーマスク、高流量鼻カニューラ）は吸気需要を満たすため設定FiO2が安定する。",
+      "sourceIds": [
+        "SRC2",
+        "SRC7"
+      ],
+      "topic": "低流量システム vs 高流量システム"
+    },
+    {
+      "points": "通常の鼻カニューラは最大6 L/分・FiO2約44%までで、加温・加湿なしでは流量を増やせない。高流量鼻カニューラは40〜60 L/分で加温・加湿し、FiO2と流量を独立に設定でき、急性呼吸不全の挿管回避に用いられる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "鼻カニューラ vs 高流量鼻カニューラ"
+    },
+    {
+      "points": "非再呼吸式は一方向弁により呼気や室内気の混入を抑え、より高濃度が得られる。部分再呼吸式は弁がなく、呼気の一部がバッグに戻るためFiO2は非再呼吸式より低くなる。",
+      "sourceIds": [
+        "SRC5",
+        "SRC7"
+      ],
+      "topic": "非再呼吸式 vs 部分再呼吸式リザーバーマスク"
+    },
+    {
+      "points": "通常の鼻カニューラは約6 L/分までで約44%だが、リザーバー付き鼻カニューラは約7 L/分までで約50%が得られ、在宅酸素療法での酸素の節約に有用とされる。ただし加湿との併用はできるだけ避けるとされる。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "鼻カニューラ vs リザーバー付き鼻カニューラ"
+    },
+    {
+      "points": "簡易マスクは5〜8 L/分で40〜60%、呼気の再吸入があり食事・会話は不可である。開放型酸素マスクは約10 L/分で約60%、呼気の再吸入が少なく圧迫感が小さい。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "簡易マスク vs 開放型酸素マスク"
+    },
+    {
+      "points": "多くの急性期患者では94〜98%を目標とするが、COPDなど高CO2血症リスクのある患者では88〜92%を目標とし、過剰な酸素投与によるCO2ナルコーシスを避ける。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "目標SpO2：一般患者 vs 高CO2血症リスク患者"
+    },
+    {
+      "points": "簡易マスクは低流量でFiO2 40〜60%、加湿はできない。ネブライザー式酸素吸入装置は高流量システムでFiO2 50〜70%、加湿ができ、設定濃度は1回換気量に左右されない。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "簡易マスク vs ネブライザー式酸素吸入装置"
+    },
+    {
+      "points": "酸素は低酸素血症を是正する治療であり、呼吸困難そのものへの効果は限定的である。低酸素血症のない呼吸困難に酸素を用いても、室内気に対する優位性は示されていない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "酸素の目的：低酸素血症の是正 vs 呼吸困難の緩和"
+    },
+    {
+      "points": "器具ごとの流量-FiO2対応表はあくまで目安であり、実際のFiO2は1回換気量・呼吸数・マスクの密着度で変わる。臨床ではSpO2や動脈血ガスで効果を確認しながら流量・器具を調整する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "目安値 vs 実測値"
+    },
+    {
+      "points": "鼻カニューラ3 L/分までは加湿は不要とされるが、4 L/分以上では加湿を検討する。高流量鼻カニューラでは加温・加湿が必須の構成要素である。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3",
+        "SRC4"
+      ],
+      "topic": "加湿の要否：低流量 vs 高流量・4 L/分超"
+    },
+    {
+      "points": "重症例・SpO2 85%未満ではリザーバー付きマスク15 L/分から開始する。中等度の低酸素血症では鼻カニューラ2〜6 L/分または簡易マスク5〜10 L/分が初期対応となる。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "救急初期対応：リザーバー付きマスク15 L/分 vs 安定例の鼻カニューラ"
+    }
+  ],
+  "eraConsiderations": [
+    "2006年の酸素療法ガイドラインが2017年の酸素療法マニュアルへ改題・改訂され、器具ごとの流量・FiO2の目安が整理された。JSPM 2023年版ガイドラインの器具一覧表は同マニュアルを参考に作成されている。",
+    "2017年のBTSガイドラインで目標SpO2（94〜98%、高CO2血症リスクでは88〜92%）による処方が明確化され、2018年のIOTAメタ解析以降はリベラル酸素の害が広く認識され、SpO2上限96%を推す考え方も示された。",
+    "高流量鼻カニューラは2000年代に登場し、2022年4月の診療報酬改定で特定のCOPD患者を対象とする在宅ハイフローセラピーが保険適用となった。",
+    "JRC蘇生ガイドラインは5年ごとに改訂され、現行は2020年版である。",
+    "2022年のAARC臨床実践ガイドラインで高流量鼻カニューラの早期開始と4 L/分超での加湿の考慮が推奨された。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "BTS Guideline for oxygen use in adults in healthcare and emergency settings",
+      "url": "https://www.brit-thoracic.org.uk/document-library/guidelines/emergency-oxygen/bts-guideline-for-oxygen-use-in-healthcare-and-emergency-settings-summary-of-recommendations/",
+      "publisher": "British Thoracic Society",
+      "kind": "guideline",
+      "points": "目標SpO2は94〜98%、高CO2血症リスクでは88〜92%。重症例ではリザーバー付きマスク15 L/分から開始し、SpO2 85%未満でも同対応。中等度では鼻カニューラ2〜6 L/分または簡易マスク5〜10 L/分。酸素は低酸素血症の治療であり呼吸困難そのものの治療ではない。COPDではベンチュリーマスク24%（2〜4 L/分）または28%（4 L/分）から開始。"
+    },
+    {
+      "id": "SRC2",
+      "title": "進行性疾患患者の呼吸困難の緩和に関する診療ガイドライン 2023年版 Ⅱ章6 呼吸困難に対する非薬物療法",
+      "url": "https://www.jspm.ne.jp/files/guideline/respira_2023/02_06.pdf",
+      "publisher": "日本緩和医療学会",
+      "kind": "guideline",
+      "points": "器具一覧表1（酸素療法マニュアル2017を参考に作成）：鼻カニューラ〜6 L/分・〜44%、開放型酸素マスク〜10 L/分・〜60%、簡易マスク5〜8 L/分・40〜60%、ベンチュリーマスク設定濃度に応じて調整・〜50%、ネブライザー式50〜70%、リザーバー付き鼻カニューラ〜7 L/分・〜50%、リザーバー付きマスク6 L/分〜・60%〜。低流量ではFiO2が1回換気量に依存して変動。HFNCは40〜60 L/分で加温・加湿。CO2ナルコーシス、火気の危険、禁忌なし、在宅酸素療法の保険適用基準、目標SpO2 94〜98%／88〜92%。"
+    },
+    {
+      "id": "SRC3",
+      "title": "AARC Clinical Practice Guideline: Management of Adult Patients With Oxygen in the Acute Care Setting",
+      "url": "https://www.aarc.org/wp-content/uploads/2022/10/cpg-clinical-mangement-adult-o2-acute-settings.pdf",
+      "publisher": "American Association for Respiratory Care",
+      "kind": "guideline",
+      "points": "目標SpO2は多くの入院患者で94〜98%、COPDでは88〜92%。高流量鼻カニューラの早期開始を推奨。4 L/分を超える流量では加湿を考慮する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "インターサージカル酸素投与キット（鼻カニューラ）添付文書",
+      "url": "https://www.pmda.go.jp/PmdaSearch/kikiDetail/ResultDataSetPDF/290348_223AFBZX00197000_C_01_06",
+      "publisher": "医薬品医療機器総合機構（PMDA）",
+      "kind": "official",
+      "points": "成人への鼻カニューラは6 L/分以下の流量で使用すること。4 L/分以上の流量で使用する場合は加湿を検討すること。吸入酸素濃度は患者の呼吸パターンによって異なる。出典として酸素療法マニュアル（酸素療法ガイドライン改訂版）を引用。"
+    },
+    {
+      "id": "SRC5",
+      "title": "クリア酸素フェースマスク リザーバーバッグ付（高濃度用）添付文書",
+      "url": "https://www.pmda.go.jp/PmdaSearch/kikiDetail/ResultDataSetPDF/510053_21900BZX00650000_A_01_06",
+      "publisher": "医薬品医療機器総合機構（PMDA）",
+      "kind": "official",
+      "points": "リザーバー付きマスクの酸素流量とFiO2の実測目安：成人用（20回/分・600 mL）で12 L/分93%、13 L/分94%、14 L/分95%、15 L/分97%。小児用（20回/分・300 mL）で8 L/分90%、9 L/分91%、10 L/分92%。FiO2は呼吸量によっても異なる。"
+    },
+    {
+      "id": "SRC6",
+      "title": "JRC蘇生ガイドライン2020",
+      "url": "https://www.jrc-cpr.org/jrc-guideline-2020/",
+      "publisher": "一般社団法人日本蘇生協議会",
+      "kind": "guideline",
+      "points": "日本における蘇生時の標準ガイドライン。一次救命処置・二次救命処置における酸素投与の位置づけ。心停止・重症例では高濃度酸素による初期対応が位置づけられている。"
+    },
+    {
+      "id": "SRC7",
+      "title": "The OxyMask development and performance in healthy volunteers",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3417856/",
+      "publisher": "PubMed Central（米国国立医学図書館）",
+      "kind": "primary",
+      "points": "酸素投与器具の分類（固定性能型と可変性能型）とFiO2の表。鼻カニューラ1 L/分で24%、2 L/分で28%。従来器具の段階的FiO2：鼻カニューラ24〜40%、簡易マスク最大50%、部分再呼吸式マスク最大70%、非再呼吸式マスク最大80%。"
+    },
+    {
+      "id": "SRC8",
+      "title": "酸素療法の基本（適応、注意点、ケア）",
+      "url": "https://www.ra.opho.jp/wp-content/uploads/2021/05/seminar_2017_01.pdf",
+      "publisher": "大阪府立病院機構",
+      "kind": "review",
+      "points": "酸素療法ガイドラインの表を引用した院内研修資料。鼻カニューラの流量-FiO2対応表（1 L/分24%、2 L/分28%、3 L/分32%、4 L/分36%、5 L/分40%、6 L/分44%）、6 L/分を超える投与は推奨されないこと、3 L/分までは加湿不要、簡易マスクは5 L/分以上で使用し5 L/分未満では呼気の再吸入でCO2が蓄積すること、リザーバー付きマスクは6 L/分以上でバッグを十分膨らませて使用すること。"
+    }
+  ],
+  "researchedBy": "Muse survey (wave45)",
+  "researchedAt": "",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

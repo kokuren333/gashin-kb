@@ -1,0 +1,473 @@
+{
+  "conceptId": "preoperative-risk-assessment",
+  "nameJa": "術前リスク評価",
+  "nameEn": "Preoperative Risk Assessment",
+  "questionIds": [
+    "medical-118-B-021"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・術前評価の目的",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "術前診察では、患者の全身状態、併存疾患、内服薬、アレルギー歴、生活習慣を系統的に把握し、周術期のリスクを見積もる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "術前評価の目的は手術の可否そのものだけでなく、リスクの高い領域を特定して最適化し、麻酔・手術計画に反映させることである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "術前のルーチン検査は、手術の侵襲度と患者の併存疾患に応じて選択するもので、すべての患者に一律の検査を行うものではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "術前診察で得た情報は、気道確保、循環管理、出血対策、アレルギー対策など具体的な周術期管理に結びつけて記録する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical-features",
+      "title": "全身状態とリスク層別化",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "ASA PS分類は麻酔前の全身状態を評価して伝達するための分類で、手術の種類やフレイルなど他の因子と併せて周術期リスクの見積もりに用いる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "ASA III以上の患者では、ASA IやASA IIの患者に比べてより広範な麻酔前評価と連携したケア、強化された麻酔管理が一般に必要になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "心血管リスクの評価では、冠動脈疾患、心不全、弁膜症、不整脈などの臨床的リスク因子を把握し、多変量リスク指標で周術期心合併症の確率を見積もる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "運動耐容能は心血管リスク評価の重要な要素で、機能的能力が低い患者では術前心臓検査の適応を段階的に検討する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "喫煙と術後肺合併症",
+      "statements": [
+        {
+          "id": "C9",
+          "text": "喫煙者は非喫煙者に比べて術後合併症のリスクが著しく高く、術前の禁煙介入が合併症を減らす可能性がある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "喫煙者では術中・術後の肺合併症のリスクが3〜6倍に高まるとの報告があり、慢性の心肺疾患を伴う喫煙者では周術期合併症のリスクがさらに高まる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "術後無気肺は術後肺合併症の一つであり、喫煙者ではその発症リスクが高まるため、術前診察で喫煙歴を聴取することが重要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "術前4週間以上前から開始する集中的な禁煙介入は、手術時の禁煙達成率を高め、術後合併症を減らすことが示されている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical-features",
+      "title": "気道評価と開口障害",
+      "statements": [
+        {
+          "id": "C13",
+          "text": "困難気道とは、マスク換気、喉頭鏡操作、声門上器具による換気、気管挿管、抜管、侵襲的気道確保のいずれかで困難や失敗が生じる状況を指す。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "開口障害がある患者では喉頭鏡の挿入や気管挿管が困難になりやすく、術前の気道評価で開口度を確認することが気道確保困難の予測に役立つ。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "困難気道が予測される場合は、覚醒下での気道確保を含めた気道管理戦略を事前に立て、代替手段と必要な器具を準備する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "困難気道に伴う主な有害転帰には死亡、脳損傷、心肺停止、気道損傷などがあり、初回成功率の最適化と試行回数の制限が重視される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "大量飲酒と周術期リスク",
+      "statements": [
+        {
+          "id": "C17",
+          "text": "肺塞栓症は深部静脈血栓症に由来する血栓が肺動脈を閉塞する静脈血栓塞栓症であり、手術や入院に伴うリスク評価と予防の対象である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "静脈血栓塞栓症のリスク評価では、手術の種類や侵襲度、患者の不動状態、既往歴などを評価し、リスクに応じた予防策を講じる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "大量飲酒そのものは肺塞栓症の直接の原因として位置づけられておらず、大量飲酒と肺塞栓症の組合せは誤りである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "アルコール依存・乱用はASA IIIに相当する重度の全身疾患として扱われ、術前評価では全身状態への影響を評価する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "大量飲酒者の周術期における離脱症状の発症時期や予防法の詳細は、本調査で確認できた一次資料の範囲では裏付けが取れていない [?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "抗凝固薬と出血リスク",
+      "statements": [
+        {
+          "id": "C22",
+          "text": "抗凝固薬は血栓形成を抑える薬であり、服用中は止血機能が低下するため、手術時の出血リスクが高まる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "抗凝固薬服用中の手術では、血栓塞栓症のリスクと出血のリスクの双方を評価し、薬剤の継続・中止・再開とブリッジの要否を手術の出血リスクと患者の血栓リスクに応じて決める。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "抗凝固薬を中止する場合は、薬剤の種類と最終投与からの経過時間を把握し、術前に中止のタイミングを確認する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "術前診察では抗凝固薬だけでなく抗血小板薬の服用も確認し、周術期の抗血小板薬管理も心血管評価の一部として扱われる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "抗凝固薬服用中の患者で止血困難が予測される場合は、手術チームと麻酔科が情報を共有し、止血対策を含めた計画を立てる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "ラテックスアレルギーと交差反応",
+      "statements": [
+        {
+          "id": "C27",
+          "text": "天然ゴムラテックスに対するアレルギーはIgEを介する免疫反応で、蕁麻疹、掻痒、浮腫、呼吸器症状などを生じ、アナフィラキシーを来すこともある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "ラテックスアレルギーがある人は、バナナ、アボカド、キウイ、クリなど特定の食品にもアレルギーを起こしやすく、これらの食品とラテックスは共通のタンパク質をもつ。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "バナナ摂取後に蕁麻疹が出た既往は、ラテックスアレルギーの可能性を示唆する所見であり、術前にラテックス曝露の回避計画を立てる手がかりになる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "ラテックスアレルギーに治療法はなく、重症例ではラテックスの回避が基本で、手術の際はラテックスフリーの環境を求めることが推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "喫煙は術後肺合併症のリスクを高め、無気肺はその代表的な合併症の一つである。一方、喫煙は創傷治癒の遅延や創部感染など創傷合併症のリスクも高める。肺合併症は喀痰排出や換気の問題に、創傷合併症は組織血流や治癒の問題に主に関係する。",
+      "sourceIds": [
+        "SRC8"
+      ],
+      "topic": "喫煙による術後肺合併症 vs 術後創傷合併症"
+    },
+    {
+      "points": "困難気道の多くは術前評価で予測できるが、予測できなかった困難気道も起こりうる。予測される場合は覚醒下での気道確保を含めた戦略を事前に立て、予測されない場合に備えて代替器具と助けを呼ぶ手順を準備する。いずれの場合も試行回数を制限し、時間経過への注意が重視される。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "予測される困難気道 vs 予測されない困難気道"
+    },
+    {
+      "points": "開口障害は喉頭鏡の挿入を妨げ、気管挿管困難の予測因子になる。頸部の可動域制限は頭位の調整を妨げ、喉頭展開を困難にする。どちらも気道評価の項目だが、障害される操作が異なり、評価では両方を確認する。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "開口障害 vs 頸部可動域制限"
+    },
+    {
+      "points": "大量飲酒は全身状態の悪化や周術期合併症と関係するが、肺塞栓症の直接の原因として位置づけられていない。肺塞栓症は静脈血栓塞栓症であり、手術や不動などの静脈血栓の危険因子と結びつく。大量飲酒と肺塞栓症を結びつける組合せは誤りである。",
+      "sourceIds": [
+        "SRC4",
+        "SRC1"
+      ],
+      "topic": "大量飲酒と肺塞栓症 vs 大量飲酒と周術期全身リスク"
+    },
+    {
+      "points": "肺塞栓症は深部静脈血栓が肺動脈に到達して閉塞する静脈系の疾患である。動脈塞栓症は心臓や動脈由来の塞栓が動脈を閉塞するもので、発生機序と塞栓源が異なる。両者を混同すると予防と治療の方針を誤る。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "肺塞栓症 vs 動脈塞栓症"
+    },
+    {
+      "points": "深部静脈血栓症は下肢などの深部静脈に血栓ができる病態で、肺塞栓症はその血栓が肺に到達した結果である。深部静脈血栓症の予防が肺塞栓症の予防につながるため、術前の静脈血栓塞栓症リスク評価では両者を一体として扱う。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "深部静脈血栓症 vs 肺塞栓症"
+    },
+    {
+      "points": "抗凝固薬は凝固カスケードを抑えて血栓形成を防ぐ薬で、抗血小板薬は血小板の凝集を抑える薬である。作用点は異なるが、どちらも服用中は出血リスクが高まるため、術前には両方の服用歴を確認する。",
+      "sourceIds": [
+        "SRC6",
+        "SRC2"
+      ],
+      "topic": "抗凝固薬 vs 抗血小板薬"
+    },
+    {
+      "points": "抗凝固薬を中止すれば手術時の出血は減るが、血栓塞栓症のリスクが上がる。継続すれば血栓は防げるが、出血リスクが残る。周術期の管理はこの相反するリスクの均衡をとるもので、手術の出血リスクと患者の血栓リスクの双方で判断する。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "抗凝固薬の中止 vs 継続"
+    },
+    {
+      "points": "ラテックスアレルギーの即時型反応はIgEを介し、蕁麻疹や呼吸器症状、アナフィラキシーを来す。一方、ラテックス手袋の添加物による接触皮膚炎は遅延型で、接触部位に限った発疹を12〜48時間後に生じる。両者は機序も重症度も異なり、対応も異なる。",
+      "sourceIds": [
+        "SRC7"
+      ],
+      "topic": "ラテックスアレルギーの即時型反応 vs 接触皮膚炎"
+    },
+    {
+      "points": "バナナ摂取後の蕁麻疹は、バナナ自体に対する一次性の食物アレルギーの場合と、ラテックスとの交差反応による場合がある。ラテックスアレルギーがある人ではバナナなど特定の食品に反応しやすいことが知られており、既往歴からは交差反応の可能性を疑う。",
+      "sourceIds": [
+        "SRC7"
+      ],
+      "topic": "バナナによる蕁麻疹の交差反応 vs 一次性食物アレルギー"
+    },
+    {
+      "points": "ASA PS分類は患者の全身状態を評価する分類で、手術の種類や侵襲度とは別の軸である。周術期リスクの見積もりには患者因子と手術因子の両方が必要で、ASA PS分類だけでは手術のリスクは決まらない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "ASA PS分類 vs 手術侵襲度"
+    },
+    {
+      "points": "術前検査は手術の侵襲度と患者の併存疾患に応じて選択するもので、すべての患者に一律の検査を行うものではない。不要な検査を減らすことが推奨されており、検査の適応は患者ごとに判断する。",
+      "sourceIds": [
+        "SRC5"
+      ],
+      "topic": "術前ルーチン検査 vs 適応のある検査"
+    },
+    {
+      "points": "術前4週間以上前から始める集中的な禁煙介入は、手術時の禁煙達成率を高め、術後合併症を減らすことが示されている。手術直前の短い助言だけでは禁煙への効果は小さく、合併症減少は示されていない。介入の強度と開始時期が効果を左右する。",
+      "sourceIds": [
+        "SRC8"
+      ],
+      "topic": "術前禁煙の集中的介入 vs 短期の助言"
+    },
+    {
+      "points": "開口障害のほかに、肥満、短頸、顎の後退、頸部腫瘤なども気道確保困難の予測因子になりうる。開口障害はその一つであり、単独で判断せず、複数の所見を組み合わせて気道評価を行う。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "開口障害 vs その他の気道確保困難の予測因子"
+    }
+  ],
+  "eraConsiderations": [
+    "NICE NG89は2024年9月18日に見直され、更新しないことが確認されている。",
+    "本KBはACC/AHA 2014年版に基づいて作成した。改訂版との照合は本調査では未実施 [?]。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Statement on ASA Physical Status Classification System",
+      "url": "https://www.asahq.org/standards-and-practice-parameters/statement-on-asa-physical-status-classification-system",
+      "publisher": "American Society of Anesthesiologists",
+      "kind": "society",
+      "points": "ASA Statement on ASA Physical Status Classification System。全身状態の評価と伝達が目的で、手術の種類やフレイルなど他の因子と併せて周術期リスクを見積もる。ASA III以上ではより広範な麻酔前評価と強化された麻酔管理が一般に必要。現喫煙者はASA IIの例、アルコール依存・乱用はASA IIIの例に挙げられている。"
+    },
+    {
+      "id": "SRC2",
+      "title": "2014 ACC/AHA Guideline on Perioperative Cardiovascular Evaluation and Management of Patients Undergoing Noncardiac Surgery",
+      "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000000106",
+      "publisher": "American College of Cardiology / American Heart Association",
+      "kind": "guideline",
+      "points": "2014 ACC/AHA Guideline on Perioperative Cardiovascular Evaluation and Management of Patients Undergoing Noncardiac Surgery（Circulation 2014）。臨床的リスク因子、多変量リスク指標、運動耐容能、段階的な術前心臓検査のアプローチ、周術期の抗血小板薬・抗凝固薬管理を扱う。"
+    },
+    {
+      "id": "SRC3",
+      "title": "2022 American Society of Anesthesiologists Practice Guidelines for Management of the Difficult Airway",
+      "url": "https://doi.org/10.1097/ALN.0000000000004002",
+      "publisher": "American Society of Anesthesiologists",
+      "kind": "guideline",
+      "points": "2022 ASA Practice Guidelines for Management of the Difficult Airway（Anesthesiology 2022;136:31-81）。困難気道の定義（マスク換気、喉頭鏡、声門上器具、気管挿管、抜管、侵襲的気道確保の困難・失敗）、気道評価、覚醒下気道確保を含む管理戦略、試行回数の制限と時間経過への注意、死亡・脳損傷などの有害転帰。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Venous thromboembolism in over 16s: reducing the risk of hospital-acquired deep vein thrombosis or pulmonary embolism",
+      "url": "https://www.nice.org.uk/guidance/ng89",
+      "publisher": "National Institute for Health and Care Excellence",
+      "kind": "guideline",
+      "points": "NICE Guideline NG89 Venous thromboembolism in over 16s（2018年、2024年9月18日に見直し・更新なし）。入院患者の静脈血栓塞栓症（深部静脈血栓症と肺塞栓症を含む）のリスク評価と予防を扱い、手術を受ける患者への介入も含む。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Routine preoperative tests for elective surgery",
+      "url": "https://www.nice.org.uk/guidance/ng45",
+      "publisher": "National Institute for Health and Care Excellence",
+      "kind": "guideline",
+      "points": "NICE Guideline NG45 Routine preoperative tests for elective surgery（2016年）。16歳超の待機手術患者を対象に、手術の侵襲度と併存疾患（心血管・腎・呼吸器・糖尿病・肥満）に応じた術前検査を推奨し、不要な検査の削減を目指す。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Perioperative Management of Antithrombotic Therapy",
+      "url": "https://doi.org/10.1016/j.chest.2022.07.025",
+      "publisher": "American College of Chest Physicians",
+      "kind": "guideline",
+      "points": "CHEST Guideline Perioperative Management of Antithrombotic Therapy（Douketisら、Chest 2022;162:e207-e243）。周術期の抗血栓療法の管理を扱い、血栓塞栓症リスクと出血リスクの双方の評価、薬剤の中止・再開のタイミング、ブリッジ療法の適応を扱う。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Latex Allergy",
+      "url": "https://www.aaaai.org/tools-for-the-public/conditions-library/allergies/latex-allergy",
+      "publisher": "American Academy of Allergy, Asthma & Immunology",
+      "kind": "society",
+      "points": "AAAAI Latex Allergy。天然ゴムラテックスに対するIgE型アレルギーで蕁麻疹・掻痒・浮腫・呼吸器症状・アナフィラキシーを生じる。ラテックスアレルギーがある人はバナナ、アボカド、キウイ、クリなど特定の食品にも反応しやすく共通のタンパク質をもつ。添加物による接触皮膚炎は遅延型で別物。治療法はなく回避が基本で、手術時はラテックスフリー環境を求める。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Interventions for preoperative smoking cessation",
+      "url": "https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD002294.pub4/full",
+      "publisher": "Cochrane Collaboration",
+      "kind": "review",
+      "points": "Cochrane Database Syst Rev Interventions for preoperative smoking cessation（Thomsenら、2014年、CD002294）。喫煙者は術後合併症のリスクが著しく高く、術中・術後の肺合併症リスクは3〜6倍との報告がある。4週間以上前からの集中的介入は手術時の禁煙達成と術後合併症の減少に有効で、短期の助言のみでは合併症減少は示されていない。"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

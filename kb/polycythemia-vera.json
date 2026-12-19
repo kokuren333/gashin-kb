@@ -1,0 +1,519 @@
+{
+  "conceptId": "polycythemia-vera",
+  "nameJa": "真性多血症",
+  "nameEn": "Polycythemia Vera",
+  "questionIds": [
+    "medical-115-D-040"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・分類",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "真性多血症は、赤血球のクローン性増加を主徴とするフィラデルフィア染色体陰性の骨髄増殖性腫瘍である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "真性多血症では赤血球増加に加え、白血球増加や血小板増加を伴うことが多い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "真性多血症は中高年に好発し、診断時の年齢中央値は60歳前後である[?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "疫学",
+      "statements": [
+        {
+          "id": "C4",
+          "text": "真性多血症の罹患率は人口10万人あたり数人程度とされ、まれな疾患である[?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "真性多血症のほとんどは後天性の体細胞変異によるもので、遺伝性の疾患ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態生理",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "JAK2 V617F変異は真性多血症の大部分にみられ、JAK-STATシグナルを恒常的に活性化させ、エリスロポエチン非依存性の赤血球産生を引き起こす。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC8",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "JAK2 V617F陰性の真性多血症の一部では、JAK2エクソン12変異がみられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "JAK2変異によるシグナル活性化は、赤血球系だけでなく顆粒球系・巨核球系の増殖も亢進させる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断基準",
+      "statements": [
+        {
+          "id": "C9",
+          "text": "WHO分類の真性多血症の主要基準には、ヘモグロビン値の上昇（男性16.5 g/dL超、女性16.0 g/dL超）またはヘマトクリット値の上昇（男性49%超、女性48%超）、骨髄における三系統の過形成、JAK2変異の存在が含まれる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "エリスロポエチン低値は、WHO分類における真性多血症の副次的基準の一つである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "真性多血症の診断には、JAK2変異と骨髄所見に加え、二次性赤血球増加症を除外することが求められる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical-features",
+      "title": "臨床症状",
+      "statements": [
+        {
+          "id": "C12",
+          "text": "真性多血症の症状には、顔面紅潮、結膜充血、水浴後のそう痒、頭痛、めまい、耳鳴りなどがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "真性多血症では脾腫を認めることがあり、腹部膨満感や左上腹部痛の原因となる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "真性多血症では赤血球増加による血液粘稠度の上昇が、頭痛や視力障害、手指のしびれなどの症状を引き起こしうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "真性多血症では赤血球増加に伴う末梢循環障害として、肢端紅痛症（手足の灼熱感と発赤）がみられることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "検査・診断",
+      "statements": [
+        {
+          "id": "C16",
+          "text": "真性多血症が疑われる場合、血算、エリスロポエチン値、JAK2変異検査、動脈血ガス分析、腹部超音波検査による脾腫の評価を行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "赤血球増加を認めた場合、まず相対的赤血球増加症（脱水など）や二次性赤血球増加症を除外し、JAK2変異とエリスロポエチン値を評価する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "真性多血症では血清鉄やフェリチンが低下していることが多く、鉄欠乏の評価が治療方針の決定に役立つ。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "骨髄生検では、真性多血症は年齢相応の細胞密度を超える過形成と、巨核球の増加・形態異常を示す。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C20",
+          "text": "真性多血症の治療目標はヘマトクリット45%未満の維持であり、瀉血によりヘマトクリットを45%未満に保つことで心血管イベントが減少する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "禁忌がなければ低用量アスピリンが推奨され、血栓症の予防に用いられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "高リスク例（60歳以上または血栓症の既往がある場合）では、ヒドロキシウレアなどの細胞減少療法が推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "低リスク例では、瀉血と低用量アスピリンが基本治療となる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prognosis",
+      "title": "合併症・予後",
+      "statements": [
+        {
+          "id": "C24",
+          "text": "真性多血症の主要な合併症は血栓症であり、脳梗塞、心筋梗塞、深部静脈血栓症、肺塞栓症などが起こりうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "真性多血症では出血傾向もみられ、消化管出血や、血小板著増例では後天性フォン・ヴィレブランド症候群による出血が起こりうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "真性多血症では尿酸値が上昇しやすく、痛風や尿酸結石を合併しうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "真性多血症の一部は骨髄線維症へ移行し、さらに一部は急性白血病へ移行する[?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pitfalls",
+      "title": "鑑別・誤りやすい点",
+      "statements": [
+        {
+          "id": "C28",
+          "text": "二次性赤血球増加症の原因には、低酸素（慢性肺疾患、高地居住、睡眠時無呼吸、喫煙）、エリスロポエチン産生腫瘍、腎疾患などがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "喫煙による赤血球増加は、一酸化炭素ヘモグロビンの上昇による組織低酸素が背景にある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "真性多血症では鉄欠乏があっても赤血球増加が持続するため、鉄剤の投与は通常行わず、赤血球増加を助長するおそれがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "真性多血症ではエリスロポエチンが低値ないし基準下限以下になることが多いのに対し、二次性赤血球増加症では原因に応じてエリスロポエチンが高値になる。低酸素による二次性増加ではエリスロポエチンが上昇し、エリスロポエチン産生腫瘍でも高値となる。エリスロポエチン低値は真性多血症を支持する所見だが、単独では確定診断にはならない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3",
+        "SRC4"
+      ],
+      "topic": "真性多血症 vs 二次性赤血球増加症（エリスロポエチン）"
+    },
+    {
+      "points": "真性多血症ではJAK2変異が陽性になることがほとんどであるのに対し、二次性赤血球増加症ではJAK2変異は陰性である。JAK2 V617F変異は真性多血症の大部分にみられ、陰性例の一部ではJAK2エクソン12変異がみられる。JAK2変異陰性でエリスロポエチンが高値の場合は二次性赤血球増加症を積極的に探す。",
+      "sourceIds": [
+        "SRC1",
+        "SRC8",
+        "SRC9"
+      ],
+      "topic": "真性多血症 vs 二次性赤血球増加症（JAK2）"
+    },
+    {
+      "points": "真性多血症では赤血球増加に加えて白血球増加や血小板増加を伴うことが多いのに対し、二次性赤血球増加症では通常は赤血球系のみの増加にとどまる。白血球・血小板の増加や脾腫は骨髄増殖性腫瘍を示唆する所見である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "真性多血症 vs 二次性赤血球増加症（血球増加のパターン）"
+    },
+    {
+      "points": "喫煙による二次性赤血球増加症では一酸化炭素ヘモグロビンの上昇や低酸素が背景にあり、動脈血酸素分圧の低下や肺疾患の所見を伴いやすい。一方、真性多血症では動脈血酸素分圧は通常低下せず、喫煙歴があっても真性多血症の診断を除外できない。本問の症例は長期喫煙歴があるが、エリスロポエチン低値と血小板増加が真性多血症を示唆する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "真性多血症 vs 喫煙による二次性赤血球増加症"
+    },
+    {
+      "points": "真性多血症では骨髄は赤血球系・顆粒球系・巨核球系の三系統の過形成を示すのに対し、二次性赤血球増加症では骨髄は赤血球系のみの過形成にとどまるか正常である。骨髄生検での三系統過形成と巨核球の形態異常は真性多血症の診断基準に含まれる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "真性多血症 vs 二次性赤血球増加症（骨髄所見）"
+    },
+    {
+      "points": "真性多血症では血清鉄が低下しやすい。赤血球産生の亢進による鉄需要の増大と、瀉血療法による鉄喪失が原因である。二次性赤血球増加症でも鉄欠乏は起こりうるが、真性多血症では鉄欠乏があっても赤血球増加が持続する点が特徴である。鉄剤の投与は赤血球増加を助長しうるため、真性多血症では通常行わない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4"
+      ],
+      "topic": "真性多血症における鉄欠乏 vs 鉄増加"
+    },
+    {
+      "points": "真性多血症では網赤血球は増加する傾向にあるのに対し、再生不良性貧血や赤芽球癆では網赤血球は低下する。赤血球増加症の鑑別で網赤血球比率の低下は真性多血症を支持しない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "真性多血症 vs 赤芽球低形成（網赤血球）"
+    },
+    {
+      "points": "真性多血症と本態性血小板血症はともにJAK2変異を伴う骨髄増殖性腫瘍だが、真性多血症では赤血球増加が主徴であり、本態性血小板血症では血小板増加が主徴でヘモグロビンは通常正常範囲である。両者はWHO分類上別の疾患であり、ヘモグロビン・ヘマトクリット値と赤血球量が鑑別の要点になる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "真性多血症 vs 本態性血小板血症"
+    },
+    {
+      "points": "真性多血症と原発性骨髄線維症はともに骨髄増殖性腫瘍だが、骨髄線維症では貧血・白赤芽球血症・涙滴赤血球・著明な脾腫が特徴で、赤血球増加はみられない。真性多血症が進行して骨髄線維症へ移行することもあるが、その場合は赤血球増加が消失し貧血へ転じる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC10"
+      ],
+      "topic": "真性多血症 vs 原発性骨髄線維症"
+    },
+    {
+      "points": "真性多血症ではヘマトクリット45%未満を目標に瀉血を行うのに対し、二次性赤血球増加症では原因の除去が基本であり、瀉血は通常の治療ではない。ヘマトクリットを45%未満に保つことで心血管イベントが減少することが試験で示されている。",
+      "sourceIds": [
+        "SRC3",
+        "SRC7"
+      ],
+      "topic": "真性多血症の瀉血 vs 二次性赤血球増加症の治療"
+    },
+    {
+      "points": "真性多血症の高リスク例ではヒドロキシウレアなどの細胞減少療法が推奨されるのに対し、低リスク例では瀉血と低用量アスピリンが基本となる。リスク分類は年齢と血栓症の既往で決まり、60歳以上または血栓症の既往がある場合が高リスクである。",
+      "sourceIds": [
+        "SRC3",
+        "SRC5"
+      ],
+      "topic": "真性多血症の高リスク vs 低リスクの治療"
+    },
+    {
+      "points": "真性多血症では血栓症が主要な合併症であり、動脈・静脈のいずれにも起こりうる。一方、出血傾向もみられ、特に血小板数が著増した例や後天性フォン・ヴィレブランド症候群を合併した例では出血リスクが高まる。血栓と出血の両方に注意が必要な点が、単なる赤血球増加症と異なる。",
+      "sourceIds": [
+        "SRC3",
+        "SRC10"
+      ],
+      "topic": "真性多血症の血栓症 vs 出血傾向"
+    },
+    {
+      "points": "真性多血症では水浴後のそう痒（水性そう痒）や顔面紅潮、脾腫がみられることがあるのに対し、二次性赤血球増加症ではこれらの症状は通常みられない。そう痒や脾腫は真性多血症を示唆するが、必須の所見ではない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4"
+      ],
+      "topic": "真性多血症の全身症状 vs 二次性赤血球増加症"
+    },
+    {
+      "points": "真性多血症では尿酸値が上昇しやすく痛風を合併しうるが、これは赤血球などの細胞 turnover の亢進によるものである。二次性赤血球増加症でも尿酸上昇は起こりうるが、真性多血症では白血球・血小板増加と合わせて骨髄増殖を反映する。",
+      "sourceIds": [
+        "SRC4",
+        "SRC10"
+      ],
+      "topic": "真性多血症の高尿酸血症 vs 二次性赤血球増加症"
+    }
+  ],
+  "eraConsiderations": [
+    "第115回（2021年）出題時、WHO 2016年改訂分類の診断基準（ヘモグロビン男性16.5 g/dL超・女性16.0 g/dL超、ヘマトクリット男性49%超・女性48%超、骨髄三系統過形成、JAK2変異、エリスロポエチン低値）が用いられており、WHO 2022年分類でも真性多血症の診断の枠組みは本質的に変わらないため、本問の正答は変わらない。",
+    "JAK2 V617F変異が真性多血症の大部分にみられること、エリスロポエチン低値が真性多血症を支持すること、瀉血の目標ヘマトクリット45%未満は出題当時から変わらない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "The 2022 WHO classification of myeloid neoplasms and acute leukemia",
+      "url": "https://doi.org/10.1182/blood.2022016866",
+      "publisher": "World Health Organization / Blood (American Society of Hematology)",
+      "kind": "guideline",
+      "points": "WHO 2022年分類（Arberら、Blood 2022）。真性多血症はフィラデルフィア染色体陰性骨髄増殖性腫瘍、診断の主要基準はヘモグロビン男性16.5 g/dL超・女性16.0 g/dL超またはヘマトクリット男性49%超・女性48%超、骨髄三系統過形成、JAK2変異、副次的基準はエリスロポエチン低値。"
+    },
+    {
+      "id": "SRC2",
+      "title": "The 2016 revision to the World Health Organization classification of myeloid neoplasms and acute leukemia",
+      "url": "https://doi.org/10.1182/blood-2016-03-643544",
+      "publisher": "World Health Organization / Blood (American Society of Hematology)",
+      "kind": "guideline",
+      "points": "WHO 2016年改訂分類（Arberら、Blood 2016）。真性多血症の診断基準：ヘモグロビン・ヘマトクリット上昇、骨髄三系統過形成と巨核球形態異常、JAK2変異、エリスロポエチン低値を副次的基準とする。"
+    },
+    {
+      "id": "SRC3",
+      "title": "The 2018 European LeukemiaNet recommendation for the management of polycythemia vera",
+      "url": "https://doi.org/10.1038/s41375-018-0077-5",
+      "publisher": "European LeukemiaNet / Leukemia",
+      "kind": "guideline",
+      "points": "欧州白血病ネット（ELN）2018年真性多血症管理推奨（Barbuiら、Leukemia 2018）。瀉血の目標ヘマトクリット45%未満、低用量アスピリン、高リスク（60歳以上または血栓症既往）でのヒドロキシウレアによる細胞減少療法、血栓症が主要合併症。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Guideline for the diagnosis, investigation and management of polycythaemia/erythrocytosis",
+      "url": "https://doi.org/10.1111/bjh.14906",
+      "publisher": "British Society for Haematology / British Journal of Haematology",
+      "kind": "guideline",
+      "points": "英国血液学会（BCSH）多血症・赤血球増加症ガイドライン（McMullinら、Br J Haematol 2019）。真性多血症と二次性赤血球増加症の鑑別、エリスロポエチン・JAK2検査、喫煙・低酸素・腫瘍による二次性増加、鉄欠乏の評価、臨床症状（顔面紅潮・そう痒・脾腫）。"
+    },
+    {
+      "id": "SRC5",
+      "title": "NCCN Clinical Practice Guidelines: Myeloproliferative Neoplasms",
+      "url": "https://www.nccn.org/professionals/physician_gls/pdf/mpn.pdf",
+      "publisher": "National Comprehensive Cancer Network (NCCN)",
+      "kind": "guideline",
+      "points": "NCCN骨髄増殖性腫瘍ガイドライン。真性多血症のリスク分類（低リスク・高リスク）、瀉血・低用量アスピリン・ヒドロキシウレアなどの治療方針。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Polycythemia vera: 2017 update on diagnosis, risk-stratification, and management",
+      "url": "https://doi.org/10.1002/ajh.24688",
+      "publisher": "American Journal of Hematology",
+      "kind": "primary",
+      "points": "Tefferiらによる真性多血症の総説・アップデート。JAK2変異の意義、リスク分類、瀉血・細胞減少療法の適応、血栓症・出血・骨髄線維症への移行。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Cardiovascular events and intensity of treatment in polycythemia vera",
+      "url": "https://doi.org/10.1056/NEJMoa1208500",
+      "publisher": "New England Journal of Medicine",
+      "kind": "primary",
+      "points": "CYTO-PV試験（Marchioliら、N Engl J Med 2013）。ヘマトクリット45%未満の厳格管理群は45〜50%管理群より心血管死・血栓イベントが少なかった。"
+    },
+    {
+      "id": "SRC8",
+      "title": "A unique clonal JAK2 mutation leading to constitutive signalling causes polycythaemia vera",
+      "url": "https://doi.org/10.1038/nature03546",
+      "publisher": "Nature",
+      "kind": "primary",
+      "points": "Jamesら、Nature 2005。JAK2 V617F変異の発見：真性多血症を含む骨髄増殖性腫瘍におけるJAK2の機能獲得変異とJAK-STATシグナルの恒常的活性化。"
+    },
+    {
+      "id": "SRC9",
+      "title": "A gain-of-function mutation of JAK2 in myeloproliferative disorders",
+      "url": "https://doi.org/10.1056/NEJMoa051113",
+      "publisher": "New England Journal of Medicine",
+      "kind": "primary",
+      "points": "Kralovicsら、N Engl J Med 2005。真性多血症患者におけるJAK2 V617F変異の高頻度検出。"
+    },
+    {
+      "id": "SRC10",
+      "title": "How I treat polycythemia vera",
+      "url": "https://doi.org/10.1182/blood.2019000781",
+      "publisher": "Blood (American Society of Hematology)",
+      "kind": "review",
+      "points": "真性多血症の総説。疫学（中高年好発）、臨床症状（顔面紅潮・水性そう痒・脾腫・肢端紅痛症）、合併症（血栓症・出血・高尿酸血症・骨髄線維症／急性白血病への移行）。"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

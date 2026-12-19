@@ -1,0 +1,540 @@
+{
+  "conceptId": "pleural-effusion-and-pleuritis",
+  "nameJa": "胸水・胸膜炎・血胸の鑑別",
+  "nameEn": "Pleural Effusion, Pleuritis and Hemothorax: Differential Diagnosis",
+  "questionIds": [
+    "medical-116-C-012",
+    "medical-120-B-026",
+    "medical-115-E-044",
+    "medical-120-A-030"
+  ],
+  "sections": [
+    {
+      "type": "transudate_vs_exudate",
+      "title": "漏出性胸水と滲出性胸水の区別",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "胸水は胸膜腔に過剰な液がたまった状態で、呼吸困難、乾性咳嗽、胸膜性胸痛を呈しうる。片側下肺野の打診濁音、呼吸音減弱、声音振盪減弱は胸水の身体所見である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "漏出性胸水は静水圧上昇や膠質浸透圧低下など全身要因で生じ、代表的原因は心不全、肝硬変、低アルブミン血症、ネフローゼ症候群である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "滲出性胸水は胸膜や肺の局所炎症・浸潤・血管透過性亢進で生じ、代表的原因は胸膜感染、悪性腫瘍、肺塞栓、自己免疫性胸膜炎である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "Light基準では、胸水蛋白/血清蛋白が0.5超、胸水LDH/血清LDHが0.6超、胸水LDHが血清LDH正常上限の2/3超のいずれか1つを満たせば滲出性と判定する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "肝硬変の肝性胸水は腹水が横隔膜欠損部を通って胸腔へ移ることで生じる漏出性胸水であり、腹水が明らかでない例もある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "肺塞栓に伴う胸水は通常滲出性で、肺梗塞を伴えば血性になりうる。したがって肺梗塞は滲出性胸水をきたす疾患に含まれる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "急性膵炎関連胸水は膵酵素の横隔膜への作用や腹水の移行などで生じ、小量で左側に多く、血性滲出液で好中球優位になりうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "結核性胸膜炎の胸水は滲出性でリンパ球優位になりやすく、胸水ADA上昇とリンパ球割合の組合せが診断補助になる。ADAの予測値は結核有病率に依存する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "SLEの胸水は漿膜炎による滲出性が主体で、胸膜性胸痛、呼吸困難、発熱を伴いうる。胸水抗核抗体はループス胸膜炎の診断補助として考慮される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC11"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pleuritis_presentation",
+      "title": "胸膜炎の臨床像",
+      "statements": [
+        {
+          "id": "C10",
+          "text": "胸膜炎は壁側胸膜の炎症で、限局した鋭い胸痛が深呼吸、咳、くしゃみで増悪する。痛みは肩や背部へ広がることがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "胸膜炎では発熱、咳、呼吸困難、倦怠感を伴いうる。原因はウイルスや細菌感染、肺炎、自己免疫疾患、肺塞栓、悪性腫瘍など多様である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "胸水を伴う胸膜炎では患側下肺野で打診濁音と呼吸音減弱を認める。発熱と咳の後に呼吸で増悪する限局痛が進む経過は胸膜炎に合う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "胸膜摩擦音は炎症で粗くなった胸膜面が呼吸に伴って擦れる音であり、肺炎に伴う胸膜炎でも聞かれる。限局した胸膜性胸痛の部位に一致することが手がかりになる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "胸水が増えると胸膜面の摩擦が減って痛みや摩擦音が弱まることがあるため、摩擦音がないことだけで胸膜炎は否定できない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "肺炎に伴う胸水で胸水pHが7.2以下なら複雑性肺炎随伴胸水や胸膜感染の危険が高く、安全に穿刺できる量があれば胸腔ドレーン挿入が推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "高齢者で心不全や弁膜症を合併していても、発熱・CRP上昇・片側の濁音・呼吸音減弱・胸膜摩擦音がそろえば、心不全による漏出性胸水だけでなく胸膜炎を考える。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pleuritic_pain_differential",
+      "title": "胸膜性胸痛の鑑別",
+      "statements": [
+        {
+          "id": "C17",
+          "text": "気胸は突然の胸膜性胸痛と呼吸困難を起こし、患側の呼吸音減弱と打診過共鳴、声音振盪減弱を示す。濁音と発熱が主体の所見とは異なる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "肺血栓塞栓症は突然の呼吸困難、胸膜性胸痛、頻呼吸、頻脈、低酸素を呈し、下肢腫脹、不動、悪性腫瘍などが危険因子になる。胸膜炎と症状が重なるため経過と身体所見で分ける。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "急性心筋梗塞では労作時や安静時の胸部圧迫感が腕・頸部へ放散し、冷汗、悪心・嘔吐を伴い、心電図の連続誘導ST上昇とトロポニン上昇を示す。呼吸・咳で増悪する限局痛とは性状が異なる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "急性大動脈解離では発症時に最大となる引き裂かれるような胸背部痛が特徴で、血圧・脈拍の左右差、新規大動脈弁逆流雑音、神経症状、低血圧を伴いうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "ウイルス性心筋炎では急性胸痛や息切れに加え、トロポニンやCK-MB上昇、新規心電図異常、心室機能低下が診断の手がかりになる。片側胸部の濁音と胸膜摩擦音は心筋炎の所見ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "心膜炎の痛みは臥位で増悪し前傾座位で軽減し、心膜摩擦音と広範なST上昇を伴いうる。呼吸で増悪する限局痛と片側濁音は胸膜炎側の所見である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "胸痛に発熱、咳、限局した濁音・呼吸音減弱・胸膜摩擦音がそろい、心電図異常や冷汗、血圧左右差がない場合は、気胸・心筋梗塞・大動脈解離より胸膜炎が優先される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "hemothorax_and_surgery",
+      "title": "血胸・血気胸と緊急手術",
+      "statements": [
+        {
+          "id": "C24",
+          "text": "血胸は胸腔内に血液がたまった状態で、血気胸では空気も同時にたまる。呼吸音減弱に加え、血性排液、貧血進行、頻脈・低血圧など出血性ショックの所見が治療判断を左右する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "自然血気胸では破れたブラやブレブと、壁側胸膜から癒着部へ走る血管の断裂が出血源になりうる。重篤な出血を伴う自然血気胸は外科的緊急事態である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "胸腔ドレナージで血性排液が大量に出て空気漏れが続く場合、出血源と肺損傷が残っている可能性が高い。排液量の推移、Hb、血圧、脈拍を合わせて判断する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "WSES-AASTガイドラインでは、胸腔内出血による血行動態不安定、24時間で1500mL超のドレーン出血、または200mL/時超の出血が3時間続く場合に手術適応とされる。排液量だけでは誤りうるため臨床経過の監視が必須である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "初回1200mLの血性排液後も200mL/時の出血と空気漏れが続き、Hbが9.5g/dLから7.5g/dLへ低下し血圧70/40mmHgまで下がる場合は、時間基準の満了を待たず緊急手術で止血する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "胸膜癒着術は気胸や胸水の再発予防を目的とする手技であり、活動性出血によるショックの止血治療ではない。手術時に機械的・化学的癒着術が併用されることはある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "出血性ショックでは輸液・輸血による蘇生と出血源の制御が中心であり、昇圧薬だけでは出血は止まらない。ドレーン追加も出血源や空気漏れの原因を修復しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "グルココルチコイドは血気胸の止血や空気漏れ閉鎖の治療ではなく、ショックと持続出血がある場面で手術の代替にはならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "手術では胸腔内血腫の除去、出血源の制御、破れたブラやブレブの切除が行われ、血行動態が不安定な場合は開胸への移行も含めて速やかな止血が優先される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC8"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "漏出性は心不全・肝硬変・低アルブミン血症などで静水圧上昇や膠質浸透圧低下により正常な胸膜を介して液がたまる。滲出性は感染・悪性腫瘍・肺塞栓・自己免疫性胸膜炎などで胸膜の透過性亢進やリンパ排泄障害により蛋白・LDHの高い液がたまる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "漏出性 vs 滲出性：機序"
+    },
+    {
+      "points": "肝硬変の肝性胸水は腹水が横隔膜欠損部を通って胸腔へ移る漏出性胸水である。結核性胸膜炎は胸膜の免疫反応による滲出性胸水で、リンパ球優位になりやすい。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC7"
+      ],
+      "topic": "肝硬変 vs 結核性胸膜炎"
+    },
+    {
+      "points": "肺塞栓に伴う胸水は通常滲出性で血性になることもある。肝硬変の胸水は漏出性であり、滲出性胸水の原因として選ばない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "肺梗塞・肺塞栓 vs 肝硬変"
+    },
+    {
+      "points": "急性膵炎関連胸水は膵酵素の横隔膜への作用や腹水の移行などで生じ、血性滲出液で好中球優位になりうる。肝性胸水は漏出性である。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "急性膵炎 vs 肝硬変"
+    },
+    {
+      "points": "SLEの胸水は漿膜炎による滲出性が主体で、胸膜性胸痛を伴いうる。肝硬変では炎症ではなく圧・浸透圧と腹水移行が主機序で漏出性になる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC11"
+      ],
+      "topic": "SLE vs 肝硬変"
+    },
+    {
+      "points": "胸水では患側下肺野で打診濁音、呼吸音減弱、声音振盪減弱を認める。気胸では空気がたまるため打診で過共鳴（鼓音）となり、濁音にはならない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4",
+        "SRC9"
+      ],
+      "topic": "胸水の打診濁音 vs 気胸の鼓音"
+    },
+    {
+      "points": "胸膜炎は発熱・咳・呼吸や咳で増悪する限局性胸痛、胸膜摩擦音、胸水による濁音を伴いうる。気胸は突然の胸痛と呼吸困難、呼吸音減弱と過共鳴が中心で、発熱や摩擦音は通常伴わない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4",
+        "SRC9"
+      ],
+      "topic": "胸膜炎 vs 気胸"
+    },
+    {
+      "points": "両者とも呼吸で増悪する胸痛と呼吸困難を起こす。発熱、数日続く咳、限局した濁音・呼吸音減弱・摩擦音は胸膜炎側に傾く。突然発症、頻脈・頻呼吸・低酸素、下肢腫脹や不動・悪性腫瘍などの危険因子は肺血栓塞栓症側に傾く。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4",
+        "SRC5"
+      ],
+      "topic": "胸膜炎 vs 肺血栓塞栓症"
+    },
+    {
+      "points": "心筋梗塞の痛みは労作や安静時の圧迫感として腕・頸部へ放散し、冷汗・悪心を伴い、心電図のST変化とトロポニン上昇を示す。呼吸・咳で増悪する限局痛、発熱、摩擦音、片側下肺野の濁音は胸膜炎を示す。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4"
+      ],
+      "topic": "胸膜炎 vs 急性心筋梗塞"
+    },
+    {
+      "points": "大動脈解離は発症時に最大となる突然の引き裂かれるような胸背部痛で、血圧・脈拍の左右差、新規大動脈弁逆流雑音、神経症状を伴いうる。数日の発熱・咳の後に呼吸で増悪する限局痛と摩擦音・濁音が進む経過は胸膜炎に合う。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4"
+      ],
+      "topic": "胸膜炎 vs 急性大動脈解離"
+    },
+    {
+      "points": "心筋炎では急性胸痛・息切れ・動悸に加え、トロポニンやCK-MB上昇、新規心電図異常、心機能低下が手がかりになる。CKが正常で、片側下胸部の濁音・呼吸音減弱・胸膜摩擦音が主体なら胸膜炎が優先される。",
+      "sourceIds": [
+        "SRC3",
+        "SRC10"
+      ],
+      "topic": "胸膜炎 vs ウイルス性心筋炎"
+    },
+    {
+      "points": "胸膜摩擦音は炎症で粗くなった胸膜面が呼吸に伴って擦れる音で、限局した胸膜性胸痛の部位に聞かれる。心膜摩擦音は心膜炎で聞かれ、臥位で増悪し前傾座位で軽減する痛みや広範なST上昇を伴いうる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "胸膜摩擦音 vs 心膜摩擦音"
+    },
+    {
+      "points": "単純気胸では空気による呼吸音減弱と過共鳴が中心である。血気胸では血性排液、貧血の進行、低血圧・頻脈など出血性ショックの所見が加わり、止血が治療の中心になる。",
+      "sourceIds": [
+        "SRC6",
+        "SRC8",
+        "SRC9"
+      ],
+      "topic": "血胸・血気胸 vs 単純気胸"
+    },
+    {
+      "points": "胸膜癒着術は気胸や胸水の再発予防を目的に胸膜腔を閉じる手技である。持続する大量出血と空気漏れ、血行動態不安定がある血気胸では、出血源と破れたブラの制御を目的とする緊急手術が優先される。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6",
+        "SRC8"
+      ],
+      "topic": "緊急手術 vs 胸膜癒着術"
+    },
+    {
+      "points": "昇圧薬は出血源を止めず、ドレーン追加も出血源や空気漏れの原因を修復しない。グルココルチコイドは血気胸の止血治療ではない。輸血と蘇生を行いながら手術で止血することが根本治療になる。",
+      "sourceIds": [
+        "SRC6",
+        "SRC8"
+      ],
+      "topic": "緊急手術 vs 昇圧薬・ドレーン追加・ステロイド"
+    }
+  ],
+  "eraConsiderations": [
+    "第115回・第116回の出題時点でも、Light基準による漏出性・滲出性の区別と、肝硬変は漏出性、結核・SLE・膵炎・肺塞栓は滲出性という古典的分類は成立していた。2023年のBTS胸膜疾患ガイドラインでもLight基準の3項目と代表的原因の位置づけは維持されている。",
+    "肺血栓塞栓症は日本循環器学会2017年改訂版ガイドラインで、呼吸困難・胸痛・頻呼吸・頻脈・低酸素が主要所見として整理されていた。その後の改訂でも、胸膜炎との鑑別で突然発症と危険因子を重視する点は変わらない。",
+    "結核性胸水のADAは有病率に依存して予測値が変わるため、BTS 2023では高有病率集団では診断補助、低有病率集団では除外補助として位置づけられ、組織検体の培養・薬剤感受性が優先される。単一のADA値だけで確定しない。",
+    "血胸の手術判断は排液量の数値だけでなく血行動態を重視する方向に整理されている。WSES-AAST 2025では24時間で1500mL超、200mL/時超が3時間続く場合、または胸腔内出血による血行動態不安定を手術適応とし、排液量だけでは誤りうることも明記されている。",
+    "自然血気胸は外傷性血胸と発生機序が異なるため、外傷の排液量基準をそのまま機械的に当てはめない。大量出血、持続する空気漏れ、貧血進行とショックがそろえば、基準の時間を待たず外科的止血を優先する判断は時代を通じて一貫する。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "British Thoracic Society Guideline for pleural disease",
+      "url": "https://thorax.bmj.com/content/thoraxjnl/78/11/1143.full.pdf",
+      "publisher": "British Thoracic Society / Thorax",
+      "kind": "guideline",
+      "points": "Light基準3項目、漏出性と滲出性の代表的原因、結核性胸水でのADAの位置づけと組織検体優先、ループス胸膜炎での胸水抗核抗体、肺炎随伴胸水pH7.2以下でのドレーン、化学的胸膜癒着術の再発予防目的"
+    },
+    {
+      "id": "SRC2",
+      "title": "Pleural effusion: diagnosis, treatment, and management",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4753987/",
+      "publisher": "PMC / Open Access Emergency Medicine",
+      "kind": "review",
+      "points": "胸水の症状と身体所見（濁音・呼吸音減弱・声音振盪減弱）、胸膜性胸痛の性状、肝性胸水の機序、急性膵炎関連胸水が血性滲出液であること、胸水増加で痛みが和らぎうること"
+    },
+    {
+      "id": "SRC3",
+      "title": "Pleurisy: Causes, Symptoms, Treatment & Recovery",
+      "url": "https://my.clevelandclinic.org/health/diseases/21172-pleurisy&",
+      "publisher": "Cleveland Clinic",
+      "kind": "review",
+      "points": "胸膜炎は胸膜の炎症で限局した鋭い痛みが深呼吸や咳で増悪し肩・背部へ広がりうること、発熱・咳・呼吸困難を伴いうること、原因に感染・自己免疫疾患・肺塞栓などがあること"
+    },
+    {
+      "id": "SRC4",
+      "title": "Table 3. Severe Causes of Pleurisy and Pleuritic Chest Pain",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK558958/table/article-27331.table3/?report=objectonly",
+      "publisher": "NCBI Bookshelf / StatPearls",
+      "kind": "review",
+      "points": "胸膜性胸痛の重篤な原因の対照表：心筋梗塞、肺塞栓、気胸、大動脈解離、肺炎（胸膜摩擦音）、心膜炎、結核の警戒症状・所見・検査"
+    },
+    {
+      "id": "SRC5",
+      "title": "肺血栓塞栓症および深部静脈血栓症の診断，治療，予防に関するガイドライン（2017年改訂版）",
+      "url": "https://jscvs.or.jp/wp-content/uploads/2020/06/JCS2017_ito_h.pdf",
+      "publisher": "日本循環器学会ほか合同研究班",
+      "kind": "guideline",
+      "points": "急性肺血栓塞栓症の病態と主要症状（呼吸困難・胸痛・頻呼吸）、頻脈・低酸素などの所見、危険因子と診断の考え方"
+    },
+    {
+      "id": "SRC6",
+      "title": "Thoracic trauma WSES-AAST guidelines",
+      "url": "https://link.springer.com/article/10.1186/s13017-025-00651-1?error=cookies_not_supported&code=d7c1b1de-6629-4250-a56c-9f7f180c2b6f",
+      "publisher": "World Society of Emergency Surgery / American Association for the Surgery of Trauma / World Journal of Emergency Surgery",
+      "kind": "guideline",
+      "points": "血胸の手術適応：胸腔内出血による血行動態不安定、24時間1500mL超、200mL/時超が3時間持続。排液量だけでは誤りうること、空気漏れや残存血胸も手術判断に関わること"
+    },
+    {
+      "id": "SRC7",
+      "title": "Diagnostic Accuracy of Adenosine Deaminase and Lymphocyte Proportion in Pleural Fluid for Tuberculous Pleurisy in Different Prevalence Scenarios",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3377686/",
+      "publisher": "PMC / PLoS ONE",
+      "kind": "review",
+      "points": "結核性胸水は菌量が少なく培養で証明しにくいこと、胸水ADAとリンパ球割合の組合せで特異度が上がること、ADAの予測値が有病率に依存すること"
+    },
+    {
+      "id": "SRC8",
+      "title": "Video-assisted thoracic surgery for spontaneous haemopneumothorax",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17539853/",
+      "publisher": "PubMed / Respirology",
+      "kind": "review",
+      "points": "自然血気胸の出血源（壁側胸膜からブラへ走る血管の断裂など）、破れたブラと空気漏れ、血腫除去・止血・ブラ切除、重篤な出血を伴う自然血気胸は外科的緊急事態であること"
+    },
+    {
+      "id": "SRC9",
+      "title": "Simple Pneumothorax",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/thoracic-trauma/simple-pneumothorax",
+      "publisher": "MSD Manual Professional Edition",
+      "kind": "review",
+      "points": "気胸の胸膜性胸痛・呼吸困難・頻呼吸・頻脈、呼吸音減弱と打診過共鳴、緊張性気胸では低血圧をきたすこと"
+    },
+    {
+      "id": "SRC10",
+      "title": "心筋炎の分類評価",
+      "url": "https://www.mhlw.go.jp/content/10601000/000938021.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "心筋炎の症例定義：急性胸痛・息切れ・動悸に加え、トロポニンやCK-MB上昇、新規心電図異常、心室機能低下や心臓MRI異常が手がかりになること"
+    },
+    {
+      "id": "SRC11",
+      "title": "Clinical perspective and practices on pleural effusions in chronic systemic inflammatory diseases",
+      "url": "https://publications.ersnet.org/highwire_display/entity_view/node/480336/full",
+      "publisher": "European Respiratory Society",
+      "kind": "review",
+      "points": "SLE胸水は滲出性主体で胸膜性胸痛を伴い、血管透過性亢進と胸水吸収低下が機序であること、両側性で小〜中等量が多いこと"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

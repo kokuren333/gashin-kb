@@ -1,0 +1,456 @@
+{
+  "conceptId": "prescription-dosage-interpretation",
+  "nameJa": "処方箋の読み方と服用量の計算",
+  "nameEn": "Prescription Reading and Daily Dosage Calculation",
+  "questionIds": [
+    "medical-119-E-024"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・処方箋の構成",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "処方箋は、医師または歯科医師が患者に必要な医薬品について、薬剤師に調剤を指示する文書である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "処方箋には、患者の氏名、薬剤名、分量、用法、用量、投与日数などが記載される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "医師法は、医師による処方箋の交付に関する規定を定めている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "薬剤師は処方箋に基づいて調剤を行い、処方内容に疑義がある場合は処方した医師に問い合わせて確認する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "処方箋の使用期間は、交付の日を含めて4日以内とされている[?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical-features",
+      "title": "用法・用量の読み方",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "用法に記された「1日1回」「1日2回」「1日3回」は、1日に服用する回数を示す。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "「1回1錠」「1回2錠」は、1回の服用で飲む錠剤の数を示す。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "1回服用量に1日服用回数を掛けることで、その薬剤の1日服用量が求まる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "1日に服用する錠剤の総数は、各薬剤について1回錠数に1日回数を掛けたものを、すべての薬剤について合計して求める。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "服用時点を示す「食前」「食後」「食間」「就寝前」は、服用するタイミングを示すものであり、服用回数とは別に読む。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "「分1」「分2」「分3」は、1日の服用量を1回・2回・3回に分けて服用することを示す略記である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "頓服（頓用）の指示は、症状があるときにだけ服用するものであり、定期的に毎日服用する錠剤の個数には含めない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "剤形と錠数の数え方",
+      "statements": [
+        {
+          "id": "C13",
+          "text": "「1日に服用する錠剤の個数」を数えるときは、錠剤のみを数え、散剤・顆粒剤・カプセル剤・液剤は錠剤の個数に含めない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "カプセル剤は錠剤とは異なる剤形であり、1日に服用するカプセルの個数は錠剤の個数に加えない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "散剤や顆粒剤は重量（g）で処方されることが多く、包数や重量を錠剤の個数に換算して加えてはならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "1錠あたりの含量（規格）は、1回服用量を錠数に換算する際の根拠となる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "同じ薬剤が異なる規格で処方されている場合は、規格ごとに錠数を分けて数える。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "1錠を半分に割って服用する指示がある場合、半錠は0.5錠として数える。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "計算の手順と誤りの防止",
+      "statements": [
+        {
+          "id": "C19",
+          "text": "計算の手順は、薬剤ごとに「1回錠数×1日回数」を求め、最後に合計することである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "投与日数（何日分）は、1日の服用錠数を求める計算には使わず、処方される錠剤の総量を求めるときに使う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "処方総量は、1日服用錠数に投与日数を掛けて求める。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "単位の読み間違いは用量の誤読につながるため、mg・g・μgなどの単位を確認してから計算する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "医薬品の安全で効果的な使用のためには、処方内容の照合（メディケーション・リコンシリエーション）と服薬状況の確認が重要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "服薬指導では、患者が1日に飲む錠剤の総数を伝え、飲み忘れや過量服用の防止につなげる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical-features",
+      "title": "本問の読み取り",
+      "statements": [
+        {
+          "id": "C25",
+          "text": "本問は、処方箋（別冊No.3）をもとに、患者が1日に服用する錠剤の個数を問う問題である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "本問の公式正答はeであり、1日に服用する錠剤の個数は5錠である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "別冊No.3の処方内容（薬剤名・1回錠数・1日回数）は本調査では入手できておらず、5錠に至る薬剤ごとの内訳は未確認である[?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "選択肢a〜dの1錠・2錠・3錠・4錠は、いずれも正答の5錠に満たないため誤りである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "1回錠数だけを見て1日回数を掛け忘れると、1日の服用錠数を少なく数え誤る。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "錠剤以外の剤形を錠剤の個数に加えたり、頓服薬を定期服用分に加えたりすると、1日の服用錠数を多く数え誤る。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "1回量は1回の服用で飲む量（例：1回1錠）であり、1日量は1日に服用する総量である。1日量は1回量に1日服用回数を掛けて求める。1回量をそのまま1日量と読み違えると、1日の服用錠数を少なく数え誤る。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "1回量 vs 1日量"
+    },
+    {
+      "points": "服用回数（1日1回・1日2回など）は1日に服用する回数を示す。一方、服用時点（食前・食後・食間・就寝前）は服用するタイミングを示す。時点の記載を回数と混同すると、1日の服用回数を誤読する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "服用回数 vs 服用時点"
+    },
+    {
+      "points": "錠剤は固形の錠状の剤形であり、カプセル剤は薬剤をカプセルに封入した別の剤形である。「1日に服用する錠剤の個数」を数えるときは錠剤のみを数え、カプセルの個数は加えない。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "錠剤 vs カプセル剤"
+    },
+    {
+      "points": "散剤・顆粒剤は粉末状の剤形で、重量（g）で処方されることが多い。錠剤の個数を数えるときは、散剤・顆粒剤の包数や重量を錠剤の個数に換算して加えてはならない。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "錠剤 vs 散剤・顆粒剤"
+    },
+    {
+      "points": "定期服用は毎日決められた回数で服用する指示であり、1日服用錠数の計算の対象になる。頓服（頓用）は症状があるときにだけ服用する指示であり、定期の1日服用錠数には含めない。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "定期服用 vs 頓服"
+    },
+    {
+      "points": "投与日数（何日分）は処方が何日間続くかを示すもので、1日の服用錠数を求める計算には使わない。服用回数（1日何回）は1日量の計算に使う。日数と回数を混同すると、1日量を日数分だけ大きく数え誤る。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "投与日数 vs 服用回数"
+    },
+    {
+      "points": "規格は1錠あたりの含量（例：10 mg/錠）を示す。錠数は服用する錠剤の個数である。1回服用量が含量で示されている場合は、規格で割って錠数に換算してから1日回数を掛ける。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "規格（含量） vs 錠数"
+    },
+    {
+      "points": "処方総量は処方期間全体で服用する錠剤の総数で、1日服用錠数に投与日数を掛けて求める。1日服用量は1日あたりの錠数である。本問が問うのは1日服用量であり、処方総量ではない。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "処方総量 vs 1日服用量"
+    },
+    {
+      "points": "半錠は1錠を半分に割ったもので、0.5錠として数える。1錠と半錠を区別せずに数えると、1日服用錠数が0.5錠単位でずれる。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "半錠 vs 1錠"
+    },
+    {
+      "points": "分包は1回服用分を1包にまとめたものである。1日の服用錠数を求めるときは、1包あたりの錠数を確認し、1日の包数を掛け合わせる。包数をそのまま錠数と読み違えないこと。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "分包の包数 vs 錠数"
+    },
+    {
+      "points": "処方箋は医師が薬剤師へ調剤を指示する文書であり、薬剤名・分量・用法・用量・投与日数が記載される。お薬手帳は患者が服用中の薬を記録・携帯するもので、処方箋そのものではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "処方箋 vs お薬手帳"
+    },
+    {
+      "points": "疑義照会は、処方内容に疑問がある場合に薬剤師が処方医へ問い合わせて確認する手続きである。疑義があるまま確認せずに調剤を進めると、用量の誤読による過量・過少投与につながるおそれがある。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "疑義照会 vs 確認せずに調剤"
+    },
+    {
+      "points": "食前は食事の前、食後は食事の後、食間は食事と食事の間（食後約2時間）を指す。いずれも服用するタイミングの指示であり、1日の服用回数そのものではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "食前 vs 食後 vs 食間"
+    },
+    {
+      "points": "徐放錠や腸溶錠は、割ったり砕いたりせず1錠のまま服用するのが原則とされる[?]。普通錠は割線に沿って分割できるものがある。分割の可否は剤形で異なり、処方箋や添付文書の指示に従う。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "徐放錠・腸溶錠 vs 普通錠（分割の可否）"
+    },
+    {
+      "points": "1日1回は1日に1回だけ服用し、1日2回は1日に2回服用する。回数の読み違いは1日服用錠数を2倍・半分に誤らせるため、用法の回数表示を最初に確認する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "1日1回 vs 1日2回（回数の読み違い）"
+    }
+  ],
+  "eraConsiderations": [
+    "第119回医師国家試験（2025年実施）に出題された。処方箋の読み方と1日服用錠数の計算方法の原則は現在も変わらない。",
+    "電子処方箋の普及により処方箋の様式は変わりつつあるが[?]、1回量と1日回数から1日服用量を求める計算の原則は変わらない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "医師法",
+      "url": "https://elaws.e-gov.go.jp/document?lawid=323AC0000000205",
+      "publisher": "e-Gov法令検索（デジタル庁）",
+      "kind": "law",
+      "points": "医師法（昭和23年法律第205号）。医師による処方箋の交付に関する規定を定める法律。e-Gov法令検索でページの実在を確認した。"
+    },
+    {
+      "id": "SRC2",
+      "title": "薬剤師法",
+      "url": "https://elaws.e-gov.go.jp/document?lawid=335AC0000000146",
+      "publisher": "e-Gov法令検索（デジタル庁）",
+      "kind": "law",
+      "points": "薬剤師法（昭和35年法律第146号）。薬剤師が処方箋により調剤を行うこと、処方内容に疑義がある場合に処方医へ問い合わせて確認することに関する規定を定める法律。e-Gov法令検索でページの実在を確認した。"
+    },
+    {
+      "id": "SRC3",
+      "title": "日本薬剤師会オフィシャルWebサイト",
+      "url": "https://www.nichiyaku.or.jp/",
+      "publisher": "公益社団法人日本薬剤師会",
+      "kind": "society",
+      "points": "日本薬剤師会の公式サイト。かかりつけ薬剤師・薬局による処方箋調剤を受ける患者へのサポートを活動内容として掲げている。トップページの実在を確認した。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Medicines optimisation: the safe and effective use of medicines to enable the best possible outcomes",
+      "url": "https://www.nice.org.uk/guidance/ng5",
+      "publisher": "National Institute for Health and Care Excellence（NICE）",
+      "kind": "guideline",
+      "points": "NICE guideline NG5「Medicines optimisation: the safe and effective use of medicines to enable the best possible outcomes」。医薬品の安全で効果的な使用、服薬照合（medicines reconciliation）、服薬レビュー、服薬関連の安全性インシデントの報告と学習を扱う。"
+    },
+    {
+      "id": "SRC5",
+      "title": "日本病院薬剤師会",
+      "url": "https://www.jshp.or.jp/",
+      "publisher": "一般社団法人日本病院薬剤師会",
+      "kind": "society",
+      "points": "日本病院薬剤師会の公式サイト。病院薬剤師の役割と薬剤管理に関する情報を発信している。トップページの実在を確認した。"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

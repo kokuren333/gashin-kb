@@ -1,0 +1,572 @@
+{
+  "conceptId": "pressure-ulcer",
+  "nameJa": "褥瘡",
+  "nameEn": "Pressure Ulcer (Pressure Injury)",
+  "questionIds": [
+    "medical-112-C-044"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・分類",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "褥瘡は、骨突出部などの皮膚やその下の組織に、圧迫やずれによって生じる限局性の損傷である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "圧迫による血流障害と、ずれによる剪断力が主な発生機序であり、持続する圧迫が組織の虚血と壊死を引き起こす。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "褥瘡は深さや組織の損傷範囲によって分類され、皮膚の発赤にとどまるものから、筋肉や骨に達するものまである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "2019年の国際ガイドラインは、欧州褥瘡諮問パネル、米国褥瘡諮問パネル、汎太平洋褥瘡傷害アライアンスの共同で作成され、褥瘡の予防と治療の両面について推奨を示している。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "疫学・危険因子",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "褥瘡は高齢者、長期臥床者、脊髄損傷による対麻痺や四肢麻痺の患者など、体位変換が自力でできない人に多い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "脊髄損傷では感覚障害と運動麻痺のため、圧迫による痛みや不快感を自覚できず、体位を変えることができないため褥瘡が生じやすい。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "脊髄損傷者の褥瘡は再発しやすく、再発した褥瘡の多くが前回と同じ部位に生じることが報告されている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態生理",
+      "statements": [
+        {
+          "id": "C8",
+          "text": "骨突出部では体圧が集中し、毛細血管が圧迫されて血流が途絶え、組織の酸素不足と栄養不足が進む。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "圧迫が長時間続くと皮膚や皮下組織が虚血性に壊死し、潰瘍となる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "ずれは皮膚と深部組織の間をずらし、血管を引き伸ばして血流をさらに悪化させる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "低栄養、湿潤、感染、末梢循環障害、加齢による皮膚の脆弱化などが、褥瘡の発生と治癒遅延を助長する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "anatomy",
+      "title": "好発部位と体位",
+      "statements": [
+        {
+          "id": "C12",
+          "text": "仰臥位では仙骨部が、側臥位では大転子部が、長時間の臥位では踵部などが圧迫を受けやすい。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "座位では体重の大部分が左右の坐骨結節にかかるため、車椅子などに長時間座る対麻痺患者では坐骨部に褥瘡が生じやすい。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "坐骨結節は座位時の体圧の中心であり、坐骨部の褥瘡は座る姿勢と深く関係する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "尾骨は仙骨の下端に位置し、仰臥位や座位で圧迫を受けることがあるが、座位での主たる荷重部位は坐骨結節である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical-features",
+      "title": "臨床症状・分類",
+      "statements": [
+        {
+          "id": "C16",
+          "text": "褥瘡の初期は圧迫を解除しても消えない発赤として現れ、進行すると水疱、びらん、潰瘍となる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "深い褥瘡では皮下組織、筋肉、骨まで達し、骨髄炎を合併することがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "褥瘡の分類では、皮膚の発赤のみのものを軽度、真皮まで達するものを中等度、皮下組織以深に達するものを重度とする段階評価が用いられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "皮膚の下で深部組織が損傷し、表面は比較的保たれているのに深部が壊死する型もあり、見た目より重症なことがある [?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "評価",
+      "statements": [
+        {
+          "id": "C20",
+          "text": "褥瘡の評価では、部位、大きさ、深さ、滲出液、壊死組織の有無、感染徴候、周囲皮膚の状態を観察する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "日本では褥瘡の重症度評価にDESIGN-Rが用いられ、深さ、滲出液、大きさ、炎症や感染、肉芽、壊死組織、ポケットの7項目で評価する [?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "褥瘡発生のリスク評価にはBradenスケールなどが用いられ、知覚、湿潤、活動性、可動性、栄養、摩擦とずれの項目から評価する [?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prevention",
+      "title": "予防",
+      "statements": [
+        {
+          "id": "C23",
+          "text": "褥瘡予防の基本は定期的な体位変換と除圧であり、同一部位への持続的な圧迫を避ける。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "座位では車椅子用クッションなどの体圧分散用具を用い、定期的に体を持ち上げて坐骨部を除圧する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "皮膚の観察、保湿、失禁による湿潤の管理、栄養状態の改善も予防に重要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "臥位では体圧分散マットレスを用い、骨突出部の圧迫を軽減する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C27",
+          "text": "褥瘡治療の第一歩は原因となる圧迫とずれの除去であり、除圧なくして治癒は期待できない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "壊死組織がある場合はデブリードマンを行い、創面を清浄化して肉芽形成を促す。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "感染を伴う褥瘡では創培養や全身状態の評価を行い、必要に応じて抗菌薬を用いる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "保存治療で治癒しない深い褥瘡、特に坐骨部の難治性褥瘡では、大殿筋筋皮弁などの外科的再建が検討される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC7",
+            "SRC11"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "follow-up",
+      "title": "合併症・経過・鑑別",
+      "statements": [
+        {
+          "id": "C31",
+          "text": "褥瘡は治癒しても再発しやすく、治癒後も除圧と皮膚観察を続ける必要がある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "褥瘡と紛らわしい病変には、失禁関連皮膚炎、糖尿病性潰瘍、動脈性潰瘍、皮膚腫瘍などがあり、部位と経過から鑑別する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "殿部の潰瘍が骨に達している場合は骨髄炎を疑い、画像検査や骨生検などで評価する [?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "坐骨部の褥瘡は座位で体重が左右の坐骨結節にかかることで生じ、車椅子に長時間座る対麻痺患者に多い。一方、仙骨部の褥瘡は仰臥位で仙骨部が圧迫されて生じ、長期臥床者に多い。体位が異なれば圧迫を受ける骨突出部も異なり、潰瘍の部位から患者の主な体位を推測できる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6",
+        "SRC9"
+      ],
+      "topic": "坐骨部の褥瘡 vs 仙骨部の褥瘡"
+    },
+    {
+      "points": "大転子部の褥瘡は側臥位で股関節の外側が圧迫されて生じる。坐骨部の褥瘡は座位で殿部の下方が圧迫されて生じる。どちらも骨突出部の褥瘡だが、好発する体位が異なり、潰瘍の位置は殿部の下方か外側かで区別できる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "坐骨部の褥瘡 vs 大転子部の褥瘡"
+    },
+    {
+      "points": "尾骨は仙骨の下端にある小さな骨で、仰臥位や座位で圧迫を受けることがある。ただし座位での体重の大部分は坐骨結節が支えるため、座位を主体とする患者の殿部褥瘡の主たる部位は坐骨結節であり、尾骨ではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ],
+      "topic": "坐骨部の褥瘡 vs 尾骨部の褥瘡"
+    },
+    {
+      "points": "褥瘡は骨突出部への圧迫やずれによって生じる限局性の損傷である。一方、失禁関連皮膚炎は尿や便による湿潤と刺激で生じるびまん性の皮膚炎で、骨突出部に限らず、圧迫とは関係なく生じる。部位、境界、経過から区別する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "褥瘡 vs 失禁関連皮膚炎"
+    },
+    {
+      "points": "圧迫は組織を垂直に押しつぶして血流を途絶えさせる力であり、ずれは皮膚と深部組織の間を水平にずらして血管を引き伸ばす力である。どちらも褥瘡の原因になるが、ずれは深部組織の損傷を起こしやすく、見た目より深い損傷を生じることがある。予防では体位変換による除圧と、ずれを防ぐ体位の工夫の両方が必要である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "圧迫 vs ずれ（剪断力）"
+    },
+    {
+      "points": "初期の褥瘡は圧迫を解除しても消えない発赤として現れ、皮膚の表面に変化が見える。一方、深部組織損傷は表面は比較的保たれているのに皮膚の下の組織が壊死している状態で、見た目より重症なことがある。深部組織損傷はのちに深い潰瘍となって現れることがある [?]。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "初期の発赤 vs 深部組織損傷"
+    },
+    {
+      "points": "DESIGN-Rは日本で用いられる褥瘡の重症度評価法で、深さ、滲出液、大きさ、炎症や感染、肉芽、壊死組織、ポケットの7項目を点数化する [?]。NPIAPの病期分類は潰瘍の深さと組織の損傷範囲で段階を分ける国際的な分類である。DESIGN-Rは経過の数値的な追跡に、病期分類は深さの把握に向いている。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "DESIGN-R vs NPIAPの病期分類"
+    },
+    {
+      "points": "体圧分散マットレスやクッションは圧力を広い面積に分散させ、骨突出部への圧集中を和らげる用具である。体位変換は同一部位への持続的な圧迫を時間的に断ち切る方法である。用具だけでは圧迫は完全には解消されないため、体位変換と組み合わせることが基本である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "体圧分散用具 vs 体位変換"
+    },
+    {
+      "points": "座位での除圧は坐骨結節にかかる体重を逃がすことが中心で、車椅子用クッションや定期的な持ち上げが用いられる。臥位での除圧は仙骨部や踵部などへの圧迫を逃がすことが中心で、体位変換と体圧分散マットレスが用いられる。体位ごとに圧迫を受ける骨突出部が異なるため、除圧の方法も異なる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6",
+        "SRC10"
+      ],
+      "topic": "座位での除圧 vs 臥位での除圧"
+    },
+    {
+      "points": "保存治療は除圧、局所処置、栄養管理などを組み合わせて創の治癒を促すもので、多くの褥瘡の基本となる。外科治療は筋皮弁などによる再建で、保存治療で治癒しない深い難治性褥瘡、特に坐骨部の褥瘡で検討される。手術後も除圧を怠れば再発するため、外科治療は保存治療に取って代わるものではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC7",
+        "SRC11"
+      ],
+      "topic": "保存治療 vs 外科治療（皮弁再建）"
+    },
+    {
+      "points": "デブリードマンは壊死組織を除去して創面を清浄化し、肉芽形成を促す処置である。保存的局所治療は湿潤環境を保ちながら創の自然治癒を待つ方法である。壊死組織が多い場合はデブリードマンが優先され、壊死組織がなく肉芽が良好な場合は保存的局所治療が中心になる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "デブリードマン vs 保存的局所治療"
+    },
+    {
+      "points": "Bradenスケールは知覚、湿潤、活動性、可動性、栄養、摩擦とずれの項目で褥瘡発生リスクを数値化する評価法である [?]。臨床判断のみによる評価は経験に依存し、見落としが生じやすい。リスク評価尺度を用いることで、予防の対象者を客観的に選び出し、予防策を早期に開始できる。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "Bradenスケールによるリスク評価 vs 臨床判断のみ"
+    },
+    {
+      "points": "感染を伴わない褥瘡は除圧と局所処置が中心で、抗菌薬は原則として不要である。感染を伴う褥瘡では発赤、熱感、腫脹、膿性滲出液、発熱などの徴候があり、創培養や全身状態の評価を行い、必要に応じて抗菌薬を用いる。感染の有無で治療方針が大きく変わる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "感染を伴う褥瘡 vs 感染を伴わない褥瘡"
+    },
+    {
+      "points": "褥瘡は治癒後も同じ部位に再発しやすく、脊髄損傷者では再発した褥瘡の多くが前回と同じ部位に生じることが報告されている。治癒は一時的な回復であり、除圧と皮膚観察をやめれば再発する。治癒後も予防を続けることが、再発を防ぐうえで重要である。",
+      "sourceIds": [
+        "SRC7"
+      ],
+      "topic": "褥瘡の治癒 vs 再発"
+    },
+    {
+      "points": "骨髄炎を合併した褥瘡は潰瘍が骨まで達し、骨の感染を伴う状態で、長期の抗菌薬や外科的処置が必要になることがある。骨に達していない褥瘡は皮膚や軟部組織の損傷にとどまる。潰瘍が深く骨に触れる場合は骨髄炎を疑い、画像検査などで評価する [?]。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "骨髄炎を合併した褥瘡 vs 骨に達していない褥瘡"
+    }
+  ],
+  "eraConsiderations": [
+    "第112回（2018年）出題時、褥瘡の国際ガイドラインは2014年版が最新であったが、座位で坐骨結節部に褥瘡が生じるという基本的な考え方は2019年版・2026年版でも変わらず、本問の正答は変わらない。",
+    "坐骨部・仙骨部・大転子部といった体位別の好発部位の考え方は、出題当時から現在まで変わっていない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Pressure Ulcer Guideline (International Guideline, 2019 / 2026 editions)",
+      "url": "https://www.epuap.org/pu-guidelines/",
+      "publisher": "European Pressure Ulcer Advisory Panel (EPUAP)",
+      "kind": "guideline",
+      "points": "EPUAP公式の国際ガイドライン紹介ページ。2019年版はEPUAP・NPIAP・PPPIAの共同で、14の関連団体、168人の専門家、699人のステークホルダー、1200人超の患者・介護者が参加して作成された。予防と治療の推奨、エビデンスの批判的吟味、実施上の考慮を含む。2026年版の全章が無料公開されている。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Pressure ulcers: prevention and management (CG179)",
+      "url": "https://www.nice.org.uk/guidance/cg179",
+      "publisher": "National Institute for Health and Care Excellence (NICE)",
+      "kind": "guideline",
+      "points": "NICEガイドラインCG179「Pressure ulcers: prevention and management」。リスク評価、予防、治療を対象とし、移動が大きく制限された人を高リスクとして挙げる。2018年11月に最終確認され、推奨を変更する新たなエビデンスは見つかっていない。"
+    },
+    {
+      "id": "SRC3",
+      "title": "一般社団法人 日本褥瘡学会",
+      "url": "https://www.jspu.org/",
+      "publisher": "日本褥瘡学会",
+      "kind": "society",
+      "points": "日本褥瘡学会公式サイト。褥瘡予防・管理ガイドライン第5版（補訂）の掲載を2023年7月に告知している。学会の認定制度や在宅褥瘡セミナーなどの情報も掲載。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Preventing Pressure Ulcers in Hospitals: A Toolkit for Improving Quality of Care",
+      "url": "https://www.ahrq.gov/patient-safety/settings/hospital/resource/pressureulcer/tool/pu1.html",
+      "publisher": "Agency for Healthcare Research and Quality (AHRQ)",
+      "kind": "official",
+      "points": "AHRQの褥瘡予防ツールキット。Bradenスケールを用いたリスクのある患者の特定と紹介体制に言及。米国では年間250万人に褥瘡が生じ、費用は年間91〜116億ドル、1件あたり約2万〜15万ドルとされる。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Spinal cord injury (fact sheet)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/spinal-cord-injury",
+      "publisher": "World Health Organization (WHO)",
+      "kind": "official",
+      "points": "WHOファクトシート「Spinal cord injury」。脊髄損傷は外傷や腫瘍・変性・血管性疾患などで生じ、損傷レベル以下の感覚・運動機能の完全または不完全な喪失を来す。二次合併症として褥瘡、尿路感染症、深部静脈血栓症などが挙げられている。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Biomechanical modeling to prevent ischial pressure ulcers",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24873863/",
+      "publisher": "Journal of Biomechanics",
+      "kind": "primary",
+      "points": "Luboz et al.「Biomechanical modeling to prevent ischial pressure ulcers」(J Biomech 2014;47:2231-2236)。坐骨部褥瘡は殿部軟部組織が骨突出部で圧迫されることで生じ、対麻痺者における主要な公衆衛生上の問題である。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Characteristics of recurrent pressure ulcers in veterans with spinal cord injury",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19264047/",
+      "publisher": "The Journal of Spinal Cord Medicine",
+      "kind": "primary",
+      "points": "Bates-Jensen et al.「Characteristics of recurrent pressure ulcers in veterans with spinal cord injury」(J Spinal Cord Med 2009;32:34-42)。脊髄損傷の退役軍人における褥瘡再発の記述的研究。再発した褥瘡の63%が直近の褥瘡と同じ部位に生じた。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Prevention and Treatment of Pressure Ulcers/Injuries: Clinical Practice Guideline",
+      "url": "https://internationalguideline.com/",
+      "publisher": "EPUAP / NPIAP / PPPIA",
+      "kind": "guideline",
+      "points": "国際ガイドライン公式サイト。Prevention and Treatment of Pressure Ulcers/Injuries: Clinical Practice Guidelineは2009年からEPUAP・NPIAP・PPPIAが関連団体と共同で作成しており、3団体が同ガイドラインのcustodiansである。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Pressure sore prevention for the wheelchair-bound spinal injury patient",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7375126/",
+      "publisher": "Paraplegia (Spinal Cord)",
+      "kind": "primary",
+      "points": "Ferguson-Pell et al.「Pressure sore prevention for the wheelchair-bound spinal injury patient」(Paraplegia 1980;18:42-51)。坐骨結節下の圧を測定する方法と、脊髄損傷600例の記録に基づく座位姿勢・運動頻度の測定法を報告。"
+    },
+    {
+      "id": "SRC10",
+      "title": "Measuring the effect of incremental angles of wheelchair tilt on interface pressure among individuals with spinal cord injury",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21242997/",
+      "publisher": "Spinal Cord",
+      "kind": "primary",
+      "points": "Giesbrecht et al.「Measuring the effect of incremental angles of wheelchair tilt on interface pressure among individuals with spinal cord injury」(Spinal Cord 2011;49:827-831)。車椅子のチルト角度を段階的に増やすことで、坐骨結節と仙骨における界面圧が相対的に低下することを計測した。"
+    },
+    {
+      "id": "SRC11",
+      "title": "A Descriptive, Retrospective Study of Using an Oblique Downward-design Gluteus Maximus Myocutaneous Flap for Reconstruction of Ischial Pressure Ulcers",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29584611/",
+      "publisher": "Ostomy Wound Management",
+      "kind": "primary",
+      "points": "Chou et al.「A Descriptive, Retrospective Study of Using an Oblique Downward-design Gluteus Maximus Myocutaneous Flap for Reconstruction of Ischial Pressure Ulcers」(Ostomy Wound Manage 2018;64:40-44)。坐骨部褥瘡22例の再建。20例が対麻痺、6例が再発性坐骨部潰瘍であった。"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

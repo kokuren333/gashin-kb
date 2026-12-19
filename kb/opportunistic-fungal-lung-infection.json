@@ -1,0 +1,530 @@
+{
+  "conceptId": "opportunistic-fungal-lung-infection",
+  "nameJa": "日和見真菌性肺感染症（肺アスペルギルス症・ニューモシスチス肺炎）",
+  "nameEn": "Opportunistic Fungal Lung Infection",
+  "questionIds": [
+    "medical-119-A-034"
+  ],
+  "sections": [
+    {
+      "type": "definition_system",
+      "title": "アスペルギルス症の病型と日和見真菌の全体像",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "Aspergillus属は環境中に広く存在する糸状菌で、胞子の吸入により感染する。アスペルギルス症は侵襲性、慢性（慢性肺アスペルギルス症）、腐生性（アスペルギローマ）、アレルギー性の3つの主要な病型に大別される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "侵襲性肺アスペルギルス症は、長期の好中球減少、同種造血幹細胞移植、臓器移植、遺伝性・後天性免疫不全、副腎皮質ステロイド使用などの高度免疫不全状態の患者に生じる、生命を脅かす感染症である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "慢性肺アスペルギルス症は、免疫がほぼ正常で既存の肺疾患をもつ患者に生じ、3か月以上にわたって持続する空洞性病変を特徴とする。最も多い病型は慢性空洞性肺アスペルギルス症である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "アレルギー性気管支肺アスペルギルス症は、喘息や嚢胞性線維症などを素因としてAspergillusに対するアレルギー反応で生じる病態であり、真菌による組織侵襲を伴わない点で侵襲性・慢性肺アスペルギルス症と異なる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "Candida属は皮膚・消化管の常在性酵母様真菌であり、呼吸器検体から分離されても通常は定着を意味し、治療を要しない。肺カンジダ症はまれで、診断には組織での菌体証明が必要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cpa_diagnosis",
+      "title": "慢性肺アスペルギルス症の診断",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "慢性肺アスペルギルス症の診断には、胸部画像で1個以上の空洞（真菌球の有無を問わない）または結節を認めること、Aspergillus感染の直接的証拠（生検の顕微鏡所見・培養）またはAspergillusに対する免疫学的反応があること、他の診断が除外されること、のすべてが3か月以上にわたって存在することが必要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "単純アスペルギローマは、単一の肺空洞内に真菌球が1個ある病態で、症状は軽微かなく、3か月以上の観察で画像上の進行を認めない。免疫正常に近い患者にみられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "慢性空洞性肺アスペルギルス症は、1個以上の肺空洞（壁の厚薄は問わず）にアスペルギローマや不規則な腔内物質を伴うことがあり、有意な呼吸器症状・全身症状と明らかな画像進行（新規空洞、空洞周囲浸潤の増悪、線維化の進行）を3か月以上の観察で認める。未治療では慢性線維化性肺アスペルギルス症へ進行しうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "慢性肺アスペルギルス症の患者の90%超でAspergillus抗体（沈降抗体）が上昇している。血清学的検査は慢性肺アスペルギルス症の診断を支持する重要な手がかりである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "慢性肺アスペルギルス症は結核後の空洞、慢性閉塞性肺疾患、気管支拡張症などの既存肺疾患に合併しやすく、喀血をきたすことが多い。喀血は治療失敗や抗真菌薬耐性の徴候でもありうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "ipa_diagnosis",
+      "title": "侵襲性肺アスペルギルス症の診断検査",
+      "statements": [
+        {
+          "id": "C11",
+          "text": "侵襲性肺アスペルギルス症が疑われる場合は、胸部X線の所見にかかわらず胸部CTを行うことが推奨される。造影は病変が大血管に近接する場合に限って用いる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "血清および気管支肺胞洗浄液中のガラクトマンナンは、血液悪性腫瘍や造血幹細胞移植などの特定の高リスク集団において、侵襲性アスペルギルス症の正確なマーカーとして推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "血清（1→3）-β-D-グルカン検査は、高リスク患者における侵襲性アスペルギルス症の診断に推奨されるが、Aspergillusに特異的ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "血清β-D-グルカンは真菌細胞壁の成分であり、アスペルギルス症、ニューモシスチス肺炎、カンジダ症など複数の深在性真菌症で上昇しうる非特異的マーカーである。軽度の上昇だけでは菌種は特定できない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "組織・体液検体は、病理組織・細胞診と培養の両方に十分量を同時に提出する。分離菌株の増殖が非定型的であったり耐性が懸念されたりする場合は、分子学的方法による種同定を用いる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "侵襲性肺アスペルギルス症が疑われる患者では気管支鏡と気管支肺胞洗浄が推奨される。重度の低酸素血症や出血など重大な合併症がある場合は施行できないこともある。洗浄液は通常培養・細胞診に加え、ガラクトマンナンなどの非培養法にも送る。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "aspergillosis_treatment",
+      "title": "アスペルギルス症の治療",
+      "statements": [
+        {
+          "id": "C17",
+          "text": "侵襲性肺アスペルギルス症の一次治療はボリコナゾールである。強く疑われる場合は診断評価の完了を待たずに早期に抗真菌治療を開始する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "侵襲性肺アスペルギルス症の治療は最低6〜12週間継続する。期間は免疫抑制の程度・期間、病変部位、改善の有無によって決まる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "エキノキャンディンは侵襲性アスペルギルス症のサルベージ治療では有効だが、一次治療の単剤療法としては推奨されない。代替一次治療はリポソーム化アムホテリシンBまたはイサブコナゾールである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "単純アスペルギローマは、技術的に可能であれば外科的切除が推奨され、胸腔鏡下手術が望ましい。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "慢性空洞性肺アスペルギルス症には長期の経口抗真菌治療が推奨され、全身状態と呼吸器症状の改善、喀血の抑制、進行の防止を図る。アゾールの血中濃度、薬物相互作用、毒性を注意深く監視する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pcp",
+      "title": "ニューモシスチス肺炎",
+      "statements": [
+        {
+          "id": "C22",
+          "text": "ニューモシスチス肺炎はPneumocystis jiroveciiによる日和見真菌感染症で、HIV感染者ではCD4陽性T細胞数200/μL未満またはCD4割合14%未満で発症リスクが特に高い。臓器移植、血液悪性腫瘍、副腎皮質ステロイドや免疫抑制薬の使用もリスク因子である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "HIV感染者に伴うニューモシスチス肺炎は、発熱、呼吸困難、乾性咳嗽が数週間かけて進行する亜急性の経過をとる。HIV感染のない免疫不全者では数日で急速に進行し、死亡率が高く入院期間が長い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "胸部X線では両側びまん性の肺門周囲浸潤が特徴的だが、20〜30%の患者では胸部X線は正常である。CTではすりガラス影がみられ、正常CTは陰性予測値が高い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "Pneumocystis jiroveciiは通常の真菌培養では培養できないため、確定診断には誘発喀痰、気管支肺胞洗浄液、組織における菌体の証明（染色・細胞診・組織診、またはPCR）が必要である。誘発喀痰が陰性なら気管支肺胞洗浄を行う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "血清（1,3）-β-D-グルカンとLDHの上昇は非特異的だが、ニューモシスチス肺炎の診断を支持する。低酸素血症は本症の特徴的所見で、肺胞気-動脈血酸素分圧較差の開大を伴う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "ニューモシスチス肺炎の第一選択治療はトリメトプリム・スルファメトキサゾール（TMP 15〜20 mg/kg/日、SMX 75〜100 mg/kg/日）で、HIV感染者では21日間投与する。室内気でPaO2 70 mmHg未満または肺胞気-動脈血酸素分圧較差35 mmHg以上の中等症〜重症では、プレドニゾンを治療開始72時間以内に併用する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "ニューモシスチス肺炎の一次予防は、HIV感染者でCD4陽性T細胞数200/mm3未満の場合にトリメトプリム・スルファメトキサゾールで行う。抗レトロウイルス治療でCD4数が200/mm3以上を3か月以上維持できれば予防を中止できる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "differentials",
+      "title": "鑑別：クリプトコックス症・アレルギー性気管支肺真菌症",
+      "statements": [
+        {
+          "id": "C29",
+          "text": "クリプトコックス症はCryptococcus属の胞子を吸入して発症し、肺では肺炎様の病像（咳嗽、発熱、胸痛、体重減少）を呈し、胸部X線で肺結節や肺門リンパ節腫大を認めることがある。重症化すると中枢神経へ播種し髄膜脳炎を起こす。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "クリプトコックス症の診断は培養がゴールドスタンダードであり、髄液・血漿・血清中のクリプトコックス抗原検査は迅速診断やHIV感染者における早期・無症候性感染の検出に有用である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "無症候性・軽症〜中等症の肺クリプトコックス症の推奨治療はフルコナゾールである。重症の肺感染症や中枢神経感染症では、アムホテリシンBとフルシトシンの併用が初期治療として望ましい。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "アレルギー性気管支肺アスペルギルス症の診断には、改訂ISHAM基準で、喘息などの素因または適合する臨床・画像所見に加え、Aspergillus fumigatus特異的IgE 0.35 kUA/L以上と血清総IgE 500 IU/mL以上が必須であり、さらにA. fumigatus特異的IgG陽性、血中好酸球500/μL以上、ABPAに合致する画像所見のうち2つ以上を満たすことが必要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "アレルギー性気管支肺アスペルギルス症の治療は副腎皮質ステロイドとイトラコナゾールの投与を中心とする。抗真菌薬単独ではなく、炎症を抑えるステロイドが治療の柱である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "case_reading",
+      "title": "症例の読み方（第119回A-034）",
+      "statements": [
+        {
+          "id": "C34",
+          "text": "第119回A-034は、2年間にわたる労作時呼吸困難・咳嗽、数日前からの血痰、著明な低体重、喀痰からの糸状菌検出、抗酸菌塗抹陰性という慢性の経過であり、慢性肺アスペルギルス症の像に合致する。結核との鑑別では抗酸菌塗抹陰性が参考になるが、培養結果も含めた除外が必要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C35",
+          "text": "同症例の胸部CTにおける空洞・真菌球の有無は別冊画像で確認できていないため、単純アスペルギローマか慢性空洞性肺アスペルギルス症かの区別はこのKBでは確定できない [?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "慢性肺アスペルギルス症は免疫がほぼ正常な既存肺疾患患者に3か月以上かけて進行する空洞性病変。侵襲性は高度免疫不全者に急性〜亜急性に発症し、組織侵襲を伴う。経過の長さと宿主の免疫状態が最大の区別点である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "慢性肺アスペルギルス症 vs 侵襲性肺アスペルギルス症"
+    },
+    {
+      "points": "単純アスペルギローマは単一空洞内の真菌球で症状は軽微〜なく3か月以上進行なし。慢性空洞性は複数空洞のこともあり、有意な症状と画像進行を伴う。治療も単純は外科切除、慢性空洞性は長期経口抗真菌薬と異なる。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "単純アスペルギローマ vs 慢性空洞性肺アスペルギルス症"
+    },
+    {
+      "points": "慢性肺アスペルギルス症の真菌球は菌糸の塊が空洞内にできたものである。侵襲性でみられるair crescentは梗塞した肺組織が空洞化したもので、真菌性肺隔離と呼ぶのが適切とされる。背景の免疫状態と経過で区別する。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "アスペルギローマ vs 侵襲性肺アスペルギルス症のair crescent"
+    },
+    {
+      "points": "アスペルギルス症は糸状菌が培養で検出され、空洞・真菌球を形成する。ニューモシスチス肺炎は通常培養できず、両側びまん性すりガラス影と低酸素血症が主体で、宿主はCD4 200未満のHIV感染者などが中心である。β-D-グルカン上昇は両者でみられ区別には使えない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "アスペルギルス症 vs ニューモシスチス肺炎"
+    },
+    {
+      "points": "喀痰からAspergillusが分離されれば慢性・侵襲性アスペルギルス症の手がかりになる。一方、喀痰からのCandida分離は通常は定着であり、肺カンジダ症はまれで組織証明が必要である。同じ「喀痰から真菌が検出」でも意味が正反対である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC7"
+      ],
+      "topic": "アスペルギルス症 vs カンジダ症：喀痰培養陽性の意味"
+    },
+    {
+      "points": "アスペルギルスは糸状菌で空洞・真菌球を形成する。クリプトコックスは酵母様真菌で、肺では結節・肺門リンパ節腫大を呈し、診断は培養とクリプトコックス抗原検査による。治療もアスペルギルス症はボリコナゾール中心、肺クリプトコックス症はフルコナゾール中心と異なる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "アスペルギルス症 vs クリプトコックス症"
+    },
+    {
+      "points": "侵襲性・慢性肺アスペルギルス症は真菌の増殖・組織侵襲による感染症である。ABPAは真菌に対するアレルギー反応で、喘息を素因とし、総IgE上昇・特異的IgE陽性・好酸球増多が診断の柱となり、治療の中心はステロイドである。ABPAでは組織侵襲はない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ],
+      "topic": "アスペルギルス症 vs アレルギー性気管支肺アスペルギルス症"
+    },
+    {
+      "points": "β-D-グルカンはアスペルギルス症・ニューモシスチス肺炎・カンジダ症など複数の真菌症で上昇する非特異的マーカーである。ガラクトマンナンはAspergillus細胞壁成分で、高リスク集団では侵襲性アスペルギルス症のより特異的なマーカーである。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "β-D-グルカン vs ガラクトマンナン"
+    },
+    {
+      "points": "両者とも慢性経過の喀血・空洞をきたす。結核では喀痰抗酸菌塗抹・培養・PCRが陽性になる。アスペルギルス症では抗酸菌検査が陰性で、喀痰培養で糸状菌が検出され、Aspergillus抗体が上昇する。ただし抗酸菌塗抹陰性だけでは結核は除外できない。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "喀血＋空洞性病変：慢性肺アスペルギルス症 vs 肺結核"
+    },
+    {
+      "points": "一次治療はボリコナゾールが第一選択で、最低6〜12週間継続する。エキノキャンディン単剤は一次治療に推奨されず、サルベージ治療での位置づけである。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "ボリコナゾール vs エキノキャンディン単剤：侵襲性肺アスペルギルス症の一次治療"
+    },
+    {
+      "points": "室内気でPaO2 70 mmHg未満または肺胞気-動脈血酸素分圧較差35 mmHg以上の中等症〜重症では、TMP-SMXに加えてプレドニゾンを72時間以内に併用する。軽症ではステロイド併用は不要である。第115回F-066の症例はPaO2 58、A-a較差約48 Torrで重症に当たる。",
+      "sourceIds": [
+        "SRC4",
+        "SRC9"
+      ],
+      "topic": "ニューモシスチス肺炎の重症度とステロイド併用"
+    },
+    {
+      "points": "HIV関連は数週間かけて進行する亜急性経過で、CD4 200未満が典型である。非HIV関連（移植、血液悪性腫瘍、ステロイド使用など）は数日で急速に進行し、死亡率が高い。経過の速さと宿主背景が異なる。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "ニューモシスチス肺炎：HIV関連 vs 非HIV関連"
+    },
+    {
+      "points": "ABPAはA. fumigatus特異的IgE 0.35 kUA/L以上と総IgE 500 IU/mL以上が必須項目である。慢性肺アスペルギルス症ではAspergillus抗体（沈降抗体）が90%超で陽性になるが、IgE上昇や好酸球増多は必須ではない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC6"
+      ],
+      "topic": "ABPAの診断：総IgE・特異的IgE必須 vs 慢性肺アスペルギルス症の沈降抗体"
+    },
+    {
+      "points": "Sabouraud寒天培地で糸状菌が検出されればAspergillusをはじめとする糸状菌症を疑う手がかりになる。Candidaは酵母様真菌で、呼吸器検体からの分離は定着であることが多く、培養陽性だけで肺カンジダ症とは診断しない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC7"
+      ],
+      "topic": "喀痰培養陽性の解釈：Aspergillus vs Candida"
+    }
+  ],
+  "eraConsiderations": [
+    "第119回（2025年）A-034の出題時点で、IDSAアスペルギルス症ガイドライン2016とESCMID/ERS慢性肺アスペルギルス症ガイドライン2016が診断・治療の標準的根拠であり、内容は現在も大きく変わっていない。",
+    "アレルギー性気管支肺アスペルギルス症の診断基準は2013年のISHAM基準から2024年に改訂され、総IgEの必須閾値が1,000 IU/mLから500 IU/mLに引き下げられた。第119回出題時点では改訂基準が現行である。",
+    "ニューモシスチス肺炎の重症度分類（PaO2 70 mmHg未満またはA-a較差35 mmHg以上で中等症〜重症、ステロイド併用）は、米国NIH日和見感染症ガイドラインで長く一貫しており、第115回F-066の解説と整合する。",
+    "β-D-グルカン検査はわが国で保険収載され広く用いられているが、Aspergillus特異的ではなく、複数の深在性真菌症で上昇する非特異的マーカーである点はガイドラインでも一貫している。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Practice Guidelines for the Diagnosis and Management of Aspergillosis: 2016 Update by the Infectious Diseases Society of America",
+      "url": "https://www.idsociety.org/practice-guideline/aspergillosis/",
+      "publisher": "Infectious Diseases Society of America",
+      "kind": "guideline",
+      "points": "アスペルギルス症の3病型（侵襲性・慢性・腐生性、アレルギー性）、侵襲性肺アスペルギルス症のCT・ガラクトマンナン・β-D-グルカン・BALによる診断、ボリコナゾール一次治療と6〜12週間の治療期間、エキノキャンディン単剤は一次治療に非推奨、ABPAの治療"
+    },
+    {
+      "id": "SRC2",
+      "title": "Chronic pulmonary aspergillosis: rationale and clinical guidelines for diagnosis and management",
+      "url": "https://publications.ersnet.org/content/erj/47/1/45",
+      "publisher": "European Respiratory Society / European Society of Clinical Microbiology and Infectious Diseases",
+      "kind": "guideline",
+      "points": "慢性肺アスペルギルス症の診断基準（空洞・真菌球または結節＋直接証拠または免疫反応＋他疾患除外、すべて3か月以上）、単純アスペルギローマ・慢性空洞性・慢性線維化性の定義、Aspergillus抗体90%超陽性、単純アスペルギローマの外科切除、慢性空洞性の長期経口抗真菌治療、喀血"
+    },
+    {
+      "id": "SRC3",
+      "title": "Clinical Overview of Cryptococcosis",
+      "url": "https://www.cdc.gov/cryptococcosis/hcp/clinical-overview/index.html",
+      "publisher": "Centers for Disease Control and Prevention",
+      "kind": "official",
+      "points": "クリプトコックス症の病因（胞子吸入、C. neoformans / C. gattii）、肺症状と肺結節・肺門リンパ節腫大、培養がゴールドスタンダード、クリプトコックス抗原検査、軽症〜中等症の肺感染症はフルコナゾール、重症・中枢神経はアムホテリシンB＋フルシトシン"
+    },
+    {
+      "id": "SRC4",
+      "title": "Pneumocystis jirovecii Pneumonia",
+      "url": "https://www.msdmanuals.com/professional/pulmonary-disorders/pneumonia/pneumocystis-jirovecii-pneumonia",
+      "publisher": "MSD Manual Professional Edition",
+      "kind": "review",
+      "points": "ニューモシスチス肺炎の疫学（CD4 200未満）、亜急性経過と乾性咳嗽、両側びまん性浸潤と20〜30%の胸部X線正常例、培養不能で菌体証明による確定診断、β-D-グルカン・LDH上昇は非特異的、TMP-SMX第一選択とPaO2 70未満・A-a較差35以上でのステロイド併用"
+    },
+    {
+      "id": "SRC5",
+      "title": "Guidelines for the Prevention and Treatment of Opportunistic Infections in Adults and Adolescents with HIV: Table 1. Antimicrobial Prophylaxis to Prevent First Episode of Opportunistic Infection",
+      "url": "https://clinicalinfo.hiv.gov/sites/clinicalinfo/files/guidelines/documents/adult-adolescent-oi/primary-prophylaxis-adult-adolescent-oi.pdf",
+      "publisher": "National Institutes of Health (ClinicalInfo.HIV.gov)",
+      "kind": "guideline",
+      "points": "ニューモシスチス肺炎の一次予防：CD4 200/mm3未満でTMP-SMX、CD4 200以上が3か月続けば中止可、TMP-SMXが第一選択薬"
+    },
+    {
+      "id": "SRC6",
+      "title": "Revised International Society for Human and Animal Mycology (ISHAM)-ABPA working group consensus criteria for diagnosing allergic bronchopulmonary aspergillosis (ABPA)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10991853/table/TB1/",
+      "publisher": "International Society for Human and Animal Mycology (via PMC)",
+      "kind": "primary",
+      "points": "ABPA改訂診断基準：素因（喘息・嚢胞性線維症・COPD・気管支拡張症）、必須項目としてA. fumigatus特異的IgE 0.35 kUA/L以上と血清総IgE 500 IU/mL以上、その他項目（特異的IgG陽性、血中好酸球500/μL以上、ABPAに合致する画像所見）のうち2つ、高吸収粘液は病理学的特徴"
+    },
+    {
+      "id": "SRC7",
+      "title": "Diagnostic Approaches to Invasive Candidiasis: Challenges and New Perspectives",
+      "url": "https://link.springer.com/article/10.1007/s11046-025-01035-4",
+      "publisher": "Mycopathologia (Springer Nature)",
+      "kind": "review",
+      "points": "侵襲性カンジダ症の診断：血液培養がゴールドスタンダードだが感度は限定的、肺カンジダ症はまれで胸腔・縦隔の関与が認められる、呼吸器検体からのCandida分離は通常は定着を意味する"
+    },
+    {
+      "id": "SRC8",
+      "title": "IDSA guidelines for aspergillosis",
+      "url": "https://www.jstage.jst.go.jp/article/jsmm/52/0/52_0_5/_article/-char/en",
+      "publisher": "Japanese Society for Medical Mycology (J-STAGE)",
+      "kind": "review",
+      "points": "IDSAガイドラインの要約：侵襲性アスペルギルス症の一次治療はボリコナゾール、単一アスペルギローマは外科切除、慢性肺アスペルギルス症は長期薬物治療、ABPAの治療はイトラコナゾールと副腎皮質ステロイド"
+    },
+    {
+      "id": "SRC9",
+      "title": "Guidelines for Prevention and Treatment of Opportunistic Infections in HIV-Infected Adults and Adolescents: Treatment of AIDS-Associated Opportunistic Infections (Pneumocystis Pneumonia)",
+      "url": "https://archive.org/download/aidsinfo.nih.gov/aidsinfo.nih.gov/contentfiles/lvguidelines/glchunk/glchunk_355.pdf",
+      "publisher": "National Institutes of Health / CDC / HIV Medicine Association / IDSA",
+      "kind": "guideline",
+      "points": "ニューモシスチス肺炎の治療：TMP-SMX（TMP 15〜20 mg/kg/日、SMX 75〜100 mg/kg/日）21日間、中等症〜重症（PaO2 70 mmHg未満またはA-a較差35 mmHg超）ではプレドニゾン（40 mg 1日2回×5日→40 mg/日×5日→20 mg/日×11日）を72時間以内に併用、二次予防はTMP-SMX DS 1錠/日"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; 2026-12-19)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

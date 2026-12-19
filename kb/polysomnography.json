@@ -1,0 +1,211 @@
+{
+  "conceptId": "polysomnography",
+  "nameJa": "ポリソムノグラフィ",
+  "nameEn": "Polysomnography",
+  "questionIds": [
+    "medical-111-B-009"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "ポリソムノグラフィの概要",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "ポリソムノグラフィ（PSG）は、睡眠中の複数の生体信号を同時に記録し、睡眠の量・質、呼吸異常、神経活動異常、四肢運動、不整脈などを評価する検査である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "標準的なPSGでは、脳波、眼球運動、下顎筋電図、呼吸気流、胸腹部の呼吸運動、血中酸素飽和度（SpO2）、体位、下肢筋電図、心電図などを記録する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "PSGに含まれる主な測定項目",
+      "statements": [
+        {
+          "id": "C3",
+          "text": "脳波は睡眠段階および覚醒反応の判定に用いられるため、PSGに含まれる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "筋電図は、下顎筋電図による睡眠段階評価や、下肢筋電図による睡眠中の周期性四肢運動の検出に用いられるため、PSGに含まれる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "心電図はPSGで記録され、睡眠中の不整脈の検出に利用される。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "SpO2は指先のセンサで測定され、睡眠中の呼吸異常の評価に用いられるため、PSGに含まれる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "血圧は、2017年当時のAASM Scoring Manual Version 2.4の技術仕様と日本睡眠学会の標準的PSG項目の公開説明で、標準的PSGの基本記録項目として列挙されておらず、この問題の選択肢ではPSGに含まれない項目に該当する。ただし、血圧は標準PSGで一律に測定禁止という意味ではなく、目的に応じてPSG中に追加測定されることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "PSGは、呼吸気流・呼吸努力・酸素化・睡眠段階などを同時に評価できるため、包括的な睡眠評価でOSAが疑われる成人の標準的な診断検査である。合併症のない成人で、中等症〜重症OSAのリスクを示す症状・所見があり、技術的に適切な機器を用いる場合には、PSGまたはHSATを選択できる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "重大な心肺疾患、神経筋疾患に伴う呼吸筋力低下の可能性、覚醒時低換気または睡眠関連低換気の疑い、慢性オピオイド使用、脳卒中歴、重度の不眠がある成人では、OSAが疑われてもHSATよりPSGを用いる。単回のHSATが陰性、判定不能、または技術的に不十分な場合も、OSA診断のためPSGを行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "HSATのうち、脳波・眼球運動・筋電図などの標準的な睡眠段階判定信号を通常記録しない機器では、睡眠時間と覚醒時間を直接判定できず、記録時間を分母として呼吸イベントを評価する制約がある。この制約をHSAT全体に一律には適用せず、睡眠段階信号を備えた機器や測定仕様は個別に確認する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "脳波",
+      "points": "脳波は睡眠段階および覚醒反応を判定するPSGの基本信号であり、含まれる。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "筋電図",
+      "points": "筋電図は下顎および下肢から記録され、睡眠段階の評価や周期性四肢運動の検出に用いられるため、含まれる。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "心電図",
+      "points": "心電図はPSGで記録され、睡眠中の不整脈を検出するため、含まれる。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "SpO2",
+      "points": "SpO2は睡眠中の酸素化を評価し、無呼吸・低呼吸などの呼吸異常の検出に用いられるため、含まれる。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "血圧",
+      "points": "血圧は2017年当時のAASM Scoring Manual Version 2.4の技術仕様と日本睡眠学会の標準項目の公開説明で、標準PSGの基本記録項目として列挙されておらず、本問ではPSGに含まれない。ただし、PSG中の携帯型血圧測定を扱った研究があり、目的に応じた追加測定まで否定するものではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3",
+        "SRC4",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "PSGと在宅睡眠時無呼吸検査（HSAT）",
+      "points": "PSGは睡眠段階を含む多項目の生理信号を記録するのに対し、脳波・眼球運動・筋電図などの標準的な睡眠段階判定信号を通常記録しないHSAT機器では、睡眠と覚醒を直接判定できず、記録時間を用いる制約がある。",
+      "sourceIds": [
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "HSATの適用条件とPSGへの切替",
+      "points": "HSATは、包括的な睡眠評価後に中等症〜重症OSAのリスクが高い、合併症のない成人で、技術的に適切な機器を使用する場合に選択肢となる。重大な心肺疾患、神経筋疾患による呼吸筋力低下の可能性、低換気、慢性オピオイド使用、脳卒中歴、重度の不眠ではPSGを優先し、単回HSATが陰性・判定不能・技術的不十分ならPSGを行う。",
+      "sourceIds": [
+        "SRC2"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第111回は2017年の出題であり、同年のAASM成人閉塞性睡眠時無呼吸診断ガイドラインでは、PSGは標準的診断検査と位置づけられていた。",
+    "出題時点の技術基準については、AASM Scoring Manual Version 2.4が2017年4月1日に公開され、同年10月1日までに認定施設へ実装する扱いだった。公開されている改訂概要では技術・デジタル仕様の更新が確認できるが、全章本文の無料公開は確認できないため、血圧を標準基本項目に含めないという判断は、同版の公開説明と日本睡眠学会の標準項目列挙に基づく問題選択肢レベルの限定である。",
+    "現行についてAASM公式ページで確認できるのは、2023年2月公開のScoring Manual Version 3で、2023年12月31日までに認定施設へ実装する扱いである。Version 3の公開改訂概要は心拍数の記録・報告など一部の変更を示すが、血圧を標準PSG必須項目へ追加したことは確認できず、Version 3全本文は今回の公開取得範囲では確認できなかった。したがって、2017年と現行の細部の完全同一性は断定しない。",
+    "日本睡眠学会の現在公開されている解説ページでは、PSGの測定項目として脳波、筋電図、眼球運動、呼吸関連信号、SpO2、心電図などが説明されている。ページ上に明確な改訂日が示されていないため、細部の測定仕様が第111回当時から変更されていないことまでは断定しない。",
+    "AASMの2017年診断ガイドライン本文は取得・確認でき、HSATを選択できる成人の条件、PSGを優先する例外、単回HSAT後のPSG移行を確認した。AASM睡眠スコアリングマニュアルVersion 3の最新版全文は今回の公開取得範囲では確認できないため、記録項目の比較は公開されている改訂概要と学会解説に限定した。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "睡眠障害を診断するための検査：八木朝子",
+      "url": "https://www.jssr.jp/basicofsleepdisorders3",
+      "publisher": "日本睡眠学会",
+      "kind": "society",
+      "points": "PSGの定義、脳波、下顎・下肢筋電図、眼球運動、呼吸気流、胸腹部呼吸運動、SpO2、体位、心電図などの測定項目と用途を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Clinical Practice Guideline for Diagnostic Testing for Adult Obstructive Sleep Apnea: An American Academy of Sleep Medicine Clinical Practice Guideline",
+      "url": "https://aasm.org/resources/clinicalguidelines/diagnostic-testing-osa.pdf",
+      "publisher": "American Academy of Sleep Medicine",
+      "kind": "guideline",
+      "points": "成人閉塞性睡眠時無呼吸におけるPSGの標準診断検査としての位置づけ、PSGとHSATの測定項目・適用範囲の違いを支持する。Kapur VK et al. J Clin Sleep Med. 2017;13(3):479-504."
+    },
+    {
+      "id": "SRC3",
+      "title": "AASM Manual for the Scoring of Sleep and Associated Events（公式案内、Version 3）",
+      "url": "https://aasm.org/clinical-resources/scoring-manual/",
+      "publisher": "American Academy of Sleep Medicine",
+      "kind": "society",
+      "points": "PSG・HSATのスコアリング、標準モンタージュ、電極配置、技術・デジタル仕様を扱う公式マニュアルの位置づけ、Version 3の2023年2月公開、2023年12月31日までの認定施設実装を支持する。全文は有料または会員アクセスで、公開ページのみを確認した。"
+    },
+    {
+      "id": "SRC4",
+      "title": "The AASM Manual for the Scoring of Sleep and Associated Events: Summary of Updates in Version 2.4",
+      "url": "https://aasm.org/wp-content/uploads/2017/11/Summary-of-Updates-in-v2.4-FINAL.pdf",
+      "publisher": "American Academy of Sleep Medicine",
+      "kind": "society",
+      "points": "Version 2.4が2017年4月1日に公開され、2017年10月1日までにAASM認定施設で実装する扱いだったこと、および技術・デジタル仕様を含む改訂概要を支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Effects of Ambulatory Blood Pressure Monitoring During Polysomnography on Sleep Indices and EEG Power",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43030901/",
+      "publisher": "Journal of Clinical Medicine（PubMed収載）",
+      "kind": "paper",
+      "points": "PSG中に携帯型血圧測定を追加して実施した研究であり、血圧測定が標準PSGの必須項目でなくても、研究・個別目的で追加測定されうることを支持する。2026年の研究であり、標準技術基準そのものではない。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-10",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

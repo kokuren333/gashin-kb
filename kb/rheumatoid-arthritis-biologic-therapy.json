@@ -1,0 +1,404 @@
+{
+  "conceptId": "rheumatoid-arthritis-biologic-therapy",
+  "nameJa": "関節リウマチの生物学的製剤治療",
+  "nameEn": "Biologic therapy for rheumatoid arthritis",
+  "questionIds": [
+    "medical-112-C-042"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "生物学的製剤の位置づけ",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "関節リウマチ（RA）に対する生物学的疾患修飾性抗リウマチ薬（bDMARD）には、TNF阻害薬、IL-6阻害薬、T細胞共刺激調節薬などがあり、炎症性サイトカインや免疫反応を標的として疾患活動性を抑制する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "抗TNF-α抗体製剤はTNF-αの生理活性を抑制する生物学的製剤であり、RAの炎症・疾患活動性を抑制する目的で用いられる。なお、エタネルセプトは抗TNF-α抗体ではなく、可溶性TNFα/LTα受容体融合タンパク質である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "症例の診断と治療適応判断",
+      "statements": [
+        {
+          "id": "C3",
+          "text": "両側性の中手指節関節・手関節・肘関節の腫脹および圧痛、CRP上昇、RF高値、抗CCP抗体陽性は、既診断のRAにおける活動性炎症性多関節炎を支持する所見である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "この症例では、メトトレキサートを投与・増量しても症状と関節炎が持続し、日常生活動作が障害されているため、csDMARDで効果不十分な中等度以上の活動性RAとしてbDMARD追加を検討する状況である。ただし、実臨床での中等度以上の判定にはDAS28、SDAI、CDAI等の疾患活動性評価を用い、MTXの実投与量、増量後の期間、忍容性、効果を確認する必要がある。設問文にこれらの数値・期間がない場合、症例だけから厳密な活動性区分やMTX最適化の完了を断定してはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC8",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "成人RAでは、MTXは通常6mg/週から開始し、患者の年齢、症状、忍容性および反応に応じて増減するが、16mg/週を超えない。4〜8週間投与しても十分な効果が得られない場合は、2〜4mgずつ増量を検討する。したがって、bDMARD導入判断には、MTXが適切な用量・期間で試行されたか、効果不十分または不耐容・禁忌であるかを確認する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "2024年改訂の日本リウマチ学会推奨9は、csDMARDで効果不十分かつ中等度以上の疾患活動性を有する成人RA患者に対し、TNF阻害薬の併用を推奨している。MTXが使用できない場合またはMTXを含むcsDMARDで効果不十分な場合には、TNF阻害薬単剤投与も条件付きで推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "抗TNF-α製剤の導入と安全性確認",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "本設問では、メトトレキサートの効果不十分後に追加する薬剤として抗TNF-α抗体製剤が適切であり、正答はcである。厚生労働省の第112回医師国家試験正答値表でもC042の正答はcである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "TNF阻害薬は成人RAにおいて、MTXを含むcsDMARDで効果不十分な場合に導入を検討する。インフリキシマブはRAではMTXと併用して使用する。一方、エタネルセプト、アダリムマブ、ゴリムマブ、セルトリズマブ ペゴル、オゾラリズマブは単独使用が可能であり、MTX不耐容・禁忌時には製剤ごとの電子添文とガイドラインに基づき単剤を検討する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3",
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "抗TNF製剤開始前には、結核について問診、胸部画像検査、IGRAまたはツベルクリン反応検査などで感染の有無を確認する。IGRA陰性でも、結核の既往、濃厚曝露歴、胸部画像上の陳旧性結核所見などがあれば、追加評価や結核専門医への相談を行う。潜在性結核が強く疑われる場合は、利益とリスクを評価したうえで、原則として抗結核薬による予防治療を開始してからTNF阻害薬導入を検討する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC13"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "抗TNF製剤開始前にはHBs抗原、HBs抗体、HBc抗体などによりB型肝炎ウイルス感染・既往感染を確認する。HBs抗原陽性例では肝臓専門医と連携し、HBV DNA評価を含めて抗ウイルス療法の要否を判断する。HBs抗原陰性でHBc抗体またはHBs抗体が陽性の既往感染例では、HBV DNA、肝機能およびウイルスマーカーを定期的に監視し、再活性化時には速やかに抗ウイルス治療を検討する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3",
+            "SRC13"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "活動性結核を含む明らかな活動性感染症を有する場合は、TNF阻害薬を開始せず、感染症の治療を優先し、治癒を確認後に導入を再検討する。感染症が疑われるだけの場合は、症状、診察、検査および画像所見で評価して適応を判断するので、活動性結核・明らかな活動性感染症と疑い例を同一の禁忌として扱わない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC13"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "TNF阻害薬の投与禁忌または投与すべきでない状態には、活動性結核を含む重篤な感染症、NYHA III度以上のうっ血性心不全、脱髄疾患またはその既往、製剤成分への過敏症の既往が含まれる。NYHA II度以下の心不全、脱髄疾患を疑う徴候や家族歴、結核既感染・感染疑いは、禁忌と同一ではなく、専門的評価と慎重な判断を要する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC13"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "抗TNF製剤は感染症、結核、B型肝炎再活性化、間質性肺炎、脱髄疾患などに注意して投与する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC13"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "生物学的製剤は通常、疾患活動性を評価しながら治療目標を寛解または低疾患活動性に置き、効果と安全性を継続的に再評価する。2024年推奨では、原則として6か月以内に寛解または低疾患活動性を達成できない場合は次の治療段階を検討する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prognosis",
+      "title": "治療の目的",
+      "statements": [
+        {
+          "id": "C15",
+          "text": "RA治療では、症状の軽減だけでなく、炎症を抑えて関節破壊の進行を抑制し、身体機能と日常生活機能を維持することを目指す。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "設問での判断要点",
+      "statements": [
+        {
+          "id": "C16",
+          "text": "この症例では、HBs抗原・HBs抗体・HBc抗体およびIGRAが陰性で、重篤な感染症を示す所見もなく、抗TNF製剤導入前の重要な感染症スクリーニングが陰性である。ただし、C042に胸部画像所見、結核既往、曝露歴が提示されていないため、実臨床の導入前評価が完全に終了したとは断定できない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC13"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "抗TNF製剤はメトトレキサートなどのcsDMARDと併用することで、csDMARD単独で効果不十分な活動性RAに対する治療選択肢となる。ただし、インフリキシマブではMTX併用が必要であり、他のTNF阻害薬では単剤使用が可能な製剤があるため、薬剤ごとの承認条件を区別する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3",
+            "SRC12"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "contrast",
+      "title": "誤答選択肢との対比",
+      "statements": [
+        {
+          "id": "C18",
+          "text": "アスピリンはRAの疼痛・炎症を一時的に軽減し得るNSAIDで、PMDA添付文書上もRAが効能に含まれる製剤がある。しかし、メトトレキサートで効果不十分な活動性RAに対する疾患修飾治療の次の選択薬ではなく、抗TNF製剤の代替にはならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "コルヒチンの承認効能は痛風発作の緩解・予防および家族性地中海熱であり、RAの活動性を抑えるためにメトトレキサート後へ追加する薬剤ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "シクロホスファミドはアルキル化薬で、悪性腫瘍および治療抵抗性の一部リウマチ性疾患・血管炎などに用いられるが、通常のRAでメトトレキサート不十分時に選択する標準的な追加薬ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "静注免疫グロブリン製剤は、製剤ごとに低・無ガンマグロブリン血症、重症感染症、免疫性血小板減少症、川崎病急性期などが主な効能であり、通常の活動性RAに対するメトトレキサート後の標準的追加治療ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "NSAIDは主として疼痛軽減目的、副腎皮質ステロイドは早期RAなどで短期間の補助療法として用いられる。一方、bDMARDは疾患活動性を抑え、関節破壊進行抑制を目指す疾患修飾治療である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "アスピリン",
+      "points": "アスピリンはRAの疼痛・炎症を一時的に軽減し得るNSAIDで、PMDA添付文書上もRAが効能に含まれる製剤がある。しかし、設問のようにメトトレキサートで効果不十分な活動性RAに対する疾患修飾治療の次の選択薬ではなく、抗TNF製剤の代替にはならない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "コルヒチン",
+      "points": "コルヒチンの承認効能は痛風発作の緩解・予防および家族性地中海熱であり、RAの活動性を抑えるためにメトトレキサート後へ追加する薬剤ではない。",
+      "sourceIds": [
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "シクロホスファミド",
+      "points": "シクロホスファミドは主に悪性腫瘍および治療抵抗性の一部リウマチ性疾患・血管炎に用いるアルキル化薬であり、通常のRAでメトトレキサート不十分時に選択する標準的な追加薬ではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "免疫グロブリン製剤",
+      "points": "静注免疫グロブリン製剤は、製剤ごとに低・無ガンマグロブリン血症、重症感染症、免疫性血小板減少症、川崎病急性期などが主な効能であり、通常の活動性RAに対するメトトレキサート後の標準的追加治療ではない。",
+      "sourceIds": [
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "NSAID・副腎皮質ステロイドとbDMARDの違い",
+      "points": "NSAIDは主として疼痛軽減目的、副腎皮質ステロイドは早期RAなどで短期間の補助療法として用いられる。一方、bDMARDは疾患活動性を抑え、関節破壊進行抑制を目指す疾患修飾治療である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第112回（2018年頃）の出題時には、日本では2014年版の関節リウマチ診療ガイドラインを基盤とした治療が標準であり、適切なcsDMARD、特にMTXで効果不十分な活動性RAに生物学的製剤を追加する考え方は確立していた。C042の公式正答は厚生労働省の正答値表でcと確認できる。",
+    "2020年版関節リウマチ診療ガイドラインでも、csDMARDで効果不十分かつ中等度以上の活動性を有するRAに対するbDMARD追加の考え方は維持されていた。",
+    "2024年改訂版では、csDMARDで効果不十分かつ中等度以上の疾患活動性を有するRAに対するTNF阻害薬併用を推奨9として明示し、MTX使用不能時のTNF阻害薬単剤、MTX併用時のTNF阻害薬と非TNF阻害薬の位置づけも整理した。オゾラリズマブ等の新たなTNF阻害薬のエビデンスも反映されている。",
+    "現在の標準では、TNF阻害薬だけでなく、IL-6阻害薬、アバタセプトなどの非TNF生物学的製剤やJAK阻害薬も選択肢であり、患者背景、感染症リスク、併存疾患、妊娠希望などを考慮して選択する。ただし、本設問の選択肢では抗TNF-α抗体製剤が適切である。",
+    "2026年12月時点で日本リウマチ学会公式サイトに掲載されている成人RAの最新診療ガイドラインは2024年改訂版であり、TNF阻害薬使用の手引きも2024年7月版が掲載されている。2026年版の成人RA診療ガイドライン本文は確認できなかったため、現在の標準に関する記載は2024年版および公式掲載資料の範囲に限定した。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "関節リウマチ ガイドライン",
+      "url": "https://www.ryumachi-jp.com/guide/ra/",
+      "publisher": "一般社団法人 日本リウマチ学会",
+      "kind": "guideline",
+      "points": "成人RA診療ガイドライン2024改訂、2020年版・2014年版、TNF阻害薬使用の手引き等の公式掲載情報と版の変遷。"
+    },
+    {
+      "id": "SRC2",
+      "title": "関節リウマチ診療ガイドライン2024改訂 推奨一覧",
+      "url": "https://www.shindan.co.jp/download/263300/date15.pdf",
+      "publisher": "一般社団法人 日本リウマチ学会",
+      "kind": "guideline",
+      "points": "RA推奨9〜15、推奨39・41、治療目標およびbDMARDの位置づけ。"
+    },
+    {
+      "id": "SRC3",
+      "title": "エンブレル皮下注用10mg／25mg 電子添文",
+      "url": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/672212_3999424D1029_3_06",
+      "publisher": "独立行政法人 医薬品医療機器総合機構（PMDA）",
+      "kind": "official",
+      "points": "エタネルセプトのRA適応、抗TNF製剤としての警告、結核・HBV・感染症・脱髄疾患・心不全および禁忌・注意事項。"
+    },
+    {
+      "id": "SRC4",
+      "title": "アスピリン「ホエイ」電子添文",
+      "url": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/730869_1143001X1112_3_07",
+      "publisher": "独立行政法人 医薬品医療機器総合機構（PMDA）",
+      "kind": "official",
+      "points": "アスピリンのRAを含む効能・効果および鎮痛・抗炎症薬としての位置づけ。"
+    },
+    {
+      "id": "SRC5",
+      "title": "コルヒチン電子添文・安全性資料",
+      "url": "https://www.pmda.go.jp/files/000279087.pdf",
+      "publisher": "独立行政法人 医薬品医療機器総合機構（PMDA）",
+      "kind": "official",
+      "points": "コルヒチンの痛風発作および家族性地中海熱に関する承認効能と安全性情報。"
+    },
+    {
+      "id": "SRC6",
+      "title": "注射用エンドキサン100mg／500mg 電子添文",
+      "url": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/4211401D1033_1",
+      "publisher": "独立行政法人 医薬品医療機器総合機構（PMDA）",
+      "kind": "official",
+      "points": "シクロホスファミドのアルキル化薬としての効能・効果および悪性腫瘍・治療抵抗性リウマチ性疾患での使用。"
+    },
+    {
+      "id": "SRC7",
+      "title": "乾燥ポリエチレングリコール処理人免疫グロブリン 電子添文情報",
+      "url": "https://www.pmda.go.jp/PmdaSearch/rdDetail/iyaku/6343402X1075_3?user=1",
+      "publisher": "独立行政法人 医薬品医療機器総合機構（PMDA）",
+      "kind": "official",
+      "points": "人免疫グロブリン製剤の製剤別効能・効果の確認資料。"
+    },
+    {
+      "id": "SRC8",
+      "title": "関節リウマチにおけるメトトレキサート（MTX）使用と診療の手引き2023年版",
+      "url": "https://www.ryumachi-jp.com/publish/others/newmtx-text_2023/",
+      "publisher": "一般社団法人 日本リウマチ学会",
+      "kind": "guideline",
+      "points": "RAにおけるMTXの投与、増量、忍容性、モニタリングに関する学会資料。"
+    },
+    {
+      "id": "SRC9",
+      "title": "メトトレキサート錠2mg 電子添文",
+      "url": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/400315_3999016F1030_1_24",
+      "publisher": "独立行政法人 医薬品医療機器総合機構（PMDA）",
+      "kind": "official",
+      "points": "RAにおける6mg/週開始、16mg/週上限、4〜8週間後の増量、忍容性に基づく用量調整。"
+    },
+    {
+      "id": "SRC10",
+      "title": "第112回医師国家試験正答値表",
+      "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2018/siken01/dl/ishi_seitou.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "C042の公式正答c。"
+    },
+    {
+      "id": "SRC11",
+      "title": "関節リウマチ診療ガイドライン2020",
+      "url": "https://academic.oup.com/mr/article/33/1/21/6549864",
+      "publisher": "日本リウマチ学会・Modern Rheumatology",
+      "kind": "guideline",
+      "points": "2020年版RA診療推奨の公開論文。"
+    },
+    {
+      "id": "SRC12",
+      "title": "2024年改訂関節リウマチ診療ガイドラインの推奨改訂論文",
+      "url": "https://doi.org/10.1093/mr/roaf006",
+      "publisher": "日本リウマチ学会・Modern Rheumatology",
+      "kind": "guideline",
+      "points": "2024年改訂におけるTNF阻害薬併用推奨と新規エビデンス。"
+    },
+    {
+      "id": "SRC13",
+      "title": "医薬品・医療機器等安全性情報 No.133 インフリキシマブ",
+      "url": "https://www.pmda.go.jp/safety/info-services/drugs/calling-attention/safety-info/0133.html",
+      "publisher": "独立行政法人 医薬品医療機器総合機構（PMDA）",
+      "kind": "official",
+      "points": "インフリキシマブのRA適応、MTX併用、間質性肺炎、感染症および結核に関する安全性情報。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "公開一次資料をシェルで取得・本文確認済み（人間による最終確認は未実施）"
+}

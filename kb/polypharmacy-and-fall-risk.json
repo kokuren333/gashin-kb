@@ -1,0 +1,516 @@
+{
+  "conceptId": "polypharmacy-and-fall-risk",
+  "nameJa": "高齢者の薬剤性転倒リスク",
+  "nameEn": "Polypharmacy and Fall Risk in Older Adults",
+  "questionIds": [
+    "medical-112-F-082"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・分類",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "転倒は、意図せず地面や床などの低い面に倒れ込む出来事と定義される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "転倒リスクを高める薬剤は転倒リスク増加薬と総称され、鎮静薬・降圧薬・抗コリン薬などが含まれる。薬剤レビューではこれらの薬剤を系統的に見直す。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "ポリファーマシーは一般に5剤以上の薬剤併用を指すとされる[?]。多剤併用では相互作用や副作用の重なりが増え、転倒などの有害事象が起こりやすくなる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "疫学",
+      "statements": [
+        {
+          "id": "C4",
+          "text": "2023年の世界における転倒による死亡は約84万2千人と推計され、転倒は交通事故に次ぐ不慮の傷害死の第2位である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "転倒による死亡の約71%は60歳以上の成人で発生しており、高齢者ほど転倒の負担が大きい。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "高齢者ではバランス・筋力・歩行・視力・認知の低下に加え、めまいや低血圧を起こす薬剤が転倒リスクを高める。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態生理・機序",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "ベンゾジアゼピン系薬は鎮静・認知機能低下・運動失調を介して転倒・骨折のリスクを高め、すべてのベンゾジアゼピン系薬がその対象となる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "降圧薬は血圧低下や起立性低血圧を介して立ちくらみやふらつきを起こしうる。めまいや低血圧を起こす薬剤は転倒リスク因子として評価の対象となる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "抗コリン作用をもつ薬剤の累積曝露は、転倒・せん妄・認知症のリスク上昇と関連する。定期的な薬剤レビューでは総抗コリン負荷を評価する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "3剤以上の併用など薬剤数が増えるほど再発性転倒のリスクが上昇する。複数の薬剤クラスにまたがる併用では、個々の薬剤のリスク評価だけでは不十分である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "drug-specific",
+      "title": "薬剤クラス別リスク",
+      "statements": [
+        {
+          "id": "C11",
+          "text": "ベンゾジアゼピン系薬の使用は転倒と関連し、メタ解析でのプールオッズ比は1.48（95%信頼区間1.23-1.77）であった。短期作用型と長期作用型で転倒リスクに差はみられなかった。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "鎮静・睡眠薬全体の使用は転倒と関連し、メタ解析でのプールオッズ比は1.54（95%信頼区間1.40-1.70）であった。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "Z-drugs（エスゾピクロン、ザレプロン、ゾルピデム）はベンゾジアゼピン系薬と同様の有害事象（せん妄、転倒、骨折、救急受診・入院の増加）があり、高齢者では避けるべきとされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "NSAIDsの使用と転倒の関連はメタ解析では弱く、プールオッズ比は1.16（95%信頼区間0.97-1.38）で統計学的に有意ではなかった。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "利尿薬の使用と転倒の関連は弱く、メタ解析でのプールオッズ比は1.08（95%信頼区間1.02-1.16）であった。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "抗てんかん薬・抗うつ薬・抗精神病薬・ベンゾジアゼピン系薬・Z-drugs・オピオイド・筋弛緩薬のうち3剤以上の中枢作用薬の併用は、転倒・骨折リスクを高めるため避けるべきとされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical-features",
+      "title": "臨床症状・評価",
+      "statements": [
+        {
+          "id": "C17",
+          "text": "夜間のトイレ歩行は、暗所・起床直後の血圧変動・鎮静薬の残存作用が重なる場面であり、薬剤性ふらつきの評価ではふらつきの時間帯と状況を聴取する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "転倒・骨折歴のある患者では、抗コリン薬・抗うつ薬・抗てんかん薬・抗精神病薬・ベンゾジアゼピン系薬・Z-drugs・オピオイドの使用を避け、やむを得ず使う場合は他の中枢作用薬を減らすことが推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "ふらつきの評価では、転倒リスクを高める薬剤の見直しに加え、視力低下・不適切な履物・めまい・起立性低血圧・歩行能力の制限を確認する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "assessment",
+      "title": "検査・評価",
+      "statements": [
+        {
+          "id": "C20",
+          "text": "CDCのSTEADIは、医療者向けに高齢者の転倒リスクのスクリーニング・評価・介入のためのツールと研修資材を提供している。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "NICEの転倒ガイドラインは65歳以上の全員と、50〜64歳で転倒リスクの高い人を対象とし、転倒リスクの特定と包括的な転倒評価、転倒リスクを減らす介入を推奨する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "世界転倒ガイドラインは、転倒予防と管理の推奨を世界共通のエビデンスと国際的な専門家合意に基づいて策定したものである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "management",
+      "title": "対応・減薬",
+      "statements": [
+        {
+          "id": "C23",
+          "text": "転倒リスクを高める薬剤の見直しは、高齢者の転倒予防における中核的な介入であり、住環境の評価や運動介入と並んで推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "ベンゾジアゼピン系薬とZ-drugsは、高齢者では原則として避けるべき薬剤に位置づけられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "STOPP/START version 3には転倒リスクのある患者に関する基準群が設けられており、多疾患・ポリファーマシーを伴う高齢者の薬剤レビューで不適切処方の検出に用いる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "減薬を成功させるには、患者と家族の理解と合意が重要である。減薬の研究では、患者と家族の関与と賛同が減薬成功の鍵となることが示されている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prevention",
+      "title": "予防",
+      "statements": [
+        {
+          "id": "C27",
+          "text": "バランスに挑戦する運動は、地域在住高齢者の転倒率を約23%減らすことがコクランレビューで示されている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "転倒リスクの高い人への住環境の危険因子評価と改修は、転倒率を約38%減らすことがコクランレビューで示されている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "再発性転倒がある人や転倒リスクの高い人には、個別化された多因子評価と介入を行うことが推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pitfalls",
+      "title": "鑑別・誤りやすい点",
+      "statements": [
+        {
+          "id": "C30",
+          "text": "NSAIDsは本問の正答に含まれるが、転倒との関連のエビデンスは鎮静薬より弱い。NSAIDsのふらつきへの寄与は、転倒リスクの大きさとは別に評価すべきである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "整腸薬は腸管に局所的に作用し、中枢神経作用は乏しいため、ふらつきの原因とはなりにくい[?]。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "点眼薬は局所投与で全身吸収が少なく、ふらつきの原因とはなりにくい[?]。ただしβ遮断薬点眼薬では全身性の副作用が報告されている[?]ため、薬剤の種類によっては個別の確認が必要である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "筋力低下だけではふらつきを説明できない場合、薬剤性の寄与を検討する。転倒の評価は薬剤・身体機能・環境を含む多因子で行う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C34",
+          "text": "降圧薬の各クラスと転倒の関連は一様ではなく、メタ解析ではACE阻害薬・カルシウム拮抗薬・β遮断薬で有意な関連はみられなかった。降圧薬全体を一括りにして転倒リスクを論じてはならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "ベンゾジアゼピン系睡眠薬とZ-drugs（エスゾピクロン、ザレプロン、ゾルピデム）はいずれも転倒・骨折・せん妄のリスクを高め、Beers基準では高齢者での使用回避の対象である。Z-drugsは睡眠潜時や睡眠持続時間の改善がわずかであるのに対し、有害事象はベンゾジアゼピン系と同様である。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "ベンゾジアゼピン系睡眠薬 vs Z-drugs"
+    },
+    {
+      "points": "睡眠薬と抗うつ薬はいずれもBeers基準で転倒・骨折歴のある患者で避けるべき薬剤に含まれる。ただし抗うつ薬の転倒・骨折リスクのエビデンスは一様ではなく、新しいエビデンスではSNRIが転倒リスクを高める可能性が示されている。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "睡眠薬 vs 抗うつ薬"
+    },
+    {
+      "points": "降圧薬は主に血圧低下や起立性低血圧を介してふらつきを起こすのに対し、鎮静薬は鎮静・認知機能低下・運動失調を介してふらつきを起こす。機序が異なるため、評価の要点も起立時血圧の測定か、眠気・運動失調の観察かで異なる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "降圧薬 vs 鎮静薬"
+    },
+    {
+      "points": "降圧薬の中ではメタ解析で利尿薬のみ転倒との弱い関連がみられた（プールオッズ比1.08）。ACE阻害薬、カルシウム拮抗薬、β遮断薬では有意な関連はみられず、降圧薬の転倒リスクはクラスによって一様ではない。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "利尿薬 vs その他の降圧薬"
+    },
+    {
+      "points": "鎮痛薬ではNSAIDsも麻薬性鎮痛薬も、メタ解析で転倒との有意な関連はみられなかった（NSAIDsのプールオッズ比1.16、麻薬性鎮痛薬0.97）。鎮痛薬の転倒リスクは、鎮静・睡眠薬の転倒リスクより小さいと位置づけられる。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "NSAIDs vs オピオイド鎮痛薬"
+    },
+    {
+      "points": "単剤の転倒リスク評価だけでは不十分で、3〜4剤を超える併用では再発性転倒のリスクが上昇する。薬剤数が増えるほど相互作用や副作用の重なりが増し、転倒リスクは単剤の合計以上に高まりうる。",
+      "sourceIds": [
+        "SRC5",
+        "SRC6"
+      ],
+      "topic": "単剤 vs ポリファーマシー"
+    },
+    {
+      "points": "中枢作用薬は単剤でも転倒リスクを高めるが、抗てんかん薬・抗うつ薬・抗精神病薬・ベンゾジアゼピン系薬・Z-drugs・オピオイド・筋弛緩薬のうち3剤以上の併用は転倒・骨折リスクをさらに高めるため、併用を避けるべきとされる。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "中枢作用薬の単剤 vs 3剤以上併用"
+    },
+    {
+      "points": "ベンゾジアゼピン系薬では、短期作用型が長期作用型より安全ということはなく、どちらも高齢者で認知機能障害・せん妄・転倒・骨折・交通事故のリスクを高める。作用時間の短さで転倒リスクを軽視してはならない。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "短期作用型 vs 長期作用型ベンゾジアゼピン系薬"
+    },
+    {
+      "points": "抗コリン薬とベンゾジアゼピン系薬はいずれも転倒リスクを高めるが、抗コリン薬は認知機能低下・せん妄に加え、口渇・便秘などの抗コリン作用も伴い、累積曝露量が問題となる。総抗コリン負荷を定期的な薬剤レビューで評価する。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "抗コリン薬 vs ベンゾジアゼピン系薬"
+    },
+    {
+      "points": "整腸薬は腸管に局所的に作用し中枢神経作用は乏しいため、ふらつきの原因とはなりにくい[?]。これに対し睡眠薬は中枢神経系に作用して鎮静・運動失調を起こし、夜間のトイレ歩行時のふらつきの原因となる。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "整腸薬 vs 睡眠薬"
+    },
+    {
+      "points": "点眼薬は局所投与で全身吸収が少なく、ふらつきの原因とはなりにくい[?]。これに対し全身投与薬は血中濃度を介して中枢神経系や循環系に作用し、鎮静や血圧低下によるふらつきを起こしうる。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "点眼薬 vs 全身投与薬"
+    },
+    {
+      "points": "起立性低血圧によるふらつきは起立直後に生じ、血圧低下や立ちくらみを伴う。薬剤性鎮静によるふらつきは眠気や運動失調を伴い、夜間や起床時に目立つ。両者は降圧薬と睡眠薬で原因薬が異なり、評価方法も異なる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "起立性低血圧によるふらつき vs 薬剤性鎮静によるふらつき"
+    },
+    {
+      "points": "薬剤レビューと運動介入はいずれも転倒予防に有効だが、作用点が異なる。薬剤レビューは転倒リスクを高める薬剤の中止・減量による原因除去であり、運動介入はバランスと機能的筋力の改善による身体機能の向上である。",
+      "sourceIds": [
+        "SRC4",
+        "SRC7"
+      ],
+      "topic": "薬剤レビュー vs 運動介入"
+    },
+    {
+      "points": "本問では神経学的所見にふらつきの原因となる異常がなく、筋力低下以外の説明がつかなかったため薬剤性が検討された。神経疾患によるふらつきでは局所神経徴候や歩行異常を伴うことが多く、薬剤性の鑑別には神経学的評価と薬剤レビューの両方が必要である。",
+      "sourceIds": [
+        "SRC7"
+      ],
+      "topic": "薬剤性ふらつき vs 神経疾患によるふらつき"
+    }
+  ],
+  "eraConsiderations": [
+    "第112回（2018年）出題以降、Beers基準2023年版、STOPP/START version 3、NICE NG249、世界転倒ガイドライン2022年版が公表されたが、睡眠薬・降圧薬が転倒リスク薬剤であること、NSAIDsがふらつきの原因となりうることの基本は変わらず、本問の正答は変わらない。",
+    "NSAIDsと転倒の関連はメタ解析では弱く統計学的に有意でないことが示されているが、これは本問の正答を変えるものではない。ふらつきの原因薬としての位置づけと、転倒リスクの大きさは別に評価すべき点である。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "American Geriatrics Society 2023 updated AGS Beers Criteria for potentially inappropriate medication use in older adults",
+      "url": "https://agsjournals.onlinelibrary.wiley.com/doi/10.1111/jgs.18372",
+      "publisher": "American Geriatrics Society（AGS）",
+      "kind": "guideline",
+      "points": "AGS「2023 updated AGS Beers Criteria for potentially inappropriate medication use in older adults」（J Am Geriatr Soc 2023）。ベンゾジアゼピン系薬は認知機能障害・せん妄・転倒・骨折・交通事故リスクを高め、短期作用型も長期作用型より安全ではない。Z-drugsはベンゾジアゼピン系薬と同様の有害事象（せん妄、転倒、骨折、救急受診・入院増加）があり、睡眠潜時・持続時間の改善はわずか。転倒・骨折歴のある患者で避けるべき薬剤：抗コリン薬、抗うつ薬（SNRI、SSRI、三環系）、抗てんかん薬、抗精神病薬、ベンゾジアゼピン系薬、Z-drugs、オピオイド。抗コリン薬の累積曝露は転倒・せん妄・認知症リスクと関連。3剤以上の中枢作用薬の併用は転倒・骨折リスクを高めるため回避。減薬には患者・家族の理解と合意が重要。"
+    },
+    {
+      "id": "SRC2",
+      "title": "STOPP/START criteria for potentially inappropriate prescribing in older people: version 3",
+      "url": "https://link.springer.com/article/10.1007/s41999-023-00777-y",
+      "publisher": "European Geriatric Medicine（Springer）",
+      "kind": "guideline",
+      "points": "O'Mahonyら「STOPP/START criteria for potentially inappropriate prescribing in older people: version 3」（Eur Geriatr Med 2023）。190基準（STOPP 133、START 57）を国際専門家パネルがDelphi法で検証。STOPP基準は生理学的系統別に構成され、転倒リスクのある患者、オピオイド鎮痛薬服用者、抗コリン薬服用者に関する基準群を含む。多疾患・ポリファーマシーを伴う高齢者の薬剤レビューで不適切処方の検出と減薬に用いる。"
+    },
+    {
+      "id": "SRC3",
+      "title": "STEADI - Older Adult Fall Prevention",
+      "url": "https://www.cdc.gov/steadi/",
+      "publisher": "Centers for Disease Control and Prevention（CDC）",
+      "kind": "official",
+      "points": "CDC「STEADI - Older Adult Fall Prevention」。医療者向けに高齢者の転倒予防のための研修・ツールを提供。転倒リスクのスクリーニング、評価、介入、薬剤師によるSTEADI Rx（転倒リスクを高める薬剤の軽減）を含む。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Falls",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/falls",
+      "publisher": "World Health Organization（WHO）",
+      "kind": "official",
+      "points": "WHO「Falls」ファクトシート（2026-10-21公表）。2023年の転倒による死亡は世界で約84万2千人、転倒は不慮の傷害死の第2位、死亡の約71%は60歳以上。転倒リスクはバランス・筋力・歩行・視力・認知の低下と、めまいや低血圧を起こす薬剤で高まる。予防として転倒リスクを高める薬剤の見直し、視力・履物・めまい・起立性低血圧・歩行能力への対応、個別化された多因子評価と介入を推奨。バランス運動で転倒率約23%減、住環境改修で高リスク群の転倒率約38%減。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Drugs and falls in older people: a systematic review and meta-analysis: I. Psychotropic drugs",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9920227/",
+      "publisher": "Journal of the American Geriatrics Society",
+      "kind": "primary",
+      "points": "Leipzigら「Drugs and falls in older people: a systematic review and meta-analysis: I. Psychotropic drugs」（J Am Geriatr Soc 1999;47:30-39、PMID 9920227）。精神作用薬の転倒のプールオッズ比：全精神作用薬1.73、神経弛緩薬1.50、鎮静・睡眠薬1.54、抗うつ薬1.66、ベンゾジアゼピン系薬1.48（短期作用型と長期作用型で差なし）。1剤を超える精神作用薬の併用で転倒が増加。3〜4剤を超える薬剤の併用で再発性転倒リスクが上昇。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Drugs and falls in older people: a systematic review and meta-analysis: II. Cardiac and analgesic drugs",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9920228/",
+      "publisher": "Journal of the American Geriatrics Society",
+      "kind": "primary",
+      "points": "Leipzigら「Drugs and falls in older people: a systematic review and meta-analysis: II. Cardiac and analgesic drugs」（J Am Geriatr Soc 1999;47:40-50、PMID 9920228）。循環器・鎮痛薬の転倒のプールオッズ比：利尿薬1.08、チアジド1.06、ループ利尿薬0.90、β遮断薬0.93、中枢作用性降圧薬1.16、ACE阻害薬1.20、カルシウム拮抗薬0.94、硝酸薬1.13、ジゴキシン1.22、麻薬性鎮痛薬0.97、非麻薬性鎮痛薬1.09、NSAIDs 1.16（95%CI 0.97-1.38、有意でない）、アスピリン1.12。利尿薬・ジゴキシン・Ia群抗不整脈薬のみ弱い関連。3〜4剤を超える併用で再発性転倒リスクが上昇。"
+    },
+    {
+      "id": "SRC7",
+      "title": "World guidelines for falls prevention and management for older adults: a global initiative",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36178003/",
+      "publisher": "Age and Ageing（Oxford Academic）",
+      "kind": "guideline",
+      "points": "Montero-Odassoら「World guidelines for falls prevention and management for older adults: a global initiative」（Age Ageing 2022;51:afac205、PMID 36178003）。転倒と転倒関連傷害は高齢者に多く、機能的自立と生活の質に悪影響を及ぼし、罹患率・死亡率・医療費を高める。既存ガイドラインは不整合で世界共通の最新版がなかったため、エビデンスと専門家合意に基づく世界共通の転倒予防・管理推奨を作成。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Falls: assessment and prevention in older people and in people 50 and over at higher risk",
+      "url": "https://www.nice.org.uk/guidance/ng249",
+      "publisher": "National Institute for Health and Care Excellence（NICE）",
+      "kind": "guideline",
+      "points": "NICE「Falls: assessment and prevention in older people and in people 50 and over at higher risk」（NG249）。65歳以上の全員と、50〜64歳で転倒リスクの高い人を対象とし、転倒リスクと発生率、苦痛・疼痛・傷害・自信喪失・自立喪失・死亡の低減を目的とする。転倒リスクのある人の特定、包括的な転倒評価、転倒リスクを減らす介入、介入への継続的参加の最大化、情報と教育を推奨。旧ガイドラインCG161（2013年）を更新・置換。"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

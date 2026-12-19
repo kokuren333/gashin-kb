@@ -1,0 +1,491 @@
+{
+  "conceptId": "polypharmacy-management",
+  "nameJa": "ポリファーマシーへの対応",
+  "nameEn": "Polypharmacy Management in Older Adults",
+  "questionIds": [
+    "medical-116-F-019"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・分類",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "ポリファーマシーは複数の薬剤を併用している状態を指し、5剤以上の併用をもってポリファーマシーとする定義が広く用いられている [?]",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "多くの薬剤を用いてより良い臨床転帰が得られる場合もあり、薬剤数が多いこと自体が直ちに不適切とは限らない。薬剤の適正使用の観点から評価することが重要である",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "処方カスケードとは、薬剤の副作用が新たな病態とみなされ、それに対してさらに薬剤が追加される現象である [?]",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "多疾患併存の高齢者では、複数の長期疾患に対する治療が重なり、治療負担としてのポリファーマシーが生じやすい",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "日本では日本老年医学会が「高齢者の安全な薬物療法ガイドライン」を刊行しており、2025年7月に2025年版が発行された",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "疫学・リスク",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "併用薬剤数が増えるほど薬物有害事象の発生リスクは高まる [?]",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "加齢に伴う腎機能の低下、肝代謝能の低下、体組成の変化により、高齢者では薬物の体内動態が変化し、薬物有害事象を起こしやすくなる [?]",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "STOPP/START基準では、転倒リスクのある患者、オピオイド鎮痛薬を使用中の患者、抗コリン作用のある薬剤を使用中の患者が、特に注意を要する群として扱われている",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "assessment",
+      "title": "評価・薬剤レビュー",
+      "statements": [
+        {
+          "id": "C9",
+          "text": "薬剤レビューは、患者の薬剤を構造的に評価し、薬物関連問題を検出して介入を推奨することで、薬剤使用の最適化と健康転帰の改善を目指すものである",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "Beers基準は65歳以上の高齢者に通常は避けるべき潜在的に不適切な薬剤を列挙した明示的なリストであり、2019年版以降のエビデンスを踏まえて2023年に改訂された",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "Beers基準はホスピスや終末期ケアを除く全ての診療場面の65歳以上に適用され、共有意思決定を支援する形で慎重に適用すべきとされている",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "STOPP/START基準第3版は、欧州の老年薬物療法の専門家パネルによるデルファイ法で検証された190項目（STOPP 133項目、START 57項目）からなる",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "薬剤レビューではSTOPP基準で不適切な薬剤の中止を、START基準で有益な薬剤の処方漏れの是正を検討し、両者を組み合わせた見直しはreprescribingと呼ばれる",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "対応・減薬",
+      "statements": [
+        {
+          "id": "C14",
+          "text": "減薬は、害が利益を上回るようになった薬剤を計画的に減量・中止する過程であり、5つの薬剤クラスについてエビデンスに基づく減薬ガイドラインと決定支援アルゴリズムが整備されている",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "減薬ガイドラインには、医療者と患者が安全な減薬の手順を進めるためのアルゴリズムや患者向けパンフレット、インフォグラフィックが付属している",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "病状が安定している高齢者では、薬剤レビューの中で不適切な薬剤の減薬・中止を積極的に検討する",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "薬剤の中止にあたっては、急な中止による離脱症状や原疾患の再燃に注意し、必要に応じて漸減する [?]",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "減薬や薬剤の見直しの後も、有益な薬剤が不適切に中止されていないかを再評価し、必要であれば処方を再開することも含めて検討する",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "ポリファーマシーへの対応は、治療や健康上の優先順位、生活習慣、目標について患者にとって何が重要かを踏まえた共有意思決定に基づいて行う",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "interactions",
+      "title": "薬剤相互作用・重複",
+      "statements": [
+        {
+          "id": "C20",
+          "text": "薬剤相互作用を考慮せずに処方することは不適切であり、処方時には相互作用の有無を必ず確認する",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "類似薬の重複処方は、同じ成分や同じ薬効の薬剤が重なることで過量投与や副作用のリスクを高めるため、処方時に重複の有無を確認する",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "複数の医療機関や診療科から処方を受けている場合、処方内容を一元的に把握しなければ重複や相互作用を見逃しやすい",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "coordination",
+      "title": "かかりつけ薬局・お薬手帳・連携",
+      "statements": [
+        {
+          "id": "C23",
+          "text": "かかりつけ薬局を決めることで、患者の全ての処方情報を一か所で把握し、重複投与や相互作用のチェックが可能になる",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "お薬手帳を携帯することで、受診時や調剤時に医療者や薬剤師が服用中の全ての薬剤を確認できる",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "入院・退院や受診先の変更などケアの場が変わる際には、薬剤関連の情報共有と薬剤の照合を行う",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "患者自身が服用薬を把握し、自己管理計画を持つことは、薬剤の安全な使用に役立つ",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "follow-up",
+      "title": "経過観察・フォローアップ",
+      "statements": [
+        {
+          "id": "C27",
+          "text": "薬剤の変更や減薬の後も、服薬状況や症状を定期的に評価し、薬剤レビューを繰り返す",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "ポリファーマシーへの介入は、薬剤の適正使用の改善と薬物関連問題の減少を目的として評価されている",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "定期的な薬剤レビューは、多疾患併存の高齢者における包括的老年医学的評価の一環として有益とされている",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pitfalls",
+      "title": "鑑別・誤りやすい点",
+      "statements": [
+        {
+          "id": "C30",
+          "text": "薬剤数が多いこと自体が問題なのではなく、個々の薬剤の必要性とリスク・ベネフィスを評価することが重要である",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "減薬は薬剤クラスごとにエビデンスに基づくガイドラインとアルゴリズムに沿って行い、画一的に全ての薬剤を中止することではない",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "多くの薬剤を用いてより良い臨床転帰が得られる場合もあるため、薬剤数が多いこと自体が直ちに不適切とは限らず、個々の薬剤の必要性を評価する。一方、潜在的に不適切な薬剤はBeers基準やSTOPP基準で列挙され、薬剤レビューで見直す対象となる。",
+      "sourceIds": [
+        "SRC8",
+        "SRC3",
+        "SRC4"
+      ],
+      "topic": "適切なポリファーマシー vs 不適切なポリファーマシー"
+    },
+    {
+      "points": "減薬はエビデンスに基づくガイドラインとアルゴリズムに沿って計画的に行う過程であり、医療者と患者が安全な手順を進めるための資料も用意されている。急な一斉中止は離脱症状や原疾患の再燃を招きうる [?]ため、段階的な見直しが求められる。",
+      "sourceIds": [
+        "SRC7"
+      ],
+      "topic": "減薬 vs 薬剤の急な一斉中止"
+    },
+    {
+      "points": "Beers基準は65歳以上に通常避けるべき薬剤の明示的リストで、米国向けに設計されている。STOPP/START基準は欧州の専門家パネルで検証され、不適切な薬剤の中止に加えて処方漏れの是正も扱う。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4"
+      ],
+      "topic": "Beers基準 vs STOPP/START基準"
+    },
+    {
+      "points": "STOPP基準は潜在的に不適切な薬剤の検出と中止を目的とし、START基準は有益な薬剤の処方漏れの検出と開始を目的とする。両者を組み合わせた見直しはreprescribingと呼ばれる。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "STOPP基準 vs START基準"
+    },
+    {
+      "points": "処方カスケードでは薬剤の副作用が新たな病態とみなされて薬剤が追加される [?]。原疾患の進行では病態自体が悪化して新たな治療が必要になる。新たな症状が出た際は、服用中の薬剤の副作用も鑑別に挙げる [?]。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "処方カスケード vs 原疾患の進行"
+    },
+    {
+      "points": "かかりつけ薬局を決めると全ての処方情報を一か所で把握でき、重複や相互作用のチェックが可能になる。複数の薬局で分散して受け取ると処方情報が分断され、重複や相互作用を見逃しやすくなる。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "かかりつけ薬局での一元管理 vs 複数薬局での分散受診"
+    },
+    {
+      "points": "お薬手帳を携帯すると受診時や調剤時に服用中の全ての薬剤を確認できる。処方箋だけでは他院・他科の処方内容が伝わらず、重複や相互作用の確認が不十分になる。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "お薬手帳による情報共有 vs 処方箋のみの情報伝達"
+    },
+    {
+      "points": "相互作用を考慮した処方では、併用薬の組み合わせを確認し、問題があれば用量調整や代替薬を検討する。相互作用を考慮せずに処方することは不適切であり、本問の正答である。",
+      "sourceIds": [
+        "SRC3",
+        "SRC6"
+      ],
+      "topic": "薬剤相互作用を考慮した処方 vs 相互作用を考慮しない処方"
+    },
+    {
+      "points": "類似薬の重複を確認すると、同じ成分や同じ薬効の薬剤の重なりによる過量投与や副作用を防げる。重複を見逃すと、不要な薬剤が漫然と継続され、ポリファーマシーが助長される。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "類似薬の重複確認 vs 重複の見逃し"
+    },
+    {
+      "points": "病状が安定していれば、薬剤レビューの中で不適切な薬剤の減薬・中止を積極的に検討する。急性期や病状が不安定な時期の安易な減薬は、原疾患の悪化を招きうる [?]。",
+      "sourceIds": [
+        "SRC4",
+        "SRC7"
+      ],
+      "topic": "病状安定時の減薬 vs 急性期の減薬"
+    },
+    {
+      "points": "定期的な薬剤レビューでは全ての薬剤を構造的に評価し、薬物関連問題を検出して介入を推奨する。処方時のみの確認では、経時的な病態変化や新たに生じた不適切処方を見逃しやすい。",
+      "sourceIds": [
+        "SRC4",
+        "SRC6"
+      ],
+      "topic": "定期的な薬剤レビュー vs 処方時のみの確認"
+    },
+    {
+      "points": "ポリファーマシーへの対応は、患者にとって何が重要かを踏まえた共有意思決定に基づいて行う。Beers基準も、共有意思決定を支援する形で慎重に適用すべきとされている。",
+      "sourceIds": [
+        "SRC5",
+        "SRC3"
+      ],
+      "topic": "共有意思決定 vs 医療者単独の判断"
+    },
+    {
+      "points": "薬剤レビューは日常診療の中で繰り返し行うものであり、減薬の後も症状や副作用を観察し、有益な薬剤が不適切に中止されていないかを再評価する。経過観察を怠ると、症状の再燃や離脱症状への対応が遅れる。",
+      "sourceIds": [
+        "SRC4",
+        "SRC6"
+      ],
+      "topic": "減薬後の経過観察 vs 減薬後の放置"
+    },
+    {
+      "points": "Beers基準は65歳以上を対象とし、高齢者では避けるべき薬剤が明示されている。高齢者では加齢に伴う薬物動態の変化により薬物有害事象を起こしやすい [?]ため、高齢者向けの明示的基準が整備されている。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "高齢者の薬物療法 vs 若年成人の薬物療法"
+    }
+  ],
+  "eraConsiderations": [
+    "第116回（2022年）出題時、Beers基準は2019年版、STOPP/START基準は第2版（2015年）、日本老年医学会ガイドラインは2015年版が現行であった。2023年のBeers改訂、STOPP/START第3版、2025年の日本老年医学会ガイドライン改訂の後も、薬剤相互作用を考慮せずに処方することが不適切である点は変わらず、本問の正答は変わらない。",
+    "ポリファーマシーへの対応の基本（類似薬の重複確認、薬剤相互作用の確認、かかりつけ薬局での一元管理、お薬手帳の活用、病状安定時の減薬）は出題当時から変わらない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "高齢者の安全な薬物療法ガイドライン2025",
+      "url": "https://www.jpn-geriat-soc.or.jp/publications/other/guideline_koreisha_sdt_2025.html",
+      "publisher": "一般社団法人 日本老年医学会",
+      "kind": "guideline",
+      "points": "日本老年医学会「高齢者の安全な薬物療法ガイドライン2025」発刊のお知らせ（2025年7月2日）。2025年7月発行、B5判172頁、ISBN 978-4-7583-0497-9、株式会社メジカルビュー社、ガイドライン作成代表者 江頭正人。刊行物一覧には2015年版も掲載されている。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Medication safety in polypharmacy: technical report",
+      "url": "https://iris.who.int/handle/10665/325454",
+      "publisher": "World Health Organization（WHO）",
+      "kind": "official",
+      "points": "WHO技術報告書「Medication safety in polypharmacy」(2019年)。61頁、文書番号WHO/UHC/SDS/2019.11、CC BY-NC-SA 3.0 IGO。ポリファーマシーにおける医薬品安全に関するWHOの技術報告書。"
+    },
+    {
+      "id": "SRC3",
+      "title": "American Geriatrics Society 2023 updated AGS Beers Criteria for potentially inappropriate medication use in older adults",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37139824/",
+      "publisher": "American Geriatrics Society（J Am Geriatr Soc）",
+      "kind": "guideline",
+      "points": "米国老年医学会（AGS）2023年改訂Beers基準（J Am Geriatr Soc 2023;71(7):2052-2081、doi:10.1111/jgs.18372、PMID:37139824）。65歳以上の高齢者に通常避けるべき潜在的に不適切な薬剤の明示的リスト。2011年以降AGSが管理し定期的に改訂、2023年改訂では2019年版以降のエビデンスを検討。ホスピス・終末期ケアを除く全ての診療場面の65歳以上に適用。米国向けに設計されているが国際的にも利用可能。共有意思決定を支援する形で慎重に適用すべきとされる。"
+    },
+    {
+      "id": "SRC4",
+      "title": "STOPP/START criteria for potentially inappropriate prescribing in older people: version 3",
+      "url": "https://link.springer.com/article/10.1007/s41999-023-00777-y",
+      "publisher": "European Geriatric Medicine（Springer）",
+      "kind": "primary",
+      "points": "STOPP/START基準第3版（Eur Geriatr Med 2023、doi:10.1007/s41999-023-00777-y）。欧州8か国の老年薬物療法専門家11名によるデルファイ法で検証された190項目（STOPP 133項目、START 57項目）。薬剤レビューは患者の薬剤の構造的評価で、薬物関連問題の検出と介入推奨を伴う。STOPP基準は潜在的に不適切な薬剤の検出、START基準は処方漏れの検出を目的とし、両者の組み合わせによる見直しはreprescribingと呼ばれる。転倒リスクのある患者、オピオイド鎮痛薬の使用者、抗コリン作用のある薬剤の使用者は特に注意すべき群とされる。多疾患併存とポリファーマシーを伴う高齢者の包括的老年医学的評価において、定期的な薬剤レビューは有益とされる。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Multimorbidity: clinical assessment and management (NG56)",
+      "url": "https://www.nice.org.uk/guidance/ng56",
+      "publisher": "National Institute for Health and Care Excellence（NICE）",
+      "kind": "guideline",
+      "points": "NICEガイドラインNG56「Multimorbidity: clinical assessment and management」。多疾患併存（複数の長期疾患）のある成人を対象とし、治療負担（ポリファーマシーと複数回の受診を含む）と予定外の受診を減らすことでケアを最適化する。治療、健康上の優先順位、生活習慣、目標について患者にとって何が重要かに基づく共有意思決定を推進する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Medicines optimisation: the safe and effective use of medicines to enable the best possible outcomes (NG5)",
+      "url": "https://www.nice.org.uk/guidance/ng5",
+      "publisher": "National Institute for Health and Care Excellence（NICE）",
+      "kind": "guideline",
+      "points": "NICEガイドラインNG5「Medicines optimisation: the safe and effective use of medicines to enable the best possible outcomes」。1剤以上の薬剤を使用する人を対象とし、薬剤の照合（medicines reconciliation）、薬剤レビュー、患者意思決定支援を推奨する。ケアの場が変わる際の薬剤関連の情報共有システム、自己管理計画、薬剤関連の患者安全インシデントの報告・学習の仕組みも扱う。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Deprescribing Guidelines and Algorithms",
+      "url": "https://deprescribing.org/resources/deprescribing-guidelines-algorithms/",
+      "publisher": "Deprescribing.org（Bruyère Research Institute）",
+      "kind": "reference",
+      "points": "Deprescribing.org「Deprescribing Guidelines and Algorithms」。5つの薬剤クラスについて、エビデンスに基づく減薬ガイドラインが作成されており、各ガイドラインには決定支援アルゴリズム、患者向けパンフレット、インフォグラフィックが付属する。医療者と患者が安全な減薬の手順を進めるための資料が整備されている。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Interventions to improve the appropriate use of polypharmacy for older people",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37818791/",
+      "publisher": "Cochrane Database of Systematic Reviews",
+      "kind": "review",
+      "points": "Cochraneレビュー第3版「Interventions to improve the appropriate use of polypharmacy for older people」（Coleら、Cochrane Database Syst Rev 2023;10:CD008165、doi:10.1002/14651858.CD008165.pub5、PMID:37818791）。高齢者におけるポリファーマシーの適正使用の改善と薬物関連問題の減少を目的とした介入の効果を評価する。適切なポリファーマシーでは、多くの薬剤を用いてより良い臨床転帰が得られる場合がある。"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

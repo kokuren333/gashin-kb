@@ -1,0 +1,554 @@
+{
+  "conceptId": "pancreatic-cancer-gi",
+  "nameJa": "膵癌",
+  "nameEn": "Pancreatic Cancer",
+  "questionIds": [
+    "medical-113-A-072",
+    "medical-113-B-030",
+    "medical-113-D-070",
+    "medical-115-C-066",
+    "medical-115-C-067",
+    "medical-115-C-068",
+    "medical-116-F-045",
+    "medical-117-A-064",
+    "medical-120-A-019"
+  ],
+  "sections": [
+    {
+      "type": "definition_risk",
+      "title": "定義・危険因子",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "膵癌の多くは膵管上皮由来の腺癌（膵管癌）で、浸潤性が強く、小さいうちからリンパ節・肝などへ転移しやすく、腹膜播種も起こりうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "膵癌の危険因子には喫煙、肥満、糖尿病、大量飲酒、慢性膵炎、膵管内乳頭粘液性腫瘍（IPMN）、膵癌の家族歴などがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "第一度近親者の膵癌は重要な危険因子で、人数が多いほどリスクは上がる。家族歴がある場合は遺伝性素因も含め膵の画像評価を考える。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "糖尿病は膵癌の危険因子であると同時に、膵癌によって新規発症・急速に悪化することもある。発症後早期や治療中の急な増悪では膵に関する画像検査が推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "喫煙・肥満・膵癌家族歴を併せ持つ中年男性で新規に尿糖・高血糖を指摘された場合、膵癌を念頭にまず非侵襲的な腹部超音波検査で膵を評価するのが妥当である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "presentation_signs",
+      "title": "症状・身体所見・検査所見",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "膵癌は初期には症状に乏しく、進行すると腹痛、食欲不振、腹部膨満、黄疸、体重減少、腰背部痛などが現れる。糖尿病の発症・悪化が発見契機になることもある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "膵頭部癌は総胆管を圧迫・浸潤して閉塞性黄疸を来しやすく、膵体尾部癌は黄疸を欠いたまま心窩部痛・背部痛と体重減少で見つかることが多い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "Courvoisier徴候は、黄疸のある患者で圧痛のない腫大した胆嚢を触知する所見で、胆石よりも膵頭部癌・遠位胆管癌・乳頭部癌などによる悪性胆道閉塞を示唆する。感度は高くなく、触知しないことで悪性閉塞は否定できない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "Charcot三徴は発熱・黄疸・右季肋部痛で急性胆管炎を示唆し、Reynolds五徴はこれにショックと意識障害を加えた重症胆管炎の所見である。Murphy徴候は吸気時に右季肋部圧痛で吸気が止まる所見で急性胆嚢炎を示唆する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "Grey-Turner徴候は側腹部（側腹壁）の皮下出血斑で、重症急性膵炎など後腹膜出血を示唆する所見であり、圧痛のない胆嚢腫大とは異なる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "閉塞性黄疸では直接ビリルビン優位の高ビリルビン血症にALP・γ-GTの著明な上昇を伴い、尿中ビリルビン陽性となる。体質性黄疸・溶血性貧血は間接ビリルビン優位、ウイルス性肝炎・薬剤性肝障害はトランスアミナーゼ優位のことが多い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "CA19-9は膵癌の腫瘍マーカーとして知られるが、胆道閉塞でも上昇し、癌があっても上昇しないことがあるため、単独で診断も除外もできない。CEAも同様に非特異的である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断・画像・病理検体採取",
+      "statements": [
+        {
+          "id": "C13",
+          "text": "黄疸の初期評価では、まず腹部超音波検査で肝内・肝外胆管拡張、胆嚢腫大、膵腫瘤の有無を非侵襲的に確認できる。腎機能障害がある患者では造影CTの前に超音波を優先する理由になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "膵癌が疑われれば造影CT（膵プロトコール）で腫瘍の局在、血管浸潤、リンパ節・遠隔転移を評価し、切除可能性を判定する。MRI/MRCPは胆管・膵管の状態や肝転移の評価に有用である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "MRCPは内視鏡や造影剤を使わずに胆管・膵管像を得られる非侵襲的検査だが、黄疸の原因が未分化な段階で超音波より先に行う第一選択ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "超音波内視鏡検査（EUS）は胃・十二指腸から近距離で膵を観察でき、EUS下穿刺吸引・生検（EUS-FNA/FNB）で膵腫瘍の細胞・組織を採取できる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "ERCPでは胆管・膵管造影に加え、胆管擦過細胞診や膵液細胞診による病理検体採取、胆管ステント留置によるドレナージが可能である。一方で膵炎・胆管炎などの合併症があり、診断のみを目的とした第一選択にはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "上部・下部消化管内視鏡や小腸バルーン内視鏡は消化管内腔を見る検査で、膵実質腫瘍の病理検体採取手段にはならない（十二指腸へ直接浸潤した病変の生検は別である）。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "FDG-PET/CTは局所病変の病期診断や遠隔転移検索の補助にはなるが、危険因子のみで膵病変が未確認の段階のスクリーニング検査ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "診断は可能な限り細胞・組織による病理学的確認を目指す。特に化学療法・化学放射線療法を行う切除不能例では組織診断が治療選択の前提になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "resectability_treatment",
+      "title": "切除可能性と局所進行癌の治療",
+      "statements": [
+        {
+          "id": "C21",
+          "text": "膵癌の治療方針はまず切除可能・切除可能境界・切除不能（局所進行／遠隔転移）の分類で決まる。切除可能なら手術を中心に術前・術後補助療法を組み合わせる集学的治療を行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "膵頭部癌の切除術は膵頭十二指腸切除術、膵体尾部癌の切除術は膵体尾部切除術である。ただし血管浸潤などで切除不能と判断されれば、これらの切除術は適応にならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "遠隔転移のない局所進行切除不能膵癌では、全身化学療法、あるいは化学療法と放射線療法を組み合わせた化学放射線療法が標準治療の選択肢である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC5",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "局所進行膵癌に対する放射線療法は、単独よりもフッ化ピリミジン系やゲムシタビンなどの抗癌薬を併用する化学放射線療法として行われることが多い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "動脈塞栓術（肝動脈塞栓術）は肝細胞癌や出血に対する治療であり、膵癌そのものの標準治療ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "切除不能例でも集学的治療が奏効して切除可能となれば、原発巣切除が選択肢になりうる。初診時の切除不能判定が将来の手術可能性を完全には否定しない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "metastatic_supportive_biliary",
+      "title": "転移性膵癌・支持療法・胆道閉塞への対応",
+      "statements": [
+        {
+          "id": "C27",
+          "text": "遠隔転移のある膵癌で全身状態（PS）が良好な患者には、FOLFIRINOXやゲムシタビン＋nab-パクリタキセルなどの多剤併用化学療法が標準である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC2",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "PSが不良（ECOG PS 3以上）で併存症・低栄養・貧血・腹水などを伴う転移性膵癌では、抗癌化学療法の利益は乏しく有害事象が上回るため、支持・緩和ケアを中心とする。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC4",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "進行膵癌の支持療法には鎮痛薬による疼痛管理、栄養療法（食事指導・膵酵素補充を含む）、糖尿病・消化吸収障害への対応が含まれる。疼痛がコントロール不良な場合は腹腔神経叢ブロックも選択肢になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "肝・肺への多発転移と腹水を伴う膵体部癌で、著明な低アルブミン血症・貧血・体重減少があり起き上がれない患者では、外科手術も抗癌化学療法も現時点では適切でなく、栄養療法と鎮痛が優先される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "胃瘻造設は経口摂取不能な状態への栄養投与経路や胃内容減圧の手段であり、十二指腸閉塞や経口摂取不能が示されていない進行膵癌で優先される対応ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "悪性胆道閉塞による閉塞性黄疸に対しては、内視鏡的胆管ドレナージ（ERCP下ステント留置）が黄疸・胆管炎の解除に用いられる。切除不能例では自己拡張型金属ステントが外科的バイパスより優先されることが多い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "胆嚢摘出術は総胆管閉塞を解除せず、膵頭部癌による閉塞性黄疸の対応にはならない。経皮的膿瘍ドレナージは膿瘍がある場合の処置で、膿瘍のない胆道閉塞には適応がない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C34",
+          "text": "内視鏡的十二指腸ステント留置は膵癌による十二指腸閉塞（胃排出障害）を解除する処置であり、胆道閉塞そのものの解除にはならない。胆道閉塞には胆管ドレナージ、十二指腸閉塞には十二指腸ステント／胃空腸吻合と使い分ける。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "頭部癌は総胆管閉塞で黄疸・Courvoisier徴候を呈しやすい。体尾部癌は黄疸を欠き、心窩部痛・背部痛・体重減少で進行して見つかることが多い。",
+      "sourceIds": [
+        "SRC3",
+        "SRC7"
+      ],
+      "topic": "膵頭部癌 vs 膵体尾部癌"
+    },
+    {
+      "points": "Courvoisierは黄疸＋圧痛のない腫大胆嚢で悪性胆道閉塞を示唆する。Murphyは吸気で止まる右季肋部圧痛で急性胆嚢炎を示唆する。圧痛の有無が決め手である。",
+      "sourceIds": [
+        "SRC7"
+      ],
+      "topic": "Courvoisier徴候 vs Murphy徴候"
+    },
+    {
+      "points": "Charcot（発熱・黄疸・右季肋部痛）とReynolds（＋ショック・意識障害）は急性胆管炎の所見。Courvoisierは発熱・圧痛を欠く無痛性胆嚢腫大で、感染ではなく悪性閉塞を考える。",
+      "sourceIds": [
+        "SRC7",
+        "SRC3"
+      ],
+      "topic": "Charcot三徴・Reynolds五徴 vs Courvoisier徴候"
+    },
+    {
+      "points": "閉塞性は直接ビリルビン優位＋ALP・γ-GT著増＋尿ビリルビン陽性。体質性黄疸と溶血性貧血は間接ビリルビン優位で、溶血では貧血を伴う。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "閉塞性黄疸 vs 体質性・溶血性黄疸"
+    },
+    {
+      "points": "閉塞性は胆道系酵素（ALP・γ-GT）優位、肝炎・薬剤性はトランスアミナーゼ優位のことが多く、ウイルス抗原・抗体や薬剤歴、超音波での胆管拡張の有無で分ける。",
+      "sourceIds": [
+        "SRC3",
+        "SRC8"
+      ],
+      "topic": "閉塞性黄疸 vs ウイルス性肝炎・薬剤性肝障害"
+    },
+    {
+      "points": "超音波は非侵襲的に胆管拡張・胆嚢腫大を確認する第一歩で、腎機能障害時にも行える。造影CTは膵腫瘍の局在・血管浸潤・転移評価と切除可能性判定の中心だが、造影剤と腎機能への配慮が要る。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4"
+      ],
+      "topic": "腹部超音波 vs 造影CT（黄疸の初期評価）"
+    },
+    {
+      "points": "MRCPは非侵襲的に胆管・膵管像を得る検査。ERCPは擦過・膵液細胞診と胆管ドレナージができる治療的側面を持つが、膵炎・胆管炎のリスクがあり診断のみなら優先されない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4"
+      ],
+      "topic": "MRCP vs ERCP"
+    },
+    {
+      "points": "どちらも膵腫瘍の病理検体採取が可能。EUSは膵実質を直接穿刺して組織を得やすく、ERCPは胆管擦過・膵液細胞診に加えドレナージを同時に行える点が強みである。",
+      "sourceIds": [
+        "SRC8",
+        "SRC4"
+      ],
+      "topic": "EUS-FNA/FNB vs ERCP下細胞診"
+    },
+    {
+      "points": "切除可能なら膵頭十二指腸切除術／膵体尾部切除術を中心とした集学的治療。遠隔転移のない局所進行切除不能では化学療法±化学放射線療法が中心で、切除術は行わない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC5"
+      ],
+      "topic": "切除可能 vs 局所進行切除不能"
+    },
+    {
+      "points": "局所進行（転移なし）では化学放射線療法が選択肢になる。肝・肺転移や腹膜播種がある遠隔転移では全身化学療法か支持療法が中心で、原発巣への放射線は疼痛緩和目的に限られる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "局所進行 vs 遠隔転移"
+    },
+    {
+      "points": "PS 0〜1ならFOLFIRINOXやゲムシタビン＋nab-パクリタキセルなどの多剤併用療法。起き上がれないほどのPS不良・低栄養・貧血・腹水を伴えば化学療法より栄養・鎮痛などの支持療法を優先する。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5"
+      ],
+      "topic": "PS良好な転移性膵癌 vs PS不良な転移性膵癌"
+    },
+    {
+      "points": "胆管ドレナージは閉塞性黄疸・胆管炎を解除する。十二指腸ステントは十二指腸閉塞による胃排出障害を解除する。閉塞部位を取り違えると効果がない。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "胆管ドレナージ vs 十二指腸ステント"
+    },
+    {
+      "points": "膵頭部癌の黄疸は総胆管閉塞が原因で、胆嚢を摘出しても解除されない。ERCP下胆管ステントで閉塞部をバイパスしてドレナージする。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "胆嚢摘出術 vs 内視鏡的胆管ドレナージ"
+    },
+    {
+      "points": "長期の糖尿病は危険因子の一つだが、新規発症・急速悪化は膵癌そのものの症状でありうるため、家族歴・喫煙・肥満が重なれば腹部超音波で膵を評価する。",
+      "sourceIds": [
+        "SRC9",
+        "SRC3"
+      ],
+      "topic": "新規発症糖尿病 vs 長期の糖尿病"
+    }
+  ],
+  "eraConsiderations": [
+    "対象は第113回（2019年）・第115回（2021年）・第116回（2022年）・第117回（2023年）・第120回（2026年）の出題である。日本膵臓学会の膵癌診療ガイドラインは2019年版の後、2022年版、2025年版へ改訂されている。",
+    "第113回出題時点（2019年版ガイドライン期）でも、局所進行切除不能膵癌への化学療法・化学放射線療法、転移性膵癌へのFOLFIRINOX／ゲムシタビン＋nab-パクリタキセルという骨格は成立していた。",
+    "2022年版ガイドラインはMindsガイドライン作成マニュアル2020とGRADEの概念で全面改訂され、診断・手術・補助療法・放射線・化学療法・ステント・支持緩和の7領域を扱う。2025年版でも切除可能性分類に基づく治療選択の骨格は維持されている。",
+    "術前補助療法の位置づけは時代とともに拡大しており、切除可能境界例では化学療法±化学放射線療法後の再評価が標準的になっている。第113回A-072のように切除不能と判定された症例で即時切除を選ばない判断は現行でも変わらない。",
+    "胆道ドレナージのタイミングは変遷がある。現行の国際ガイドラインでは、切除可能で全身状態が良ければ術前ドレナージより切除を優先し、ドレナージは胆管炎・高度黄疸・手術遅延・術前治療時などに限定する考え方が示されている。第115回C-068は造影CT後の対応として内視鏡的胆管ドレナージを正答とする出題であり、実臨床では切除可能性と全身状態で個別判断する。",
+    "病理検体採取ではEUS-FNAに加えEUS-FNB（組織採取）が普及し、ゲノム医療（BRCA1/2に対するオラパリブ維持療法、MSI-Highに対する免疫チェックポイント阻害薬など）のため組織量の確保が重視されるようになった。第117回A-064のEUSとERCPという正答の枠組み自体は変わっていない。",
+    "第120回（2026年）の新規高血糖＋家族歴の症例は、危険因子に着目した膵癌早期診断の流れを反映している。ただし一般住民を対象とした膵癌スクリーニングは確立しておらず、FDG-PETやERCPを第一選択にしない点は一貫している。",
+    "図版を伴う問題（第113回A-072の造影CT、第115回C-067の造影CT選択肢、第116回F-045の腹部超音波像）はテキスト化資料に図が含まれないため、本KBでは図所見を断定せず、症例文と正答から整合する範囲で記載した。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Clinical Practice Guidelines for Pancreatic Cancer 2022 from the Japan Pancreas Society: a synopsis. Int J Clin Oncol 2023;28:493-511",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10066137/",
+      "publisher": "Japan Pancreas Society / PMC",
+      "kind": "guideline",
+      "points": "膵癌診療ガイドライン2022年版の英語要約。診断アルゴリズム、切除可能／境界／局所進行／転移の治療、局所進行切除不能への化学放射線療法（フッ化ピリミジン・ゲムシタビン併用）、支持・緩和、ステント療法"
+    },
+    {
+      "id": "SRC2",
+      "title": "膵臓がん 治療",
+      "url": "https://ganjoho.jp/public/cancer/pancreas/treatment.html",
+      "publisher": "国立がん研究センター がん情報サービス",
+      "kind": "official",
+      "points": "膵癌診療ガイドライン2025年版に基づく治療選択。切除可能／切除可能境界／切除不能の分類、切除不能では薬物療法・化学放射線療法、全身状態により緩和ケアのみの場合もあること、疼痛緩和目的の放射線"
+    },
+    {
+      "id": "SRC3",
+      "title": "膵臓がん 全ページ（症状・検査・診断の流れ）",
+      "url": "https://ganjoho.jp/public/cancer/pancreas/print.html",
+      "publisher": "国立がん研究センター がん情報サービス",
+      "kind": "official",
+      "points": "膵管腺癌が主体で転移しやすいこと、症状（腹痛・黄疸・体重減少・背部痛・糖尿病発症/悪化）、超音波・造影CT・MRI/MRCP・EUS・ERCPの役割、病理検体採取の重要性"
+    },
+    {
+      "id": "SRC4",
+      "title": "Pancreatic cancer in adults: diagnosis and management. NICE guideline NG85 (2018)",
+      "url": "https://www.nice.org.uk/guidance/ng85/resources/pancreatic-cancer-in-adults-diagnosis-and-management-pdf-1837696373701?UNLID=4171407432026618113947",
+      "publisher": "National Institute for Health and Care Excellence",
+      "kind": "guideline",
+      "points": "閉塞性黄疸ではドレナージ前に膵プロトコールCT、EUS下組織採取、ERCP時胆管擦過細胞診、胆道閉塞への内視鏡的金属ステント、十二指腸閉塞へのステント/胃空腸吻合、局所進行への全身化学療法、転移例PS0-1へのFOLFIRINOX、栄養・疼痛管理"
+    },
+    {
+      "id": "SRC5",
+      "title": "Locally Advanced, Unresectable Pancreatic Cancer: American Society of Clinical Oncology Clinical Practice Guideline. J Clin Oncol 2016",
+      "url": "https://ascopubs.org/doi/10.1200/JCO.2016.67.5561",
+      "publisher": "American Society of Clinical Oncology",
+      "kind": "guideline",
+      "points": "局所進行切除不能膵癌ではPS・併存症評価と緩和ケア紹介、初期全身化学療法、進行が局所のみなら放射線療法の追加を検討すること"
+    },
+    {
+      "id": "SRC6",
+      "title": "Potentially Curable Pancreatic Cancer: American Society of Clinical Oncology Clinical Practice Guideline (2016)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27247221/",
+      "publisher": "American Society of Clinical Oncology / PubMed",
+      "kind": "guideline",
+      "points": "多相造影CT/MRIによる原発巣と血管の関係・腹腔内転移の評価、転移がなく血管浸潤のない例への外科切除、術後補助化学療法"
+    },
+    {
+      "id": "SRC7",
+      "title": "Courvoisier's law. CMAJ 2003;168:876",
+      "url": "https://www.cmaj.ca/content/168/7/876",
+      "publisher": "Canadian Medical Association Journal",
+      "kind": "review",
+      "points": "無痛性黄疸＋触知する胆嚢は総胆管の悪性閉塞（膵頭部癌・乳頭部癌）を示唆し、胆石では胆嚢が線維化して腫大しにくいこと、例外も存在すること"
+    },
+    {
+      "id": "SRC8",
+      "title": "膵がん（検査・診断、危険因子）",
+      "url": "https://pod.ncc.go.jp/jp/ncce/clinic/hepatobiliary_oncology/pancreatic/index.html",
+      "publisher": "国立がん研究センター東病院",
+      "kind": "official",
+      "points": "危険因子（糖尿病・肥満・飲酒・喫煙・慢性膵炎・IPMN・家族歴）、症状、CA19-9の限界、腹部超音波・CT・MRI・EUS-FNA/FNB・ERCPの役割"
+    },
+    {
+      "id": "SRC9",
+      "title": "膵癌早期診断の現状と検診の社会実装化に向けた課題. 日本消化器がん検診学会雑誌 2025;63:1036-",
+      "url": "https://www.jstage.jst.go.jp/article/jsgcs/63/6/63_63.1036/_pdf/-char/ja",
+      "publisher": "日本消化器がん検診学会 / J-STAGE",
+      "kind": "review",
+      "points": "危険因子（家族歴は第一度近親者1人で約4.5倍、糖尿病は発症後1年以内と増悪時に膵画像検査を推奨、慢性膵炎・IPMN・喫煙）、腹部超音波の間接所見、一般住民スクリーニング未確立"
+    },
+    {
+      "id": "SRC10",
+      "title": "Pancreatic Adenocarcinoma, Version 4.2026, NCCN Clinical Practice Guidelines in Oncology",
+      "url": "https://jnccn.org/view/journals/jnccn/24/10/article-e260046.xml",
+      "publisher": "National Comprehensive Cancer Network / JNCCN",
+      "kind": "guideline",
+      "points": "切除可能／切除可能境界／局所進行／転移の臨床分類、病期診断（CT・EUS・MRI・PET/CT）、黄疸例へのERCPステント、組織採取と分子プロファイリング"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

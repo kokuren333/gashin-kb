@@ -1,0 +1,210 @@
+{
+  "conceptId": "physical-examination-positioning",
+  "nameJa": "身体診察の体位",
+  "nameEn": "Positioning for Physical Examination",
+  "questionIds": [
+    "medical-111-H-005"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "診察体位の基本",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "身体診察では、対象臓器の観察・触診に適した体位を選ぶ。体位は疾患そのものではなく、所見を最も確認しやすくするための診察手技上の条件である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3",
+            "SRC4",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "異常所見と適切な診察体位",
+      "statements": [
+        {
+          "id": "C2",
+          "text": "小児・青少年の特発性側弯症を疑い、患者が安全に立位と前屈を行える場合は、まず立位で肩・骨盤の高さや頭部と骨盤の位置を観察し、続いて立位前屈（Adams forward-bend test：足をそろえ、膝を伸ばし、上肢を下垂して前屈）で肋骨隆起や体幹の回旋を観察する。したがって、側弯―胸膝位は適切な組合せではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "痔核を含む肛門・直腸の診察は、左側臥位（Sims体位）または必要に応じて砕石位・傾斜台上の体位で行う。半坐位は標準的な第一選択体位ではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "甲状腺腫の診察は座位が適している。視診では座位で頸部を必要に応じて軽度伸展して嚥下時の腫瘤の移動を観察するが、触診では頸部を軽度屈曲させて甲状腺を触れ、嚥下時の移動を確認する。したがって、甲状腺腫―座位が正しい。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "項部硬直は、髄膜刺激を評価する状況で、仰臥位で後頭部を支え、頸部を他動的に前屈させたときの前屈への抵抗を主に評価する。疼痛だけで動作が制限される場合は項部硬直とは判定せず、頸部全方向の可動制限など他の原因も考慮する。急性頸椎外傷または頸椎不安定性が疑われる場合は、頸椎を保護し脊椎を動かさないことを優先し、この他動的前屈を行わない。右側臥位は標準的な診察体位ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC7",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "頸静脈怒張・頸静脈圧の評価は、患者をまず約30～45度の半坐位またはリクライン位にして行うが、この角度は観察開始の目安であり、静脈柱の上端が見えない場合は上体の角度を調整して観察する。腹臥位ではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "設問の正誤判定",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "第111回の選択肢では、甲状腺腫―座位のみが正しい。側弯は小児・青少年の特発性側弯症を疑う患者で立位・前屈位、痔核は左側臥位、項部硬直は頸椎損傷が疑われない状況で仰臥位、頸静脈怒張は約30～45度から角度を調整するリクライン位が基本である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3",
+            "SRC4",
+            "SRC5"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "側弯と胸膝位",
+      "points": "側弯では立位で全身の左右差を観察し、立位前屈試験で肋骨隆起・体幹回旋を確認する。胸膝位は側弯の標準的なスクリーニング体位ではない。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "痔核と半坐位",
+      "points": "痔核を含む肛門・直腸の観察・触診・肛門鏡検査は左側臥位（Sims体位）が基本で、砕石位なども代替となる。半坐位は標準的な組合せではない。",
+      "sourceIds": [
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "甲状腺腫と座位",
+      "points": "甲状腺は座位で診察する。視診では軽度伸展で嚥下時の移動を観察し、触診では軽度屈曲で甲状腺を触診しながら嚥下時の移動を確認する。座位は甲状腺腫の診察に適した体位である。",
+      "sourceIds": [
+        "SRC4",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "項部硬直と右側臥位",
+      "points": "項部硬直は、頸椎損傷が疑われない状況で、仰臥位で頸部を他動的に前屈し、前屈への抵抗を主に評価する。疼痛だけでは項部硬直と判定せず、急性頸椎外傷や頸椎不安定性が疑われる場合は他動的前屈を避ける。右側臥位は標準的な体位ではない。なお、Kernig徴候やBrudzinski徴候も主に仰臥位で評価される。",
+      "sourceIds": [
+        "SRC5",
+        "SRC7",
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "頸静脈怒張と腹臥位",
+      "points": "頸静脈は約30～45度のリクライン位から観察を開始し、静脈柱の上端が見えない場合は上体の角度を調整する。腹臥位では頸静脈圧の評価に適さない。半坐位は頸静脈怒張の診察には適するが、痔核の標準的体位とは異なる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第111回（2017年）の出題時点と2026年12月に確認できた資料の間で、側弯の立位・Adams前屈試験、甲状腺の座位診察、項部硬直の前屈時抵抗の評価、頸静脈診察のリクライン位という基本手技の変更は確認できない。根拠はAAOS OrthoInfo（ウェブ掲載、確認日2026-12-11）、UHCW Clinical Skills Workbook 2022–23（2022–23年版）、NICE NG41（2016年公開、2025年12月4日更新ページ）、MSD Manual Professional Edition「Overview of Meningitis」（ウェブ版、確認日2026-12-11）である。ただし、第112～120回の個別問題を今回監査したものではなく、全期間の不変性を保証する記述ではない。",
+    "肛門・直腸診察では、左側臥位（Sims体位）に加えて砕石位や傾斜台を用いる実務上の選択肢が示されているが、設問の正誤判定では左側臥位が標準的対比となる。",
+    "今回確認できた資料には、2026年時点の日本の診療ガイドラインによる身体診察体位の統一最新版は含まれていない。したがって、記載はAAOSの小児・青少年特発性側弯症資料、UHCWの2022–23年臨床技能資料、NICE NG41、MSD Manualの専門家向け資料で確認できる範囲に限定した。頸椎外傷疑い時の安全条件はNICE NG41に基づくが、髄膜刺激徴候の手技自体について日本の現行ガイドラインを確認できたという意味ではない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Idiopathic Scoliosis in Children and Adolescents",
+      "url": "https://www.orthoinfo.org/bodypart/back/idiopathic-scoliosis-in-children-and-adolescents/",
+      "publisher": "American Academy of Orthopaedic Surgeons（OrthoInfo）",
+      "kind": "society",
+      "points": "側弯の立位観察およびAdams前屈試験の体位と観察内容。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Evaluation of Anorectal Disorders",
+      "url": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/anorectal-disorders/evaluation-of-anorectal-disorders",
+      "publisher": "MSD Manual Professional Edition",
+      "kind": "review",
+      "points": "肛門・直腸診察および痔核を含む肛門疾患の診察で、左側臥位（Sims体位）などを用いること。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Cardiovascular Examination",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/approach-to-the-cardiac-patient/cardiovascular-examination?ruleredirectid=749",
+      "publisher": "MSD Manual Professional Edition",
+      "kind": "review",
+      "points": "頸静脈の診察を患者の約45度リクライン位で行うこと。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Neck and Thyroid Examination",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK244/?report=printable",
+      "publisher": "National Library of Medicine, NCBI Bookshelf; Clinical Methods, 3rd edition",
+      "kind": "official",
+      "points": "甲状腺診察を座位で行い、頸部を軽度伸展して嚥下時の甲状腺を観察すること。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Neurologic Exam",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK557589/",
+      "publisher": "National Library of Medicine, NCBI Bookshelf",
+      "kind": "textbook chapter",
+      "points": "項部硬直の評価方法および髄膜刺激徴候を仰臥位で評価すること。"
+    },
+    {
+      "id": "SRC6",
+      "title": "CHESS Book Clinical Skills Workbook 2022–23: Thyroid and Neck Examination Sequence",
+      "url": "https://uhmeded.uhcw.nhs.uk/Portals/0/AssetUploads/CHESS%20Book%20Clinical%20Skills%20Workbook%202022-23.pdf?ver=jrmfasR6zx1H98AgOgjNtQ%3D%3D#page=87",
+      "publisher": "University Hospitals Coventry and Warwickshire NHS Trust / Warwick Medical School",
+      "kind": "university/NHS teaching material",
+      "points": "座位を通常最適な体位とし、視診で嚥下を観察し、触診時は頸部を軽度屈曲して嚥下時の腫瘤の移動を確認する手順。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Spinal injury: assessment and initial management (NG41), Recommendations 1.1.1–1.1.4",
+      "url": "https://www.nice.org.uk/guidance/ng41/chapter/Recommendations",
+      "publisher": "National Institute for Health and Care Excellence (NICE)",
+      "kind": "guideline",
+      "points": "外傷評価中は頸椎を用手的にインライン固定し、脊椎の残りの部分を動かさないこと、適応時の完全インライン固定。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Overview of Meningitis",
+      "url": "https://www.msdmanuals.com/professional/neurologic-disorders/meningitis/overview-of-meningitis",
+      "publisher": "MSD Manual Professional Edition",
+      "kind": "review",
+      "points": "項部硬直を受動または随意の頸部前屈への抵抗と定義し、髄膜刺激による項部硬直は主に前屈が障害されること。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-10",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

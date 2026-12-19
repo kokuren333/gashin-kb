@@ -1,0 +1,557 @@
+{
+  "conceptId": "pituitary-adenoma",
+  "nameJa": "下垂体腺腫",
+  "nameEn": "Pituitary Adenoma",
+  "questionIds": [
+    "medical-111-A-027"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・分類",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "下垂体腺腫は下垂体前葉の細胞に由来する良性腫瘍であり、頭蓋内腫瘍の10〜25%を占める。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "下垂体腺腫は大きさで微小腺腫（最大径10 mm未満）と大型腺腫（10 mm以上）に分けられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "下垂体腺腫はホルモン産生の有無で機能性腺腫と非機能性腺腫に分けられ、非機能性腺腫の多くはゴナドトロフ腺腫である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "疫学",
+      "statements": [
+        {
+          "id": "C4",
+          "text": "下垂体腺腫の有病率は剖検・画像研究で約17%と推定されるが、その多くは無症候性である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "症候性の下垂体腺腫の有病率は成人865人に1人から2688人に1人と報告されている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "プロラクチノーマは全下垂体腺腫の32〜66%を占めて最も多く、非機能性腺腫は15〜54%を占める。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態生理",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "大型腺腫が上方へ進展して視交叉を圧迫すると視野欠損を生じ、頭痛や下垂体機能低下症も引き起こす。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "腫瘍による下垂体茎の圧迫は、視床下部からのドパミンによるプロラクチン抑制を遮断し、軽度から中等度の高プロラクチン血症をきたす。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "下垂体機能低下症は腫瘍による正常下垂体組織の圧迫・破壊や、門脈系の圧迫による視床下部ホルモンの到達障害で生じ、性腺機能低下が最も多い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "非機能性腺腫はゴナドトロピンやそのサブユニットを合成しても分泌効率が悪く、臨床的に明らかなホルモン過剰症候群を呈することはまれである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical-features",
+      "title": "臨床症状",
+      "statements": [
+        {
+          "id": "C11",
+          "text": "非機能性大型腺腫の主な症状は、頭痛、視野欠損、下垂体機能低下症による症状である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "視交叉の圧迫では両耳側半盲を生じることが多い[?]。両眼の視力低下が進行する場合は視交叉の圧迫を疑い、正式な視野検査を行う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "女性では性腺刺激ホルモン低下による無月経や不妊がみられ、プロラクチノーマでは無月経・乳汁漏出・性欲低下・不妊を呈する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "GH産生腺腫では手足や顔貌の増大などを呈し、IGF-IとGHの上昇で診断する。ACTH産生腺腫では肥満・高血圧・糖尿病などを伴うクッシング病を呈する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "検査・診断",
+      "statements": [
+        {
+          "id": "C15",
+          "text": "下垂体疾患の画像診断はMRIが第一選択であり、ガドリニウム造影と薄いスライスの下垂体プロトコールで評価する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "視神経や視交叉に接する病変では正式な視野検査を行い、視野欠損の有無を確認する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "初期評価ではホルモン過剰分泌のスクリーニング（プロラクチン、IGF-Iなど）と下垂体機能低下症の評価（FT4、コルチゾール、性腺ホルモンなど）を行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "大型の腺腫ではフック効果でプロラクチン値が偽低値になることがあるため、希釈血清での測定が望ましい。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "鞍上部の鑑別には頭蓋咽頭腫、Rathke裂嚢胞、リンパ球性下垂体炎、転移性腫瘍などが挙がる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療（手術）",
+      "statements": [
+        {
+          "id": "C20",
+          "text": "視野欠損、視神経・視交叉の圧迫、視覚障害を伴う下垂体卒中、プロラクチノーマ以外のホルモン産生腫瘍がある場合は手術への紹介が推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "プロラクチノーマ以外のすべての下垂体腺腫では、初期治療は一般に経蝶形骨洞手術であり、薬物療法は手術で治癒しなかった場合に用いる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "経蝶形骨洞手術は鼻腔から蝶形骨洞を経て下垂体に到達する術式であり、内視鏡を用いる方法もある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "下垂体機能低下症は腫瘍摘出後に回復しうる。ACTH欠損例では摘出後数時間でACTHが上昇し、退院前に副腎機能が正常化した例も報告されている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "視野障害を伴って手術を受けた非機能性大型腺腫では、術後に視野障害が改善したとの報告がある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療（薬物）",
+      "statements": [
+        {
+          "id": "C25",
+          "text": "プロラクチノーマの初期治療は一般にドパミン作動薬（ブロモクリプチン、カベルゴリン）である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "プロラクチノーマ以外の腺腫ではドパミン作動薬は第一選択にならない。下垂体茎の圧迫による軽度の高プロラクチン血症では、ドパミン作動薬を試みても腫瘍の縮小は期待しにくい。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "ソマトスタチンアナログ（オクトレオチド）はGH産生腺腫の薬物療法であり、手術で治癒しなかった場合などに用いられる。GH産生腫瘍の初期治療は手術である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "非機能性腺腫ではホルモン過剰がないため薬物療法の標的がなく、治療の中心は手術である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療（放射線）",
+      "statements": [
+        {
+          "id": "C29",
+          "text": "定位放射線手術（ガンマナイフを含む）は腫瘍増殖抑制率が約90%であり、再発または残存する下垂体腺腫に対する安全で有効な治療である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "外科的切除が通常の第一選択であり、定位放射線手術が初回治療として最良となるのはまれな場合に限られる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "follow-up",
+      "title": "経過観察・フォローアップ",
+      "statements": [
+        {
+          "id": "C31",
+          "text": "手術適応のない大型腺腫は、6か月後にMRI、その後は毎年MRIで経過観察し、視野検査と内分泌検査も定期的に行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "非機能性大型腺腫を手術せずに経過観察した研究では、約10年で50%に腫瘍増大がみられ、21%が腫瘍増大と視野欠損のため手術を受けた。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "無症状の非機能性大型腺腫では、視機能を不可逆的に損なうことなく経過観察が可能な場合もあるが、視野障害がある場合は経過観察の対象にならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7",
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prognosis",
+      "title": "合併症・予後",
+      "statements": [
+        {
+          "id": "C34",
+          "text": "下垂体卒中では頭痛、嘔吐、視野欠損、眼球運動障害などが急に生じることがあり、視覚障害を伴う場合は手術適応となりうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C35",
+          "text": "下垂体癌は全下垂体腫瘍の0.1〜0.2%とまれであり、悪性の診断は中枢神経系内外への転移がある場合に限られる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "非機能性腺腫ではホルモン過剰分泌がなく、無月経や視野障害などの腫瘤効果で発症するのに対し、プロラクチノーマではプロラクチンの著明な上昇により無月経・乳汁漏出・不妊をきたす。プロラクチノーマの初期治療はドパミン作動薬であるが、非機能性腺腫では手術が中心となる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "非機能性腺腫 vs プロラクチノーマ"
+    },
+    {
+      "points": "GH産生腺腫ではIGF-IとGHが上昇し、手足や顔貌の増大などを呈するのに対し、非機能性腺腫ではIGF-Iは正常である。GH産生腺腫でも初期治療は手術であり、ソマトスタチンアナログは手術で治癒しなかった場合などに用いられる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "非機能性腺腫 vs GH産生腺腫"
+    },
+    {
+      "points": "ACTH産生腺腫ではコルチゾール過剰により肥満・高血圧・糖尿病などのクッシング病症状を呈するのに対し、非機能性腺腫ではコルチゾール過剰はない。ACTH産生腺腫の診断には深夜唾液コルチゾールなどの検査を用い、治療は腺腫切除が中心である。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "非機能性腺腫 vs ACTH産生腺腫"
+    },
+    {
+      "points": "TSH産生腺腫は全下垂体腺腫の約1%とまれで、甲状腺機能亢進症状を呈しながらTSHが抑制されないのが特徴である。非機能性腺腫では甲状腺機能は正常か、中枢性甲状腺機能低下症としてFT4が低下する。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "非機能性腺腫 vs TSH産生腺腫"
+    },
+    {
+      "points": "頭蓋咽頭腫も鞍上部に発生して視野障害や下垂体機能低下症をきたすため、下垂体腺腫との鑑別が必要である。画像所見や病理で区別し、治療方針も異なるため、鞍上部腫瘤では鑑別診断に挙げる。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "下垂体腺腫 vs 頭蓋咽頭腫"
+    },
+    {
+      "points": "Rathke裂嚢胞は嚢胞性の鞍上部病変で、下垂体腺腫と画像上紛らわしいことがある。嚢胞性病変では下垂体腺腫以外の診断も考慮し、MRIの性状や経過で鑑別する。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "下垂体腺腫 vs Rathke裂嚢胞"
+    },
+    {
+      "points": "リンパ球性下垂体炎は自己免疫性の下垂体病変で、特に妊娠中や産後に非分泌性の下垂体腫瘤として現れることがある。下垂体腺腫と似た経過をとるため、鑑別診断に含める。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "下垂体腺腫 vs リンパ球性下垂体炎"
+    },
+    {
+      "points": "下垂体茎の圧迫による高プロラクチン血症は軽度から中等度の上昇にとどまることが多く、ドパミン作動薬を投与しても腫瘍の縮小は期待しにくい。一方、プロラクチノーマではプロラクチンが著明に上昇し、ドパミン作動薬で腫瘍縮小が得られる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC8"
+      ],
+      "topic": "下垂体茎圧迫による高プロラクチン血症 vs プロラクチノーマ"
+    },
+    {
+      "points": "経蝶形骨洞手術は鼻腔から蝶形骨洞を経て下垂体に到達する低侵襲な標準術式であるのに対し、開頭手術は頭蓋骨に開口を設けて腫瘍に到達する方法である。下垂体腺腫の多くは経蝶形骨洞的に摘出できる。",
+      "sourceIds": [
+        "SRC5"
+      ],
+      "topic": "経蝶形骨洞手術 vs 開頭手術"
+    },
+    {
+      "points": "視野障害を伴う大きな非機能性腺腫では経蝶形骨洞手術が第一選択であるのに対し、ガンマナイフを含む定位放射線手術は再発または残存病変に対する治療であり、初回治療として最良となるのはまれである。",
+      "sourceIds": [
+        "SRC2",
+        "SRC6"
+      ],
+      "topic": "経蝶形骨洞手術 vs ガンマナイフ"
+    },
+    {
+      "points": "ガンマナイフは単回の大線量照射で腫瘍増殖抑制率が約90%とされるのに対し、分割照射は線量を分割して照射する方法である。定位放射線手術では放射線誘発腫瘍や脳血管障害のリスクが分割照射より低いと報告されている。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "ガンマナイフ vs 分割照射"
+    },
+    {
+      "points": "プロラクチノーマではドパミン作動薬が初期治療であり、薬物に反応しない場合や服用できない場合に手術が検討される。非機能性腺腫ではこの関係が逆で、手術が初期治療の中心となる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3",
+        "SRC5"
+      ],
+      "topic": "ドパミン作動薬 vs 手術（プロラクチノーマ）"
+    },
+    {
+      "points": "両耳側半盲は視交叉の病変で生じる視野欠損の典型であるのに対し、同名半盲は視交叉より後方の視路の病変で生じる[?]。視野欠損のパターンから病変の部位を推定できる。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "両耳側半盲 vs 同名半盲"
+    },
+    {
+      "points": "中枢性性腺機能低下症では無月経にもかかわらずLH・FSHが低値または不釣り合いに正常であるのに対し、原発性性腺機能低下症ではLH・FSHが高値となる。同様に、FT4低値でTSHが正常または低値であれば下垂体性の甲状腺機能低下症を示唆する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "中枢性性腺機能低下症 vs 原発性性腺機能低下症"
+    },
+    {
+      "points": "視野欠損がある非機能性腺腫では手術への紹介が推奨されるのに対し、無症状で視野障害のない大型腺腫ではMRIによる経過観察が可能な場合もある。視野障害の有無が治療方針を分ける重要な所見である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC7"
+      ],
+      "topic": "視野障害あり vs 視野障害なし（手術適応 vs 経過観察）"
+    }
+  ],
+  "eraConsiderations": [
+    "第111回（2017年）出題時、内分泌学会の下垂体偶発腫ガイドライン（2011年）とMolitch総説（2017年）の枠組みでは、視野障害を伴う非機能性下垂体腺腫の第一選択は経蝶形骨洞手術であり、現在もこの方針は変わらない。",
+    "プロラクチノーマに対するドパミン作動薬第一選択、GH産生腺腫に対する手術第一選択という原則も出題当時から変わらず、本問の正答は変わらない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Pituitary incidentaloma: an Endocrine Society clinical practice guideline",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21474686/",
+      "publisher": "The Endocrine Society",
+      "kind": "guideline",
+      "points": "内分泌学会「Pituitary incidentaloma: an Endocrine Society clinical practice guideline」（J Clin Endocrinol Metab 2011;96:894-904）。視野欠損・視神経視交叉圧迫・視覚障害を伴う下垂体卒中・プロラクチノーマ以外の過剰分泌腫瘍では手術紹介を推奨、視交叉に接する病変では正式な視野検査、過剰分泌と機能低下症のスクリーニング、MRIはガドリニウム造影の下垂体プロトコール、大型腺腫でのフック効果と希釈血清でのプロラクチン測定、下垂体茎圧迫による軽度〜中等度の高プロラクチン血症ではドパミン作動薬で腫瘍縮小は期待しにくいこと、GH産生腫瘍の初期治療は手術であること、手術適応のない大型腺腫は6か月後にMRI・その後毎年MRIで経過観察すること"
+    },
+    {
+      "id": "SRC2",
+      "title": "Diagnosis and Treatment of Pituitary Adenomas: A Review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28170483/",
+      "publisher": "JAMA",
+      "kind": "review",
+      "points": "Molitch「Diagnosis and Treatment of Pituitary Adenomas: A Review」（JAMA 2017;317:516-524）。有病率（成人865人に1人〜2688人に1人）、微小腺腫・大型腺腫の区分、腫瘤効果（頭痛・下垂体機能低下症・視野欠損）、プロラクチノーマ32〜66%で無月経・乳汁漏出などを呈しドパミン作動薬が治療、GH産生腺腫8〜16%でIGF-I上昇・初期治療は手術・ソマトスタチンアナログも併用、非機能性腺腫15〜54%で腫瘤効果を呈し手術が一般に必要、プロラクチノーマ以外では初期治療は一般に経蝶形骨洞手術で薬物療法は手術で治癒しなかった場合に用いる"
+    },
+    {
+      "id": "SRC3",
+      "title": "Guidelines of the Pituitary Society for the diagnosis and management of prolactinomas",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16886971/",
+      "publisher": "The Pituitary Society",
+      "kind": "guideline",
+      "points": "下垂体学会「Guidelines of the Pituitary Society for the diagnosis and management of prolactinomas」（Clin Endocrinol (Oxf) 2006;65:265-273）。プロラクチノーマの診断と治療に関するガイドライン、ドパミン作動薬の治療的使用"
+    },
+    {
+      "id": "SRC4",
+      "title": "Pituitary Tumors Treatment (PDQ®) — Health Professional Version",
+      "url": "https://www.cancer.gov/types/pituitary/hp/pituitary-treatment-pdq",
+      "publisher": "National Cancer Institute (NCI)",
+      "kind": "official",
+      "points": "NCI PDQ「Pituitary Tumors Treatment（Health Professional Version）」。下垂体腫瘍は頭蓋内腫瘍の10〜25%、腺腫の有病率約17%、微小腺腫10 mm未満・大型腺腫10 mm以上、MRIが第一選択の画像検査、非機能性腺腫は30〜35%で最も多い大型腺腫の型・多くはゴナドトロフ腺腫で分泌効率が悪い、下垂体機能低下症は下垂体茎圧迫や正常組織破壊によるもので性腺機能低下が主、鑑別に頭蓋咽頭腫・Rathke裂嚢胞・リンパ球性下垂体炎・転移性腫瘍、下垂体卒中の症状（頭痛・視野欠損61%など）、下垂体癌は0.1〜0.2%で悪性の診断は転移がある場合に限る"
+    },
+    {
+      "id": "SRC5",
+      "title": "Treatment for Pituitary Tumors (PDQ®) — Patient Version",
+      "url": "https://www.cancer.gov/types/pituitary/patient/pituitary-treatment-pdq",
+      "publisher": "National Cancer Institute (NCI)",
+      "kind": "official",
+      "points": "NCI PDQ「Treatment for Pituitary Tumors（Patient Version）」。経蝶形骨洞手術・内視鏡的経蝶形骨洞手術・開頭手術の定義、定位放射線手術の定義（単回の大線量照射・手術を伴わない）、薬物療法は機能性腫瘍のホルモン過剰を止めるためのもの、プロラクチン産生腫瘍では薬物療法が第一で薬物不応・服用不能時に手術、術後に残存がん細胞に対する化学療法・放射線療法"
+    },
+    {
+      "id": "SRC6",
+      "title": "Stereotactic radiosurgery for pituitary adenomas: a review of the literature",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15527095/",
+      "publisher": "Journal of Neuro-Oncology",
+      "kind": "review",
+      "points": "Laws & Sheehan「Stereotactic radiosurgery for pituitary adenomas: a review of the literature」（J Neurooncol 2004;69:257-272）。34研究1567例のレビュー、定位放射線手術の腫瘍増殖抑制率は約90%、放射線誘発腫瘍・脳血管障害のリスクは分割照射より低い、外科的切除が通常の第一選択であり定位放射線手術は再発または残存腺腫に対する安全で有効な治療、初回治療として最良となるのはまれ"
+    },
+    {
+      "id": "SRC7",
+      "title": "The natural course of non-functioning pituitary macroadenomas",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17287411/",
+      "publisher": "European Journal of Endocrinology",
+      "kind": "primary",
+      "points": "Dekkers ら「The natural course of non-functioning pituitary macroadenomas」（Eur J Endocrinol 2007;156:217-224）。手術していない非機能性大型腺腫28例の長期経過観察、初発症状は下垂体機能低下44%・視野欠損14%・下垂体卒中14%・慢性頭痛7%、約10年で50%に腫瘍増大、21%が腫瘍増大と視野欠損のため手術を受け視野障害は全例で術後改善、8例（29%）で自然縮小、観察のみでも視機能を不可逆的に損なうことなく安全な選択肢となりうる"
+    },
+    {
+      "id": "SRC8",
+      "title": "Immediate recovery of pituitary function after transsphenoidal resection of pituitary macroadenomas",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8045946/",
+      "publisher": "Journal of Clinical Endocrinology & Metabolism",
+      "kind": "primary",
+      "points": "Arafah「Immediate recovery of pituitary function after transsphenoidal resection of pituitary macroadenomas」（J Clin Endocrinol Metab 1994;79:348-354）。プロラクチンを分泌しない大型腺腫でも軽度の高プロラクチン血症がしばしば下垂体機能低下症に伴う、摘出後数時間でプロラクチンは50%低下しACTHは上昇、ACTH欠損26例中17例が退院前に副腎機能正常化、下垂体機能低下症は門脈系圧迫による視床下部ホルモン到達障害が主因で可逆的であることが多い"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

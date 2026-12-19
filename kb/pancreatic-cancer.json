@@ -1,0 +1,574 @@
+{
+  "conceptId": "pancreatic-cancer",
+  "nameJa": "膵癌",
+  "nameEn": "Pancreatic cancer",
+  "questionIds": [
+    "medical-111-B-052",
+    "medical-113-C-045",
+    "medical-120-A-019",
+    "medical-120-B-028"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・特徴",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "膵癌は特異的な症状に乏しく、進行してから診断されることが多い悪性腫瘍である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "膵癌は膵臓周囲のリンパ節や肝臓などへ転移しやすく、腹膜播種を起こすこともある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "危険因子",
+      "statements": [
+        {
+          "id": "C3",
+          "text": "喫煙は膵癌リスクを高め、リスクは喫煙本数と喫煙期間に関連して増加する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "糖尿病は膵癌リスクと関連し、新規発症または急な増悪を示す糖尿病患者では膵癌を考慮する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "肥満では膵癌リスクが上昇する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "慢性膵炎、膵管内乳頭粘液性腫瘍〈IPMN〉、膵嚢胞、膵管拡張、膵癌の家族歴などは膵癌の高リスク背景となる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症状",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "膵癌では腹痛、腰背部痛、黄疸、食欲不振、腹部膨満感、体重減少などを認めることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "膵癌ではインスリンなどの膵内分泌機能が低下し、糖尿病が新規発症または増悪することがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "examinations",
+      "title": "検査",
+      "statements": [
+        {
+          "id": "C9",
+          "text": "膵癌の診断には腹部超音波検査、造影CT、MRI、超音波内視鏡、ERCP、FDG-PETなどが用いられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "腹部超音波検査は簡便で低侵襲なため、膵癌が疑われる場合の診断におけるファーストステップとして位置づけられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "膵癌高リスク群では、膵酵素、腫瘍マーカー、腹部超音波検査などを行い、異常があれば造影CT、EUS、MRIまたはMRCPで精査する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "腹部超音波検査は膵全体の描出に限界があるため、必要に応じて造影CT、MRI、EUSなどを追加する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "日本膵臓学会が公式公開する膵癌診療ガイドライン2025推奨作成関連資料の最終案では、膵癌を疑う臨床所見を有する患者に対し、腹部超音波検査をファーストステップのスクリーニング法として行うことを提案している。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "症候性で膵癌を疑う患者では、腹部超音波検査を入口として、膵全体を十分に描出できない場合、所見が陰性でも疑いが強い場合、または膵管・胆管拡張、嚢胞、限局性膵萎縮、腫瘤などの異常がある場合は、造影CT、MRI/MRCP、EUSなどで精査を継続する。無症候の高リスク者のサーベイランスは、症候性患者の診断アルゴリズムとは対象と目的が異なる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断の考え方",
+      "statements": [
+        {
+          "id": "C15",
+          "text": "腹痛、腰背部痛、黄疸、体重減少、糖尿病の新規発症または増悪を認める場合は膵癌を疑って検査する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "腹部超音波検査や他の画像検査で膵管拡張・狭窄、胆管拡張、嚢胞、限局性膵萎縮、腫瘤などを認める場合は、追加画像検査による精査を行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "ERCPは膵管狭窄などの異常を認めた場合に、膵液細胞診などの精査目的で考慮される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "腹痛、糖尿病の新規発症・急な増悪、体重減少などは単独で膵癌を確定する所見ではなく、持続性、黄疸などの随伴所見、家族歴・慢性膵炎・IPMNなどの背景リスク、画像所見の性状と組み合わせて膵癌の疑いを評価し、追加検査の要否を決める。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "ERCPを用いた膵液細胞診は、画像評価で膵管狭窄など早期膵癌を疑う所見があり、追加の病理・細胞学的診断が必要な症例で考慮する。侵襲とERCP後膵炎のリスクがあるため、先行する造影CT、MRI/MRCP、EUSなどの画像評価と診断目的を踏まえて選択し、全ての膵癌疑い患者に最初から行う検査ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C20",
+          "text": "切除可能膵癌では、根治を期待できる治療として外科的切除を行い、薬物療法を組み合わせることがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "遠隔転移などにより切除不能な膵癌では、薬物療法、化学放射線療法、緩和ケアまたは支持療法を病状に応じて行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "がん疼痛のある膵癌患者には、非オピオイド鎮痛薬またはオピオイド鎮痛薬の使用を提案する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "軽度疼痛ではNSAIDsまたはアセトアミノフェン、中等度以上の疼痛ではオピオイドを含む鎮痛薬の使用が推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "切除可能性は、遠隔転移の有無、主要血管への浸潤・接触と切除再建可能性を含む画像病期で評価し、手術適応はこれに加えて全身状態、併存疾患、臓器機能、患者の手術耐容性を総合して決める。切除可能膵癌では手術先行または推奨される周術期薬物療法を、対象と治療時期が定められたガイドライン版に従って検討する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "化学放射線療法は主に遠隔転移のない局所進行切除不能膵癌で、全身化学療法後などの病状・目的に応じて検討される。遠隔転移例の基本は全身薬物療法と症状緩和であり、原発巣や転移巣への放射線は疼痛・出血・閉塞など局所症状の緩和目的などに個別に検討する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "がん疼痛の薬剤選択は強度だけでなく、腎機能、肝機能、消化管出血・潰瘍リスク、呼吸状態、意識・鎮静のリスク、これまでの鎮痛薬使用と疼痛機序を踏まえて行う。NSAIDsは腎機能が良好な場合に適切に検討し、オピオイド開始時は臓器機能と鎮静・呼吸抑制を監視する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7",
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "management",
+      "title": "緩和ケア・支持療法",
+      "statements": [
+        {
+          "id": "C27",
+          "text": "膵癌の緩和ケアでは、疼痛、食欲低下、糖尿病、不安などの症状に対する支持療法を行う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "膵癌による疼痛が増悪し、アセトアミノフェンで十分な緩和が得られない場合は、オピオイド鎮痛薬を検討する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "本調査で確認した膵癌ガイドラインは疼痛に対するオピオイド使用を支持するが、呼吸困難に対する具体的なオピオイド用量・投与法は記載しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "日本膵臓学会が公開する膵癌診療ガイドライン2025の支持・緩和療法G推奨作成資料では、がん疼痛に関するSSp2は「2022年版と同様」と記載されている。ただし、これは最終刊行本文ではなく推奨作成関連資料である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "膵尾部切除予定で、血糖235 mg/dL、HbA1c 8.9％、尿ケトン体陽性のように急速な血糖是正と周術期調整が必要な患者では、全身管理を要する外科手術に対するインスリンの絶対適応に該当し、摂取エネルギー制限だけ、SU薬、ビグアナイド薬、DPP-4阻害薬を単独の術前管理として選ばない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "手術・絶食時の経口血糖降下薬は薬剤と食事摂取、腎機能、造影剤使用、手術時間・欠食回数に応じて調整する。特にSU薬は食事を摂らない手術当日に低血糖を避けるため休薬し、メトホルミンは腎機能低下や造影剤使用などの条件で休薬を検討し、DPP-4阻害薬を含め経口薬を一律に継続せず、必要時はインスリンと血糖・ケトン監視へ切り替える。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "膵頭十二指腸切除後は、術前血糖が正常でも、手術侵襲によるストレス性インスリン抵抗性と膵切除によるインスリン分泌予備能低下により早期高血糖を呈しうるため、周術期に血糖を監視する。厳格な正常化を一律に目指すのではなく、低血糖を避けながら施設プロトコルで管理する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C34",
+          "text": "術前の体重減少は栄養不良や筋量低下を評価する手掛かりだが、体重減少だけでサルコペニアを確定できない。筋量・筋力・身体機能を評価し、術前サルコペニアは膵切除後の在院日数や回復に影響しうるため、栄養介入・運動を含む周術期評価に組み込む。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10",
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C35",
+          "text": "待機手術で術前1週間の絶飲食を一律に行う必要はなく、特別な誤嚥リスクや胃排出障害がなければ、ERASでは固形食6時間、透明液2時間を目安に絶食を短縮する。個別の糖尿病、胃出口閉塞、重度神経障害などでは麻酔・手術チームが別に判断する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C36",
+          "text": "術後早期の適切な鎮痛は、呼吸・咳嗽、離床、回復を支えるため、回復を遅延させるものではない。膵頭十二指腸切除では、患者・施設の状況に応じた硬膜外鎮痛、静注または経口鎮痛薬を含む多峰性鎮痛を用い、オピオイドの鎮静・呼吸抑制などを監視する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C37",
+          "text": "術後1週間以内の経腸栄養は一律禁忌ではない。意識・循環が安定し、誤嚥、出血、腸管虚血、消化管閉塞、重篤な吻合・膵液瘻関連合併症などがないかを確認し、早期経口摂取を耐容範囲で進める。経口摂取が開始できない、または7日超にわたり必要量の50％未満が見込まれる場合は経腸栄養を検討し、術式・合併症・誤嚥リスクに応じて経路を選ぶ。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10",
+            "SRC11"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "腹部超音波検査",
+      "points": "膵癌が疑われる場合のファーストステップであり、medical-120-A-019では他の選択肢より先に行う検査である。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "FDG-PET",
+      "points": "膵癌の診断に用いられる画像検査の一つだが、初期評価の第一選択として腹部超音波検査に優先するとは記載されていない。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "ERCP",
+      "points": "膵管狭窄などの異常を認めた場合の精査や膵液細胞診に用いられ、膵癌疑い例の最初の検査ではない。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "オピオイド鎮痛薬",
+      "points": "膵癌のがん疼痛に対して使用を提案される薬剤であり、アセトアミノフェンで疼痛が増悪しているmedical-120-B-028では適切な選択肢となる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "酸素投与・制吐薬・鎮静薬・高カロリー輸液",
+      "points": "本問の中心である増悪した膵癌疼痛に対する第一の薬物療法として、確認した膵癌ガイドラインが推奨しているのは非オピオイド鎮痛薬またはオピオイド鎮痛薬である。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "medical-111-B-052の選択肢",
+      "points": "摂取エネルギー制限だけでは急速な術前血糖是正と絶食・手術中の調整を担えない。SU薬は欠食時の低血糖、ビグアナイド薬は腎機能・造影剤などの条件、DPP-4阻害薬はこの症例で必要な周術期管理を代替できない点を踏まえ、全身管理を要する手術ではインスリンを選ぶ。経口薬は絶食・手術当日に一律継続せず薬剤別に調整する。",
+      "sourceIds": [
+        "SRC8",
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "medical-113-C-045の選択肢",
+      "points": "術前の5 kg体重減少は栄養・筋量評価の契機だが単独でサルコペニアを確定しない。術前1週間の絶飲食は一律不要で、術後早期高血糖は手術侵襲と膵切除で起こりうる。適切な鎮痛は離床・回復を支え、術後1週間以内の経腸栄養は合併症と耐容性をみて個別に行うため禁忌ではない。",
+      "sourceIds": [
+        "SRC10",
+        "SRC11",
+        "SRC12"
+      ]
+    },
+    {
+      "topic": "膵癌疑いの症候性患者と無症候高リスク者",
+      "points": "腹痛、持続する糖尿病増悪、体重減少、黄疸などから膵癌を疑う症候性患者ではUSを入口に追加画像検査へ進む。一方、家族歴・遺伝性素因・IPMNなどを背景とする無症候高リスク者のサーベイランスは別経路で、単一症状・単一所見だけで同じ検査を自動的に行うものではない。USで描出不十分、陰性でも疑いが強い、または異常所見がある場合は精査を継続する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "ERCPとEUS",
+      "points": "ERCP・膵液細胞診は、先行画像で膵管狭窄など早期癌を疑い追加細胞学的診断が必要な症例に選ぶ。ERCP後膵炎などの侵襲があるため、診断目的ならEUSによる評価・組織採取や造影CT/MRIとの使い分けを検討し、初期検査として全例に行わない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "鎮痛薬の例外",
+      "points": "NSAIDs、アセトアミノフェン、オピオイドは疼痛強度だけで機械的に選択せず、腎・肝機能、消化管出血、呼吸抑制・鎮静リスク、疼痛機序、既使用量を考慮する。膵癌の増悪痛でアセトアミノフェンが不十分なmedical-120-B-028ではオピオイドが選択肢になるが、呼吸困難の原因評価と安全な監視を併せて行う。",
+      "sourceIds": [
+        "SRC7",
+        "SRC10",
+        "SRC13"
+      ]
+    },
+    {
+      "topic": "medical-120-A-019・B-028の監査範囲",
+      "points": "厚生労働省の第120回医師国家試験正答表ではA019はC、B028はDである。問題文に図はなく、A019は健診で尿糖・糖尿病を指摘された症例、B028は膵癌多発肝転移で疼痛増悪・呼吸困難の症例として、選択肢判定を行う。",
+      "sourceIds": [
+        "SRC13"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "日本膵臓学会の公式サイトには膵癌診療ガイドライン2025年版が掲載されているため、2026年時点の実臨床では最新版の推奨を確認する必要がある。",
+    "本ファイルの診断・疼痛緩和に関する詳細な根拠は、シェルで取得・確認した膵癌診療ガイドライン2022年版を中心としている。",
+    "膵癌診療ガイドライン2022年版では、糖尿病、家族性リスク、腹部超音波検査、FDG-PET、ERCP、膵癌疼痛に関するクリニカルクエスチョンが整理されている。",
+    "第111回（2017年頃）の膵尾部切除前血糖管理の出題時点では、現在の日本糖尿病学会2024年版を遡及適用せず、当時の標準を断定できる同時期の周術期資料を本調査で確認できないため、出題の正答は症例の急速な高血糖悪化・ケトン体陽性・手術予定という臨床状況と、現行の日本糖尿病学会の外科手術時インスリン適応を分けて記録する。",
+    "第113回（2019年頃）の膵頭十二指腸切除周術期管理は、2019 ERAS推奨（公開版2020）および2021 ESPEN実践ガイドラインで、長期絶食を避け、早期経口摂取・必要時の経腸栄養、適切な鎮痛・早期離床、周術期血糖管理を重視する方向が明確化されている。2026年現在もこれらの原則は維持されるが、個別の血糖目標や栄養経路は施設・合併症で調整する。",
+    "膵癌診療ガイドライン2022年版から2025年版最終公開資料へ改訂され、診断（US、ERCP細胞診）、切除可能性、局所進行・遠隔転移、がん疼痛のCQが更新された。本調査では2025年版の最終公開資料file01-2.pdf、診断最終資料、支持・緩和療法最終資料を実取得したが、周術期糖尿病・ERAS栄養・術後鎮痛の詳細は膵癌ガイドラインだけでなくJDS、ERAS、ESPENの各版で補った。",
+    "第120回（2026年頃）のA019・B028については、厚生労働省の公式正答表でA019=C、B028=Dを確認した。問題文・選択肢・正答を基に監査範囲を限定し、提示されていない図や条件を推測しない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "膵癌診療ガイドライン2022年版",
+      "url": "https://www.suizou.org/pdf/pancreatic_cancer_cpg-2022.pdf",
+      "publisher": "日本膵臓学会",
+      "kind": "guideline",
+      "points": "膵癌の危険因子、症状、糖尿病との関連、腹部超音波検査を含む診断アルゴリズム、ERCP・FDG-PETの位置づけ、膵癌疼痛に対するオピオイド鎮痛薬の推奨を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "膵臓がん（がん情報サービス）",
+      "url": "https://ganjoho.jp/public/cancer/pancreas/about.html",
+      "publisher": "国立がん研究センター",
+      "kind": "official",
+      "points": "膵癌の特徴、転移、症状、糖尿病の新規発症・増悪、慢性膵炎やIPMNなどの関連疾患を支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "膵臓がんの治療（がん情報サービス）",
+      "url": "https://ganjoho.jp/public/cancer/pancreas/treatment.html",
+      "publisher": "国立がん研究センター",
+      "kind": "official",
+      "points": "切除可能・切除不能膵癌の治療方針、緩和ケア、膵癌疼痛に対する鎮痛薬・医療用麻薬の使用を支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "診療ガイドライン等",
+      "url": "https://www.suizou.org/gaiyo/guide.htm",
+      "publisher": "日本膵臓学会",
+      "kind": "society",
+      "points": "膵癌診療ガイドライン2022年版および2025年版の公式掲載情報を確認した。"
+    },
+    {
+      "id": "SRC5",
+      "title": "診断グループ2024.10.15ー最終プレゼンテーション（膵癌診療ガイドライン2025推奨作成関連資料）",
+      "url": "https://www.suizou.org/pdf/pcc/2025/m01-2.pdf",
+      "publisher": "日本膵臓学会",
+      "kind": "society",
+      "points": "膵癌を疑う臨床所見を有する患者に対する腹部超音波検査を、ファーストステップのスクリーニング法として提案する最終案を掲載している。"
+    },
+    {
+      "id": "SRC6",
+      "title": "膵癌診療ガイドライン2025 支持・緩和療法G 推奨案",
+      "url": "https://suizou.org/pdf/pcc/2025/m07-1.pdf",
+      "publisher": "日本膵臓学会",
+      "kind": "guideline",
+      "points": "支持・緩和療法CQ SSp2（がん疼痛がある膵癌患者に対する非オピオイド鎮痛薬、オピオイド鎮痛薬、鎮痛補助薬、神経ブロック）について、2022年版と同様であることを示す推奨作成資料。"
+    },
+    {
+      "id": "SRC7",
+      "title": "膵癌診療ガイドライン2025",
+      "url": "https://www.suizou.org/pdf/pcc/2025/file01-2.pdf",
+      "publisher": "日本膵臓学会",
+      "kind": "guideline",
+      "points": "2025年版最終公開資料。診断、切除可能性、局所進行・遠隔転移、がん疼痛のCQを含む。"
+    },
+    {
+      "id": "SRC8",
+      "title": "糖尿病診療ガイドライン2024 第5章 血糖降下薬による治療",
+      "url": "https://www.jds.or.jp/uploads/files/publications/gl2024/05.pdf",
+      "publisher": "日本糖尿病学会",
+      "kind": "guideline",
+      "points": "全身管理が必要な外科手術ではインスリン療法を絶対的適応とし、直ちに開始する旨を記載。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Perioperative Care of People with Diabetes Undergoing Surgery (October 2023 update)",
+      "url": "https://cpoc.org.uk/guidelines-and-resources/guidelines/perioperative-care-diabetes",
+      "publisher": "Centre for Perioperative Care / Diabetes UK",
+      "kind": "guideline",
+      "points": "成人の糖尿病周術期管理、絶食時の非インスリン薬調整、血糖・ケトン監視を示す。"
+    },
+    {
+      "id": "SRC10",
+      "title": "Guidelines for Perioperative Care for Pancreatoduodenectomy: ERAS Recommendations 2019",
+      "url": "https://www.ahpba.org/wp-content/uploads/2021/04/Melloul2020_Article_GuidelinesForPerioperativeCare.pdf",
+      "publisher": "ERAS Society / World Journal of Surgery",
+      "kind": "guideline",
+      "points": "膵頭十二指腸切除の術前絶食、栄養、鎮痛、周術期血糖、術後人工栄養、早期離床の推奨。"
+    },
+    {
+      "id": "SRC11",
+      "title": "ESPEN practical guideline: Clinical nutrition in surgery",
+      "url": "https://www.espen.org/files/ESPEN-Guidelines/ESPEN_practical_guideline_Clinical_nutrition_in_surgery.pdf",
+      "publisher": "European Society for Clinical Nutrition and Metabolism",
+      "kind": "guideline",
+      "points": "長時間絶食を避け、早期経口摂取を基本とし、経口摂取が困難・不足する場合は早期経腸栄養を行う条件を示す。"
+    },
+    {
+      "id": "SRC12",
+      "title": "Impact of preoperative sarcopenia on postoperative outcomes following pancreatic resection: a systematic review and meta-analysis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30287167/",
+      "publisher": "Pancreatology / International Association of Pancreatology",
+      "kind": "journal",
+      "points": "膵切除患者の術前サルコペニアと術後経過を検討。術後在院日数との関連を報告するが、合併症については不確実性も示す。"
+    },
+    {
+      "id": "SRC13",
+      "title": "第120回医師国家試験 正答値表",
+      "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp260424-01seitou.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "medical-120-A-019の正答C、medical-120-B-028の正答Dを確認できる公式正答表。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI生成・AI検証（公開一次資料をシェルで取得・本文確認。出典照合は決定論チェック＋査読段で実施）"
+}

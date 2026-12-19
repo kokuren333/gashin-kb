@@ -1,0 +1,507 @@
+{
+  "conceptId": "pneumococcal-sepsis-and-asplenia",
+  "nameJa": "無脾症における肺炎球菌性敗血症",
+  "nameEn": "Pneumococcal Sepsis and Asplenia",
+  "questionIds": [
+    "medical-119-C-063"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・分類",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "肺炎球菌性敗血症は、Streptococcus pneumoniae（肺炎球菌）が血流に侵入して全身性の重症感染症を起こした状態である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "無脾症は脾臓がない状態（先天的な欠如または脾臓摘出後）を指し、脾臓は病原体と戦い血液を濾過する臓器であるため、脾臓を失うと感染にかかりやすくなる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "脾臓摘出後に起こる重症の細菌感染症は、短時間で敗血症へ進行しうるため、発熱時の早期受診が重要とされる [?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態生理・脾臓の役割",
+      "statements": [
+        {
+          "id": "C4",
+          "text": "脾臓は病原体と戦い、血液を濾過する働きを持つ。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "脾臓がないと血中の細菌を除去する働きが弱まり、菌血症が重症化しやすいとされる [?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "肺炎球菌は莢膜を持つ細菌で、脾臓による血中からの除去に依存するとされる [?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "敗血症は感染に対する身体の極端な反応で、速やかに治療しなければ組織障害、臓器不全、死に至る。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "疫学・リスク",
+      "statements": [
+        {
+          "id": "C8",
+          "text": "肺炎球菌は肺炎、髄膜炎、菌血症、中耳炎、副鼻腔炎など多彩な感染症を起こす。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "敗血症を発症する人の多くは、基礎疾患や最近の入院歴など何らかの背景を持つ。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "脾臓摘出後は感染のリスクが高まり、小児では成人よりそのリスクが高い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "米国では毎年約170万人の成人が敗血症を発症し、入院中に死亡するかホスピスへ退院する割合は成人の5人に1人以上とされる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical-features",
+      "title": "臨床症状",
+      "statements": [
+        {
+          "id": "C12",
+          "text": "敗血症の症状には発熱・悪寒、錯乱、呼吸困難、頻脈または弱い脈、冷や汗をかいた皮膚、強い痛みや不快感などがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "肺炎球菌による髄膜炎や血流感染症が疑われる場合、髄液または血液の検体を採取し、培養で原因菌を同定する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "髄膜炎菌による血流感染症では、菌が血中に入り血管壁を損傷して皮膚や臓器に出血を来す。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "敗血症は急速に悪化しうるため、疑われる場合は直ちに評価と治療を開始する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "検査・診断・グラム染色",
+      "statements": [
+        {
+          "id": "C16",
+          "text": "血液培養では検体中の細菌を増殖させて原因菌を同定し、抗菌薬の感受性試験により最も有効な抗菌薬を選ぶ。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "肺炎球菌はグラム陽性双球菌で、ランセット状（槍の穂先状）の形態を示すとされる [?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "髄膜炎菌はグラム陰性双球菌である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "インフルエンザ菌はグラム陰性小桿菌とされる [?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "Clostridium perfringens はグラム陽性桿菌、Enterococcus faecium はグラム陽性球菌とされる [?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "グラム染色の所見は原因菌の推定に役立つが、菌種の確定には培養による同定や分子学的な検査を組み合わせる [?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C22",
+          "text": "肺炎球菌感染症は抗菌薬で治療するが、一部の肺炎球菌は抗菌薬に耐性を示すため、感受性試験の結果が治療選択に役立つ。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "敗血症の迅速で効果的な治療には、適切な抗菌薬の早期投与と臓器への血流維持が含まれる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "髄膜炎菌感染症が疑われる場合、抗菌薬を直ちに投与することが死亡リスクの低減に重要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prevention",
+      "title": "予防・ワクチン",
+      "statements": [
+        {
+          "id": "C25",
+          "text": "肺炎球菌ワクチンは肺炎球菌感染症の最良の予防法であり、5歳未満の小児、50歳以上の成人、リスクのある人に推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "脾臓摘出の前には、肺炎球菌、髄膜炎菌、インフルエンザ菌、インフルエンザ、COVID-19などの予防接種を受ける。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "CDCの成人予防接種スケジュールでは、無脾症・補体欠損がワクチン接種の適応条件として明示されている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "無脾症の成人にはインフルエンザ菌b型（Hib）ワクチン1回の接種が推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "肺炎球菌ワクチンには結合型ワクチン（PCV15・PCV20・PCV21）と多糖体ワクチン（PPSV23）があり、年齢やリスク、接種歴により使い分けられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pitfalls",
+      "title": "鑑別・誤りやすい点",
+      "statements": [
+        {
+          "id": "C30",
+          "text": "小児の細菌性肺炎の原因菌として最も多いのは肺炎球菌で、インフルエンザ菌b型が2番目に多い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "髄膜炎菌は約10人に1人が無症状で鼻咽頭に保菌しており、保菌だけでは発症しない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "敗血症の多くは入院前に始まり、診断には血液培養などの感染の原因菌を調べる検査が用いられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "肺炎球菌はグラム陽性双球菌でランセット状の形態を示すとされるのに対し、髄膜炎菌はグラム陰性双球菌である [?]。両者とも髄膜炎と血流感染症を起こすが、髄膜炎菌は鼻咽頭に保菌され、密接または長時間の接触で広がるのに対し、肺炎球菌は呼吸器分泌物との直接接触で広がる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "肺炎球菌 vs 髄膜炎菌"
+    },
+    {
+      "points": "肺炎球菌はグラム陽性球菌であるのに対し、インフルエンザ菌はグラム陰性小桿菌とされる [?]。小児の細菌性肺炎では肺炎球菌が最も多く、インフルエンザ菌b型が2番目に多い原因菌であり、両者ともワクチンによる予防が可能である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC7"
+      ],
+      "topic": "肺炎球菌 vs インフルエンザ菌"
+    },
+    {
+      "points": "肺炎球菌は球菌であるのに対し、Clostridium perfringens はグラム陽性桿菌とされる [?]。C. perfringens はガス壊疽や食中毒の原因菌であり、無脾症における莢膜細菌性の重症敗血症の典型的な原因菌ではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ],
+      "topic": "肺炎球菌 vs Clostridium perfringens"
+    },
+    {
+      "points": "肺炎球菌は市中感染の莢膜を持つ球菌であるのに対し、Enterococcus faecium は院内感染や尿路感染で問題となる腸球菌とされる [?]。E. faecium はバンコマイシン耐性腸球菌として知られ、無脾症の敗血症の典型的原因菌ではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ],
+      "topic": "肺炎球菌 vs Enterococcus faecium"
+    },
+    {
+      "points": "脾機能が正常な人では脾臓が血中の細菌を濾過して除去するのに対し、無脾症ではその働きが失われ、莢膜を持つ細菌による菌血症が重症化しやすいとされる [?]。脾臓摘出後は感染のリスクが高まり、小児では成人よりリスクが高い。",
+      "sourceIds": [
+        "SRC8"
+      ],
+      "topic": "無脾症 vs 脾機能正常"
+    },
+    {
+      "points": "通常の菌血症は血中に菌が存在する状態であるのに対し、脾摘後に起こる重症感染症は短時間で敗血症へ進行し、組織障害や臓器不全、死に至りうるとされる [?]。敗血症は急速に悪化するため、疑われる場合は直ちに評価と治療を開始する。",
+      "sourceIds": [
+        "SRC6",
+        "SRC8"
+      ],
+      "topic": "脾摘後敗血症 vs 通常の菌血症"
+    },
+    {
+      "points": "血液培養は検体中の細菌を増殖させて原因菌を同定し、抗菌薬の感受性試験を行う検査であるのに対し、グラム染色は早期に菌の形態から原因菌を推定する検査である。グラム染色だけで菌種を確定することはできず、培養による同定と組み合わせる [?]。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ],
+      "topic": "血液培養 vs グラム染色"
+    },
+    {
+      "points": "肺炎球菌ワクチンには結合型ワクチン（PCV15・PCV20・PCV21）と多糖体ワクチン（PPSV23）がある。PCV15を使用した場合は1年後にPPSV23を1回追加するのに対し、PCV20またはPCV21を使用した場合はPPSV23の追加は不要とされる。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "結合型肺炎球菌ワクチン vs 多糖体肺炎球菌ワクチン"
+    },
+    {
+      "points": "脾臓摘出の前には肺炎球菌、髄膜炎菌、インフルエンザ菌、インフルエンザ、COVID-19などの予防接種を受けるのに対し、摘出後も主治医と相談して必要なワクチン接種を受ける。脾摘後は感染しやすくなるため、予防接種の確認が重要である。",
+      "sourceIds": [
+        "SRC8"
+      ],
+      "topic": "脾摘前接種 vs 脾摘後接種"
+    },
+    {
+      "points": "菌血症は血中に細菌が存在する状態を指すのに対し、敗血症は感染に対する身体の極端な反応で、速やかに治療しなければ組織障害、臓器不全、死に至る全身性の病態である。敗血症の多くは細菌感染が原因である。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "敗血症 vs 菌血症"
+    },
+    {
+      "points": "肺炎球菌性肺炎は肺の感染症であるのに対し、肺炎球菌性髄膜炎は脳と脊髄を覆う膜の感染症であり、髄膜炎が疑われる場合は髄液の採取と培養が必要になる。同じ菌でも感染部位により病型と必要な検査が異なる。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "肺炎球菌性肺炎 vs 肺炎球菌性髄膜炎"
+    },
+    {
+      "points": "髄膜炎菌による血流感染症では菌が血中に入り血管壁を損傷して皮膚や臓器に出血を来すのに対し、肺炎球菌による血流感染症では肺炎や髄膜炎など多彩な病型をとる。両者ともワクチンによる予防が可能である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "髄膜炎菌性血流感染症 vs 肺炎球菌性血流感染症"
+    },
+    {
+      "points": "小児の細菌性肺炎の原因菌として最も多いのは肺炎球菌で、インフルエンザ菌b型が2番目に多い。両者ともワクチンで予防できることが、肺炎による小児死亡を減らす上で重要である。",
+      "sourceIds": [
+        "SRC2",
+        "SRC7"
+      ],
+      "topic": "小児肺炎の原因菌：肺炎球菌 vs インフルエンザ菌b型"
+    },
+    {
+      "points": "肺炎球菌ワクチンは肺炎球菌感染症の最良の予防法であり、発症前の接種で感染を防ぐのに対し、発症後の治療は抗菌薬の早期投与と臓器への血流維持が中心となる。予防と早期治療の両方が重要である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ],
+      "topic": "予防接種による予防 vs 発症後の抗菌薬治療"
+    },
+    {
+      "points": "無脾症の成人にはインフルエンザ菌b型ワクチン1回の接種が推奨されるのに対し、肺炎球菌ワクチンは年齢、リスク、接種歴に応じたスケジュールで接種する。CDCの成人予防接種スケジュールでは無脾症・補体欠損がワクチン適応の条件として明示されている。",
+      "sourceIds": [
+        "SRC2",
+        "SRC5"
+      ],
+      "topic": "無脾症におけるHibワクチン vs 肺炎球菌ワクチン"
+    }
+  ],
+  "eraConsiderations": [
+    "第119回（2025年）出題時、CDCの肺炎球菌ワクチン推奨（5歳未満・50歳以上・リスクのある人への接種）および無脾症を適応条件とする成人予防接種スケジュールは現在も維持されており、本問の正答は変わらない。",
+    "敗血症の定義や血液培養による原因菌同定の位置づけは出題当時から変わらず、グラム染色像と無脾症の背景から肺炎球菌を同定する本問の要点は現在も有効である。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "About Pneumococcal Disease",
+      "url": "https://www.cdc.gov/pneumococcal/about/index.html",
+      "publisher": "Centers for Disease Control and Prevention (CDC)",
+      "kind": "official",
+      "points": "CDC「About Pneumococcal Disease」。肺炎球菌感染症は Streptococcus pneumoniae によるもので、肺炎・髄膜炎・菌血症・中耳炎・副鼻腔炎を起こす。呼吸器分泌物との直接接触で広がる。ワクチンが最良の予防法で、5歳未満・5〜49歳のリスクのある人・50歳以上に推奨。髄膜炎や血流感染症が疑われる場合は髄液または血液を採取し、培養で原因菌を同定する。抗菌薬で治療するが耐性があり感受性試験が治療選択に役立つ。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Pneumococcal Vaccine Recommendations",
+      "url": "https://www.cdc.gov/pneumococcal/hcp/vaccine-recommendations/index.html",
+      "publisher": "Centers for Disease Control and Prevention (CDC)",
+      "kind": "official",
+      "points": "CDC「Pneumococcal Vaccine Recommendations」。肺炎球菌ワクチンはリスクのある小児・成人にも推奨される。結合型ワクチン PCV15・PCV20・PCV21 と多糖体ワクチン PPSV23 の2種類がある。PCV15使用時は1年後にPPSV23を1回追加し、PCV20・PCV21使用時はPPSV23の追加は不要。"
+    },
+    {
+      "id": "SRC3",
+      "title": "About Meningococcal Disease",
+      "url": "https://www.cdc.gov/meningococcal/about/index.html",
+      "publisher": "Centers for Disease Control and Prevention (CDC)",
+      "kind": "official",
+      "points": "CDC「About Meningococcal Disease」。髄膜炎菌感染症は Neisseria meningitidis によるもので、髄膜炎と血流感染症が最も多い病型。血流感染症では血管壁が損傷し皮膚や臓器に出血を来す。約10人に1人が無症状で鼻咽頭に保菌している。画像説明でグラム陰性の双球菌とされる。疑われる場合は抗菌薬を直ちに投与する。ワクチンが最良の予防法。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Adult Immunization Schedule by Age",
+      "url": "https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-age.html",
+      "publisher": "Centers for Disease Control and Prevention (CDC)",
+      "kind": "official",
+      "points": "CDC「Adult Immunization Schedule by Age（2025）」。年齢別の成人予防接種スケジュール。肺炎球菌ワクチン（PCV15・PCV20・PCV21・PPSV23）、髄膜炎菌ワクチン（MenACWY・MenB）、Hibワクチンなどが年齢・適応別に示される。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Adult Immunization Schedule by Medical Condition and Other Indication",
+      "url": "https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-medical-condition.html",
+      "publisher": "Centers for Disease Control and Prevention (CDC)",
+      "kind": "official",
+      "points": "CDC「Adult Immunization Schedule by Medical Condition and Other Indication（2025）」。基礎疾患・適応別の成人予防接種スケジュール。「Asplenia, complement deficiency（無脾症、補体欠損）」の列があり、無脾症の成人には Hib ワクチン1回が推奨される。"
+    },
+    {
+      "id": "SRC6",
+      "title": "About Sepsis",
+      "url": "https://www.cdc.gov/sepsis/about/index.html",
+      "publisher": "Centers for Disease Control and Prevention (CDC)",
+      "kind": "official",
+      "points": "CDC「About Sepsis」。敗血症は感染に対する身体の極端な反応で、生命を脅かす救急疾患。症状は発熱・悪寒、錯乱、呼吸困難、頻脈・弱い脈、冷や汗をかいた皮膚、強い痛みなど。細菌感染が最多の原因。診断には血液培養などの原因菌を調べる検査を用いる。迅速な治療は適切な抗菌薬の早期投与と血流維持。米国では毎年約170万人の成人が発症し、5人に1人以上が入院中に死亡またはホスピス退院。敗血症の多くは入院前に始まる。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Pneumonia in children",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/pneumonia",
+      "publisher": "World Health Organization (WHO)",
+      "kind": "official",
+      "points": "WHO「Pneumonia in children」。小児の細菌性肺炎の原因菌として最も多いのは Streptococcus pneumoniae で、Haemophilus influenzae type b が2番目に多い。Hib、肺炎球菌、麻疹、百日咳に対する予防接種が肺炎予防に最も効果的である。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Spleen removal",
+      "url": "https://medlineplus.gov/ency/article/002944.htm",
+      "publisher": "MedlinePlus (U.S. National Library of Medicine, NIH)",
+      "kind": "reference",
+      "points": "MedlinePlus Medical Encyclopedia「Spleen removal」。脾臓は病原体と戦い血液を濾過する。脾臓摘出後は感染のリスクが高まり、小児では成人よりリスクが高い。摘出前には肺炎球菌、髄膜炎菌、インフルエンザ菌、インフルエンザ、COVID-19などの予防接種を受ける。摘出後は感染しやすくなり、必要なワクチンについて主治医と相談する。"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

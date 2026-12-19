@@ -1,0 +1,557 @@
+{
+  "conceptId": "postoperative-fever-evaluation",
+  "nameJa": "術後発熱の評価と対応",
+  "nameEn": "Postoperative Fever: Evaluation and Management",
+  "questionIds": [
+    "medical-112-A-017",
+    "medical-112-C-059"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "術後発熱は一般に、手術後に体温が38.0℃以上に上昇した状態を指す。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC7",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "術後発熱は発症時期により、術直後（術後数時間まで）、早期（術後0〜3日）、後期（術後4〜30日）、遠隔期（術後30日以降）の4つに分類して考えると整理しやすい。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "手術部位感染は、手術の切開部または手術で操作した臓器・体腔に生じる感染で、表層切開部感染、深部切開部感染、臓器／体腔感染に分類される。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "手術部位感染のサーベイランス期間は、表層切開部感染では術後30日以内、深部切開部感染と臓器／体腔感染では術式により術後30日または90日以内とされる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態生理",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "術後早期の発熱の主因は、手術侵襲に対する炎症反応であり、サイトカインの放出により体温調節中枢の設定点が上昇することで生じる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "無気肺と早期術後発熱の間に因果関係があることを示す臨床的根拠はなく、8研究998例の系統的レビューでは7研究が関連を認めなかった。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "術直後の発熱の原因として感染症はまれで、手術侵襲による発熱、薬剤・血液製剤への反応、悪性高熱などが挙げられる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "悪性高熱は揮発性吸入麻酔薬やスキサメトニウムにより誘発され、筋硬直、呼気終末二酸化炭素濃度の上昇、高体温、代謝性アシドーシスをきたす。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "薬剤熱は薬剤開始後7〜10日頃に発症することが多く、原因薬剤の中止後48〜72時間以内に解熱することが多い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC11"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "疫学",
+      "statements": [
+        {
+          "id": "C10",
+          "text": "術後発熱は外科手術後によくみられ、整形外科52.7％、形成外科48.5％、一般外科24.4％にみられるとの報告がある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "術後発熱の原因となる頻度の高い感染症は、手術部位感染、肺炎、尿路感染症、カテーテル関連血流感染症である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "人工呼吸器関連肺炎は気管挿管48時間以降に発症する肺炎で、新たな浸潤影に加え、発熱、膿性喀痰、白血球増多、酸素化の悪化を伴って診断される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症状・徴候",
+      "statements": [
+        {
+          "id": "C13",
+          "text": "術後発熱では随伴症状が感染源の推定に有用で、咳や喀痰増加は肺、排尿時痛や頻尿は尿路、創部発赤・腫脹・排膿は手術部位感染、下腿の腫脹・疼痛は深部静脈血栓症を示唆する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC7",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "消化管手術後の後期（術後4〜30日）に発熱、頻脈、遷延するイレウス、腹痛がみられれば、吻合部漏出を疑う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7",
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "薬剤熱では発熱の程度に比して脈拍が上がらない相対的徐脈、発疹、好酸球増多を伴うことがあるが、これらの所見を欠くことも多い。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "吻合部漏出の危険因子には男性、喫煙、低位直腸吻合、緊急手術、術中出血量の多さなどが挙げられている。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC12"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断・評価",
+      "statements": [
+        {
+          "id": "C17",
+          "text": "新規の術後発熱の評価は、まず全身状態とバイタルサインを確認し、術後日数を軸に病歴と身体診察（創部、ドレーン、ライン、肺、腹部、下肢）を行うことから始める。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "術後48時間以内の孤立性発熱で、患者の全身状態が良好で局所所見がなければ、血液培養や胸部X線などの網羅的検査は収率が低く、経過観察が妥当なことが多い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "術後48時間以降の発熱では、血液培養、尿検査・尿培養、喀痰培養、胸部X線など、疑われる感染源に応じた検査を選択して行う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "血液培養は抗菌薬投与前に採取することが推奨される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "創部の診察ではドレッシングを外して発赤、腫脹、排膿を確認し、膿があれば創を開いて排膿し、深部組織から培養を採取する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "消化管手術後の発熱で腹痛やイレウス遷延を伴う場合は、造影CTで吻合部漏出や腹腔内膿瘍を検索する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7",
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "尿道カテーテルを2週間以上留置している患者で尿路感染症を疑う場合は、カテーテルを交換してから新しいカテーテルから尿培養を採取する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療・対応",
+      "statements": [
+        {
+          "id": "C24",
+          "text": "感染が疑われる術後発熱では、培養を採取した後に経験的抗菌薬を開始し、培養結果が判明したら感受性に応じて狭域化する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "培養結果が判明していない段階で、発熱が持続することだけを理由に抗菌薬を繰り返し変更することは適切でない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "人工呼吸器関連肺炎の予防として、上体を30〜45度に挙上すること、歯磨きによる口腔ケア、鎮静の最小化、早期の人工呼吸器離脱が推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "気管チューブ周囲からの分泌物の微小誤嚥は人工呼吸器関連肺炎の機序の一つであり、気管チューブのカフ圧の確認は気道管理の評価に含まれる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "手術部位感染の治療は切開・排膿が基本であり、周囲の蜂窩織炎や全身症状がある場合に抗菌薬を追加する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "カテーテル関連尿路感染症では、不要になった尿道カテーテルを速やかに抜去することが最も効果的な対策である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "敗血症または敗血症性ショックが疑われる場合は、培養採取後直ちに抗菌薬を開始し、敗血症による低灌流があれば3時間以内に30 mL/kgの晶質液を投与することが推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "予防抗菌薬は切開の120分以内に投与し、術後に漫然と継続しないことが推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "術後4日目に37.5℃程度の微熱のみで全身状態が良好、局所所見がなく、炎症反応の上昇も軽度にとどまる場合は、抗菌薬投与や全身CTなどの精査よりも経過観察が適切なことがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prognosis",
+      "title": "予後",
+      "statements": [
+        {
+          "id": "C33",
+          "text": "術後早期の炎症反応による発熱は、通常は数日以内に自然に軽快する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C34",
+          "text": "吻合部漏出や腹腔内膿瘍は診断の遅れが予後を悪化させるため、持続する発熱や頻脈があれば早期に画像検査で検索する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7",
+            "SRC12"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "術後48時間以内の発熱は手術侵襲による炎症反応が主で自然軽快することが多いが、48時間以降の発熱は感染の可能性が高まる。発熱の時期が鑑別の第一の手がかりになる。",
+      "sourceIds": [
+        "SRC7",
+        "SRC1"
+      ],
+      "topic": "術後早期の炎症性発熱 vs 感染性発熱"
+    },
+    {
+      "points": "無気肺は術後によくみられるが発熱の原因である根拠はなく、発熱・膿性喀痰・新たな浸潤影があれば肺炎を考える。無気肺に発熱を帰すことで真の原因の検索が遅れてはならない。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "無気肺 vs 肺炎"
+    },
+    {
+      "points": "悪性高熱は麻酔中から術直後に筋硬直・呼気終末二酸化炭素濃度上昇・急速な体温上昇をきたす薬理遺伝性疾患で、誘発薬剤の中止とダントロレン投与・冷却が必要な緊急事態であり、通常の術後発熱とは対応が全く異なる。",
+      "sourceIds": [
+        "SRC7"
+      ],
+      "topic": "術後発熱 vs 悪性高熱"
+    },
+    {
+      "points": "表層切開部感染は皮膚・皮下組織のみで術後30日以内に発症するのに対し、深部切開部感染は筋膜・筋層、臓器／体腔感染は手術で操作した深部に生じ、術式により術後30日または90日以内とされる。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "表層切開部感染 vs 深部・臓器／体腔感染"
+    },
+    {
+      "points": "発熱などの症状を伴うカテーテル関連尿路感染症のみが治療対象で、症状のない無症候性細菌尿は通常治療しない。尿培養陽性だけでは尿路感染症と診断できない。",
+      "sourceIds": [
+        "SRC8"
+      ],
+      "topic": "カテーテル関連尿路感染症 vs 無症候性細菌尿"
+    },
+    {
+      "points": "薬剤熱は薬剤開始後7〜10日頃に発症し、原因薬剤の中止後48〜72時間以内に解熱する除外診断で、発疹・好酸球増多・相対的徐脈を伴うことがある。感染を除外せずに薬剤熱と決めつけてはならない。",
+      "sourceIds": [
+        "SRC11"
+      ],
+      "topic": "薬剤熱 vs 感染性発熱"
+    },
+    {
+      "points": "術後イレウスは術後早期の生理的な腸管麻痺だが、術後4日以降に発熱・頻脈・腹痛を伴って遷延するイレウスは吻合部漏出を疑い、造影CTで検索する。",
+      "sourceIds": [
+        "SRC7",
+        "SRC12"
+      ],
+      "topic": "吻合部漏出 vs 術後イレウス"
+    },
+    {
+      "points": "人工呼吸器関連肺炎は気管挿管48時間以降の発症で定義され、上体挙上・口腔ケア・鎮静最小化などの予防策が推奨される。非人工呼吸器関連院内肺炎は挿管を伴わずに入院48時間以降に発症する肺炎である。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5"
+      ],
+      "topic": "人工呼吸器関連肺炎 vs 非人工呼吸器関連院内肺炎"
+    },
+    {
+      "points": "下腿の腫脹・疼痛、突然の呼吸困難や低酸素血症があれば血栓塞栓症を考え、超音波検査や造影CTで検索する。発熱のみでは区別できず、身体診察が決め手になる。",
+      "sourceIds": [
+        "SRC7"
+      ],
+      "topic": "深部静脈血栓症・肺塞栓症 vs その他の術後発熱"
+    },
+    {
+      "points": "輸血中から輸血直後の発熱・悪寒は輸血反応を疑い、輸血を中止して溶血の有無を確認する。感染性発熱と時期が重なるため、輸血歴の確認が鑑別に重要である。",
+      "sourceIds": [
+        "SRC7"
+      ],
+      "topic": "輸血関連発熱 vs 感染性発熱"
+    },
+    {
+      "points": "発熱に低血圧、頻脈、頻呼吸、意識障害を伴えば敗血症として直ちに培養採取と抗菌薬開始・蘇生を行う。全身状態の評価が発熱の程度そのものより重要である。",
+      "sourceIds": [
+        "SRC9",
+        "SRC1"
+      ],
+      "topic": "術後発熱 vs 敗血症"
+    },
+    {
+      "points": "予防抗菌薬は切開時の組織内濃度確保を目的とし、術後の漫然とした継続は推奨されない。治療抗菌薬は感染が疑われる場合に培養採取後に開始し、培養結果で狭域化する。",
+      "sourceIds": [
+        "SRC2",
+        "SRC10"
+      ],
+      "topic": "予防抗菌薬 vs 治療抗菌薬"
+    },
+    {
+      "points": "培養結果が未判明の段階で発熱の持続のみを理由に抗菌薬を変更することは適切でなく、原因検索と培養結果の確認が先行する。抗菌薬の変更は新たな臨床所見や培養結果に基づいて行う。",
+      "sourceIds": [
+        "SRC4",
+        "SRC10"
+      ],
+      "topic": "経過観察 vs 抗菌薬の変更"
+    },
+    {
+      "points": "創部感染は局所の発赤・排膿で診断し切開排膿が基本だが、腹腔内膿瘍は持続する発熱・白血球増多で造影CTによる検索とドレナージが必要になる。深部膿瘍は創部所見に乏しいことがある。",
+      "sourceIds": [
+        "SRC7",
+        "SRC2"
+      ],
+      "topic": "創部感染 vs 腹腔内膿瘍"
+    }
+  ],
+  "eraConsiderations": [
+    "無気肺を術後発熱の主因とする旧来の教えは、2011年の系統的レビューで臨床的根拠がないとされ、現在は手術侵襲による炎症反応が主因とされている。",
+    "SCCM/IDSAの発熱評価ガイドラインは2008年版から2023年版に改訂され、GRADE法による推奨とバイオマーカー・画像検査の位置づけが更新された。",
+    "SHEA/IDSA/APICの人工呼吸器関連肺炎予防策は2014年版から2022年版に改訂され、クロルヘキシジンによる口腔ケアは推奨されなくなり歯磨きが追加され、頻回のカフ圧モニタリングも推奨されなくなった。",
+    "CDCの手術部位感染予防ガイドラインは1999年版から2017年版に改訂され、予防抗菌薬の術後継続や創部への局所抗菌薬は推奨されないとされた。",
+    "WHOの手術部位感染予防ガイドラインは2016年初版から2018年第2版となり、周術期の高濃度酸素投与の推奨度が強い推奨から条件付き推奨に改められた。",
+    "NHSNの手術部位感染サーベイランス期間は、インプラント留置例の1年という旧来の基準から、術式別の30日または90日に変更された。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Society of Critical Care Medicine and the Infectious Diseases Society of America Guidelines for Evaluating New Fever in Adult Patients in the ICU",
+      "url": "https://www.idsociety.org/practice-guideline/new-fever-in-critically-ill-patients/",
+      "publisher": "Infectious Diseases Society of America / Society of Critical Care Medicine",
+      "kind": "guideline",
+      "points": "新規発熱の評価はまず臨床評価から始め、検査は所見に応じて選択すること、血液培養は抗菌薬投与前に採取すること、胸部X線などの画像検査の位置づけ、解熱薬のルーチン使用は避けること"
+    },
+    {
+      "id": "SRC2",
+      "title": "Centers for Disease Control and Prevention Guideline for the Prevention of Surgical Site Infection, 2017",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28467526/",
+      "publisher": "Centers for Disease Control and Prevention (JAMA Surgery)",
+      "kind": "guideline",
+      "points": "手術部位感染の定義と分類、予防抗菌薬は切開前に投与し術後は継続しないこと、創部への局所抗菌薬は使用しないこと、血糖管理と体温維持"
+    },
+    {
+      "id": "SRC3",
+      "title": "Global guidelines for the prevention of surgical site infection, 2nd edition",
+      "url": "https://www.who.int/publications/i/item/9789241550475",
+      "publisher": "World Health Organization",
+      "kind": "guideline",
+      "points": "手術部位感染予防の29の推奨、予防抗菌薬は切開120分以内に投与し術後継続しないこと、アルコール含有クロルヘキシジンによる皮膚消毒"
+    },
+    {
+      "id": "SRC4",
+      "title": "Management of Adults With Hospital-acquired and Ventilator-associated Pneumonia: 2016 Clinical Practice Guidelines by the Infectious Diseases Society of America and the American Thoracic Society",
+      "url": "https://www.idsociety.org/practice-guideline/hap_vap/",
+      "publisher": "Infectious Diseases Society of America / American Thoracic Society",
+      "kind": "guideline",
+      "points": "院内肺炎・人工呼吸器関連肺炎の定義（挿管48時間以降）、診断基準、経験的治療と培養結果に基づく狭域化、7日間の治療期間"
+    },
+    {
+      "id": "SRC5",
+      "title": "Strategies to Prevent Ventilator-Associated Pneumonia, Ventilator-Associated Events, and Nonventilator Hospital-Acquired Pneumonia in Acute-Care Hospitals: 2022 Update",
+      "url": "https://doi.org/10.1017/ice.2022.88",
+      "publisher": "Society for Healthcare Epidemiology of America / Infectious Diseases Society of America / Association for Professionals in Infection Control and Epidemiology",
+      "kind": "guideline",
+      "points": "人工呼吸器関連肺炎予防の必須実践：上体30〜45度挙上、歯磨きによる口腔ケア（クロルヘキシジンなし）、鎮静最小化、早期離脱、早期経腸栄養"
+    },
+    {
+      "id": "SRC6",
+      "title": "Atelectasis as a cause of postoperative fever: where is the clinical evidence?",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21527508/",
+      "publisher": "CHEST (American College of Chest Physicians)",
+      "kind": "review",
+      "points": "8研究998例の系統的レビューで無気肺と早期術後発熱の関連を示す臨床的根拠はなく、早期発熱は手術侵襲による炎症反応と考えられること"
+    },
+    {
+      "id": "SRC7",
+      "title": "小児の術後発熱のマネジメント",
+      "url": "https://www.jspid.jp/wp-content/uploads/pdf/03602/036020175.pdf",
+      "publisher": "日本小児感染症学会（小児感染免疫）",
+      "kind": "review",
+      "points": "術後発熱の4時期分類（術直後・早期・後期・遠隔期）、術式別の発生率、診察と評価の流れ、感染性・非感染性の鑑別、抗菌薬を使用せず経過観察する場合があること"
+    },
+    {
+      "id": "SRC8",
+      "title": "Diagnosis, Prevention, and Treatment of Catheter-Associated Urinary Tract Infection in Adults: 2009 International Clinical Practice Guidelines from the Infectious Diseases Society of America",
+      "url": "https://doi.org/10.1086/650482",
+      "publisher": "Infectious Diseases Society of America",
+      "kind": "guideline",
+      "points": "カテーテル関連尿路感染症の診断基準、不要なカテーテルの速やかな抜去、2週間以上留置例では交換後に尿培養を採取すること"
+    },
+    {
+      "id": "SRC9",
+      "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock: 2021",
+      "url": "https://journals.lww.com/ccmjournal/fulltext/10.1097/ccm.0000000000005337~surviving-sepsis-campaign-international-guidelines-for",
+      "publisher": "Society of Critical Care Medicine / European Society of Intensive Care Medicine",
+      "kind": "guideline",
+      "points": "敗血症・敗血症性ショックの管理、血液培養は抗菌薬投与前に採取すること、敗血症性ショックでは1時間以内の抗菌薬開始、低灌流では3時間以内に30 mL/kgの晶質液投与"
+    },
+    {
+      "id": "SRC10",
+      "title": "術後感染予防抗菌薬適正使用のための実践ガイドライン",
+      "url": "https://www.chemotherapy.or.jp/uploads/files/guideline/jyutsugo_shiyou_jissen.pdf",
+      "publisher": "日本化学療法学会／日本外科感染症学会",
+      "kind": "guideline",
+      "points": "予防抗菌薬の適応と投与期間、予防抗菌薬は組織の無菌化ではなく術中汚染の細菌量低減が目的であること、日本の実情に即した勧告"
+    },
+    {
+      "id": "SRC11",
+      "title": "Drug fever induced by antibiotics of β-lactams in a patient after posterior cervical spine surgery—A case report and literature review",
+      "url": "https://www.frontiersin.org/journals/surgery/articles/10.3389/fsurg.2022.1065106/full",
+      "publisher": "Frontiers in Surgery",
+      "kind": "review",
+      "points": "薬剤熱の定義と診断基準、発症は薬剤開始後平均7〜10日、中止後2〜3日で解熱、相対的徐脈・発疹・好酸球増多は20％未満の症例にみられること"
+    },
+    {
+      "id": "SRC12",
+      "title": "Systematic review of preoperative, intraoperative and postoperative risk factors for colorectal anastomotic leaks",
+      "url": "https://doi.org/10.1002/bjs.9697",
+      "publisher": "British Journal of Surgery",
+      "kind": "review",
+      "points": "結腸直腸吻合部漏出の危険因子の系統的レビュー、男性・喫煙・低位直腸吻合・緊急手術・術中出血などが危険因子であること"
+    }
+  ],
+  "researchedBy": "Muse survey (wave46)",
+  "researchedAt": "",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

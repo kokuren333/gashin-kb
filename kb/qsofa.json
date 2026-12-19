@@ -1,0 +1,261 @@
+{
+  "conceptId": "qsofa",
+  "nameJa": "qSOFAによる敗血症評価",
+  "nameEn": "qSOFA Sepsis Assessment",
+  "questionIds": [
+    "medical-113-E-012"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "qSOFAの構成",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "qSOFA（quick Sequential Organ Failure Assessment）は、感染症または感染症疑いの成人、とくにICU外の患者で、敗血症に伴う不良転帰リスクを迅速に評価するベッドサイドスコアである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "qSOFAは、呼吸数22回/分以上、収縮期血圧100 mmHg以下、意識変容の3項目からなり、各項目1点、合計0〜3点で評価する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "意識変容は一般的にはGCS 15未満として扱われるが、2016年のSepsis-3 qSOFA導出モデルではGCS 13以下が用いられた。したがって、GCS 15は意識変容なしとして採点する。GCS 15未満という簡略化した表現は現在の実務的説明に限らず、導出論文でも検討された判定表現である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "症例の採点と臨床的位置づけ",
+      "statements": [
+        {
+          "id": "C4",
+          "text": "提示例では、GCS 15はqSOFA 0点、収縮期血圧92 mmHgは100 mmHg以下なので1点、呼吸数26回/分は22回/分以上なので1点となり、合計は2点である。したがって正答はc（2点）である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "qSOFAは3項目のみで構成されるため、スコアの上限は3点であり、4点という選択肢は成立しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "qSOFA 2点以上は、感染症疑い患者で敗血症を疑い、臓器障害や予後不良をさらに評価する警告所見であるが、それ自体が敗血症の確定診断基準ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "現在のSepsis-3およびJ-SSCG2024では、敗血症は感染症または感染症疑いに伴うSOFAスコアが、感染前のベースラインから急性に2点以上上昇した場合に診断する。既存の臓器障害が知られていない患者では、感染前のベースラインSOFAを0点とみなす。したがって、慢性臓器障害がある患者では現在のSOFA絶対値だけでなく、感染前ベースラインからの急性変化を考慮する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "qSOFAは感度が低いため、qSOFAが2点未満でも敗血症を除外できず、単独のスクリーニング検査として使用しないことが推奨される。SSC 2021は、院内急性期患者の単独スクリーニングにはqSOFAよりNEWS、NEWS2、MEWSまたはSIRSを用いることを推奨している。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "qSOFAには体温、脈拍、拡張期血圧、白血球数、乳酸値は含まれない。提示例の体温39.2℃と脈拍112/分はqSOFAの加点項目ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "関連する敗血症評価との関係",
+      "statements": [
+        {
+          "id": "C10",
+          "text": "SIRSは体温38℃超または36℃未満、心拍数90/分超、呼吸数20/分超またはPaCO2 32 mmHg未満、白血球数12,000/mm3超または4,000/mm3未満、あるいは幼若球（桿状核好中球）10%超の4項目からなり、2項目以上を満たす状態である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "提示例は体温39.2℃、脈拍112/分、呼吸数26/分を満たすため、白血球数が不明でも少なくともSIRS 3項目を満たす。ただし、SIRS陽性とqSOFA陽性は異なる評価であり、現在の敗血症診断はSOFAによる臓器障害評価を基礎とする。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "敗血症性ショックは、敗血症に加えて、十分な輸液蘇生を行った後も、平均動脈圧65 mmHg以上を保つために血管収縮薬を必要とし、かつ血中乳酸値2 mmol/L超を満たす状態である。収縮期血圧92 mmHgだけでは敗血症性ショックとは診断できない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "ガイドラインの時代差",
+      "statements": [
+        {
+          "id": "C13",
+          "text": "2026年12月10日時点のSSC 2026は、院内の急性疾患患者で単一のスクリーニングツールを用いる場合、qSOFAよりNEWS、NEWS2、MEWSまたはSIRSを優先する推奨を継続している。この変更は設問のqSOFA採点結果を変更しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "SIRSとの対比",
+      "points": "SIRSは体温、心拍数、呼吸数またはPaCO2、白血球関連項目を用いる炎症反応評価である。白血球関連項目は12,000/mm3超、4,000/mm3未満、または幼若球10%超である。qSOFAは呼吸数、収縮期血圧、意識状態のみを用いる。提示例の発熱と頻脈はSIRSの加点対象だが、qSOFAの加点対象ではない。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "SOFAとの対比",
+      "points": "SOFAは呼吸、凝固、肝、循環、中枢神経、腎の6臓器系を評価し、感染前ベースラインからの急性2点以上上昇が敗血症の診断に用いられる。既存の臓器障害が知られていない場合はベースラインを0点とみなす。qSOFAはSOFAの簡略な警告スコアであり、敗血症の確定診断や臓器障害の定量評価の代用ではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "体温・脈拍との対比",
+      "points": "体温39.2℃と脈拍112/分は感染症や全身性炎症を示唆しうるが、qSOFAには含まれない。体温と脈拍を加点して4点以上とすることは誤りである。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "意識レベルとの対比",
+      "points": "GCS 15は意識変容なしで0点である。GCS低下がqSOFAの1項目だが、提示例では該当しない。原著の導出モデルではGCS 13以下が用いられ、GCS 15未満という簡略化した判定も検討されている。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "敗血症性ショックとの対比",
+      "points": "収縮期血圧100 mmHg以下はqSOFAの1点であるが、敗血症性ショックの診断には、敗血症、十分な輸液蘇生後も血管収縮薬を要する循環不全、平均動脈圧65 mmHg以上の維持条件、および乳酸値2 mmol/L超が必要である。qSOFA陽性や単独の低血圧だけで敗血症性ショックとはいえない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第113回（2019年頃）の出題時点では、2016年のSepsis-3で提唱されたqSOFAが、感染症疑い患者のベッドサイド評価として広く問われていた。qSOFAの数値計算自体は現在も同じである。意識変容については、2016年の導出モデルでGCS 13以下が用いられ、GCS 15未満という簡略化表現も検討されていたため、GCS 15は当時も現在も0点である。",
+    "日本版敗血症診療ガイドライン2024（J-SSCG2024）は、感染前ベースラインからSOFAが急性に2点以上上昇することを敗血症の基準とし、既存の臓器障害が知られていない場合はベースラインSOFAを0点とみなす。敗血症性ショックは、十分な輸液蘇生後も平均動脈圧65 mmHg以上の維持に血管収縮薬を要し、乳酸値2 mmol/L超を満たす場合とされる。",
+    "J-SSCG2024はSIRSの白血球基準を12,000/mm3超、4,000/mm3未満、または幼若球10%超と記載している。",
+    "Surviving Sepsis Campaign 2021は、qSOFAを単独スクリーニングツールとして使用せず、NEWS、NEWS2、MEWSまたはSIRSを優先することを推奨している。",
+    "2026年12月10日時点で確認できたSSC 2026でも、院内急性期患者の単一スクリーニングツールとしてNEWS、NEWS2、MEWSまたはSIRSをqSOFAより優先する推奨が継続している。したがって、出題時点と監査時点でqSOFAの採点結果は変わらない。",
+    "SOFA-2の開発・検証論文は2025年に公表済みであり、従来SOFAの6臓器系に新しい変数や改訂閾値を加えたスコアとして開発・検証された。ただし、SOFA-2の公表は、Sepsis-3、J-SSCG2024、SSC 2026で敗血症診断基準として正式採用されたことを意味しない。したがって、SOFA-2の公表状況と、敗血症診断基準への採用状況は区別し、qSOFAの採点閾値変更は記載しない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "日本版敗血症診療ガイドライン2024",
+      "url": "https://www.jstage.jst.go.jp/article/jsicm/advpub/0/advpub_2400001/_article/-char/ja",
+      "publisher": "日本集中治療医学会・日本救急医学会",
+      "kind": "guideline",
+      "points": "qSOFAの3項目、ICU外での位置づけ、感染前ベースラインからのSOFA急性2点以上上昇、ベースライン0点の扱い、qSOFAの感度の限界、SIRSの白血球閾値、敗血症性ショックの定義、Sepsis-1/2からSepsis-3への変遷を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "The Third International Consensus Definitions for Sepsis and Septic Shock (Sepsis-3)",
+      "url": "https://jamanetwork.com/journals/jama/fullarticle/2492881",
+      "publisher": "JAMA / Society of Critical Care Medicine・European Society of Intensive Care Medicine",
+      "kind": "primary",
+      "points": "qSOFAの呼吸数22回/分以上、収縮期血圧100 mmHg以下、意識変容、各1点、合計0〜3点、感染症疑い成人の不良転帰リスク評価、感染前ベースラインからのSOFA急性2点以上上昇、十分な輸液蘇生後も血管収縮薬を要する敗血症性ショックの定義を支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Surviving Sepsis Campaign Adult Guidelines",
+      "url": "https://www.survivingsepsis.org/guidelines-and-resources/surviving-sepsis-campaign-adult-guidelines",
+      "publisher": "Surviving Sepsis Campaign / Society of Critical Care Medicine・European Society of Intensive Care Medicine",
+      "kind": "guideline",
+      "points": "院内急性期患者の単独スクリーニングではqSOFAよりNEWS、NEWS2、MEWSまたはSIRSを用いる推奨、およびqSOFAを単独スクリーニングに用いない国際的標準を支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Assessment of Clinical Criteria for Sepsis: For the Third International Consensus Definitions for Sepsis and Septic Shock (Sepsis-3)",
+      "url": "https://jamanetwork.com/journals/jama/fullarticle/2492875",
+      "publisher": "JAMA",
+      "kind": "primary",
+      "points": "qSOFAモデル導出時のGCS 13以下、GCS 15未満を含む意識変容判定の検討、呼吸数22回/分以上、収縮期血圧100 mmHg以下、およびqSOFAの予後予測モデルとしての根拠を支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021",
+      "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-guidelines-2021",
+      "publisher": "Society of Critical Care Medicine・European Society of Intensive Care Medicine / Surviving Sepsis Campaign",
+      "kind": "guideline",
+      "points": "成人SSC 2021の該当推奨として、qSOFAをSIRS、NEWS、NEWS2またはMEWSと比較して単独スクリーニングツールに用いないことを支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Surviving Sepsis Campaign International Guidelines for Management of Sepsis and Septic Shock 2026",
+      "url": "https://sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026",
+      "publisher": "Society of Critical Care Medicine・Surviving Sepsis Campaign",
+      "kind": "guideline",
+      "points": "2026年版SSCが、院内急性期患者の単一スクリーニングツールとしてNEWS、NEWS2、MEWSまたはSIRSをqSOFAより優先する推奨を継続していることを支持する。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Development and Validation of the Sequential Organ Failure Assessment (SOFA)-2 Score",
+      "url": "https://jamanetwork.com/journals/jama/fullarticle/2840822",
+      "publisher": "JAMA",
+      "kind": "primary",
+      "points": "2025年公表のSOFA-2開発・検証論文であり、従来SOFAの6臓器系を改訂し、新しい変数や閾値を含むスコアを開発・検証した事実を支持する。SOFA-2がSepsis-3、J-SSCG2024またはSSC 2026の敗血症診断基準として採用されたことまでは支持しない。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-10",
+  "verificationState": "AI調査（公開一次情報をシェルで確認、人間による十分な検証は未実施）"
+}

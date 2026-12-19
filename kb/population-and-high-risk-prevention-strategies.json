@@ -1,0 +1,525 @@
+{
+  "conceptId": "population-and-high-risk-prevention-strategies",
+  "nameJa": "ポピュレーションストラテジーとハイリスクストラテジー",
+  "nameEn": "Population and high-risk prevention strategies",
+  "questionIds": [
+    "medical-117-C-032",
+    "medical-120-F-030"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義と基本概念",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "ポピュレーションストラテジー（集団戦略、ポピュレーションアプローチ）とは、リスクの有無で対象を選別せず、集団全体に働きかけてリスク因子の分布そのものを望ましい方向へずらす予防の方法である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "ハイリスクストラテジー（高リスク戦略、ハイリスクアプローチ）とは、健診やスクリーニングでリスクの高い個人を選び出し、その個人に集中的に介入する予防の方法である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "この二つの戦略の区別は、英国の疫学者Geoffrey Roseが1985年の論文「Sick individuals and sick populations」で示したものである。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "Roseは、病因論には「なぜこの個人が病気になったのか」という問いと「なぜこの集団で発生率が高いのか」という問いという、異なる二つの問いがあると整理した。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "前者の問いに対応するのがハイリスク戦略であり、後者の問い、すなわち発生率の原因に対応するのがポピュレーション戦略である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "ポピュレーションアプローチとポピュレーションストラテジーは、日本の公衆衛生の文脈では同じ内容を指す用語として用いられ、別概念として使い分ける必要はない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "ポピュレーション戦略は主として一次予防に位置づけられ、ハイリスク戦略は主として二次予防に位置づけられることが多いが、特定保健指導のように発症前の生活習慣改善を担うハイリスク介入もあり、境界は厳密ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "予防のパラドックスと集団分布の考え方",
+      "statements": [
+        {
+          "id": "C8",
+          "text": "予防のパラドックスとは、集団全体に大きな恩恵をもたらす予防策が、集団を構成する一人ひとりへの恩恵としては小さい、という現象である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "小さなリスクを負った大多数の集団から発生する患者数は、大きなリスクを抱えた少数のハイリスク集団から発生する患者数よりも多いことがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "血圧、コレステロール、BMI、飲酒量などのリスク因子は集団内でほぼ正規分布に近い形をとり、高リスクの裾野に属する人は集団の少数にとどまる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "そのため、高リスク者だけを治療しても、人数の多い境界域・低リスク群から生じる発症の多くは残り、集団全体の発症数を大きく減らすことは難しい。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "ポピュレーション戦略では集団全体の血圧分布を5%下げる（分布自体を5%分シフトさせる）と脳卒中罹患が30%減少するとされ、英国では毎年75,000人以上の脳卒中を予防できるとする試算が厚生労働省資料で紹介されている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "同じ資料の試算では、高血圧（拡張期血圧100mmHg以上）の人をすべて見つけ出して治療しリスクを半減させても、脳卒中罹患の減少は15%にとどまるとされている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "ポピュレーション戦略の効果は、個人のリスク低下幅ではなく、集団の平均値や分布の移動、すなわち罹患数・死亡数の変化で評価するのが基本である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "対象の同定とスクリーニング",
+      "statements": [
+        {
+          "id": "C15",
+          "text": "ハイリスク戦略は、スクリーニングによって高リスクの個人を継続的に見つけ出すことを前提としており、スクリーニングの費用と手間を要する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "ハイリスク戦略では、どの個人が将来発症するかを正確に予測することは難しく、予測の不確実性が限界の一つとされる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "ポピュレーション戦略では、個人のリスクを測定して選別する手順は不要であり、喫煙の有無や血圧値にかかわらず集団全体が対象となる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "精密検査を重視し、検査で高リスク者を絞り込んで介入する進め方は、ハイリスク戦略の特徴であり、ポピュレーション戦略の特徴ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "ポピュレーション戦略に対象人数の下限（例えば50人以上）のような基準はなく、対象の決め手は人数ではなく「集団全体を対象とするかどうか」である。この人数基準は、Roseの原典や厚生労働省資料の定義には見当たらない[?]。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "介入の具体例と日本の制度",
+      "statements": [
+        {
+          "id": "C20",
+          "text": "ポピュレーション戦略の代表例には、敷地内禁煙・屋内禁煙などの受動喫煙対策、たばこ税の引上げ、食品の減塩・栄養成分表示、運動しやすいまちづくりがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "全職員を対象とした敷地内禁煙は、喫煙者か非喫煙者かを問わず全員に及ぶ環境整備であり、ポピュレーションアプローチの典型例である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "健康増進法は、望まない受動喫煙をなくすことを目的とし、学校・病院・行政機関などの第一種施設では敷地内禁煙を原則としている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "ハイリスク戦略の代表例には、高血圧患者への内服治療、肥満者への個別の減量指導、特定保健指導、うつ病患者へのカウンセリングなど、対象を限定した個別介入がある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "特定健康診査・特定保健指導は、40歳以上75歳未満の医療保険加入者を対象に健診でリスクの高い者を選び出し、動機付け支援または積極的支援を行う制度であり、ハイリスクアプローチに位置づけられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "健康日本21（第三次）は2024年度から2035年度までの12年間を計画期間とし、食塩摂取量の平均値7g（令和14年度）や1日の歩数の平均値の増加など、集団の平均値を指標とする目標を掲げている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "長所・短所・組み合わせと評価の注意点",
+      "statements": [
+        {
+          "id": "C26",
+          "text": "ポピュレーション戦略の利点は集団の発症数を大きく減らせることであり、欠点は一人ひとりへの効果が小さく、参加の動機づけが得にくいことである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "ハイリスク戦略の利点は一人あたりの効果が大きく本人の動機づけが得やすいことであり、欠点は効果が一時的・限局的になりやすく、集団全体への波及が小さいことである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "二つの戦略は対立するものではなく、Rose自身も両者は通常競合しないと述べており、日本の施策でも組み合わせ（ベストミックス）が重視されている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "ポピュレーション戦略は効果の検証が容易ではなく、個人への効果が小さく長期にわたるため、集団レベルの指標と長期の追跡による評価が必要になる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "ポピュレーション戦略は、希少な疾患の対策には適しにくく、連続的なリスク分布をもつ頻度の高い生活習慣病の対策に適している。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC10"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "ポピュレーション戦略は低リスク群を含む集団全体が対象であるのに対し、ハイリスク戦略はスクリーニングで選び出された高リスク群のみが対象である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "対象"
+    },
+    {
+      "points": "ポピュレーション戦略は「なぜこの集団で発生率が高いのか」に答え、ハイリスク戦略は「なぜこの個人が病気になったのか」に答える。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "問いの立て方"
+    },
+    {
+      "points": "ポピュレーション戦略では一人あたりの効果は小さいが、ハイリスク戦略では一人あたりの効果は大きい。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "一人あたりの効果"
+    },
+    {
+      "points": "ポピュレーション戦略では集団の発症数を大きく減らしうるが、ハイリスク戦略では集団全体への波及は小さくなりやすい。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "集団全体への効果"
+    },
+    {
+      "points": "ポピュレーション戦略は主として一次予防、ハイリスク戦略は主として二次予防に位置づけられるが、特定保健指導のように一次予防を担うハイリスク介入も存在する。",
+      "sourceIds": [
+        "SRC3",
+        "SRC6"
+      ],
+      "topic": "予防の段階"
+    },
+    {
+      "points": "ポピュレーション戦略は法規制・課税・環境整備・食品改良などの政策的・環境的手段が中心であり、ハイリスク戦略は健診・精密検査・内服治療・個別指導などの臨床的手段が中心である。",
+      "sourceIds": [
+        "SRC3",
+        "SRC7"
+      ],
+      "topic": "手段"
+    },
+    {
+      "points": "ハイリスク戦略は対象同定のためのスクリーニングを前提とするが、ポピュレーション戦略は個人の選別を前提としない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC9"
+      ],
+      "topic": "スクリーニングの要否"
+    },
+    {
+      "points": "ハイリスク戦略では本人の動機づけが得やすく、ポピュレーション戦略では個人の利益が実感しにくいため動機づけが課題になる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC9"
+      ],
+      "topic": "動機づけ"
+    },
+    {
+      "points": "ハイリスク戦略は介入が終わると効果が続きにくく、ポピュレーション戦略は環境や制度が変われば効果が持続しやすいが、制度の変更には社会的・政治的な合意を要する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "効果の持続"
+    },
+    {
+      "points": "ポピュレーション戦略は健康な人を含む全員に及ぶため安全性の要求がとりわけ高く、ハイリスク戦略では高リスク者における便益と害の比が相対的に有利になりやすい。",
+      "sourceIds": [
+        "SRC1",
+        "SRC9"
+      ],
+      "topic": "安全性の要求"
+    },
+    {
+      "points": "ポピュレーション戦略だけでは、情報や資源をもつ層がより恩恵を受けて格差が広がるおそれがあり、不利な層への追加的な支援を組み合わせる考え方（proportionate universalism）が提唱されている。",
+      "sourceIds": [
+        "SRC11"
+      ],
+      "topic": "健康格差への影響"
+    },
+    {
+      "points": "ポピュレーション戦略は集団の平均値・分布の移動や罹患数で評価し、ハイリスク戦略は対象個人のリスク低下や治療到達度で評価しやすい。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4"
+      ],
+      "topic": "評価指標"
+    },
+    {
+      "points": "ポピュレーション戦略は血圧・喫煙・食塩などの連続的リスク因子をもつ頻度の高い生活習慣病に適し、ハイリスク戦略は家族性高コレステロール血症のような明確な高リスク群が同定できる場合にも適する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC10"
+      ],
+      "topic": "適する疾患"
+    },
+    {
+      "points": "ポピュレーション戦略への批判として、個人への利益が小さいことや、集団への介入が個人の自由と衝突しうることが指摘され、ハイリスク戦略への批判として、予防の医療化や根本原因への対処にならないことが指摘されている。",
+      "sourceIds": [
+        "SRC12",
+        "SRC1"
+      ],
+      "topic": "批判と限界"
+    }
+  ],
+  "eraConsiderations": [
+    "Roseの原典は1981年のBMJ論文、1985年のInternational Journal of Epidemiology論文、1992年の著書『The Strategy of Preventive Medicine』であり、概念自体はこの時期に確立された。",
+    "日本では2008年4月から高齢者の医療の確保に関する法律に基づく特定健康診査・特定保健指導が始まり、ハイリスクアプローチの制度的枠組みが整った。第4期は2024年度から2029年度までである。",
+    "2018年の健康増進法改正（平成30年法律第78号）により、望まない受動喫煙の防止を目的とする敷地内禁煙・原則屋内禁煙の制度が導入され、ポピュレーション戦略の代表例として位置づけられるようになった。",
+    "健康日本21（第三次）は2024年度から2035年度までの12年間を計画期間とし、集団の平均値を指標とする目標設定が継承されている。",
+    "WHOは2023年にNCDベストバイ（費用対効果の高い介入集）を拡充し、たばこ税・屋内禁煙・減塩などのポピュレーション施策を改めて推奨した。",
+    "2000年代以降、Roseの枠組みに対する再検討として、集団戦略と個別戦略の費用対効果を数理モデルで比較する研究や、proportionate universalismのように普遍的施策と対象別支援を組み合わせる考え方が発展している。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Sick individuals and sick populations",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11416056/",
+      "publisher": "International Journal of Epidemiology (Oxford University Press)",
+      "kind": "primary",
+      "points": "ハイリスク戦略とポピュレーション戦略の定義、発生率の原因と個人の原因の区別、予防のパラドックス、両戦略の長所・短所。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Strategy of prevention: lessons from cardiovascular disease",
+      "url": "https://www.bmj.com/content/bmj/282/6279/1847.full.pdf",
+      "publisher": "BMJ",
+      "kind": "primary",
+      "points": "心血管疾患を例とした予防戦略の原典。血圧分布のシフトと脳卒中・冠動脈疾患予防、集団戦略の優位性の議論。"
+    },
+    {
+      "id": "SRC3",
+      "title": "予防医学のストラテジー：ハイリスク・ストラテジーとポピュレーションストラテジー",
+      "url": "https://www.mhlw.go.jp/shingi/2005/08/s0804-3a01.html",
+      "publisher": "厚生労働省（生活習慣病健診・保健指導の在り方に関する検討会 第2回資料、国立保健医療科学院 水嶋春朔）",
+      "kind": "official",
+      "points": "Roseの二つの戦略の日本語での公式整理、予防のパラドックスの数値例、血圧5%低下で脳卒中30%減少の試算、両戦略の組み合わせの重要性。"
+    },
+    {
+      "id": "SRC4",
+      "title": "国民の健康の増進の総合的な推進を図るための基本的な方針（健康日本21（第三次））",
+      "url": "https://www.mhlw.go.jp/content/10901000/001071053.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "健康日本21（第三次）の計画期間（2024〜2035年度）と、食塩摂取量の平均値7gなどの集団平均値を指標とする目標設定。"
+    },
+    {
+      "id": "SRC5",
+      "title": "健康増進法",
+      "url": "https://laws.e-gov.go.jp/law/414AC0000000103",
+      "publisher": "e-Gov法令検索（平成14年法律第103号）",
+      "kind": "law",
+      "points": "望まない受動喫煙の防止、第一種施設の敷地内禁煙をはじめとする受動喫煙防止措置の法的根拠。"
+    },
+    {
+      "id": "SRC6",
+      "title": "特定健康診査及び特定保健指導の実施に関する基準",
+      "url": "https://laws.e-gov.go.jp/law/419M60000100157",
+      "publisher": "e-Gov法令検索（平成19年厚生労働省令第157号）",
+      "kind": "law",
+      "points": "特定健診の対象（40歳以上75歳未満）、特定保健指導の対象者選定基準（腹囲・BMI・追加リスク）、動機付け支援・積極的支援の区分。"
+    },
+    {
+      "id": "SRC7",
+      "title": "More ways, to save more lives, for less money: World Health Assembly adopts more Best Buys to tackle noncommunicable diseases",
+      "url": "https://www.who.int/news/item/26-05-2023-more-ways--to-save-more-lives--for-less-money----world-health-assembly-adopts-more-best-buys--to-tackle-noncommunicable-diseases",
+      "publisher": "World Health Organization",
+      "kind": "official",
+      "points": "NCDベストバイの拡充。たばこ税、屋内禁煙、広告規制、食品の減塩・改良など、費用対効果の高いポピュレーション施策の一覧。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Guidelines for implementation of Article 8: Protection from exposure to tobacco smoke (WHO FCTC)",
+      "url": "https://apps.who.int/gb/fctc/pdf/cop2/fctc_cop2_7-en.pdf",
+      "publisher": "World Health Organization",
+      "kind": "official",
+      "points": "たばこ規制枠組条約第8条の実施指針。屋内職場・公共の場所・公共交通機関における受動喫煙からの保護と、全面禁煙の必要性。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Revisiting Rose: Comparing the Benefits and Costs of Population-Wide and Targeted Interventions",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2614696/",
+      "publisher": "The Milbank Quarterly (PMC)",
+      "kind": "review",
+      "points": "Roseの二つの戦略の再検討。対象別介入の利点（動機づけ、便益・害比）と限界（スクリーニングの継続、根本原因への非対処、予測の不確実性）、集団介入の費用対効果の数理的比較。"
+    },
+    {
+      "id": "SRC10",
+      "title": "Primary prevention of cardiovascular disease through population-wide motivational strategies: insights from using smartphones in stroke prevention",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5435273/",
+      "publisher": "BMJ Global Health (PMC)",
+      "kind": "review",
+      "points": "脳卒中・心血管疾患における集団戦略とハイリスク戦略の長短の整理。集団戦略が共通リスク因子をもつ複数のNCDを同時に予防しうる点、ハイリスク戦略だけでは不十分な点。"
+    },
+    {
+      "id": "SRC11",
+      "title": "The philosophical foundations of 'health for all' and Universal Health Coverage",
+      "url": "https://link.springer.com/article/10.1186/s12939-022-01780-8",
+      "publisher": "International Journal for Equity in Health (Springer)",
+      "kind": "review",
+      "points": "proportionate universalismの整理。普遍的施策に、不利の程度に応じた強度・規模の追加支援を組み合わせる考え方（Marmot 2010）。"
+    },
+    {
+      "id": "SRC12",
+      "title": "A critique of Geoffrey Rose's 'population strategy' for preventive medicine",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1295381/",
+      "publisher": "Journal of the Royal Society of Medicine",
+      "kind": "review",
+      "points": "Roseのポピュレーション戦略への批判的検討。集団戦略の限界や、予防の医療化・個人の自由との緊張に関する議論の出典。"
+    }
+  ],
+  "researchedBy": "Muse survey (wave46)",
+  "researchedAt": "",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

@@ -1,0 +1,521 @@
+{
+  "conceptId": "perioperative-allergy-risk-assessment",
+  "nameJa": "周術期のアレルギー情報確認",
+  "nameEn": "Perioperative Allergy Risk Assessment",
+  "questionIds": [
+    "medical-120-B-045"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・分類",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "周術期アナフィラキシーは、麻酔・手術に関連して起こる重篤な全身性アレルギー反応で、血圧低下や気管支痙攣などにより生命を脅かすことがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "ラテックス-フルーツ症候群は、天然ゴムラテックスとバナナ・アボカド・キウイ・クリなどの果物との間にみられる交差反応で、共通するタンパク構造に対するIgEが原因とされる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "ラテックスアレルギーは、天然ゴム製品への曝露で起こる即時型アレルギーで、蕁麻疹・血管性浮腫・喘息・アナフィラキシーを起こしうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "疫学",
+      "statements": [
+        {
+          "id": "C4",
+          "text": "周術期アナフィラキシーの発生頻度は、麻酔1万件あたり1件程度とされる[?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "周術期アナフィラキシーの原因として最も多いのは筋弛緩薬で、次いで抗菌薬、クロルヘキシジン、ラテックスなどが挙げられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "ラテックスアレルギー患者の30〜50%程度に果物アレルギーの合併が報告されている[?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態生理・交差反応",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "ラテックスのヘベイン様タンパクと果物のクラスIキチナーゼなどは構造が類似しており、一方に感作されたIgEが他方にも結合して交差反応を起こす。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "キウイを食べて膨疹が出た既往は、キウイに対するIgE型食物アレルギーを示唆し、ラテックスに対する感作がすでに成立している可能性を意味する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "即時型アレルギーは、感作された肥満細胞上のIgEに抗原が結合してヒスタミンなどの化学伝達物質が放出されることで起こる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "アナフィラキシーは皮膚症状だけでなく、呼吸器・循環器症状を伴う全身反応であり、麻酔下では皮膚症状がドレープで隠れて血圧低下や気管支痙攣が初発症状になることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical-features",
+      "title": "臨床像・リスク因子",
+      "statements": [
+        {
+          "id": "C11",
+          "text": "周術期アナフィラキシーのリスク因子には、既知の薬剤・ラテックス・食物アレルギー、喘息、アトピー素因、過去のアナフィラキシー、肥満細胞症などが挙げられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "ラテックス感作の高リスク群には、二分脊椎症の患者、複数回の手術歴がある患者、医療従事者などがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "過去に全身麻酔を問題なく受けた既往があっても、新たな薬剤やラテックスへの曝露でアナフィラキシーを起こす可能性は残る。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "コントロール不良の喘息は、麻酔中の気管支痙攣のリスクを高めるため、術前に喘息の状態を確認する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "術前評価・問診",
+      "statements": [
+        {
+          "id": "C15",
+          "text": "術前問診では、薬剤・食物・ラテックスアレルギーの有無と、原因物質・症状・発症までの時間・重症度・治療内容まで具体的に聴取する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "ラテックスアレルギーが疑われる場合は、手術前にアレルギー専門医へ紹介し、特異的IgE抗体検査や皮膚テストによる評価を検討する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "術前のアレルギー情報は、手術チーム全体で共有し、麻酔記録やカルテに明記して、原因物質の曝露を避ける計画を立てる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "抗ヒスタミン薬やステロイドの前投薬は、アナフィラキシーの予防効果が証明されておらず、曝露回避の代わりにはならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "検査・診断",
+      "statements": [
+        {
+          "id": "C19",
+          "text": "アナフィラキシーが疑われる場合は、発症直後と回復後の血清トリプターゼを測定し、肥満細胞の活性化を裏づける参考とする。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "ラテックス特異的IgE抗体や皮膚プリックテストは、ラテックス感作の評価に用いられるが、検査の実施は専門医の判断による。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "原因薬剤の特定には、発症時の使用薬剤・投与時刻・症状の経過を詳細に記録し、後日のアレルギー検査と照合することが重要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "周術期管理・予防",
+      "statements": [
+        {
+          "id": "C22",
+          "text": "ラテックスアレルギーが疑われる患者では、非ラテックス製の手袋・カテーテル・器具を用いたラテックスフリー環境で手術を行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "アナフィラキシーを疑ったら、原因物質の投与・曝露を直ちに中止し、アドレナリンを速やかに投与するのが第一選択の治療である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "アドレナリン投与と並行して、酸素投与・輸液・気道確保を行い、抗ヒスタミン薬やステロイドは補助的な位置づけにとどめる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "ラテックスアレルギー患者の手術は、ラテックス曝露を最小限にするため、その日の最初の症例として組まれることがある[?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "follow-up",
+      "title": "経過観察・予後",
+      "statements": [
+        {
+          "id": "C26",
+          "text": "アナフィラキシー発症後は、原因の精査と再発防止のため、アレルギー専門医によるフォローアップと、患者へのアレルギー情報の説明・記録を行う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "ラテックスアレルギーは長期にわたり持続するため、ラテックス含有製品の回避と、医療機関受診時の自己申告が重要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pitfalls",
+      "title": "鑑別・誤りやすい点",
+      "statements": [
+        {
+          "id": "C28",
+          "text": "卵アレルギーは、現行の予防接種方針ではインフルエンザワクチンの禁忌ではなく、1か月前に問題なく接種できた既往は、周術期アレルギーリスクの判断材料としては重みが小さい。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "プロポフォールは卵レシチンと大豆油を含むが、卵・大豆アレルギーはプロポフォールの禁忌ではないとされる[?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "熱帯魚の飼育は、それ自体は周術期アナフィラキシーのリスク因子ではなく、趣味としての曝露歴はアレルギー評価の中心にはならない。熱帯魚の餌に対するアレルギーで喘息を起こすことがあるとの報告もあるが[?]、手術時のアナフィラキシーとの関連は確立していない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "キウイを食べて膨疹が出た既往は、ラテックス-フルーツ症候群を介したラテックス感作の可能性を示し、手術時のラテックス曝露でアナフィラキシーを起こしうるため最も留意すべき情報である。一方、1か月前のインフルエンザワクチン接種は、卵アレルギーが現行方針でワクチンの禁忌ではなく、問題なく接種できた既往でもあるため、周術期アレルギーリスクの判断材料としての重みは小さい。",
+      "sourceIds": [
+        "SRC5",
+        "SRC6",
+        "SRC9"
+      ],
+      "topic": "キウイ蕁麻疹 vs インフルエンザワクチン接種歴"
+    },
+    {
+      "points": "ラテックスアレルギーは手袋・カテーテル・ドレーンなどのゴム製品への曝露で起こり、ラテックスフリー環境で回避できる。一方、筋弛緩薬アレルギーは静脈内投与された薬剤そのものが原因で、原因薬剤の特定と代替薬の選択が中心になる。両者とも周術期アナフィラキシーの主要な原因であり、術前の問診で区別して聴取する必要がある。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "ラテックスアレルギー vs 筋弛緩薬アレルギー"
+    },
+    {
+      "points": "過去に全身麻酔を問題なく受けた既往は、そのときに使われた薬剤に対するアレルギーの可能性を下げる安心材料になる。しかし、過去の曝露で感作が成立していることもあり、新たな薬剤やラテックスへの曝露では初回でもアナフィラキシーを起こしうるため、既往の麻酔歴だけではアレルギーを除外できない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "既往の全身麻酔問題なし vs 初回曝露でのアナフィラキシー"
+    },
+    {
+      "points": "IgE型の即時型反応は、感作された肥満細胞の脱顆粒による蕁麻疹・血管性浮腫・気管支痙攣・血圧低下を起こし、アドレナリンによる治療が必要になる。一方、薬剤不耐症や非アレルギー性の副作用は免疫機序を介さず、症状や対応が異なるため、既往歴では反応の性質を区別して聴取することが重要である。",
+      "sourceIds": [
+        "SRC2",
+        "SRC7"
+      ],
+      "topic": "IgE型即時型反応 vs 薬剤不耐症・非アレルギー性反応"
+    },
+    {
+      "points": "ラテックス-フルーツ症候群では、ラテックスと果物の共通タンパクに対するIgEが交差反応し、果物アレルギーがあるとラテックスアレルギーのリスクが高まる。単独の果物アレルギーでも口腔アレルギー症候群などを起こすが、ラテックスとの交差反応がなければ手術時のラテックス曝露は問題にならない。キウイ・バナナ・アボカド・クリの既往は、ラテックスとの関連を疑う手がかりになる。",
+      "sourceIds": [
+        "SRC5",
+        "SRC6"
+      ],
+      "topic": "ラテックス-フルーツ症候群 vs 単独の果物アレルギー"
+    },
+    {
+      "points": "術前の特異的IgE抗体検査や皮膚テストは、ラテックス感作の有無を手術前に評価し、ラテックスフリー環境の要否を決めるために行う。一方、術中・術後の血清トリプターゼ測定は、すでに起きた反応が肥満細胞の活性化によるものかを裏づけるための検査で、予防には使えない。両者は目的とタイミングが異なる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "術前特異的IgE・皮膚テスト vs 術中・術後のトリプターゼ測定"
+    },
+    {
+      "points": "ラテックスフリー環境は、原因物質への曝露そのものをなくすため、ラテックスアレルギーが疑われる患者に対する最も確実な予防策である。一方、抗ヒスタミン薬やステロイドの前投薬はアナフィラキシーの予防効果が証明されておらず、曝露回避の代わりにはならない。前投薬をしたからといってラテックス製品を使ってよいことにはならない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "ラテックスフリー環境 vs 前投薬"
+    },
+    {
+      "points": "アナフィラキシーの第一選択の治療はアドレナリンの速やかな投与で、血圧低下や気管支痙攣を直接改善する。抗ヒスタミン薬やステロイドは皮膚症状の緩和など補助的な役割にとどまり、発症が遅く効果も限定的なため、アドレナリンの代わりにはならない。アドレナリンをためらって抗ヒスタミン薬だけに頼るのは誤りである。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "アナフィラキシー時のアドレナリン vs 抗ヒスタミン薬・ステロイド"
+    },
+    {
+      "points": "熱帯魚の飼育は趣味としての曝露歴であり、それ自体は周術期アナフィラキシーのリスク因子ではない。一方、ラテックス曝露は手術室の手袋・カテーテル・器具を介して粘膜や血管内に直接及ぶため、アナフィラキシーの現実的な原因になる。生活歴の聴取では、アレルギーと関連する曝露かどうかを見分けることが重要である。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "熱帯魚飼育 vs ラテックス曝露"
+    },
+    {
+      "points": "ここ数日の食欲不振は非特異的な症状で、緊張や全身状態の変化でも起こり、アレルギーとは直接関係しない。一方、蕁麻疹・喘鳴・血圧低下などのアレルギー症状は、原因物質への曝露と時間的に関連して現れる。術前診察では、食欲不振のような非特異的症状と、アレルギーを示唆する特異的な症状とを区別する。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "食欲不振 vs アレルギー症状"
+    },
+    {
+      "points": "小児期のキウイによる蕁麻疹は、その時点での食物アレルギーを示すが、ラテックスとの交差反応を介して成人後の手術時に初めてラテックスアレルギーが顕在化することがある。成人後に医療従事者や複数回手術でラテックスに感作される場合とは異なり、小児期の果物アレルギーは手術とは無関係に見えて実は重要な手がかりになる。",
+      "sourceIds": [
+        "SRC5",
+        "SRC6"
+      ],
+      "topic": "小児期のキウイ蕁麻疹 vs 成人後のラテックスアレルギー発症"
+    },
+    {
+      "points": "クロルヘキシジンアレルギーは、消毒薬への曝露で起こる周術期アナフィラキシーの原因の一つで、皮膚消毒やカテーテル類に含まれるクロルヘキシジンが原因になる。ラテックスアレルギーとは原因物質も回避方法も異なり、クロルヘキシジンアレルギーの患者では代替の消毒薬を選ぶ必要がある。両者を区別するには、発症時の使用薬剤・器材の記録が欠かせない。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "クロルヘキシジンアレルギー vs ラテックスアレルギー"
+    },
+    {
+      "points": "経口の食物アレルギーは、消化管からの吸収で症状が出るが、量や調理で症状が変わることもある。一方、手術時のラテックス曝露は粘膜や血管内に直接及び、皮膚症状がドレープで隠れる中で血圧低下や気管支痙攣が突然現れることがある。同じアレルゲンでも曝露経路が変わると重症度が変わりうる。",
+      "sourceIds": [
+        "SRC6",
+        "SRC8"
+      ],
+      "topic": "経口の食物アレルギー vs 手術時のラテックス曝露"
+    },
+    {
+      "points": "術前問診は、アレルギーの既往を手術前に把握し、原因物質の曝露を避ける計画を立てるためのもので、予防の要である。一方、術中モニタリングは、血圧低下や気管支痙攣などの異常を早期に察知して治療につなげるためのもので、問診で見逃したアレルギーを補うものではない。両者は役割が異なり、どちらか一方だけでは不十分である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "術前問診 vs 術中モニタリング"
+    },
+    {
+      "points": "卵アレルギーは現行の予防接種方針でインフルエンザワクチンの禁忌ではなく、卵アレルギーがある人にもワクチンを接種できる。一方、プロポフォールは卵レシチンと大豆油を含むが、卵・大豆アレルギーはプロポフォールの禁忌ではないとされる[?]。いずれも「卵アレルギーがあるから使えない」という思い込みを正す点では共通するが、根拠となる指針は別である。",
+      "sourceIds": [
+        "SRC4",
+        "SRC9"
+      ],
+      "topic": "卵アレルギーとインフルエンザワクチン vs 卵アレルギーとプロポフォール"
+    }
+  ],
+  "eraConsiderations": [
+    "第120回（2026年）出題時、NAP6（2018年）やWAOアナフィラキシーガイダンス（2020年）の周術期アナフィラキシーに関する方針、ラテックス-フルーツ症候群の概念、卵アレルギーがインフルエンザワクチンの禁忌ではないとする方針はいずれも現在も変わらず、本問の正答は変わらない。",
+    "キウイ・バナナ・アボカド・クリとラテックスの交差反応は、出題当時から確立した概念であり、術前のアレルギー問診で最も留意すべき情報がキウイによる膨疹の既往である点は変わらない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Anaesthesia, surgery, and life-threatening allergic reactions: management and outcomes in the 6th National Audit Project (NAP6)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29903602/",
+      "publisher": "Royal College of Anaesthetists / British Journal of Anaesthesia",
+      "kind": "guideline",
+      "points": "NAP6（Harperら、Br J Anaesth 2018）。周術期アナフィラキシーの管理と転帰に関する第6回全国監査プロジェクト。原因として最も多いのは筋弛緩薬、次いで抗菌薬、クロルヘキシジン、ラテックスなど。術前の詳細なアレルギー歴聴取、ラテックスアレルギー疑い例の専門医紹介と検査、ラテックスフリー環境、発症時の原因物質中止とアドレナリン投与、トリプターゼ測定を含む事後対応を推奨"
+    },
+    {
+      "id": "SRC2",
+      "title": "World Allergy Organization anaphylaxis guidance 2020",
+      "url": "https://doi.org/10.1016/j.waojou.2020.100472",
+      "publisher": "World Allergy Organization",
+      "kind": "guideline",
+      "points": "WAO Anaphylaxis Guidance 2020（Cardonaら、World Allergy Organ J 2020;13:100472）。アナフィラキシーの定義・診断・治療に関する国際ガイダンス。即時型反応のIgE・肥満細胞機序、アドレナリンが第一選択の治療であること、抗ヒスタミン薬・ステロイドは補助的であること、前投薬は予防効果が証明されていないことを明記"
+    },
+    {
+      "id": "SRC3",
+      "title": "Anaphylaxis: assessment and referral after emergency treatment",
+      "url": "https://www.nice.org.uk/guidance/cg134",
+      "publisher": "National Institute for Health and Care Excellence (NICE)",
+      "kind": "guideline",
+      "points": "NICE CG134 Anaphylaxis: assessment and referral after emergency treatment。アナフィラキシー後の評価と専門医紹介に関する指針。詳細なアレルギー歴（原因物質・症状・発症時間・重症度・治療）の記録、専門医への紹介、患者への情報提供と記録の重要性を示す"
+    },
+    {
+      "id": "SRC4",
+      "title": "Anaphylaxis and anesthesia: controversies and new insights",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19858877/",
+      "publisher": "Anesthesiology",
+      "kind": "review",
+      "points": "Dewachterら、Anesthesiology 2009。麻酔とアナフィラキシーに関する総説。周術期アナフィラキシーの疫学・機序・リスク因子（アトピー、喘息、過去のアナフィラキシー、肥満細胞症）、原因薬剤の特定における詳細な記録の重要性、麻酔薬アレルギーの評価を解説"
+    },
+    {
+      "id": "SRC5",
+      "title": "Latex-fruit syndrome: frequency of cross-reacting IgE antibodies",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9140205/",
+      "publisher": "Journal of Allergy and Clinical Immunology",
+      "kind": "primary",
+      "points": "Brehlerら、J Allergy Clin Immunol 1997。ラテックス-フルーツ症候群に関する原著。ラテックスアレルギー患者における果物への交差反応性IgE抗体の頻度を報告し、ラテックスとバナナ・アボカド・キウイ・クリなどの果物との交差反応を実証"
+    },
+    {
+      "id": "SRC6",
+      "title": "Latex allergy: clinical features and cross-reactivity with fruits",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7943070/",
+      "publisher": "Annals of Allergy, Asthma & Immunology",
+      "kind": "primary",
+      "points": "Blancoら、Ann Allergy 1994。ラテックスアレルギーの臨床像と果物との交差反応に関する原著。ラテックスアレルギー患者における果物アレルギーの合併と、キウイを含む果物への交差反応を報告"
+    },
+    {
+      "id": "SRC7",
+      "title": "Anaphylaxis",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK482124/",
+      "publisher": "StatPearls Publishing (NCBI Bookshelf)",
+      "kind": "reference",
+      "points": "StatPearls「Anaphylaxis」。アナフィラキシーの病態生理（IgE・肥満細胞・化学伝達物質）、臨床像（皮膚・呼吸器・循環器症状）、診断におけるトリプターゼ測定、アドレナリンを中心とした治療を解説"
+    },
+    {
+      "id": "SRC8",
+      "title": "Latex Allergy",
+      "url": "https://www.aaaai.org/conditions-treatments/allergies/latex-allergy",
+      "publisher": "American Academy of Allergy, Asthma & Immunology (AAAAI)",
+      "kind": "society",
+      "points": "AAAAI「Latex Allergy」。米国アレルギー・喘息・免疫学会によるラテックスアレルギーの解説。天然ゴム製品への曝露による即時型反応、蕁麻疹・喘息・アナフィラキシー、医療従事者・二分脊椎症・複数回手術歴などの高リスク群、ラテックス回避とラテックスフリー環境の重要性、果物との交差反応について記載"
+    },
+    {
+      "id": "SRC9",
+      "title": "Flu Vaccine and People with Egg Allergies",
+      "url": "https://www.cdc.gov/flu/vaccines/egg-allergies.html",
+      "publisher": "Centers for Disease Control and Prevention (CDC)",
+      "kind": "official",
+      "points": "CDC「Flu Vaccine and People with Egg Allergies」。米国CDCによるインフルエンザワクチンと卵アレルギーに関する指針。卵アレルギーはインフルエンザワクチンの禁忌ではなく、卵アレルギーのある人にもワクチンを接種できることを明記"
+    },
+    {
+      "id": "SRC10",
+      "title": "Anaphylaxis during anaesthesia. Results of a two-year survey in France",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11878717/",
+      "publisher": "British Journal of Anaesthesia",
+      "kind": "primary",
+      "points": "Laxenaire・Mertesら、Br J Anaesth 2001。フランスにおける麻酔中のアナフィラキシーに関する2年間の調査。周術期アナフィラキシーの発生頻度と原因薬剤の分布を報告"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent; Web検索・WebFetchはツール障害でほぼ実施できず、出典URLは未検証)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

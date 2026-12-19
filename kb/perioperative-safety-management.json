@@ -1,0 +1,485 @@
+{
+  "conceptId": "perioperative-safety-management",
+  "nameJa": "周術期安全管理",
+  "nameEn": "Perioperative Safety Management",
+  "questionIds": [
+    "medical-112-C-058"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・概念",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "周術期安全管理は、術前評価から麻酔・手術・術後回復に至る全過程で、患者取り違え・術式誤り・感染・薬剤誤投与などの有害事象を予防する体系的な取り組みである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "手術安全チェックリストは、麻酔導入前・皮膚切開前・手術室退出前の3つの時点でチーム全員が立ち止まって確認する仕組みであり、麻酔導入時・タイムアウト・患者の手術室退出時の手順を含む。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "チェックリストの効果は用紙そのものではなく、チームのコミュニケーションと安全文化が伴って初めて発揮され、実施の質が低いと期待した効果は得られにくい。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "checklist",
+      "title": "手術安全チェックリストの3段階",
+      "statements": [
+        {
+          "id": "C4",
+          "text": "サインインは麻酔導入前に行われ、患者本人・手術部位・術式の確認と、手術への同意が得られていることの確認を含む。[?]",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "タイムアウトは皮膚切開の直前に、手術チーム全員が手を止めて、患者・術式・手術部位を声に出して確認する計画的な中断である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "タイムアウトでは、抗菌薬の予防投与が適切なタイミングで行われたかどうかも確認する。[?]",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "サインアウトは患者が手術室を退出する前に行い、実施した術式名、器械・ガーゼ数の確認、検体の表示、術後管理上の注意点を確認する。[?]",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "手術安全チェックリストを導入した初期の研究では、手術死亡率や合併症の減少が報告されている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "preoperative-evaluation",
+      "title": "術前評価・リスク評価",
+      "statements": [
+        {
+          "id": "C9",
+          "text": "非心臓手術前の心血管リスク評価では、活動耐容能・心疾患の既往・心雑音などの所見を踏まえ、追加検査の要否と麻酔管理の方針を判断する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "労作時の症状がなく心電図と胸部X線が正常でも、胸骨右縁第2肋間の収縮期駆出性雑音は大動脈弁狭窄症などの弁膜症を示唆しうるため、術前の心臓評価で見逃してはならない所見である。[?]",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "本症例のような待機的結腸切除術では、重症の大動脈弁狭窄症が疑われる場合に麻酔管理の方針が変わるため、雑音の評価は術前に行うべきであり、皮膚切開直前の対応ではない。[?]",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "糖尿病や高血圧などの合併症がある患者では、術前の血糖・血圧コントロールの状態を確認し、周術期の管理計画に反映させる。術中の血糖は200 mg/dL未満を目標とする。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "長期喫煙は術後呼吸器合併症のリスクを高めるため、術前評価で喫煙歴を把握し、禁煙指導や呼吸機能の評価につなげる。[?]",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "infection-prevention",
+      "title": "手術部位感染予防・抗菌薬",
+      "statements": [
+        {
+          "id": "C14",
+          "text": "手術部位感染の予防には、術前日に石けんまたは消毒薬を用いた全身の洗浄（入浴・シャワー）が推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "予防的抗菌薬は、皮膚切開時に血中・組織中で殺菌濃度が得られているタイミングで投与する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "結腸手術のような清浄汚染手術では予防的抗菌薬の投与が適応となり、手術室入室後・皮膚切開前に投与することが本問の正答の一つである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "術後の予防的抗菌薬の追加投与は、切開創が閉鎖された後には行わない。ドレーンが留置されている場合でも追加投与は推奨されない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "皮膚消毒は手術室内でアルコール含有製剤を用いて行うことが推奨される。ただし禁忌がある場合はこの限りではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "術中は血糖値200 mg/dL未満を目標とした血糖管理と、低体温の防止（保温）が手術部位感染の予防に重要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "skin-preparation",
+      "title": "剃毛・皮膚準備",
+      "statements": [
+        {
+          "id": "C20",
+          "text": "手術部位の除毛は、原則として行わないか、必要な場合はクリッパー（バリカン）で除毛し、カミソリによる剃毛は皮膚の微小損傷を介して感染リスクを高めるため避ける。[?]",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "剃毛は皮膚切開直前の手術室内の必須手技ではなく、除毛が必要な場合でも術前の適切な時期と方法で行う。[?]",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "wrong-site-prevention",
+      "title": "患者・術式・部位の取り違え防止",
+      "statements": [
+        {
+          "id": "C22",
+          "text": "患者・術式・手術部位の取り違えは「決して起こしてはならない事象（never event）」とされ、医療機関の重大事象（センチネルイベント）として扱われる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "取り違え防止の中心は、術前の患者・術式・部位の確認、手術部位のマーキング、そして皮膚切開前のタイムアウトという多重の確認である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "取り違えの多くはコミュニケーションの問題に起因し、タイムアウトを急いで済ませたり形だけ行ったりすると効果が失われる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "informed-consent",
+      "title": "インフォームド・コンセント",
+      "statements": [
+        {
+          "id": "C25",
+          "text": "手術のインフォームド・コンセントは、麻酔導入や手術室入室の前に、患者が十分に理解したうえで同意を得るものであり、手術室入室後に取得するものではない。[?]",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "同意の確認はサインインの項目に含まれ、手術室入室後に初めて同意を取ることは、患者がまもなく麻酔下で意思表示できなくなるため許容されない。[?]",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "monitoring",
+      "title": "モニタリング・肺動脈カテーテル",
+      "statements": [
+        {
+          "id": "C27",
+          "text": "肺動脈カテーテルは侵襲的なモニタリングであり、ルーチンに挿入するものではなく、重症心疾患や血行動態が不安定な場合など適応を絞って用いる。[?]",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "待機的な結腸切除術で心症状がなく心電図・胸部X線に異常がない患者では、肺動脈カテーテルの挿入は皮膚切開前に行うべき手技ではない。[?]",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "術中モニタリングの選択は、患者の心機能・手術侵襲・予想される循環変動に応じて決定し、侵襲度の高いモニターほど適応を厳密に判断する。[?]",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pitfalls",
+      "title": "誤りやすい点・注意点",
+      "statements": [
+        {
+          "id": "C30",
+          "text": "貧血（Hb 10.8 g/dL）を認める結腸癌患者では、術前の貧血の原因評価が重要であり、輸血を手術部位感染予防のために控えるべきではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "手術安全チェックリストは導入後の死亡率・合併症減少が報告されているが、チェックリスト単独で取り違えを完全に防げるわけではなく、システム全体の安全文化と組み合わせる必要がある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "サインインは麻酔導入前に行い、患者本人・手術部位・術式・同意の確認や麻酔機器の点検など麻酔開始前の安全確認が中心であるのに対し、タイムアウトは皮膚切開の直前に手術チーム全員が手を止めて患者・術式・手術部位を声に出して確認する。両者は実施のタイミングと確認の主体が異なり、どちらか一方では不十分である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5",
+        "SRC6"
+      ],
+      "topic": "サインイン vs タイムアウト"
+    },
+    {
+      "points": "タイムアウトは皮膚切開前に誤認や抜け落ちを防ぐための確認であるのに対し、サインアウトは患者が手術室を退出する前に実施した術式名・器械やガーゼ数の確認・検体の表示・術後管理上の注意点を確認するものである。サインアウトを省略すると、体内遺残や検体取り違えなどの術後になって判明する問題を見逃す。[?]",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "タイムアウト vs サインアウト"
+    },
+    {
+      "points": "予防的抗菌薬は手術部位感染の発生を防ぐ目的で、皮膚切開時に殺菌濃度が得られているタイミングで投与する。一方、治療的抗菌薬は既に存在する感染の治療を目的とし、投与期間や用量の考え方が異なる。予防投与を治療投与のように術後まで漫然と続けることは推奨されない。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "予防的抗菌薬投与 vs 治療的抗菌薬投与"
+    },
+    {
+      "points": "予防的抗菌薬は皮膚切開前に投与して切開時に有効濃度を確保することが重要であるのに対し、切開創が閉鎖された後の追加投与は、ドレーンが留置されている場合でも行わないことが推奨される。術後の追加投与は感染予防効果を高めず、耐性菌や副作用のリスクを増やす。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "切開前の予防投与 vs 閉創後の追加投与"
+    },
+    {
+      "points": "カミソリによる剃毛は皮膚に微小な損傷を作り、手術部位感染のリスクを高めるため避けるべきであるのに対し、クリッパー（バリカン）による除毛は皮膚損傷が少なく、除毛が必要な場合の方法として推奨される。除毛そのものが不要な場合は、除毛を行わないことが最も安全である。[?]",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "カミソリによる剃毛 vs クリッパーによる除毛"
+    },
+    {
+      "points": "手術部位の除毛は、原則として行わないことが推奨される。毛髪が手術の妨げになる場合に限り、クリッパーで除毛する方法が選ばれる。剃毛を皮膚切開直前の手術室内の必須手技と考えるのは誤りである。[?]",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "除毛しない vs 除毛が必要な場合の対応"
+    },
+    {
+      "points": "インフォームド・コンセントは、手術室入室や麻酔導入の前に、患者が手術の内容・リスク・代替案を理解したうえで同意を得るものである。手術室入室後に同意を取得することは、患者がまもなく麻酔下で意思表示できなくなるため、時期として不適切である。[?]",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "術前のインフォームド・コンセント vs 手術室入室後の同意取得"
+    },
+    {
+      "points": "肺動脈カテーテルは心拍出量や肺動脈楔入圧を直接測定できる侵襲的モニタリングであるが、合併症のリスクがあり、ルーチンに挿入するものではない。待機的な結腸切除術で心症状のない患者では、血圧・心電図・パルスオキシメータなどの非侵襲的モニタリングで十分であり、侵襲度に応じた適応判断が求められる。[?]",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "肺動脈カテーテル vs 非侵襲的モニタリング"
+    },
+    {
+      "points": "手術室での皮膚消毒は、禁忌がない限りアルコール含有製剤を用いることが推奨される。アルコール含有製剤は速効性と持続性を併せ持つが、可燃性や粘膜への使用制限があるため、部位や患者の状態に応じた選択が必要である。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "アルコール含有皮膚消毒薬 vs 非アルコール製剤"
+    },
+    {
+      "points": "チェックリストは、抜け落ちやすい手順を標準化し、誰が実施しても同じ安全確認が行われる仕組みである。これに対し、個人の記憶や注意力だけに頼る方法は、疲労や注意散漫による抜け落ち（スリップ）を防げない。チェックリストの価値は、人の記憶の限界を補う点にある。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "チェックリストによる確認 vs 個人の記憶への依存"
+    },
+    {
+      "points": "待機的手術では、術前に心血管リスク評価を行い、心雑音などの異常所見があれば追加検査や麻酔計画の見直しを行う時間がある。一方、緊急手術では評価の時間が限られるため、限られた情報でリスクを判断せざるを得ない。本症例は待機手術であり、術前の評価が安全管理の中心となる。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "待機手術の術前評価 vs 緊急手術の評価"
+    },
+    {
+      "points": "術中の血糖管理（血糖値200 mg/dL未満を目標）と低体温の防止は、いずれも手術部位感染の予防に重要であり、抗菌薬投与と並ぶ感染予防策である。血糖管理が薬物による介入であるのに対し、低体温防止は保温マットや加温輸液などの物理的な対策が中心となる。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "術中の血糖管理 vs 低体温防止"
+    },
+    {
+      "points": "手術部位のマーキングは、術前に正しい手術部位を体表に明示する静的な確認であるのに対し、タイムアウトは皮膚切開直前にチーム全員で患者・術式・部位を声に出して確認する動的な最終確認である。マーキングがあってもタイムアウトを省略してはならず、両者を組み合わせることで取り違え防止の多重防御となる。",
+      "sourceIds": [
+        "SRC5"
+      ],
+      "topic": "手術部位マーキング vs タイムアウト"
+    },
+    {
+      "points": "胸骨右縁第2肋間の収縮期駆出性雑音は大動脈弁狭窄症を示唆しうる所見であり、重症であれば麻酔管理の方針が変わるため術前に評価すべきである。これに対し、皮膚切開直前の手術室内で行うべき対応は、抗菌薬投与やタイムアウトなどの切開に直結する安全確認であり、心臓の精査はこの時点の作業ではない。[?]",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "心雑音の術前評価 vs 皮膚切開前の対応"
+    },
+    {
+      "points": "チェックリストを忠実に実施すれば、初期の研究で示されたような死亡率・合併症の減少が期待できる。一方、チェック項目を読み上げるだけで内容を確認しない形だけの実施では、安全性は向上せず、現場での実施の質が低いことが期待外れの結果につながることが知られている。",
+      "sourceIds": [
+        "SRC5",
+        "SRC6"
+      ],
+      "topic": "チェックリストの忠実な実施 vs 形だけの実施"
+    }
+  ],
+  "eraConsiderations": [
+    "WHO手術安全チェックリスト（2009年）とCDC手術部位感染予防ガイドライン（2017年）、WHO手術部位感染予防ガイドライン（2018年）は2026年現在も周術期安全管理の基本として用いられており、本問の正答は変わらない。",
+    "2014年のACC/AHA周術期心血管評価ガイドラインは、その後の2024年版ガイドラインに更新されているが、本問の正答（抗菌薬投与・タイムアウト）には影響しない。[?]"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Implementation manual WHO surgical safety checklist 2009",
+      "url": "https://www.who.int/publications/i/item/9789241598590",
+      "publisher": "World Health Organization（WHO）",
+      "kind": "guideline",
+      "points": "WHO「Implementation manual WHO surgical safety checklist 2009」。手術安全チェックリストの実施マニュアル。サインイン・タイムアウト・サインアウトの3段階の確認、実施を成功させる要因（スタッフの早期関与、リーダーシップ、教育・訓練、多職種参加、継続的フィードバック、現場への適応）。日本語版あり"
+    },
+    {
+      "id": "SRC2",
+      "title": "Centers for Disease Control and Prevention Guideline for the Prevention of Surgical Site Infection, 2017",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28467526/",
+      "publisher": "Centers for Disease Control and Prevention（CDC）",
+      "kind": "guideline",
+      "points": "CDC「Centers for Disease Control and Prevention Guideline for the Prevention of Surgical Site Infection, 2017」（JAMA Surg 2017;152:784-791）。術前日の全身洗浄、切開時に殺菌濃度が得られる抗菌薬予防投与のタイミング、手術室内でのアルコール含有製剤による皮膚消毒、閉創後の予防的抗菌薬追加投与を行わないこと、局所抗菌薬を切開創に塗布しないこと、血糖200 mg/dL未満・保温・酸素投与、感染予防目的で輸血を控えないこと"
+    },
+    {
+      "id": "SRC3",
+      "title": "Global guidelines for the prevention of surgical site infection",
+      "url": "https://www.who.int/publications/i/item/9789241550475",
+      "publisher": "World Health Organization（WHO）",
+      "kind": "guideline",
+      "points": "WHO「Global guidelines for the prevention of surgical site infection」（2018年版）。手術部位感染予防に関する23トピック・29の具体的推奨。術前・術中・術後の各期間を対象とし、28件のシステマティックレビューに基づく。2018年版では高濃度酸素投与の推奨強度が強いから条件付きへ改訂された"
+    },
+    {
+      "id": "SRC4",
+      "title": "2014 ACC/AHA guideline on perioperative cardiovascular evaluation and management of patients undergoing noncardiac surgery",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25085961/",
+      "publisher": "American College of Cardiology / American Heart Association（ACC/AHA）",
+      "kind": "guideline",
+      "points": "「2014 ACC/AHA guideline on perioperative cardiovascular evaluation and management of patients undergoing noncardiac surgery」（Circulation 2014;130:e278-333）。非心臓手術を受ける患者の周術期心血管評価と管理に関するガイドライン。心血管リスク評価、術中モニタリング、周術期の薬物管理を対象とする"
+    },
+    {
+      "id": "SRC5",
+      "title": "Wrong-Site, Wrong-Procedure, and Wrong-Patient Surgery",
+      "url": "https://psnet.ahrq.gov/primer/wrong-site-wrong-procedure-and-wrong-patient-surgery",
+      "publisher": "Agency for Healthcare Research and Quality（AHRQ）PSNet",
+      "kind": "official",
+      "points": "AHRQ PSNetプライマー「Wrong-Site, Wrong-Procedure, and Wrong-Patient Surgery」（2024年最終確認）。取り違えはnever event・センチネルイベント、発生頻度は約11万2千件に1件、防止策の中核は術前確認・手術部位マーキング・タイムアウト、タイムアウトは全員で確認する計画的な中断、原因の多くはコミュニケーションの問題、Universal Protocolは全ての侵襲的手技の前にタイムアウトを規定"
+    },
+    {
+      "id": "SRC6",
+      "title": "Checklists",
+      "url": "https://psnet.ahrq.gov/primer/checklists",
+      "publisher": "Agency for Healthcare Research and Quality（AHRQ）PSNet",
+      "kind": "official",
+      "points": "AHRQ PSNetプライマー「Checklists」（2024年最終確認）。チェックリストはスリップ（注意散漫による抜け落ち）の防止に有効、手術安全チェックリストは麻酔導入時・タイムアウト・手術室退出時の手順を含み、導入後の初期研究で手術死亡率・合併症の減少が報告された、成功は実施戦略と安全文化に依存する"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

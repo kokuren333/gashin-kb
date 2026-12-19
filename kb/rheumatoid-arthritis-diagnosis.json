@@ -1,0 +1,568 @@
+{
+  "conceptId": "rheumatoid-arthritis-diagnosis",
+  "nameJa": "関節リウマチの診断",
+  "nameEn": "Diagnosis of Rheumatoid Arthritis",
+  "questionIds": [
+    "medical-114-B-049",
+    "medical-114-B-050"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "関節リウマチは、滑膜関節を主座とする慢性の全身性自己免疫性炎症性疾患である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC6",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "診断は単一の検査では確定せず、少なくとも1関節の確実な滑膜炎の確認、他疾患による説明の除外、関節所見・血清学・炎症反応・罹病期間の総合評価によって行う。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "滑膜の炎症がパンヌスと呼ばれる増殖性肉芽組織を形成し、関節軟骨と骨を破壊して関節変形に至る。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC8",
+            "SRC9"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態生理",
+      "statements": [
+        {
+          "id": "C4",
+          "text": "シトルリン化蛋白に対する自己抗体である抗CCP抗体（抗シトルリン化蛋白抗体、ACPA）が病態の中核をなし、臨床的発症の数年前から出現しうる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "HLA-DRB1のshared epitope（共通エピトープ）が最大の遺伝的危険因子であり、特にACPA陽性の関節リウマチと関連する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "喫煙は関節リウマチの危険因子であり、特に男性のRF陽性関節リウマチで強く、量依存性がある。20pack-year以上の喫煙ではオッズ比は約2.3である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "持続する滑膜炎は関節軟骨の破壊、骨びらん、腱・靱帯の弛緩をきたし、進行すると関節変形と機能障害に至る。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "疫学",
+      "statements": [
+        {
+          "id": "C8",
+          "text": "日本における有病率は0.6〜1.0%で、患者数は少なくとも80万人以上と推定される。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "女性に多く、好発年齢は30〜50歳代である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "発症は数週から数か月かけて緩徐に進行することが多く、まず手指の小関節から始まることが多い。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC9"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症状",
+      "statements": [
+        {
+          "id": "C11",
+          "text": "対称性の多関節炎をきたし、好発部位は中手指節関節、近位指節間関節、手関節、中足趾節関節などの小関節である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "朝のこわばりは30分以上、しばしば1時間以上続き、体を動かすと軽快する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC12",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "炎症のある関節は腫脹・熱感・圧痛を伴い、握力低下により瓶の蓋開けやボタン留めなどの日常生活動作が困難になる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC6",
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "全身症状として倦怠感、微熱、食欲低下、体重減少を伴うことがある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "2010年ACR/EULAR分類基準で小関節として数えるのは中手指節関節、近位指節間関節、第2〜5中足趾節関節、母指指節間関節、手関節であり、遠位指節間関節は含まれない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断",
+      "statements": [
+        {
+          "id": "C16",
+          "text": "2010年ACR/EULAR分類基準は、少なくとも1関節に確実な臨床的滑膜炎（腫脹）があり、その滑膜炎が他の疾患でよりよく説明できない場合に適用する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "4領域（関節所見0〜5点、血清学0〜3点、急性期反応0〜1点、罹病期間0〜1点）の合計が10点満点中6点以上でdefinite RAに分類される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "血清学はリウマトイド因子と抗CCP抗体のいずれか高い方で採点し、両者陰性で0点、低陽性（基準上限の3倍以下）で2点、高陽性（基準上限の3倍超）で3点である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "急性期反応はCRPまたは赤沈のいずれかの異常で1点、罹病期間は6週以上で1点である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "抗CCP抗体の診断精度は、メタ解析のプール値で感度約67%、特異度約95%である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "IgMリウマトイド因子の診断精度は、メタ解析のプール値で感度約69%、特異度約85%であり、抗CCP抗体のほうが関節リウマチ診断の特異度が高い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "抗CCP抗体陽性はX線上のびらん性病変の進行を予測し、リウマトイド因子陽性よりも強く関連する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "抗CCP抗体は未分化関節炎からの関節リウマチ発症を予測し、そのオッズ比は約25であり、発症前から陽性になることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "抗CCP抗体とリウマトイド因子の感度はいずれも約7割にとどまるため、両者が陰性でも関節リウマチを否定できない。血清陰性の関節リウマチが存在する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "CRPと赤沈は非特異的な炎症マーカーであり、単独では関節リウマチを診断できない。2010年分類基準でも急性期反応として1点のみに数えられる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C26",
+          "text": "診断がつき次第DMARDを開始し、持続的寛解または低疾患活動性を目標とするtreat-to-targetで治療する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "第一選択の基幹薬はメトトレキサートであり、DMARD未使用の中等度から高度の疾患活動性を有する例ではメトトレキサート単剤が強く推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "副腎皮質ステロイドは従来型合成DMARDの開始時または変更時に短期間併用するにとどめ、可能な限り速やかに漸減・中止する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "活動性が高い場合は1〜3か月ごとに評価し、治療開始後3か月までに改善がなければ、6か月までに目標に達しなければ治療を変更する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "日本リウマチ学会の関節リウマチ診療ガイドライン2024改訂も、疾患活動性を有する関節リウマチ患者へのメトトレキサート投与を推奨している。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "メトトレキサート使用時には葉酸の併用が推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prognosis",
+      "title": "予後・合併症",
+      "statements": [
+        {
+          "id": "C32",
+          "text": "関節破壊は発症後1〜2年以内に始まることがあり、一度生じた関節破壊は一般に不可逆であるため、早期診断と早期治療が重要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "寛解の定義は、圧痛関節数・腫脹関節数・CRP・患者全般評価がすべて1以下のBoolean定義、またはSDAI 3.3以下である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C34",
+          "text": "関節外症状としてリウマトイド結節、間質性肺疾患、リウマトイド血管炎、Felty症候群、二次性シェーグレン症候群などがあり、長期の血清陽性例に多い。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C35",
+          "text": "長期経過では頸椎、特に環軸関節の不安定性から頸髄症をきたすことがある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "関節リウマチは対称性小関節の炎症性滑膜炎で、朝のこわばりが30分以上から1時間以上続き、CRP・赤沈が上昇し、X線で関節辺縁のびらんと関節周囲の骨萎縮をきたす。変形性関節症は非炎症性の変性疾患で、こわばりは30分未満と短く、疼痛は使用で増悪し、遠位指節間関節や母指基部を侵し、X線では骨棘・関節裂隙狭小化・軟骨下骨硬化が中心で、炎症マーカーは通常正常である。",
+      "sourceIds": [
+        "SRC9",
+        "SRC12",
+        "SRC1"
+      ],
+      "topic": "変形性関節症（OA）との鑑別"
+    },
+    {
+      "points": "乾癬性関節炎は乾癬の皮膚・爪病変、指炎（ソーセージ指）、付着部炎を伴い、遠位指節間関節も侵し、しばしば非対称性である。関節リウマチは乾癬・爪病変を伴わず、対称性小関節炎が中心で、抗CCP抗体陽性が多い。",
+      "sourceIds": [
+        "SRC9",
+        "SRC2"
+      ],
+      "topic": "乾癬性関節炎との鑑別"
+    },
+    {
+      "points": "SLEの関節炎は一般に非びらん性で、抗核抗体陽性、頬部紅斑・光線過敏・腎障害・中枢神経症状など多臓器症状を伴う。関節リウマチはびらん性関節炎で、抗CCP抗体・リウマトイド因子が陽性となり、SLE様の皮疹・腎炎は伴わない。",
+      "sourceIds": [
+        "SRC9",
+        "SRC1"
+      ],
+      "topic": "全身性エリテマトーデス（SLE）との鑑別"
+    },
+    {
+      "points": "シェーグレン症候群は眼・口腔乾燥が中心で、抗SSA/SSB抗体が陽性となる。関節リウマチに二次性シェーグレン症候群を合併することはあるが、関節リウマチ自体は関節炎が主病変である。",
+      "sourceIds": [
+        "SRC9"
+      ],
+      "topic": "シェーグレン症候群との鑑別"
+    },
+    {
+      "points": "リウマチ性多発筋痛症は高齢者に多く、肩帯・骨盤帯の近位筋痛とこわばりが中心で、小関節の滑膜炎は伴わない。関節リウマチは小関節の腫脹を伴う多関節炎で、抗CCP抗体・リウマトイド因子が陽性になる。",
+      "sourceIds": [
+        "SRC9",
+        "SRC2"
+      ],
+      "topic": "リウマチ性多発筋痛症（PMR）との鑑別"
+    },
+    {
+      "points": "痛風は急性の単関節炎で第1中足趾節関節に好発し、尿酸ナトリウム結晶と痛風結節を伴う。関節リウマチは慢性の対称性多関節炎で、急性発作型の経過はとらない。",
+      "sourceIds": [
+        "SRC9"
+      ],
+      "topic": "痛風との鑑別"
+    },
+    {
+      "points": "CPPDは軟骨石灰化を伴い、膝・手関節などに急性の偽痛風発作を起こす。関節リウマチは持続性の対称性小関節炎で、軟骨石灰化は特徴ではない。",
+      "sourceIds": [
+        "SRC9"
+      ],
+      "topic": "ピロリン酸カルシウム沈着症（CPPD）との鑑別"
+    },
+    {
+      "points": "抗CCP抗体の特異度は約95%で、リウマトイド因子の約85%より高く、関節リウマチ診断の特異度は抗CCP抗体のほうが高い。感度は両者とも約67〜69%で同程度である。抗CCP抗体陽性はびらん性進行の予測にも優れる。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "抗CCP抗体とリウマトイド因子（RF）"
+    },
+    {
+      "points": "1987年基準は朝のこわばり1時間以上、3関節以上の腫脹、対称性、リウマトイド結節、リウマトイド因子、X線変化の7項目中4項目以上で、晩期所見に依存し早期診断の感度が低かった。2010年基準は早期の持続性・びらん性疾患の予測に重点を置き、抗CCP抗体を加え、関節・血清学・炎症反応・罹病期間を点数化し、6点以上でdefinite RAとする。",
+      "sourceIds": [
+        "SRC1",
+        "SRC12"
+      ],
+      "topic": "2010年ACR/EULAR基準と1987年基準"
+    },
+    {
+      "points": "抗CCP抗体とリウマトイド因子の感度は約7割にとどまるため、両者陰性の血清陰性関節リウマチが存在する。血清陰性例でも関節所見・炎症反応・罹病期間の点数で2010年基準を満たしうる。血清陽性例はびらん進行や関節外症状が多い。",
+      "sourceIds": [
+        "SRC2",
+        "SRC1"
+      ],
+      "topic": "血清陽性RAと血清陰性RA"
+    },
+    {
+      "points": "CRP・赤沈は非特異的な炎症マーカーで、2010年基準では急性期反応として1点のみに数えられる。リウマトイド因子・抗CCP抗体は関節リウマチ関連自己抗体で、血清学として最大3点に数えられ、診断の特異度に寄与する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "CRP・赤沈と自己抗体"
+    },
+    {
+      "points": "JIAは16歳未満発症の慢性関節炎で、少関節炎型・多関節炎型などに分類され、日本リウマチ学会ガイドライン2024改訂ではJIAの推奨も併載されている。成人関節リウマチは30〜50歳代の発症が多く、分類基準も異なる。",
+      "sourceIds": [
+        "SRC5",
+        "SRC9"
+      ],
+      "topic": "関節リウマチと若年性特発性関節炎（JIA）"
+    },
+    {
+      "points": "早期関節リウマチは滑膜炎が主体でX線変化に乏しいが、関節破壊は発症後1〜2年以内に始まることがある。確立期では骨びらん・関節裂隙狭小化・関節周囲骨萎縮や、尺側偏位・スワンネック変形などの変形をきたす。",
+      "sourceIds": [
+        "SRC6",
+        "SRC12",
+        "SRC9"
+      ],
+      "topic": "早期RAと確立期RA"
+    },
+    {
+      "points": "メトトレキサートは第一選択の基幹薬で、DMARD未使用の中等度から高度の疾患活動性例ではメトトレキサート単剤が強く推奨される。従来型合成DMARDで効果不十分かつ予後不良因子がある場合に生物学的製剤の追加が検討され、JAK阻害薬は心血管イベント・悪性腫瘍・血栓塞栓症のリスク因子を考慮して用いる。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4",
+        "SRC5"
+      ],
+      "topic": "メトトレキサートと生物学的製剤・JAK阻害薬"
+    },
+    {
+      "points": "治療目標は持続的寛解または低疾患活動性である。寛解の定義は圧痛関節数・腫脹関節数・CRP・患者全般評価がすべて1以下のBoolean定義、またはSDAI 3.3以下であり、低疾患活動性より厳しい状態である。",
+      "sourceIds": [
+        "SRC11",
+        "SRC4"
+      ],
+      "topic": "寛解と低疾患活動性"
+    }
+  ],
+  "eraConsiderations": [
+    "1987年基準は朝のこわばり1時間以上やリウマトイド結節、X線変化など晩期所見に依存し、早期診断の感度が低かった。2010年基準は早期の持続性・びらん性疾患の予測に重点を移し、抗CCP抗体を血清学項目に加えた。",
+    "2011年にACR/EULARの寛解の暫定定義（Boolean定義とSDAI 3.3以下）が示され、treat-to-targetの目標が明確化された。",
+    "日本リウマチ学会の関節リウマチ診療ガイドラインは2020年版から2024年改訂で、JAK阻害薬、バイオ後続品、高齢発症関節リウマチ、妊娠・授乳期の推奨が追加された。",
+    "第114回医師国家試験（2020年実施）時点では2010年ACR/EULAR分類基準と日本リウマチ学会ガイドライン2020年版が現行であり、2024年改訂の内容は当時の出題範囲外である点に留意する。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "2010 Rheumatoid arthritis classification criteria: an American College of Rheumatology/European League Against Rheumatism collaborative initiative",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20872595/",
+      "publisher": "American College of Rheumatology / Annals of the Rheumatic Diseases",
+      "kind": "primary",
+      "points": "2010年ACR/EULAR分類基準の全体像。適用条件（1関節以上の確実な滑膜炎と他疾患の除外）、4領域の配点、合計6点以上でdefinite RA。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Meta-analysis: diagnostic accuracy of anti-cyclic citrullinated peptide antibody and rheumatoid factor for rheumatoid arthritis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17548411/",
+      "publisher": "Annals of Internal Medicine",
+      "kind": "primary",
+      "points": "抗CCP抗体は感度67%・特異度95%、IgMリウマトイド因子は感度69%・特異度85%。抗CCP抗体のほうが特異度が高く、びらん性進行の予測にも優れる。"
+    },
+    {
+      "id": "SRC3",
+      "title": "2021 American College of Rheumatology Guideline for the Treatment of Rheumatoid Arthritis",
+      "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/art.41752",
+      "publisher": "American College of Rheumatology",
+      "kind": "guideline",
+      "points": "関節リウマチの薬物治療ガイドライン。メトトレキサート第一選択、treat-to-target、ステロイド長期使用の回避など44の推奨。"
+    },
+    {
+      "id": "SRC4",
+      "title": "EULAR recommendations for the management of rheumatoid arthritis with synthetic and biological disease-modifying antirheumatic drugs: 2022 update",
+      "url": "https://ard.bmj.com/highwire/markup/300171/expansion?width=1000&height=500&iframe=true&postprocessors=highwire_tables%2Chighwire_reclass%2Chighwire_figures%2Chighwire_math%2Chighwire_inline_linked_media%2Chighwire_embed",
+      "publisher": "European Alliance of Associations for Rheumatology / Annals of the Rheumatic Diseases",
+      "kind": "guideline",
+      "points": "診断後速やかなDMARD開始、持続的寛解・低疾患活動性を目標、活動期は1〜3か月ごとに評価し3か月で改善なければ・6か月で目標未達なら治療変更、メトトレキサートを第一選択に含める、短期ステロイドの速やかな漸減中止。"
+    },
+    {
+      "id": "SRC5",
+      "title": "日本リウマチ学会 関節リウマチ診療ガイドライン2024改訂",
+      "url": "https://www.shindan.co.jp/np/filedata/00263300_13.pdf",
+      "publisher": "一般社団法人日本リウマチ学会（診断と治療社）",
+      "kind": "society",
+      "points": "疾患活動性を有するRA患者へのメトトレキサート投与推奨、メトトレキサート使用時の葉酸併用、早期RAへの短期間ステロイド併用、環軸椎不安定性・頸髄症への対応、JAK阻害薬・バイオ後続品・高齢者・妊娠授乳期の推奨。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Rheumatoid Arthritis: Diagnosis, Treatment, and Steps to Take",
+      "url": "https://www.niams.nih.gov/health-topics/rheumatoid-arthritis/diagnosis-treatment-and-steps-to-take",
+      "publisher": "National Institute of Arthritis and Musculoskeletal and Skin Diseases (NIAMS), NIH",
+      "kind": "official",
+      "points": "関節破壊は発症後1〜2年以内に始まることがあり、一度生じると一般に不可逆で早期診断・治療が重要。倦怠感・発熱などの全身症状、DMARD・理学療法・手術、定期モニタリング。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Impact of smoking as a risk factor for developing rheumatoid arthritis: a meta-analysis of observational studies",
+      "url": "https://da.lib.kobe-u.ac.jp/da/kernel/90001457/90001457.pdf",
+      "publisher": "Annals of the Rheumatic Diseases",
+      "kind": "primary",
+      "points": "喫煙は関節リウマチの危険因子。男性のRF陽性RAでオッズ比約3.0、20pack-year以上の喫煙でオッズ比約2.3と量依存性がある。"
+    },
+    {
+      "id": "SRC8",
+      "title": "New Aspects of Rheumatoid Arthritis (RA) in the Comprehensive Health Checkup System, Ningen Dock",
+      "url": "https://www.jstage.jst.go.jp/article/ningendockitn/11/1/11_NDI-2024-R001/_pdf/-char/en",
+      "publisher": "Ningen Dock International",
+      "kind": "review",
+      "points": "日本の有病率0.6〜1.0%・患者数80万人以上、HLA-DRB1 shared epitope、喫煙・歯周病・腸内細菌などの環境因子、パンヌスによる関節破壊と心血管・骨脆弱性リスク。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Rheumatoid Arthritis",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK441999/",
+      "publisher": "StatPearls Publishing / NCBI Bookshelf",
+      "kind": "review",
+      "points": "疫学（女性に多い、30〜50歳代に好発）、対称性小関節炎・朝のこわばり・全身症状、鑑別疾患（変形性関節症、乾癬性関節炎、SLE、シェーグレン症候群、リウマチ性多発筋痛症、痛風、CPPD）、関節外症状と変形。"
+    },
+    {
+      "id": "SRC10",
+      "title": "Diagnostic and predictive value of anti-cyclic citrullinated protein antibodies in rheumatoid arthritis: a systematic literature review",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1798205/",
+      "publisher": "Annals of the Rheumatic Diseases",
+      "kind": "review",
+      "points": "抗CCP2抗体の感度約68%・特異度約95%。未分化関節炎からの関節リウマチ発症予測のオッズ比は約25で、発症前から陽性になることがある。"
+    },
+    {
+      "id": "SRC11",
+      "title": "American College of Rheumatology/European League Against Rheumatism provisional definition of remission in rheumatoid arthritis for clinical trials",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21292833/",
+      "publisher": "Annals of the Rheumatic Diseases",
+      "kind": "primary",
+      "points": "寛解の暫定定義。Boolean定義（圧痛関節数・腫脹関節数・CRP・患者全般評価がすべて1以下）またはSDAI 3.3以下。"
+    },
+    {
+      "id": "SRC12",
+      "title": "The American Rheumatism Association 1987 revised criteria for the classification of rheumatoid arthritis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3358796/",
+      "publisher": "Arthritis & Rheumatism / American College of Rheumatology",
+      "kind": "primary",
+      "points": "1987年改訂基準の7項目（朝のこわばり1時間以上、3関節以上の腫脹、手関節炎、対称性、リウマトイド結節、リウマトイド因子、X線上のびらん・関節周囲骨萎縮）、4項目以上でRA。感度91〜94%・特異度89%。"
+    }
+  ],
+  "researchedBy": "Muse survey (wave47)",
+  "researchedAt": "",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

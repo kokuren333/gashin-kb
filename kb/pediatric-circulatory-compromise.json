@@ -1,0 +1,359 @@
+{
+  "conceptId": "pediatric-circulatory-compromise",
+  "nameJa": "小児の循環不全徴候",
+  "nameEn": "Pediatric Circulatory Compromise",
+  "questionIds": [
+    "medical-116-C-042",
+    "medical-118-B-031"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "小児の循環不全・ショックは、意識状態、心拍数、呼吸状態、血圧、末梢脈拍、皮膚色・末梢冷感、毛細血管再充満時間などを組み合わせて評価する臨床状態であり、単一の所見だけで重症度を確定しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "脱水に伴う臨床的ショックでは、意識低下、頻脈、頻呼吸、低血圧、末梢脈拍微弱、皮膚のまだら・冷感、アシドーシスなどがみられ得る。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態生理",
+      "statements": [
+        {
+          "id": "C3",
+          "text": "嘔吐・下痢などによる体液喪失では、まず脱水が生じ、進行すると末梢循環低下として毛細血管再充満時間延長、末梢冷感、皮膚色不良、脈拍微弱、頻脈、低血圧などが出現する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "軽度脱水では明らかな身体所見を欠くことがあり、皮膚ツルゴール軽度低下や口腔粘膜乾燥だけでは循環不全とは断定できない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "主要所見",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "発熱を呈する5歳未満児の重篤疾患リスク評価では、毛細血管再充満時間3秒以上はNICE NG143の中間リスク徴候（amber sign）である。発熱のない児や脱水性ショックの評価では、この分類をそのまま適用せず、測定条件と他の循環所見を組み合わせて解釈する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "脱水評価では、毛細血管再充満時間延長、異常な皮膚ツルゴール、異常な呼吸パターン、脈拍微弱、四肢冷感を確認する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "皮膚色が正常であること、意識が清明または刺激に反応することは、循環不全を積極的に示す所見ではない。ただし、正常所見だけで循環不全を完全に否定することはできない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "皮膚ツルゴール軽度低下や口唇・粘膜の軽度乾燥は脱水を示唆するが、ショックを示す特異的所見ではない。ショックではより明瞭な循環所見を組み合わせて評価する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断・評価",
+      "statements": [
+        {
+          "id": "C9",
+          "text": "毛細血管再充満時間は小児の初期評価で測定・記録すべき項目である。NICE NG143の3秒以上という中間リスク判定は発熱を呈する5歳未満児に適用され、発熱のない児では同値を単独で重篤疾患の分類や輸液適応に直結させず、意識、脈拍、皮膚・末梢所見、血圧などを再評価する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "10か月児の毛細血管再充満時間3秒は、発熱児に対するNICE NG143の枠組みでは中間リスク所見であり、同設問では皮膚色、軽度のツルゴール低下、軽度の口唇乾燥、刺激への開眼よりも循環不全を示唆する所見として優先される。ただし、非発熱児に同じamber分類を機械的に適用せず、測定条件と他の所見で再評価する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "発熱を呈する5歳未満児の評価でNICEが引用するAdvanced Paediatric Life Support基準では、12か月未満は心拍数160/分超を頻脈とする。したがって、1か月児の心拍数120/分はこの発熱児向け基準の頻脈には該当しないが、非発熱児の一般的な正常範囲やショックの有無をこの閾値だけで確定しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "発熱を呈する5歳未満児の肺炎評価でNICE NG143は、0〜5か月児の呼吸数60/分超を頻呼吸としている。したがって、1か月児の呼吸数36/分はこの発熱児向け肺炎基準の頻呼吸には該当しないが、非発熱児の全身状態やショックをこの基準だけで除外しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "1か月児の毛細血管再充満時間4秒は3秒以上である。発熱を呈する5歳未満児ならNICE NG143の中間リスク徴候に該当するが、体温37.1℃の本症例はその発熱児向け分類の適用外であり、4秒という値は中心部で標準化して測定したうえで、意識、脈拍、皮膚色・末梢冷感、血圧などと併せて迅速に再評価する所見として扱う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "血圧は循環評価の一要素であり、ショックでは低血圧を認め得るが、小児では年齢、測定条件、他の循環所見と併せて解釈する。毛細血管再充満時間異常時には、可能なら血圧を測定する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "中心毛細血管再充満時間は、胸骨上の皮膚を母指または2本の指で5秒間圧迫し、解除後に皮膚色が元に戻るまでを秒単位で測定する。Queensland Healthの手順では2秒未満を目安とし、延長時は循環不全を疑って上級者の緊急評価につなげる。周囲温度が低いと、健康で十分に水分補給された小児でも指尖再充満時間が延長し得るため、特に3秒前後の値は測定部位、圧迫時間、児の保温・周囲温度を記録して解釈する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "第118回の血圧80/50 mmHgは、AHA PALS参照資料の1〜12か月児における低血圧の収縮期基準（70 mmHg未満）には該当しない。ただし、血圧80 mmHgが正常と確定するわけではなく、カフ・体位・安静などの測定条件と他の灌流所見を併せて評価する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "初期対応",
+      "statements": [
+        {
+          "id": "C17",
+          "text": "脱水児が血行動態不安定、すなわちショック状態であれば、迅速な静脈路確保と静脈輸液による蘇生を行う必要がある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "ショックで静脈路を迅速に確保できない場合は、RCHの骨髄路指針に従い、静脈路確保の試行が失敗した、または90秒を超えると見込まれるときは骨髄路（IO）を緊急の循環路として検討する。毛細血管再充満時間延長だけで輸液蘇生を開始するのではなく、血行動態不安定・脱水性ショックの臨床判断と、輸液後の反復再評価に基づいて対応する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "軽度〜中等度脱水で経腸摂取が可能なら、経口または経鼻胃管による補水が優先され、重度脱水または経腸補水不能では静脈内補液を要する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "毛細血管再充満時間延長などの循環不全徴候を認めた場合は、意識、呼吸、脈拍、皮膚色・末梢冷感、血圧、尿量などを反復評価し、重症化や他原因のショックを検討する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "足底刺激への開眼・意識状態",
+      "points": "刺激に反応して開眼する所見は意識状態の評価項目であり、単独では循環不全の指標ではない。循環不全では意識低下が問題となるが、意識所見は心拍数、毛細血管再充満時間、皮膚・末梢所見と組み合わせて判断する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "皮膚色がピンク色",
+      "points": "正常な皮膚色は低リスク所見の一つであり、皮膚色不良・蒼白・まだらは循環不全を支持する所見である。ただし、正常皮膚色だけで循環不全を否定できない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "皮膚ツルゴール軽度低下",
+      "points": "皮膚ツルゴール軽度低下は脱水を示唆し得るが、循環不全を直接確定する所見ではない。重症脱水ではツルゴール低下がより明瞭となり、毛細血管再充満時間延長、頻脈、低血圧、末梢冷感などを伴い得る。",
+      "sourceIds": [
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "口唇・粘膜乾燥",
+      "points": "口唇や粘膜の乾燥は体液不足・脱水の所見であるが、軽度乾燥だけでは循環不全を示さない。重症度は意識、脈拍、血圧、末梢循環所見などと併せて評価する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "毛細血管再充満時間",
+      "points": "発熱を呈する5歳未満児ではNICE NG143の3秒以上が中間リスク徴候である。設問116の3秒と設問118の4秒は選択肢上の警告所見だが、非発熱児ではNICEのamber分類をそのまま適用せず、中心部で標準化して測定し、周囲温度などの条件と他の循環所見を併せて判断する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "1か月児の心拍数120/分",
+      "points": "12か月未満の頻脈基準は160/分超であり、120/分は頻脈ではない。循環不全では頻脈を認めることがあるが、心拍数単独で判断しない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "1か月児の呼吸数36/分",
+      "points": "0〜5か月児の頻呼吸基準は60/分超であり、36/分は頻呼吸ではない。ショックや重症脱水では頻呼吸または代謝性アシドーシスに伴う異常呼吸を認め得る。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "体温37.1℃",
+      "points": "37.1℃は発熱所見ではなく、設問の迅速対応を要する循環所見ではない。ただし、体温が正常でも重篤疾患や循環不全を否定できないため、循環所見を別に評価する。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "血圧80/50mmHg",
+      "points": "1か月児はAHA PALS参照資料の1〜12か月群に含まれ、収縮期80 mmHgは低血圧基準の70 mmHg未満には該当しない。ただし血圧は年齢、カフ、体位、安静、他の灌流所見を含めて解釈し、血圧が保たれていても毛細血管再充満時間延長を見逃さない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC5",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "NICEの適用範囲と非発熱児",
+      "points": "NICE NG143のtraffic-light分類、3秒以上のCRT、12か月未満の心拍数160/分超、0〜5か月の呼吸数60/分超は、発熱を呈する5歳未満児の重篤疾患評価または発熱に伴う肺炎評価の文脈での基準である。非発熱の1か月児の一般的バイタル異常や脱水性ショックの診断基準として単独で転用しない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第111〜120回の出題時期に相当する2017〜2026年頃にも、毛細血管再充満時間延長を小児の脱水・循環不全評価に用いる考え方は標準的である。",
+    "本調査で確認できたNICE NG143は2019年発行、2021年11月26日最終更新で、毛細血管再充満時間3秒以上を中間リスク徴候、12か月未満の頻脈を160/分超としている。",
+    "第116回（2022年頃）と第118回（2024年頃）の出題時点には、NICE NG143（2019年発行、2021年11月26日最終更新）の発熱児向け基準を、非発熱児の一般的閾値へ拡張しない限定が必要である。",
+    "Royal Children's Hospital Melbourneの脱水ガイドラインは本調査時点でLast updated April 2026と表示され、脱水重症度を意識、心拍、呼吸、血圧、皮膚色、四肢、末梢脈拍、粘膜、皮膚ツルゴール、中心毛細血管再充満時間の組合せで評価している。2026年4月更新は両問の出題後であるため、出題当時の版の細部まで遡及して断定しない。",
+    "NICE NG254（2025年の敗血症ガイドライン）は、敗血症が疑われる5歳未満児のリスク層別化でCRT3秒以上をmoderate-to-high riskに含めるが、これは発熱児の重篤疾患traffic-lightであるNG143のamber分類とは対象（疑い敗血症）と評価目的が異なる。",
+    "日本の小児救急・脱水に関する最新版の全国統一ガイドライン本文を本調査の取得範囲では確認できなかったため、数値閾値と緊急度の記載はNICEおよびRoyal Children's Hospitalの公開ガイドラインの範囲に限定した。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Fever in under 5s: assessment and initial management (NICE guideline NG143), Recommendations",
+      "url": "https://www.nice.org.uk/guidance/ng143/chapter/Recommendations",
+      "publisher": "National Institute for Health and Care Excellence (NICE)",
+      "kind": "guideline",
+      "points": "小児の毛細血管再充満時間3秒以上の中間リスク判定、頻脈基準、年齢別頻呼吸基準、脱水所見、血圧測定の位置づけを支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Clinical Practice Guidelines: Dehydration",
+      "url": "https://www.rch.org.au/clinicalguide/guideline_index/Dehydration/",
+      "publisher": "The Royal Children's Hospital Melbourne",
+      "kind": "official",
+      "points": "小児脱水の重症度評価、ショックの臨床所見、皮膚ツルゴール・粘膜・皮膚色・末梢循環所見の対比、経腸補水と静脈内補液の適応を支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Obtaining Observations in Children (CHQ-NSS-51035, V2.0, April 2024)",
+      "url": "https://www.childrens.health.qld.gov.au/__data/assets/pdf_file/0039/179688/observations-in-infants-and-children.pdf",
+      "publisher": "Children's Health Queensland Hospital and Health Service",
+      "kind": "official",
+      "points": "中心CRTの胸骨上での5秒圧迫、2秒未満の目安、延長時の循環不全疑いと緊急上級者評価、観察時の測定条件を支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Effect of ambient temperature on capillary refill in healthy children",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8414858/",
+      "publisher": "Pediatrics / PubMed (PMID 8414858)",
+      "kind": "primary-study",
+      "points": "健康で十分に水分補給された小児でも、周囲温度19.4℃では25.7℃より指尖再充満時間が平均1.53秒延長し、観察者間変動もあることを支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "PALS reference page in Q-CPR Projects handout (page 12)",
+      "url": "https://www.heart.org/-/media/Files/Professional/Quality-Improvement/Get-With-the-Guidelines/Get-With-the-Guidelines-Resuscitation/Workshops-and-Webinars/Physiologicdirected-CPR_HANDOUT.pdf#page=12",
+      "publisher": "American Heart Association / American Association of Critical-Care Nurses",
+      "kind": "official",
+      "points": "PALS参照表の年齢別低血圧定義で、1〜12か月児の収縮期血圧70 mmHg未満を支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Suspected sepsis in under 16s: evaluating risk level (NICE guideline NG254)",
+      "url": "https://www.nice.org.uk/guidance/ng254/chapter/Evaluating-risk-level",
+      "publisher": "National Institute for Health and Care Excellence (NICE)",
+      "kind": "guideline",
+      "points": "敗血症が疑われる5歳未満児のリスク層別化で、CRT3秒以上をmoderate-to-high riskとして扱うことを支持する。NG143とは対象と評価目的が異なる。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Clinical Practice Guidelines: Intraosseous access",
+      "url": "https://www.rch.org.au/clinicalguide/guideline_index/Intraosseous_access/",
+      "publisher": "The Royal Children's Hospital Melbourne",
+      "kind": "official",
+      "points": "心停止・代償性ショックで血管路が迅速に得られない場合、静脈路試行が失敗または90秒超となるときの骨髄路アクセスを支持する。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

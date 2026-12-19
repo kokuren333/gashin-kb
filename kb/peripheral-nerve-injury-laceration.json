@@ -1,0 +1,522 @@
+{
+  "conceptId": "peripheral-nerve-injury-laceration",
+  "nameJa": "末梢神経損傷・断裂",
+  "nameEn": "Peripheral Nerve Injury / Laceration",
+  "questionIds": [
+    "medical-119-F-036",
+    "medical-116-B-043"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "末梢神経損傷は、外傷などにより末梢神経の軸索・髄鞘・結合組織鞘のいずれかが障害され、支配領域に運動障害・感覚障害・自律神経障害を生じる状態である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "末梢神経は、軸索を内神経束膜が包み、神経束を神経周膜が束ね、全体を神経上膜が覆う三層の結合組織構造をもつ。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "断裂（neurotmesis）は、軸索と結合組織鞘の全層が断たれた最重症の神経損傷である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "ガラス片などによる開放性の鋭利な切創では、神経の完全断裂が生じうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態生理",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "Neurapraxiaは限局性の脱髄による伝導ブロックで、軸索は保たれ、Wallerian変性は起こらない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "Axonotmesisは軸索の断裂を伴う損傷で、内神経束膜が保たれていれば再生軸索は旧来の管に沿って標的へ到達しうる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "軸索が断たれると、損傷部より末梢の軸索と髄鞘が数日かけて崩壊するWallerian変性が生じる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "再生する軸索は約1mm/日の速度で伸長するとされる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "断裂端で再生軸索が誘導管を見つけられない場合、軸索と瘢痕の塊である神経腫が形成される。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "疫学",
+      "statements": [
+        {
+          "id": "C10",
+          "text": "急性手根管症候群は橈骨遠位端骨折の5.4〜8.6%に生じると報告されている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "橈骨遠位端骨折は救急外来で最も頻度の高い骨折の一つであり、手根管症候群はその合併症としてよく知られている。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症状",
+      "statements": [
+        {
+          "id": "C12",
+          "text": "正中神経障害では、母指・示指・中指と環指橈側半分の掌側にしびれや知覚鈍麻が生じる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "正中神経の掌側皮枝は手根管の近位で分枝し手根管を通らないため、手根管内の病変では手掌の知覚は保たれることが多い。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "正中神経障害では、母指球筋の筋力低下により母指の対立やつまみ動作が障害されうる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "尺骨神経障害では、小指と環指尺側半分の感覚障害と骨間筋の筋力低下を生じ、爪状手を呈しうる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "橈骨神経障害では、手関節と手指の伸展障害による下垂手と、手背橈側の感覚障害を生じる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "神経断裂では、損傷部より末梢の支配領域に完全な感覚脱出と運動麻痺が生じる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断",
+      "statements": [
+        {
+          "id": "C18",
+          "text": "神経損傷の局在診断は、感覚障害の分布と、障害される筋および反射を組み合わせて行う。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "Tinel徴候は神経を叩打することで放散するしびれや痛みを生じる所見で、再生軸索の先端位置の指標となる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "神経伝導検査と筋電図は、Wallerian変性が完了する受傷後3〜4週頃に最も情報量が多いとされる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "CTS-6は症状と病歴からなる6項目の評価法で、手根管症候群の診断に用いられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "手根管症候群の診断目的では、MRIや上肢神経動態テストは推奨されない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C23",
+          "text": "鋭利な神経断裂では、無緊張での一次縫合が望ましく、混合神経では受傷後3日以内が最適とする報告がある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "一次縫合が緊張を伴う場合は、自家神経移植や導管による架橋が選択される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "急性手根管症候群は進行性の正中神経障害を来すため、早期の除圧が検討される緊急の病態である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "手根管症候群に対するステロイド注射は短期的な症状改善をもたらすが、長期的な改善は示されていない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "手根管除圧術は、mini-open法と内視鏡法で長期成績に差はないとされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prognosis",
+      "title": "予後",
+      "statements": [
+        {
+          "id": "C28",
+          "text": "Neurapraxiaは数日〜数週間で完全回復することが多い。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "Sunderland IV度・V度の損傷では、手術なしに有用な回復は得られない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "神経損傷の予後は、損傷の程度、損傷部位、修復までの時間に依存する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "Neurapraxiaは限局性脱髄による伝導ブロックで軸索が保たれ、Wallerian変性は起こらず数日〜数週間で完全回復することが多い。一方、axonotmesisは軸索が断裂し、損傷部より末梢でWallerian変性が起こり、再生には月単位を要する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "Neurapraxiaとaxonotmesis"
+    },
+    {
+      "points": "Axonotmesisでは内神経束膜などの結合組織鞘が部分的に保たれ、再生軸索が旧来の管に沿って標的へ到達しうる。Neurotmesisでは軸索と全ての結合組織鞘が断たれ、手術なしには有用な回復は得られず、再生軸索は神経腫を形成しやすい。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "Axonotmesisとneurotmesis（断裂）"
+    },
+    {
+      "points": "Sunderland II度は軸索断裂のみで内神経束膜が保たれ、予後は良好である。III度は内神経束膜まで断裂し再生が乱れやすく、IV度は神経周膜まで断裂して神経腫が連続した状態となり、手術なしの回復は期待しにくい。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "Sunderland II度・III度・IV度"
+    },
+    {
+      "points": "正中神経は母指・示指・中指と環指橈側半分の掌側の感覚を担い、母指球筋を支配する。尺骨神経は小指と環指尺側半分の感覚を担い、骨間筋など手内筋の大部分を支配する。感覚障害の分布で両者を区別できる。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5"
+      ],
+      "topic": "正中神経と尺骨神経"
+    },
+    {
+      "points": "正中神経障害では母指の対立やつまみ動作が障害され、掌側の感覚が失われる。橈骨神経障害では手関節と手指の伸展が障害されて下垂手となり、感覚障害は手背橈側に限られる。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5"
+      ],
+      "topic": "正中神経と橈骨神経"
+    },
+    {
+      "points": "手根管症候群は手根管内での正中神経の圧迫による絞扼性障害で、掌側皮枝が手根管を通らないため手掌の知覚は保たれることが多い。正中神経断裂では圧迫ではなく神経自体の連続性が断たれ、支配領域全体の感覚と運動が失われる。",
+      "sourceIds": [
+        "SRC4",
+        "SRC8"
+      ],
+      "topic": "手根管症候群と正中神経断裂"
+    },
+    {
+      "points": "急性手根管症候群は骨折や血腫による手根管内圧の急上昇で数時間〜数日で進行し、緊急の除圧が検討される。慢性手根管症候群は緩徐に進行し、夜間のしびれや母指球筋萎縮を呈することが多い。",
+      "sourceIds": [
+        "SRC3",
+        "SRC8"
+      ],
+      "topic": "急性手根管症候群と慢性手根管症候群"
+    },
+    {
+      "points": "筋皮神経は上腕前面の屈曲筋と前腕外側の皮膚感覚を支配し、手掌の感覚には関与しない。正中神経は前腕屈筋群の大部分と手掌橈側の感覚を担う。母指・示指掌側のしびれは正中神経障害を示唆し、筋皮神経障害では説明できない。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5"
+      ],
+      "topic": "筋皮神経と正中神経"
+    },
+    {
+      "points": "後骨間神経は橈骨神経の運動枝で、手指・母指の伸筋を支配し、感覚枝をもたない。橈骨神経本幹の障害では手背橈側の感覚障害も伴う。掌側の感覚障害はいずれでも説明できない。",
+      "sourceIds": [
+        "SRC5"
+      ],
+      "topic": "後骨間神経と橈骨神経本幹"
+    },
+    {
+      "points": "神経断裂では損傷部より末梢の支配領域に完全な感覚脱出が生じる。創部の強い疼痛や損傷部より末梢の浮腫はあらゆる創傷や炎症でも生じ、神経断裂に特異的ではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "神経断裂を示唆する所見と非特異的所見"
+    },
+    {
+      "points": "無緊張で断端を直接縫合できる場合は一次縫合が望ましい。断端間に間隙があり緊張を伴う場合は、腓腹神経などによる自家神経移植や導管による架橋が選択される。",
+      "sourceIds": [
+        "SRC6",
+        "SRC7"
+      ],
+      "topic": "一次縫合と神経移植・導管"
+    },
+    {
+      "points": "閉鎖性・鈍性損傷ではneurapraxiaやaxonotmesisの可能性があり、経過観察と電気生理学的検査で回復を待つことが多い。開放性・鋭利損傷では神経断裂の可能性が高く、早期の外科的検索と修復が検討される。",
+      "sourceIds": [
+        "SRC1",
+        "SRC9"
+      ],
+      "topic": "閉鎖性損傷と開放性損傷の対応"
+    },
+    {
+      "points": "Tinel徴候が損傷部から末梢へ進行する場合は再生軸索の伸長を示す。Tinel徴候が損傷部にとどまる、あるいは出現しない場合は、瘢痕や間隙による再生の停滞が疑われる。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "Tinel徴候の進行と停滞"
+    },
+    {
+      "points": "受傷直後の神経伝導検査では、損傷部より末梢の神経がまだ伝導を保っているため、障害の程度を過小評価しうる。Wallerian変性が完了する受傷後3〜4週頃の検査が最も情報量が多いとされる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC9"
+      ],
+      "topic": "電気生理学的検査の早期と受傷後3〜4週後"
+    }
+  ],
+  "eraConsiderations": [
+    "Seddon分類（1943年）とSunderland分類（1951年）は現在も神経損傷の重症度分類の標準であり、後にMackinnonによる混合型のVI度が追加された。",
+    "AAOSの手根管症候群診療ガイドラインは2024年に改訂され、CTS-6による診断が強く推奨され、MRIや上肢神経動態テストは診断に推奨されないことが明記された。",
+    "神経修復の原則（無緊張での一次縫合、間隙があれば移植・導管）は変わっていないが、至適な修復時期については混合神経で受傷後3日以内が最適とする近年の報告がある。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Peripheral Nerve Injury",
+      "url": "https://www.statpearls.com/point-of-care/25742",
+      "publisher": "StatPearls Publishing",
+      "kind": "review",
+      "points": "末梢神経損傷の定義・Seddon/Sunderland分類・Wallerian変性・Tinel徴候・再生速度・予後の総説。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Seddon and Sunderland classifications for nerve injuries",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12248805/table/diagnostics-15-01597-t003/",
+      "publisher": "MDPI Diagnostics",
+      "kind": "review",
+      "points": "Seddon分類とSunderland分類の各段階の障害構造・症状・MR所見の対応表。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Carpal Tunnel Syndrome: AAOS Updates Clinical Practice Guideline",
+      "url": "https://www.aaos.org/aaos-home/newsroom/press-releases/carpal-tunnel-syndrome-aaos-updates-clinical-practice-guideline/",
+      "publisher": "American Academy of Orthopaedic Surgeons",
+      "kind": "guideline",
+      "points": "AAOS手根管症候群診療ガイドライン2024年改訂。CTS-6による診断の強い推奨、MRI・上肢神経動態テスト非推奨、ステロイド注射の長期効果なし、mini-openと内視鏡の同等性。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Anatomy, Shoulder and Upper Limb, Median Nerve",
+      "url": "https://www.statpearls.com/articlelibrary/viewarticle/24837/",
+      "publisher": "StatPearls Publishing",
+      "kind": "review",
+      "points": "正中神経の走行・支配筋・感覚分布。掌側皮枝が手根管を通らないこと、母指・示指・中指・環指橈側半分の掌側感覚。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Anatomy, Shoulder and Upper Limb, Hand Cutaneous Innervation",
+      "url": "https://preview.ncbi.nlm.nih.gov/books/NBK544247/",
+      "publisher": "StatPearls Publishing (NCBI Bookshelf)",
+      "kind": "review",
+      "points": "手の皮膚感覚支配。橈骨神経浅枝・正中神経・尺骨神経の分布、橈骨神経障害の下垂手、尺骨神経障害の爪状手。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Timing and Predictors of Upper Extremity Peripheral Nerve Reconstruction",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12018019/",
+      "publisher": "Journal of Plastic, Reconstructive & Aesthetic Surgery (PMC)",
+      "kind": "primary",
+      "points": "上肢末梢神経再建の時期と予測因子。混合神経の一次修復は受傷後3日以内、純粋感覚神経は7日以内が最適とする報告。"
+    },
+    {
+      "id": "SRC7",
+      "title": "The Effect of Surgical Timing on Upper Extremity Nerve Repair",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11653275/",
+      "publisher": "HAND (PMC)",
+      "kind": "primary",
+      "points": "上肢神経修復の手術時期の影響。一次修復は急性期が理想で、遅延するほど架橋修復を要する確率が上昇する。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Carpal Tunnel Syndrome After Distal Radius Fracture",
+      "url": "https://musculoskeletalkey.com/carpal-tunnel-syndrome-after-distal-radius-fracture/",
+      "publisher": "Musculoskeletal Key",
+      "kind": "review",
+      "points": "橈骨遠位端骨折後の手根管症候群。急性発症は5.4〜8.6%、正中神経分布のしびれ、腫脹・血腫による圧迫。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Peripheral Nerve Injury",
+      "url": "https://medicine.utah.edu/surgery/plastic-surgery/education/residency/peripheral-nerve-injury",
+      "publisher": "University of Utah, Division of Plastic Surgery",
+      "kind": "official",
+      "points": "末梢神経損傷の分類と臨床的意義。一次修復は72時間以内が望ましいこと、NCS/EMGは受傷後3〜4週が最も有用なこと。"
+    },
+    {
+      "id": "SRC10",
+      "title": "Management of Carpal Tunnel Syndrome: Guidelines From the AAOS",
+      "url": "https://www.aafp.org/afp/2025/0900/practice-guidelines-carpal-tunnel-syndrome",
+      "publisher": "American Academy of Family Physicians",
+      "kind": "society",
+      "points": "AAOS手根管症候群ガイドラインの要約。CTS-6の診断的有用性、ステロイド注射の長期効果なし、術後固定・理学療法の利益なし。"
+    },
+    {
+      "id": "SRC11",
+      "title": "Injuries of the Peripheral Mandibular Nerve, Evaluation of Interventions and Outcomes: A Systematic Review",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8543599/",
+      "publisher": "Craniomaxillofacial Trauma & Reconstruction (PMC)",
+      "kind": "review",
+      "points": "神経修復の系統的レビュー。無緊張での一次修復が理想で、修復は早いほど成績がよいこと。"
+    }
+  ],
+  "researchedBy": "Muse survey (wave45)",
+  "researchedAt": "",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

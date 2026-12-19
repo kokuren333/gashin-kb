@@ -1,0 +1,512 @@
+{
+  "conceptId": "pulmonary-hypertension",
+  "nameJa": "肺高血圧症",
+  "nameEn": "Pulmonary Hypertension",
+  "questionIds": [
+    "medical-111-D-059",
+    "medical-115-A-041",
+    "medical-115-D-046",
+    "medical-116-D-014",
+    "medical-119-A-070",
+    "medical-120-D-020"
+  ],
+  "sections": [
+    {
+      "type": "definition_classification",
+      "title": "定義・血行動態・臨床分類",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "現行定義では肺高血圧症（PH）は、安静・仰臥位の右心カテーテル検査で平均肺動脈圧（mPAP）>20mmHgの状態である。心エコーの推定肺動脈収縮期圧だけでは確定しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "前毛細血管性PHはmPAP>20mmHg、肺動脈楔入圧（PAWP）≦15mmHg、肺血管抵抗（PVR）>2 Wood単位である。特発性肺動脈性PHや慢性血栓塞栓性PHはこの血行動態を基本とする。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "後毛細血管性PHはmPAP>20mmHgかつPAWP>15mmHgで、左心充満圧上昇の逆行性伝播を反映する。PVR≦2 Wood単位なら孤立性、>2なら前・後毛細血管混合性である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "臨床分類は第1群肺動脈性PH（PAH）、第2群左心疾患、第3群肺疾患・低酸素、第4群肺動脈閉塞（主に慢性血栓塞栓性PH）、第5群原因不明・複合的要因の5群である。分類により治療が根本的に異なる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "第1群PAHには特発性、遺伝性、薬剤・毒物関連のほか、膠原病、先天性心疾患、門脈圧亢進、HIV感染などに伴うものが含まれる。したがって膠原病と特発性PAHはいずれもPHの原因候補になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "第2群は左室収縮・拡張障害や僧帽弁・大動脈弁疾患など左心疾患によるPHで最も頻度が高い。僧帽弁閉鎖不全や大動脈弁狭窄は一般にはPHを起こしうるが、個々の症例では弁病変の重症度と左房・左室所見で主因か判断する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms_signs",
+      "title": "症状・身体所見・右心不全",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "PHの代表的初発症状は徐々に進行する労作時息切れ・呼吸困難で、易疲労感、動悸、胸痛、咳嗽、失神を伴いうる。軽症では症状に乏しく、症状出現時には既に高度PHのことが多い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "聴診ではII音肺動脈成分（P2）の亢進がPHを示唆する。P2減弱はPHの所見ではない。三尖弁閉鎖不全による胸骨左縁収縮期雑音や肺動脈弁逆流雑音も生じうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "右室圧負荷が進むと右心不全となり、頸静脈怒張、肝腫大、下腿の圧痕性浮腫、腹水、腹部膨満が出現する。足のむくみと頸静脈怒張はPH進行例の所見である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "奇脈は吸気時に収縮期血圧が10mmHg超低下する所見で、心タンポナーデに典型的である。PHそのものの通常所見ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "心電図では右軸偏位、右房負荷、右室肥大所見が、胸部X線では肺動脈主幹部の拡大・左第2弓突出と末梢肺血管影の狭小化がPHを示唆する。肺野自体は正常なことがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "BNP上昇は右室負荷を反映し予後と関連するが、PHの原因分類を単独で決める検査ではない。低酸素血症は肺疾患・低酸素、右左シャント、肺血流分布異常などで生じうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnostic_workup",
+      "title": "診断手順・検査の優先順位",
+      "statements": [
+        {
+          "id": "C13",
+          "text": "心エコー検査はPH疑いの第一選択のスクリーニングで、三尖弁逆流速度から肺動脈圧を推定し、右房・右室拡大と機能、左室・左房・弁膜症、先天性シャントを同時に評価する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "治療方針決定には右心カテーテル検査が必要で、mPAP、PAWP、PVR、心拍出量を実測してPHの確定、前・後毛細血管性の判別、重症度評価、血管反応性試験を行う。推定肺動脈収縮期圧50mmHgでも代替できない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "原因検索では抗核抗体を含む膠原病スクリーニングが重要である。膠原病、とくに全身性強皮症などはPAHの重要な基礎疾患であり、抗核抗体検査は優先度が高い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "呼吸機能検査（肺活量・DLCOを含む）は第3群の肺疾患・低酸素によるPHの評価と、肺静脈閉塞症などでみられるDLCO著明低下の検出に必要であり、PH精査の基本項目である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "肺換気・血流シンチグラフィは慢性血栓塞栓性PHの除外に感度が高く、換気が保たれた区域性血流欠損が特徴である。原因不明PHでは原則として行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "胸部造影CT（CT肺動脈造影）は急性肺血栓塞栓と、慢性血栓の壁在欠損・webs and bands・内膜不整・急峻な狭窄・完全閉塞などの解剖学的範囲の評価に有用である。ただしCT陰性だけでは慢性血栓塞栓性PHを除外できない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "頸動脈エコーは頸動脈狭窄・プラーク評価の検査であり、PHの原因分類（膠原病、肺疾患、左心疾患、慢性血栓塞栓）には直接寄与しないため、PH診断検査としては優先度が低い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "冠動脈造影は虚血性心疾患が疑われる場合の検査であり、胸痛や虚血所見のないPH症例で治療方針決定のために優先される検査ではない。胸部MRIやFDG-PET、喀痰細胞診もPH確定・分類の標準手順ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pah_cteph",
+      "title": "肺動脈性PHと慢性血栓塞栓性PH",
+      "statements": [
+        {
+          "id": "C21",
+          "text": "特発性PAHは基礎疾患のない高度の前毛細血管性PHで、女性に多く若年〜中年発症が目立つ。BMPR2などの遺伝子変異が一部に認められるが、特発性例の発症原因は未解明である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "PAHの指定難病診断基準では右心カテーテルでmPAP上昇とPAWP≦15mmHgを確認し、肺血流シンチで区域性欠損がないこと、左心疾患・肺疾患・慢性血栓塞栓性PHなどを除外することが求められる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "慢性血栓塞栓性PH（CTEPH）は器質化血栓による肺動脈の慢性的閉塞で肺血流分布と肺循環動態の異常が固定した病態であり、労作時呼吸困難、P2亢進、右心不全徴候を呈する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "CTEPH診断には右心カテーテルによる前毛細血管性PHの確認に加え、肺換気・血流シンチの区域性血流欠損と、肺動脈造影または胸部造影CTでの慢性血栓所見の証明が必要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "片側下肢浮腫の先行、Dダイマー著明上昇、肺動脈圧上昇と右心不全徴候の組合せは深部静脈血栓症・肺血栓塞栓を背景とするCTEPHを強く疑わせ、胸部造影CTと肺血流シンチグラフィの両方が診断に有用である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "CTEPHは肺動脈血栓内膜摘除術、バルーン肺動脈形成術、抗凝固療法、肺血管拡張薬など治療選択肢がPAHと異なるため、PH全例で除外すべき疾患である。正常な肺血流シンチはCTEPHをほぼ除外する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "differential",
+      "title": "鑑別診断",
+      "statements": [
+        {
+          "id": "C27",
+          "text": "急性右室梗塞は通常下壁ST上昇型心筋梗塞に伴い、急性の胸痛、低血圧、頸静脈怒張、肺野清明を呈する。1年以上かけて進行する労作時息切れと浮腫の病態原因にはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "心タンポナーデは心膜液貯留による心充満障害で、低血圧、心音減弱、頸静脈怒張のBeck三徴と奇脈を呈しうる。P2亢進と慢性の労作時息切れ・浮腫が主体の像とは異なる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "大動脈弁狭窄症は左室圧負荷から左房圧上昇を介して後毛細血管性PHを起こしうるが、典型像は収縮期駆出性雑音、労作時胸痛・失神・息切れであり、P2亢進と右心不全徴候が前面に出る像ではまずPH自体を考える。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "不安定狭心症は安静時・増悪性の胸痛を主体とする急性冠症候群であり、半年かけて進行する息切れ、P2亢進、頸静脈怒張、下腿浮腫の説明にはならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "感染性心内膜炎は発熱、心雑音、血液培養陽性、疣贅を手がかりとする疾患であり、無熱でCRP低値、雑音の記載がなく慢性に進行する右心不全像の主因としては考えにくい。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "前者はPAWP≦15mmHg・PVR>2でPAH・CTEPH・肺疾患性、後者はPAWP>15mmHgで左心疾患性。右心カテーテルでしか確実に分けられない。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "前毛細血管性 vs 後毛細血管性PH"
+    },
+    {
+      "points": "どちらも第1群で血行動態は同じ。膠原病性は基礎疾患の存在で診断し、抗核抗体など自己免疫スクリーニングが必須。特発性は除外診断。",
+      "sourceIds": [
+        "SRC3",
+        "SRC6"
+      ],
+      "topic": "特発性PAH vs 膠原病性PAH"
+    },
+    {
+      "points": "PAHは肺血流シンチ正常〜斑状欠損、CTEPHは換気正常の区域性血流欠損と造影CT・肺動脈造影の慢性血栓所見。治療が異なるため全例でCTEPH除外。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4",
+        "SRC7"
+      ],
+      "topic": "PAH vs CTEPH"
+    },
+    {
+      "points": "右室梗塞は下壁梗塞に伴う急性発症で低血圧・頸静脈怒張・肺野清明。慢性PHは年単位の労作時息切れ、P2亢進、右室肥大、浮腫の進行。",
+      "sourceIds": [
+        "SRC5",
+        "SRC9"
+      ],
+      "topic": "PH vs 急性右室梗塞"
+    },
+    {
+      "points": "MRは左房圧上昇による第2群PHの原因になりうるが、重症MRの雑音・左房左室拡大が主因の根拠になる。所見がなければPAH・CTEPH等の前毛細血管性を優先する。",
+      "sourceIds": [
+        "SRC8"
+      ],
+      "topic": "僧帽弁閉鎖不全によるPH vs 前毛細血管性PH"
+    },
+    {
+      "points": "エコーは推定肺動脈収縮期圧と右心形態のスクリーニング。確定診断とPAWP・PVRによる分類、治療決定は右心カテーテル実測が必要。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ],
+      "topic": "心エコー推定圧 vs 右心カテーテル実測"
+    },
+    {
+      "points": "血流シンチは除外感度が高く正常ならCTEPHをほぼ除外。造影CTは慢性血栓の解剖と急性塞栓の評価に有用だが陰性でもCTEPHは除外できない。両者は補完的。",
+      "sourceIds": [
+        "SRC4",
+        "SRC7"
+      ],
+      "topic": "肺血流シンチ vs 胸部造影CT（CTEPH）"
+    },
+    {
+      "points": "PHでは肺動脈圧上昇を反映してII音肺動脈成分が亢進する。減弱はPHの所見ではない。",
+      "sourceIds": [
+        "SRC5"
+      ],
+      "topic": "P2亢進 vs P2減弱"
+    },
+    {
+      "points": "奇脈は心タンポナーデの吸気時収縮期血圧10mmHg超低下。頸静脈怒張と下肢浮腫はPH進行に伴う右心不全徴候。",
+      "sourceIds": [
+        "SRC5",
+        "SRC10"
+      ],
+      "topic": "奇脈 vs 頸静脈怒張・浮腫"
+    },
+    {
+      "points": "タンポナーデは低血圧・心音減弱・頸静脈怒張・奇脈の急性充満障害。PHはP2亢進、労作時息切れ、右室肥大の慢性圧負荷像。",
+      "sourceIds": [
+        "SRC5",
+        "SRC10"
+      ],
+      "topic": "PH vs 心タンポナーデ"
+    },
+    {
+      "points": "ASは収縮期駆出性雑音と左室圧負荷が主体で後毛細血管性PHの原因になりうる。P2亢進・頸静脈怒張・浮腫が前面ならPHと右心不全をまず捉える。",
+      "sourceIds": [
+        "SRC8"
+      ],
+      "topic": "PH vs 大動脈弁狭窄症"
+    },
+    {
+      "points": "不安定狭心症は安静時胸痛主体、IEは発熱・雑音・疣贅が手がかり。慢性進行の息切れ＋P2亢進＋右心不全徴候はPH。",
+      "sourceIds": [
+        "SRC3",
+        "SRC5"
+      ],
+      "topic": "PH vs 不安定狭心症・感染性心内膜炎"
+    },
+    {
+      "points": "抗核抗体は膠原病性PAH、呼吸機能は肺疾患性PHの原因検索で優先度が高い。頸動脈エコーはPH分類に寄与せず優先度が低い。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "抗核抗体・呼吸機能検査 vs 頸動脈エコー"
+    },
+    {
+      "points": "片側下肢浮腫先行＋Dダイマー著明上昇＋PH所見は静脈血栓塞栓症背景のCTEPHを示唆し、造影CTと肺血流シンチで評価する。気管支鏡・冠動脈造影・経食道エコーは主検査でない。",
+      "sourceIds": [
+        "SRC4",
+        "SRC7"
+      ],
+      "topic": "Dダイマー上昇と片側浮腫の読み方"
+    }
+  ],
+  "eraConsiderations": [
+    "第111回（2017年）時点ではPH定義は右心カテーテル安静時mPAP≧25mmHgが標準で、日本循環器学会肺高血圧症治療ガイドライン2017年改訂版が同年に公表された。指定難病のPAH・CTEPH診断基準もmPAP≧25mmHg、PAHではPVR≧3 Wood単位を用いる。",
+    "第115回（2021年）・第116回（2022年2月）時点では、2018年第6回世界シンポジウムがmPAP>20mmHgへの変更を提案していたが、ESC/ERSガイドライン2022（同年8月公表）で正式採用される前であり、試験の症例判断（推定圧50mmHg、右心カテーテル必要性）には閾値変更の影響はない。",
+    "第119回（2025年2月）はESC/ERS 2022の新定義（mPAP>20mmHg、PAWP≦15mmHg、PVR>2 Wood単位）が国際標準となった時期で、日本の2025年改訂版ガイドラインは試験直後の2025年3月に公表された。",
+    "第120回（2026年）時点ではJCS/JPCPHS 2025ガイドラインがmPAP>20mmHgとPVR>2 Wood単位を採用している。一方、指定難病の認定基準は依然mPAP≧25mmHgを骨格としており、臨床定義と医療費助成基準で閾値が異なる点に注意する。",
+    "全期間を通じて、労作時息切れ、P2亢進、頸静脈怒張、下肢浮腫という症候の読み方、心エコーで疑い右心カテーテルで確定・分類する手順、肺換気・血流シンチによるCTEPH除外は変わっていない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "JCS/JPCPHS 2025 Guideline on Pulmonary Hypertension and Pulmonary Embolism/Deep Vein Thrombosis",
+      "url": "https://www.jstage.jst.go.jp/article/circj/90/10/90_CJ-25-1144/_html/-char/ja",
+      "publisher": "日本循環器学会・日本肺高血圧・肺循環学会 / Circulation Journal",
+      "kind": "guideline",
+      "points": "PH定義mPAP>20mmHg（右心カテーテル安静仰臥位）、前毛細血管性はPAWP≦15・PVR>2、後毛細血管性はPAWP>15、2025年統合改訂の経緯"
+    },
+    {
+      "id": "SRC2",
+      "title": "Guidelines for the Treatment of Pulmonary Hypertension (JCS 2017/JPCPHS 2017)",
+      "url": "https://www.jstage.jst.go.jp/article/circj/83/4/83_CJ-66-0158/_pdf/-char/en",
+      "publisher": "日本循環器学会・日本肺高血圧・肺循環学会 / Circulation Journal",
+      "kind": "guideline",
+      "points": "2017年改訂版の定義・臨床分類・症状身体所見・診断評価（心エコー、呼吸機能、診断アルゴリズム）の骨格"
+    },
+    {
+      "id": "SRC3",
+      "title": "肺動脈性肺高血圧症（指定難病86）",
+      "url": "https://www.nanbyou.or.jp/entry/253",
+      "publisher": "難病情報センター",
+      "kind": "official",
+      "points": "特発性・遺伝性PAHの疫学とBMPR2、労作時呼吸困難・P2亢進・頸静脈怒張・下腿浮腫、右心カテーテルと肺血流シンチによる診断基準、膠原病を含む臨床分類と除外疾患"
+    },
+    {
+      "id": "SRC4",
+      "title": "慢性血栓塞栓性肺高血圧症（指定難病88）診断基準",
+      "url": "https://www.nanbyou.or.jp/entry/307",
+      "publisher": "難病情報センター",
+      "kind": "official",
+      "points": "器質化血栓による慢性閉塞、右心カテーテル、換気正常の区域性血流欠損、肺動脈造影・造影CTの慢性血栓所見5項目、P2亢進と右心不全徴候"
+    },
+    {
+      "id": "SRC5",
+      "title": "肺高血圧症 | 臨床",
+      "url": "https://www.cpnet.med.keio.ac.jp/clinical/pulmonary_hypertension/pulmonary_hypertension.html",
+      "publisher": "慶應義塾大学医学部循環器内科",
+      "kind": "official",
+      "points": "労作時息切れ等の自覚症状、右心不全での顔・足のむくみ、P2亢進、三尖弁逆流雑音、内頸静脈怒張、圧痕性下腿浮腫・肝腫大（圧閾値表記は旧定義のため所見のみ使用）"
+    },
+    {
+      "id": "SRC6",
+      "title": "Diagnosis of pulmonary hypertension (Eur Respir J 2019;53:1801904)",
+      "url": "https://publications.ersnet.org/content/erj/53/1/1801904",
+      "publisher": "European Respiratory Society",
+      "kind": "guideline",
+      "points": "診断アルゴリズム、心電図・BNP、膠原病スクリーニングとしての抗核抗体、DLCOを含む呼吸機能検査の位置づけ"
+    },
+    {
+      "id": "SRC7",
+      "title": "Diagnosis of chronic thromboembolic pulmonary hypertension: A Canadian Thoracic Society clinical practice guideline update",
+      "url": "https://cts-sct.ca/wp-content/uploads/2019/09/Diagnosis-of-chronic-thromboembolic-pulmonary-hypertension_A-CTS-clinical-practice-guideline-update.pdf",
+      "publisher": "Canadian Thoracic Society",
+      "kind": "guideline",
+      "points": "PHではV/Qシンチを初期検査としてCTEPHを除外、正常血流シンチでほぼ除外、CT肺動脈造影陰性では除外できない、疑い例は造影CTで解剖評価し専門施設へ"
+    },
+    {
+      "id": "SRC8",
+      "title": "Pulmonary Hypertension in Aortic and Mitral Valve Disease (Front Cardiovasc Med 2018;5:40)",
+      "url": "https://www.frontiersin.org/journals/cardiovascular-medicine/articles/10.3389/fcvm.2018.00040/full",
+      "publisher": "Frontiers in Cardiovascular Medicine",
+      "kind": "review",
+      "points": "大動脈弁・僧帽弁疾患では左房圧上昇の逆行性伝播で後毛細血管性PHとなり、慢性化で肺血管リモデリングを伴う混合性へ進みうること、弁病変重症度との対応評価"
+    },
+    {
+      "id": "SRC9",
+      "title": "Heart Failure After Right Ventricular Myocardial Infarction",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9653315/",
+      "publisher": "PMC",
+      "kind": "review",
+      "points": "右室梗塞は下壁STEMIに伴い、低血圧と頸静脈圧上昇、肺野清明が典型的で、急性期に著明な末梢浮腫は通常みられないこと"
+    },
+    {
+      "id": "SRC10",
+      "title": "Cardiac Tamponade",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/thoracic-trauma/cardiac-tamponade",
+      "publisher": "MSD Manual Professional Edition",
+      "kind": "official",
+      "points": "Beck三徴（低血圧・心音減弱・頸静脈怒張）と、吸気時収縮期血圧10mmHg超低下の奇脈"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

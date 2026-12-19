@@ -1,0 +1,555 @@
+{
+  "conceptId": "restless-legs-syndrome",
+  "nameJa": "むずむず脚症候群",
+  "nameEn": "Restless legs syndrome",
+  "questionIds": [
+    "medical-112-A-026",
+    "medical-119-A-006"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・概念",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "むずむず脚症候群は、脚を動かしたいという強い衝動を主徴とする感覚運動障害であり、レストレスレッグス症候群（RLS）、Willis-Ekbom病（ウィリス・エクボム病）とも呼ばれる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC5",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "ICD-11では睡眠関連運動障害に分類され、コードは7A80である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "診断は問診による臨床診断であり、診断を確定する血液検査や画像検査は存在しない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "患者は異常感覚を「虫が這う」「むずむずする」「ほてる」「うずく」「引っ張られる」などと表現し、感覚は脚の深部に生じる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態生理",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "病態の中心は脳内鉄欠乏と中枢ドパミン系の機能異常と考えられている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC6",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "脳内鉄欠乏はドパミン神経系の機能異常を介して症状を生じるとされ、髄液検査・画像検査・剖検で黒質などの脳内鉄低下が示されている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "視床下部A11ドパミン神経群から脊髄への投射の機能異常と、脊髄感覚運動統合の亢進が症状形成に関与すると考えられている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "遺伝的素因が強く、特発性例の多くに家族歴があり、双生児研究による遺伝率は54〜83%と推定されている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "ゲノムワイド関連解析ではMEIS1、BTBD9、MAP2K5／LBXCOR1、PTPRD、SKOR1、TOX3などの遺伝子多型との関連が報告されている。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC6",
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "疫学",
+      "statements": [
+        {
+          "id": "C10",
+          "text": "欧米の成人における有病率は約5〜10%で、そのうち中等度から重症の症状を有するのは約2〜3%である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "日本の成人における有病率は約1.8%（鳥取県大山町の調査）と報告され、欧米より低い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "女性に多く、欧米では加齢とともに有病率と重症度が上昇する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "妊娠中の有病率は15〜25%と高く、特に妊娠後期に多い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症状",
+      "statements": [
+        {
+          "id": "C14",
+          "text": "不快感と動かしたい衝動は安静時（横になる、座るなど）に始まる、または増悪する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "歩行や脚の伸展などの運動により、少なくとも動いている間は症状が部分的または完全に軽減する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "症状は日中より夕方から夜間に増悪するか、夜間にのみ出現する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "入眠困難や中途覚醒などの不眠を生じ、不眠は最も多い受診理由である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "症状は通常下肢から始まり、経過が長くなると上肢や体幹など他の部位に広がることがある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断",
+      "statements": [
+        {
+          "id": "C19",
+          "text": "診断にはIRLSSG 2014の5つの必須基準（動かしたい衝動、安静時増悪、運動による軽快、夕方・夜間増悪、他疾患で説明できないこと）をすべて満たすことが必要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "第5の必須基準として、症状が筋肉痛、静脈うっ滞、下肢浮腫、関節炎、こむら返り、体位性不快感、習慣的フットタッピングなど他の疾患や行動のみでは説明できないことが求められる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "診断を支持する特徴として、睡眠中の周期性四肢運動（RLS患者の約80%に合併）の存在、ドパミン受容体作動薬への良好な反応、家族歴がある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "血液検査では血清フェリチン、鉄、総鉄結合能などの鉄動態を評価し、フェリチン75 µg/L未満またはトランスフェリン飽和度20%未満は鉄欠乏とみなされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "二次性RLSの原因として、鉄欠乏、妊娠、末期腎不全・透析、末梢神経障害、パーキンソン病、ならびに抗ヒスタミン薬・抗うつ薬・ドパミン遮断薬などの薬剤を精査する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C24",
+          "text": "軽症・間欠性の場合はまず睡眠衛生の改善、カフェイン・アルコールの回避、適度な運動、症状を悪化させる薬剤の中止などの非薬物療法を行う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "フェリチン75 µg/L以下のRLS患者には、ビタミンCと併用した経口硫酸第一鉄による鉄補充を考慮する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "AASM 2024ガイドラインは、成人RLSに対する静注カルボキシマルトース鉄を強く推奨している。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "AASM 2024ガイドラインおよび日本の診療ガイドライン2024では、α2δリガンド（ガバペンチン、プレガバリン、ガバペンチン エナカルビル）が第一選択薬に位置づけられている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "ドパミン受容体作動薬（プラミペキソール、ロピニロール、ロチゴチン）は有効であるが、長期使用によるオーグメンテーションのリスクがあるため、AASM 2024では日常的な使用は条件付きで推奨されていない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "日本ではプラミペキソール、ロチゴチン貼付剤、ガバペンチン エナカルビルが中等度から高度の特発性RLSの治療薬として承認されている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "オーグメンテーションはドパミン作動薬の長期使用により症状の出現が早まる・強くなる・他部位に広がる現象で、発現時は増量せず、鉄動態の再評価とドパミン作動薬の減量・中止、α2δリガンドへの切替えを検討する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "レボドパは即効性があるがオーグメンテーションの頻度が最も高く、長期連日投与は避け、予測可能な動けない状況下での間欠的使用にとどめる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prognosis",
+      "title": "予後・経過",
+      "statements": [
+        {
+          "id": "C32",
+          "text": "多くは慢性の経過をたどるが、軽症・若年発症・家族歴なしの例では寛解することもあり、重症例は慢性持続性の経過を示しやすい。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "妊娠中のRLSは分娩後1か月までに寛解することが多い。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "その他",
+      "statements": [
+        {
+          "id": "C34",
+          "text": "重症度評価には国際RLS重症度評価尺度（IRLS、10項目の自己記入式）が用いられる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "アカシジアは抗精神病薬などのドパミン遮断薬により生じる内的な落ち着きのなさで全身性に現れ、概日変動がなく睡眠への直接的影響は比較的少ない。RLSは脚の異常感覚に基づく動かしたい衝動で、夕方〜夜間に増悪し入眠障害をきたす。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ],
+      "topic": "アカシジア（静座不能症）との対比"
+    },
+    {
+      "points": "こむら返しは突然の有痛性筋収縮で、触知可能な筋の硬結を伴い、受動的伸展で軽快する。RLSは疼痛ではなく不快感と動かしたい衝動が主で、自由な運動で軽快する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ],
+      "topic": "下肢けいれん（こむら返し）との対比"
+    },
+    {
+      "points": "末梢神経障害のしびれ・痛みは持続性で運動により軽快せず、感覚障害や腱反射低下などの神経学的所見を伴うことが多い。RLSでは神経学的診察は通常正常で、症状は安静時・夜間に限局する。",
+      "sourceIds": [
+        "SRC5"
+      ],
+      "topic": "末梢神経障害との対比"
+    },
+    {
+      "points": "静脈うっ滞や下肢浮腫は腫脹や重だるさを生じ夕方に増悪しうるが、脚を動かしたい衝動や運動による軽快はみられない。RLSの必須基準である動かしたい衝動の有無が鑑別点となる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ],
+      "topic": "静脈うっ滞・下肢浮腫との対比"
+    },
+    {
+      "points": "関節炎は関節の疼痛・腫脹・可動域制限を伴い、運動でむしろ増悪しうる。RLSは関節所見を伴わず、運動で軽快する点が異なる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ],
+      "topic": "関節炎との対比"
+    },
+    {
+      "points": "体位性不快感は体位変換で軽快し、習慣的フットタッピングは無意識の癖である。いずれも動かしたい衝動や夕方〜夜間の増悪といったRLSの必須基準を満たさない。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "体位性不快感・習慣的フットタッピングとの対比"
+    },
+    {
+      "points": "筋肉痛は運動後に生じる筋の疼痛で、安静にすることで軽快する。RLSは逆に安静時に増悪し、運動で軽快する。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "筋肉痛との対比"
+    },
+    {
+      "points": "パーキンソン病は振戦・筋強剛・無動を主徴とする変性疾患で、RLSを合併しうるが別の疾患である。ドパミン作動薬が両者に有効な点は共通するが、RLS単独ではパーキンソン病の運動症状はみられない。",
+      "sourceIds": [
+        "SRC5"
+      ],
+      "topic": "パーキンソン病との対比"
+    },
+    {
+      "points": "PLMDは睡眠中の不随意の四肢運動で本人の自覚がない。RLS患者の約80%にPLMDを合併するが、PLMD単独ではRLSの診断にはならず、RLSでは自覚的な動かしたい衝動が必須である。",
+      "sourceIds": [
+        "SRC5"
+      ],
+      "topic": "周期性四肢運動障害（PLMD）との対比"
+    },
+    {
+      "points": "原発性不眠症は入眠困難や睡眠維持困難のみで、脚の異常感覚や動かしたい衝動を伴わない。RLSでは不眠の原因が脚の症状にあることが特徴である。",
+      "sourceIds": [
+        "SRC5"
+      ],
+      "topic": "原発性不眠症との対比"
+    },
+    {
+      "points": "小児RLSでは疼痛の訴えが多く成長痛と誤診されやすいが、RLSでは「動かしたい」「蹴りたい」という衝動の訴えが手がかりとなる。ADHDはじっとしていられないが脚の不快感によるものではなく、RLSとの合併もある。",
+      "sourceIds": [
+        "SRC5"
+      ],
+      "topic": "小児の成長痛・ADHDとの対比"
+    },
+    {
+      "points": "妊娠中のRLSは妊娠後期に高頻度で、分娩後1か月までに寛解することが多い。特発性RLSは慢性の経過をたどりやすく、妊娠歴の回数が多いほど女性の発症リスクが上昇する。",
+      "sourceIds": [
+        "SRC5"
+      ],
+      "topic": "妊娠中のRLSと特発性RLSとの対比"
+    },
+    {
+      "points": "鉄欠乏に伴うRLSは二次性で、血清フェリチン低下を伴い鉄補充で改善しうる。特発性RLSでも脳内鉄欠乏が関与するが、末梢の鉄動態は正常なことがある。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5"
+      ],
+      "topic": "鉄欠乏性貧血に伴うRLSとの対比"
+    },
+    {
+      "points": "末期腎不全・血液透析患者ではRLSの有病率が約20〜30%と高く、中等度〜重症例が多い。透析患者では鉄補充に加えビタミンC・E補充や運動などが検討され、腎移植後に改善することもある。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5"
+      ],
+      "topic": "透析患者のRLSとの対比"
+    },
+    {
+      "points": "レボドパは即効性があるがオーグメンテーション率が最も高く間欠的使用にとどめる。ドパミン受容体作動薬は有効だが長期使用でオーグメンテーションのリスクがあり、2024年ガイドラインでは日常的使用は条件付きで推奨されない。α2δリガンドはオーグメンテーションを起こさず、2024年ガイドラインで第一選択とされた。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3",
+        "SRC4"
+      ],
+      "topic": "レボドパ・ドパミン受容体作動薬・α2δリガンドの位置づけの対比"
+    }
+  ],
+  "eraConsiderations": [
+    "IRLSSG診断基準は2003年の4必須項目から2014年に第5基準（他疾患での説明除外）と経過・臨床的意義のspecifierが追加され、現行の5必須基準となった。",
+    "第112回（2018年）出題当時はドパミン受容体作動薬が第一選択とされ、正答dは当時の標準治療を反映する。2024年のAASMガイドラインと日本神経治療学会ガイドラインでは、オーグメンテーションのリスクからα2δリガンドが第一選択となり、ドパミン受容体作動薬は日常的使用が条件付きで推奨されなくなった。",
+    "日本神経治療学会のガイドラインは2012年版から約12年ぶりに2024年に改訂され、第一選択薬の変更と鉄補充の推奨強化がなされた。",
+    "病名はむずむず脚症候群・下肢静止不能症候群・Willis-Ekbom病と併用されてきたが、現在は臨床・研究の場でレストレスレッグス症候群が主に用いられる。",
+    "ICD-11で睡眠関連運動障害（7A80）に位置づけられた。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Restless legs syndrome/Willis-Ekbom disease diagnostic criteria: updated International Restless Legs Syndrome Study Group (IRLSSG) consensus criteria – history, rationale, description, and significance",
+      "url": "https://worldsleepsociety.org/wp-content/uploads/2018/06/PIIS1389945714001907.pdf",
+      "publisher": "Sleep Medicine (Elsevier)",
+      "kind": "guideline",
+      "points": "5つの必須診断基準、経過・臨床的意義のspecifier、支持的特徴、鑑別すべきmimicsを定めた国際コンセンサス基準。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Treatment of restless legs syndrome and periodic limb movement disorder: an American Academy of Sleep Medicine clinical practice guideline",
+      "url": "https://aasm.org/summary-of-new-clinical-practice-guideline-for-rls-and-plmd",
+      "publisher": "American Academy of Sleep Medicine",
+      "kind": "guideline",
+      "points": "2024年改訂のAASM治療ガイドライン要約。α2δリガンド（ガバペンチン、プレガバリン、ガバペンチン エナカルビル）の強い推奨、静注カルボキシマルトース鉄の強い推奨、ドパミン作動薬の日常的使用に対する条件付き反対、鉄動態評価の重要性。"
+    },
+    {
+      "id": "SRC3",
+      "title": "標準的神経治療：Restless legs症候群診療ガイドライン（2024）",
+      "url": "https://doi.org/10.15082/jsnt.41.2_129",
+      "publisher": "日本神経治療学会",
+      "kind": "guideline",
+      "points": "神経治療学2024;41:129-176。日本におけるRLS診療ガイドライン改訂版。α2δリガンドの第一選択化、鉄補充の推奨強化、レボドパの間欠的使用、日本で承認された治療薬の位置づけ。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Practice guideline summary: Treatment of restless legs syndrome in adults",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5206998/",
+      "publisher": "American Academy of Neurology",
+      "kind": "guideline",
+      "points": "AAN 2016治療ガイドライン。プラミペキソール・ロチゴチン・ガバペンチン エナカルビルのLevel A推奨、フェリチン75 µg/L以下での硫酸第一鉄＋ビタミンC（Level B）、透析患者でのビタミンC・E補充。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Restless Legs Syndrome: From Pathophysiology to Clinical Diagnosis and Management",
+      "url": "https://www.frontiersin.org/journals/aging-neuroscience/articles/10.3389/fnagi.2017.00171/full",
+      "publisher": "Frontiers in Aging Neuroscience",
+      "kind": "review",
+      "points": "疫学（欧米5〜10%、アジアで低い、女性・加齢、妊娠15〜25%、透析20〜30%）、臨床像・診断基準の変遷、二次性RLS、鑑別診断、鉄・ドパミン作動薬・α2δリガンド・オーグメンテーション、非薬物療法、予後。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Restless Legs Syndrome: Current Concepts about Disease Pathophysiology",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4961894/",
+      "publisher": "Tremor and Other Hyperkinetic Movements",
+      "kind": "review",
+      "points": "脳内鉄欠乏、ドパミン系・オピオイド・グルタミン酸系の異常、遺伝率54〜83%、MEIS1・BTBD9・PTPRD・MAP2K5・SKOR1・TOX3などの関連遺伝子。"
+    },
+    {
+      "id": "SRC7",
+      "title": "New Insights into the Neurobiology of Restless Legs Syndrome",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9372713/",
+      "publisher": "The Neuroscientist",
+      "kind": "review",
+      "points": "脳内鉄欠乏を起点とする高ドパミン・高グルタミン酸状態、皮質-線条体-視床-皮質回路の機能異常、低アデノシン状態、遺伝的素因による神経発達障害の側面。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Restless Legs Syndrome",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41097924/",
+      "publisher": "Brain and Nerve",
+      "kind": "review",
+      "points": "2025年の総説。疫学・診断・病態生理・治療の現状と、2024年日本診療ガイドラインの意義（鉄補充・α2δリガンド・オーグメンテーション対応の治療アルゴリズム）。"
+    },
+    {
+      "id": "SRC9",
+      "title": "KEGG DISEASE: Restless legs syndrome (H01597)",
+      "url": "https://www.kegg.jp/entry/H01597",
+      "publisher": "KEGG (Kyoto University)",
+      "kind": "official",
+      "points": "疾患概要、ICD-11コード7A80、別名Willis-Ekbom病、標準治療薬（ドパミン作動薬、α2δ遮断薬）、鉄欠乏との関連。"
+    },
+    {
+      "id": "SRC10",
+      "title": "Prevalence of restless legs syndrome in a rural community in Japan",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18973260/",
+      "publisher": "Movement Disorders",
+      "kind": "primary",
+      "points": "鳥取県大山町の成人2,812人中50人（1.8%）がRLS陽性。女性に多く、60歳以上では低い。RLSは抑うつ・精神的QOL低下・睡眠障害と有意に関連。"
+    }
+  ],
+  "researchedBy": "Muse survey (wave47)",
+  "researchedAt": "",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

@@ -1,0 +1,550 @@
+{
+  "conceptId": "randomized-trials-and-meta-analysis",
+  "nameJa": "ランダム化試験とメタアナリシス",
+  "nameEn": "Randomized trials and meta-analysis",
+  "questionIds": [
+    "medical-111-E-036",
+    "medical-112-F-011",
+    "medical-113-F-008"
+  ],
+  "sections": [
+    {
+      "type": "rct_definition_design",
+      "title": "ランダム化比較試験の定義と設計",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "ランダム化比較試験は、参加者を治療群と対照群へ偶然だけで割り付ける実験研究で、介入の有効性を評価する最も信頼性の高いデザインとされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "無作為割付により、既知の交絡因子だけでなく測定されていない未知の交絡因子も、群間で平均的に均等化される。ただし小規模な試験では偶然の不均衡が残りうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "診療ガイドラインの根拠文として、CONSORT 2025声明はランダム化試験の報告に30項目のチェックリストと参加者フロー図を求め、無作為化の方法、割付の隠蔽、盲検化、症例数、解析対象集団を透明に記載すべきとしている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "試験の計画では、対象集団、介入、比較対照、転帰をPICOとして明確にし、主要評価項目を一つ事前に定める。主要評価項目を事後に選び直すことは結果の選択バイアスにつながる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "ランダム化比較試験の必須要件は、無作為割付とエンドポイントまでの追跡である。二重盲検、プラセボの使用、intention to treat解析は望ましい手法だが、試験の成立要件そのものではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "randomization_blinding_bias",
+      "title": "無作為化・割付の隠蔽・盲検化とバイアス",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "割付の隠蔽は、参加者を登録する担当者が次の割付内容を予測できないようにする手続きで、選択バイアスを防ぐ。中央登録システムや逐次番号付きの不透明な密封封筒などが用いられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "盲検化は、割付が決まった後に参加者や診療者、評価者が群を知らないようにする手続きで、実施バイアスと測定バイアスを防ぐ。割付の隠蔽は割付の前、盲検化は割付の後を守る点で区別される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "CochraneのRoB 2では、試験のバイアスリスクを無作為化過程、意図した介入からの逸脱、転帰データの欠測、転帰の測定、報告された結果の選択の5ドメインで評価する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "交絡は、曝露と転帰の両方に関連する第三の因子が比較を歪める現象である。無作為化は交絡を平均的に制御するが、盲検化や追跡の不完全さによるバイアスまでは制御しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "選択バイアスは群間の背景特性の系統的な偏り、情報バイアスは情報収集の仕方の偏り、脱落バイアスは転帰データの欠測による偏りである。それぞれ防ぐ手続きが異なり、割付の隠蔽、盲検化、完全な追跡とintention to treat解析が対応する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "二重盲検は参加者と評価者の双方を盲検化するが、手術と非手術の比較など盲検化が不可能な試験もある。その場合でも割付の隠蔽と盲検化されたエンドポイント評価は実施でき、PROBEデザインが用いられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sample_size_endpoints_followup",
+      "title": "症例数計算・エンドポイント・追跡",
+      "statements": [
+        {
+          "id": "C12",
+          "text": "症例数計算は、臨床的に意味のある最小の差を、所定の検出力で検出できるだけの症例数を事前に決める手続きである。必要な要素は有意水準、検出力、検出したい効果量、転帰のばらつきである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "慣行として有意水準は5%、検出力は80%から90%に設定されることが多い。症例数が不足すると真の効果があっても検出できず、第二種の過誤の危険が高まる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "症例数計算の目的は検出力と精度の確保であり、選択バイアスの防止ではない。選択バイアスは無作為割付と割付の隠蔽で防ぐ。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "エンドポイントは試験開始前に定義し、追跡期間中に全ての参加者について把握する。追跡が不完全で脱落が群間で偏ると、無作為化の均衡が崩れて結果が歪む。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "itt_analysis_populations",
+      "title": "intention to treat解析と解析対象集団",
+      "statements": [
+        {
+          "id": "C16",
+          "text": "intention to treat解析は、割り付けられた群のまま全ての参加者を解析する原則で、無作為化の均衡を保ち、非遵守者や脱落者の除外による選択バイアスを防ぐ。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "per-protocol解析はプロトコルを遵守した参加者のみを解析するため、効果を過大評価しうる。優越性試験ではintention to treat解析が主解析とされ、per-protocol解析は感度解析として併記される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "非劣性試験では、intention to treat解析が差を小さく見せて非劣性を認めやすくするため、per-protocol解析との両方で結論が一致することが求められることが多い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "intention to treat解析の目的は無作為化の均衡の維持と脱落バイアスの防止であり、外的妥当性の担保ではない。外的妥当性は参加者の選択基準や実施環境で決まる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "kaplan_meier_survival",
+      "title": "Kaplan-Meier法による生存時間解析",
+      "statements": [
+        {
+          "id": "C20",
+          "text": "Kaplan-Meier法は、打ち切りを考慮して各イベント時点の生存確率を掛け合わせて生存曲線を推定する手法で、階段状の曲線を描く。打ち切り例は打ち切り時点までリスク集合に含め、その後はイベントとして数えずに除外する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "Kaplan-Meier法は打ち切りが非情報性であることを仮定する。打ち切りの理由がイベントの危険と関連すると、生存確率の推定は歪む。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "2群の生存曲線の比較にはログ・ランク検定が用いられ、帰無仮説は両群の生存関数が等しいことである。効果の大きさの推定にはハザード比が必要で、ログ・ランク検定だけでは得られない。Kaplan-Meier法自体は交絡因子の補正を行わない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "meta_analysis_definition_methods",
+      "title": "メタアナリシスの定義と方法",
+      "statements": [
+        {
+          "id": "C23",
+          "text": "メタアナリシスは、同じ問いに対する複数の研究から同じ疫学指標を抽出し、重み付きで統合して一つの要約推定値を算出する統計学的手法である。目的は精度と検出力の向上であり、まれな転帰の検討も可能になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "診療ガイドラインの根拠文として、PRISMA 2020声明はシステマティックレビューとメタアナリシスの報告に27項目のチェックリストとフロー図を求め、検索方法、選択基準、バイアス評価、統合方法を透明に記載すべきとしている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "メタアナリシスはランダム化比較試験だけでなく観察研究も対象にしうる。ランダム化比較試験が倫理的に困難な場合や有害事象の頻度の検討では、観察研究のメタアナリシスが行われる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "通常のメタアナリシスは各研究の公表された要約値を統合する。複数の研究の全ての個人データをプールして再計算するのは個人参加者データのメタアナリシスという特別な手法で、参加者レベルの効果修飾の検討が可能だが時間と費用がかかる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heterogeneity_plots_publication_bias",
+      "title": "異質性・フォレストプロット・出版バイアス",
+      "statements": [
+        {
+          "id": "C27",
+          "text": "フォレストプロットでは、各研究の点推定値を四角、95%信頼区間を横線で示し、四角の大きさが重みを表す。下部のダイヤモンドが統合推定値とその信頼区間で、無効線に触れなければ統合結果は統計学的に有意である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "異質性は研究間の結果のばらつきが偶然以上であることを指し、CochranのQ検定とI二乗統計量で評価する。I二乗は25%、50%、75%程度をそれぞれ低い、中等度、高い異質性の目安とする。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "固定効果モデルは全ての研究が一つの共通の真の効果を推定すると仮定する。ランダム効果モデルは研究ごとに真の効果が分布すると仮定し、研究間分散を加味するため、異質性がある場合は信頼区間が広くなる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "出版バイアスは、有意な結果の研究ほど公表されやすいことで統合推定値が過大になる偏りである。ファンネルプロットで小規模研究の欠落を視覚的に確認し、Egger検定で非対称性を検定するが、検定には10研究以上が推奨される。ファンネルプロットの非対称性は出版バイアスだけでなく真の異質性でも生じる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "evidence_hierarchy_grade",
+      "title": "エビデンスの階層とGRADE",
+      "statements": [
+        {
+          "id": "C31",
+          "text": "エビデンスの階層では、ランダム化比較試験のシステマティックレビューとメタアナリシスが最上位に置かれることが多い。ただし質の低い試験を統合したメタアナリシスは高い確実性をもたず、GRADEで格下げされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "GRADEでは、ランダム化試験のエビデンスは高い確実性から、観察研究は低い確実性から出発し、バイアスのリスク、結果の非一貫性、間接性、不精確さ、出版バイアスの5要因で格下げされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "生態学的研究は集団を分析単位とする観察研究で、集団レベルの関連を個人レベルの因果と読み替えることは生態学的誤謬である。メタアナリシスは生態学的研究ではなく、複数の研究の結果を統合する手法である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "ランダム化比較試験は介入を無作為に割り付ける実験研究で、既知・未知の交絡因子を群間で平均的に均等化できる。コホート研究は曝露を観察するだけで割り付けを行わないため、交絡の影響が残り、因果推論の強さはランダム化比較試験に劣る。",
+      "sourceIds": [
+        "SRC3",
+        "SRC10"
+      ],
+      "topic": "ランダム化比較試験 vs コホート研究"
+    },
+    {
+      "points": "症例対照研究は疾患の有無から過去の曝露を遡って調べる観察研究で、まれな疾患や長期の潜伏期の検討に適するが、選択バイアスや想起バイアスを受けやすい。ランダム化比較試験は介入を前向きに割り付けるため、曝露の時間的先行性が明確で因果推論が強い。",
+      "sourceIds": [
+        "SRC3",
+        "SRC10"
+      ],
+      "topic": "ランダム化比較試験 vs 症例対照研究"
+    },
+    {
+      "points": "無作為割付は、既に対象となった参加者を治療群と対照群へ偶然だけで振り分ける手続きである。無作為抽出は母集団から参加者を偶然に選び出す手続きで、外的妥当性に関わる。無作為割付があっても参加者の選び方が偏っていれば、結果の一般化可能性は担保されない。",
+      "sourceIds": [
+        "SRC10",
+        "SRC11"
+      ],
+      "topic": "無作為割付 vs 無作為抽出"
+    },
+    {
+      "points": "割付の隠蔽は割付が決まる前に次の割付内容を予測できないようにする手続きで、選択バイアスを防ぐ。盲検化は割付が決まった後に参加者や評価者が群を知らないようにする手続きで、実施バイアスや測定バイアスを防ぐ。割付の隠蔽は手術試験など盲検化が不可能な場合でも常に可能である。",
+      "sourceIds": [
+        "SRC3",
+        "SRC10"
+      ],
+      "topic": "割付の隠蔽 vs 盲検化"
+    },
+    {
+      "points": "二重盲検では参加者と評価者の双方が群を知らない。単盲検ではいずれか一方のみが知らない。オープンラベル試験では双方が群を知るが、評価者のみ盲検化するPROBEデザインにより測定バイアスを抑える工夫がある。盲検化が不可能でも、割付の隠蔽と盲検化されたエンドポイント評価は実施できる。",
+      "sourceIds": [
+        "SRC3",
+        "SRC10"
+      ],
+      "topic": "二重盲検 vs 単盲検 vs オープンラベル試験"
+    },
+    {
+      "points": "intention to treat解析は、割り付けられた群のまま全参加者を解析し、無作為化の均衡を保つ。per-protocol解析はプロトコルを遵守した参加者のみを解析するため、脱落者や非遵守者の除外により選択バイアスが入りうる。優越性試験ではintention to treat解析が主解析とされ、非劣性試験では両解析の併記が求められることが多い。",
+      "sourceIds": [
+        "SRC3",
+        "SRC10"
+      ],
+      "topic": "intention to treat解析 vs per-protocol解析"
+    },
+    {
+      "points": "プラセボ対照は、薬剤そのものの効果とプラセボ効果や自然経過を分離できるが、有効な標準治療がある場合にプラセボ群を置くことは倫理的問題になりうる。実薬対照は新薬と既存の標準治療を直接比較し、臨床上の優劣を問うが、両群とも有効な治療を受けるため差が出にくい。",
+      "sourceIds": [
+        "SRC10",
+        "SRC11"
+      ],
+      "topic": "プラセボ対照 vs 実薬対照"
+    },
+    {
+      "points": "内的妥当性は、試験内部で観察された差が介入によるものといえる程度であり、無作為化・盲検化・追跡の完全性で決まる。外的妥当性は、結果が他の患者集団や日常診療に当てはまる程度であり、参加者の選択基準や実施環境で決まる。内的妥当性が高くても外的妥当性が低い試験はありうる。",
+      "sourceIds": [
+        "SRC3",
+        "SRC10"
+      ],
+      "topic": "内的妥当性 vs 外的妥当性"
+    },
+    {
+      "points": "システマティックレビューは、明確な問いに対して全ての関連研究を系統的に検索・選択・評価して統合する総説である。メタアナリシスはその統計学的段階で、各研究の同じ疫学指標を重み付きで統合して一つの要約推定値を算出する。システマティックレビューがあっても、研究間の異質性が大きければメタアナリシスを行わず叙述的に統合することもある。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3",
+        "SRC7"
+      ],
+      "topic": "システマティックレビュー vs メタアナリシス"
+    },
+    {
+      "points": "叙述的レビューは著者の経験と関心に基づいて文献を選び、方法が明示されないことが多い。システマティックレビューは検索式・選択基準・バイアス評価を事前に定めて再現可能に報告する。両者の結論の信頼性は大きく異なり、診療ガイドラインの根拠にはシステマティックレビューが用いられる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC7"
+      ],
+      "topic": "システマティックレビュー vs 叙述的レビュー"
+    },
+    {
+      "points": "通常のメタアナリシスは各研究の公表された要約値、すなわち効果推定値とその分散を抽出して統合する。個人参加者データのメタアナリシスは各試験の全参加者の原データを集めて中央で再解析するもので、参加者レベルの効果修飾の検討や転帰の標準化が可能だが、時間と費用がかかる。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4"
+      ],
+      "topic": "要約値のメタアナリシス vs 個人参加者データのメタアナリシス"
+    },
+    {
+      "points": "固定効果モデルは全ての研究が一つの共通の真の効果を推定していると仮定し、研究内分散のみを用いる。ランダム効果モデルは研究ごとに真の効果が分布すると仮定し、研究間分散も加味するため、異質性がある場合は信頼区間が広くなる。モデルの選択は異質性検定の結果だけでは決めない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC11"
+      ],
+      "topic": "固定効果モデル vs ランダム効果モデル"
+    },
+    {
+      "points": "生態学的研究は国や地域などの集団を分析単位とし、集団レベルの曝露率と疾患率の関連をみる観察研究である。集団レベルの関連を個人レベルの因果と読み替えることは生態学的誤謬であり、個人レベルの推論には個人レベルのデータが必要である。メタアナリシスは複数の研究の個人レベルの研究結果を統合するもので、生態学的研究ではない。",
+      "sourceIds": [
+        "SRC8",
+        "SRC11"
+      ],
+      "topic": "メタアナリシス vs 生態学的研究"
+    },
+    {
+      "points": "Kaplan-Meier法は打ち切りを考慮して生存確率を段階的に推定し、生存曲線を描く記述的な手法で、交絡因子の補正は行わない。Cox比例ハザード回帰は複数の共変量を同時に調整してハザード比を推定するモデルで、比例ハザード性の仮定を要する。群間比較にはログ・ランク検定が用いられる。",
+      "sourceIds": [
+        "SRC6",
+        "SRC11"
+      ],
+      "topic": "Kaplan-Meier法 vs Cox比例ハザード回帰"
+    }
+  ],
+  "eraConsiderations": [
+    "CONSORT声明は2010年版から2025年版へ更新され、30項目のチェックリストと参加者フロー図、オープンサイエンスの新設が盛り込まれた。第112回・第113回の出題時点ではCONSORT 2010が現行であったが、報告すべき内容の骨格は変わっていない。",
+    "PRISMA声明は2009年版から2020年版へ更新され、27項目のチェックリストと改訂フロー図が示された。メタアナリシスの報告基準として、検索・選択・バイアス評価・統合方法の透明な記載が求められる。",
+    "Cochrane Handbookは2024年の第6.5版が現行で、メタアナリシス、ランダム化試験のバイアスリスク評価、個人参加者データの章が整備されている。バイアス評価は旧来のドメイン分類からRoB 2の5ドメインへ移行した。",
+    "GRADEアプローチはランダム化試験を高い確実性から、観察研究を低い確実性から出発させ、バイアス・非一貫性・間接性・不精確さ・出版バイアスで格下げする枠組みとして、診療ガイドラインの根拠評価に広く採用されている。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "CONSORT 2025 statement: updated guideline for reporting randomised trials",
+      "url": "https://www.bmj.com/content/389/bmj-2024-081123.full.pdf",
+      "publisher": "BMJ",
+      "kind": "guideline",
+      "points": "CONSORT 2025声明。ランダム化試験の報告のための30項目チェックリストと参加者フロー図。無作為化の方法、割付の隠蔽、盲検化、症例数、解析対象集団の透明な記載を求める。BMJ 2025;389:e081123。"
+    },
+    {
+      "id": "SRC2",
+      "title": "The PRISMA 2020 statement: an updated guideline for reporting systematic reviews",
+      "url": "https://pubmed.ncbi.nlm.nih.gov:443/33782057/?dopt=Abstract",
+      "publisher": "BMJ",
+      "kind": "guideline",
+      "points": "PRISMA 2020声明。システマティックレビューとメタアナリシスの報告のための27項目チェックリストとフロー図。検索方法、選択基準、バイアス評価、統合方法の透明な記載を求める。BMJ 2021;372:n71。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Cochrane Handbook for Systematic Reviews of Interventions (current version)",
+      "url": "https://training.cochrane.org/handbook/current",
+      "publisher": "Cochrane",
+      "kind": "handbook",
+      "points": "Cochrane Handbook for Systematic Reviews of Interventions version 6.5, 2024。メタアナリシスの方法、RoB 2の5ドメイン、個人参加者データの章を含む。無作為化、割付の隠蔽、盲検化、異質性、統合モデルの標準的な解説。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Individual Participant Data (IPD) Meta-analyses of Randomised Controlled Trials: Guidance on Their Use",
+      "url": "https://journals.plos.org/plosmedicine/article/info%3Adoi%2F10.1371%2Fjournal.pmed.1001855",
+      "publisher": "PLOS Medicine",
+      "kind": "journal",
+      "points": "個人参加者データのメタアナリシスに関する指針。原データの収集・照合・再解析により、参加者レベルの効果修飾の検討や転帰の標準化が可能になる一方、通常の要約値のレビューより時間と費用がかかる。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Sample Size Estimation in Clinical Trial",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3148614/",
+      "publisher": "Perspectives in Clinical Research (PMC)",
+      "kind": "journal",
+      "points": "臨床試験の症例数推定。必要な要素は第一種の過誤、第二種の過誤、検出力で、慣行として有意水準5%、検出力80%以上とされる。症例数不足は第二種の過誤の危険を高める。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Kaplan-Meier Survival Curves Explained",
+      "url": "https://www.clinicalbiostats.com/tutorials/biostatistics/kaplan-meier-survival-curves-explained/",
+      "publisher": "Clinical Biostats",
+      "kind": "review",
+      "points": "Kaplan-Meier法の解説。生存確率は各イベント時点の条件付き生存確率の積で推定され、打ち切り例は打ち切り時点までリスク集合に含める。群間比較にはログ・ランク検定を用い、効果の大きさにはハザード比が必要。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Core concepts in statistics and research methods. Part 5: systematic review and meta-analysis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12853351/",
+      "publisher": "PMC",
+      "kind": "journal",
+      "points": "システマティックレビューとメタアナリシスの概念。エビデンスの階層の頂点に置かれることが多いが、GRADE枠組みではバイアスのリスク、出版バイアス、間接性、不精確さ、異質性により確実性が格下げされる。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Ecological fallacy",
+      "url": "https://www.britannica.com/topic/ecological-fallacy",
+      "publisher": "Encyclopaedia Britannica",
+      "kind": "reference",
+      "points": "生態学的誤謬の解説。集団レベルのデータを用いて個人についての推論を行う誤りで、集団レベルの相関は個人レベルの相関と大きさも符号も異なりうる。個人レベルの推論には個人レベルのデータが必要。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Funnel plot",
+      "url": "https://www.edgepedia.org/funnel-plot",
+      "publisher": "Edgepedia",
+      "kind": "reference",
+      "points": "ファンネルプロットの解説。効果推定値を横軸、精度を縦軸にプロットし、対称な逆漏斗形が期待される。非対称性は出版バイアスを含む小規模研究効果を示すが、真の異質性でも生じる。正式な非対称性検定は10研究以上で推奨される。"
+    },
+    {
+      "id": "SRC10",
+      "title": "Randomised Controlled Trials Revision Notes",
+      "url": "https://www.medprep.uk/textbook/public-health-and-epidemiology/randomised-controlled-trials",
+      "publisher": "MedPrep",
+      "kind": "review",
+      "points": "ランダム化比較試験の解説。無作為化は既知・未知の交絡因子を均等化し、割付の隠蔽は選択バイアス、盲検化は実施バイアスと測定バイアス、intention to treat解析は脱落バイアスを防ぐ。CONSORT報告基準とPICO、症例数計算の流れも含む。"
+    },
+    {
+      "id": "SRC11",
+      "title": "Systematic Reviews, Meta-Analysis & Forest Plots",
+      "url": "https://stepstash.org/notes/s3-systematic-reviews-meta-analysis-and-forest-plots",
+      "publisher": "StepStash",
+      "kind": "review",
+      "points": "システマティックレビューとメタアナリシスの解説。フォレストプロットの読み方、固定効果モデルとランダム効果モデルの仮定の違い、I二乗統計量による異質性の評価、出版バイアスの検討を含む。"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; 2026-12-19)",
+  "researchedAt": "2026-12-19T02:54:00+09:00",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

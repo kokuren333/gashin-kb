@@ -1,0 +1,527 @@
+{
+  "conceptId": "ophthalmic-symptom-disease-associations",
+  "nameJa": "眼症状と眼疾患の対応",
+  "nameEn": "Ophthalmic Symptom-Disease Associations",
+  "questionIds": [
+    "medical-120-F-029"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・病態生理",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "羞明（photophobia）とは、明るい光に対して異常な不快感や痛みを覚える症状で、光そのものへの過敏さを指す。白内障では混濁した水晶体が光を散乱させることで生じる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "光視症（photopsia）とは、光が入っていないのに視野に閃光や稲妻のような光を感じる症状で、硝子体牽引などによる網膜の機械的刺激で生じる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "変視症（metamorphopsia）とは、物の形や直線が歪んで見える症状で、黄斑部の構造変化により視細胞の配列がずれることで生じる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "夜盲（nyctalopia）とは、暗い場所や低照度下での視認困難を主とする症状で、暗所視を担う桿体視細胞の機能障害を反映する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "飛蚊症（myodesopsia）とは、視野内に小さな点や糸くず、クモの巣状の影が浮かんで見え、眼球運動とともに動く症状で、硝子体内の混濁物が網膜に影を落とすことで生じる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC11"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "etiology",
+      "title": "原因・分類",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "白内障は水晶体の混濁により光が散乱し、視力低下に加えてグレアや羞明、ハローを生じる。加齢が最も多い原因である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "緑内障は視神経が障害される疾患群で、眼圧上昇を伴うことが多い。開放隅角緑内障では眼圧が緩徐に上昇し、視神経乳頭の陥凹と視野欠損が進行する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "加齢黄斑変性は黄斑部の加齢性変性で、ドルーゼンを伴い緩徐に進行する萎縮型（ドライ）と、脈絡膜新生血管による滲出型（ウェット）に分けられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "網膜色素変性症は視細胞の進行性変性を特徴とする遺伝性網膜変性疾患群で、桿体が錐体より先に障害されるため、夜盲が最も早期の症状となる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "裂孔原性網膜剥離は、網膜裂孔から液化した硝子体が網膜下に入り込み、感覚網膜が網膜色素上皮から剥離することで生じる。最も多い網膜剥離の型である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical-features",
+      "title": "臨床症状・所見",
+      "statements": [
+        {
+          "id": "C11",
+          "text": "白内障の症状は、視界のかすみやぼやけ、色が褪せて見えること、夜間視力の低下、ヘッドライトや太陽光のグレア、光の周囲のハロー、片眼複視である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "後嚢下白内障は視軸上に混濁があるため、視力低下の程度に比してグレアや羞明が強いことがある[?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "開放隅角緑内障は初期にはほとんど無症状で、周辺視野から徐々に欠損し、進行するとトンネル視野となり、未治療では失明に至る。失われた視野は回復しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "急性閉塞隅角緑内障は突然発症し、強い眼痛、充血、霧視、光の周囲のハロー、頭痛、悪心・嘔吐を伴う眼科救急疾患である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "滲出型加齢黄斑変性では、変視症や中心暗点が突然あるいは急速に出現し、中心視力が急速に低下しうる。早期の治療開始が視力予後を左右する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "網膜色素変性症では夜盲に始まり、周辺視野が次第に狭窄し、中間周辺部の暗点が輪状暗点へ融合してトンネル視野に至る。早期・中期は中心視力が保たれることが多い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC12"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "検査・診断",
+      "statements": [
+        {
+          "id": "C17",
+          "text": "アムスラーチャートは中心視野の変視症や暗点を検出・モニタリングする簡便な検査で、片眼ずつ中心の点に固視して格子の歪みや欠損を調べる。滲出型加齢黄斑変性の早期発見に用いられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "光干渉断層像（OCT）は加齢黄斑変性の診断と治療効果判定の主要な検査で、黄斑部の網膜下液や網膜内液、脈絡膜新生血管に伴う変化を捉える。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "網膜色素変性症の診断では、散瞳眼底検査、視野検査、網膜電図、光干渉断層像、遺伝学的検査が用いられ、網膜電図では桿体反応の著明な低下ないし消失を示す。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "急性の光視症・飛蚊症では、散瞳下の周辺網膜検査で網膜裂孔の有無を確認することが必須で、裂孔が見逃されると裂孔原性網膜剥離へ進展しうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "緑内障の診断には、眼圧測定、隅角検査、視神経乳頭の観察、視野検査が用いられ、視野検査は周辺視野欠損の早期発見と進行評価に有用である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pitfalls",
+      "title": "鑑別・誤りやすい点",
+      "statements": [
+        {
+          "id": "C22",
+          "text": "光視症は網膜牽引や網膜裂孔・剥離、後部硝子体剥離に伴う症状であり、緑内障の症状ではない。緑内障の主症状は視野欠損と視力低下で、閃光は挙げられない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "ハローは光源の周囲に輪が見える現象で、急性閉塞隅角緑内障や白内障でみられる。光視症は光源がなくても閃光を感じる現象であり、ハローとは別物である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "飛蚊症だけでは網膜剥離とは診断できない。飛蚊症の急増、新規の光視症、カーテン状の視野欠損、急な視力低下があれば、網膜剥離を疑い緊急に眼科受診が必要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "変視症は加齢黄斑変性に特異的ではなく、黄斑上膜、中心性漿液性脈絡網膜症、糖尿病黄斑浮腫など他の黄斑疾患でも生じる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "羞明は白内障以外にも、ドライアイやぶどう膜炎、片頭痛など多くの原因で生じる非特異的な症状であり、羞明だけで白内障と診断することはできない[?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療・管理",
+      "statements": [
+        {
+          "id": "C27",
+          "text": "白内障の根治的治療は手術（水晶体再建術）であり、混濁した水晶体を除去して人工レンズに置換することで、散乱によるグレアや羞明は解消される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "滲出型加齢黄斑変性の第一選択治療は硝子体内抗VEGF薬投与であり、早期発見と速やかな治療開始が視力予後を改善する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "裂孔原性網膜剥離は速やかな外科的修復を要する疾患で、放置すれば黄斑部に及んで重度の視力低下をきたす。網膜裂孔のみの段階ではレーザー光凝固などで予防的治療が行われることがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "急性閉塞隅角緑内障は眼圧を速やかに下げる緊急治療を要し、遅れると不可逆的な視神経障害と視力喪失につながる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "網膜色素変性症に根治的治療はなく、ロービジョンケアと視覚リハビリテーション、定期的な経過観察が管理の中心となる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "羞明 vs グレア・ハロー",
+      "points": "羞明は光に対する不快感や痛みそのものを指す。グレアは明るい光源により視認が妨げられる現象、ハローは光源の周囲に輪が見える現象で、いずれも白内障でみられるが、羞明とは概念が異なる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "光視症 vs ハロー",
+      "points": "光視症は光源がなくても感じる一過性の閃光で、網膜牽引による。ハローは実在の光源の周囲に見える輪で、角膜浮腫や水晶体混濁による光の散乱で生じる。発症機序と見え方が異なる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "光視症 vs 閃輝暗点（片頭痛）",
+      "points": "網膜性光視症は通常片眼性で、周辺視野の稲妻状の閃光が1秒未満と短く、眼球運動で誘発される。片頭痛の閃輝暗点は両眼性にみえることが多く、ジグザグ状の閃光が数十分続き、視野欠損を伴うことがある。",
+      "sourceIds": [
+        "SRC4",
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "変視症 vs 視力低下（ぼやけ）",
+      "points": "変視症は物の形や直線の歪みで、黄斑部の視細胞配列のずれによる。視力低下は物の見えにくさ全般で、白内障の混濁や屈折異常など原因は多様である。歪みがあるかどうかが区別点となる。",
+      "sourceIds": [
+        "SRC3",
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "変視症 vs 中心暗点",
+      "points": "変視症は直線が波打って見える歪み、中心暗点は視野の中心が見えない・欠ける症状である。加齢黄斑変性では両者が併存しうるが、アムスラーチャートでは歪みと欠損を別々に評価する。",
+      "sourceIds": [
+        "SRC3",
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "夜盲 vs 昼盲（羞明）",
+      "points": "夜盲は暗所・低照度下での視認困難で、桿体障害を反映する。昼盲（羞明）は明所でのまぶしさや視力低下で、錐体障害や水晶体混濁による。障害される視環境が逆である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "飛蚊症 vs 光視症",
+      "points": "飛蚊症は硝子体内の混濁物の影が視野に浮かんで見える症状で、眼球運動とともに動く。光視症は網膜が牽引されて生じる閃光で、光源がなくても感じる。両者は後部硝子体剥離で併発することが多いが、機序は異なる。",
+      "sourceIds": [
+        "SRC4",
+        "SRC11"
+      ]
+    },
+    {
+      "topic": "飛蚊症（良性後部硝子体剥離） vs 裂孔原性網膜剥離",
+      "points": "良性の後部硝子体剥離でも飛蚊症と光視症は生じるが、網膜裂孔がなければ経過観察でよい。裂孔原性網膜剥離では飛蚊症の急増に加えてカーテン状の視野欠損や視力低下が進行し、緊急の外科的治療を要する。散瞳下の周辺網膜検査で区別する。",
+      "sourceIds": [
+        "SRC4",
+        "SRC6",
+        "SRC10"
+      ]
+    },
+    {
+      "topic": "緑内障の視野欠損 vs 網膜色素変性の視野欠損",
+      "points": "緑内障の視野欠損は弓状暗点や鼻側階段など神経線維束性の欠損パターンをとり、中心視力は末期まで保たれやすい。網膜色素変性症の視野欠損は中間周辺部の暗点から始まり輪状暗点へ融合し、求心性に狭窄してトンネル視野となる。欠損の分布と進行様式が異なる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "白内障 vs 緑内障",
+      "points": "白内障は水晶体の混濁による疾患で、視力低下・グレア・羞明・ハローが主症状で、手術で回復しうる。緑内障は視神経障害による疾患で、初期は無症状に周辺視野が欠損し、失われた視野は回復しない。症状の性質と可逆性が大きく異なる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "滲出型加齢黄斑変性 vs 萎縮型加齢黄斑変性",
+      "points": "滲出型は脈絡膜新生血管からの漏出・出血により変視症や中心暗点が突然出現し、抗VEGF治療の対象となる。萎縮型は地図状萎縮へ緩徐に進行し、中心視力が徐々に低下する。発症の速さと治療法が異なる。",
+      "sourceIds": [
+        "SRC3",
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "裂孔原性 vs 牽引性 vs 滲出性網膜剥離",
+      "points": "裂孔原性は網膜裂孔から硝子体液が網膜下に入るもので最も多い。牽引性は増殖膜の牽引によるもので糖尿病網膜症などが原因となる。滲出性は裂孔を伴わず炎症や腫瘍による網膜下液貯留で生じる。機序と治療が異なる。",
+      "sourceIds": [
+        "SRC6",
+        "SRC10"
+      ]
+    },
+    {
+      "topic": "急性閉塞隅角緑内障 vs 開放隅角緑内障",
+      "points": "急性閉塞隅角緑内障は隅角の閉塞により眼圧が急上昇し、眼痛・充血・ハロー・悪心を伴う緊急疾患である。開放隅角緑内障は眼圧が緩徐に上昇し、無症状に周辺視野が欠損する慢性疾患である。発症様式と症状が対照的である。",
+      "sourceIds": [
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "網膜色素変性症 vs ビタミンA欠乏性夜盲",
+      "points": "網膜色素変性症は遺伝性の進行性変性で根治的治療がなく、夜盲に始まり視野が求心性に狭窄する。ビタミンA欠乏性夜盲は後天性で、ロドプシン再合成の障害によるものであり、ビタミンA補充により改善しうる可逆性の原因である。原因と可逆性が大きく異なる。",
+      "sourceIds": [
+        "SRC5",
+        "SRC12"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第120回医師国家試験（2026年2月）出題時、AAO加齢黄斑変性PPPは2024年版が現行であり、滲出型AMDの第一選択が硝子体内抗VEGF薬である点に変更はない。本問の正答は変わらない。",
+    "緑内障の症状として光視症が挙げられない点、後部硝子体剥離・網膜裂孔が光視症の主因である点は、第120回出題時から現在まで変わらない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Cataracts",
+      "url": "https://www.nei.nih.gov/learn-about-eye-health/eye-conditions-and-diseases/cataracts",
+      "publisher": "National Eye Institute (NEI)",
+      "kind": "official",
+      "points": "白内障の症状：視界のかすみ、色褪せ、夜間視力の低下、ランプ・太陽光・ヘッドライトがまぶしい（グレア）、光の周囲のハロー、片眼複視、眼鏡処方の頻繁な変更。白内障は水晶体の混濁で、初期は無症状のこともある。治療は手術。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Glaucoma",
+      "url": "https://www.nei.nih.gov/learn-about-eye-health/eye-conditions-and-diseases/glaucoma",
+      "publisher": "National Eye Institute (NEI)",
+      "kind": "official",
+      "points": "緑内障は視神経を損傷する疾患群。開放隅角緑内障は最も多く、初期は無症状で周辺視野から徐々に失われ、末期にトンネル視野となる。急性閉塞隅角緑内障は眼痛・充血・霧視・ハロー・頭痛・悪心を伴う緊急疾患。診断は眼圧・隅角・視神経・視野検査。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Age-Related Macular Degeneration",
+      "url": "https://www.nei.nih.gov/learn-about-eye-health/eye-conditions-and-diseases/age-related-macular-degeneration",
+      "publisher": "National Eye Institute (NEI)",
+      "kind": "official",
+      "points": "加齢黄斑変性は黄斑の変性で、症状は中心視力のかすみ、直線が波打って見えること、中心部の暗い・ぼやけた・欠けた領域、顔の認識困難など。早期は無症状のこともある。滲出型では直線の歪みが突然現れることがある。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Posterior Vitreous Detachment",
+      "url": "https://www.statpearls.com/point-of-care/110204",
+      "publisher": "StatPearls (NCBI Bookshelf)",
+      "kind": "primary",
+      "points": "後部硝子体剥離は後部硝子体皮質が網膜内境界膜から分離するもので、急性発症の飛蚊症と光視症で現れることが多い。硝子体牽引が網膜を機械的に刺激して光視症を生じる。急性症候性PVDでは網膜裂孔や裂孔原性網膜剥離を伴いうるため速やかな周辺網膜検査が必要。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Retinitis Pigmentosa",
+      "url": "https://www.statpearls.com/articlelibrary/viewarticle/28455/",
+      "publisher": "StatPearls (NCBI Bookshelf)",
+      "kind": "primary",
+      "points": "網膜色素変性症は視細胞の進行性変性を特徴とする遺伝性眼疾患群。初発症状は通常夜盲で、次いで視野が徐々に狭窄しトンネル視野となる。桿体死が夜盲と周辺視野喪失の原因。典型所見は骨小体様色素沈着・血管狭細・視神経乳頭の蝋様蒼白。ERGで桿体機能低下を示す。根治治療なし。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Retinal Detachment",
+      "url": "https://www.msdmanuals.com/professional/eye-disorders/retinal-disorders/retinal-detachment",
+      "publisher": "MSD Manual Professional Edition",
+      "kind": "reference",
+      "points": "裂孔原性網膜剥離の早期症状は暗い・不規則な飛蚊症の急増、光視症、視力低下。進行するとカーテン状・ベール状の視野欠損、黄斑部罹患で中心視力低下。裂孔原性が最も多い型で、後部硝子体剥離・外傷・眼内手術・近視が原因となる。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Age-Related Macular Degeneration PPP 2024",
+      "url": "https://www.aao.org/education/preferred-practice-pattern/age-related-macular-degeneration-ppp",
+      "publisher": "American Academy of Ophthalmology (AAO)",
+      "kind": "guideline",
+      "points": "AAO加齢黄斑変性PPP。初診時の問診項目に変視症・視力低下・暗点・光視症・暗順応が含まれる。滲出型AMDの第一選択治療は硝子体内抗VEGF薬で、早期発見と速やかな治療が視力予後を改善する。診断はOCTが主要な検査。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Amsler Grid",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK538141/",
+      "publisher": "StatPearls (NCBI Bookshelf)",
+      "kind": "primary",
+      "points": "アムスラーチャートは中心視野の変視症や暗点を検出・モニタリングする格子状チャートで、滲出型加齢黄斑変性による変視症の早期発見のための家庭用モニタリングに用いられる。変視症の機序は視細胞の変位による知覚像の局在異常など。黄斑上膜・中心性漿液性脈絡網膜症・糖尿病黄斑浮腫などでも変視症を生じる。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Photopsias",
+      "url": "https://eyerounds.org/tutorials/photopsias/index.htm",
+      "publisher": "University of Iowa EyeRounds",
+      "kind": "reference",
+      "points": "光視症は眼科外来でよくみられる症状で、大部分は網膜起源。後部硝子体剥離が光視症の約40%を占め、網膜裂孔・網膜剥離も原因となる。硝子体牽引により網膜細胞が発火して閃光を感じる。閃光は通常1秒未満で、周辺視野の稲妻状。BrownらOphthalmology 2015では光視症の原因の最多はPVD 39.7%、網膜裂孔8.9%、裂孔原性網膜剥離7.5%。"
+    },
+    {
+      "id": "SRC10",
+      "title": "Scleral Buckling for Rhegmatogenous Retinal Detachment",
+      "url": "https://eyewiki.aao.org/Scleral_Buckling_for_Rhegmatogenous_Retinal_Detachment",
+      "publisher": "American Academy of Ophthalmology (AAO EyeWiki)",
+      "kind": "society",
+      "points": "急性網膜剥離の早期症状は急性後部硝子体剥離と同じく、多数の小さい浮遊物の突然の出現と著明な光視症である。視野欠損は網膜下液が赤道部より後方へ進むまで生じにくく、カーテン状の周辺視野欠損は剥離の拡大とともに増大し、黄斑部に及ぶと中心視力が失われる。"
+    },
+    {
+      "id": "SRC11",
+      "title": "Retinal Detachment",
+      "url": "https://health.nih.gov/health-topics-a-z/retinal-detachment",
+      "publisher": "National Institutes of Health (health.nih.gov)",
+      "kind": "official",
+      "points": "網膜剥離の症状：多数の新しい飛蚊症（小さな暗点や曲がった線）、片眼または両眼の閃光、視野の側方や中心の暗い影・カーテン。裂孔原性網膜剥離が最も多い型で、網膜の小さな裂孔から硝子体液が網膜の後ろに入り網膜を押し離すことで生じる。"
+    },
+    {
+      "id": "SRC12",
+      "title": "Retinitis pigmentosa",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1621055/",
+      "publisher": "Orphanet Journal of Rare Diseases (PMC1621055)",
+      "kind": "review",
+      "points": "網膜色素変性症の総説。最も多い型は桿体-錐体変性で、初発症状は夜盲、次いで昼間の周辺視野喪失、数十年で失明に至る。臨床診断は夜盲・周辺視野欠損・眼底所見・低電位ERG・進行性悪化に基づく。ERGは鍵となる検査。早期・中期は視力が保たれる。"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

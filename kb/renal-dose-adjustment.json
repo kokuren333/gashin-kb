@@ -1,0 +1,468 @@
+{
+  "conceptId": "renal-dose-adjustment",
+  "nameJa": "腎機能に応じた薬剤投与量調整",
+  "nameEn": "Renal Dose Adjustment",
+  "questionIds": [
+    "medical-114-A-068"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "腎機能と薬剤投与量調整の原則",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "主として腎臓から排泄される薬物は、腎機能が低下すると体内からの消失が遅れて蓄積し、血中濃度が上昇する。そのため腎機能に応じて1回量を減らすか、投与間隔を延ばす必要がある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "eGFR 28 mL/分/1.73 m2は、CKDのGFR区分でG4（高度低下、15から29）にあたる。G4では腎排泄型の多くの薬剤で用量調整が必要となり、腎毒性のある薬剤は避けることが求められる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "本例では20日前のeGFR 61から28へと短期間で大きく低下しており、慢性の進行だけでなく急性の腎機能低下が加わっていると考えられる[?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "薬剤投与量の調整では、標準化eGFRではなくクレアチニンクリアランスを用いることが多い。本例の年齢・体重・性別・血清クレアチニン値からCockcroft-Gault式で推算すると、クレアチニンクリアランスは約21 mL/分となる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "筋肉量が極端に少ない患者にクレアチニンに基づく腎機能推算式を適用すると、クレアチニンクリアランスが過大評価される傾向が強くなる。本例は78歳・体重41 kgの低体重であり、推算値をそのまま信じることには注意が必要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "体表面積で補正して個別化eGFRに換算すると、本例では約21 mL/分となり、推算クレアチニンクリアランス約21 mL/分と一致する。いずれの指標でも高度の腎機能低下であることに変わりはない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "アシクロビル",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "アシクロビルは主として腎臓から未変化体で排泄される。腎機能障害のある患者では生体内半減期の延長と全身クリアランスの低下が認められ、血中濃度が上昇する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "帯状疱疹に対するアシクロビルの通常の経口用量は、800 mgを1日5回、7から10日間である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "経口アシクロビルの腎機能別調整では、帯状疱疹の治療においてクレアチニンクリアランスが10から25 mL/分の場合は800 mgを1日3回、10 mL/分未満の場合は800 mgを1日2回とする。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "静脈内アシクロビルの腎機能別調整では、クレアチニンクリアランスが25から50 mL/分の場合は通常量を12時間毎、10から25 mL/分の場合は通常量を24時間毎、10 mL/分以下の場合は半量を24時間毎に投与する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "本例の推算クレアチニンクリアランス約21 mL/分では、静脈内投与なら通常量を24時間毎、経口投与なら800 mgを1日3回が目安となる。通常量のまま投与してはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "腎機能低下時にアシクロビルを減量しないと、曝露量の増加により精神神経症状（意識障害、錯乱、振戦、けいれん、昏睡など）や腎機能障害が発現する危険性が高まる。腎機能障害患者や高齢者では特に意識障害があらわれやすい。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "アシクロビルの過量静脈内投与では、血清クレアチニンとBUNの上昇に続いて腎不全の発現が認められている。脱水症状をおこしやすい患者では投与中に適切な水分補給を行うこととされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "高齢者では腎機能が低下していることが多いため、高い血中濃度が持続するおそれがあり、投与間隔を調節して患者の状態を観察しながら慎重に投与することとされる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "NSAID",
+      "statements": [
+        {
+          "id": "C15",
+          "text": "NSAIDはプロスタグランジン依存性の輸入細動脈の拡張を抑制し、腎血流とGFRを低下させる。腎機能が低下した状態では、この代償機構の阻害が急性腎障害につながる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "CKDステージ3から5の患者ではNSAIDの使用に注意が必要であり、可能な限り避けることが推奨される。特にeGFRが30未満の患者では、経口NSAIDの長期使用は避けるべきである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "脱水や摂食不良、急性腎障害の進行中にはNSAIDの使用を避ける。腎機能が低下しているときのNSAIDの継続は、腎障害をさらに悪化させる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "本例では市販のNSAIDを5日間服用した後に食欲低下とクレアチニンの上昇がみられており、NSAIDと食事摂取不能による脱水が腎機能悪化の一因となった可能性がある[?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "利尿薬とACE阻害薬またはARBにNSAIDを加えた3剤併用は、急性腎障害の発生率を高める。487,372人の降圧薬使用者を対象とした研究では、3剤併用の率比は1.31であり、開始30日以内では1.82であった。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "本例の併用薬はカルシウム拮抗薬・抗血小板薬・スタチンであり、ACE阻害薬・ARB・利尿薬の併用は記載されていない。そのため、3剤併用による急性腎障害の構図そのものは本例に当てはまらない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "市販薬を含むNSAIDの使用は、患者が申告しないこともあるため、問診で積極的に確認すべきである。CKD患者では市販のNSAID使用歴の確認が特に重要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "減量が不要な薬剤",
+      "statements": [
+        {
+          "id": "C22",
+          "text": "アトルバスタチンについては、腎機能障害が血漿中濃度に影響しないため、腎機能障害のある患者での用量調整は不要とされる。腎疾患はアトルバスタチンの血漿中濃度やLDLコレステロール低下作用に影響しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "腎機能障害はスタチンによるミオパチーと横紋筋融解症の危険因子である。腎機能低下のある患者では筋症状の発現に注意して観察するが、これは用量調整ではなくモニタリングの対象である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "アムロジピンの薬物動態は腎機能障害の影響をほとんど受けない。腎不全の患者でも通常の開始用量を用いることができるとされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "カルシウム拮抗薬の投与量は血圧や治療効果に基づいて調節されるものであり、腎機能の数値で決まるものではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "クロピドグレルの添付文書には、腎機能障害に応じた用量調整の規定はない。中等度および高度腎機能障害の患者での使用経験は限られるとされるのみである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "高度腎機能障害（クレアチニンクリアランス5から15 mL/分）の患者では、クロピドグレル75 mgを反復投与した際のADP誘発血小板凝集の抑制が約25パーセント低下することが示されている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "抗血小板薬を腎機能低下だけを理由に減量する根拠はない。継続の判断は血栓予防の必要性と出血リスクのバランスで決まるものであり、腎機能の数値そのものが減量の根拠にはならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "title": "症例への適用とまとめ",
+      "statements": [
+        {
+          "id": "C29",
+          "text": "腎機能が低下した状態では、腎機能を定期的に再測定し、回復に応じて投与量を再評価する。一度決めた用量を固定するのではなく、腎機能の推移に合わせた見直しが必要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "本問で減量して投与すべきなのは、NSAIDとアシクロビルの2つである。スタチン・抗血小板薬・カルシウム拮抗薬は、腎機能に応じた減量の対象ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC5",
+            "SRC6"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "アシクロビルは腎臓からの排泄遅延による蓄積と中毒を避けるために減量する。NSAIDは腎血流の低下による腎障害そのものの悪化を防ぐために減量・中止する。どちらも「減量して投与すべき」薬剤だが、減量の理由は異なる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3",
+        "SRC4"
+      ],
+      "topic": "アシクロビル vs NSAID：減量の理由"
+    },
+    {
+      "points": "アシクロビルの腎機能に応じた調整は、1回量を減らすのではなく投与間隔を延ばすことが中心である。NSAIDについては減量というより、腎機能低下時には可能な限り使用を避けることが求められる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "用量を減らす vs 投与間隔を延ばす vs 使用を避ける"
+    },
+    {
+      "points": "標準化eGFRは体表面積1.73平方メートルで補正した指標であり、CKDの重症度分類に用いられる。一方、クレアチニンクリアランスは薬剤投与量の調整に用いられることが多く、添付文書の用量調整表もクレアチニンクリアランスで区分されている。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "eGFR vs クレアチニンクリアランス"
+    },
+    {
+      "points": "本例は20日間でeGFRが61から28へ急激に低下しており、急性の腎機能低下が加わっていると考えられる。慢性腎臓病は腎機能の異常が3か月以上持続する概念であり、短期間の急変だけでは慢性の進行とは区別される。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "急性腎障害 vs 慢性腎臓病"
+    },
+    {
+      "points": "アシクロビルの経口投与では、クレアチニンクリアランス10から25では帯状疱疹の用量が800 mgを1日3回になる。静脈内投与では同じ腎機能域で通常量を24時間毎に投与する。経口と静注で調整のしかたが異なる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "アシクロビル経口 vs 静注の腎機能別調整"
+    },
+    {
+      "points": "NSAIDは腎血流を低下させるため、腎機能が低下した患者では減量・中止の対象となる。抗血小板薬には腎機能に応じた用量調整の規定がなく、腎機能低下だけを理由に減量しない。どちらも出血や腎への影響に注意が必要だが、用量調整の扱いは対照的である。",
+      "sourceIds": [
+        "SRC4",
+        "SRC6"
+      ],
+      "topic": "NSAID vs 抗血小板薬"
+    },
+    {
+      "points": "スタチンは主に肝代謝であり、腎機能障害が血漿中濃度に影響しないため腎機能に応じた用量調整は不要である。アシクロビルは主として腎臓から排泄されるため、腎機能に応じた減量が必須である。",
+      "sourceIds": [
+        "SRC5",
+        "SRC2"
+      ],
+      "topic": "スタチン vs アシクロビル"
+    },
+    {
+      "points": "カルシウム拮抗薬は腎血流を悪化させず、薬物動態も腎機能障害の影響をほとんど受けないため通常量で継続できる。NSAIDは腎血流を低下させるため、腎機能低下時には減量・中止の対象となる。",
+      "sourceIds": [
+        "SRC5",
+        "SRC4"
+      ],
+      "topic": "カルシウム拮抗薬 vs NSAID"
+    },
+    {
+      "points": "低体重・低筋肉量の高齢者では、血清クレアチニンが低めに出るためクレアチニンに基づく推算値が真の腎機能を過大評価しうる。血清クレアチニン値そのものが正常範囲でも、腎機能が低下していることがある点に注意が必要である。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "血清クレアチニン値 vs 真の腎機能"
+    },
+    {
+      "points": "脱水は腎血流低下の素因となり、NSAIDはプロスタグランジン依存性の代償的な腎血管拡張を阻害する。両者が重なると急性腎障害の危険性が高まる。本例では食事摂取不能による脱水と市販NSAIDの服用が重なっている。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "脱水 vs NSAID"
+    },
+    {
+      "points": "アシクロビルはウイルスの複製を抑える病因治療であり、帯状疱疹の治療の中心となる。NSAIDは疼痛に対する対症療法であり、腎障害がある場合には避けるべき薬剤である。治療薬と対症療法薬で腎機能低下時の扱いが異なる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "帯状疱疹の抗ウイルス薬 vs 対症療法としてのNSAID"
+    },
+    {
+      "points": "利尿薬とACE阻害薬またはARBにNSAIDを加えた3剤併用では、急性腎障害の発生率が上昇することが大規模データで示されている。ただし本例の併用薬はカルシウム拮抗薬・抗血小板薬・スタチンであり、この3剤併用の構図そのものは当てはまらない。",
+      "sourceIds": [
+        "SRC7"
+      ],
+      "topic": "triple whammy vs 本例の併用薬"
+    },
+    {
+      "points": "減量すべき薬剤はNSAIDとアシクロビルの2つである。スタチン・抗血小板薬・カルシウム拮抗薬は腎機能に応じた減量の対象ではなく、通常量で継続する。減量の要否は薬剤ごとの排泄経路と添付文書の規定で決まる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC5",
+        "SRC6"
+      ],
+      "topic": "減量すべき薬剤 vs 通常量で継続する薬剤"
+    },
+    {
+      "points": "腎機能が低下している時点では低下した腎機能に合わせた用量で開始し、腎機能が回復すれば用量を再評価する。投与開始時の一度きりの判断ではなく、腎機能の推移に応じた見直しが必要である。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "開始時の用量調整 vs 回復後の再評価"
+    }
+  ],
+  "eraConsiderations": [
+    "第114回（2020年）出題時、アシクロビルの腎機能別用量調整とNSAIDの腎障害に関する知見は既に添付文書とガイドラインに確立しており、本問の正答の枠組みは現在も変わらない。",
+    "KDIGO 2024 CKDガイドラインや日本腎臓病薬物療法学会の投与量一覧2025年改訂版は第114回出題後の文書だが、NSAIDを腎機能低下時に避けることやアシクロビルの腎機能別減量という原則自体は出題時から一貫している。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "腎機能低下時に最も注意の必要な薬剤投与量一覧（2025年改訂 38版）",
+      "url": "https://jsnp.org/files/dosage_recommendations_38.pdf",
+      "publisher": "日本腎臓病薬物療法学会",
+      "kind": "guideline",
+      "points": "腎機能低下時に最も注意の必要な薬剤投与量一覧2025年改訂38版。アシクロビルを含む多数の薬剤の腎機能別投与量、eCCrによる評価、筋肉量が極端に少ない患者での推算値の過大評価への注意を記載"
+    },
+    {
+      "id": "SRC2",
+      "title": "Acyclovir Tablets, USP — Prescribing Information",
+      "url": "https://fda.report/DailyMed/8fdabab2-bc93-48ab-9c13-d22ec90fdcfc",
+      "publisher": "U.S. Food and Drug Administration (DailyMed)",
+      "kind": "official",
+      "points": "帯状疱疹に対する経口アシクロビル800 mg 1日5回、7から10日間の用量、腎機能障害時の経口・静注の用量調整表、血液透析時の注意を記載するFDA添付文書"
+    },
+    {
+      "id": "SRC3",
+      "title": "医療用医薬品：ゾビラックス（アシクロビル）添付文書",
+      "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00005876",
+      "publisher": "KEGG MEDICUS（日本医薬情報センター添付文書情報）",
+      "kind": "official",
+      "points": "ゾビラックス（アシクロビル）の日本の添付文書。腎機能障害患者・高齢者での投与間隔の調節、曝露量増加時の精神神経症状と腎機能障害のリスク、脱水時の水分補給、過量投与時の腎不全を記載"
+    },
+    {
+      "id": "SRC4",
+      "title": "Clinical Reference for CKD: Medication Management and Dosing (2025 VA/DoD CKD Clinical Practice Guideline)",
+      "url": "https://healthquality.va.gov/HEALTHQUALITY/guidelines/CD/ckd/CKDCST04ClinicalReferenceforCKDMedicationDosingandManagementFinalDraft508Compliant.pdf",
+      "publisher": "U.S. Department of Veterans Affairs / Department of Defense",
+      "kind": "guideline",
+      "points": "CKDの薬剤管理と投与量に関するVA/DoD臨床リファレンス。eGFR別の投与量調整、G4（15から29）の区分、CKDステージ3から5でのNSAIDへの注意、市販NSAIDの使用歴確認、KDIGO 2024の引用を含む"
+    },
+    {
+      "id": "SRC5",
+      "title": "Amlodipine and Atorvastatin Tablets — Highlights of Prescribing Information",
+      "url": "https://labeling.pfizer.com/ShowLabeling.aspx?id=16892",
+      "publisher": "Pfizer (U.S. Prescribing Information)",
+      "kind": "official",
+      "points": "アムロジピンは腎機能障害で薬物動態がほとんど変わらず通常開始用量可、アトルバスタチンは腎機能障害で血漿中濃度に影響がなく用量調整不要、腎機能障害はミオパチー・横紋筋融解症の危険因子であることを記載するFDA添付文書"
+    },
+    {
+      "id": "SRC6",
+      "title": "Clopidogrel Bisulfate Tablets — Prescribing Information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ab32a331-2cea-453b-bba1-5451d38edd73&version=1",
+      "publisher": "U.S. Food and Drug Administration (DailyMed)",
+      "kind": "official",
+      "points": "クロピドグレルのFDA添付文書。腎機能障害での用量調整の規定がなく、中等度・高度腎機能障害での使用経験は限られること、高度腎機能障害でADP誘発血小板凝集抑制が約25パーセント低下することを記載"
+    },
+    {
+      "id": "SRC7",
+      "title": "Concurrent use of diuretics, angiotensin converting enzyme inhibitors, and angiotensin receptor blockers with non-steroidal anti-inflammatory drugs and risk of acute kidney injury: nested case-control study (Lapi et al., BMJ 2013;346:e8525)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23299844/",
+      "publisher": "BMJ",
+      "kind": "primary",
+      "points": "利尿薬とACE阻害薬またはARBにNSAIDを加えた3剤併用が急性腎障害の発生率を高めることを示した大規模ネステッド・ケースコントロール研究。3剤併用の率比1.31、開始30日以内は1.82、2剤併用では明らかな上昇なし"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-19)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

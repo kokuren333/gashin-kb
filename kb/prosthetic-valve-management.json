@@ -1,0 +1,536 @@
+{
+  "conceptId": "prosthetic-valve-management",
+  "nameJa": "人工弁の管理",
+  "nameEn": "Prosthetic valve management",
+  "questionIds": [
+    "medical-111-A-015",
+    "medical-112-D-019",
+    "medical-115-F-047"
+  ],
+  "sections": [
+    {
+      "type": "definition_and_types",
+      "title": "人工弁の種類と特徴",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "人工弁には機械弁と生体弁があり、機械弁は熱分解炭素製の二葉弁が現在の主流で、ほぼ生涯にわたり構造的に耐久する一方、血栓原性が高い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "生体弁はブタ大動脈弁組織またはウシ心膜をグルタルアルデヒド固定したもので、自己弁に近い血行動態を示し、長期抗凝固を要しないが、時間とともに構造的劣化を起こす。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "生体弁の構造的劣化は若年者ほど速く、僧帽弁位では大動脈弁位より進行しやすい。劣化の機序は弁尖の石灰化と非石灰化性の組織変性である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "人工弁置換術は根治術ではなく、人工弁に関連する新たな合併症を伴う治療である。弁置換後も人工弁機能不全、血栓塞栓症、感染性心内膜炎などの長期フォローが必要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "valve_selection",
+      "title": "機械弁と生体弁の選択",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "弁の選択は年齢、余命、抗凝固の可否と負担、再手術リスク、患者の価値観を踏まえた共有意思決定で行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "2020年ACC/AHAガイドラインでは、機械弁は50歳未満で合理的、生体弁は65歳超で合理的とされ、50〜65歳は個別化するとされている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "2025年ESC/EACTSガイドラインでは、大動脈弁位で60歳未満、僧帽弁位で65歳未満に機械弁を、大動脈弁位で65歳超、僧帽弁位で70歳超に生体弁を推奨している。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "抗凝固が禁忌・管理困難・希望されない場合や妊娠を希望する場合は、年齢にかかわらず生体弁が選ばれる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "anticoagulation_targets",
+      "title": "機械弁の抗凝固療法とPT-INR目標",
+      "statements": [
+        {
+          "id": "C9",
+          "text": "2020年ACC/AHAガイドラインは、機械弁を有する全患者にビタミンK拮抗薬による抗凝固療法を推奨している。推奨クラスIである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "目標PT-INRは、危険因子のない二葉弁・現行型の大動脈弁位で2.5、僧帽弁位および危険因子のある大動脈弁位で3.0である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "日本循環器学会2020年ガイドラインでは、機械弁の目標PT-INRは大動脈弁位2.0〜2.5、塞栓症リスクのある大動脈弁位2.0〜3.0、僧帽弁位2.0〜3.0とされている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "機械弁の抗凝固療法は生涯継続する。心房細動が消失しても、カテーテルアブレーションで洞調律に復帰しても、機械弁自体が抗凝固の適応であり続ける。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "治療域のPT-INRが維持されている機械弁患者に心房細動が新たに出現した場合、抗凝固療法の継続が適切であり、ヘパリンの追加やビタミンKによる中和は不要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "doac_contraindication",
+      "title": "DOACの禁忌",
+      "statements": [
+        {
+          "id": "C14",
+          "text": "機械弁患者にDOACを使用してはならない。2020年ACC/AHAガイドラインでは推奨クラスIII（有害）とされている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "RE-ALIGN試験では、ダビガトラン群で脳卒中が5%とワルファリン群の0%を上回り、弁血栓症や重大出血も多く、試験は早期中止され、ダビガトランは機械弁に禁忌となった。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "生体弁置換術後3か月以降の心房細動にはDOACを使用できる場合があるが、機械弁では適応外である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "ie_prophylaxis",
+      "title": "感染性心内膜炎と予防投与",
+      "statements": [
+        {
+          "id": "C17",
+          "text": "人工弁は感染性心内膜炎の高リスク条件であり、人工弁心内膜炎は自己弁心内膜炎より死亡率が高く、治療後の合併症も多い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "機械弁の方が生体弁より感染が起こりにくいという根拠はなく、両者とも人工弁心内膜炎のリスクを有する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "歯肉操作や歯根尖部操作、口腔粘膜穿孔を伴う歯科処置の前に、人工弁患者には抗菌薬の予防投与が推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "予防投与はアモキシシリン2gを処置30〜60分前に単回経口投与するのが標準で、クリンダマイシンは2021年のAHA声明で推奨から外された。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "valve_dysfunction",
+      "title": "人工弁機能不全の診断",
+      "statements": [
+        {
+          "id": "C21",
+          "text": "人工弁機能不全の原因は、血栓弁、パンヌス形成、構造的劣化、弁周囲逆流、感染性心内膜炎、患者-人工弁不適合に分けられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "血栓弁は抗凝固不足で起こりやすく、急な発症と経弁圧較差の上昇を来し、抗凝固療法で改善しうる可逆的な合併症である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "パンヌスは人工弁を包む線維血管性組織の増殖で、置換後数年して緩徐に進行し、血栓溶解は無効で再手術を要する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "血栓とパンヌスの鑑別には心エコーと心臓CTが用いられ、CTでは血栓は低吸収、パンヌスは高吸収を示し、145HU前後が目安とされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "人工弁機能不全の一次評価は経胸壁心エコーで、経弁平均圧較差が基準値から50%超または10mmHg超上昇した場合は閉塞を疑う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pregnancy_management",
+      "title": "妊娠時の管理",
+      "statements": [
+        {
+          "id": "C26",
+          "text": "機械弁を有する女性の妊娠は母体死亡1〜4%、重篤事象40%以上とされ、一般に妊娠は勧められない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "ワルファリンは胎盤を通過し、妊娠6〜12週の曝露で鼻骨低形成や点状軟骨異形成などのワルファリン胎芽症を起こす。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "1日ワルファリン量5mg以下では胎児異常の頻度は低く、5mg超では高くなるという用量依存性が報告されている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "妊娠中の機械弁管理はワルファリン継続と低分子ヘパリンへの切替えのいずれも母児へのリスクを伴い、専門チームによる個別化された管理と分娩前のヘパリンへの切替えが必要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "perioperative_followup",
+      "title": "周術期管理とフォローアップ",
+      "statements": [
+        {
+          "id": "C30",
+          "text": "抜歯などの出血リスクが低く止血が容易な小処置では、治療域のPT-INRを維持したままワルファリン継続下で施行できる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "大手術ではワルファリンを術前4日以上休薬しPT-INRを1.5未満とし、術後24時間以内に再開する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "ブリッジングは血栓塞栓リスクの高い例に限定し、危険因子のない新世代の二葉弁大動脈弁位ではブリッジングなしで休薬できる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "人工弁患者は定期的な心エコーによる弁機能評価とPT-INRモニタリングによるフォローアップを受ける。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "機械弁は熱分解炭素製でほぼ生涯耐久するが、血栓原性が高く生涯のワルファリンが必須である。生体弁はブタ大動脈弁組織またはウシ心膜製で長期抗凝固を要しないが、構造的劣化により10〜20年程度で再置換を要することがある。若年者では機械弁、高齢者では生体弁が選ばれやすい。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ],
+      "topic": "機械弁 vs 生体弁"
+    },
+    {
+      "points": "血栓弁は抗凝固不足で起こりやすく、急な発症と経弁圧較差の上昇を来し、抗凝固療法で改善しうる可逆的な合併症である。パンヌスは人工弁を包む線維血管性組織の増殖で、置換後数年して緩徐に進行し、血栓溶解は無効で再手術を要する。両者は合併することもあり、CTの吸収値（血栓は低吸収、パンヌスは高吸収）が鑑別に有用である。",
+      "sourceIds": [
+        "SRC5",
+        "SRC8"
+      ],
+      "topic": "血栓弁 vs パンヌス形成"
+    },
+    {
+      "points": "構造的劣化は生体弁の弁尖の石灰化・断裂による進行性の機能不全で、植込み時には存在しない異常が経時的に出現する。患者-人工弁不適合は植込み時から有効弁口面積が体格に対して小さく、術直後から持続的に高較差を示す。劣化は進行性、患者-人工弁不適合は術直後から一定である点で区別される。",
+      "sourceIds": [
+        "SRC5",
+        "SRC6"
+      ],
+      "topic": "構造的劣化 vs 患者-人工弁不適合"
+    },
+    {
+      "points": "人工弁心内膜炎は自己弁心内膜炎より死亡率が高く、治療後の合併症も多い。人工弁では弁周囲膿瘍や弁離開などの弁周囲合併症を来しやすく、抗菌薬単独では治癒しにくいことが多い。自己弁心内膜炎では弁尖の疣贅と逆流が中心で、人工弁ほど弁周囲病変の頻度は高くない。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5"
+      ],
+      "topic": "人工弁心内膜炎 vs 自己弁心内膜炎"
+    },
+    {
+      "points": "早期人工弁心内膜炎は術後60日以内に発症し、ブドウ球菌などの術中汚染によるものが多く、弁周囲膿瘍を伴いやすい。晩期人工弁心内膜炎は術後60日以降に発症し、レンサ球菌などの菌血症によるものが多く、自己弁心内膜炎に近い病像をとる。両者で原因菌と治療方針が異なる。",
+      "sourceIds": [
+        "SRC5",
+        "SRC6"
+      ],
+      "topic": "早期 vs 晩期人工弁心内膜炎"
+    },
+    {
+      "points": "閉塞性血栓弁は弁開放制限により狭窄・逆流の血行動態異常と心不全・心原性ショックを来し、緊急の再手術または血栓溶解を要する。非閉塞性血栓弁は血行動態への影響が小さく無症状のこともあり、抗凝固の最適化で経過をみることができる。閉塞の有無と血行動態の安定性が治療選択を分ける。",
+      "sourceIds": [
+        "SRC5",
+        "SRC8"
+      ],
+      "topic": "閉塞性 vs 非閉塞性血栓弁"
+    },
+    {
+      "points": "機械弁ではワルファリンが唯一の経口抗凝固薬で、生涯継続する。DOACはRE-ALIGN試験で血栓塞栓症と出血の増加が示され禁忌である。アスピリン単独では機械弁の血栓予防は不十分で、ワルファリンの代替にはならない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC7"
+      ],
+      "topic": "ワルファリン vs DOAC・アスピリン（機械弁）"
+    },
+    {
+      "points": "生体弁置換術後3か月以降に心房細動を合併した場合、DOACを使用できる場合がある。機械弁を有する心房細動ではDOACは禁忌で、ワルファリンが必須である。同じ心房細動でも人工弁の種類で抗凝固薬の選択が正反対になる。",
+      "sourceIds": [
+        "SRC6",
+        "SRC7"
+      ],
+      "topic": "生体弁術後の心房細動 vs 機械弁の心房細動"
+    },
+    {
+      "points": "抜歯などの出血リスクが低く止血が容易な小処置では、治療域のPT-INRを維持したままワルファリン継続下で施行できる。大手術ではワルファリンを術前4〜5日間休薬しPT-INRを1.5未満とし、術後に再開する。処置の出血リスクで継続と休薬を使い分ける。",
+      "sourceIds": [
+        "SRC2",
+        "SRC6"
+      ],
+      "topic": "小処置でのワルファリン継続 vs 大手術での休薬"
+    },
+    {
+      "points": "妊娠中の機械弁管理では、ワルファリン継続は母体の血栓予防に最も有効だが胎児への催奇形性と出血のリスクがある。低分子ヘパリンは胎盤を通過せず胎児には安全だが、母体の弁血栓症リスクが高まる。いずれの方法も母児双方のリスクを伴い、完全な方法は存在しない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC5"
+      ],
+      "topic": "妊娠時のワルファリン継続 vs 低分子ヘパリンへの切替え"
+    },
+    {
+      "points": "弁形成術では自己弁を温存し、人工弁輪などの修復材料を用いる。弁置換術と異なり、機械弁のような生涯のワルファリンは不要で、術後3か月間の抗凝固で済むことが多い。ただし弁形成術後の人工弁輪も感染性心内膜炎の予防投与の対象となる。",
+      "sourceIds": [
+        "SRC4",
+        "SRC6"
+      ],
+      "topic": "弁置換術 vs 弁形成術"
+    },
+    {
+      "points": "人工弁機能不全による高較差は、弁尖運動制限や弁口狭小化による真の閉塞で、経時的に進行し、他のエコー指標の異常を伴う。高拍出状態（発熱、貧血、甲状腺機能亢進症など）による較差上昇は流量増加によるもので、弁自体は正常であり、原因の是正で較差は正常化する。較差のみで閉塞と診断してはならない。",
+      "sourceIds": [
+        "SRC5",
+        "SRC6"
+      ],
+      "topic": "人工弁閉塞による高較差 vs 高拍出状態による較差上昇"
+    },
+    {
+      "points": "TAVI後の抗血栓療法は、他の適応がなければ生涯の抗血小板薬単剤が基本で、定常的な抗凝固や2剤併用は推奨されない。外科的生体弁置換後は術後3〜6か月のワルファリンが推奨される場合があり、その後は抗血小板薬単剤となる。いずれも長期抗凝固は不要だが、術後早期の管理が異なる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ],
+      "topic": "TAVI後 vs 外科生体弁置換後の抗血栓療法"
+    },
+    {
+      "points": "人工弁血栓症は弁尖や弁輪に付着する血栓で、抗凝固不足と関連し、抗凝固療法で縮小・消失しうる。感染性心内膜炎の疣贅は弁尖に付着する感染性組織で、発熱、炎症反応、血液培養陽性を伴い、抗菌薬治療が必要である。発熱の有無と培養結果が鑑別の鍵になる。",
+      "sourceIds": [
+        "SRC5",
+        "SRC8"
+      ],
+      "topic": "人工弁血栓症 vs 感染性心内膜炎の疣贅"
+    }
+  ],
+  "eraConsiderations": [
+    "2020年ACC/AHA弁膜症ガイドラインと2020年日本循環器学会弁膜症治療ガイドラインが人工弁管理の骨格をなす。第111回（2017年）、第112回（2018年）、第115回（2021年）の出題時点でも、機械弁の生涯ワルファリンとDOAC禁忌、抜歯前の抗菌薬予防投与は確立した内容である。",
+    "2021年のAHA声明で、感染性心内膜炎の歯科予防投与からクリンダマイシンが外された。アモキシシリン2gの単回投与という基本は2007年から変わっていない。",
+    "2025年のESC/EACTS弁膜症ガイドラインで弁選択の年齢閾値が引き上げられ、大動脈弁位では60歳未満に機械弁、65歳超に生体弁が推奨されるようになった。INR目標も弁の血栓原性と患者の危険因子で細分化された。",
+    "2013年のRE-ALIGN試験の早期中止以降、機械弁へのDOACは禁忌とされ、2023年のPROACT Xa試験でもアピキサバンは血栓塞栓症の増加で早期中止された。",
+    "日本循環器学会2020年ガイドラインでは機械弁の目標PT-INRが欧米よりやや低めに設定されており、大動脈弁位2.0〜2.5、僧帽弁位2.0〜3.0とされている。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33332150/",
+      "publisher": "American College of Cardiology / American Heart Association (Circulation 2021;143:e72-e227)",
+      "kind": "guideline",
+      "points": "2020年ACC/AHA弁膜症ガイドライン。機械弁を有する全患者へのビタミンK拮抗薬を推奨クラスI、DOACを推奨クラスIII（有害）とする。目標PT-INRは危険因子のない二葉弁・現行型大動脈弁位で2.5、僧帽弁位および危険因子のある大動脈弁位で3.0。機械弁は50歳未満で合理的、生体弁は65歳超で合理的。"
+    },
+    {
+      "id": "SRC2",
+      "title": "2020年改訂版 弁膜症治療のガイドライン",
+      "url": "https://www.j-circ.or.jp/cms/wp-content/uploads/2020/04/JCS2020_Izumi_Eishi.pdf",
+      "publisher": "日本循環器学会ほか",
+      "kind": "guideline",
+      "points": "日本循環器学会2020年改訂版弁膜症治療ガイドライン。機械弁の目標PT-INRは大動脈弁位2.0〜2.5、塞栓症リスクのある大動脈弁位2.0〜3.0、僧帽弁位2.0〜3.0。生体弁術後3〜6か月のワルファリン（PT-INR 2.0〜2.5）。抜歯はワルファリン継続下で施行可能。弁膜症性心房細動はワルファリンPT-INR 2.0〜3.0でDOACは推奨クラスIII。機械弁妊娠の母体死亡1〜4%、重篤事象40%以上、ワルファリン胎児異常の用量依存性（5mg/日）。"
+    },
+    {
+      "id": "SRC3",
+      "title": "2025 ESC/EACTS Guidelines for the management of valvular heart disease",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40878295/",
+      "publisher": "European Society of Cardiology / EACTS (European Heart Journal 2025;46:4635-4736)",
+      "kind": "guideline",
+      "points": "2025年ESC/EACTS弁膜症ガイドライン。機械弁の年齢基準は大動脈弁位60歳未満、僧帽弁位65歳未満。生体弁は大動脈弁位65歳超、僧帽弁位70歳超。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Prevention of Viridans Group Streptococcal Infective Endocarditis: A Scientific Statement From the American Heart Association",
+      "url": "https://mss.apps.dental.upenn.edu/guidelines/infective-endocarditis-prophylaxis",
+      "publisher": "American Heart Association (Circulation 2021;143:e963-e978) — University of Pennsylvania要約ページ",
+      "kind": "guideline",
+      "points": "AHA 2021年声明（2007年推奨の再確認）。人工弁を含む最高リスク条件の患者で、歯肉操作・歯根尖部操作・口腔粘膜穿孔を伴う歯科処置の前に抗菌薬予防投与が妥当。標準はアモキシシリン2gを処置30〜60分前に単回経口投与。クリンダマイシンは推奨から外された。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Prosthetic heart valves: Part 4 – Complications and dysfunction, pregnancy",
+      "url": "https://www.escardio.org/Journals/E-Journal-of-Cardiology-Practice/Volume-20/prosthetic-heart-valves-part-4-complications-and-dysfunction-pregnancy",
+      "publisher": "European Society of Cardiology (E-Journal of Cardiology Practice)",
+      "kind": "review",
+      "points": "ESC E-Journal of Cardiology Practiceの人工弁ミニシリーズ第4部。構造的劣化、血栓弁、パンヌス、弁周囲逆流、溶血、人工弁心内膜炎を解説。血栓弁は抗凝固で改善しうる可逆的合併症、パンヌスは数年後の緩徐進行で再手術を要する。人工弁心内膜炎は自己弁より死亡率が高い。妊娠時の抗凝固の課題も解説。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Prosthetic Valves and Anticoagulation",
+      "url": "https://www.cardiacsurgery.org.uk/prosthetic-valves.html",
+      "publisher": "Society for Cardiothoracic Surgery in Great Britain and Ireland",
+      "kind": "reference",
+      "points": "英国心臓外科学会の人工弁解説。機械弁は生涯耐久するが生涯VKAを要し、生体弁は構造的劣化を起こす。ESC 2025のINR目標と年齢基準、RE-ALIGNとPROACT XaによるDOAC禁忌、周術期のワルファリン休薬（術前4日以上、PT-INR 1.5未満、術後24時間以内再開）、弁機能不全の治療をまとめる。"
+    },
+    {
+      "id": "SRC7",
+      "title": "DOACs in Mechanical and Bioprosthetic Heart Valves: A Narrative Review of Emerging Data and Future Directions",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9163724/",
+      "publisher": "Journal of Cardiovascular Pharmacology and Therapeutics (PMC)",
+      "kind": "journal",
+      "points": "人工弁におけるDOACの総説。RE-ALIGN試験は252例をダビガトラン対ワルファリンに無作為化し、12週で脳卒中・出血の増加のため早期中止された。ダビガトランは機械弁に禁忌。生体弁術後3か月以降の心房細動にはDOACが選択肢になる。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Prosthetic valve thrombosis",
+      "url": "https://radiopaedia.org/articles/prosthetic-valve-thrombosis?iframe=true&lang=gb",
+      "publisher": "Radiopaedia.org",
+      "kind": "reference",
+      "points": "人工弁血栓症の画像総説。血栓弁は機械弁・僧帽弁位・右心系で多く、抗凝固不足が危険因子。心エコーが第一選択で、CTの低吸収弁尖肥厚と弁運動制限が診断の鍵。パンヌスは高吸収（145HU前後が目安）で緩徐進行し、血栓溶解は無効。"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; 2026-12-19)",
+  "researchedAt": "2026-12-19T02:41:00+09:00",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

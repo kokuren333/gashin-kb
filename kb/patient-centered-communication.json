@@ -1,0 +1,530 @@
+{
+  "conceptId": "patient-centered-communication",
+  "nameJa": "患者中心の医療と医療面接",
+  "nameEn": "Patient-Centered Care and Medical Interviewing",
+  "questionIds": [
+    "medical-111-F-026",
+    "medical-111-F-027",
+    "medical-111-H-029",
+    "medical-112-B-016",
+    "medical-112-B-042",
+    "medical-113-B-025",
+    "medical-113-B-040",
+    "medical-113-B-046",
+    "medical-115-E-049",
+    "medical-118-B-026",
+    "medical-120-E-013"
+  ],
+  "sections": [
+    {
+      "type": "definition_principles",
+      "title": "患者中心の医療の原則",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "患者中心の医療は、疾患（disease）の医学的評価と並行して、患者が体験する病い（illness）――感情、解釈、生活への影響、医療への期待――を探り、全人的に理解し、共通の理解基盤（問題・目標・役割）を見出して患者と臨床家の関係を強化する臨床技法である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "日本の医療法は、医療を生命の尊重と個人の尊厳の保持を旨とし、医療の担い手と医療を受ける者との信頼関係に基づき、医療を受ける者の意向を十分に尊重して提供されるべきものと定める（第1条の2）。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "医療法第1条の4第2項は、医師・看護師など医療の担い手が医療を提供するに当たり適切な説明を行い、医療を受ける者の理解を得るよう努めることを求める。説明は一方的な情報伝達ではなく、理解の確認までを含む。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "患者中心の実践には、患者の意向の確認、感情への配慮、対立の解消、パートナーシップの構築が含まれる。患者からの質問を制止することは、意向確認と理解獲得の両方に反し、患者中心の医療に反する。医学教育モデル・コア・カリキュラムでもコミュニケーションと多職種連携は医師の資質・能力として位置づけられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC6",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "患者が「患者中心だった」と知覚すること、とくに共通の理解基盤に到達したと感じることは、不快感・心配の回復、情緒的健康の改善、検査・紹介の減少と関連した（Stewartら、家庭医39名・患者315名の観察コホート）。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "explanatory_model_ice_fife",
+      "title": "解釈モデル・ICE・FIFE",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "解釈モデル（explanatory model、Kleinman）は、患者が病いの原因、発症の理由、病態、重症度と経過、望む治療、治療に期待する結果、病いがもたらした主たる問題、最も恐れることをどう理解しているかという枠組みである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "解釈モデルを尋ねる典型的な質問は「原因は何だと思いますか」「何が一番心配ですか」「どんな治療を望みますか」である。受診経路の確認、家族の考えの聴取、医師の提案への同意確認は、解釈モデルそのものを尋ねる質問ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "ICEは患者の考え（Ideas：原因の解釈）、心配（Concerns：恐れていること）、期待（Expectations：受診で得たいこと）を探る枠組みで、Calgary-Cambridgeガイドでは患者の視点の理解として、生活への影響（effects）とともに明示される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "FIFEは感情（Feelings）、解釈（Ideas）、生活機能への影響（Function）、期待（Expectations）の頭字語で、ICEに感情と生活への影響を加えた病い体験の探り方である。家族歴や受診を勧めた人物は背景情報であって解釈モデルではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "解釈モデルは医学的に誤っていても患者の受療行動・服薬・検査希望を駆動する。医師の説明は、患者の解釈と心配に合わせて調整して初めて届くため、まず引き出してから説明する順序が重要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "「まだ糖尿病なのですかね」「心臓が悪いとは知らなかった」のような発言は、患者の理解と医師の説明の間にずれがあるサインである。責めたり専門用語で押し切ったりせず、「どのようにご理解されていますか」と開かれた質問で現在の理解を確認するのが第一歩になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4",
+            "SRC9"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "interview_structure_skills",
+      "title": "医療面接の構造と技法",
+      "statements": [
+        {
+          "id": "C12",
+          "text": "Calgary-Cambridgeガイドは面接を、開始（ラポール形成と受診理由の同定）、情報収集、身体診察、説明と計画、終了の5課題と、全体を通る構造化・関係構築の2つの流れで構成する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "面接の開始では開かれた質問で患者の問題を引き出し、遮らずに聞き、他にないか確認して、患者と医師双方の必要を踏まえて議題（agenda）を交渉する。質問の制止はこの構造に反する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "情報収集では開かれた質問から閉じた質問へ移行し、遮らずに聞き、促し・沈黙・言い換え・要約で応答を助け、言語的・非言語的手がかり（cue）を拾って確認し、専門用語を避けるか説明する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "説明は情報を小さく区切って伝え（chunk and check）、理解を確認しながら進める。確認は「わかりましたか」ではなく、患者に自分の言葉で言い直してもらうティーチバックが推奨される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "家族からの情報聴取は有用だが、本人の解釈モデルの代わりにはならない。家族の考えを聞く質問と、患者本人の原因解釈を聞く質問は区別される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "shared_decision_making_motivation",
+      "title": "共同意思決定と行動変容への働きかけ",
+      "statements": [
+        {
+          "id": "C17",
+          "text": "共同意思決定（shared decision making）は、患者と医療者が協働してケアについて共同の決定に至る過程であり、一回きりの出来事ではなく継続的な過程として扱う。リスク・利益・帰結はその人の生活と大切にしていることの文脈で話し合う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "動機づけ面接（motivational interviewing）は、共感を表し、患者自身の変化の理由と決意を引き出す、患者中心カウンセリングに由来する協働的アプローチである。核となる技能は開かれた質問、肯定、反映的傾聴、要約（OARS）である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "治療を拒む・守れない患者に対しては、脅し、非難、受診拒否の通告ではなく、拒む理由、治療の目標、実践可能な方法、現状が続いた場合への本人の見通しを尋ねることが、意向確認と動機づけの両面で適切である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "糖尿病ケアの標準は、人中心で文化に配慮し強みに基づく言葉と積極的傾聴を用い、本人の意向と信念を引き出し、リテラシーやケアへの障壁を評価するコミュニケーションを求める。「ノンコンプライアンス」と責める枠組みは自己管理の主体である本人の役割と相容れない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "禁煙や通院を義務付け・強制することは自律性の支持に反し、反発を招きやすい。多疾患で通院が滞る高齢者では、日常的な診療を総合的かつ継続的に担うかかりつけ医への紹介と定期受診の勧めが、継続性と調整機能の観点で適切である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "かかりつけ医機能は医療法上「身近な地域における日常的な診療、疾病の予防のための措置その他の医療の提供を行う機能」と定義され、必要に応じた他施設への紹介と情報提供も医療の担い手の責務に含まれる（第1条の4第3項、第6条の3）。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "emotion_bad_news_continuity",
+      "title": "感情への応答・悪い知らせ・継続性",
+      "statements": [
+        {
+          "id": "C23",
+          "text": "悪い知らせを伝えるSPIKESは、設定（Setting）、患者の認識（Perception）、情報提供への招待（Invitation）、知識の提供（Knowledge）、感情への共感的応答（Emotion）、方略と要約（Strategy and Summary）の6段階からなる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "余命告知後に「もうどうしていいかわからない」と訴える患者には、感情を認め、孤立させず、今後を一緒に考える姿勢を示す応答が適切である。「私もわからない」「現実を受け止めて」「しっかりして」は共感とパートナーシップを欠く。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "原因が特定できず不安が残る患者では、他院へ丸投げする、家族と相談して帰宅させる、精神科へ自己受診を促すのではなく、外来通院を継続しながら意向を確認していく継続性の提示が、見捨てられ感を防ぎ信頼を保つ。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "医師個人の電話番号を渡すことは、境界を曖昧にし持続可能な連絡体制にならない。連絡方法は医療機関の体制として整え、継続受診と意向確認の約束で応えるのが適切である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conflict_demand_team",
+      "title": "対立・強い要求・チーム内コミュニケーション",
+      "statements": [
+        {
+          "id": "C27",
+          "text": "注射を強く要求し「帰らない」と訴える患者には、まずさらに詳しく話を聞き、痛みの評価、要求の背景にある解釈・心配・期待、仕事への影響を探ることが第一歩である。対立は解消の対象であって、診療拒否や警察通報で応じるものではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "患者の知らないところでプラセボ（例：5％ブドウ糖液の筋注）を用いることは、信頼を損ない患者-医師関係を害しうる。AMA倫理綱領は、患者の協力と一般的同意なしのプラセボ使用、および難しい患者をなだめるためだけのプラセボ使用を認めていない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "要求どおりにペンタゾシンを注射することは、適応の再評価なしに依存性のある薬剤の要求を強化しうる。過去の同様のエピソードは、痛みの評価と対処計画を話し合う材料であって、自動的に同じ処置を繰り返す根拠ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "チーム医療では、看護師など他職種からの気づきの共有は患者安全とケアの質の資源である。TeamSTEPPSはコミュニケーション、リーダーシップ、状況モニタリング、相互支援を核とし、SBARなどの構造化された伝達と、職種を越えた発言のしやすさを重視する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "看護師から食事摂取不足の相談を受けた医師は、防衛的・責任転嫁的な返答や性急な精神科依頼ではなく、現場で観察している看護師の意見・原因の見立てを尋ね、共有の理解基盤を作ってから対応を決めるのが適切である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC11",
+            "SRC3"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "「原因は何だと思いますか」は患者の原因解釈を引き出す解釈モデルの質問。「最初に耳鼻咽喉科を受診されたのですね」は受診経路の確認・要約であり、解釈は尋ねていない。",
+      "sourceIds": [
+        "SRC4",
+        "SRC3"
+      ],
+      "topic": "解釈モデルを尋ねる質問 vs 受診経路の確認"
+    },
+    {
+      "points": "「ご家族からも話を伺えますか」「ご主人はどう考えていると思いますか」は家族情報・家族の視点の聴取であり、患者本人の解釈モデルを尋ねる質問とは区別される。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "本人の解釈 vs 家族の考え"
+    },
+    {
+      "points": "「様子をみてはどうかと思いますが、いかがですか」は医師の計画への意向確認（共同意思決定の局面）であり、患者が症状をどう解釈しているかを引き出す質問ではない。",
+      "sourceIds": [
+        "SRC4",
+        "SRC6"
+      ],
+      "topic": "解釈モデル vs 医師の提案への同意確認"
+    },
+    {
+      "points": "「寝たきりになると家事ができなくなるため心臓の病気を心配している」は生活への影響と心配を含む解釈モデル。症状の性状、受診を勧めた友人、家族歴は背景・病歴情報である。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4"
+      ],
+      "topic": "解釈モデルを示す記述 vs 背景情報"
+    },
+    {
+      "points": "不安が残る患者に「通院を継続しながら意向を確認する」は継続性とパートナーシップの提示。他院相談・帰宅して家族と相談・精神科へ自ら相談は、いずれも責任の移転として受け取られうる。",
+      "sourceIds": [
+        "SRC5",
+        "SRC1"
+      ],
+      "topic": "継続性の提示 vs 丸投げ・自己相談の指示"
+    },
+    {
+      "points": "いつでも連絡できる安心感は重要だが、医師個人の番号は境界と持続可能性の問題がある。連絡経路は医療機関の体制として示し、継続受診の約束と組み合わせる。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "個人の電話番号 vs 機関としての連絡体制"
+    },
+    {
+      "points": "意向確認、感情への配慮、対立の解消、パートナーシップはいずれも患者中心の実践。患者からの質問の制止だけが、理解獲得と意向尊重の両方に反する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "意向確認・感情配慮・対立解消 vs 質問の制止"
+    },
+    {
+      "points": "多疾患で通院が滞る高齢者には、総合的・継続的に診て調整する担い手への集約が負担を減らす。通院歴のある全科への継続を勧めることは、滞りの原因である負担をそのまま維持する。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "かかりつけ医への紹介 vs 全診療科への継続受診の勧め"
+    },
+    {
+      "points": "禁煙外来の義務付けは強制であり反発を招く。定期受診を勧め、本人の意向と障壁を探りながら計画を共同で作るのが動機づけ面接の姿勢である。",
+      "sourceIds": [
+        "SRC7"
+      ],
+      "topic": "義務付け vs 自律性を支持する勧め"
+    },
+    {
+      "points": "強い要求の場面では、詳しく聞いて解釈・心配・期待を探ることが対立解消の入口。要求どおりの注射、プラセボ注射、診療拒否、警察通報はいずれも評価と信頼構築を欠く。",
+      "sourceIds": [
+        "SRC3",
+        "SRC10"
+      ],
+      "topic": "さらに話を聞く vs 要求への即応・拒絶"
+    },
+    {
+      "points": "ブドウ糖液を効く注射として打つことは、同意なきプラセボであり信頼を損なう。痛みの評価、説明、代替の鎮痛・対処計画の提示が倫理的にも臨床的にも適切である。",
+      "sourceIds": [
+        "SRC10"
+      ],
+      "topic": "プラセボ注射 vs 正直な説明と代替案"
+    },
+    {
+      "points": "「今後のことは一緒に考えましょう」は感情の承認とパートナーシップ。「現実を受け止めて」「しっかりして」「他院へ変わって」は感情を否認し孤立を深める。",
+      "sourceIds": [
+        "SRC8"
+      ],
+      "topic": "共感と共同作業の提示 vs 突き放し・叱咤"
+    },
+    {
+      "points": "「どのようにご理解されていますか」は現在の理解を引き出す開かれた質問。「失明しますよ」「なぜ放っておいたのですか」「左室駆出率が…」は脅し・非難・一方的な専門用語で、ずれの解消につながらない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC9"
+      ],
+      "topic": "理解の確認 vs 脅し・非難・専門用語"
+    },
+    {
+      "points": "看護師の相談に「あなたの意見はありますか」と返すことは相互支援と共有理解の構築。「私の指示が不適切だということか」「栄養士の問題」は防衛と責任転嫁で、チームの発言を萎縮させる。",
+      "sourceIds": [
+        "SRC11"
+      ],
+      "topic": "他職種の意見を尋ねる vs 防衛・責任転嫁"
+    }
+  ],
+  "eraConsiderations": [
+    "出題範囲は第111回（2017年）から第120回（2026年）で、患者中心の医療・解釈モデル・医療面接の骨格はこの期間を通じて安定している。Kleinmanの解釈モデル、Calgary-Cambridgeガイド、SPIKES（2000年）、Stewartらの患者中心性と転帰の研究（2000年）はいずれも出題開始前に確立していた。",
+    "医学教育モデル・コア・カリキュラムは平成28年度（2016年）改訂版が第111〜115回頃の前提で、令和4年度（2022年）改訂版が2024年度から活用された。患者中心の視点、コミュニケーション能力、チーム医療は両版を通じて資質・能力に位置づけられる。",
+    "NICEの共同意思決定ガイドラインNG197は2021年公表で、第111〜113回の出題時点には存在しなかった。ただし意向確認・パートナーシップという原則自体はそれ以前から患者中心の医療の中核であり、正答の方向は変わらない。",
+    "医療法第1条の2（意向の尊重）と第1条の4第2項（説明と理解の獲得）は出題期間を通じて存在した。一方、かかりつけ医機能の法定定義と報告制度は2023年の医療法改正によるもので、2025年4月から報告制度が開始された。第112回B-042（2018年）時点では制度化前であり、かかりつけ医紹介の正答は制度ではなく継続性・調整機能の原則に基づく。",
+    "糖尿病領域では「患者中心（patient-centered）」から「人中心（person-centered）」への用語の移行と、強みに基づく言葉・非難しない姿勢の明示が進んだ。ADA Standards of Careは毎年更新されるため、引用時は版を明示する必要がある。",
+    "動機づけ面接は第3版（2013年）の枠組み（パートナーシップ、受容、思いやり、引き出し）がSAMHSAの実践指針の基礎であり、その後第4版（2023年）が出たが、開かれた質問・反映的傾聴・自律性支持という本問群の判定基準は変わっていない。",
+    "プラセボの倫理的扱い（同意なき使用と、難しい患者をなだめるためだけの使用の禁止）はAMA倫理綱領で出題期間を通じて一貫しており、第113回B-025のブドウ糖液筋注が不適切である根拠は現在も同じである。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "医療法（昭和二十三年法律第二百五号）第1条の2・第1条の4・第6条の3",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=80090000&dataType=0&pageNo=1",
+      "publisher": "厚生労働省（法令データベース）",
+      "kind": "official",
+      "points": "医療は信頼関係に基づき意向を十分に尊重して提供される（第1条の2）、適切な説明を行い理解を得るよう努める（第1条の4第2項）、必要に応じた紹介と情報提供（同第3項）、かかりつけ医機能の定義（第6条の3）"
+    },
+    {
+      "id": "SRC2",
+      "title": "医学教育モデル・コア・カリキュラムの次期改訂に向けた調査・研究報告書",
+      "url": "https://www.mext.go.jp/content/20230601_mxt_igaku-000030162_2.pdf",
+      "publisher": "文部科学省",
+      "kind": "official",
+      "points": "令和4年度改訂に向けた調査研究の記録。コミュニケーション、総合、多職種連携などの資質・能力と医療面接を題材にした学修方略の検討"
+    },
+    {
+      "id": "SRC3",
+      "title": "The Calgary-Cambridge Guide to the Medical Interview – Communication Process",
+      "url": "https://cumming.ucalgary.ca/sites/default/files/teams/6/learners%20in%20difficulty/Resources%20for%20PD/The%20Calgary-Cambridge%20Guide%20to%20the%20Medical%20Interview.pdf",
+      "publisher": "University of Calgary, Cumming School of Medicine",
+      "kind": "society",
+      "points": "開始・情報収集・説明と計画・終了の構造、開かれた質問、遮らない傾聴、要約、患者の考え・心配・期待・生活への影響の探索、議題の交渉"
+    },
+    {
+      "id": "SRC4",
+      "title": "The Arthur Kleinman Explanatory Model",
+      "url": "https://www.ceh.org.au/the-arthur-kleinman-explanatory-model/",
+      "publisher": "Centre for Culture, Equity & Health",
+      "kind": "official",
+      "points": "解釈モデルの8つの質問（原因、病名、発症理由、病態理解、重症度と心配、望む治療と期待する結果、主たる問題、最も恐れること）と、説明を患者の心配に合わせる意義"
+    },
+    {
+      "id": "SRC5",
+      "title": "Stewart M et al. The Impact of Patient-Centered Care on Outcomes. J Fam Pract 2000;49:796-804",
+      "url": "https://www.mdedge.com/familymedicine/article/60893/impact-patient-centered-care-outcomes/page/0/3",
+      "publisher": "MDedge / The Journal of Family Practice",
+      "kind": "primary",
+      "points": "患者中心と知覚された受診、とくに共通の理解基盤への到達が、回復・情緒的健康の改善と検査・紹介の減少に関連した観察コホート"
+    },
+    {
+      "id": "SRC6",
+      "title": "Shared decision making (NICE guideline NG197) – Recommendations",
+      "url": "https://www.nice.org.uk/guidance/ng197/chapter/recommendations",
+      "publisher": "National Institute for Health and Care Excellence",
+      "kind": "guideline",
+      "points": "共同意思決定は協働して共同の決定に至る過程、リスク・利益は本人の生活と価値観の文脈で話す、chunk and checkとティーチバック、three-talk model"
+    },
+    {
+      "id": "SRC7",
+      "title": "Using Motivational Interviewing in Substance Use Disorder Treatment (SAMHSA Advisory, based on TIP 35)",
+      "url": "https://www.samhsa.gov/sites/default/files/PEP20-02-02-014.pdf",
+      "publisher": "Substance Abuse and Mental Health Services Administration",
+      "kind": "guideline",
+      "points": "動機づけ面接は共感を表し変化の理由と決意を引き出す協働的アプローチ、パートナーシップ・受容（自律性支持を含む）・思いやり・引き出し、OARS（開かれた質問・肯定・反映的傾聴・要約）"
+    },
+    {
+      "id": "SRC8",
+      "title": "SPIKES protocol for breaking bad news (adapted from Baile W et al. The Oncologist 2000;5:302-311)",
+      "url": "https://ubccpd.ca/sites/default/files/documents/SPIKES_Protocol_for_Breaking_Bad_News.pdf",
+      "publisher": "UBC Continuing Professional Development",
+      "kind": "society",
+      "points": "設定、患者の認識、情報提供への招待、知識の提供、感情への共感的応答、方略と要約の6段階。感情を同定し原因と結びつけて応答する"
+    },
+    {
+      "id": "SRC9",
+      "title": "4. Comprehensive Medical Evaluation and Assessment of Comorbidities: Standards of Care in Diabetes—2026",
+      "url": "https://diabetesjournals.org/care/article/49/Supplement_1/S61/163931/4-Comprehensive-Medical-Evaluation-and-Assessment",
+      "publisher": "American Diabetes Association / Diabetes Care",
+      "kind": "guideline",
+      "points": "人中心で文化に配慮し強みに基づく言葉と積極的傾聴、本人の意向と信念の引き出し、障壁の評価、協働する多職種チーム（推奨4.1、4.2）"
+    },
+    {
+      "id": "SRC10",
+      "title": "Use of Placebo in Clinical Practice (AMA Code of Medical Ethics)",
+      "url": "https://coe-test.ama-assn.org/ethics-opinions/use-placebo-clinical-practice",
+      "publisher": "American Medical Association",
+      "kind": "society",
+      "points": "患者の知らないプラセボ使用は信頼と患者-医師関係を損ないうる。協力と一般的同意が必要で、難しい患者をなだめるためだけのプラセボは避ける"
+    },
+    {
+      "id": "SRC11",
+      "title": "Patient Safety is Enhanced by Teamwork (Pennsylvania Patient Safety Advisory 2010;7 Suppl 2)",
+      "url": "https://patientsafety.pa.gov/ADVISORIES/Pages/2010sup2_14.aspx",
+      "publisher": "Pennsylvania Patient Safety Authority",
+      "kind": "official",
+      "points": "AHRQと国防総省のTeamSTEPPS：リーダーシップ、状況モニタリング、相互支援、コミュニケーション（SBAR、call-out、check-back、handoff）と患者をチームの一員とすること"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

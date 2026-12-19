@@ -1,0 +1,487 @@
+{
+  "conceptId": "postgastrectomy-syndrome",
+  "nameJa": "胃切除後症候群・ダンピング症候群",
+  "nameEn": "Postgastrectomy syndrome / Dumping syndrome",
+  "questionIds": [
+    "medical-117-A-003",
+    "medical-119-D-030"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "胃切除後症候群は、胃切除術後に生じるダンピング症候群、小胃・無胃症状、逆流、貧血、骨代謝障害などを含む機能障害・栄養障害の総称である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "ダンピング症候群は、食物が胃から小腸へ急速に排出されることによって生じる食後の症候群である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "ダンピング症候群は早期ダンピング症候群と後期ダンピング症候群に分けられ、両者が合併することもあれば、どちらか一方だけが起こることもある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "胃全摘術や幽門側胃切除術など、胃の幽門部を切除する術式でダンピング症候群が起こりやすい。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4",
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態生理",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "幽門のバリア機能の喪失と胃容量の減少により、未消化の食物が急速に小腸へ送り込まれることがダンピング症候群の中心的な機序である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "早期ダンピングでは、高浸透圧の内容物が小腸に流入し、血漿から腸管内へ急速な水分移動が起こって循環血液量が減少する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "早期ダンピングでは、グルカゴン様ペプチド-1をはじめとする腸管ホルモンの放出亢進も関与する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "後期ダンピングでは、糖質の急速吸収による血糖急上昇の後にインクレチン依存性の過剰なインスリン分泌が起こり、反応性低血糖を来す。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "胃切除に伴う迷走神経切断は胆囊の収縮能低下を招き、胆汁うっ滞を介して胆石形成を促進する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "胃全摘では内因子を分泌する壁細胞が失われるため、ビタミンB12の吸収が障害される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "胃酸分泌の低下と十二指腸のバイパスにより鉄の吸収が低下し、鉄欠乏性貧血を来しやすい。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "疫学・頻度",
+      "statements": [
+        {
+          "id": "C12",
+          "text": "胃の手術を受けた人の約10人に1人がダンピング症候群を発症する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "胃癌に対する胃切除後の貧血の頻度は術後3か月で24.5%、48か月で37.1%に増加し、鉄欠乏が主因である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "胃切除後の前向き研究では、術後5年までに胆石が18.8%に発生し、多くは術後6か月以降に認められた。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "術後48か月時点のビタミンB12欠乏の頻度は、胃全摘で76.9%であったのに対し、Billroth I法の亜全摘で3.2%、Billroth II法で7.5%であった。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症状",
+      "statements": [
+        {
+          "id": "C16",
+          "text": "早期ダンピングの消化器症状には、腹痛、腹部膨満、腸鳴、悪心、下痢がある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "早期ダンピングの血管運動症状には、顔面紅潮、動悸、発汗、頻脈、めまい、脱力感、横になりたい感覚があり、まれに失神を伴う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "後期ダンピングの症状は低血糖によるもので、発汗、振戦、動悸、脱力感、集中困難、空腹感、失神などがみられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "早期ダンピングの症状は、通常は30分以内に治まることがほとんどである。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "重症のダンピング症候群では、症状を避けるために食事を控えるようになり、体重減少や栄養失調に至ることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断",
+      "statements": [
+        {
+          "id": "C21",
+          "text": "ダンピング症候群の診断は、胃・食道手術の既往と食後の症状の聴取が基本であり、症状の認識が重要である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "修正経口ブドウ糖負荷試験では、ブドウ糖摂取開始30分後のヘマトクリット上昇3%超または脈拍上昇10/分超が早期ダンピング症候群の診断基準とされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "修正経口ブドウ糖負荷試験では、血糖の最低値が50 mg/dL未満となることが後期ダンピング症候群の診断基準とされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "胃排出試験はダンピング症候群の診断には有用でないと国際コンセンサスで合意されている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "胃切除後の貧血では鉄欠乏性貧血が最も多い原因であり、巨赤芽球性貧血はまれである。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療・管理",
+      "statements": [
+        {
+          "id": "C26",
+          "text": "ダンピング症候群の治療の第一段階は食事療法であり、少量頻回食、単純糖質の制限、食後の水分摂取を遅らせること、食後に横になることが推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "後期ダンピング症候群の症状にはアカルボースが有効である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "食事療法とアカルボースに反応しない患者ではソマトスタチンアナログが優先される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "胃癌治療ガイドライン第7版では、胃全摘後のビタミンB12投与が弱く推奨されている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "難治性のダンピング症候群では持続経腸栄養や外科的再介入が検討されるが、成績は一定しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "早期は食後30分以内に起こり、浸透圧による水分移動と腸管ホルモンが主因で消化器症状と血管運動症状を呈する。後期は食後1〜3時間に起こり、過剰インスリン分泌による反応性低血糖が主因で低血糖症状が中心である。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "早期ダンピング症候群と後期ダンピング症候群"
+    },
+    {
+      "points": "ダンピング症候群は胃排出の亢進による疾患であり、胃不全麻痺は胃排出の遅延による疾患で機序が逆である。胃排出試験はダンピング症候群の診断には有用でないとされている。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "ダンピング症候群と胃不全麻痺"
+    },
+    {
+      "points": "後期ダンピングの低血糖は食後1〜3時間に起こる反応性低血糖であるのに対し、インスリノーマによる低血糖は空腹時に起こることが特徴で、食後の一過性症状とは時間経過が異なる。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "ダンピング症候群とインスリノーマ"
+    },
+    {
+      "points": "後期ダンピングは胃・食道手術後の急速な栄養素流入とインクレチン過剰反応によるもので、手術歴のない反応性低血糖とは背景が異なる。手術歴の有無が鑑別の要点である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "後期ダンピングと非術後の反応性低血糖"
+    },
+    {
+      "points": "胆石症の疼痛は右上腹部痛や胆道疝痛が主で、発熱や黄疸を伴うこともある。ダンピング症候群は食後早期の腹痛・下痢に顔面紅潮・動悸・めまいなどの血管運動症状を伴い、横になると軽快する点が異なる。",
+      "sourceIds": [
+        "SRC6",
+        "SRC1"
+      ],
+      "topic": "ダンピング症候群と胆石症"
+    },
+    {
+      "points": "ダンピング症候群の動悸は食後に限局する一過性の血管運動症状で、脈拍は整であることが多い。心房細動では不整脈が持続し、食後との関連は乏しい。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "ダンピング症候群と心房細動"
+    },
+    {
+      "points": "単純性腸閉塞では腹部膨満、嘔吐、排ガス・排便停止がみられ、腹部所見を伴う。ダンピング症候群では腹部は平坦・軟で圧痛を欠き、下痢を伴う食後の血管運動症状が中心である。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "ダンピング症候群と単純性腸閉塞"
+    },
+    {
+      "points": "胃切除後の貧血の主因は鉄欠乏であり、巨赤芽球性貧血はまれである。ビタミンB12欠乏は胃全摘後に多く、体内貯蔵量が枯渇するまで数年を要するため、術後早期の貧血の原因とはなりにくい。",
+      "sourceIds": [
+        "SRC5"
+      ],
+      "topic": "鉄欠乏性貧血と巨赤芽球性貧血"
+    },
+    {
+      "points": "胃切除後の耐糖能異常は、食直後の高血糖とその後の過剰インスリン分泌による反応性低血糖という二相性の変動が特徴である。2型糖尿病は慢性的な高血糖を主体とし、このような食後の急激な血糖変動パターンは典型的でない。",
+      "sourceIds": [
+        "SRC9",
+        "SRC1"
+      ],
+      "topic": "胃切除後の耐糖能異常と2型糖尿病"
+    },
+    {
+      "points": "胃切除後の胆石は迷走神経切断による胆囊収縮能低下と胆汁うっ滞が主因とされる。一方、肥満手術後の胆石は急速な体重減少による胆汁中コレステロール過飽和と胆囊運動低下が主因であり、形成機序が異なる。",
+      "sourceIds": [
+        "SRC6",
+        "SRC7"
+      ],
+      "topic": "胃切除後の胆石と急速体重減少後の胆石"
+    },
+    {
+      "points": "逆流性食道炎は胸やけや逆流感が主で、横になると悪化する。ダンピング症候群は食後の血管運動症状と消化器症状が主で、横になると軽快することが多く、体位による変化が逆である。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "ダンピング症候群と逆流性食道炎"
+    },
+    {
+      "points": "吻合部潰瘍は心窩部痛、食欲不振、出血や穿孔を来すことがあり、疼痛は食事との関連がダンピングとは異なる。ダンピング症候群は食後早期の血管運動症状を伴う点が鑑別点となる。",
+      "sourceIds": [
+        "SRC7"
+      ],
+      "topic": "ダンピング症候群と吻合部潰瘍・辺縁潰瘍"
+    },
+    {
+      "points": "胃切除後の貧血は術後数か月から数年にかけて頻度が増加し、鉄欠乏が主因である。術後早期の貧血は手術侵襲や出血によるものが多く、時間経過と原因が異なる。",
+      "sourceIds": [
+        "SRC5"
+      ],
+      "topic": "胃切除後の貧血と術後早期の出血による貧血"
+    },
+    {
+      "points": "胃全摘後は胃容量の喪失と摂取量低下により体重減少が一般的であり、肥満は胃全摘後にみられる所見ではない。肥満手術後の合併症として語られる体重変化と混同しないこと。",
+      "sourceIds": [
+        "SRC4",
+        "SRC2"
+      ],
+      "topic": "胃全摘後の体重減少と肥満"
+    }
+  ],
+  "eraConsiderations": [
+    "胃癌治療ガイドラインは2025年3月に第7版へ改訂され、胃切除後長期障害への対応に関するCQが新設され、胃全摘後のビタミンB12投与が弱く推奨された。",
+    "ダンピング症候群の診断・管理に関する国際コンセンサスは2020年に発表され、修正経口ブドウ糖負荷試験の診断基準（ヘマトクリット上昇3%超、脈拍上昇10/分超、血糖最低値50 mg/dL未満）が示された。",
+    "従来、後期ダンピングは反応性低血糖と呼ばれてきたが、2020年の国際コンセンサスでは早期と共通の病態に基づく後期ダンピング症候群という用語に統一された。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "International consensus on the diagnosis and management of dumping syndrome",
+      "url": "https://pure.rug.nl/ws/files/126805173/International_consensus_on_the_diagnosis_and_management_of_dumping_syndrome.pdf",
+      "publisher": "Nature Reviews Endocrinology（国際専門家パネル）",
+      "kind": "guideline",
+      "points": "ダンピング症候群の定義、早期・後期の症状と機序、修正経口ブドウ糖負荷試験の診断基準、食事療法・アカルボース・ソマトスタチンアナログによる段階的治療を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Dumping Syndrome",
+      "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/dumping-syndrome",
+      "publisher": "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)",
+      "kind": "official",
+      "points": "ダンピング症候群の定義、早期・後期の症状、胃・食道手術が最も多い原因であること、約10人に1人の発症頻度、食事療法が第一段階であることを支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Japanese gastric cancer treatment guidelines 2025 (7th edition)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12956939/",
+      "publisher": "Japanese Gastric Cancer Association",
+      "kind": "guideline",
+      "points": "胃癌治療ガイドライン第7版。胃全摘後のビタミンB12投与の弱い推奨、胃切除後長期障害への対応に関するCQの新設、胃切除範囲の定義を支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "胃がん（手術後に起こる症状と食事の注意点）",
+      "url": "https://ganjoho.jp/public/cancer/stomach/print.html",
+      "publisher": "国立がん研究センター がん情報サービス",
+      "kind": "official",
+      "points": "胃切除後に小胃・無胃症状、ダンピング症候群、逆流性食道炎が起こりやすいこと、早期・後期ダンピングの症状と経過、貧血・骨粗しょう症・体重減少を支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Anemia after gastrectomy for early gastric cancer: Long-term follow-up observational study",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3496888/",
+      "publisher": "World Journal of Gastroenterology",
+      "kind": "primary",
+      "points": "胃切除後の貧血頻度の経時的増加、鉄欠乏が主因であること、巨赤芽球性貧血はまれであること、術後48か月のビタミンB12欠乏頻度（胃全摘76.9%）を支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Gallbladder sludge and stone formation in relation to contractile function after gastrectomy. A prospective study",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1242365/",
+      "publisher": "Annals of Surgery",
+      "kind": "primary",
+      "points": "胃切除後の胆囊収縮能低下と胆石形成の関連、術後5年までの胆石発生率18.8%を支持する。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Early and Late Complications After Sleeve Gastrectomy and Roux-en-Y Gastric Bypass: A Narrative Review",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13537890/",
+      "publisher": "PMC（査読付き総説）",
+      "kind": "review",
+      "points": "急速な体重減少後の胆石形成、鉄・ビタミンB12・ビタミンD・カルシウム欠乏、辺縁潰瘍などの術後合併症の頻度と機序を支持する。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Vitamin B12 deficiency after total gastrectomy",
+      "url": "https://synapse.koreamed.org/articles/1037056",
+      "publisher": "KoreaMed Synapse（Journal of the Korean Surgical Society）",
+      "kind": "primary",
+      "points": "胃全摘後のビタミンB12欠乏の累積頻度と、内因子喪失による吸収障害、補充の必要性を支持する。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Abnormal Oral Glucose Tolerance and Glucose Malabsorption After Vagotomy and Pyloroplasty",
+      "url": "https://www.gastrojournal.org/article/S0016-5085(82)80068-1/pdf",
+      "publisher": "Gastroenterology",
+      "kind": "primary",
+      "points": "胃手術後の耐糖能異常（食後高血糖、過剰インスリン分泌、反応性低血糖）の機序を支持する。"
+    }
+  ],
+  "researchedBy": "Muse survey (wave46)",
+  "researchedAt": "",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

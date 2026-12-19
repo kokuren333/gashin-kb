@@ -1,0 +1,565 @@
+{
+  "conceptId": "reactive-hypoglycemia",
+  "nameJa": "反応性低血糖",
+  "nameEn": "Reactive hypoglycemia",
+  "questionIds": [
+    "medical-117-F-046",
+    "medical-119-A-030"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "反応性低血糖は食後低血糖とも呼ばれ、食後に血糖値が低下し、低血糖に一致する症状が現れる状態である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "症状は通常、食後1〜4時間に現れる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC5",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "低血糖の診断と評価は、症状、低血糖時の低血糖値の記録、血糖上昇による症状の改善というウィップルの3徴が確認された場合に進めることが推奨される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "症状のみ、あるいは症状がないときの低血糖値のみでは、低血糖症と断定できない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "糖尿病のない人における低血糖の精査では、血糖値55 mg/dL未満が一つの目安として用いられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態生理",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "食後の急速な血糖上昇に対してインスリンが過剰に分泌され、その後血糖が下がりすぎることが反応性低血糖の中心的な機序である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC6",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "血糖が低下すると、まずインスリン分泌が抑制され、次にグルカゴン分泌が増加し、さらにアドレナリン分泌が増加するという段階的な血糖上昇防御が働く。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "コルチゾールと成長ホルモンの分泌増加も血糖低下時に起こるが、急性の血糖回復における役割はグルカゴンやアドレナリンより限定的である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "グルカゴンは肝臓でのグリコーゲン分解と糖新生を促進して血糖を上昇させる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "アドレナリンは肝臓でのブドウ糖放出を増やすとともに、動悸、発汗、手の震えなどの警告症状を生じさせる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "胃切除後やバイパス術後では、栄養素が小腸へ速やかに到達し、GLP-1などの腸管ホルモン反応が増強されてインスリン分泌が過剰になることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "サイロキシンとアルドステロンは、血糖低下時の主要な血糖上昇防御ホルモンには含まれない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "疫学",
+      "statements": [
+        {
+          "id": "C13",
+          "text": "原因が明らかでない特発性の反応性低血糖は、糖尿病のない健康な成人にもみられる。[?]",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "胃バイパス術後の食後低血糖は、術後数か月から数年後に現れることがあり、ルーワイ胃バイパス術後によくみられる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "日本における特発性反応性低血糖の正確な有病率は、一次資料で確認できなかった。[?]",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症状",
+      "statements": [
+        {
+          "id": "C16",
+          "text": "低血糖の警告症状には、動悸、発汗、手の震え、空腹感、不安感、頭痛などがある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "血糖値がさらに低下すると、眠気、集中力の低下、目のかすみ、ろれつが回らない、意識障害、けいれんなどの中枢神経症状が現れることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "症状は摂食、とくに糖分の摂取で改善するのが典型的である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "低血糖を繰り返す人や高齢者では、警告症状が出ないまま中枢神経症状が現れることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "血糖値が60〜70 mg/dL未満になると警告症状が現れ、50 mg/dL未満になると中枢神経症状が現れやすいとされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断",
+      "statements": [
+        {
+          "id": "C21",
+          "text": "診断の第一歩は、症状出現時に血糖値を測定し、ウィップルの3徴を確認することである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "食後低血糖が疑われる場合、混合食負荷試験が推奨される誘発試験であり、食後に血糖とインスリンを経時的に測定する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "経口ブドウ糖負荷試験は反応性低血糖の診断には用いるべきではなく、健康な人の約10%でも低血糖が誘発されるため偽陽性が多い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "空腹時低血糖が主体の場合は、72時間絶食試験によるインスリノーマの精査が標準的な方法である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "低血糖時にインスリン3.0 μU/mL以上、Cペプチド0.6 ng/mL以上、プロインスリン5.0 pmol/L以上を伴う場合、内因性高インスリン血症が示唆される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "低血糖時のβ-ヒドロキシ酪酸が2.7 mmol/L以下であることと、グルカゴン静注1.0 mg後に血糖が25 mg/dL以上上昇することは、インスリンによる低血糖を示唆する所見である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C27",
+          "text": "意識があり安全に経口摂取できる低血糖に対しては、ブドウ糖を優先し、15分後に血糖を再測定して、改善しなければ繰り返すことが推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "糖尿病における低血糖は、70 mg/dL未満をレベル1、54 mg/dL未満をレベル2、他者の介助を要する重症をレベル3に分類する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "反応性低血糖の予防の基本は食事療法であり、単純糖質を減らし、少量頻回の食事とし、たんぱく質や食物繊維を含む複合炭水化物を中心にすることである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "ダンピング症候群の遅発性低血糖では、食事療法が第一選択であり、アカルボースが有効とされ、食事療法とアカルボースに反応しない場合にソマトスタチンアナログが検討される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "意識が低下している人や安全に嚥下できない人には経口摂取をさせず、救急要請とグルカゴンなどの医療対応が必要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prognosis",
+      "title": "予後・経過",
+      "statements": [
+        {
+          "id": "C32",
+          "text": "食事療法で症状が改善する例が多いが、胃手術後の低血糖は持続し、薬物療法や専門医への紹介を要することがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "低血糖が繰り返されると警告症状が鈍くなり、重症低血糖の危険が高まることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C34",
+          "text": "反応性低血糖が2型糖尿病へ進展するかどうかは、一次資料で確立した結論を確認できなかった。[?]",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "インスリノーマは主に空腹時や夜間に低血糖を起こし、72時間絶食試験で誘発される。反応性低血糖は食後1〜4時間に限られる点が異なる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC7"
+      ],
+      "topic": "空腹時低血糖（インスリノーマ）"
+    },
+    {
+      "points": "早期ダンピングは食後15〜30分に腹痛、下痢、顔面紅潮、動悸などの消化器・血管運動症状を起こす。遅発性ダンピングである反応性低血糖は食後1〜3時間の低血糖症状である。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5"
+      ],
+      "topic": "早期ダンピング症候群"
+    },
+    {
+      "points": "甲状腺機能亢進症でも動悸、発汗、手の震えがみられるが、食事との関連や摂食による改善はなく、体重減少、暑がり、持続性の頻脈、TSH低下・FT4上昇を伴う。",
+      "sourceIds": [
+        "SRC9",
+        "SRC6"
+      ],
+      "topic": "甲状腺機能亢進症"
+    },
+    {
+      "points": "更年期のほてり・発汗は食事のタイミングと関係なく起こり、摂食で改善しない。反応性低血糖は食後数時間の動悸・発汗で、甘いものの摂取で改善する。",
+      "sourceIds": [
+        "SRC10",
+        "SRC1"
+      ],
+      "topic": "更年期障害の血管運動症状"
+    },
+    {
+      "points": "高血圧症は通常、食後の動悸・発汗と摂食による改善という pattern を説明しない。血圧上昇そのものが低血糖症状の原因にはならない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ],
+      "topic": "高血圧症"
+    },
+    {
+      "points": "スタチンの主な有害事象は筋症状や肝機能異常であり、食後数時間の低血糖症状を起こす機序は知られていない。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "スタチン"
+    },
+    {
+      "points": "慢性甲状腺炎は甲状腺機能低下を来すことが多く、TSH・FT4が正常であれば症状の原因とは考えにくい。低血糖症状とは直接結びつかない。",
+      "sourceIds": [
+        "SRC9",
+        "SRC1"
+      ],
+      "topic": "慢性甲状腺炎（橋本病）"
+    },
+    {
+      "points": "インスリンやスルホニル尿素薬による低血糖は薬剤投与や食事の遅れと関連し、糖尿病のない人の反応性低血糖とは原因が異なる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "糖尿病薬による低血糖"
+    },
+    {
+      "points": "副腎不全ではコルチゾール欠乏により空腹時低血糖を起こしやすく、食後に限局する反応性低血糖とは時間帯が異なる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ],
+      "topic": "副腎不全"
+    },
+    {
+      "points": "偽性低血糖は低血糖様の症状があるが、症状出現時に血糖値が低下しておらず、ウィップルの3徴を満たさない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC11"
+      ],
+      "topic": "偽性低血糖"
+    },
+    {
+      "points": "NIPHSは食後高インスリン性低血糖を起こすが、インスリノーマを除外したうえでの診断であり、膵β細胞の過形成などが背景にあるとされる。[?]",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ],
+      "topic": "非インスリノーマ膵性低血糖症候群（NIPHS）"
+    },
+    {
+      "points": "アルコールは肝臓の糖新生を抑制して空腹時低血糖を起こしやすく、食後1〜4時間に限局する反応性低血糖とは異なる。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "アルコール性低血糖"
+    },
+    {
+      "points": "重度の肝不全では糖新生・グリコーゲン貯蔵の低下により空腹時低血糖を起こすが、食後過剰インスリン分泌による反応性低血糖とは機序が異なる。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "肝不全による低血糖"
+    },
+    {
+      "points": "褐色細胞腫は発作性の動悸・発汗・頭痛・血圧上昇を起こすが、食事との関連や摂食による改善はなく、低血糖値を伴わない。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "褐色細胞腫"
+    }
+  ],
+  "eraConsiderations": [
+    "2009年の内分泌学会ガイドラインは、ウィップルの3徴の確認とOGTTの非推奨、混合食負荷試験の位置づけを示した基準であり、現在も参照される。",
+    "ADAの低血糖レベル分類（レベル1：70 mg/dL未満、レベル2：54 mg/dL未満、レベル3：他者の介助を要する重症）は2017年以降に定着し、2026年版でも維持されている。",
+    "2020年のダンピング症候群国際コンセンサスで、食事療法を第一選択とし、アカルボース、ソマトスタチンアナログの順に検討する方針が整理された。",
+    "CGMの普及により、症状出現時の血糖値の記録や低血糖の頻度評価がしやすくなったが、反応性低血糖の診断基準としてCGMの数値をどう扱うかは確立していない。[?]",
+    "GLP-1受容体作動薬やバイパス術の普及に伴い、食後高インスリン性低血糖への関心が高まっている。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Evaluation and Management of Adult Hypoglycemic Disorders: An Endocrine Society Clinical Practice Guideline",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2584119/",
+      "publisher": "The Endocrine Society",
+      "kind": "guideline",
+      "points": "ウィップルの3徴、血糖55 mg/dL未満の目安、対抗調節ホルモンの階層、OGTT非推奨と混合食負荷試験、内因性高インスリン血症の生化学基準、72時間絶食試験の位置づけを支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "6. Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises: Standards of Care in Diabetes—2026",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690178/",
+      "publisher": "American Diabetes Association",
+      "kind": "guideline",
+      "points": "低血糖のレベル1〜3分類、70 mg/dLでの治療開始、15 gのブドウ糖と15分後の再測定、重症低血糖への対応を支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "重篤副作用疾患別対応マニュアル 低血糖",
+      "url": "https://www.toku-seiyakukyo.jp/data/drug_news/2023/5_16847115322442.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "警告症状と中枢神経症状の区分、60〜70 mg/dL未満での警告症状、50 mg/dL未満での中枢神経症状、意識低下時の対応を支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "International consensus on the diagnosis and management of dumping syndrome",
+      "url": "https://research.rug.nl/en/publications/international-consensus-on-the-diagnosis-and-management-of-dumpin/",
+      "publisher": "Nature Reviews Endocrinology",
+      "kind": "guideline",
+      "points": "早期・遅発性ダンピングの定義と診断基準、食事療法の第一選択、アカルボースとソマトスタチンアナログの位置づけを支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Postbariatric Surgery Hypoglycemia",
+      "url": "https://www.statpearls.com/point-of-care/150598",
+      "publisher": "StatPearls",
+      "kind": "review",
+      "points": "術後食後低血糖の発症時期、症状、GLP-1を含む病態、診断基準の概要を支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Hypoglycemia",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK279137/",
+      "publisher": "Endotext, NCBI Bookshelf",
+      "kind": "review",
+      "points": "対抗調節機構、低血糖の症状分類と鑑別、薬剤・内分泌・肝疾患などによる低血糖の概要を支持する。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Short fasting test as a reliable and effective tool to diagnose insulinoma",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11208248/",
+      "publisher": "PMC, Springer Nature",
+      "kind": "primary",
+      "points": "インスリノーマ診断における72時間絶食試験の位置づけと、内分泌学会の生化学基準を支持する。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Reactive hypoglycaemia after bariatric surgery",
+      "url": "https://www.chelwest.nhs.uk/your-visit/patient-leaflets/bariatric-dietetics/reactive-hypoglycaemia-after-bariatric-surgery",
+      "publisher": "Chelsea and Westminster Hospital NHS Foundation Trust",
+      "kind": "official",
+      "points": "食後1〜4時間の発症、食事療法による予防、症状出現時の血糖測定と対応を支持する。"
+    },
+    {
+      "id": "SRC9",
+      "title": "ATA Professional Guidelines",
+      "url": "https://www.thyroid.org/professionals/ata-professional-guidelines/",
+      "publisher": "American Thyroid Association",
+      "kind": "society",
+      "points": "甲状腺機能亢進症の診断と管理に関する学会ガイドラインの一覧と、甲状腺機能検査による鑑別の枠組みを支持する。"
+    },
+    {
+      "id": "SRC10",
+      "title": "The 2023 nonhormone therapy position statement of The North American Menopause Society",
+      "url": "https://menopause.org/wp-content/uploads/professional/2023-nonhormone-therapy-position-statement.pdf",
+      "publisher": "The North American Menopause Society",
+      "kind": "society",
+      "points": "更年期の血管運動症状（ほてり・発汗）の頻度と持続、ホルモン療法が最も有効であることを支持する。"
+    },
+    {
+      "id": "SRC11",
+      "title": "Hypoglycemia after gastric bypass: An emerging complication",
+      "url": "https://www.ccjm.org/content/ccjom/84/4/319.full.pdf",
+      "publisher": "Cleveland Clinic Journal of Medicine",
+      "kind": "review",
+      "points": "OGTTを食後低血糖の診断に用いるべきでないこと、混合食負荷試験の有用性、偽性低血糖との区別を支持する。"
+    },
+    {
+      "id": "SRC12",
+      "title": "Guideline / Consensus Report / Report of the Committee",
+      "url": "https://www.jds.or.jp/modules/en/index.php?content_id=113",
+      "publisher": "The Japan Diabetes Society",
+      "kind": "society",
+      "points": "日本糖尿病学会が公表するガイドライン・コンセンサス報告の一覧を示し、日本における糖尿病診療の指針の所在を支持する。"
+    }
+  ],
+  "researchedBy": "Muse survey (wave47)",
+  "researchedAt": "",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

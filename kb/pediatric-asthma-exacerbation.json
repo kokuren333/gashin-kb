@@ -1,0 +1,534 @@
+{
+  "conceptId": "pediatric-asthma-exacerbation",
+  "nameJa": "小児喘息増悪",
+  "nameEn": "Pediatric asthma exacerbation",
+  "questionIds": [
+    "medical-111-A-054",
+    "medical-118-F-037"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "喘息は気道の慢性炎症を基盤とし、喘鳴・呼吸困難・胸部圧迫感・咳嗽などの症状が時間とともに変動し、可逆性の呼気気流制限を伴う疾患である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "喘息増悪（発作）は、呼吸困難・咳嗽・喘鳴・胸部圧迫感などの症状と肺機能が、患者の通常の状態と比べて急性または亜急性に悪化した状態である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "小児喘息増悪では、反復する典型的な喘鳴、遷延性・慢性の咳嗽、アレルギー疾患の既往・家族歴、気道過敏性の症状、短時間作用性β2刺激薬吸入への反応などが診断の手がかりになる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態生理",
+      "statements": [
+        {
+          "id": "C4",
+          "text": "喘息発作では気道平滑筋の収縮、気道粘膜の浮腫、粘液栓によって末梢気道が狭窄し、呼気時の気流制限が主体となる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "呼気時には胸腔内圧が上昇して狭窄した気道がさらに圧迫されるため、空気を吐き出すのに時間がかかり、呼気延長と呼気性喘鳴が生じる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "吐き切れなかった空気が肺内に残るエアトラッピングにより肺過膨張が生じ、重症例では内因性陽性呼気終末圧が上昇する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "肺過膨張による肺胞内圧の上昇で肺胞が破裂すると、空気が気管支血管鞘に沿って縦隔へ漏れ、縦隔気腫や皮下気腫を生じることがあり、Macklin効果と呼ばれる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7",
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "疫学",
+      "statements": [
+        {
+          "id": "C8",
+          "text": "喘息は世界で約3億人が罹患する疾患であり、小児期に発症することが多い慢性呼吸器疾患である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "小児喘息の増悪はウイルス性上気道感染を契機とすることが多く、ライノウイルスやエンテロウイルスなどが原因として報告されている。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "小児の喘息増悪では、夜間から早朝にかけて症状が悪化する日内変動がみられることがある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症状・身体所見",
+      "statements": [
+        {
+          "id": "C11",
+          "text": "小児喘息増悪の主症状は咳嗽、喘鳴、呼吸困難であり、夜間に眠れないほどの呼吸困難をきたすことがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "身体所見では両側肺野に呼気性喘鳴（wheezes）を聴取し、呼気延長、頻呼吸、頻脈、陥没呼吸（胸骨上窩・鎖骨上窩・肋間腔の陥凹）を認めることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "重症の増悪では会話が途切れたり話せなくなったりし、起坐呼吸、チアノーゼ、意識障害を呈することがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "喘鳴が聞こえなくなることは必ずしも改善を意味せず、換気量が極端に低下したsilent chest（無音胸）の可能性があり、呼吸不全の徴候として警戒を要する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断・重症度評価・画像所見",
+      "statements": [
+        {
+          "id": "C15",
+          "text": "小児喘息増悪の重症度は、安静時の様子、喘鳴の程度、陥没呼吸、会話の様子、呼吸数・脈拍数、SpO2を組み合わせて判定する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "JPGL 2020の基準では、安静時に落ち着いており軽い喘鳴のみの場合を小発作と中発作に分け、その境界はSpO2 95%である（小発作はSpO2 95%以上、中発作は95%未満）。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "JPGL 2020の基準では、安静時にも不穏で可聴性の喘鳴と明らかな陥没呼吸があり、SpO2が91%未満の場合を大発作とする。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "胸部エックス線写真では、喘息増悪時に肺過膨張（横隔膜の平低化・肋間の開大を含む）を認めることが多く、肺炎や気胸などの合併症の除外にも用いられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "重症の喘息増悪では胸部エックス線で皮下気腫や縦隔気腫を認めることがあり、鎖骨上窩の皮膚に握雪感（捻髪音）を触知する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7",
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C20",
+          "text": "喘息増悪の治療は重症度評価と並行して開始し、短時間作用性β2刺激薬（SABA）の反復吸入が第一選択である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "GINA 2024の初療管理では、SABAを加圧式定量噴霧吸入器とスペーサーを用いて4〜10吸入し、1時間のあいだ20分ごとに繰り返す。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "中等症から重症の増悪では、SABA吸入に吸入抗コリン薬（イプラトロピウム）を併用すると入院のリスクが低下する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "小児の全身ステロイド薬は、プレドニゾロン1〜2 mg/kg/日（最大40 mg/日）を毎朝3〜5日間投与するのがGINA 2024の通常用量であり、2週間未満の短期投与では漸減は不要とされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "低酸素血症があれば酸素を投与し、小児では酸素飽和度94〜98%を目標に調節する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "初期治療に十分反応しない重症例では、静脈内硫酸マグネシウムの投与を考慮する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "重症増悪の徴候があれば直ちにSABA、吸入イプラトロピウム、酸素、全身ステロイド薬を投与しつつ急性期施設へ搬送し、傾眠・錯乱・silent chestがあれば集中治療室への転送を考慮する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prognosis",
+      "title": "予後・経過観察",
+      "statements": [
+        {
+          "id": "C27",
+          "text": "重症の喘息増悪は緊急の医療を要し、致死的となりうるため、治療への反応を1時間後に評価し、改善しなければ上位の医療へ移送する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "増悪後の退院前には吸入ステロイド薬を含む維持療法を開始または強化し、吸入技術と服薬遵守を確認し、書面の喘息アクションプランを渡す。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "その他（合併症・予防）",
+      "statements": [
+        {
+          "id": "C29",
+          "text": "喘息増悪に伴う縦隔気腫と皮下気腫は小児ではまれで、多くは保存的に管理され、自然に軽快する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "喘息増悪の再発予防には吸入ステロイド薬を含む維持療法が中心であり、GINA 2024では6〜11歳の小児も含め全例に吸入ステロイド薬を含む治療を受けることが推奨される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC12"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "喘息は下気道（末梢気道）の閉塞で呼気性喘鳴と呼気延長が特徴。クループは上気道（声門下）の狭窄で、犬吠様咳嗽・嗄声・吸気性喘鳴（stridor）が特徴で、パラインフルエンザウイルスが最多の原因である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC10"
+      ],
+      "topic": "喘息 vs クループ症候群（急性声門下喉頭炎）"
+    },
+    {
+      "points": "wheezeは下気道狭窄による主に呼気性の高調音、stridorは上気道狭窄による主に吸気性の粗い高調音であり、聴取される呼吸相で閉塞部位を推定する。",
+      "sourceIds": [
+        "SRC10",
+        "SRC6"
+      ],
+      "topic": "喘鳴（wheeze）vs 喘鳴（stridor）"
+    },
+    {
+      "points": "百日咳はBordetella pertussisによる感染で、カタル期・痙咳期・回復期を経る。痙咳期には連続する咳嗽発作の終わりに高調の吸気音（レプリーゼ、whoop）を伴い、乳児では無呼吸発作が唯一の症状のこともある。喘息にはレプリーゼはみられない。",
+      "sourceIds": [
+        "SRC9"
+      ],
+      "topic": "喘息 vs 百日咳"
+    },
+    {
+      "points": "細気管支炎は主にRSウイルスによる乳幼児の疾患で、喘鳴と呼吸困難を呈し喘息と似るが、初回エピソードの乳児では細気管支炎をまず考える。喘息は反復性エピソードとアレルギー素因が診断の手がかりになる。",
+      "sourceIds": [
+        "SRC5",
+        "SRC6"
+      ],
+      "topic": "喘息 vs 細気管支炎"
+    },
+    {
+      "points": "気道異物は突然の咳嗽・喘鳴・片側性の呼吸音減弱をきたし、喘息様症状を呈する。喘息増悪に伴う縦隔気腫・皮下気腫の陰に異物が見逃されることがあり、治療に反応しない場合は異物を疑う。",
+      "sourceIds": [
+        "SRC7",
+        "SRC1"
+      ],
+      "topic": "喘息 vs 気道異物"
+    },
+    {
+      "points": "急性喉頭蓋炎は上気道閉塞による吸気性喘鳴・呼吸困難をきたすが、発熱、嚥下困難、よだれ、毒性のある外見を伴い、喘息とは異なり緊急の気道確保を要する危険な疾患である。",
+      "sourceIds": [
+        "SRC10"
+      ],
+      "topic": "喘息 vs 急性喉頭蓋炎"
+    },
+    {
+      "points": "小発作はSpO2 95%以上で安静時に落ち着いている。中発作はSpO2 95%未満で明らかな喘鳴と陥没呼吸がある。大発作は安静時にも不穏で可聴性喘鳴と著明な陥没呼吸がありSpO2 91%未満である。呼吸不全では喘鳴の減弱・消失、チアノーゼ、会話不能、意識障害がみられる。",
+      "sourceIds": [
+        "SRC5",
+        "SRC4"
+      ],
+      "topic": "小発作 vs 中発作 vs 大発作（JPGL 2020）"
+    },
+    {
+      "points": "肺過膨張はエアトラッピングによる肺容積の増大で肋間は開大する。無気肺は肺容積の減少で肋間は狭小化し、横隔膜挙上や縦隔偏位を伴う。喘息増悪では過膨張が予想され、肋間狭小化はみられない。",
+      "sourceIds": [
+        "SRC7",
+        "SRC8"
+      ],
+      "topic": "肺過膨張 vs 肺虚脱（無気肺）"
+    },
+    {
+      "points": "皮下気腫は皮下組織への空気漏出で握雪感を触知し、多くは保存的に軽快する。気胸は胸腔内への空気貯留で呼吸音減弱と胸部エックス線での肺虚脱を認め、緊張性気胸では緊急対応を要する。両者は喘息増悪の合併症として鑑別する。",
+      "sourceIds": [
+        "SRC7",
+        "SRC8"
+      ],
+      "topic": "皮下気腫 vs 気胸"
+    },
+    {
+      "points": "喘息増悪の胸部エックス線では肺過膨張が予想される所見であり、心拡大は喘息増悪の所見ではない。過膨張した肺に心臓が圧排され、心陰影はむしろ小さくみえることがある。",
+      "sourceIds": [
+        "SRC7",
+        "SRC8"
+      ],
+      "topic": "心拡大 vs 肺過膨張"
+    },
+    {
+      "points": "胸腺は乳幼児期に大きく胸部エックス線で認められることがあるが、5歳児の喘息増悪で胸腺肥大が予想される所見ではない。喘息増悪の画像所見は肺過膨張と皮下気腫・縦隔気腫である。",
+      "sourceIds": [
+        "SRC7"
+      ],
+      "topic": "胸腺肥大 vs 正常胸腺"
+    },
+    {
+      "points": "SABAは気管支拡張による発作時の緩解薬、ICSは気道炎症を抑える長期管理薬である。GINA 2024ではSABA単独治療は推奨されず、ICSを含む治療が全例に推奨される。",
+      "sourceIds": [
+        "SRC1",
+        "SRC12"
+      ],
+      "topic": "SABA vs 吸入ステロイド薬（ICS）"
+    },
+    {
+      "points": "喘鳴の消失は改善のこともあるが、換気量が極端に低下したsilent chestでは喘鳴が聞こえなくなり、呼吸不全の徴候である。呼吸数・SpO2・意識・陥没呼吸とあわせて判断する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "silent chest vs 改善"
+    },
+    {
+      "points": "小児の喘息増悪はウイルス性上気道感染が最多の誘因であるが、ダニ・ペット・花粉などのアレルゲン曝露、タバコ煙、運動、ストレスも誘因となる。誘因の同定と回避は長期管理の一部である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ],
+      "topic": "ウイルス感染誘因 vs アレルゲン誘因"
+    }
+  ],
+  "eraConsiderations": [
+    "JPGLは2020年版から2023年版へ改訂され、5歳以下の追加治療にICS/LABA配合剤が加わり、生物学的製剤の記述が拡充された。発作強度のSpO2による区分は2020年版の枠組みが広く引用されている。",
+    "GINAは2024年版でSABA単独治療を推奨せず、ICSを含む治療を全例に推奨する方針を明確化した。成人・青年ではICS-ホルモテロールによる維持・緩解療法（MART）が優先トラックとなった。",
+    "日本では重症発作に対してイソプロテレノール持続吸入が従来用いられてきたが、GINA 2024の初療ではSABA反復吸入と全身ステロイド薬、酸素が中心であり、静脈内硫酸マグネシウムが追加治療として挙げられている。",
+    "第111回（2017年）と第118回（2024年）の出題時点ではJPGL 2020/2023、GINA各年版がそれぞれ現行であり、発作強度の判定基準や治療の細部は版によって異なるため、試験当時の基準と現行ガイドラインを区別して読む必要がある。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Global Strategy for Asthma Management and Prevention 2024: Summary Guide for Health Professionals",
+      "url": "https://ginasthma.org/wp-content/uploads/2024/12/GINA-Summary-Guide-2024-WEB-WMS.pdf",
+      "publisher": "Global Initiative for Asthma (GINA)",
+      "kind": "guideline",
+      "points": "喘息・増悪の定義、病態、誘因、SABA反復吸入、プレドニゾロン小児用量1〜2 mg/kg/日（最大40 mg、3〜5日）、酸素目標94〜98%、硫酸マグネシウム、重症例の搬送・ICU基準、退院後フォローアップを支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Guidelines for the Diagnosis and Management of Asthma",
+      "url": "https://www.nhlbi.nih.gov/health-topics/guidelines-for-diagnosis-management-of-asthma",
+      "publisher": "National Heart, Lung, and Blood Institute (NHLBI)",
+      "kind": "guideline",
+      "points": "EPR-3およびFocused Updates 2020に基づく喘息の診断・管理ガイドラインの公式ページ。増悪の重症度分類と治療の枠組みを支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Asthma: Scenario: Acute exacerbation of asthma — Management",
+      "url": "https://cks.nice.org.uk/topics/asthma/management/acute-exacerbation-of-asthma/",
+      "publisher": "National Institute for Health and Care Excellence (NICE Clinical Knowledge Summaries)",
+      "kind": "guideline",
+      "points": "BTS/NICE/SIGNおよびGINA 2024に基づく急性増悪の重症度判定（会話、SpO2、脈拍、呼吸数）、酸素目標94〜98%、SABA・イプラトロピウムの用量、silent chestを含む生命を脅かす増悪の徴候を支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Clinical Utility of the Modified Pulmonary Index Score as an Objective Assessment Tool for Acute Asthma Exacerbation in Children",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7969834/",
+      "publisher": "JMA Journal (PMC)",
+      "kind": "primary",
+      "points": "JPGLによる発作重症度4段階（小・中・大・呼吸不全）と各ガイドラインの重症度評価表、MPISとJPGL分類の対応を支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Incidence and causative agent distribution of viral-induced paediatric asthma exacerbations under strict infection control measures",
+      "url": "https://link.springer.com/article/10.1186/s12890-023-02779-9",
+      "publisher": "BMC Pulmonary Medicine (Springer Nature)",
+      "kind": "primary",
+      "points": "JPGL 2020の診断基準と発作重症度基準（小発作SpO2 95%以上、中発作95%未満、大発作は安静時不穏・可聴性喘鳴・陥没呼吸・SpO2 91%未満）、ウイルス誘因、SABA・酸素・全身ステロイドによる治療を支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "EMS Prehospital Evaluation and Treatment of Asthma in Children",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK534210/",
+      "publisher": "StatPearls, NCBI Bookshelf",
+      "kind": "review",
+      "points": "小児喘息増悪の院前評価（意識、喘鳴、陥没呼吸、SpO2）、疫学、症状パターンを支持する。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Conservative management of air leak syndromes as a complication of asthma exacerbation: two case reports",
+      "url": "https://link.springer.com/article/10.1007/s42399-022-01304-z",
+      "publisher": "SN Comprehensive Clinical Medicine (Springer Nature)",
+      "kind": "primary",
+      "points": "喘息増悪に伴う自然縦隔気腫・皮下気腫の機序（Macklin効果）、胸部エックス線での肺過膨張・縦隔気腫・皮下気腫、保存的管理を支持する。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Orbital emphysema as a rare complication of asthma exacerbation in a pediatric patient; a case report",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12151696/",
+      "publisher": "International Journal of Surgery Case Reports (PMC)",
+      "kind": "primary",
+      "points": "重症喘息での肺過膨張と内因性PEEPによる肺胞破裂、縦隔気腫・皮下気腫への進展、胸部エックス線・CT所見を支持する。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Clinical Features of Pertussis",
+      "url": "https://www.cdc.gov/pertussis/hcp/clinical-signs/index.html",
+      "publisher": "Centers for Disease Control and Prevention (CDC)",
+      "kind": "official",
+      "points": "百日咳の3期（カタル期・痙咳期・回復期）、痙咳期の連続咳嗽と吸気性レプリーゼ（whoop）、乳児における無呼吸発作を支持する。"
+    },
+    {
+      "id": "SRC10",
+      "title": "Croup",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK431070/",
+      "publisher": "StatPearls, NCBI Bookshelf",
+      "kind": "review",
+      "points": "クループ（喉頭気管気管支炎）の犬吠様咳嗽・嗄声・吸気性喘鳴、声門下狭窄、パラインフルエンザウイルスが最多の原因、喘息との鑑別を支持する。"
+    },
+    {
+      "id": "SRC11",
+      "title": "Update on Asthma Management Guidelines",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11482852/",
+      "publisher": "Missouri Medicine (PMC)",
+      "kind": "review",
+      "points": "GINA 2024の改訂点（SABA単独の廃止、ICS含有治療の全例推奨、喘息アクションプラン、治療目標と寛解）を支持する。"
+    },
+    {
+      "id": "SRC12",
+      "title": "Report on the Deliberation Results (benralizumab, pediatric asthma)",
+      "url": "https://www.pmda.go.jp/files/000271106.pdf",
+      "publisher": "Pharmaceuticals and Medical Devices Agency (PMDA)",
+      "kind": "official",
+      "points": "JPGL 2023における小児喘息の標準薬物療法（ICSを基盤とし、重症度に応じてLABA・LTRA・テオフィリン追加、難治例で生物学的製剤や全身ステロイドを考慮）を支持する。"
+    }
+  ],
+  "researchedBy": "Muse survey (wave45)",
+  "researchedAt": "",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}
