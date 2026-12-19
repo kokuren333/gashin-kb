@@ -1,0 +1,554 @@
+{
+  "conceptId": "compartment-syndrome",
+  "nameJa": "コンパートメント症候群",
+  "nameEn": "Compartment Syndrome",
+  "questionIds": [
+    "medical-113-D-026",
+    "medical-114-A-071",
+    "medical-118-A-037",
+    "medical-120-D-001"
+  ],
+  "sections": [
+    {
+      "type": "definition_pathophysiology",
+      "title": "定義・病態生理",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "急性コンパートメント症候群は、骨・筋膜・骨間膜に囲まれた伸展性の乏しい閉鎖区画内の圧が上昇し、組織灌流圧が低下して筋・神経の虚血性傷害を来す時間依存性の外科的緊急症である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "発症機序は区画内容の増加（出血・血腫・浮腫・再灌流性腫脹）と区画容積の減少・外からの圧迫（きついギプス・包帯・体位による圧迫）の2方向に整理できる。複数機序が重なることが多い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "内圧上昇はまず静脈還流と毛細血管灌流を障害し、浮腫がさらに内圧を上げる悪循環を形成する。動脈拍動が触れても微小循環障害は進行しうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "正常な区画内圧はおおむね0〜8mmHgとされる。灌流圧（拡張期血圧−区画内圧、ΔP）が30mmHg以下になることが筋膜切開判断の目安として広く用いられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "好発部位は下腿と前腕である。前腕では掌側（屈筋）区画の虚血が手指屈曲拘縮に直結するため、肘・前腕骨折後はとくに警戒する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "開放骨折であっても筋膜の裂け目が区画全体を減圧するわけではないため、開放骨折・観血的整復内固定術後にもコンパートメント症候群は起こりうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "causes_risk",
+      "title": "原因・リスク",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "最多の原因は骨折であり、脛骨骨幹部・前腕骨・橈骨遠位端に加え、小児では上腕骨顆上骨折が代表的である。骨折に伴う出血・血腫と腫脹が内圧を上げる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "筋肉内血腫・区画内出血は内容増加として直接内圧を上げる。抗凝固療法・出血性素因は血腫形成を助長しうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "圧迫包帯、きついギプス・シーネ、全周性のドレッシングは外圧迫として原因になる。腫脹が進む時期に固定が相対的にきつくなることもある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "長時間手術、とくに砕石位での骨盤手術では下腿の圧迫と低灌流により健側下肢にも起こり、well-leg compartment syndromeと呼ばれる。4時間以上の手術、頭低位、支脚器による圧迫、低血圧などがリスクとされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "圧挫損傷、血管損傷後の再灌流、長時間の肢体圧迫・不動（意識障害下の圧迫など）、全周性熱傷の痂皮も原因になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "通常の床上安静そのものは区画内圧を上げる機序を持たず、原因とはいえない。問題になるのは安静ではなく、肢体への持続的圧迫・不適切な体位・低灌流が加わる場合である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "signs_diagnosis",
+      "title": "症状・診断",
+      "statements": [
+        {
+          "id": "C13",
+          "text": "最も早期で重要な症状は、損傷の程度に見合わない強い疼痛、増悪する疼痛、鎮痛薬で十分に取れない疼痛である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "罹患区画の筋を他動的に伸展させると激痛を訴える（passive stretch pain）。前腕屈筋区画では手指の他動伸展痛が典型的である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC9",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "区画の緊満・腫脹、知覚異常（しびれ）、運動障害が加わる。古典的5PはPain（疼痛）、Pallor（蒼白）、Paresthesia（知覚異常）、Paralysis（運動麻痺）、Pulselessness（脈拍消失）である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "脈拍消失と蒼白は晩期徴候であり、これらが揃うまで待つと不可逆的傷害が進んでいることが多い。橈骨動脈拍動の有無は末梢循環評価として重要だが、拍動が触れることは本症を否定しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC7",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "小児では疼痛の訴えが評価しにくく、不安・興奮の増大や鎮痛薬必要量の増加が手がかりになることがある。神経損傷で知覚障害があると徴候が隠れるため経時的観察が重要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "診断はまず臨床診断であり、経時的な診察所見の変化を重視する。所見が曖昧な場合、意識障害・小児など診察が信頼できない場合に区画内圧測定が補助になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "AAOSガイドラインでは、連続的または反復した区画内圧測定で灌流圧（ΔP）30mmHg未満を用いることが診断補助として中等度のエビデンスで支持される。単回正常値で除外せず、臨床像が明確なら測定を待って筋膜切開を遅らせない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "創の有無、骨折転位の程度、皮下出血の有無は受傷の重さやリスクの背景にはなっても、それ自体は筋膜切開の要否を決める直接指標ではない。判断指標は末梢循環・神経筋所見と区画内圧である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C21",
+          "text": "疑ったら直ちにギプス・シーネ・包帯など全周性の圧迫を皮膚まで含めて解除し、患肢は心臓の高さに保つ（過度な挙上は動脈灌流を下げうる）。低血圧の是正と鎮痛も並行する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "確定的治療は緊急筋膜切開術であり、罹患した全区画を完全に減圧する。皮膚も制限因子となるため十分な長さの切開が必要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "虚血が数時間（おおむね6〜8時間）続くと筋・神経の不可逆的傷害が進むため、翌朝まで様子を見る対応は危険である。発症からの時間と筋膜切開までの時間が機能予後を左右する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "上腕骨顆上骨折で橈骨動脈拍動が消失し手が蒼白・冷たい場合は、まず愛護的な整復で血流回復を図り、回復しなければ血管・神経の探索を含めた緊急手術を考える。ただし前腕区画の緊満・他動伸展痛・運動障害が揃う確立したコンパートメント症候群では筋膜切開が優先される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "牽引治療、ギプス固定の追加、手指可動域訓練は区画内圧を下げず、確立した急性コンパートメント症候群の治療にはならない。圧迫を増やす固定はむしろ悪化要因である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "骨折の観血的整復内固定は骨折自体の治療であって区画減圧ではない。コンパートメント症候群が確立していれば、骨接合のみで済ませず筋膜切開を併せて行う必要がある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "筋膜切開後は創を直ちに閉じず、腫脹消退後に遅延一次閉鎖や植皮を行うことが多い。横紋筋融解に伴う高カリウム血症・腎障害の監視も必要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "complications_differential",
+      "title": "合併症・鑑別",
+      "statements": [
+        {
+          "id": "C28",
+          "text": "前腕屈筋群の虚血性壊死が線維化・短縮するとVolkmann拘縮となり、手関節・手指の屈曲拘縮と爪様変形、感覚低下、筋萎縮を残す。上腕骨顆上骨折や前腕骨折後の代表的後遺症である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "治療遅延の帰結には筋壊死、神経障害、拘縮、感染、横紋筋融解・腎障害、切断、死亡までありうる。早期減圧が後遺症予防の要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "手袋状感覚脱失は末梢神経障害の分布様式（多発神経障害や機能性症状でみられる表現）であり、前腕区画虚血の遅延で生じる典型的帰結ではない。本症の感覚障害は罹患区画を走行する神経の支配域に沿う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "異所性骨化は軟部組織内に骨が形成される現象で外傷・手術後に起こりうるが、急性区画虚血への減圧遅延で直接生じる帰結ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "偽関節（pseudarthrosis）は骨折部が6か月を過ぎても骨性架橋せず偽の関節様になる骨癒合不全であり、骨癒合過程の問題であって、筋膜切開の遅れで一晩のうちに決まる帰結ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "骨壊死は骨への血流途絶による骨組織の壊死で、大腿骨頭など特定部位の骨折・血行障害で問題になる。前腕区画症候群の減圧遅延で主に壊死するのは筋・神経であり、その帰結はVolkmann拘縮である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC8"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "早期は損傷に見合わない疼痛と他動伸展痛、区画の緊満。蒼白・脈拍消失・運動麻痺は晩期で、揃うまで待つと手遅れになりやすい。",
+      "sourceIds": [
+        "SRC2",
+        "SRC11"
+      ],
+      "topic": "早期徴候 vs 晩期徴候"
+    },
+    {
+      "points": "橈骨動脈拍動が触れても微小循環障害は進行しうるため否定できない。逆に拍動消失は末梢循環破綻を示す重要な判断指標になる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC7"
+      ],
+      "topic": "拍動触知 vs コンパートメント症候群の否定"
+    },
+    {
+      "points": "絶対値30mmHg超は目安だが血圧の影響を受ける。拡張期血圧−区画内圧のΔPが30mmHg以下（AAOSでは30mmHg未満の反復測定）が灌流を反映し診断補助として支持される。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "区画内圧の絶対値 vs ΔP"
+    },
+    {
+      "points": "診断の基本は経時的臨床所見。内圧測定は所見が曖昧・診察不能な場合の補助であり、明確な臨床像では測定を待って筋膜切開を遅らせない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "臨床診断 vs 内圧測定"
+    },
+    {
+      "points": "開放骨折でも筋膜の裂け目は区画全体を減圧しない。観血的整復内固定術後にも発症しうるため術後の疼痛増悪・しびれを軽視しない。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "開放骨折 vs 減圧済み"
+    },
+    {
+      "points": "骨接合は骨折の安定化、筋膜切開は区画減圧であり目的が異なる。確立した区画症候群では骨接合のみでは不十分で減圧が必須。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "筋膜切開 vs 骨接合"
+    },
+    {
+      "points": "初期対応はギプス・包帯の全周解除と患肢を心臓の高さに保つこと。過度な挙上は灌流を下げ、追加のギプス固定や圧迫は悪化要因になる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC8"
+      ],
+      "topic": "圧迫解除・心臓の高さ vs 挙上・追加固定"
+    },
+    {
+      "points": "Volkmann拘縮は前腕屈筋の虚血壊死・線維化による手指屈曲拘縮。偽関節は骨折部の骨性架橋不全で6か月単位の骨癒合の問題。",
+      "sourceIds": [
+        "SRC4",
+        "SRC10"
+      ],
+      "topic": "Volkmann拘縮 vs 偽関節"
+    },
+    {
+      "points": "区画症候群の遅延で壊死するのは主に筋・神経で帰結は拘縮。骨壊死は骨の血行途絶、異所性骨化は軟部組織内の骨形成で機序が異なる。",
+      "sourceIds": [
+        "SRC4",
+        "SRC8"
+      ],
+      "topic": "Volkmann拘縮 vs 骨壊死・異所性骨化"
+    },
+    {
+      "points": "手袋状分布は多発神経障害等の様式。本症のしびれは罹患区画を走行する神経支配域に沿い、疼痛・緊満・運動障害を伴う。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "手袋状感覚脱失 vs 区画神経障害"
+    },
+    {
+      "points": "砕石位長時間手術は下腿圧迫＋低灌流でwell-leg compartment syndromeを起こす。通常の床上安静自体には内圧上昇機序がない。",
+      "sourceIds": [
+        "SRC5",
+        "SRC6"
+      ],
+      "topic": "長時間手術（砕石位） vs 床上安静"
+    },
+    {
+      "points": "前者は区画容積を外から狭める機序、後者は内容を増やす機序。どちらも内圧上昇の原因として正しい。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "圧迫包帯・ギプス vs 筋肉内血腫"
+    },
+    {
+      "points": "転位の大きさ、創、皮下出血は受傷の重さ・リスク背景を示すが切開要否の直接指標ではない。末梢循環（橈骨動脈拍動）と区画内圧、神経筋所見で判断する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "転位・創・皮下出血 vs 筋膜切開の判断指標"
+    },
+    {
+      "points": "上腕骨顆上骨折で脈が触れなくても手が温かく血色があれば灌流が保たれている場合がある。蒼白・冷感を伴えば緊急整復と血管探索を要し、区画徴候が揃えば筋膜切開が優先される。",
+      "sourceIds": [
+        "SRC7"
+      ],
+      "topic": "pink pulseless hand vs 蒼白で脈のない手"
+    }
+  ],
+  "eraConsiderations": [
+    "第113回（2019年）時点では、AAOSの急性コンパートメント症候群臨床診療ガイドラインが2018年12月に承認され2019年1月に公表された直後であり、ΔP 30mmHg未満の反復内圧測定を診断補助とし、完全な区画減圧を求める枠組みが最新の指針であった。",
+    "小児上腕骨顆上骨折についてはAAOSの治療ガイドライン（2011年公表）が、脈のない手ではまず整復し、蒼白・冷感が続けば血管探索を行う考え方を示していた。第114回（2020年）・第118回（2024年）の小児症例はこの枠組みで読める。",
+    "well-leg compartment syndromeについては2019年に英国・イルランドの関連学会が共同ガイドラインを公表し、砕石位骨盤手術後の下腿痛では本症を疑い、ΔP 30mmHg未満を切開判断に用いることが明示された。第120回（2026年）の「長時間手術」を原因とする出題はこの知見と整合する。",
+    "古典的5Pの暗記から、疼痛・他動伸展痛を早期徴候として重視し脈拍消失を待たない、という現代の教育への移行は各回を通じて一貫している。5Pが揃うのを待つことは誤りである点が繰り返し問われる。",
+    "日本国内では単独のコンパートメント症候群診療ガイドラインは確認できず、AAOSガイドラインや外傷・整形外科の成書・学会誌報告（前腕症例では内圧30mmHg以上と臨床所見の総合判断）が実務の拠り所となっている。",
+    "MSDマニュアル家庭版のコンパートメント症候群の項は2025年1月に更新されており、圧迫物の即時解除と緊急手術という基本方針は第113回から第120回まで変わっていない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Management of Acute Compartment Syndrome: Evidence-Based Clinical Practice Guideline (adopted December 7, 2018)",
+      "url": "https://www.aaos.org/globalassets/quality-and-practice-resources/acute-compartment-syndrome/management-of-acute-compartment-syndrome-1-16-20-2.pdf",
+      "publisher": "American Academy of Orthopaedic Surgeons (AAOS)",
+      "kind": "guideline",
+      "points": "成人の四肢外傷における急性コンパートメント症候群の診断・治療15推奨。反復内圧測定で灌流圧30mmHg未満が診断補助（中等度エビデンス）、筋膜切開は完全減圧が必須、不可逆的傷害が確立した晩期例では推奨されない"
+    },
+    {
+      "id": "SRC2",
+      "title": "Acute Compartment Syndrome and Fasciotomy (StatPearls)",
+      "url": "https://www.statpearls.com/articlelibrary/viewarticle/21629",
+      "publisher": "StatPearls Publishing",
+      "kind": "review",
+      "points": "定義、内容増加と外圧迫の原因分類（骨折・血腫・きついギプス・砕石位・長時間圧迫）、開放骨折でも減圧されないこと、正常内圧0〜8mmHg、ΔP 30mmHg以下、圧迫解除と心臓の高さ、緊急筋膜切開、後遺症"
+    },
+    {
+      "id": "SRC3",
+      "title": "コンパートメント症候群（MSDマニュアル家庭版、2025年1月更新）",
+      "url": "https://www.msdmanuals.com/ja-jp/home/やさしくわかる-病気-事典-23-けがと-中毒/骨折/コンパートメント-症候群?media=print",
+      "publisher": "MSDマニュアル",
+      "kind": "reference",
+      "points": "骨折・圧挫が主因、きついギプス・包帯も原因、予想を超える疼痛と他動運動痛、しびれ・腫脹・蒼白冷感、圧迫物の即時解除と緊急手術、拘縮・壊疽の帰結"
+    },
+    {
+      "id": "SRC4",
+      "title": "Volkmann contracture (MedlinePlus Medical Encyclopedia)",
+      "url": "https://medlineplus.gov/ency/article/001221.htm",
+      "publisher": "U.S. National Library of Medicine",
+      "kind": "official",
+      "points": "Volkmann拘縮は前腕の血流途絶（コンパートメント症候群）による筋損傷で、手関節・手指の爪様屈曲変形、感覚低下、筋萎縮を来す"
+    },
+    {
+      "id": "SRC5",
+      "title": "Avoiding, diagnosing and treating well leg compartment syndrome after pelvic surgery (BJS 2019 guideline)",
+      "url": "https://academic.oup.com/bjs/article/106/9/1156/6093240",
+      "publisher": "British Journal of Surgery / UK and Ireland specialty associations",
+      "kind": "guideline",
+      "points": "砕石位骨盤手術後のwell-leg compartment syndromeの予防・診断・治療。術後下腿痛では本症を疑い、他動伸展痛・緊満・知覚運動評価を行い、ΔP 30mmHg未満で緊急四区画筋膜切開"
+    },
+    {
+      "id": "SRC6",
+      "title": "Prevention of well-leg compartment syndrome following lengthy medical operations in the lithotomy position (Surgery Open Science 2021)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7709791/",
+      "publisher": "National Hospital Organization Nagasaki Medical Center / PMC",
+      "kind": "primary",
+      "points": "長時間砕石位手術後のwell-leg compartment syndromeは腎不全・肢喪失・死亡の帰結を持ちうる。体位変換・下腿除圧などの予防介入で発症が抑えられた日本の後ろ向きコホート研究"
+    },
+    {
+      "id": "SRC7",
+      "title": "5 Tips for Pinning a Supracondylar Humerus Fracture",
+      "url": "https://posna.org/blogs/resident-review/december-2020/5-tips-for-pinning-a-supracondylar-humerus-fracture",
+      "publisher": "Pediatric Orthopaedic Society of North America (POSNA)",
+      "kind": "guideline",
+      "points": "小児上腕骨顆上骨折で橈骨動脈拍動消失時は手の灌流評価が必須、蒼白で脈のない手は緊急整復・探索、pink pulseless handは経過観察下で区画症候群を監視、小児では不安増大・鎮痛薬必要量増加が徴候"
+    },
+    {
+      "id": "SRC8",
+      "title": "The Pathophysiology, Diagnosis and Current Management of Acute Compartment Syndrome (Open Orthopaedics Journal 2014)",
+      "url": "http://doi.org/10.2174/1874325001408010185",
+      "publisher": "Bentham Open",
+      "kind": "review",
+      "points": "病態生理（灌流圧低下の悪循環）、原因一覧（骨折・圧挫・再灌流・圧迫包帯・ギプス・血腫）、初期対応は圧迫解除・低血圧回避・心臓の高さ、遅延時の神経障害・筋壊死・虚血性拘縮・切断"
+    },
+    {
+      "id": "SRC9",
+      "title": "外傷性前腕コンパートメント症候群の治療経験（整形外科と災害外科 2016）",
+      "url": "https://cir.nii.ac.jp/crid/1390282679916512896",
+      "publisher": "西日本整形・災害外科学会（CiNii Research）",
+      "kind": "primary",
+      "points": "前腕症例全例で内圧30mmHg以上、疼痛・他動伸展痛・知覚異常・運動麻痺との総合判断で診断し緊急筋膜切開、受傷から切開までの時間が機能予後を左右する"
+    },
+    {
+      "id": "SRC10",
+      "title": "Pseudarthroses (PubMed)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32399741/",
+      "publisher": "National Library of Medicine",
+      "kind": "review",
+      "points": "偽関節は骨折・骨切り部が6か月以内に骨性架橋しない骨癒合不全であり、介入なしの自然癒合は期待できない"
+    },
+    {
+      "id": "SRC11",
+      "title": "症例2 肘関節・前腕骨：上腕骨顆上骨折（整形外科テキスト試し読み）",
+      "url": "https://www.jmedj.co.jp/cdn/shop/files/papertachiyomi__978-4-7849-4615-0.pdf?v=10741943484980866012",
+      "publisher": "日本医事新報社",
+      "kind": "reference",
+      "points": "上腕骨顆上骨折では前腕掌側区画症候群を生じやすく屈筋群の非可逆的壊死がVolkmann拘縮となる、5P、拍動消失・蒼白まで待つと手遅れ、損傷に見合わない疼痛と他動痛で内圧測定、術後発症にも注意"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

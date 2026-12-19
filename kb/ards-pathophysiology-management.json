@@ -1,0 +1,537 @@
+{
+  "conceptId": "ards-pathophysiology-management",
+  "nameJa": "ARDSの病態と呼吸管理",
+  "nameEn": "Acute Respiratory Distress Syndrome: Pathophysiology and Respiratory Management",
+  "questionIds": [
+    "medical-111-E-057",
+    "medical-112-B-008",
+    "medical-118-D-008",
+    "medical-119-F-038",
+    "medical-120-A-065"
+  ],
+  "sections": [
+    {
+      "type": "definition_diagnosis",
+      "title": "定義・診断（Berlin定義とGlobal Definition）",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "ARDSは、肺炎・敗血症・誤嚥・外傷・膵炎・溺水などの誘因に続く急性のびまん性炎症性肺傷害で、肺胞毛細血管バリアの透過性亢進、肺重量増加、含気肺組織の減少を概念モデルとする。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "Berlin定義（2012）は、既知の侵襲または新たな／悪化する呼吸症状から1週間以内の発症を要する。腹膜炎術後3日目や溺水直後の悪化はこの時間条件に合う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "Berlin定義の画像条件は、胸部X線またはCTで胸水・無気肺・結節では十分に説明できない両側陰影である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "呼吸不全が心不全や輸液過剰で十分に説明できないことが必要で、危険因子がない場合は心エコー等の客観的評価で静水圧性肺水腫を除外する。左室駆出率60％・壁運動異常なし・有意な弁膜症なしは心原性肺水腫を支持しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "Berlin定義の酸素化はPEEP／CPAP 5cmH2O以上でPaO2/FiO2比（P/F比）300以下であり、軽症200超〜300、中等症100超〜200、重症100以下に分類する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "腹膜炎術後症例はPaO2 69Torr・FiO2 0.7でP/F比は約99となり、PEEP 5cmH2Oが明示された第119回では重症ARDSの酸素化域に入る。ピンク色泡沫状分泌物は透過性亢進による蛋白豊富な肺水腫でもみられ、心原性に特異的ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "2024年の新しいGlobal DefinitionはBerlinの概念を拡張し、非挿管でも高流量鼻カニュラ30L/分以上、またはNIV／CPAP 5cmH2O以上でARDSと診断しうるカテゴリーを加えた。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "Global DefinitionではSpO2 97％以下ならSpO2/FiO2比315以下をP/F比300以下の代替とし、肺超音波の両側Bライン／陰影も画像条件に含める。ただし包括的検証と学会ガイドラインでの採用はまだ途中である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態生理：透過性・シャント・死腔・コンプライアンス",
+      "statements": [
+        {
+          "id": "C9",
+          "text": "ARDSの中心病態は肺血管内皮と肺胞上皮の傷害による肺血管透過性亢進であり、蛋白豊富な滲出液が間質と肺胞腔へ漏出する非心原性（透過性）肺水腫である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "肺胞内浮腫液と炎症はサーファクタントを不活化・減少させ、肺胞虚脱と無気肺（derecruitment）を招く。サーファクタント増加ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "含気肺容量が減り肺は硬くなるため肺コンプライアンスは低下する（増加ではない）。機能的残気量も減少し、呼吸仕事量と気道内圧が上昇する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "換気されない／換気の乏しい肺胞への血流が続くため肺内シャントと低V/Q領域が増加し、酸素投与に反応しにくい低酸素血症になる。肺内シャント減少ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "微小血管傷害・血管収縮・閉塞により高V/Q領域と肺死腔も増加し、CO2排泄効率が落ちる。肺死腔減少ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "肺血管抵抗は低酸素性血管収縮、微小血栓、血管床減少などにより上昇しうる（低下ではない）。右心負荷や肺高血圧を伴うことがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "気道抵抗の低下はARDSの定義的病態ではない。主異常は肺胞・間質の浮腫と虚脱によるコンプライアンス低下とガス交換障害であり、気道閉塞性疾患の病態と混同しない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "経過は滲出期から増殖・修復期へ進み、一部では線維化（線維性肺胞炎）に至る。人工呼吸の過伸展（volutrauma／barotrauma）と虚脱反復（atelectrauma）は傷害を増幅する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "causes_differential",
+      "title": "原因と鑑別（肺炎・肺膿瘍・肺胞出血・心原性肺水腫・急性間質性肺炎）",
+      "statements": [
+        {
+          "id": "C17",
+          "text": "直接肺傷害（肺炎、誤嚥、溺水、肺挫傷、吸入傷害）と間接傷害（肺外敗血症、腹膜炎、外傷、膵炎、輸血）のいずれもARDSを起こす。腹膜炎・敗血症は間接傷害の代表である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "肺炎はARDSの誘因にも鑑別にもなるが、両側びまん性陰影と重度低酸素血症が術後急性に進み心機能が正常な症例では、単なる肺炎よりARDSとして捉える。肺炎があればARDSでない、ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "肺膿瘍は通常、空洞を伴う限局性病変と感染徴候が主体であり、両側びまん性陰影とP/F比約99の急性呼吸不全の説明にはならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "肺胞出血は喀血・貧血・びまん性陰影を呈しうるが、ピンク色泡沫状分泌物だけでは診断できず、血管炎・抗GBM病・凝固異常などの背景や血性分泌物の性状・貧血の進行を要する。本症例の誘因は腹膜炎術後である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "心原性肺水腫は左室収縮・拡張障害、弁膜症、輸液過剰などによる静水圧上昇が機序で、心拡大・頸静脈怒張・浮腫・心エコー異常を伴いやすい。正常な駆出率と壁運動はこれを支持しないが、ARDSと心不全は併存しうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "急性間質性肺炎（Hamman-Rich症候群）は原因不明の特発性間質性肺炎の急性型で、びまん性肺胞傷害を呈しARDSと病理学的に重なるが、明確な誘因（腹膜炎術後）がある場合はARDSと診断し、急性間質性肺炎は除外診断である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "ventilation_management",
+      "title": "呼吸管理：肺保護換気・PEEP・腹臥位・ECMO",
+      "statements": [
+        {
+          "id": "C23",
+          "text": "治療の柱は原因治療と支持療法であり、人工呼吸では予測体重あたり4〜8mL/kgの低一回換気量とプラトー圧30cmH2O未満が強く推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "中等症〜重症ARDSでは、肺リクルートメント手技を伴わない高めのPEEPが低めのPEEPより条件付きで推奨される。PEEPは虚脱肺胞を開きシャントを減らすが、過伸展と血圧低下に注意する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "長時間の肺リクルートメント手技は中等症〜重症ARDSで推奨されない（強い推奨）。短時間の高圧手技のルーチン使用もESICM 2023は推奨していない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "重症ARDSでは1日12時間超の腹臥位が強く推奨され、ESICM 2023は最適換気下でもP/F比150未満の中等症〜重症で腹臥位を推奨する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC6",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "選択された重症ARDSでは静脈-静脈ECMO（VV-ECMO）が条件付きで推奨され、基準を満たす施設／ECMOセンターでの実施が前提になる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC4",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "早期重症ARDSでは神経筋遮断薬の使用が条件付きで提案される一方、ESICM 2023は持続投与のルーチン使用を推奨していないため、適応と期間を限定して判断する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "高頻度振動換気（HFOV）のルーチン使用は中等症〜重症ARDSで推奨されない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pharmacologic_and_drowning",
+      "title": "薬物療法と溺水後ARDS",
+      "statements": [
+        {
+          "id": "C30",
+          "text": "全身性コルチコステロイドはARDSで条件付き推奨（中等度確実性）だが、薬剤・用量・期間の単一レジメンは定まっておらず、高用量投与が標準ではない。日本のARDSガイドライン2021も高用量ステロイドに反対し低用量を推奨する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "成人のARDSに対する外因性肺サーファクタント気管内投与は、酸素化を改善しうるが死亡率低下は示されず、有効な補助療法とは考えられていない。新生児呼吸窮迫症候群の治療と混同しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "溺水では水の誤嚥がサーファクタントを洗い流し不活化して肺胞虚脱、透過性亢進、非心原性肺水腫、シャント増加を起こしARDSに至る。海水吸引と両側crackles、重度低酸素血症が手がかりになる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "溺水後ARDSで意識障害（GCS 8）と重度低酸素血症があれば気管挿管し、肺保護換気と高めのPEEPによる呼吸管理が適切である。PEEPは虚脱した肺胞を再開通させ酸素化を改善する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C34",
+          "text": "溺水後ARDSに利尿薬は、心原性肺水腫や明らかな体液過剰がない限り第一選択ではない。抗線維化薬も急性期の治療ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8",
+            "SRC1"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "透過性肺水腫 vs 静水圧性（心原性）肺水腫",
+      "points": "ARDSは肺胞毛細血管透過性亢進で蛋白豊富な浮腫、心原性は左房圧上昇で低蛋白の浮腫。心エコー正常・弁膜症なしは前者を支持するが併存はありうる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "P/F比の計算",
+      "points": "PaO2 69・FiO2 0.7なら69÷0.7≒99で重症域。FiO2を％（70）で割らない。PEEP条件も確認する。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "軽症 vs 中等症 vs 重症",
+      "points": "P/F比200超〜300が軽症、100超〜200が中等症、100以下が重症（いずれもPEEP／CPAP 5cmH2O以上）。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "Berlin定義 vs Global Definition",
+      "points": "Globalは非挿管の高流量鼻カニュラ30L/分以上、SpO2/FiO2比315以下、肺超音波を加えた拡張であり、Berlinの置換として検証・採用は途中。",
+      "sourceIds": [
+        "SRC2",
+        "SRC10"
+      ]
+    },
+    {
+      "topic": "シャント増加 vs 死腔増加",
+      "points": "両方起こる。シャント／低V/Qは低酸素血症、死腔／高V/QはCO2排泄低下の主因。どちらも減少ではない。",
+      "sourceIds": [
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "コンプライアンス低下 vs 気道抵抗低下",
+      "points": "ARDSは硬い肺（コンプライアンス低下）が本態で、気道抵抗低下は喘息等の閉塞性病態の逆方向の話であり正答にならない。",
+      "sourceIds": [
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "サーファクタント減少 vs サーファクタント投与",
+      "points": "病態では不活化・減少するが、成人への外因性投与は死亡率を下げず標準治療でない。病態と治療の有効性は別。",
+      "sourceIds": [
+        "SRC5",
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "肺血管抵抗上昇 vs 低下",
+      "points": "低酸素性血管収縮と微小血管傷害で肺血管抵抗は上がりうる。低下はARDSの病態として誤り。",
+      "sourceIds": [
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "肺炎 vs ARDS",
+      "points": "肺炎はARDSの誘因になりうる。両側陰影・重度低酸素血症・誘因後1週間以内なら肺炎の有無にかかわらずARDSを診断する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "肺胞出血 vs ARDSのピンク色泡沫痰",
+      "points": "泡沫状ピンク色分泌物は肺水腫液でもみられる。肺胞出血は喀血・貧血・血管炎等の背景で考える。",
+      "sourceIds": [
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "急性間質性肺炎 vs ARDS",
+      "points": "病理はびまん性肺胞傷害で重なるが、急性間質性肺炎は原因不明の除外診断、ARDSは誘因のある症候群。腹膜炎術後はARDS。",
+      "sourceIds": [
+        "SRC5",
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "高PEEP vs 長時間リクルートメント",
+      "points": "中等症〜重症では高めPEEP（条件付き推奨）と、長時間リクルートメント手技（推奨しない）は別物。混同しない。",
+      "sourceIds": [
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "低用量ステロイド vs 高用量ステロイド",
+      "points": "ステロイド自体は条件付き推奨だが高用量が標準ではなく、日本ガイドラインは高用量に反対し低用量を推奨。溺水症例の高用量グルココルチコイドは不適切。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "溺水の利尿薬 vs PEEP",
+      "points": "溺水後肺水腫は非心原性で、体液過剰がなければ利尿ではなく挿管・肺保護換気・PEEPで虚脱肺胞を開く。",
+      "sourceIds": [
+        "SRC8",
+        "SRC3"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "Berlin定義は2012年に発表され、第111回（2017年）・第112回（2018年）・第118回（2024年）・第119回（2025年）のいずれでも、誘因後1週間以内・両側陰影・心不全で説明できない・P/F比による重症度という骨格で解ける。日本語表記は第111回「急性呼吸促迫症候群」、他は「急性呼吸窮迫症候群」と揺れるが同一概念である。",
+    "日本のARDS診療ガイドライン2021（2022年英訳公表）は低一回換気量4〜8mL/kg、高用量ステロイド反対・低用量推奨、重症例のECMO提案を明示し、第120回（2026年）の高用量グルココルチコイド・サーファクタント投与を退ける根拠になる。",
+    "ESICMガイドライン2023とATSガイドライン2024で、低一回換気・腹臥位は強い推奨のまま、ステロイド・VV-ECMO・早期重症の神経筋遮断・高めPEEPは条件付き推奨、長時間リクルートメント手技は推奨しない、と整理された。",
+    "2024年の新しいGlobal Definitionは非挿管の高流量鼻カニュラ、SpO2/FiO2比、肺超音波を加えたが、包括的検証と学会ガイドライン採用は途中であり、国試ではBerlin定義が前提として扱われる可能性が高い。",
+    "成人ARDSへの外因性サーファクタントは2000年代のメタ解析以来死亡率低下が示されず、病態としてサーファクタント減少が正しくても治療選択肢としては誤りである点は時代を通じて一貫する。",
+    "溺水後ARDSではサーファクタント洗い流しと透過性亢進が機序であり、利尿薬や高用量ステロイドではなく挿管・肺保護換気・PEEPが中心という整理は現行ガイドラインでも変わらない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Berlin Definition of ARDS (adapted from ARDS Definition Task Force, JAMA 2012;307:2526-2533)",
+      "url": "https://www.msdmanuals.com/professional/multimedia/table/berlin-definition-of-ards",
+      "publisher": "MSD Manual Professional Edition",
+      "kind": "guideline",
+      "points": "1週間以内、両側陰影、心不全・輸液過剰で説明できない、PEEP/CPAP 5cmH2O以上でP/F比300以下と重症度分類"
+    },
+    {
+      "id": "SRC2",
+      "title": "Acute Respiratory Distress Syndrome",
+      "url": "https://www.nejm.org/doi/full/10.1056/NEJMra2601172",
+      "publisher": "New England Journal of Medicine",
+      "kind": "review",
+      "points": "Berlin定義とGlobal Definitionの比較、透過性亢進の概念モデル、Global Definitionは未検証で学会採用は途中"
+    },
+    {
+      "id": "SRC3",
+      "title": "An Update on Management of Adult Patients with Acute Respiratory Distress Syndrome: An Official American Thoracic Society Clinical Practice Guideline (2024)",
+      "url": "https://pmc.ncbi.nlm.nih.gov:443/articles/PMC10870893/",
+      "publisher": "American Thoracic Society / PMC",
+      "kind": "guideline",
+      "points": "低一回換気4-8mL/kg・プラトー圧<30、重症で腹臥位>12時間/日、ステロイド・VV-ECMO・早期重症の神経筋遮断・高めPEEPは条件付き、長時間リクルートメントとHFOVルーチンは推奨しない"
+    },
+    {
+      "id": "SRC4",
+      "title": "ARDS Clinical Practice Guideline 2021",
+      "url": "https://link.springer.com/content/pdf/10.1186/s40560-022-00615-6.pdf",
+      "publisher": "Japanese Society of Intensive Care Medicine / Japanese Respiratory Society / Japanese Society of Respiratory Care Medicine (Journal of Intensive Care 2022)",
+      "kind": "guideline",
+      "points": "一回換気量4-8mL/kg制限、重症ARDSでECMO提案、高用量ステロイドに反対し低用量ステロイド推奨"
+    },
+    {
+      "id": "SRC5",
+      "title": "Pathophysiology of Acute Respiratory Distress Syndrome and COVID-19 Lung Injury",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8162817/",
+      "publisher": "Critical Care Clinics / PMC",
+      "kind": "review",
+      "points": "透過性亢進、蛋白豊富な肺水腫、サーファクタント不活化、コンプライアンス低下、肺血管抵抗上昇、シャントと死腔の増加、滲出期から線維化"
+    },
+    {
+      "id": "SRC6",
+      "title": "Caring for Patients With Acute Respiratory Distress Syndrome: Summary of the 2023 ESICM Practice Guidelines (JAMA)",
+      "url": "https://emergencymed.org.il/wp-content/uploads/2023/06/Caring-for-Patients-With-Acute-Respiratory-Distress-Syndrome.pdf",
+      "publisher": "JAMA / European Society of Intensive Care Medicine",
+      "kind": "guideline",
+      "points": "低一回換気4-8mL/kg、中等症〜重症で腹臥位、長時間・短時間高圧リクルートメントと神経筋遮断持続投与のルーチン使用に反対"
+    },
+    {
+      "id": "SRC7",
+      "title": "Exogenous pulmonary surfactant for the treatment of adult patients with acute respiratory distress syndrome: results of a meta-analysis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1550886/",
+      "publisher": "Critical Care / PMC",
+      "kind": "systematic_review",
+      "points": "成人ARDSで外因性サーファクタントは酸素化を改善しうるが死亡率低下なし、有効な補助療法とは考えられない"
+    },
+    {
+      "id": "SRC8",
+      "title": "Acute Respiratory Distress Syndrome Following Near-Drowning",
+      "url": "https://www.ovid.com/jnls/jatn/fulltext/10.4103/japt.japt_26_21~acute-respiratory-distress-syndrome-following-near-drowning",
+      "publisher": "Journal of Association of Pulmonologist of Tamil Nadu",
+      "kind": "review",
+      "points": "溺水でサーファクタント変化・肺胞毛細血管傷害・肺胞 flooding、コンプライアンス低下とシャント・死腔増加、低一回換気とPEEPによる換気"
+    },
+    {
+      "id": "SRC9",
+      "title": "Acute Respiratory Distress Syndrome (ESICM) guideline summary",
+      "url": "https://reference.medscape.com/viewarticle/995326",
+      "publisher": "Medscape Reference",
+      "kind": "guideline",
+      "points": "ESICM 2023：低一回換気、P/F比150未満で腹臥位、重症ARDSはECMOセンターでECMO"
+    },
+    {
+      "id": "SRC10",
+      "title": "A New Global Definition of Acute Respiratory Distress Syndrome (abstract)",
+      "url": "https://reference.medscape.com/medline/abstract/37487152",
+      "publisher": "Medscape Reference / Am J Respir Crit Care Med 2024",
+      "kind": "guideline",
+      "points": "高流量鼻カニュラ30L/分以上、P/F比300以下またはSpO2/FiO2比315以下（SpO2 97％以下）、両側陰影に超音波追加、資源制限下ではPEEP不要"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

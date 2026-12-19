@@ -1,0 +1,478 @@
+{
+  "conceptId": "cricothyrotomy",
+  "nameJa": "輪状甲状間膜穿刺・切開",
+  "nameEn": "Cricothyrotomy",
+  "questionIds": [
+    "medical-116-E-012"
+  ],
+  "sections": [
+    {
+      "type": "cricothyrotomy_definition",
+      "title": "定義と概念",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "輪状甲状間膜切開は、甲状軟骨と輪状軟骨の間にある輪状甲状間膜を穿刺または切開し、気管へチューブを挿入して気道を確保する手技である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "緊急時の輪状甲状間膜切開は、気管挿管ができず換気もできない状況、いわゆるcannot intubate, cannot oxygenateにおける最終的な気道確保手段である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "輪状甲状間膜切開は確定的な気道確保ではなく、確実な気道が確保できるまでの一時的な措置と位置づけられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "輪状甲状間膜は声帯の下方に位置するため、この部位からのアプローチは声門より上方の閉塞を迂回して気道へ到達できる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "輪状甲状間膜切開は気管挿管の代替ではなく、挿管・声門上器具・マスク換気のいずれでも酸素化が維持できない場合に進む手技である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cricothyrotomy_anatomy",
+      "title": "解剖とランドマーク",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "輪状甲状間膜は上方を甲状軟骨、下方を輪状軟骨、側方を輪状甲状筋に囲まれている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "輪状甲状間膜は喉頭隆起の約2cm下方にあり、輪状軟骨のすぐ上方にある陥凹を触知することで同定できる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "成人の輪状甲状間膜は高さ約1cm、幅約2〜3cmで、気道のうち体表から最も近い部位の一つである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "輪状甲状間膜の中央部には重要な血管や神経がなく、正中でのアプローチが比較的安全である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "輪状甲状動脈は輪状甲状間膜の上半を横切るため、切開は膜の下半、輪状軟骨の上縁に沿って行う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "輪状甲状間膜切開は声帯のすぐ下方で喉頭に入るため、チューブを下方へ向けて進めることで声帯を直接傷つけにくい。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cricothyrotomy_indications",
+      "title": "適応と位置づけ",
+      "statements": [
+        {
+          "id": "C12",
+          "text": "適応は挿管不能・換気不能のほか、上気道の完全閉塞など経口・経鼻挿管が不可能な場合である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "Difficult Airway Societyの2015年ガイドラインでは、挿管・声門上器具・マスク換気がすべて失敗したcannot intubate, cannot oxygenateの状況で、直ちに輪状甲状間膜切開へ進むことが推奨されている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "ASAの2022年ガイドラインでは、緊急侵襲的気道確保の選択肢として外科的輪状甲状間膜切開、針による輪状甲状間膜切開、大口径カニューレによる輪状甲状間膜切開、外科的気管切開が挙げられている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "日本麻酔科学会の気道管理アルゴリズムでは、換気状態が最も危険なレッドゾーンに移行した場合、輪状甲状間膜を通じた緊急外科的気道確保を速やかに確立することが推奨されている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "気管挿管が可能であれば輪状甲状間膜切開は行わず、侵襲的気道確保は他の手段がすべて失敗した後の最後の手段である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cricothyrotomy_technique",
+      "title": "手技",
+      "statements": [
+        {
+          "id": "C17",
+          "text": "手技に先立ち頸部を伸展させ、喉頭を把持して甲状軟骨・輪状軟骨・輪状甲状間膜の位置関係を触知で確認する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "成人ではメスによる輪状甲状間膜切開が推奨される救助手技で、メスで膜を切開し、ブジーを気管内へ進めてカフ付きチューブを挿入する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "膜が触知できない場合は、正中縦切開と鈍的剥離で喉頭を同定してから膜を切開する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "チューブ留置の確認は波形カプノグラフィで行い、波形が得られなければ気管内に留置されていないと判断する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "針による輪状甲状間膜穿刺は細いカニューレを通じて高圧ジェット換気で酸素を供給する方法で、酸素化は可能だが二酸化炭素の排出は不十分であり、一時的な措置にとどまる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "セルディンガー法による経皮的拡張式輪状甲状間膜切開もあり、専用キットを用いて行われる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cricothyrotomy_contraindications_complications",
+      "title": "禁忌・合併症・術後",
+      "statements": [
+        {
+          "id": "C23",
+          "text": "小児では輪状甲状間膜が小さく輪状軟骨が気道の最狭部であるため、外科的輪状甲状間膜切開は避けられ、針による穿刺が選ばれることが多い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "喉頭外傷や気管損傷、ランドマークが確認できない場合は輪状甲状間膜切開の禁忌または相対的禁忌となる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "合併症には出血、声帯損傷、声門下狭窄、チューブの誤留置、皮下気腫などがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "甲状腺峡部は通常第2〜3気管輪の前面にあり、輪状甲状間膜切開の部位より下方のため、通常は遭遇しない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "輪状甲状間膜切開後は24時間以内に正式な気管切開へ移行することが推奨される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cricothyrotomy_exam_solution",
+      "title": "本問の解法",
+      "statements": [
+        {
+          "id": "C28",
+          "text": "本問の正答はdで、④は甲状軟骨と輪状軟骨の間にある輪状甲状間膜の位置に当たる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "輪状甲状間膜は緊急気道確保の前頸部アプローチとして、挿管・声門上器具・マスク換気がすべて失敗した状況で最も適した部位である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "気管切開は輪状軟骨より下方の気管を切開する手技で、緊急時の第一選択ではなく、輪状甲状間膜切開より時間と手技を要する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "輪状甲状間膜切開は甲状軟骨と輪状軟骨の間の膜を切開する緊急手技で、速やかに気道を確保できる。一方、気管切開は輪状軟骨より下方の気管を切開する手技で、甲状腺峡部や血管の処理が必要となり時間と手技を要するため、緊急時の第一選択にはならない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC5"
+      ],
+      "topic": "輪状甲状間膜切開 vs 気管切開"
+    },
+    {
+      "points": "外科的切開ではカフ付きチューブを留置でき、通常の分時換気とカプノグラフィによる確認が可能である。針穿刺は細いカニューレによる高圧ジェット換気で酸素化は可能だが、二酸化炭素の排出は不十分で、気胸や皮下気腫などの合併症もあり、一時的な措置にとどまる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "外科的切開 vs 針穿刺（ジェット換気）"
+    },
+    {
+      "points": "切開部位が上方にずれ甲状軟骨を切ると、声帯の損傷や気道確保の失敗につながる。輪状甲状間膜は甲状軟骨の下縁と輪状軟骨の上縁の間にある陥凹で、声帯の下方に位置する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ],
+      "topic": "輪状甲状間膜 vs 甲状軟骨"
+    },
+    {
+      "points": "輪状軟骨は気道の唯一の完全な輪であり、これを切開すると声門下狭窄の原因となりうる。切開するのは輪状軟骨ではなく、その上方にある輪状甲状間膜である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ],
+      "topic": "輪状甲状間膜 vs 輪状軟骨"
+    },
+    {
+      "points": "気管切開は通常第2〜3気管輪の前面で行い、甲状腺峡部が前面にある。輪状甲状間膜切開はそれより上方で、甲状腺峡部の上方に位置し、気管輪を切開する手技ではない。",
+      "sourceIds": [
+        "SRC5"
+      ],
+      "topic": "輪状甲状間膜 vs 気管輪（第2〜3輪）"
+    },
+    {
+      "points": "挿管が困難でもマスク換気や声門上器具で酸素化が維持できていれば、輪状甲状間膜切開は直ちには行わない。挿管・声門上器具・マスク換気のすべてが失敗し酸素化が維持できないcannot intubate, cannot oxygenateの状況で、初めて前頸部アプローチへ進む。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "CICO vs 挿管困難のみ"
+    },
+    {
+      "points": "成人ではメスによる外科的切開が推奨される。小児では輪状甲状間膜が小さく輪状軟骨が気道の最狭部であるため、外科的切開は避けられ、針による穿刺が選ばれることが多い。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ],
+      "topic": "成人の輪状甲状間膜切開 vs 小児の針穿刺"
+    },
+    {
+      "points": "膜が触知できる場合はメスで直接横切開する。膜が触知できない場合（肥満・腫脹など）は正中縦切開と鈍的剥離で喉頭を同定してから膜を切開する。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "触知可能な膜 vs 触知不能な膜"
+    },
+    {
+      "points": "輪状甲状間膜切開は確実な気道が確保できるまでの一時的な措置で、24時間以内に正式な気管切開へ移行することが推奨される。長期留置すると声門下狭窄などの合併症の危険が高まる。",
+      "sourceIds": [
+        "SRC5"
+      ],
+      "topic": "一時的気道 vs 確定的気道"
+    },
+    {
+      "points": "声門上器具は挿管失敗後の酸素化の経路として用いられる非侵襲的な救助手段である。前頸部アプローチは声門上器具でも酸素化できない場合の最終手段で、皮膚を切開する侵襲的手技である。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "前頸部アプローチ vs 声門上器具"
+    },
+    {
+      "points": "メス・ブジー・チューブ法はメスで直接膜を切開しブジーをガイドにチューブを挿入する方法で、Difficult Airway Societyの2015年ガイドラインでは標準化された訓練のためにこの手技が選ばれている。セルディンガー法は専用キットを用いた経皮的拡張式の方法である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "メス・ブジー・チューブ法 vs セルディンガー法"
+    },
+    {
+      "points": "待機的気管切開は手術室や集中治療室で計画的に行われ、気管輪を切開する。緊急時には輪状甲状間膜切開が第一選択で、気管切開は緊急侵襲的気道確保の選択肢の一つではあるが、輪状甲状間膜切開より時間と手技を要する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "緊急気管切開 vs 待機的気管切開"
+    },
+    {
+      "points": "正答はdの④で、甲状軟骨と輪状軟骨の間の輪状甲状間膜である。①②③⑤はいずれも輪状甲状間膜ではなく、緊急気道確保の穿刺・切開部位として最も適した部位ではない。ただし①②③⑤の指す具体的な解剖学的部位は、ウェブ公開版の別冊写真では番号が判読できないため未確認である [?]。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "本問の解法：正しい選択肢 vs 誤った選択肢"
+    },
+    {
+      "points": "輪状甲状動脈は膜の上半を横切るため、切開は膜の下半、輪状軟骨の上縁に沿って行う。上半での切開は出血の危険が高まる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ],
+      "topic": "膜の上半 vs 下半（輪状甲状動脈）"
+    },
+    {
+      "points": "チューブ留置の確認には波形カプノグラフィが用いられ、波形が得られない場合は気管内に留置されていないと判断する。聴診や胸郭の動きだけに頼る確認は不確実である。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "カプノグラフィ確認 vs 聴診のみ"
+    }
+  ],
+  "eraConsiderations": [
+    "第116回医師国家試験（2022年2月5日・6日実施）の出題時点では、Difficult Airway Society 2015ガイドライン、日本麻酔科学会気道管理ガイドライン2014、ASA 2022ガイドライン（2021年11月オンライン先行公開、2022年1月号掲載）はいずれも公表済みであった。",
+    "StatPearlsの記事は継続的に更新されるため、試験時点の内容と現在の記述が異なる可能性がある点に留意する。",
+    "別冊写真の番号①〜⑤のうち、④が輪状甲状間膜であることは公式正答（d）から確認したが、①②③⑤の指す具体的な解剖学的部位は、ウェブ公開版の別冊写真では番号が判読できないため本KBでは未確認として扱っている。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Cricothyroidotomy",
+      "url": "https://www.statpearls.com/ArticleLibrary/viewarticle/20122",
+      "publisher": "StatPearls (StatPearls Publishing)",
+      "kind": "reference",
+      "points": "定義（甲状軟骨と輪状軟骨の間の輪状甲状間膜を通じてチューブを挿入）、緊急時の外科的救助手技として成人・青年で推奨、輪状甲状間膜の境界（上方：甲状軟骨、下方：輪状軟骨、側方：輪状甲状筋）、喉頭隆起の約2cm下方、輪状軟骨上方の陥凹の触知、内頸静脈・総頸動脈は側方、輪状甲状動静脈は膜を覆う、緊急輪状甲状間膜切開はCICOの最終手段、針・ジェット換気・セルディンガー法・直接切開法、小児での注意点"
+    },
+    {
+      "id": "SRC2",
+      "title": "Difficult Airway Society 2015 guidelines for management of unanticipated difficult intubation in adults (Frerk C et al., BJA 2015;115(6):827-848)",
+      "url": "https://academic.oup.com/bja/article/115/6/827/241440",
+      "publisher": "Difficult Airway Society (BJA: British Journal of Anaesthesia)",
+      "kind": "guideline",
+      "points": "挿管・声門上器具・マスク換気がすべて失敗したCICO状況で直ちに輪状甲状間膜切開へ進むこと（Plan D）、scalpel cricothyroidotomyを推奨される救助手技とすること、標準化された訓練のためのdidactic scalpel手技、カフ付き太径チューブによる正常な分時換気、細径カニューレの高圧酸素化に伴う重篤な合併症、膜が触知できない場合の正中縦切開と鈍的剥離"
+    },
+    {
+      "id": "SRC3",
+      "title": "2022 American Society of Anesthesiologists Practice Guidelines for Management of the Difficult Airway (Apfelbaum JL et al., Anesthesiology 2022;136(1):31-81)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34762729/",
+      "publisher": "American Society of Anesthesiologists (Anesthesiology)",
+      "kind": "guideline",
+      "points": "緊急侵襲的気道確保の選択肢として外科的輪状甲状間膜切開、針による輪状甲状間膜切開（圧力調整装置付き）、大口径カニューレによる輪状甲状間膜切開、外科的気管切開を列挙、侵襲的気道確保は訓練を受けた者が行うこと、気道管理の全過程で酸素投与を継続すること、試行回数の制限"
+    },
+    {
+      "id": "SRC4",
+      "title": "日本麻酔科学会気道管理ガイドライン2014（日本語訳）",
+      "url": "https://files.microcms-assets.io/assets/eb0d1a2254c045f4b87e572f39f0244f/bace7673d2f74e97b2b7032926c3376f/20150427-2guidelin.pdf",
+      "publisher": "日本麻酔科学会 (Japanese Society of Anesthesiologists)",
+      "kind": "guideline",
+      "points": "日本麻酔科学会気道管理ガイドライン2014（J Anesth 2014;28(4):482-493）の日本語訳、麻酔導入中の酸素化維持を最重要視、換気状態の3段階分類とJSA気道管理アルゴリズム（JSA-AMA）の3ゾーン分類、レッドゾーンでの緊急外科的気道確保"
+    },
+    {
+      "id": "SRC5",
+      "title": "Cricothyroidotomy and Needle Cricothyrotomy",
+      "url": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Atlas_of_Otolaryngology_Head_and_Neck_Operative_Surgery/01:_Head_and_Neck/1.27:_Cricothyroidotomy_and_Needle_Cricothyrotomy",
+      "publisher": "University of Cape Town (Open Access Atlas of Otolaryngology, Head and Neck Operative Surgery)",
+      "kind": "reference",
+      "points": "輪状甲状間膜を通じた気道と皮膚の交通の作成、適応（声門より上方の気道閉塞、呼吸不全）、禁忌（ランドマーク確認不能など）、表面解剖（喉頭隆起から下方へ、輪状軟骨直上の陥凹）、外科解剖（声帯のすぐ下方で喉頭に入る、甲状腺峡部は第2〜3気管輪前面、輪状甲状動脈は膜の上半を横切るため輪状軟骨上縁に沿って切開）、24時間以内の正式な気管切開への移行、小児での注意点"
+    },
+    {
+      "id": "SRC6",
+      "title": "Surgical Cricothyrotomy: Do You Really Do It? Can You Really Do It? (J Jpn Soc Clin Anesth 2017;37(4):485-489)",
+      "url": "https://cir.nii.ac.jp/crid/1390282679737211648?lang=en",
+      "publisher": "The Journal of Japan Society for Clinical Anesthesia",
+      "kind": "review",
+      "points": "日本麻酔科学会気道管理アルゴリズム（JSA-AMA）は、換気状態がレッドゾーンに移行した場合に輪状甲状間膜を通じた緊急外科的気道確保を速やかに確立することを推奨すること、輪状甲状間膜切開が必要となる場面は少ないこと、シミュレーション訓練による適切な手技の習得の重要性"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

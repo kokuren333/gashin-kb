@@ -1,0 +1,509 @@
+{
+  "conceptId": "benzodiazepine-dependence",
+  "nameJa": "ベンゾジアゼピン依存",
+  "nameEn": "Benzodiazepine dependence",
+  "questionIds": [
+    "medical-119-C-031"
+  ],
+  "sections": [
+    {
+      "type": "definition_diagnosis",
+      "title": "定義・身体依存の概念",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "身体依存とは、薬物の反復使用に身体が適応した状態で、使用の中止や減量により離脱症状が出現することで示される。離脱の出現そのものが身体依存の指標である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "精神依存は薬物への渇望や強迫的使用が中心であり、身体依存がなくても生じうる。身体依存と精神依存は重なりうるが別の概念であり、本問は身体依存の形成を問うている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "耐性は同じ用量では効果が減弱し、効果維持に増量を要する状態であり、身体依存とは同一ではない。ベンゾジアゼピンでは耐性が依存に先行しうるが、耐性があっても身体依存が成立しているとは限らない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "ベンゾジアゼピン系薬は反復使用により身体依存を形成する。米国FDAは2020年に全てのベンゾジアゼピン製剤のBoxed Warningを改訂し、乱用・誤用・嗜癖・身体依存・離脱反応のリスクを明記するよう求めた。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "ベンゾジアゼピン使用障害はDSM-5-TRでは鎮静・催眠・抗不安薬使用障害に分類される。耐性や離脱といった身体依存はその診断基準の一部を構成するが、身体依存がなくても使用障害と診断されうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "etiology",
+      "title": "作用機序・依存形成",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "ベンゾジアゼピンはGABA-A受容体の陽性アロステリック調節薬であり、抑制性シナプス伝達を増強することで抗不安・催眠・抗けいれん・筋弛緩作用を示す。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "長期使用ではGABA-A受容体サブユニットのダウンレギュレーションと、興奮性グルタミン酸系の代償的な亢進が起こる。これらの神経適応が耐性と身体依存の基盤となる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "身体依存はベンゾジアゼピンを数日から数週間連日服用した場合にも生じうる。処方どおり服用している場合でも起こりうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "依存のリスクは長期使用や高用量で高まるほか、他の薬物やアルコールへの依存歴がある場合や、依存性・回避性などのパーソナリティ特性がある場合に高まることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "ベンゾジアゼピンへの依存は治療用量の服用でも成立しうる。数週間で依存が確立することもあり、依存は乱用や過量服用だけの問題ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical_features",
+      "title": "離脱症状",
+      "statements": [
+        {
+          "id": "C11",
+          "text": "ベンゾジアゼピンの離脱症状には、不安や不眠のリバウンド、パニック発作、抑うつ、易怒性、振戦、発汗、頭痛、耳鳴、動悸、下痢、筋肉痛などがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "重篤な離脱症状として、けいれん、せん妄、幻覚、妄想、精神病様症状、知覚の歪みや感覚過敏がみられる。急な中止や急速な減量はけいれんを含む生命を脅かす離脱反応を招きうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "ベンゾジアゼピンの離脱は、アルコールの離脱と並んで生命を脅かしうる離脱症候群である。離脱の管理には積極的な対応と緩徐な漸減が必要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "離脱症状の発現時期は半減期に依存する。短時間作用型では中止後数時間で始まることがあるが、長時間作用型では中止後最大3週間まで症状の出現が遅れることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "離脱症状の一部は、もともとベンゾジアゼピンが処方された不安症状と区別がつかないことがある。リバウンド性の不眠や不安に加えて、原疾患では説明できない症状が離脱を示唆する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "離脱症状が数か月にわたり持続する例がある。急な中止や急速な減量の後に重篤な離脱反応を経験した患者の一部では、症状が長期化することが報告されている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "differential",
+      "title": "他の薬物との対比",
+      "statements": [
+        {
+          "id": "C17",
+          "text": "LSDは身体依存を形成しない。依存は精神依存が中心であり、数日の連用で耐性は速やかに生じるが、ベンゾジアゼピンのような身体依存性の離脱症候群は確立していない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "LSDの主なリスクは精神面の作用であり、恐怖や混乱を伴うバッドトリップ、幻覚剤持続性知覚障害、脆弱な者における精神病の悪化などが挙げられる。身体依存ではない点がベンゾジアゼピンと異なる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "大麻は精神依存が主である。慢性的な大量使用者では中止後に易怒性・不安・睡眠障害・食欲低下・奇妙な夢などの離脱症状がみられるが、けいれんやせん妄を伴うベンゾジアゼピン様の重篤な身体依存症候群ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "コカインは強い精神依存と渇望を生じるが、身体依存は形成しないとされる。中止後の離脱は疲労・倦怠感・抑うつ・食欲増加・睡眠障害・思考緩慢・鮮明で不快な夢が中心である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "アンフェタミン類はコカインと同様の中枢刺激薬で、強い精神依存を生じる。離脱症状は疲労・抑うつ・不安・睡眠障害・渇望が中心であり、けいれんを伴う身体依存性離脱ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "本問の選択肢のうち、反復使用で身体依存を形成するのはベンゾジアゼピン系薬のみである。LSD・大麻・コカイン・アンフェタミン類はいずれも精神依存を生じうるが、ベンゾジアゼピンのような身体依存の形成はみられない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment_management",
+      "title": "減量・中止と管理",
+      "statements": [
+        {
+          "id": "C23",
+          "text": "ベンゾジアゼピンを中止する際は急な中止を避け、漸減により用量を減らす。急な中止や急速な減量は急性の離脱反応を招くため、例外的な場合を除き行わない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "減量は緩徐かつ段階的に、用量に比例した減量幅で行い、用量が低くなるにつれて減量幅を小さくする。減量後に苦痛な症状が出現した場合は、次の減量を遅らせることを検討する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "減量にあたっては、短時間作用型や高力価のベンゾジアゼピンを長時間作用型のジアゼパムに段階的に切り替える方法がある。ジアゼパムは作用時間が長く、減量時の離脱症状を軽減しうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "ベンゾジアゼピンの処方開始前には、依存や離脱のリスクと中止の困難さを説明し、非薬物療法を含む代替手段を提示する。不安や不眠に対する処方期間は可能な限り短くし、最小有効用量を用いる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "確立した依存では、ベンゾジアゼピンの減量に一般に約8〜12週間を要し、高用量を長期間服用していた場合は1年以上かかることもある。減量中は家族や医療者の支援と心理療法の併用が望ましい。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "日本の文脈・適応と注意点",
+      "statements": [
+        {
+          "id": "C28",
+          "text": "日本の睡眠薬ガイドラインでは、ベンゾジアゼピン系睡眠薬の長期服用時にみられる依存として、耐性・離脱・高用量・多剤併用が挙げられている。長期服用や高用量・多剤併用では薬物依存や認知機能障害のリスクが高まる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "ベンゾジアゼピン系薬は全般性不安障害・不眠・けいれん・社会不安障害・パニック障害などの治療に用いられる。依存や離脱のリスクと治療上のベネフィットを天秤にかけて処方を判断する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "ベンゾジアゼピンとオピオイド鎮痛薬やアルコールなど他の中枢抑制薬との併用は、過量服用や死亡のリスクを高める。処方時は併用薬と乱用・誤用・嗜癖のリスクを評価する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "身体依存は反復使用への身体の適応で、中止・減量により離脱症候群が出現することで示される。精神依存は渇望や強迫的使用が中心で、身体依存がなくても生じうる。両者は重なりうるが別の概念であり、本問が問うのは身体依存の有無である。",
+      "sourceIds": [
+        "SRC4",
+        "SRC7"
+      ],
+      "topic": "身体依存 vs 精神依存"
+    },
+    {
+      "points": "ベンゾジアゼピンとアルコールはいずれもGABA系に作用する中枢抑制薬で、離脱がけいれんやせん妄を伴い生命を脅かしうる点で共通する。離脱の管理はいずれも漸減が原則で、急な中止は避ける。",
+      "sourceIds": [
+        "SRC4",
+        "SRC1"
+      ],
+      "topic": "ベンゾジアゼピン vs アルコール"
+    },
+    {
+      "points": "LSDは身体依存を形成せず、依存は精神依存が中心である。耐性は数日の連用で速やかに生じるが、ベンゾジアゼピンのような離脱症候群は確立していない。LSDの主なリスクは精神面の作用である。",
+      "sourceIds": [
+        "SRC6",
+        "SRC7"
+      ],
+      "topic": "ベンゾジアゼピン vs LSD"
+    },
+    {
+      "points": "大麻は精神依存が主で、離脱症状は易怒性・不安・睡眠障害・食欲低下など比較的軽度であり、けいれんやせん妄を伴うベンゾジアゼピン様の重篤な身体依存症候群ではない。",
+      "sourceIds": [
+        "SRC9",
+        "SRC1"
+      ],
+      "topic": "ベンゾジアゼピン vs 大麻"
+    },
+    {
+      "points": "コカインは強い精神依存と渇望を生じるが、身体依存は形成しないとされる。コカインの離脱は疲労・抑うつ・食欲増加・睡眠障害・思考緩慢が中心で、ベンゾジアゼピンのようなけいれんを伴う離脱とは異なる。",
+      "sourceIds": [
+        "SRC7",
+        "SRC6"
+      ],
+      "topic": "ベンゾジアゼピン vs コカイン"
+    },
+    {
+      "points": "アンフェタミン類は強い精神依存を生じ、離脱は疲労・抑うつ・不安・睡眠障害・渇望が中心である。ベンゾジアゼピンのように中止でけいれんやせん妄を来す身体依存性離脱ではない。",
+      "sourceIds": [
+        "SRC6",
+        "SRC7"
+      ],
+      "topic": "ベンゾジアゼピン vs アンフェタミン類"
+    },
+    {
+      "points": "耐性は同じ用量では効果が減弱し、効果維持に増量を要する状態である。身体依存は中止・減量で離脱症状が出現する状態である。ベンゾジアゼピンでは耐性が依存に先行しうるが、耐性と身体依存は同一の現象ではない。",
+      "sourceIds": [
+        "SRC10",
+        "SRC2"
+      ],
+      "topic": "耐性 vs 身体依存"
+    },
+    {
+      "points": "リバウンドは中止後に元の不安・不眠が一時的に悪化する現象で、離脱症状と区別が難しいことがある。離脱はリバウンドに加えて振戦・発汗・知覚過敏・けいれんなど原疾患では説明できない症状を伴う。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "リバウンド vs 離脱症状"
+    },
+    {
+      "points": "短時間作用型ベンゾジアゼピンの離脱は中止後数時間から始まることがあるのに対し、長時間作用型では中止後最大3週間まで離脱の出現が遅れることがある。半減期の違いが離脱の発現時期を左右する。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "短時間作用型 vs 長時間作用型ベンゾジアゼピン"
+    },
+    {
+      "points": "急な中止や急速な減量はけいれんを含む重篤な離脱を招きうるため避ける。漸減は緩徐かつ段階的に行い、用量に比例して減量幅を小さくしていく。確立した依存では減量に約8〜12週間を要するのが一般的で、1年以上かかることもある。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3",
+        "SRC2"
+      ],
+      "topic": "急な中止 vs 漸減"
+    },
+    {
+      "points": "治療用量の服用でも身体依存は生じうる。依存は乱用や過量服用だけの問題ではなく、処方どおり数日から数週間服用した場合にも起こりうるため、処方開始前の説明と短期処方が重要である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "治療用量での依存 vs 乱用による依存"
+    },
+    {
+      "points": "コカインの中止後にみられるクラッシュは疲労・抑うつ・過眠・食欲増加が中心で、通常は医学的に危険ではない。一方ベンゾジアゼピンの離脱はけいれんやせん妄を伴い生命を脅かしうるため、医学的管理を要する。",
+      "sourceIds": [
+        "SRC7",
+        "SRC4"
+      ],
+      "topic": "コカインのクラッシュ vs ベンゾジアゼピンの離脱"
+    },
+    {
+      "points": "大麻の離脱は禁断開始後1〜3日に始まり、易怒性・不安・睡眠障害・食欲低下などが2〜6日でピークとなり、多くは4〜14日で軽快する。ベンゾジアゼピンの離脱はより重篤で長期化し、数か月に及ぶこともある。",
+      "sourceIds": [
+        "SRC9",
+        "SRC1"
+      ],
+      "topic": "大麻離脱 vs ベンゾジアゼピン離脱"
+    },
+    {
+      "points": "中毒・嗜癖は渇望や制御困難な使用など行動面を含む広い概念であり、身体依存はその一要素にすぎない。ベンゾジアゼピン使用障害では、身体依存がなくても使用障害と診断されうるが、本問は身体依存の形成を問うている。",
+      "sourceIds": [
+        "SRC10",
+        "SRC7",
+        "SRC8"
+      ],
+      "topic": "依存 vs 中毒・使用障害"
+    }
+  ],
+  "eraConsiderations": [
+    "第119回（2025年）の出題時点で、ベンゾジアゼピンの身体依存と離脱の危険性はFDAの2020年Boxed Warning改訂やNICEガイドラインNG215（2022年）で既に確立していた。",
+    "LSD・大麻・コカイン・アンフェタミン類の身体依存に関する古典的な整理は、DSM-5-TR（2022年）でも基本的に維持されている。大麻離脱はDSM-5で診断基準に加えられたが、ベンゾジアゼピン様の重篤な身体依存とは区別される。",
+    "日本の睡眠薬ガイドライン（2013年）でもベンゾジアゼピン系睡眠薬の長期服用時の依存が問題とされており、出題当時の知見と整合する。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "FDA Drug Safety Podcast: FDA requiring Boxed Warning updated to improve safe use of benzodiazepine drug class (2020-09-23)",
+      "url": "https://www.fda.gov/drugs/fda-drug-safety-podcasts/fda-requiring-boxed-warning-updated-improve-safe-use-benzodiazepine-drug-class",
+      "publisher": "U.S. Food and Drug Administration",
+      "kind": "official",
+      "points": "2020年9月23日のBoxed Warning改訂：乱用・誤用・嗜癖・身体依存・離脱反応のリスク。数日から数週間の連日服用でも身体依存が生じうる。急な中止や急速な減量でけいれんを含む生命を脅かす離脱反応。離脱症状が数か月続く例もある。適応は全般性不安障害・不眠・けいれん・社会不安障害・パニック障害。オピオイド等との併用で過量・死亡リスク増大。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Benzodiazepines: 3.6 Dependence and withdrawal (CPD Learning Module)",
+      "url": "https://cpd.mhra.gov.uk/benzodiazepines/CON234573_11",
+      "publisher": "Medicines and Healthcare products Regulatory Agency (MHRA, UK)",
+      "kind": "official",
+      "points": "ベンゾジアゼピンの依存と離脱：定期的使用で耐性が生じ身体・精神依存に至る。治療用量でも数週間で依存が確立しうる。離脱症状（不安・不眠のリバウンド、振戦、発汗、知覚過敏、せん妄、幻覚、けいれん等）と発現時期（短時間作用型は数時間後、長時間作用型は最大3週間後）。依存リスク因子。4週間以内の短期処方。ジアゼパムへの切替えと約10〜12.5%ずつの漸減、確立した依存では約8〜12週間。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Medicines associated with dependence or withdrawal symptoms: safe prescribing and withdrawal management for adults (NG215, 2022) — Visual summary: Before starting medicines associated with dependence or withdrawal symptoms",
+      "url": "https://www.nice.org.uk/guidance/ng215/resources/visual-summary-before-starting-medicines-associated-with-dependence-or-withdrawal-symptoms-pdf-11018567341",
+      "publisher": "National Institute for Health and Care Excellence (NICE)",
+      "kind": "guideline",
+      "points": "NICE NG215：依存・離脱を伴う薬剤の安全な処方と減量管理。処方開始前の依存リスク説明、緩徐で段階的な用量比例の減量、急な中止の回避、短時間作用型から長時間作用型への切替え、減量支援としての集団認知行動療法の検討。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Withdrawal Syndromes (StatPearls, NBK459239)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29083712/",
+      "publisher": "StatPearls / NCBI Bookshelf (PMID 29083712)",
+      "kind": "review",
+      "points": "離脱症候群の定義：離脱の出現が身体依存の指標。離脱症状は不快なものから生命を脅かすものまであり、エタノールやベンゾジアゼピンの中止は生命を脅かしうる。治療は同種薬の再投与と緩徐な漸減が中心。ベンゾジアゼピンとバルビツール酸はGABA-A受容体に結合する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "睡眠薬の適正な使用と休薬のための診療ガイドライン（2013年）",
+      "url": "https://www.jssr.jp/data/pdf/suiminyaku-guideline.pdf",
+      "publisher": "厚生労働科学研究班・日本睡眠学会 睡眠薬使用ガイドライン作成ワーキンググループ",
+      "kind": "guideline",
+      "points": "ベンゾジアゼピン系睡眠薬の長期服用時の依存（耐性・離脱・高用量・多剤併用）が社会問題化。長期服用・高用量・多剤併用で薬物依存や認知機能障害のリスクが高まる。睡眠薬の適正使用と減量・休薬の指針。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Commonly Abused Drugs Chart (June 2018)",
+      "url": "https://nida.nih.gov/sites/default/files/commonly_abused_drugs.pdf",
+      "publisher": "National Institute on Drug Abuse (NIDA, NIH)",
+      "kind": "official",
+      "points": "NIDAの薬物別一覧：LSDを含む幻覚薬、コカイン、メタンフェタミン（アンフェタミン類）、大麻の分類・作用・依存性・離脱症状。幻覚薬の嗜癖に対するFDA承認薬はない。コカインの離脱症状とメタンフェタミンの離脱症状を記載。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Drug dependence (MedlinePlus Medical Encyclopedia)",
+      "url": "https://medlineplus.gov/ency/article/001522.htm",
+      "publisher": "MedlinePlus / U.S. National Library of Medicine",
+      "kind": "reference",
+      "points": "薬物依存の定義：薬物なしでは正常に機能できず、急な中止で離脱症状が出る状態。コカインは嗜癖を生じるが身体依存には至らない。幻覚薬（LSD等）は精神依存を来しうる。中枢刺激薬の離脱症状（疲労・抑うつ・鮮明で不快な夢等）。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Substance use disorder (MedlinePlus Medical Encyclopedia)",
+      "url": "https://medlineplus.gov/ency/article/001945.htm",
+      "publisher": "MedlinePlus / U.S. National Library of Medicine",
+      "kind": "reference",
+      "points": "物質使用障害の概要：中枢抑制薬にはアルコール・バルビツール酸・ベンゾジアゼピンが含まれ、嗜癖を来しうる。LSD・メスカリン・シロシビン・PCPは幻覚を来し精神的嗜癖を生じうる。物質使用障害は軽症から重症までのスペクトラムである。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Cannabis Withdrawal in Chronic, Frequent Cannabis Smokers during Sustained Abstinence within a Closed Residential Environment",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3986824/",
+      "publisher": "The American Journal on Addictions (Am J Addict 2014;23:234-242)",
+      "kind": "primary",
+      "points": "慢性的な頻回大麻使用者29例の禁断研究：易怒性・不安は禁断0〜3日に最大、食欲低下は4日目から正常化、睡眠困難・奇妙な夢は持続。離脱症状は比較的軽度で、ベンゾジアゼピン様の重篤な身体症状を伴わない。"
+    },
+    {
+      "id": "SRC10",
+      "title": "Benzodiazepine Dependence: Clinical and Molecular Aspects, Preventive Strategies and Therapeutic Approaches",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12898709/",
+      "publisher": "International Journal of Molecular Sciences (Int J Mol Sci 2026;27:1430)",
+      "kind": "review",
+      "points": "ベンゾジアゼピン依存の総説：GABA-A受容体陽性アロステリック調節による抑制性伝達増強。耐性はGABA-A受容体サブユニットのダウンレギュレーションとグルタミン酸系の代償的亢進による。身体依存はDSM-5-TRの鎮静・催眠・抗不安薬使用障害の一要素。確立した依存の管理は心理的介入＋長時間作用型への切替え＋漸減。"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

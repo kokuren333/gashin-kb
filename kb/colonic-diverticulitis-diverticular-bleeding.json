@@ -1,0 +1,579 @@
+{
+  "conceptId": "colonic-diverticulitis-diverticular-bleeding",
+  "nameJa": "大腸憩室炎・憩室出血",
+  "nameEn": "Colonic Diverticulitis and Diverticular Bleeding",
+  "questionIds": [
+    "medical-111-C-017",
+    "medical-113-C-063",
+    "medical-113-C-064",
+    "medical-113-C-065",
+    "medical-116-D-020",
+    "medical-117-A-036",
+    "medical-117-A-054"
+  ],
+  "sections": [
+    {
+      "type": "definition_epidemiology",
+      "title": "定義・疫学・部位",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "大腸憩室は大腸壁の弱い部分から粘膜・粘膜下層が突出した袋状構造で、大腸憩室のほとんどは固有筋層を欠く仮性憩室である。憩室の存在自体は大腸憩室症（diverticulosis）、炎症を伴えば憩室炎、憩室の直動脈破綻による出血は憩室出血と区別する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "日本では大腸憩室保有者は増加傾向にあり、2001〜2010年の統計（平均年齢52歳）では保有率23.9％で、欧米より低い。欧米では60歳以上で保有率が50％を超える。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "部位には人種差がある。日本人では右側結腸に多く、50歳未満の保有者では約75％の憩室が右側結腸に認められ、加齢とともに左側の割合が増え70歳以上では60％の症例で左側結腸に認められる。米国では憩室の80％が左側結腸にあり、S状結腸が70％を占める。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "本邦で大腸憩室保有者の累積出血率は0.2％/年・2％/5年・10％/10年と報告され、大腸憩室炎は大腸憩室出血より約3倍多い。憩室出血は輸血を要する出血性ショックや1年以内の再発、憩室炎は膿瘍・瘻孔・穿孔を来しうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "憩室炎の合併症は膿瘍、穿孔、瘻孔、狭窄・閉塞、汎発性腹膜炎である。膿瘍・穿孔・瘻孔・狭窄・閉塞・制御できない穿孔を伴うものが複雑性（complicated）、伴わないものが単純性（uncomplicated）憩室炎である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diverticulitis_diagnosis",
+      "title": "憩室炎の症候・診断",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "急性憩室炎は、憩室のある部位の急性腹痛・圧痛に、発熱・悪寒、悪心、便通変化、白血球増多・CRP上昇を伴う。左側では左下腹部痛、右側では右下腹部痛となり、右側憩室炎は急性虫垂炎と鑑別が重要で身体所見・血液検査だけでは不十分なためCTまたは超音波が必要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "診断・重症度評価の中心は腹部骨盤造影CTである。憩室、腸管壁肥厚、周囲脂肪織濃度上昇が単純性の所見で、膿瘍、腸管外ガス、腹水、遊離ガスは複雑性・穿孔を示唆する。臨床所見のみの診断は正確性を欠く。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC6",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "WSESのCT分類では、単純性は憩室・壁肥厚・周囲脂肪織濃度上昇、複雑性1Aは炎症部から5cm以内の傍結腸ガス泡・少量液体、1Bは4cm以下の膿瘍、2Aは4cm超の膿瘍、2Bは5cm超離れたガス、3は遠隔遊離ガスを伴わないびまん性液体、4は遠隔遊離ガスを伴うびまん性液体である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "Hinchey分類はI：傍結腸膿瘍、II：骨盤・腹腔内・後腹膜膿瘍、III：汎発性化膿性腹膜炎、IV：汎発性糞便性腹膜炎である。III・IVは自由穿孔による汎発性腹膜炎で緊急手術の対象になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "CRPは重症度予測に有用で、CRP 150mg/L（15mg/dL）超は複雑性憩室炎の独立した危険因子とされ、170mg/L前後が重症と軽症を分けるカットオフとして報告されている。ただし単独で手術適応を決めず、腹膜刺激症状とCTを合わせる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "第111回C-017は68歳、3日前からの左下腹部鋭痛、悪心・悪寒、左下腹部限局性反跳痛、WBC 11,300/μL、CRP 9.8mg/dL、CTでS状結腸に壁肥厚を伴う多数の小嚢状突出があり、S状結腸憩室炎である。腹部膨満と腸雑音減弱は炎症に伴う腸管麻痺でも説明できる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "第116回D-020は32歳、虫垂切除後、右下腹部痛・圧痛・軽度反跳痛、WBC 12,400/μL、CRP 3.6mg/dLで、日本人に多い右側大腸憩室炎をCTで確認する症例である。虫垂切除歴は虫垂炎をほぼ除外し、右下腹部痛でも憩室炎を考える手がかりになる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diverticulitis_treatment",
+      "title": "憩室炎の治療・手術適応",
+      "statements": [
+        {
+          "id": "C13",
+          "text": "膿瘍・穿孔を伴わない大腸憩室炎の日本ガイドラインの基本は抗菌薬投与と腸管安静である。欧米では選択された軽症単純性憩室炎で抗菌薬なしの経過観察も許容されるが、全身炎症を伴う入院例や日本の国家試験症例では抗菌薬が正答になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "第117回A-036は60歳、既知のS状結腸憩室、3日間の微熱・下腹部痛、WBC 12,300/μL（桿状核30％）、CRP 3.2mg/dL、筋性防御・反跳痛がなく、現時点の対応は抗菌薬投与である。穿孔・汎発性腹膜炎がなければ結腸切除術は行わない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "限局性腹膜炎・膿瘍では保存的治療が基本で、日本ガイドラインでは膿瘍がおよそ3cm以下なら抗菌薬と腸管安静、およそ5cmを超えれば超音波・CTガイド下経皮的ドレナージと抗菌薬・腸管安静を提案する。ASCRSでは安定した3cm超の膿瘍に画像ガイド下ドレナージが典型的とされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "汎発性腹膜炎を呈する大腸憩室炎は緊急手術を実施することが推奨される。術式は病変部切除が基本で、重症・汚染例ではHartmann手術（S状結腸切除・人工肛門・直腸断端閉鎖）が広く用いられ、安定例では一期的吻合も選択肢になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "第117回A-054は33歳、38.5℃、心拍数108/分、Blumberg徴候と右下腹部筋性防御、WBC 18,000/μL、CRP 19mg/dLと腹膜刺激症状・強い炎症があり、CT所見と合わせて穿孔・汎発性腹膜炎を疑うため治療は緊急手術である。限局性膿瘍に対する経皮的ドレナージでは汎発性腹膜炎を制御できない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "急性期の憩室炎に浣腸・高圧浣腸・緩下薬は行わない。炎症・穿孔の危険がある腸管への圧負荷や刺激は穿孔を悪化させうる。高圧浣腸は腸重積やS状結腸軸捻転の整復に用いる手技であり、憩室炎の治療ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "副腎皮質ステロイドは憩室炎の治療ではなく、感染・穿孔を悪化させうる。ステロイドは潰瘍性大腸炎やCrohn病の中等症〜重症の寛解導入に用いる薬剤であり、細菌性炎症である憩室炎と混同しない。体外衝撃波結石破砕術は尿路結石の治療である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diverticular_bleeding",
+      "title": "憩室出血の症候・初期対応・止血",
+      "statements": [
+        {
+          "id": "C20",
+          "text": "大腸憩室出血は急性発症の無痛性血便が典型で、腹痛・下痢を伴えば虚血性腸炎や炎症性腸疾患、発熱を伴えば感染性腸炎の可能性が高くなる。暗赤色〜鮮血便が多量に出て、ふらつき・貧血・冷汗を伴うことがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "初期評価では既往歴・リスク薬剤（抗凝固薬・抗血小板薬・NSAIDs）の聴取、身体所見、血液検査、輸液・輸血によるバイタル安定化を行い、大量出血では上部消化管出血の除外も考える。その後に腹部造影CTと大腸内視鏡で出血源同定に努める。安定例では赤血球輸血閾値Hb 7g/dLの制限的戦略が推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "ワルファリン内服中の出血では、まずPT-INRを測定して抗凝固の程度を把握する。内視鏡的止血はINR 2.5以下では安全・有効と考えられ、重篤な出血ではビタミンKやプロトロンビン複合体製剤などによる拮抗を検討する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "第113回C-063〜065は62歳、心房細動でワルファリン内服中、腹痛・下痢なく多量の暗赤色便、Hb 9.7g/dL、血圧114/78mmHg、脈拍88/分不整で、まず測定すべきはPT-INR、診断は大腸憩室症（憩室出血）である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "責任憩室が同定できれば内視鏡的止血術（クリッピング、内視鏡的結紮術EBL、凝固）が第一選択である。日本ではクリッピングまたはEBLが好まれる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "内視鏡的止血が不成功・実施不能で出血が持続する場合には、動脈塞栓術と大腸切除術が次の選択肢である。造影CTで造影剤血管外漏出があれば速やかにIVR（経カテーテル動脈塞栓術）へ紹介し、制御できない出血では出血部位の大腸切除を考慮する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "第113回C-065は赤血球液6単位輸血後もHb 8.2g/dLで血便が持続し、多量の凝血塊で内視鏡止血が実施できなかったため、考慮すべきは腸管切除術と動脈塞栓術の2つである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "differentials",
+      "title": "鑑別疾患・誤選択肢の判別",
+      "statements": [
+        {
+          "id": "C27",
+          "text": "Crohn病は若年発症、慢性の腹痛・下痢・体重減少、回盲部を中心とする非連続性・全層性炎症、瘻孔・肛門病変が特徴で、急性の左下腹部痛とS状結腸の多数の憩室・壁肥厚とは合わない。潰瘍性大腸炎は直腸から連続する粘膜炎症で、慢性の血性下痢・しぶり腹が中心であり、無痛性の多量血便とは異なる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "S状結腸軸捻転は高齢者の著明な腹部膨満、便秘・排ガス停止、嘔吐を伴う閉塞症状が中心で、画像では拡張したS状結腸のcoffee-bean signなどが手がかりになる。発熱・白血球増多・CRP高値と憩室・壁肥厚が主所見なら憩室炎である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "急性虫垂炎は心窩部・臍周囲痛から右下腹部へ移動する痛み、食欲不振、McBurney点圧痛が典型で、左下腹部痛・S状結腸憩室とは合わない。虫垂切除歴があれば虫垂炎はほぼ除外でき、右側憩室炎を考える。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "Meckel憩室は卵黄管遺残による回腸の真性憩室（全層を含む）で、小児・若年者の無痛性下血や、憩室炎を起こせば虫垂炎様の右下腹部痛を来す。68歳のS状結腸多数憩室とは部位・年齢・単発性が異なる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "虚血性腸炎は高齢者に多く、突然の左側腹痛に続いて24時間以内に血性下痢・血便が出るのが典型で、脾彎曲部や直腸S状部などの分水嶺領域に好発する。腹痛・下痢のない無痛性多量血便は憩室出血に合う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "非閉塞性腸管虚血症（NOMI）はショック、心不全、透析、低血圧などによる腸管血管攣縮・低灌流で起こり、重篤な全身状態と強い腹痛を伴う小腸虚血が中心である。安定した血圧で無痛性血便のみの症例とは合わない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "腸管出血性大腸菌感染症（STEC）は汚染食品摂取後2〜8日（平均3〜4日）で腹痛・腹部痙攣と血性下痢を来し、発熱は軽度か無いことが多く、溶血性尿毒症症候群（HUS）を合併しうる。下痢・腹痛のない単回多量血便とは異なる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C34",
+          "text": "大腸癌は慢性の便通変化、体重減少、鉄欠乏性貧血、腫瘤・狭窄が手がかりで、急性発熱・白血球増多・CRP上昇を伴う右下腹部痛の主因としては憩室炎が合う。ただし憩室炎と癌は画像で紛らわしいため、回復後の大腸内視鏡で癌除外が重要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C35",
+          "text": "便秘症は排便回数減少・硬便・腹部膨満が中心で、発熱・反跳痛・WBC 12,400/μL・CRP 3.6mg/dLのような炎症所見を説明できない。腸結核は回盲部好発の慢性経過、発熱・寝汗・体重減少、肺結核合併などが手がかりで、急性右下腹部痛のCTで憩室・壁肥厚があれば憩室炎が優先する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "憩室症 vs 憩室炎 vs 憩室出血",
+      "points": "憩室症は憩室の存在、憩室炎は腹痛・発熱・炎症反応を伴う炎症、憩室出血は無痛性血便が典型。同じ憩室でも症候で分ける。",
+      "sourceIds": [
+        "SRC1",
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "左側憩室炎 vs 右側憩室炎",
+      "points": "欧米・S状結腸は左下腹部痛、日本人は右側が多く右下腹部痛で虫垂炎と紛れる。日本人50歳未満では約75％が右側、70歳以上では左側が60％の症例にみられる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "単純性 vs 複雑性憩室炎",
+      "points": "単純性は壁肥厚・周囲脂肪織濃度上昇のみ。複雑性は膿瘍・穿孔・瘻孔・狭窄・閉塞・汎発性腹膜炎を伴い、ドレナージや手術の適応が変わる。",
+      "sourceIds": [
+        "SRC3",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "限局性膿瘍 vs 汎発性腹膜炎",
+      "points": "限局性膿瘍は抗菌薬±経皮的ドレナージ（日本：約5cm超でドレナージ提案）。汎発性腹膜炎は緊急手術で、ドレナージや緩下薬では制御できない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "抗菌薬 vs 結腸切除術（単純性）",
+      "points": "筋性防御・反跳痛のない単純性憩室炎は抗菌薬と腸管安静。結腸切除は汎発性腹膜炎、制御できない膿瘍、狭窄・瘻孔、制御できない出血などで考慮する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "憩室出血 vs 虚血性腸炎",
+      "points": "憩室出血は無痛性・多量・暗赤色〜鮮血便。虚血性腸炎は腹痛が先行し24時間以内に血性下痢、分水嶺領域（脾彎曲・直腸S状部）好発。",
+      "sourceIds": [
+        "SRC1",
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "憩室出血 vs 潰瘍性大腸炎・感染性腸炎",
+      "points": "潰瘍性大腸炎は慢性血性下痢・しぶり腹、STECは腹痛・痙攣と血性下痢（発熱軽度、HUS合併あり）。下痢・腹痛のない多量血便は憩室出血。",
+      "sourceIds": [
+        "SRC1",
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "憩室出血 vs NOMI",
+      "points": "NOMIはショック・低灌流下の血管攣縮による腸管虚血で重篤な全身状態と腹痛が中心。血圧安定・無痛性血便は憩室出血に合う。",
+      "sourceIds": [
+        "SRC7",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "内視鏡止血 vs 動脈塞栓術 vs 大腸切除術",
+      "points": "責任憩室同定時はクリッピング・EBL・凝固が第一。凝血塊で内視鏡止血不能・持続出血では動脈塞栓術と大腸切除術を考慮する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "PT-INR vs Dダイマー・血小板粘着能・トロポニンT・PaO2",
+      "points": "ワルファリン内服中の出血ではPT-INRが抗凝固評価の第一。Dダイマーは血栓症・DIC、血小板粘着能は血小板機能異常、トロポニンTは心筋傷害、PaO2は呼吸不全の評価で、SpO2 96％・胸痛なし・血小板21万の本症例では優先しない。",
+      "sourceIds": [
+        "SRC4",
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "血栓溶解療法・血漿交換・高圧酸素 vs 止血治療",
+      "points": "血栓溶解は出血を悪化させ、血漿交換はTTPなど、高圧酸素は一酸化炭素中毒・減圧症などが適応で、憩室出血の止血にはならない。止血は内視鏡・塞栓・切除である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "浣腸・高圧浣腸・緩下薬・イレウス管 vs 憩室炎治療",
+      "points": "浣腸・緩下薬は穿孔危険のある炎症腸管を刺激し、高圧浣腸は腸重積・軸捻転整復、イレウス管は腸閉塞の減圧用。憩室炎は抗菌薬・腸管安静、汎発性腹膜炎は緊急手術。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "ステロイド vs 抗菌薬",
+      "points": "ステロイドは潰瘍性大腸炎・Crohn病の寛解導入で、細菌性憩室炎では感染・穿孔を悪化させうる。憩室炎は抗菌薬が基本（軽症単純性では欧米で抗菌薬なしも選択肢）。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "Meckel憩室 vs 大腸憩室",
+      "points": "Meckelは回腸の真性憩室・単発・小児若年者の無痛性下血。大腸憩室は仮性憩室・多発・高齢者で、憩室炎は腹痛・炎症、憩室出血は無痛性血便。",
+      "sourceIds": [
+        "SRC9",
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "S状結腸軸捻転 vs S状結腸憩室炎",
+      "points": "軸捻転は著明な膨満・便秘・排ガス停止の閉塞像。憩室炎は限局性圧痛・反跳痛、発熱・WBC・CRP上昇、CTで憩室と壁肥厚。",
+      "sourceIds": [
+        "SRC3",
+        "SRC9"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第111回（2017年）・第113回（2019年）は日本消化管学会「大腸憩室症（憩室出血・憩室炎）ガイドライン」2017年版（英語版Digestion 2019）の時期と重なり、無痛性血便→造影CT・大腸内視鏡→内視鏡止血、不成功時は動脈塞栓術・大腸切除術、膿瘍・穿孔なしは抗菌薬・腸管安静、汎発性腹膜炎は緊急手術という骨格がそのまま出題されている。",
+    "第116回（2022年）・第117回（2023年）でも骨格は変わらない。WSES 2020とASCRS 2020では、選択された軽症単純性憩室炎で抗菌薬なしの経過観察が許容されるようになったが、全身炎症を伴う症例や日本のガイドラインに基づく国家試験では抗菌薬投与が正答になる点に注意する。",
+    "膿瘍ドレナージの閾値はガイドラインで異なる。日本2017年版は約3cm以下で抗菌薬・腸管安静、約5cm超でドレナージ提案、ASCRS 2020は安定した3cm超で画像ガイド下ドレナージが典型的、WSES CT分類は4cmを境に1B/2Aに分ける。数値を問われたら出典のガイドラインを確認する。",
+    "ACG 2023の下部消化管出血ガイドラインでは、制限的輸血（Hb閾値7g/dL）、INR 2.5以下での内視鏡止血の安全性、造影CT陽性時の速やかなIVR紹介、憩室出血へのクリップ・EBL・凝固が整理された。第113回の輸血6単位後も持続出血し内視鏡止血不能な状況で塞栓術・切除術を選ぶ判断と整合する。",
+    "右側憩室炎は日本人に多く虫垂炎と紛れるため、第116回・第117回A-054のように虫垂切除歴と右下腹部痛・炎症所見から憩室炎を考える出題が続いている。図（CT）の詳細は問題文テキストだけでは確認できないため、A-054はBlumberg徴候・筋性防御・CRP 19mg/dLという汎発性腹膜炎を示唆する所見から緊急手術と判断する。",
+    "ワルファリン内服中の出血でPT-INRをまず測る点、血栓溶解・血漿交換・高圧酸素が止血治療にならない点は出題期間を通じて不変である。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "大腸憩室症（憩室出血・憩室炎）ガイドライン",
+      "url": "https://www.jsir.or.jp/docs/public_comment/public_comment_guideline.pdf",
+      "publisher": "日本消化管学会（日本消化器病学会・日本消化器内視鏡学会・日本インターベンショナルラジオロジー学会協力）",
+      "kind": "guideline",
+      "points": "仮性憩室、保有率23.9％・右側優位（50歳未満約75％右側、70歳以上左側60％、米国左側80％・S状結腸70％）、累積出血率0.2％/年・2％/5年・10％/10年、無痛性血便と虚血性腸炎・炎症性腸疾患・感染性腸炎の鑑別、造影CT・大腸内視鏡、内視鏡止血不成功時の動脈塞栓術・大腸切除術、膿瘍・穿孔なしは抗菌薬・腸管安静、膿瘍約3cm以下は保存・約5cm超はドレナージ、汎発性腹膜炎は緊急手術"
+    },
+    {
+      "id": "SRC2",
+      "title": "Guidelines for Colonic Diverticular Bleeding and Colonic Diverticulitis: Japan Gastroenterological Association",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30625484/",
+      "publisher": "Digestion / PubMed",
+      "kind": "guideline",
+      "points": "日本ガイドライン英語版。憩室出血は出血性ショック・1年以内再発、憩室炎は膿瘍・瘻孔・穿孔、日本では右側・両側が多く緊急CTが第一選択になりうる、クリッピング・EBL優先、抗菌薬と完全腸管安静が憩室炎の第一選択"
+    },
+    {
+      "id": "SRC3",
+      "title": "2020 update of the WSES guidelines for the management of acute colonic diverticulitis in the emergency setting",
+      "url": "https://link.springer.com/article/10.1186/s13017-020-00313-4",
+      "publisher": "World Society of Emergency Surgery / World Journal of Emergency Surgery",
+      "kind": "guideline",
+      "points": "Hinchey I〜IV、WSES CT分類（単純性／1A 5cm以内／1B 4cm以下膿瘍／2A 4cm超／2B 5cm超ガス／3・4びまん性液体）、左下腹部痛・CRP・WBC、臨床診断のみでは不十分、CRP 150mg/L超で複雑性リスク、壁肥厚5mm以上など"
+    },
+    {
+      "id": "SRC4",
+      "title": "Management of Patients with Acute Lower Gastrointestinal Bleeding: An Updated ACG Guideline（要約）",
+      "url": "https://med.emory.edu/departments/medicine/_documents/khakoo-updated-acg-guideline-on-lgib.pdf",
+      "publisher": "American College of Gastroenterology / Emory University",
+      "kind": "guideline",
+      "points": "ACG 2023要約。制限的輸血Hb 7g/dL超維持、INR 2.5以下で内視鏡止血安全、造影CT陽性時はIVR塞栓または大腸内視鏡、憩室出血はクリップ・EBL・凝固、手術の役割は限定的だが制御不能例で考慮、Oakland score 8以下で早期退院候補"
+    },
+    {
+      "id": "SRC5",
+      "title": "Acute lower gastrointestinal bleeding",
+      "url": "https://academic.oup.com/bjs/article/111/7/znae166/7718440",
+      "publisher": "BJS / Oxford Academic",
+      "kind": "review",
+      "points": "憩室疾患は下部消化管出血の最頻原因（約20％）、造影CTで出血源同定後に血管塞栓術、手術は他の手段で制御できない場合・出血点既知例で有用、NSAIDs中止"
+    },
+    {
+      "id": "SRC6",
+      "title": "The American Society of Colon and Rectal Surgeons Clinical Practice Guidelines for the Treatment of Left-Sided Colonic Diverticulitis",
+      "url": "https://journals.lww.com/dcrjournal/fulltext/10.1097/dcr.0000000000004382~the-american-society-of-colon-and-rectal-surgeons-clinical",
+      "publisher": "Diseases of the Colon & Rectum / ASCRS",
+      "kind": "guideline",
+      "points": "複雑性は瘻孔・膿瘍・狭窄・閉塞・制御できない穿孔、単純性はそれ以外。腹部骨盤CTが第一の画像検査、選択例では抗菌薬なしも可、安定した3cm超膿瘍は画像ガイド下ドレナージ、びまん性腹膜炎・保存治療失敗では緊急S状結腸切除、回復後の大腸内視鏡で癌除外"
+    },
+    {
+      "id": "SRC7",
+      "title": "Clinical approach to colonic ischemia",
+      "url": "https://www.ccjm.org/content/ccjom/76/7/401.full.pdf",
+      "publisher": "Cleveland Clinic Journal of Medicine",
+      "kind": "review",
+      "points": "虚血性腸炎は急速発症の腹痛・圧痛に続き1日以内に少量の血便、約75％が左側結腸・約25％が脾彎曲部、分水嶺領域（脾彎曲・直腸S状部）、低血圧・低灌流が機序"
+    },
+    {
+      "id": "SRC8",
+      "title": "2017 E. coli Outbreak Linked to Leafy Greens - Signs and Symptoms",
+      "url": "https://archive.cdc.gov/www_cdc_gov/ecoli/2017/o157h7-12-17/signs-symptoms.html",
+      "publisher": "Centers for Disease Control and Prevention (CDC)",
+      "kind": "official",
+      "points": "STECは摂取後2〜8日（平均3〜4日）で下痢（しばしば血性）と腹部痙攣、HUSは5歳未満・高齢者・免疫不全で多い"
+    },
+    {
+      "id": "SRC9",
+      "title": "Diverticulitis",
+      "url": "https://www.msdmanuals.com/home/digestive-disorders/diverticular-disease/diverticulitis",
+      "publisher": "MSD Manual",
+      "kind": "reference",
+      "points": "左下腹部痛・圧痛・発熱が典型、診断はCT、回復後に大腸内視鏡、重症例（38℃超・合併症）は入院"
+    },
+    {
+      "id": "SRC10",
+      "title": "What Is Diverticulitis?",
+      "url": "https://jamanetwork.com/journals/jama/fullarticle/2841346",
+      "publisher": "JAMA",
+      "kind": "review",
+      "points": "左下腹部痛が徐々に増強、約30％に悪心・嘔吐・発熱・悪寒、診断は造影CT（腹部骨盤）が推奨、超音波も代替"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

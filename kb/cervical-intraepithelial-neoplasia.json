@@ -1,0 +1,509 @@
+{
+  "conceptId": "cervical-intraepithelial-neoplasia",
+  "nameJa": "子宮頸部上皮内腫瘍",
+  "nameEn": "Cervical intraepithelial neoplasia",
+  "questionIds": [
+    "medical-115-A-017"
+  ],
+  "sections": [
+    {
+      "type": "definition_classification",
+      "title": "定義・分類",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "子宮頸部上皮内腫瘍は、子宮頸部の扁平上皮に生じる前がん病変であり、異型細胞が上皮内にとどまり、基底膜を越えて間質へ浸潤していない状態である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "CINは組織学的に軽度異形成のCIN1、中等度異形成のCIN2、高度異形成のCIN3に分けられ、CIN3には上皮内がんが含まれる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "CIN1では異型のある細胞が上皮の下3分の1までにとどまり、CIN2では下3分の2まで、CIN3では上皮の全層に及ぶ。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "子宮頸部細胞診のベセスダシステムでは、LSILはCIN1に相当し、HSILは主にCIN2・CIN3に相当する。ASC-USは意義不明な異型扁平上皮細胞を指す。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "細胞診で「軽度異形成疑い」とされた段階は、あくまで細胞診での疑いであり、CINの確定診断はコルポスコピー下の組織診によって行われる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "etiology_natural_history",
+      "title": "原因・自然史",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "ほぼすべての子宮頸がんは、発がん性のある型のヒトパピローマウイルスによる持続感染が原因である。HPVは性行為で感染するありふれたウイルスである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "HPV16型と18型は子宮頸がんの約76%の原因となっており、HPVワクチンはこれらの型を含む高リスク型の感染を予防する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "ほとんどのHPV感染は免疫の働きで自然に消失し、感染した人全員が子宮頸がんになるわけではない。持続感染が成立した場合にのみ、前がん病変からがんへ進む可能性がある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "CIN1の約60%は1年以内に自然に退縮して正常に戻る。特に若年女性では、免疫応答と子宮頸部細胞の速い入れ替わりにより退縮しやすい。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "NCIの資料では、ASC-USとCIN1の約70%は6年以内に退縮する一方、CIN1の約6%はCIN3以上へ進行し、CIN3の約10～20%は浸潤がんへ進行するとされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "CINから浸潤がんへの進行は通常ゆるやかで、数年から数十年かかる。この長い自然史があるため、検診で前がん病変の段階に見つけて治療することができる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "screening_diagnosis",
+      "title": "検診・診断の流れ",
+      "statements": [
+        {
+          "id": "C12",
+          "text": "日本の子宮頸がん検診は20歳以上の女性を対象に、原則2年に1回の細胞診を基本として行われる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "細胞診で扁平上皮系異常や腺系異常と判定された場合は要精密検査となり、医療機関で精密検査を受けるよう指導される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "精密検査は、検診結果に基づいてコルポスコピー下の組織診や細胞診、HPV検査などを組み合わせて実施される。LSILの精密検査はコルポスコピーと生検である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "コルポスコピーは、酢酸を塗布した後の子宮頸部を腟拡大鏡で拡大して観察する検査であり、異常な部位を同定して狙い生検の場所を決める。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "コルポスコピーで最も変化の強い部位から小さな組織を採取して顕微鏡で調べる狙い生検により、CINのグレードが確定する。組織診は細胞診に比べて診断率が高く、しばしば確定診断となる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "腟鏡診で子宮腟部に肉眼で異常を認めなくても、細胞診で異常が指摘された場合はコルポスコピーによる精密検査が必要である。肉眼所見が正常であることは、精密検査が不要である根拠にはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "management",
+      "title": "本問の対応—なぜeか",
+      "statements": [
+        {
+          "id": "C18",
+          "text": "本問の患者は22歳で初めての子宮頸がん検診の細胞診で軽度異形成疑いとされ、内診・経腟超音波検査・肉眼所見に異常がない。この患者でまず行うのは、精密検査としてのコルポスコピー検査である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "ASCCP 2019のリスクベース管理では、CIN3以上の即時リスクが4%以上の場合にコルポスコピーが推奨され、60%以上の場合には生検を経ない迅速な治療が推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "本問の患者は初めての検診であり、過去のスクリーニング歴やHPV検査の結果がないため、経過観察のための再検スケジュールを組む根拠がなく、精密検査としてのコルポスコピーがまず選択される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "コルポスコピーで所見が完全に正常な場合、無作為な生検は推奨されず、異常がなければ生検を省略して経過観察とすることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "why_not_other_options",
+      "title": "他の選択肢が違う理由",
+      "statements": [
+        {
+          "id": "C22",
+          "text": "子宮全摘出術はCINの一次治療ではなく、22歳で軽度異形成疑いの段階に適応はない。CIN3に対しては円錐切除術が基本であり、単純子宮全摘出術は上皮内腺がんに対して推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "HPVワクチンはHPV感染とそれによる子宮頸がん・前がん病変を予防するものであり、すでに成立しているCINを治療する薬ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "ASCCP 2019では、外用薬や治療ワクチンなどの非外科的治療は、臨床試験の外では容認されないとされている。CINに対する確立した抗ウイルス薬治療はない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "円錐切除術は、術前にCIN3や上皮内腺がんと診断された場合に確定診断と治療のために行われる手技であり、軽度異形成疑いの段階でまず行うものではない。まずコルポスコピーと狙い生検で組織診断を確定するのが順序である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "腫瘍マーカーの血液検査は、子宮頸がんと診断された場合に診断の補助、治療の効果判定、再発の早期発見のために行われることがあるもので、CINの診断や検診異常に対する精密検査の手段としては用いられない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment_followup",
+      "title": "治療・経過観察",
+      "statements": [
+        {
+          "id": "C27",
+          "text": "CIN1は経過観察が基本であり、1年後に細胞診とHPV検査の再検査を行う。CIN1が2年以上持続したり、その間に進行したりした場合は治療が推奨される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "CIN2以上は治療の対象となり、切除による治療が優先される。CIN3は円錐切除術で診断し、摘出標本の断端が陰性であれば円錐切除を最終治療とすることができる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "前がん病変に対する切除治療は、将来の妊孕性や妊娠への長期的な影響と関連しうるため、若年者では過剰な治療を避け、経過観察が重視される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "CIN2以上に対する治療後は、12か月後と24か月後に細胞診とHPV検査によるフォローアップが行われる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "子宮頸がん検診は、HPVワクチンを接種していても定期的に受けることが重要である。前がん病変はほとんど症状を起こさないためである。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "細胞診は子宮頸部の表面からこすり取った細胞の形を調べるスクリーニング検査であり、異常の疑いを拾い上げる役割である。組織診はコルポスコピーで狙った部位から小さな組織を採取して顕微鏡で調べる検査であり、細胞異型に加えて構造異常も評価できるため、CINの確定診断となる。",
+      "sourceIds": [
+        "SRC4",
+        "SRC8"
+      ],
+      "topic": "細胞診 vs 組織診"
+    },
+    {
+      "points": "CIN1（軽度異形成）は異型が上皮の下3分の1までにとどまり、多くが自然に退縮するため経過観察が基本である。CIN2（中等度異形成）・CIN3（高度異形成・上皮内がん）は上皮のより広い範囲に異型が及び、治療の対象となる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC7"
+      ],
+      "topic": "CIN1 vs CIN2・CIN3"
+    },
+    {
+      "points": "LSIL（軽度扁平上皮内病変）は細胞診の判定で、CIN1に相当する。HSIL（高度扁平上皮内病変）は細胞診の判定で、主にCIN2・CIN3に相当する。ベセスダシステムは細胞診の分類であり、CINは組織診の分類である。",
+      "sourceIds": [
+        "SRC2",
+        "SRC6"
+      ],
+      "topic": "LSIL vs HSIL"
+    },
+    {
+      "points": "コルポスコピーは腟拡大鏡で子宮頸部を拡大観察し、狙い生検の部位を決める診断のための検査である。円錐切除術は子宮頸部を円錐状に切除して組織を採取する手技で、診断と治療の両方の役割をもつが、侵襲が大きく、軽度異形成疑いの段階でまず行うものではない。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5"
+      ],
+      "topic": "コルポスコピー vs 円錐切除術"
+    },
+    {
+      "points": "腟鏡診で子宮腟部に肉眼で異常を認めないことは、浸潤がんを示唆する肉眼病変がないことを意味するにすぎない。細胞診で軽度異形成疑いとされた場合、肉眼所見が正常でもコルポスコピーによる精密検査が必要である。",
+      "sourceIds": [
+        "SRC4",
+        "SRC6"
+      ],
+      "topic": "肉眼所見が正常 vs 細胞診異常"
+    },
+    {
+      "points": "日本の子宮頸がん検診では、細胞診でLSILと判定された場合は要精密検査となり、精密検査としてコルポスコピーと生検が行われる。一方、ASCCP 2019では25歳未満のLSILは1年後の細胞診再検が基本とされ、2年間持続する場合や25歳に達した場合にコルポスコピーが検討されるなど、国・ガイドラインで対応が異なる。本問の正答は日本の検診の流れに沿ったものである。",
+      "sourceIds": [
+        "SRC6",
+        "SRC10"
+      ],
+      "topic": "日本の検診の流れ vs ASCCP 2019の25歳未満LSILの扱い"
+    },
+    {
+      "points": "HPV感染は子宮頸がん・CINの原因となるが、感染した人の多くは免疫の働きでウイルスが自然に消失し、がんにはならない。持続感染が成立した場合にのみ、異形成から浸潤がんへ進む可能性がある。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "HPV感染 vs CINの成立"
+    },
+    {
+      "points": "CIN3に対しては円錐切除術が基本となり、摘出標本の断端が陰性であれば円錐切除を最終治療とできる。子宮全摘出術はCIN3の一次治療ではなく、上皮内腺がんなどで推奨される場合がある。",
+      "sourceIds": [
+        "SRC5"
+      ],
+      "topic": "子宮全摘出術 vs 円錐切除術（CIN3・AISでの使い分け）"
+    },
+    {
+      "points": "腫瘍マーカーの血液検査は、子宮頸がんと診断された場合に診断の補助、治療の効果判定、再発の早期発見のために行われることがある。CINの診断や、検診で異常が見つかった場合の精密検査の手段としては用いられない。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "腫瘍マーカーの役割：診断 vs 補助・経過観察"
+    },
+    {
+      "points": "HPVワクチンはHPV感染とそれによる子宮頸がん・前がん病変を予防するものであり、9～14歳の接種が推奨される。すでに成立しているCINを治療する薬ではなく、抗ウイルス薬によるCINの治療も確立していない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "HPVワクチン（予防） vs 治療薬"
+    },
+    {
+      "points": "CIN1の約60%は1年以内に自然に退縮し、NCIの資料ではASC-US・CIN1の約70%が6年以内に退縮するとされる。一方でCIN1の約6%はCIN3以上へ進行するため、退縮を期待しつつ経過観察で見守る対応となる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC7"
+      ],
+      "topic": "CIN1の自然退縮 vs 進行リスク"
+    },
+    {
+      "points": "検診は自覚症状のない人を対象に細胞診で異常の疑いを拾い上げる仕組みであり、2年に1回行われる。精密検査は検診で要精検とされた人に対して行われ、コルポスコピー下の組織診や細胞診、HPV検査を組み合わせて確定診断を目指す。",
+      "sourceIds": [
+        "SRC6",
+        "SRC9"
+      ],
+      "topic": "検診（スクリーニング） vs 精密検査"
+    },
+    {
+      "points": "上皮内病変（CIN）は異型細胞が上皮内にとどまり、基底膜を越えて間質へ浸潤していない状態である。浸潤がんは異型細胞が基底膜を越えて広がった状態であり、内診・画像検査による広がりの評価と、がんとしての治療が必要になる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "上皮内病変 vs 浸潤がん"
+    },
+    {
+      "points": "円錐切除術は、術前にCIN3やAISと診断された場合でも、実際には浸潤がんの併存がありうるため、確定診断のためにまず行うことが基本とされる。断端陰性のCIN3では円錐切除が最終治療となるが、断端陽性で遺残病変がある場合は再度の円錐切除や子宮全摘出が考慮される。",
+      "sourceIds": [
+        "SRC5"
+      ],
+      "topic": "円錐切除術の診断的役割 vs 治療的役割"
+    }
+  ],
+  "eraConsiderations": [
+    "第115回（2021年）の出題時点では、日本婦人科腫瘍学会『子宮頸癌治療ガイドライン2017年版』、日本産科婦人科学会『産婦人科診療ガイドライン 婦人科外来編2020』、ASCCP 2019リスクベース管理ガイドラインが現行であり、本KBの主要な根拠はいずれも出題前に公表されていた。",
+    "日本産科婦人科学会『産婦人科診療ガイドライン 婦人科外来編2023』および2026年改訂版の具体的な記載は、一次資料の全文を確認できていない [?]。",
+    "2024年4月から国の指針にHPV検査単独法が加わったが、出題時点（2021年）では細胞診が子宮頸がん検診の基本であった。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Cervical cancer (Fact sheet)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/cervical-cancer",
+      "publisher": "World Health Organization",
+      "kind": "official",
+      "points": "ほぼすべての子宮頸がんは発がん性HPVの持続感染が原因、HPV16・18型が約76%、感染の多くは自然に消失、ワクチンは9～14歳に接種、検診は30歳から5～10年ごと、前がん病変の治療は酢酸塗布後のコルポスコピー・熱凝固・凍結療法・LEEP・円錐切除"
+    },
+    {
+      "id": "SRC2",
+      "title": "Cervical Cancer Screening (PDQ®) – Health Professional Version",
+      "url": "https://www.cancer.gov/types/cervical/hp/cervical-screening-pdq",
+      "publisher": "National Cancer Institute (USA)",
+      "kind": "official",
+      "points": "CINは軽度・中等度・高度異形成に分類、ベセスダシステム（ASCUS/LSIL/HSIL）、ASC-US・CIN1の約70%は6年以内に退縮・約6%がCIN3以上へ進行、CIN3の10～20%が浸潤がんへ、進行は数年～数十年、切除治療は妊孕性・妊娠への長期的影響と関連"
+    },
+    {
+      "id": "SRC3",
+      "title": "2019 ASCCP Risk-Based Management Consensus Guidelines for Abnormal Cervical Cancer Screening Tests and Cancer Precursors (J Low Genit Tract Dis 2020;24:102-131)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7147428/",
+      "publisher": "American Society for Colposcopy and Cervical Pathology (ASCCP)",
+      "kind": "guideline",
+      "points": "CIN3+即時リスク4%以上でコルポスコピー、60%以上で生検を経ない迅速治療が推奨、正常なコルポ所見では無作為生検は推奨されない、CIN1は観察が優先・2年以上持続で治療可、CIN3は常に治療、非外科的治療（外用薬・治療ワクチン）は試験以外では容認されない、25歳未満のLSILは1年後再検が基本"
+    },
+    {
+      "id": "SRC4",
+      "title": "子宮頸がんの検査・診断",
+      "url": "https://pod.ncc.go.jp/jp/information/knowledge/cervical/030/index.html",
+      "publisher": "国立がん研究センター",
+      "kind": "official",
+      "points": "検査はまず細胞診、異形成・上皮内がん疑いではコルポスコープで観察し病変部の組織を採取して生検、コルポスコピー・組織診は精密検査、組織診は細胞診より診断率が高く確定診断となることが多い、腫瘍マーカーは診断の補助・治療効果判定・再発の早期発見のため、円錐切除は必要な場合の組織診"
+    },
+    {
+      "id": "SRC5",
+      "title": "子宮頸癌治療ガイドライン2017年版 第2章 子宮頸部前癌病変とⅠＡ期の主治療",
+      "url": "https://www.jsgo.or.jp/guideline/kiegan2017/keigan2017_02.pdf",
+      "publisher": "日本婦人科腫瘍学会",
+      "kind": "guideline",
+      "points": "子宮頸部前癌病変に対してはCIN3やAISと診断されても浸潤癌の併存がありうるため確定診断のための円錐切除術をまず行うことが基本、断端陰性のCIN3は円錐切除を最終治療とできる、AISには単純子宮全摘出術が推奨される、断端陽性で遺残病変のあるCIN3は再度の円錐切除もしくは単純子宮全摘出術が考慮される"
+    },
+    {
+      "id": "SRC6",
+      "title": "東京都子宮頸がん検診の精度管理のための技術的指針",
+      "url": "https://www.hokeniryo1.metro.tokyo.lg.jp/kensui/gan/torikumi/pdf/2017/sisin/04sikyukeigan.pdf",
+      "publisher": "東京都保健医療局（東京都生活習慣病検診管理指導協議会）",
+      "kind": "official",
+      "points": "要精検の場合は必ず精密検査を受けること、精密検査はコルポスコープ下の組織診や細胞診・HPV検査の組み合わせ、ベセスダシステム表（LSIL：要精検 コルポスコピー・生検、ASC-US：コルポスコピー・生検/HPV検査/6か月後再検）、子宮頸癌取扱い規約第3版からCINの用語を使用"
+    },
+    {
+      "id": "SRC7",
+      "title": "Cervical Intraepithelial Neoplasia",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK544371/",
+      "publisher": "StatPearls (NCBI Bookshelf)",
+      "kind": "reference",
+      "points": "CINはHPV感染によるもの、若年女性では多くが自然に退縮、CIN1の約60%は1年後に正常へ戻る、CIN1は下3分の1・CIN2・CIN3は全層、細胞診はスクリーニングで組織診が生検で確定診断、CIN1は1年後再検・2年持続や進行で治療、CIN2以上は治療、治療後は12・24か月後に細胞診とHPV検査"
+    },
+    {
+      "id": "SRC8",
+      "title": "Cervical cancer (patient information)",
+      "url": "https://jsgo.or.jp/en/patients/cervical-cancer.html",
+      "publisher": "日本婦人科腫瘍学会",
+      "kind": "society",
+      "points": "子宮頸がんは主にHPV感染が原因、細胞診で異常が疑われたら組織診とコルポスコピー検査で精密検査、コルポスコピーで異常が疑われた部位から組織を採取すると組織診の診断精度が上がる"
+    },
+    {
+      "id": "SRC9",
+      "title": "これから受けるがん検診のこと（がん検診説明書）",
+      "url": "https://www.pref.wakayama.lg.jp/prefg/041200/h_sippei/gannet/02/03_d/fil/R7gankenshin_setsumeisyo.pdf",
+      "publisher": "和歌山県",
+      "kind": "official",
+      "points": "子宮頸がん検診は20歳以上の女性が対象で2年に1回、検診の方法は子宮頸部の細胞診、精密検査の方法はコルポスコープ検査で子宮頸部を詳しく観察し異常な部位が見つかれば組織を採取して診断する"
+    },
+    {
+      "id": "SRC10",
+      "title": "CNM Quick Guide to Screening and Pap Assessment (Pap smear Screening and Follow Up, updated 2022)",
+      "url": "https://www.bumc.bu.edu/obgyn/files/2022/08/BMC_OBGYN_PAPManagement_2022-cotest-update-FINAL.pdf",
+      "publisher": "Boston Medical Center",
+      "kind": "guideline",
+      "points": "2019 ASCCPリスクベース管理ガイドラインの要約、25歳未満のLSILまたはHPV陽性ASC-USは1年後に細胞診再検・2年持続または25歳到達でコルポスコピー、LSILはコルポスコピーまたは既往歴に応じた再検、コルポスコピーでCIN1以下なら1年後に再検"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

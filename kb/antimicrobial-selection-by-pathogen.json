@@ -1,0 +1,535 @@
+{
+  "conceptId": "antimicrobial-selection-by-pathogen",
+  "nameJa": "感染症の原因微生物と抗菌薬の選択",
+  "nameEn": "Antimicrobial Selection by Pathogen",
+  "questionIds": [
+    "medical-114-D-006"
+  ],
+  "sections": [
+    {
+      "type": "overview",
+      "title": "総論・抗菌薬選択の原則",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "抗菌薬の選択は原因微生物の種類とその薬剤感受性で決まる。細胞内寄生菌や嫌気性菌など、菌の生活様式によって有効な抗菌薬の系統が大きく異なる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "緑膿菌は多くの抗菌薬に自然耐性を示すため、抗緑膿菌活性をもつ薬剤に限定して選択しなければならない。セファロスポリンの世代が上がるほどグラム陰性菌への活性が広がるが、第一世代には抗緑膿菌活性がない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC10",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "細胞内寄生菌であるクラミジア属やレジオネラ属には、細胞内に移行するテトラサイクリン系・マクロライド系・フルオロキノロン系が有効であり、細胞壁合成阻害薬であるβ-ラクタム系は無効である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC9"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "disease",
+      "title": "オウム病",
+      "statements": [
+        {
+          "id": "C4",
+          "text": "オウム病はChlamydia psittaciによる人獣共通感染症で、鳥類やその排泄物との接触が感染源となる。感染は乾燥した排泄物などを含む粉塵の吸入によって成立する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "オウム病の潜伏期間は通常5〜14日である。発熱・悪寒・頭痛・筋肉痛・乾性咳嗽で発症し、肺炎を呈することがある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "オウム病の第一選択薬はテトラサイクリン系抗菌薬、特にドキシサイクリンである。ミノサイクリンはテトラサイクリン系に属するため、オウム病に有効な抗菌薬の選択肢となる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "オウム病にβ-ラクタム系抗菌薬は無効である。テトラサイクリンが禁忌の小児や妊婦ではマクロライド系抗菌薬が代替薬となる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "disease",
+      "title": "放線菌症",
+      "statements": [
+        {
+          "id": "C8",
+          "text": "放線菌症はActinomyces属（最も多いのはActinomyces israelii）による亜急性〜慢性の感染症である。菌はグラム陽性の糸状・非抗酸性・嫌気性〜微好気性菌で、口腔・腸管・腟の常在菌である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "放線菌症は粘膜バリアの破綻を契機に発症し、組織面を越えて緩徐に進展する。膿瘍・線維化・排膿性の瘻孔を形成し、黄色の硫黄顆粒を伴うことが特徴である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "放線菌症で最も多いのは頸顔面型で、ほかに胸部型・腹部型・骨盤型がある。慢性の腫瘤性病変として悪性腫瘍と紛らわしい経過をとることがある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "放線菌症の第一選択薬は高用量のペニシリンGである。アンピシリンとアモキシシリンはペニシリンと同等に有効であり、ペニシリンGの代替薬として用いることができる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "放線菌症の治療は長期にわたり、静注療法を2〜6週間行った後に経口ペニシリンまたはアモキシシリンへ切り替え、総投与期間は数か月に及ぶ。メトロニダゾールは放線菌に活性がなく、放線菌症には用いない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "disease",
+      "title": "ノカルジア症",
+      "statements": [
+        {
+          "id": "C13",
+          "text": "ノカルジア症はNocardia属による感染症で、菌は好気性・グラム陽性・分枝状の糸状菌であり、弱抗酸性陽性を示す。土壌や腐敗植物など環境中に広く存在する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "肺ノカルジア症と播種型はT細胞性免疫の低下した患者に多い日和見感染症である。皮膚への直接接種による原発性皮膚ノカルジア症は免疫能が正常な者にも起こる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "ノカルジア症は肺から中枢神経系・皮膚・骨など全身へ播種しうる。診断は病変部からの菌の検出・培養によるが、培養には時間を要し、菌種同定には分子生物学的手法が用いられる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "ノカルジア症の治療の中心薬はトリメトプリム・スルファメトキサゾール（ST合剤）である。重症例や播種例ではST合剤にアミカシンやイミペネムなどを組み合わせた多剤併用療法を行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "ノカルジア症の治療期間は長く、多くの場合6か月が適切であり、播種例や中枢神経病変ではさらに長期の投与が必要である。薬剤感受性試験の結果に基づいて治療薬を調整する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "disease",
+      "title": "緑膿菌感染症",
+      "statements": [
+        {
+          "id": "C18",
+          "text": "緑膿菌（Pseudomonas aeruginosa）はグラム陰性桿菌で、院内肺炎や人工呼吸器関連肺炎などの院内感染症の主要な原因菌の一つである。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC10",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "緑膿菌は第一世代セファロスポリンであるセファゾリンやセファロチン、アンピシリン、セフトリアキソン、エルタペネム、トリメトプリム・スルファメトキサゾールなど多くの抗菌薬に自然耐性を示す。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "セファゾリンは第一世代セファロスポリンであり、緑膿菌に対する活性がないため、緑膿菌感染症の治療薬として不適切である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "緑膿菌感染症に有効な抗菌薬は、ピペラシリン・タゾバクタム、セフェピム、セフタジジム、イミペネム、メロペネム、シプロフロキサシン、レボフロキサシンなどの抗緑膿菌薬に限られる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "院内肺炎・人工呼吸器関連肺炎の経験的治療では緑膿菌をカバーすることが求められ、緑膿菌感染のリスクが高い場合は異なる系統の抗緑膿菌薬2剤を用いる。アミノグリコシド単剤は抗緑膿菌薬として用いない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "セファロスポリンの中で抗緑膿菌活性をもつのはセフタジジムやセフェピムなど一部の薬剤に限られ、セフトリアキソンやセフォタキシムには抗緑膿菌活性がない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "disease",
+      "title": "レジオネラ症",
+      "statements": [
+        {
+          "id": "C24",
+          "text": "レジオネラ症はLegionella属、主にLegionella pneumophilaによる肺炎（レジオネラ肺炎）と、インフルエンザ様の自己限定性疾患であるポンティアック熱に分けられる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "レジオネラ肺炎は臨床像や画像所見だけでは他の原因の肺炎と区別できないため、診断には検査が必須である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "レジオネラ症の診断は、下気道検体の培養または分子検査と、Legionella pneumophila血清群1に対する尿中抗原検査を併用することが推奨される。尿中抗原検査だけでは血清群1以外を検出できない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "レジオネラ症の治療薬は、レボフロキサシンなどの呼吸器フルオロキノロン系とアジスロマイシンなどのマクロライド系であり、レボフロキサシンはレジオネラ症の第一選択薬の一つである。重症例ではフルオロキノロン系が推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "レジオネラは細胞内寄生菌であるため、β-ラクタム系抗菌薬やアミノグリコシド系抗菌薬は無効である。ポンティアック熱は自己限定性で、抗菌薬治療の適応はない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC9"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "differential",
+      "title": "鑑別・検査の要点",
+      "statements": [
+        {
+          "id": "C29",
+          "text": "放線菌症とノカルジア症はいずれも分枝状の糸状菌による慢性感染症であるが、放線菌は嫌気性・非抗酸性でペニシリンが有効であり、ノカルジアは好気性・弱抗酸性でST合剤が中心薬となる点で異なる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "オウム病とレジオネラ症はいずれも非定型肺炎をきたすが、オウム病は鳥類との接触歴、レジオネラ症は水系環境や旅行・医療施設への曝露歴が診断の手がかりとなる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "オウム病とレジオネラ症はいずれもβ-ラクタム系が無効な細胞内寄生菌感染症であるが、オウム病の第一選択はテトラサイクリン系、レジオネラ症の第一選択はフルオロキノロン系またはマクロライド系である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "緑膿菌感染症を疑う場合、感受性試験の結果が出るまでは抗緑膿菌薬による経験的治療を行い、セファゾリンなど自然耐性の薬剤を誤って選択しないよう注意する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC10",
+            "SRC8"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "オウム病 vs レジオネラ症（原因菌と曝露歴）",
+      "points": "オウム病はChlamydia psittaciによる人獣共通感染症で鳥類との接触が感染源であり、レジオネラ症はLegionella pneumophilaによる肺炎で水系環境や旅行・医療施設への曝露が手がかりとなる。いずれも非定型肺炎をきたすが、感染源が異なる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "オウム病 vs レジオネラ症（第一選択薬）",
+      "points": "オウム病の第一選択はテトラサイクリン系（ドキシサイクリン）であり、レジオネラ症の第一選択は呼吸器フルオロキノロン系（レボフロキサシン）またはマクロライド系（アジスロマイシン）である。いずれもβ-ラクタム系は無効だが、第一選択の系統が異なる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC7",
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "放線菌症 vs ノカルジア症（菌の性状）",
+      "points": "放線菌は嫌気性〜微好気性のグラム陽性糸状菌で非抗酸性、ノカルジアは好気性のグラム陽性糸状菌で弱抗酸性陽性である。形態は似るが、酸素要求性と抗酸性の有無が鑑別点となる。",
+      "sourceIds": [
+        "SRC3",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "放線菌症 vs ノカルジア症（治療薬）",
+      "points": "放線菌症はペニシリンG（代替薬アンピシリン）が第一選択であり、ノカルジア症はST合剤が治療の中心薬である。ペニシリンはノカルジア症の治療薬ではなく、ST合剤は放線菌症の治療薬ではない。",
+      "sourceIds": [
+        "SRC4",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "放線菌症 vs ノカルジア症（宿主と播種）",
+      "points": "放線菌症は粘膜バリア破綻を契機に局所から組織面を越えて進展する内因性感染症であり、ノカルジア症は主にT細胞性免疫不全患者に起こる日和見感染症で、肺から中枢神経系など全身へ播種しやすい。",
+      "sourceIds": [
+        "SRC3",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "緑膿菌 vs メチシリン感受性黄色ブドウ球菌（セファゾリンの適応）",
+      "points": "セファゾリンはメチシリン感受性黄色ブドウ球菌や連鎖球菌に有効な第一世代セファロスポリンであるが、緑膿菌には自然耐性で無効である。セファゾリンが有効な菌と緑膿菌を混同してはならない。",
+      "sourceIds": [
+        "SRC10"
+      ]
+    },
+    {
+      "topic": "セファゾリン vs セフタジジム・セフェピム（抗緑膿菌活性）",
+      "points": "セファロスポリンの中で抗緑膿菌活性をもつのはセフタジジム（第三世代）やセフェピム（第四世代）などに限られ、第一世代のセファゾリンや第三世代のセフトリアキソンには抗緑膿菌活性がない。世代だけでは抗緑膿菌活性は決まらない。",
+      "sourceIds": [
+        "SRC10",
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "緑膿菌 vs その他のグラム陰性桿菌（自然耐性）",
+      "points": "緑膿菌はアンピシリン、セフトリアキソン、エルタペネム、ST合剤など多くの抗菌薬に自然耐性である。腸内細菌科の多くに有効な薬剤でも、緑膿菌には無効な場合が多い。",
+      "sourceIds": [
+        "SRC10"
+      ]
+    },
+    {
+      "topic": "レジオネラ症 vs 肺炎球菌性肺炎（β-ラクタムの有効性）",
+      "points": "肺炎球菌性肺炎にはβ-ラクタム系が有効であるが、レジオネラ肺炎は細胞内寄生菌によるためβ-ラクタム系単剤では治療できない。市中肺炎の経験的治療でレジオネラをカバーするにはマクロライド系または呼吸器フルオロキノロン系が必要である。",
+      "sourceIds": [
+        "SRC7",
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "レジオネラ肺炎 vs ポンティアック熱",
+      "points": "レジオネラ肺炎はLegionella属による重症肺炎で抗菌薬治療を要するが、ポンティアック熱は同じLegionella属による自己限定性のインフルエンザ様疾患で、抗菌薬を投与すべきではない。同じ菌でも病型で治療方針が異なる。",
+      "sourceIds": [
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "テトラサイクリン系 vs β-ラクタム系（細胞内寄生菌）",
+      "points": "テトラサイクリン系は細胞内に移行して細胞内寄生菌に有効であるが、β-ラクタム系は細胞壁合成を阻害するため細胞内寄生菌には無効である。オウム病ではこの違いが治療薬選択を決める。",
+      "sourceIds": [
+        "SRC2",
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "ST合剤 vs ペニシリン系（ノカルジア症と放線菌症）",
+      "points": "ST合剤はノカルジア症の中心薬であるが放線菌症には用いられず、ペニシリン系は放線菌症の第一選択であるがノカルジア症の中心薬ではない。糸状菌による慢性感染症でも、菌種により選択薬は正反対になる。",
+      "sourceIds": [
+        "SRC4",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "レボフロキサシン vs セファゾリン（緑膿菌への活性）",
+      "points": "レボフロキサシンは抗緑膿菌活性をもつ呼吸器フルオロキノロン系であり、緑膿菌感染症の治療選択肢となる。一方セファゾリンには抗緑膿菌活性がなく、緑膿菌感染症には無効である。",
+      "sourceIds": [
+        "SRC8",
+        "SRC10"
+      ]
+    },
+    {
+      "topic": "ミノサイクリン vs ドキシサイクリン（オウム病）",
+      "points": "ミノサイクリンとドキシサイクリンはいずれもテトラサイクリン系抗菌薬であり、オウム病の原因菌であるChlamydia psittaciに有効である。CDCはドキシサイクリンを第一選択として挙げているが、ミノサイクリンも同じ系統の有効薬である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "診断：尿中抗原検査 vs 下気道検体検査（レジオネラ症）",
+      "points": "尿中抗原検査はLegionella pneumophila血清群1のみを検出し迅速であるが、他の血清群や菌種は検出できない。下気道検体の培養・分子検査と併用することで、幅広いLegionellaを検出できる。",
+      "sourceIds": [
+        "SRC7"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第114回（2020年）出題時は、オウム病・放線菌症・ノカルジア症・レジオネラ症の治療薬の位置づけは現在と変わらない。緑膿菌のセファゾリン自然耐性も確立した知見であり、時代による結論の変化はない。",
+    "レジオネラ症の診断では、尿中抗原検査と下気道検体の培養・分子検査の併用が推奨される点は、2019年のATS/IDSA市中肺炎ガイドライン以降も変わっていない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Clinical Overview of Psittacosis",
+      "url": "https://www.cdc.gov/psittacosis/hcp/clinical-overview/index.html",
+      "publisher": "Centers for Disease Control and Prevention (CDC)",
+      "kind": "official",
+      "points": "オウム病の原因は鳥類に感染する細胞内グラム陰性菌Chlamydia psittaciであること、潜伏期間は通常5〜14日であること、感染経路は乾燥した排泄物などを含む粉塵の吸入であること、治療は禁忌でなければドキシサイクリンを用い、テトラサイクリン使用困難な小児・妊婦ではマクロライド系を用いることを支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Psittacosis",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK538305/",
+      "publisher": "StatPearls (NCBI Bookshelf)",
+      "kind": "review",
+      "points": "オウム病は偏性細胞内寄生菌Chlamydia psittaciによる人獣共通感染症で、テトラサイクリン系抗菌薬（特にドキシサイクリン）が第一選択であり、β-ラクタム系は無効であること、妊婦やドキシサイクリン禁忌例ではマクロライド系が代替薬であること、フルオロキノロン系はテトラサイクリン系やマクロライド系より効果が劣ることを支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Actinomycosis",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK482151/",
+      "publisher": "StatPearls (NCBI Bookshelf)",
+      "kind": "review",
+      "points": "放線菌症はグラム陽性・糸状・非抗酸性・嫌気性〜微好気性のActinomyces属による亜急性〜慢性感染症で、Actinomyces israeliiが最も多いこと、硫黄顆粒を伴う膿瘍・線維化・排膿性瘻孔を特徴とすること、第一選択はペニシリンGで、長期の抗菌薬投与が必要であることを支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Actinomycosis",
+      "url": "https://www.msdmanuals.com/professional/infectious-diseases/anaerobic-bacteria/actinomycosis",
+      "publisher": "MSD Manual Professional Edition",
+      "kind": "official",
+      "points": "放線菌症の原因菌はActinomyces israeliiなどActinomyces属で、口腔・腸管・腟の常在菌であること、治療は高用量ペニシリンGの長期投与が基本で、2〜6週後に経口ペニシリンまたはアモキシシリンへ切り替えること、代替薬としてテトラサイクリン系・ドキシサイクリン・ミノサイクリン・クリンダマイシン・エリスロマイシン・セフトリアキソン・リネゾリドがあることを支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Nocardiosis",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK526075/",
+      "publisher": "StatPearls (NCBI Bookshelf)",
+      "kind": "review",
+      "points": "ノカルジア症はNocardia属による感染症で、グラム陽性桿菌で分枝状の菌糸形態を示し、弱抗酸性陽性であること、肺ノカルジア症と播種型はT細胞性免疫不全患者に多い日和見感染症であること、土壌・腐敗植物など環境中に広く存在することを支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "How do I manage nocardiosis?",
+      "url": "https://europepmc.org/article/MED/33418019",
+      "publisher": "Clinical Microbiology and Infection (Europe PMC)",
+      "kind": "primary",
+      "points": "ノカルジア症の初期治療の中心薬はトリメトプリム・スルファメトキサゾールであり、重症例では多剤併用を行うこと、治療期間は6か月が多くの場合に適切で播種例ではより長期とすること、菌種同定の標準は分子生物学的手法で、薬剤感受性試験はブロス微量希釈法が推奨されることを支持する。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Clinical Guidance for Legionella Infections",
+      "url": "https://www.cdc.gov/legionella/hcp/clinical-guidance/index.html",
+      "publisher": "Centers for Disease Control and Prevention (CDC)",
+      "kind": "official",
+      "points": "レジオネラ症は臨床像や画像だけでは他の原因の肺炎と区別できないこと、診断は下気道検体の培養または分子検査とLegionella pneumophila血清群1に対する尿中抗原検査の併用が推奨されること、治療はマクロライド系や呼吸器フルオロキノロン系などレジオネラを標的とする抗菌薬によること、ポンティアック熱には抗菌薬を投与すべきでないことを支持する。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Recommendations From the 2016 Guidelines for the Management of Adults With Hospital-Acquired or Ventilator-Associated Pneumonia",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5720490/",
+      "publisher": "Infectious Diseases Society of America / American Thoracic Society (PMC)",
+      "kind": "guideline",
+      "points": "院内肺炎・人工呼吸器関連肺炎の経験的治療は緑膿菌を含むグラム陰性桿菌をカバーすること、緑膿菌のリスクが高い場合は2剤の抗緑膿菌薬を用いること、推奨される抗緑膿菌薬はピペラシリン・タゾバクタム、セフェピム、レボフロキサシン、イミペネム、メロペネムであること、アミノグリコシド単剤は抗緑膿菌薬として用いないことを支持する。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Legionnaires Disease Treatment & Management",
+      "url": "https://emedicine.medscape.com/article/220163-treatment",
+      "publisher": "Medscape (eMedicine)",
+      "kind": "review",
+      "points": "レジオネラ症の第一選択薬はレボフロキサシン（フルオロキノロン系）とアジスロマイシン（マクロライド系）で、軽症例は経口投与、重症例はフルオロキノロン系が推奨されること、代替薬はシプロフロキサシン・モキシフロキサシン・ドキシサイクリンなどであること、β-ラクタム系単剤ではレジオネラをカバーできないことを支持する。"
+    },
+    {
+      "id": "SRC10",
+      "title": "Evaluation of the Virulence Features and Antibiotic Resistance Patterns of Pathogenic Pseudomonas aeruginosa Strains Isolated from Hospitalized Patients",
+      "url": "https://brieflands.com/journals/apid/articles/59268.pdf",
+      "publisher": "Archives of Pediatric Infectious Diseases",
+      "kind": "primary",
+      "points": "緑膿菌はペニシリン、第一世代セファロスポリン（セファロチン・セファゾリン）、第二世代セファロスポリン、アンピシリン、アモキシシリン、セフォタキシム、セフトリアキソン、エルタペネム、テトラサイクリン、トリメトプリム・スルファメトキサゾールなどに自然耐性であり、これらの薬剤は臨床的に無効で報告すべきでないことを支持する。"
+    }
+  ],
+  "researchedBy": "Muse survey (wave54)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

@@ -1,0 +1,542 @@
+{
+  "conceptId": "caffeine-overdose",
+  "nameJa": "カフェイン中毒",
+  "nameEn": "Caffeine Overdose",
+  "questionIds": [
+    "medical-114-C-063",
+    "medical-114-C-064"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "カフェインは1,3,7-トリメチルキサンチンというメチルキサンチン系の中枢神経刺激薬で、コーヒー・茶・カカオなどに天然に含まれ、清涼飲料水や医薬品にも添加される。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "カフェイン中毒はカフェインの過剰摂取によって生じる急性中毒で、特異的な解毒剤はなく、支持療法と体内からの除去が治療の中心となる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "診断は摂取歴・臨床症状・血中カフェイン濃度の測定を組み合わせて行い、血中濃度は重症度評価と体外除去の適応判断の参考になる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態生理",
+      "statements": [
+        {
+          "id": "C4",
+          "text": "カフェインはアデノシン受容体拮抗作用により中枢神経を刺激し、覚醒作用と疲労感の軽減をもたらす。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "ホスホジエステラーゼ阻害とカテコールアミン遊離の増加により交感神経刺激症状を来し、頻脈や不整脈の原因となる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "経口摂取後速やかにほぼ完全に吸収され、20〜40分で血中濃度がピークに達するため、大量摂取後短時間で毒性域に達しうる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "成人での半減期は3〜10時間で、主に肝臓のCYP1A2で代謝されて尿中に排泄される。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "大量摂取では腸肝循環により体内からの消失が遅れ、毒性が遷延しうる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "疫学・摂取量",
+      "statements": [
+        {
+          "id": "C9",
+          "text": "健康な成人では1回200mgまで、1日400mgまでの習慣的摂取は安全性の懸念がないとされる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "米国食品医薬品局は健康な成人で1日400mgを一般に有害影響と関連しない量とし、約1,200mgの急速摂取で痙攣などの毒性が現れうるとしている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "日本では2011〜2016年にカフェイン含有サプリメントやエナジードリンクの大量摂取で救急搬送された101例の後方視的研究があり、6.0g以上摂取または血中濃度200μg/mL以上の7例が心停止を来し、3例が死亡した。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "日本でエナジードリンクの常習的な過剰摂取に関連する死亡として初めて大きく報道されたのは、2015年に福岡大学法医学教室が報告した20代男性の事例である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "エナジードリンク1缶あたりのカフェイン量は約90〜200mgで、複数本の短時間飲用で摂取量は容易に1gを超える。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症状",
+      "statements": [
+        {
+          "id": "C14",
+          "text": "軽症では不安、焦燥、振戦、動悸、悪心・嘔吐、不眠などがみられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "中等症以上では頻脈、高血圧の後に低血圧、致死性不整脈、痙攣、意識障害を来す。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "低カリウム血症、高血糖、代謝性アシドーシス、呼吸性アルカローシスなどの代謝異常を伴うことが多い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "横紋筋融解症や急性腎障害、脳浮腫を合併しうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "意識障害と嘔吐を伴う重症例では誤嚥の危険が高く、気道確保が最優先の課題となる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断",
+      "statements": [
+        {
+          "id": "C19",
+          "text": "血中カフェイン濃度80mg/L以上が致死的領域とされ、5g以上の摂取で致死的となりうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "1〜2g以上の摂取で有意な毒性が現れ、5g以上の摂取や代謝異常・不安定な不整脈を伴う症例は集中治療管理の対象となる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "血液検査では低カリウム血症、高血糖、CK上昇、乳酸上昇、血液ガス異常を確認し、重症度を評価する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "持続心電図モニターで頻脈性不整脈の出現を監視し、血中カフェイン濃度を経時的に測定する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C23",
+          "text": "治療の基本は気道・呼吸・循環の確保と支持療法で、意識障害や嘔吐がある場合は気管挿管による気道保護を優先する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "頻脈性不整脈にはβ遮断薬が第一選択とされ、超短時間作用型のエスモロールが用いられ、マグネシウム投与が不整脈を停止させた報告もある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "重症例の報告ではミダゾラムによる鎮静と人工呼吸管理が行われており、過換気ができなくなるとアシドーシスが顕在化するため血液ガス管理が重要となる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "活性炭は摂取後1時間以内の投与が最も有効で、気道が確保されていない場合は禁忌である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "胃洗浄は中毒患者にルーチンに行うべきではなく、生命を脅かす量を摂取後60分以内に処置できる場合にのみ検討され、気道反射が失われた患者では挿管なしには禁忌である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "血液透析は重症・生命を脅かす摂取で有効で、カフェインは蛋白結合率が低く（約36%）、分子量が小さく（194）、分布容積が小さい（0.6〜0.8 L/kg）ため透析による除去に適している。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "日本では血中カフェイン濃度140mg/L以上が血液透析の導入基準として提唱された報告がある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "初期輸液には細胞外液に近い組成の乳酸リンゲル液が適し、その電解質濃度はNa 130、K 4、Ca 3、Cl 109、乳酸28 mEq/Lである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC12"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prognosis",
+      "title": "予後",
+      "statements": [
+        {
+          "id": "C31",
+          "text": "早期に認識され血液透析などで除去されれば、20g摂取の重症例でも後遺症なく回復した報告がある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "日本の101例のコホートでは97例（96.0%）が完全に回復したが、3例（3.0%）が死亡した。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "同じメチルキサンチン系で低カリウム血症・頻脈・痙攣など症状が類似するが、テオフィリンにはEXTRIPの体外除去推奨があり、カフェインには正式なEXTRIP推奨はない。テオフィリンの数値基準をカフェインにそのまま当てはめてはならない。",
+      "sourceIds": [
+        "SRC9"
+      ],
+      "topic": "テオフィリン中毒"
+    },
+    {
+      "points": "頻脈・高血圧・興奮・高体温など交感神経刺激症状は共通するが、カフェイン中毒は摂取歴と血中カフェイン濃度測定で鑑別でき、低カリウム血症や高血糖を伴いやすい。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "コカイン・アンフェタミンなど交感神経刺激薬中毒"
+    },
+    {
+      "points": "過換気・嘔吐・意識障害が共通しうるが、サリチル酸中毒では耳鳴りと代謝性アシドーシスが特徴的で、血中サリチル酸濃度測定で鑑別する[?]。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "サリチル酸中毒"
+    },
+    {
+      "points": "興奮・頻脈・高体温・振戦が共通しうるが、セロトニン症候群はセロトニン作動薬の使用歴があり、クローヌスや反射亢進などの神経所見が鑑別の手がかりとなる[?]。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "セロトニン症候群"
+    },
+    {
+      "points": "頻脈・発熱・興奮・意識障害が共通しうるが、甲状腺クリーゼでは甲状腺機能亢進の既往と甲状腺ホルモン高値が特徴で、カフェイン摂取歴がない[?]。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "甲状腺クリーゼ"
+    },
+    {
+      "points": "発熱・頻脈・頻呼吸・意識障害が共通しうるが、敗血症では感染巣と炎症所見が主体で、カフェイン摂取歴と血中濃度測定が鑑別の鍵となる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ],
+      "topic": "敗血症"
+    },
+    {
+      "points": "振戦・頻脈・不安・痙攣が共通しうるが、アルコール離脱は飲酒の中断後に生じ、カフェイン中毒は大量摂取直後に生じる。飲酒歴の聴取が鑑別に有用である[?]。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "アルコール離脱"
+    },
+    {
+      "points": "嘔吐・頻呼吸・意識障害・高血糖が共通しうるが、糖尿病性ケトアシドーシスではケトン体陽性と代謝性アシドーシスが主体で、血糖・ケトン体・血液ガスで鑑別する[?]。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "糖尿病性ケトアシドーシス"
+    },
+    {
+      "points": "血液透析は拡散による除去が主体で小分子のカフェイン除去に適し、日本では血液透析が第一選択とされる報告がある。血液濾過は対流による除去が主体で、持続的血液濾過は血液透析が使えない場合の代替と位置づけられる。",
+      "sourceIds": [
+        "SRC8",
+        "SRC9"
+      ],
+      "topic": "血液透析 vs 血液濾過"
+    },
+    {
+      "points": "活性炭は摂取後1時間以内で有効性が高く、気道確保下で用いる。胃洗浄はルーチンには推奨されず、生命を脅かす量を摂取後60分以内に処置できる場合に限定される。",
+      "sourceIds": [
+        "SRC10",
+        "SRC11"
+      ],
+      "topic": "活性炭 vs 胃洗浄"
+    },
+    {
+      "points": "乳酸リンゲル液はNa 130・Cl 109と細胞外液に近く、乳酸が代謝されて重炭酸となる。生理食塩水はNa 154・Cl 154と塩素濃度が細胞外液より高い。",
+      "sourceIds": [
+        "SRC12"
+      ],
+      "topic": "乳酸リンゲル液 vs 生理食塩水"
+    },
+    {
+      "points": "乳酸リンゲル液は電解質を含む細胞外液補充液であるのに対し、5%ブドウ糖液は電解質を含まず、循環血液量の補充には適さない。",
+      "sourceIds": [
+        "SRC12"
+      ],
+      "topic": "乳酸リンゲル液 vs 5%ブドウ糖液"
+    },
+    {
+      "points": "低Na維持輸液はNa 30〜35 mEq/L程度の低張液で日常の水分補給用であり、脱水や循環血液量減少の初期補充には細胞外液補充液を用いる。",
+      "sourceIds": [
+        "SRC12"
+      ],
+      "topic": "乳酸リンゲル液 vs 低Na維持輸液"
+    },
+    {
+      "points": "眠気防止薬などの錠剤は1錠200mgのものがあり、少量で大量摂取に至りやすい。エナジードリンクは1缶90〜200mgで、複数本の短時間飲用で中毒量に達する。",
+      "sourceIds": [
+        "SRC5",
+        "SRC6"
+      ],
+      "topic": "エナジードリンク vs カフェイン錠剤"
+    },
+    {
+      "points": "濃グリセリン・フルクトース配合液は浸透圧利尿により脳圧を下げる製剤であり、循環血液量補充の初期輸液としては用いられない[?]。",
+      "sourceIds": [
+        "SRC12"
+      ],
+      "topic": "濃グリセリン・フルクトース配合液 vs 細胞外液補充液"
+    }
+  ],
+  "eraConsiderations": [
+    "2015年の福岡大学の死亡例報告を契機に、日本でエナジードリンクの過剰摂取が社会問題化し、食品安全委員会などが注意喚起を強めた。",
+    "カフェイン中毒の治療に特化したガイドラインは存在せず、症例報告と中毒学の一般原則に基づく支持療法が中心である。",
+    "近年は日本で血液透析を含む体外式血液浄化の使用が広がりつつあるが、予後改善効果は未確立である。",
+    "EFSAの2015年意見書で1回200mg・1日400mgの目安が示され、各国の安全基準の根拠となっている。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Caffeine Toxicity",
+      "url": "https://www.statpearls.com/articlelibrary/viewarticle/30314/",
+      "publisher": "StatPearls (NCBI Bookshelf)",
+      "kind": "review",
+      "points": "カフェイン中毒の病態生理・症状・管理全般。吸収・半減期、致死血中濃度、エスモロール・活性炭・血液透析などの治療、透析適性の数値（蛋白結合率36%、分子量194、分布容積0.6〜0.8 L/kg）を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Caffeine",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK519490/",
+      "publisher": "StatPearls (NCBI Bookshelf)",
+      "kind": "review",
+      "points": "カフェインの薬理（アデノシン受容体作用）、安全摂取量（1日400mgまで）、中毒用量（毒性量約1.2g、生命を脅かす量10〜14g）、致死血中濃度（80〜100μg/mL、死亡例平均180mg/L）を支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Frequently Asked Questions on caffeine and foods containing caffeine, including energy drinks",
+      "url": "https://www.bfr.bund.de/assets/01_Ver%C3%B6ffentlichungen/FAQ_englisch/frequently-asked-questions-on-caffeine-and-foods-containing-caffeine-including-energy-drinks.pdf",
+      "publisher": "German Federal Institute for Risk Assessment (BfR)",
+      "kind": "official",
+      "points": "EFSA 2015年意見書の結論（健康な成人で1回200mgまで、1日400mgまで安全性の懸念なし、妊婦は1日200mgまで）を支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Spilling the Beans: How Much Caffeine is Too Much?",
+      "url": "https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much",
+      "publisher": "U.S. Food and Drug Administration",
+      "kind": "official",
+      "points": "健康な成人で1日400mgは一般に有害影響と関連しない量、約1,200mgの急速摂取で痙攣などの毒性が現れうること、純カフェイン粉末の危険性を支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "食品中のカフェイン ファクトシート",
+      "url": "https://www.fsc.go.jp/visual/kikanshi/k_index.data/vol55_chapter3.pdf",
+      "publisher": "内閣府食品安全委員会",
+      "kind": "official",
+      "points": "カフェインの急性作用（めまい、心拍数増加、興奮、不安、震え、不眠、下痢、吐き気）、エナジードリンク1缶あたり約90〜200mg、ADI未設定を支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "A Retrospective Study on the Epidemiological and Clinical Features of Emergency Patients with Large or Massive Consumption of Caffeinated Supplements or Energy Drinks in Japan",
+      "url": "https://pdfs.semanticscholar.org/26e1/4726905e9f0e69d39af7b7978ec966a11295.pdf",
+      "publisher": "Internal Medicine (日本内科学会)",
+      "kind": "primary",
+      "points": "日本の101例の後方視的研究。6.0g以上摂取または血中濃度200μg/mL以上の7例が心停止、3例死亡。2015年福岡大学の死亡例報告の経緯を支持する。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Intralipid and haemodialysis in caffeine overdose",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7232395/",
+      "publisher": "BMJ Case Reports",
+      "kind": "primary",
+      "points": "20g摂取の重症例。致死的血中濃度80mg/L、1〜2g以上で有意な毒性、5g以上で致死的、5g超はICU管理、血液透析・静注脂肪乳剤・マグネシウムの有効性、人工呼吸管理下のアシドーシス顕在化を支持する。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Use of Extracorporeal Therapies to Treat Severe Caffeine Poisoning",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12817152/",
+      "publisher": "Journal of Clinical Medicine (MDPI)",
+      "kind": "primary",
+      "points": "日本の5年間後方視的研究。血液透析を含む体外式血液浄化が日本で推進されつつあること、血中濃度140mg/L以上を透析導入基準とする報告、予後改善効果は未確立であることを支持する。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Successful Use of Continuous Veno-Venous Haemodialysis in a Case of Potential Lethal Caffeine Intoxication",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9961704/",
+      "publisher": "Journal of Clinical Medicine (MDPI)",
+      "kind": "primary",
+      "points": "10g摂取例へのCVVHD使用。カフェインの透析適性（蛋白結合率17〜36%、分布容積0.61 L/kg）と、テオフィリンに対するEXTRIP推奨（間欠的血液透析が優先、CRRTは代替）を支持する。"
+    },
+    {
+      "id": "SRC10",
+      "title": "Position Paper: Single-Dose Activated Charcoal",
+      "url": "https://www.clintox.org/wp-content/uploads/2016/04/Position-Statement-Single-Dose-Activated-Charcoal.pdf",
+      "publisher": "American Academy of Clinical Toxicology; European Association of Poisons Centres and Clinical Toxicologists",
+      "kind": "society",
+      "points": "活性炭はルーチン投与せず、摂取後1時間以内の投与が最も有効で、気道が確保されていない場合は禁忌であることを支持する。"
+    },
+    {
+      "id": "SRC11",
+      "title": "Position statement: gastric lavage",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9482426/",
+      "publisher": "American Academy of Clinical Toxicology; European Association of Poisons Centres and Clinical Toxicologists",
+      "kind": "society",
+      "points": "胃洗浄はルーチンに行うべきではなく、生命を脅かす量を摂取後60分以内に処置できる場合にのみ検討し、気道反射が失われた患者では挿管なしには禁忌であることを支持する。"
+    },
+    {
+      "id": "SRC12",
+      "title": "ラクテック注 添付文書（乳酸リンゲル液）",
+      "url": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/180079_3319534A4046_1_05",
+      "publisher": "医薬品医療機器総合機構 (PMDA)",
+      "kind": "official",
+      "points": "乳酸リンゲル液の電解質濃度（Na 130、K 4、Ca 3、Cl 109、L-乳酸28 mEq/L）と、細胞外液の補給・補正という効能を支持する。"
+    }
+  ],
+  "researchedBy": "Muse survey (wave37)",
+  "researchedAt": "",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

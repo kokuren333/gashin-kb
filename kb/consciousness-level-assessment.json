@@ -1,0 +1,261 @@
+{
+  "conceptId": "consciousness-level-assessment",
+  "nameJa": "意識レベル評価",
+  "nameEn": "Consciousness Level Assessment",
+  "questionIds": [
+    "medical-111-C-026",
+    "medical-118-E-041"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "GCSの構成",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "Glasgow Coma Scale（GCS）は、定められた刺激に対する反応から意識障害の程度を評価する尺度であり、開眼（E）、言語反応（V）、最良運動反応（M）の3項目で構成される。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "各項目は独立して記載し、E・V・Mのすべてを評価できる場合の合計点は3〜15点である。合計点だけでなく、E、V、Mの内訳を示すことが重要であり、1項目でも評価不能（NT）なら合計点は報告せず、評価できた各項目と評価不能の理由を記録する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "GCS各項目の採点基準",
+      "statements": [
+        {
+          "id": "C3",
+          "text": "開眼（E）は、自発開眼4点、呼びかけ・音声刺激で開眼3点、指先への圧刺激で開眼2点、その項目の評価を妨げる因子がなく、評価しても開眼が得られない場合に1点である。局所因子で閉眼している場合は1点ではなくNTとする。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "言語反応（V）は、見当識良好5点、見当識障害はあるが会話が成立する混乱した会話4点、理解可能な単語のみ3点、うなり声・呻吟などの音声のみ2点、その項目の評価を妨げる因子がなく、評価しても音声反応が得られない場合に1点である。挿管などで言語反応を評価できない場合は1点ではなくNTとする。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "最良運動反応（M）は、命令に従う6点、頭頸部への刺激に対して手が鎖骨より上に達する局在反応5点、正常屈曲4点、異常屈曲3点、伸展2点、その項目の評価を妨げる因子がなく、評価しても運動反応が得られない場合に1点である。麻痺などで運動反応を評価できない場合は1点ではなくNTとする。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "GCSは各項目で観察された最良の反応を採用する。挿管、麻痺、顔面外傷など反応を制限する要因がある場合は、該当項目を単純に最低点として扱わず、評価不能（NT）などの制限を明記する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "medical-111-C-026では、自発開眼はないが呼びかけで開眼するためE3、簡単な質問に返答できるが内容が混乱しているためV4、手の挙上などの簡単な命令に応じるためM6であり、GCSはE3V4M6、合計13点となる。正答はdである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "medical-118-E-041では、自発開眼はなく呼びかけで開眼するためE3、痛み刺激でうなり声を出すが発語がないためV2、痛み刺激に対して刺激部位を払いのける局在反応を示すためM5であり、GCSはE3V2M5、合計10点となる。正答はdである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "症例での判定上の要点",
+      "statements": [
+        {
+          "id": "C9",
+          "text": "呼びかけで開眼する反応はE3であり、痛み刺激で初めて開眼するE2や、自発開眼のE4とは区別する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "混乱していても会話が成立する言語反応はV4であり、理解可能な単語しか出ない場合のV3や、うなり声・呻吟のみのV2とは区別する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "命令に従える場合はM6である。痛み刺激に対して刺激部位へ手を向けて払いのける局在反応はM5であり、単なる四肢の引っ込め（正常屈曲）はM4である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "標準化した評価では、E2の評価に指先への圧刺激を用い、M5は頭頸部への刺激に対して手が鎖骨より上に達することで判定する。胸骨を指関節でこする刺激は、打撲を生じ得て反応の解釈も難しいため強く避ける。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "成人および5歳を超える小児では提示した通常の採点基準を適用できるが、乳幼児・年少児では発達段階上、見当識良好や命令に従う反応を通常の方法で評価できないため、小児用GCS（発達段階に応じた言語・運動反応）を用いる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "E3とE2・E4の対比",
+      "points": "呼びかけ・音声刺激で開眼するのはE3。痛みなどの圧刺激でのみ開眼するのはE2、自発開眼はE4である。第111回では呼びかけで開眼するためE3、第118回でも呼びかけで開眼するためE3となる。",
+      "sourceIds": [
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "V4とV2・V3・V5の対比",
+      "points": "見当識は障害されているが会話が成立する混乱した会話はV4。うなり声・呻吟のみはV2、理解可能な単語のみはV3、氏名・場所・日付を正しく答える見当識良好はV5である。第111回は混乱した返答のためV4、第118回は発語がなくうなり声のみのためV2となる。",
+      "sourceIds": [
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "M5とM4・M6の対比",
+      "points": "刺激部位を払いのけるように手を刺激部位へ向ける局在反応はM5。命令に従うのはM6、痛み刺激から四肢を単に引っ込める正常屈曲はM4である。第111回は命令に従うためM6、第118回は痛み刺激を払いのける局在反応のためM5となる。",
+      "sourceIds": [
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "1点とNT（評価不能）の対比",
+      "points": "E1・V1・M1は、その項目の評価を妨げる因子がなく、標準化した評価を実施しても反応が得られない場合に限る。閉眼の局所因子、挿管・気管切開による発語不能、麻痺などで評価できない場合は1点とせずNTと記載し、合計点も報告しない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "成人用GCSと小児用GCSの対比",
+      "points": "成人および5歳を超える小児では通常のE・V・M基準を適用できる。一方、乳幼児・年少児では発達上、見当識良好や命令反応を通常の方法で評価できず、小児用GCSの発達段階別反応を用いるため、成人用の点数をそのまま当てはめない。",
+      "sourceIds": [
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "標準刺激と非推奨刺激の対比",
+      "points": "E2では指先への圧刺激、M5では頭頸部への刺激に対する手の鎖骨より上への到達を用いる。胸骨を指関節でこする刺激は打撲と解釈困難のため避ける。",
+      "sourceIds": [
+        "SRC3",
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "合計点と内訳の対比",
+      "points": "GCSはE、V、Mを別々に採点して記載し、3項目すべてが評価可能な場合にその合計を算出する。E3V4M6は13点、E3V2M5は10点であり、選択肢では構成要素のいずれかを取り違えた組合せが誤りとなる。1項目でもNTなら合計点は報告しない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3",
+        "SRC6"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "GCSはTeasdaleとJennettが1974年に報告した尺度で、E・V・Mの基本的な採点構造は第111〜120回（2017〜2026年頃）および現在も変わっていない（出典: SRC2）。",
+    "第111回のE3V4M6および第118回のE3V2M5は、各設問で提示された反応を現行の評価基準に当てはめても同じ点数になる。第111回の公式正答はD、第118回の公式正答もDである（出典: SRC3、SRC4、SRC5）。",
+    "1974年原著では刺激方法の詳細が十分に規定されていなかったが、その後、指先・僧帽筋・眼窩上切痕などの刺激部位が記述され、2014〜2015年の構造化評価資料で刺激手順、最良反応、評価妨害因子、3項目を合計点より重視する報告方法が整理された（出典: SRC2、SRC3、SRC7）。したがって、出題年による今回の反応点の差はないが、手順の標準化には時代差がある。",
+    "日本の最新診療ガイドライン本文でGCS採点表そのものを確認できる一次ページは、今回のシェル調査では特定できなかった。そのため、採点基準・NT・小児評価・標準刺激に関する主張は、原著論文およびGCS公式資料の範囲に限定した（出典: SRC2、SRC3、SRC6、SRC7）。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "The Glasgow Coma Scale",
+      "url": "https://glasgowcomascale.org/what-is-gcs/",
+      "publisher": "Institute of Neurological Sciences, NHS Greater Glasgow and Clyde / Royal College of Physicians and Surgeons of Glasgow",
+      "kind": "official",
+      "points": "GCSの目的、E・V・Mの構成、合計点の考え方、意識反応の評価法を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Assessment of coma and impaired consciousness. A practical scale",
+      "url": "https://doi.org/10.1016/S0140-6736(74)91639-0",
+      "publisher": "The Lancet; Teasdale G, Jennett B.",
+      "kind": "primary",
+      "points": "1974年に報告されたGCS原著論文であり、意識障害を開眼・言語・運動反応で評価する基本概念を支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Glasgow Coma Scale: Do it this way",
+      "url": "https://glasgowcomascale.org/downloads/GCS-Assessment-Aid-English.pdf?v=3",
+      "publisher": "Institute of Neurological Sciences, NHS Greater Glasgow and Clyde / Sir Graham Teasdale",
+      "kind": "official",
+      "points": "E1〜E4、V1〜V5、M1〜M6の具体的基準、音声刺激・圧刺激、混乱した会話、うなり声、命令反応、局在反応、正常屈曲、最良反応および評価不能因子を支持する。GCS公式資料としての一次ページである。"
+    },
+    {
+      "id": "SRC4",
+      "title": "第111回医師国家試験 正答値表",
+      "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-01seitou.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "C026の公式正答がDであることを支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "第118回医師国家試験 正答値表",
+      "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-01seitou.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "E041の公式正答がDであることを支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Frequently Asked Questions: missing information and paediatric Glasgow Coma Scale",
+      "url": "https://www.glasgowcomascale.org/faq/",
+      "publisher": "Institute of Neurological Sciences, NHS Greater Glasgow and Clyde / Royal College of Physicians and Surgeons of Glasgow",
+      "kind": "official",
+      "points": "評価妨害因子、NTの記録、NT時に合計点を報告しない扱い、5歳超では通常尺度を適用し、年少児・乳幼児では発達段階に応じた小児用GCSを用いることを支持する。"
+    },
+    {
+      "id": "SRC7",
+      "title": "GCS Aid: Structured Assessment",
+      "url": "https://www.glasgowcomascale.org/gcs-aid/",
+      "publisher": "Institute of Neurological Sciences, NHS Greater Glasgow and Clyde / Royal College of Physicians and Surgeons of Glasgow",
+      "kind": "official",
+      "points": "1974年原著後の刺激方法の標準化、構造化評価、指先圧刺激、頭頸部刺激、鎖骨より上への局在反応、胸骨摩擦を避けることを支持する。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-10",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

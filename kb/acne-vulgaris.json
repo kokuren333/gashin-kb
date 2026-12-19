@@ -1,0 +1,527 @@
+{
+  "conceptId": "acne-vulgaris",
+  "nameJa": "尋常性痤瘡",
+  "nameEn": "Acne vulgaris",
+  "questionIds": [
+    "medical-118-D-021"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・分類",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "尋常性痤瘡は毛包脂腺系を場とする慢性炎症性疾患で、面皰を初発疹とし、紅色丘疹・膿疱、さらに囊腫・硬結を生じ、炎症後に瘢痕を残すことがある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "面皰は皮脂分泌の増加と毛包漏斗部の角化亢進による皮脂の毛包内貯留で、毛孔が閉鎖した閉鎖面皰（白色面皰）と毛孔が開大した開放面皰（黒色面皰）に分けられる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "尋常性痤瘡は思春期以降に発症し、顔面・胸背部に好発する。日本では90％以上の人が経験する疾患である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "炎症性皮疹は紅色丘疹と膿疱を包含し、直径5 mmを超える丘疹を結節と呼ぶことがある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "重症度は片顔の炎症性皮疹数で判定し、軽症は5個以下、中等症は6個以上20個以下、重症は21個以上50個以下、最重症は51個以上とされる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathogenesis",
+      "title": "病因・増悪因子",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "病因は皮脂分泌の亢進、毛包漏斗部の角化異常、面皰内でのCutibacterium acnesの増殖とそれに続く炎症が複雑に関与する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "面皰に先行する病理学的変化として微小面皰があり、臨床症状がなくても皮疹の周囲に存在するため、微小面皰に対する治療を継続する維持療法が求められる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "アンドロゲンによる皮脂分泌の亢進が病態に関与し、成人女性ではホルモン療法が治療選択肢の一つとなる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "食事と痤瘡の関連は示唆されるが、特定の食事制限を推奨する十分な根拠はなく、米国ガイドラインでも食事介入の推奨は限定的である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "精神的ストレスによる増悪は症例でしばしば訴えられるが、ガイドラインで確立した増悪因子としては確認できていないため未確認とする [?]。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical",
+      "title": "臨床像・経過",
+      "statements": [
+        {
+          "id": "C11",
+          "text": "尋常性痤瘡は軽快と増悪を繰り返す慢性再発性の経過をとり、思春期から青年期にかけて長期にわたることがある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "炎症を伴う結節・囊腫は強い炎症と疼痛を伴うことがある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "軽症の皮疹でも瘢痕を残しうるため、早期の積極的な治療により瘢痕の予防が目指される。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "尋常性痤瘡は生活の質を低下させ、中高生ではいじめの原因にもなりうる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "女性では月経前に増悪することがある [?]。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断・検査",
+      "statements": [
+        {
+          "id": "C16",
+          "text": "診断は面皰と炎症性皮疹の形態と分布に基づく臨床診断であり、通常は特別な検査を要しない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "面皰の存在が酒皶や酒皶様皮膚炎との鑑別の鍵となる。面皰を伴わない丘疹・膿疱は酒皶を示唆する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "多毛・月経不順などの男性化徴候がある場合には内分泌検査を検討する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "尋常性狼瘡など肉芽腫性疾患が疑われる場合は、ツベルクリン反応や皮膚生検による組織学的評価が診断に用いられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "management",
+      "title": "治療：外用療法",
+      "statements": [
+        {
+          "id": "C20",
+          "text": "面皰および炎症性皮疹にアダパレン0.1％ゲルが強く推奨される（推奨度A）。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "面皰および炎症性皮疹に過酸化ベンゾイル2.5％ゲルが強く推奨され、アダパレン0.1％／過酸化ベンゾイル2.5％配合ゲルも強く推奨される（推奨度A）。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "炎症性皮疹に外用抗菌薬（クリンダマイシン、ナジフロキサシン、オゼノキサシン）が強く推奨されるが、単独の長期使用は薬剤耐性C. acnesの誘導を招くため、過酸化ベンゾイルとの併用が求められる。面皰のみには外用抗菌薬は推奨されない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "炎症性皮疹にステロイド外用は推奨されない（推奨度C2）。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "management",
+      "title": "治療：内服・全身・維持療法",
+      "statements": [
+        {
+          "id": "C24",
+          "text": "炎症性皮疹に内服抗菌薬が強く推奨され、ドキシサイクリン内服が強く推奨される（推奨度A）。ミノサイクリンは副作用を考慮し推奨度A＊とされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "急性炎症期の治療期間は最大3か月間を目安とし、その後維持期の治療へ移行する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "炎症軽快後の寛解維持にアダパレン0.1％ゲルおよび過酸化ベンゾイル2.5％ゲル（単剤または配合ゲル）が強く推奨される（推奨度A）。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "炎症を伴う囊腫・硬結には内服抗菌薬が選択肢の一つとされ、囊腫内へのステロイド局所注射が推奨される（推奨度B）。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "成人女性の中等症から重症の痤瘡では、低用量エストロゲン・プロゲスチン配合薬やスピロノラクトンが条件付きで推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "differential",
+      "title": "鑑別疾患",
+      "statements": [
+        {
+          "id": "C29",
+          "text": "酒皶は主として中高年の顔面に生じる慢性炎症性疾患で、紅斑と毛細血管拡張、火照り感を主体とし、丘疹膿疱型でも面皰を伴わない点で痤瘡と区別される。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "酒皶様皮膚炎（ステロイド酒皶）は、顔面へのステロイド外用を数週間続けた後に生じる紅斑・丘疹・膿疱で、灼熱感や瘙痒を伴い、中止により反跳性増悪をきたす。面皰を伴わない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC7",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "脂漏性皮膚炎は脂腺の多い部位に生じる紅斑上の脂性・黄色調の鱗屑を特徴とし、鼻唇溝・眉毛・頭皮に好発し、瘙痒や灼熱感を伴う。面皰はみられない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "結節性痒疹は6週間以上続く強い瘙痒と、掻破可能な四肢伸側・体幹の対称性の硬い結節を特徴とし、顔面はまれにしか侵されない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "尋常性狼瘡は皮膚結核の慢性型で、鼻・頬など顔面に好発する赤褐色の斑で、硝子圧診でリンゴゼリー様結節を示し、中心部の萎縮・瘢痕を伴いながら数年かけて緩徐に拡大する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC9"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "尋常性痤瘡は面皰を初発疹とし、紅色丘疹・膿疱を生じる。酒皶は中高年の顔面に生じ、紅斑・毛細血管拡張・火照り感を主体とし、丘疹膿疱型でも面皰を伴わない。面皰の有無が両者の最も重要な鑑別点である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC10"
+      ],
+      "topic": "尋常性痤瘡と酒皶"
+    },
+    {
+      "points": "酒皶様皮膚炎（ステロイド酒皶）は顔面へのステロイド外用を数週間続けた後に生じる紅斑・丘疹・膿疱で、灼熱感や瘙痒を伴い、中止で反跳性増悪をきたす。尋常性痤瘡はステロイド使用歴がなく、面皰を伴う点で区別される。本問の症例は副腎皮質ステロイド外用薬を使用していない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC7"
+      ],
+      "topic": "尋常性痤瘡と酒皶様皮膚炎"
+    },
+    {
+      "points": "脂漏性皮膚炎は脂腺の多い部位の紅斑上に脂性・黄色調の鱗屑を生じ、鼻唇溝・眉毛・頭皮に好発し、瘙痒や灼熱感を伴う。尋常性痤瘡は鱗屑を伴わず、面皰と炎症性丘疹・膿疱を特徴とする。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ],
+      "topic": "尋常性痤瘡と脂漏性皮膚炎"
+    },
+    {
+      "points": "結節性痒疹は6週間以上続く強い瘙痒と、掻破可能な四肢伸側・体幹の対称性の硬い結節を特徴とし、顔面はまれにしか侵されない。尋常性痤瘡では強い瘙痒は通常みられず、顔面の面皰と炎症性皮疹が主体である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ],
+      "topic": "尋常性痤瘡と結節性痒疹"
+    },
+    {
+      "points": "尋常性狼瘡は皮膚結核の慢性型で、顔面の赤褐色斑が硝子圧診でリンゴゼリー様結節を示し、中心部の萎縮・瘢痕を伴いながら数年かけて緩徐に拡大する。尋常性痤瘡は軽快と増悪を繰り返す再発性経過で、面皰と炎症性丘疹・膿疱を生じる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC9"
+      ],
+      "topic": "尋常性痤瘡と尋常性狼瘡"
+    },
+    {
+      "points": "アダパレンはレチノイド様作用で毛包漏斗部の角化異常を是正し、面皰を主標的とする。過酸化ベンゾイルは面皰に対する作用に加え、Cutibacterium acnesに対する抗菌作用をもち、耐性菌を誘導しない。両者の配合ゲルは中等症から重症の炎症性皮疹に強く推奨される。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "アダパレンと過酸化ベンゾイル"
+    },
+    {
+      "points": "外用抗菌薬は炎症性皮疹に強く推奨されるが、単独の長期使用は薬剤耐性C. acnesの誘導を招くため、過酸化ベンゾイルとの併用が求められる。面皰のみには外用抗菌薬は推奨されない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "外用抗菌薬の単独使用と併用"
+    },
+    {
+      "points": "急性炎症期は炎症性皮疹を主体とする時期で、治療期間は最大3か月間を目安として維持期へ移行する。維持期は炎症軽快後の面皰・微小面皰を主体とする時期で、アダパレンや過酸化ベンゾイルによる維持療法を継続し、再発を防ぐ。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "急性炎症期と維持期"
+    },
+    {
+      "points": "イソトレチノインは米国ガイドラインで重症例や瘢痕を伴う例、標準治療に抵抗する例に強く推奨される。一方、日本では未承認薬であり、日本皮膚科学会ガイドラインでは現時点での推奨は困難として採用されていない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "イソトレチノインの日米の位置づけ"
+    },
+    {
+      "points": "ステロイド外用は尋常性痤瘡の炎症性皮疹には推奨されない（推奨度C2）。一方、顔面へのステロイド外用は酒皶様皮膚炎（ステロイド酒皶）の原因となり、紅斑・丘疹・膿疱と中止後の反跳性増悪をきたす。",
+      "sourceIds": [
+        "SRC1",
+        "SRC7"
+      ],
+      "topic": "ステロイド外用：痤瘡では推奨せず、酒皶様皮膚炎では原因"
+    },
+    {
+      "points": "面皰にはアダパレンと過酸化ベンゾイルが強く推奨されるが、外用抗菌薬は推奨されない。炎症性皮疹にはアダパレン・過酸化ベンゾイルに加え、外用抗菌薬や内服抗菌薬が強く推奨される。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "面皰と炎症性皮疹の治療の違い"
+    },
+    {
+      "points": "食事と痤瘡の関連は示唆されるが、特定の食事制限を推奨する十分な根拠はなく、米国ガイドラインでも食事介入の推奨は限定的である。精神的ストレスによる増悪も症例で訴えられるが、ガイドラインで確立した増悪因子としては確認できていないため未確認とする。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "食事・ストレスと痤瘡"
+    },
+    {
+      "points": "炎症を伴う囊腫・硬結には内服抗菌薬が選択肢の一つとされ、囊腫内へのステロイド局所注射が推奨される（推奨度B）。米国ガイドラインでも、大きな痤瘡病変への病変内ステロイド注射が良好な診療として挙げられている。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "囊腫・硬結への局所注射と内服抗菌薬"
+    },
+    {
+      "points": "酒皶様皮膚炎は口囲皮膚炎（periorificial dermatitis）と同一のスペクトラムに位置づけられ、口唇の vermilion 直近の皮膚が侵されないことが特徴である。面皰・囊腫・結節を伴わない点で尋常性痤瘡と区別される。",
+      "sourceIds": [
+        "SRC7",
+        "SRC8"
+      ],
+      "topic": "酒皶様皮膚炎と口囲皮膚炎"
+    }
+  ],
+  "eraConsiderations": [
+    "第118回医師国家試験（2024年施行）の出題であり、日本皮膚科学会「尋常性痤瘡・酒皶治療ガイドライン 2023」と米国皮膚科学会「Guidelines of care for the management of acne vulgaris」2024年版が現行の標準である。",
+    "イソトレチノインは日本では未承認であり、日本皮膚科学会ガイドラインでは採用されていない。米国では重症例などに強く推奨される。",
+    "月経前の増悪と精神的ストレスによる増悪は症例文に記載されているが、本KBで用いたガイドライン本文では確立した記載を確認できていないため、該当する記述には [?] を付けて未確認と明記した。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "尋常性痤瘡・酒皶治療ガイドライン 2023",
+      "url": "https://www.dermatol.or.jp/uploads/uploads/files/guideline/zasou2023.pdf",
+      "publisher": "日本皮膚科学会（日本皮膚科学会雑誌 133(3):407-450, 2023）",
+      "kind": "guideline",
+      "points": "尋常性痤瘡の定義（面皰を初発疹とし紅色丘疹・膿疱・囊腫・硬結を生じる慢性炎症性疾患）、面皰の分類、90％以上が経験すること、瘢痕予防とQOL低下、重症度判定基準（片顔の炎症性皮疹数）、微小面皰と維持療法、急性炎症期は最大3か月間、CQ1〜CQ6・CQ18〜CQ21（アダパレン・過酸化ベンゾイル・配合ゲル・外用抗菌薬の推奨度A）、CQ10（ステロイド外用はC2で推奨しない）、CQ11（ドキシサイクリンA・ミノサイクリンA＊）、CQ26（囊腫内ステロイド局所注射B）、CQ27〜CQ29（維持療法A）、未承認薬は採用しないこと、酒皶の定義（面皰を伴わない）を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Guidelines of care for the management of acne vulgaris (2024 update)",
+      "url": "https://www.jaad.org/article/S0190-9622(23)03389-3/fulltext",
+      "publisher": "American Academy of Dermatology (J Am Acad Dermatol 2024;90:1006.e1-1006.e30)",
+      "kind": "guideline",
+      "points": "ベンゾイルペルオキシド・外用レチノイド・外用抗菌薬と経口ドキシサイクリンの強い推奨、重症・瘢痕・標準治療抵抗例への経口イソトレチノインの強い推奨、低用量エストロゲン・プロゲスチン配合薬とスピロノラクトンの条件付き推奨、全身抗菌薬の使用制限と外用療法との併用、大きな痤瘡病変への病変内ステロイド注射、食事介入の根拠の限界を支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Guidelines of care for the management of acne vulgaris",
+      "url": "https://www.jaad.org/article/S0190-9622(15)02614-6/fulltext",
+      "publisher": "American Academy of Dermatology (J Am Acad Dermatol 2016;74:945-973)",
+      "kind": "guideline",
+      "points": "痤瘡の重症度分類、微生物学的検査と内分泌検査の位置づけ、外用・全身療法のエビデンスレビュー、食事と痤瘡の関連の限定的な根拠を支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Standard Treatments and Skin Care for the Patients with Acne Vulgaris",
+      "url": "https://www.jstage.jst.go.jp/article/koshohin/47/3/47_470308/_article/-char/en",
+      "publisher": "J-STAGE（日本化粧品技術者会誌）",
+      "kind": "review",
+      "points": "痤瘡の原発疹は面皰であり、毛包漏斗部の閉塞と皮脂分泌の増加、面皰内でのC. acnesの増加とそれに続く炎症が紅色丘疹・膿疱・囊腫を生じること、アダパレン・過酸化ベンゾイル・抗菌薬の併用療法が日本ガイドラインで強く推奨されること、スキンケアの重要性を支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Nodular prurigo",
+      "url": "https://dermnetnz.org/topics/nodular-prurigo",
+      "publisher": "DermNet (New Zealand Dermatological Society)",
+      "kind": "review",
+      "points": "結節性痒疹は強い瘙痒を伴う硬い結節・丘疹が対称性に四肢伸側・体幹に分布し、顔面・手掌・足底はまれにしか侵されないこと、蝶形サイン（肩甲骨間の上背部中央の sparing）、掻破による苔癬化・痂皮・潰瘍、診断は臨床像によることを支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Seborrheic Dermatitis",
+      "url": "https://www.statpearls.com/articlelibrary/viewarticle/28811/",
+      "publisher": "StatPearls Publishing (NCBI Bookshelf NBK551707)",
+      "kind": "review",
+      "points": "脂漏性皮膚炎は脂腺の多い部位に生じる丘疹落屑性炎症性皮膚疾患で、紅斑上に脂性・黄色調の鱗屑を伴い、頭皮・顔面（鼻唇溝・眉毛）・体幹に分布し、瘙痒や灼熱感を伴い、慢性再発性であること、Malassezia属の関与を支持する。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Steroid rosacea",
+      "url": "https://dermnetnz.org/topics/steroid-rosacea",
+      "publisher": "DermNet (New Zealand Dermatological Society)",
+      "kind": "review",
+      "points": "ステロイド酒皶は顔面への強力なステロイド外用またはその中止により生じる酒皶様の病態で、数週間の外用後に紅斑・丘疹・膿疱が生じ、灼熱感・瘙痒・毛細血管拡張を伴い、中止により反跳性増悪をきたすことを支持する。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Perioral dermatitis",
+      "url": "https://dermnetnz.org/cme/follicular/perioral-dermatitis",
+      "publisher": "DermNet (New Zealand Dermatological Society)",
+      "kind": "review",
+      "points": "口囲皮膚炎は口・鼻・眼周囲の小丘疹と紅斑を特徴とし、面皰・囊腫・結節を伴わず、口唇の vermilion 直近が侵されないこと、ステロイド外用が誘因となり中止で増悪すること、尋常性痤瘡や酒皶との鑑別点を支持する。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Tuberculosis cutis luposa (Lupus vulgaris)",
+      "url": "https://www.altmeyers.org/en/dermatology/tuberculosis-cutis-luposa-121497",
+      "publisher": "Altmeyers Encyclopedia (Department of Dermatology)",
+      "kind": "review",
+      "points": "尋常性狼瘡は皮膚結核の最も頻度の高い型で、顔面（鼻・頬・耳・口唇）に好発し、赤褐色の斑が硝子圧診でリンゴゼリー様結節を示し、中心部の萎縮・瘢痕を伴いながら数か月から数年かけて緩徐に拡大すること、組織学的に類上皮細胞肉芽腫とLanghans型巨細胞を認めることを支持する。"
+    },
+    {
+      "id": "SRC10",
+      "title": "Rosacea",
+      "url": "https://dermnetnz.org/cme/follicular/rosacea-cme",
+      "publisher": "DermNet (New Zealand Dermatological Society)",
+      "kind": "review",
+      "points": "酒皶は顔面中央の紅斑、無症状のドーム状炎症性丘疹と表在性膿疱を特徴とし、面皰・囊腫・結節を伴わないこと、火照り・毛細血管拡張・眼瞼炎を伴うこと、鼻瘤を生じうることを支持する。"
+    }
+  ],
+  "researchedBy": "Muse survey (wave51)",
+  "researchedAt": "",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

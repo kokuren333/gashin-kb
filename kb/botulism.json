@@ -1,0 +1,548 @@
+{
+  "conceptId": "botulism",
+  "nameJa": "ボツリヌス症",
+  "nameEn": "Botulism",
+  "questionIds": [
+    "medical-113-C-009"
+  ],
+  "sections": [
+    {
+      "type": "definition_diagnosis",
+      "title": "定義・分類",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "ボツリヌス症はボツリヌス毒素による神経麻痺性の疾患で、症状の直接の原因は菌そのものではなく菌が産生した毒素である。食中毒型は食品中で作られた既成の毒素を摂取することで発症する中毒である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "原因菌は偏性嫌気性のグラム陽性桿菌Clostridium botulinumで、熱に強い芽胞を形成する。芽胞は土壌や河川・海水の泥砂など環境中に広く分布し、食品原材料への付着を完全に防ぐことは困難である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "ボツリヌス毒素はA〜Gの7型に分類され、ヒトの食中毒を起こすのは主にA・B・E型とまれにF型である。C・D型は主に動物や鳥類のボツリヌス症を起こす。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "病型には食中毒型のほか、乳児ボツリヌス症、創傷ボツリヌス症、吸入型、医原性ボツリヌス症などがある。ヒトからヒトへの感染は起こらない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態・毒素の作用",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "ボツリヌス毒素は神経筋接合部のシナプス前神経終末に結合し、アセチルコリンの放出を阻害することで弛緩性麻痺を起こす。毒素はSNARE蛋白質を切断する亜鉛依存性メタロプロテアーゼである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "毒素の神経終末への結合は不可逆的で、回復には新しい神経終末の再生が必要であり、抗毒素投与後も回復に数週間から数か月を要する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "ボツリヌス毒素は自然界の毒素の中でも最強の毒力があるとされ、ごく微量で発症しうる。致死量は体重1kgあたり数ナノグラムのオーダーとされる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "毒素は熱に不安定な蛋白質で、80℃30分間または100℃数分間の加熱で失活する。これに対し芽胞は100℃の煮沸でも数時間生き残るほど熱に強い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "growth_conditions",
+      "title": "増殖条件・食品中の動態",
+      "statements": [
+        {
+          "id": "C9",
+          "text": "C. botulinumは偏性嫌気性菌で、酸素が極めて少ない低酸化還元電位の条件下でのみ芽胞の発芽と菌の増殖が起こり、毒素が産生される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "芽胞を完全に死滅させるには120℃4分間以上の加熱が必要である。容器包装詰加圧加熱殺菌食品（レトルトパウチ食品）や大部分の缶詰はこの加熱が行われているため常温保存が可能である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "pH 4.6以下では芽胞の発芽と菌の増殖は起こらず、毒素も作られない。ただし低pHはすでに作られた毒素を分解しないため、酸性化は予防にはなっても既成毒素の解毒にはならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "増殖最低温度はタンパク分解性菌で10℃、非タンパク分解性菌で3.3℃であり、20℃は十分に増殖可能な温度域である。保存は3℃未満の冷蔵または−18℃以下の冷凍が推奨される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "真空保存は食品中の酸素を除去して嫌気性環境を作るため、むしろC. botulinumの増殖と毒素産生を助ける。低酸素包装のすぐに食べられる食品はボツリヌス食中毒の原因となりやすい。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "紫外線照射は表面殺菌にしか有効でなく、固体や不透明な食品の内部まで届かないため、食品内部に存在する芽胞や毒素を不活化する手段にはならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical_features",
+      "title": "症状・臨床像",
+      "statements": [
+        {
+          "id": "C15",
+          "text": "食中毒型の潜伏期は通常12〜36時間で、範囲は4時間から8日である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "初期症状は著明な疲労感・脱力感・めまいで、次いで霧視・複視、口渇、嚥下困難、構音障害が現れる。嘔吐・下痢・便秘・腹部膨満を伴うこともある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "特徴は対称性・下行性の弛緩性麻痺で、必ず脳神経から始まり、頸部・上肢へ、次いで呼吸筋・下肢へ進む。重症では呼吸筋麻痺による呼吸不全に至る。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "発熱はなく、意識は清明で、感覚障害を伴わない。この組合せがギラン・バレー症候群や重症筋無力症、脳卒中との鑑別点となる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "自律神経症状として口渇、瞳孔散大・対光反射減弱、便秘、尿閉などがみられる。眼瞼下垂や眼球運動障害などの脳神経症状も早期から現れる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "致死率は5〜10%で、早期の診断と抗毒素の早期投与および呼吸管理が行われなければ死亡率は高い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "special_forms",
+      "title": "乳児・創傷ボツリヌス症",
+      "statements": [
+        {
+          "id": "C21",
+          "text": "乳児ボツリヌス症は1歳未満、多くは生後6か月未満の乳児に起こり、摂取した芽胞が未熟な腸内環境で発芽・増殖して毒素を産生する。成人では腸内細菌叢が発芽を防ぐ。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "乳児ボツリヌス症の症状は頑固な便秘、哺乳力低下、泣き声の減弱、顔面無表情、全身の筋力低下などで、重症では呼吸困難に至る。蜂蜜が代表的な感染源のため、1歳未満の乳児に蜂蜜を与えてはならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "創傷ボツリヌス症は芽胞が創傷に入り嫌気性環境で増殖して毒素を産生するもので、症状出現まで2週間程度かかることがある。薬物注射との関連が知られている。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "乳児ボツリヌス症ではヒト由来ボツリヌス免疫グロブリンが、1歳以上の患者ではウマ由来7価抗毒素が用いられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断",
+      "statements": [
+        {
+          "id": "C25",
+          "text": "診断は臨床像から疑い、血清・便・食品中の毒素の証明、または便・創傷・食品からのC. botulinumの培養で確定する。検査結果を待たずに臨床診断で治療を開始する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "誤診されやすく、ギラン・バレー症候群、重症筋無力症、脳卒中などと混同されることがある。下行性・対称性・脳神経先行・感覚温存という特徴が鑑別の手がかりになる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "ボツリヌス症は届出対象疾患であり、疑った場合は速やかに保健所へ連絡し、抗毒素の手配と検査を依頼する。検査結果が出るまで治療を待ってはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療・重症化",
+      "statements": [
+        {
+          "id": "C28",
+          "text": "治療の中心は抗毒素のできるだけ早期の投与と、呼吸管理を含む集中治療である。抗毒素は血中を循環する毒素を中和して麻痺の進行を止めるが、すでに生じた麻痺を回復させることはできない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "重症例では人工呼吸器による呼吸管理が数週間から数か月必要になることがある。回復には新しい神経終末の再生が必要で、生存者でも疲労感や息切れが長く残ることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "食中毒型と乳児ボツリヌス症では抗菌薬は不要であり、創傷ボツリヌス症でのみ創部のデブリードマンとともに抗菌薬が用いられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prevention_prognosis",
+      "title": "予防・食品の扱い",
+      "statements": [
+        {
+          "id": "C31",
+          "text": "予防の基本は、芽胞を死滅させる加圧加熱殺菌（120℃4分間以上）か、菌の増殖と毒素産生を抑える条件（低温・酸性・食塩・水分活性の低下）の組合せである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "毒素は食べる直前の十分な加熱で失活するため、疑わしい食品は食べる直前に80℃30分間（100℃なら1〜2分以上）加熱することが有効である。ただしこの加熱は芽胞を殺す方法ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "pH 4.6未満への酸性化は増殖を抑える有効な予防法だが、pH 8以上へのアルカリ性化は増殖可能なpH範囲（4.6〜9.0）の内側であり、予防にはならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C34",
+          "text": "家庭で缶詰・真空パック・びん詰めを作る場合は原材料を十分に洗浄し、加熱殺菌の温度と保存方法に注意する。膨張した容器や異臭のある食品は開封せずに廃棄する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "芽胞の死滅には120℃4分間以上の加圧加熱が必要だが、毒素は80℃30分間または100℃数分間の加熱で失活する。煮沸で毒素は壊れても芽胞は生き残る。",
+      "sourceIds": [
+        "SRC2",
+        "SRC6"
+      ],
+      "topic": "芽胞 vs 毒素の耐熱性"
+    },
+    {
+      "points": "100℃の煮沸では芽胞は数時間生き残るため、家庭の水浴缶詰では芽胞を殺すことはできない。工業的缶詰の基準は121℃のボツリヌスクック（加圧加熱）である。",
+      "sourceIds": [
+        "SRC5",
+        "SRC6"
+      ],
+      "topic": "120℃4分 vs 100℃煮沸"
+    },
+    {
+      "points": "真空保存は酸素を除去して嫌気環境を作り、C. botulinumの増殖を助けるのに対し、加圧加熱殺菌は芽胞そのものを死滅させる。真空にすること自体に殺菌効果はない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC7"
+      ],
+      "topic": "真空保存 vs 加圧加熱殺菌"
+    },
+    {
+      "points": "pH 4.6未満では芽胞の発芽・増殖が起こらないが、pH 8は増殖範囲（4.6〜9.0）の内側で予防にならない。酸性化が有効で、アルカリ性化は無効である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6",
+        "SRC7"
+      ],
+      "topic": "pH 4.6未満 vs pH 8以上"
+    },
+    {
+      "points": "20℃は増殖可能な温度域だが、3℃未満の冷蔵では非タンパク分解性菌の増殖最低温度（3.3℃）を下回るため増殖を抑えられる。20℃以下の保存というだけでは不十分である。",
+      "sourceIds": [
+        "SRC6",
+        "SRC2"
+      ],
+      "topic": "20℃保存 vs 3℃未満保存"
+    },
+    {
+      "points": "紫外線照射は表面にしか届かず食品内部の芽胞に無効だが、加熱は食品内部まで伝わり毒素を失活させ、高温加圧では芽胞も死滅させる。",
+      "sourceIds": [
+        "SRC8",
+        "SRC2"
+      ],
+      "topic": "紫外線照射 vs 加熱"
+    },
+    {
+      "points": "食中毒型は食品中の既成毒素の摂取による中毒だが、乳児ボツリヌス症は摂取した芽胞が腸管内で発芽・増殖して毒素を作る感染型である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "食中毒型 vs 乳児ボツリヌス症"
+    },
+    {
+      "points": "ボツリヌス症は下行性・対称性・脳神経先行・感覚温存・無熱が特徴で、ギラン・バレー症候群は上行性で感覚障害を伴うことが多く、重症筋無力症は日内変動と易疲労性が特徴である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "ボツリヌス症 vs ギラン・バレー症候群・重症筋無力症"
+    },
+    {
+      "points": "治療の中心は抗毒素で、食中毒型・乳児型では抗菌薬は不要であり、抗菌薬は創傷型でのみデブリードマンとともに用いられる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "抗毒素 vs 抗菌薬"
+    },
+    {
+      "points": "抗毒素は血中を循環する毒素を中和して麻痺の進行を止めるだけで、すでに生じた麻痺は回復させない。回復は新しい神経終末の再生により数週間から数か月かかる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3",
+        "SRC4"
+      ],
+      "topic": "抗毒素の限界 vs 回復の機序"
+    },
+    {
+      "points": "診断は臨床像から疑って検査結果を待たずに治療を開始し、血清・便・食品中の毒素の証明や菌培養による確定は後から行う。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "臨床診断 vs 検査確定"
+    },
+    {
+      "points": "市販の容器包装詰加圧加熱殺菌食品は120℃4分間以上の加熱済みで常温保存できるが、レトルトに類似した未加熱の容器包装詰食品は要冷蔵で期限内消費が必要である。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "市販レトルト食品 vs 家庭製・類似品"
+    },
+    {
+      "points": "容器の膨張や異臭はガス産生菌の増殖の徴候で、開封せず廃棄する。ただし毒素を産生してもガスを出さない菌株もあり、外観が正常でも安全とは限らない。",
+      "sourceIds": [
+        "SRC5",
+        "SRC2"
+      ],
+      "topic": "膨張した容器 vs 正常な容器"
+    },
+    {
+      "points": "調理済み真空パック食品は追加の管理策がなければ10日以内の保存が目安とされ、長期保存では非タンパク分解性菌が冷蔵温度でも増殖しうる。",
+      "sourceIds": [
+        "SRC7"
+      ],
+      "topic": "真空パック冷蔵食品の保存期間"
+    }
+  ],
+  "eraConsiderations": [
+    "第113回（2019年）の出題時点で、芽胞死滅に120℃4分間以上の加熱が必要なこと、pH 4.6未満での増殖抑制、毒素の熱不安定性はいずれも確立した知見であった。",
+    "WHOファクトシートは2023年に更新されたが、潜伏期12〜36時間、下行性弛緩性麻痺、抗毒素早期投与の方針は出題当時から変わっていない。",
+    "CDCの臨床概要は2026年に更新されたが、検査結果を待たない抗毒素投与、食中毒型・乳児型での抗菌薬不要、呼吸管理の方針は従来から維持されている。",
+    "1歳未満の乳児への蜂蜜回避は1987年の厚生省通知以来の日本の指導で、出題当時も現行であった。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Botulism (fact sheet)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/botulism",
+      "publisher": "World Health Organization",
+      "kind": "official",
+      "points": "下行性弛緩性麻痺、潜伏期12〜36時間（4時間〜8日）、pH 4.6未満で増殖せず、毒素は85℃5分以上で破壊、抗毒素早期投与、致死率5〜10%"
+    },
+    {
+      "id": "SRC2",
+      "title": "ボツリヌス菌｜「食品衛生の窓」東京都保健医療局",
+      "url": "https://www.hokeniryo1.metro.tokyo.lg.jp/shokuhin/micro/boturinu.html",
+      "publisher": "東京都保健医療局 健康安全研究センター",
+      "kind": "official",
+      "points": "芽胞は120℃4分間以上の加熱でなければ死滅しない、毒素は80℃30分間で失活、保存は3℃未満の冷蔵または−18℃以下の冷凍、1歳未満に蜂蜜を与えない"
+    },
+    {
+      "id": "SRC3",
+      "title": "Clinical Overview of Botulism",
+      "url": "https://www.cdc.gov/botulism/hcp/clinical-overview/index.html",
+      "publisher": "Centers for Disease Control and Prevention",
+      "kind": "official",
+      "points": "対称性下行性弛緩性麻痺・脳神経先行・感覚温存・無熱、検査を待たずに抗毒素投与、抗毒素は進行を止めるのみ、人工呼吸器が数週間〜数か月必要、届出疾患"
+    },
+    {
+      "id": "SRC4",
+      "title": "Botulism (StatPearls)",
+      "url": "https://www.statpearls.com/articlelibrary/viewarticle/18469",
+      "publisher": "StatPearls / NCBI Bookshelf",
+      "kind": "review",
+      "points": "SNARE切断によるアセチルコリン放出阻害、毒素型A〜G・ヒトはA/B/E/まれにF、回復は神経終末再生で数週間〜数か月、7価ウマ抗毒素と乳児用ヒト免疫グロブリン"
+    },
+    {
+      "id": "SRC5",
+      "title": "Rare but avoidable: questions and answers about botulism (FAQ, 12 November 2025)",
+      "url": "https://www.bf3r.de/cm/349/rare-but-avoidable-questions-and-answers-about-botulism.pdf",
+      "publisher": "German Federal Institute for Risk Assessment (BfR)",
+      "kind": "official",
+      "points": "ボツリヌスクック121℃3分、栄養型細胞は70℃以上で不活化、毒素は煮沸・80℃数分で不活化、膨張缶は開封せず廃棄、真空包装食品のリスク"
+    },
+    {
+      "id": "SRC6",
+      "title": "ボツリヌス菌による食中毒等について（平成9年7月10日）",
+      "url": "https://www.mhlw.go.jp/www1/houdou/0907/h0710-2.html",
+      "publisher": "厚生労働省（厚生省 食品衛生調査会食中毒部会）",
+      "kind": "official",
+      "points": "pH 4.6以下で発芽・増殖なし、増殖最低温度はタンパク分解性菌10℃・非タンパク分解性菌3.3℃、毒素は80℃30分または100℃1〜2分で不活化、芽胞は100℃数時間耐える、乳児ボツリヌス症と蜂蜜"
+    },
+    {
+      "id": "SRC7",
+      "title": "Guidance on Sous Vide Cooking",
+      "url": "https://www.torbay.gov.uk/media/19129/sous-vide-guidance.pdf",
+      "publisher": "Torbay Council (UK)",
+      "kind": "official",
+      "points": "増殖温度3〜50℃、pH 4.6〜9.0、真空包装・低酸素条件がC. botulinum増殖のリスク、調理済み真空パック食品の保存は10日以内"
+    },
+    {
+      "id": "SRC8",
+      "title": "From Dormancy to Eradication: Strategies for Controlling Bacterial Persisters in Food Settings (Foods 2025;14:1075)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11942268/",
+      "publisher": "Foods (MDPI)",
+      "kind": "review",
+      "points": "紫外線は表面殺菌のみで固体・不透明食品の内部に届かない、芽胞は紫外線に強い"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

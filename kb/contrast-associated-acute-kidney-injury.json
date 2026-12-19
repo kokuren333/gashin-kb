@@ -1,0 +1,578 @@
+{
+  "conceptId": "contrast-associated-acute-kidney-injury",
+  "nameJa": "造影剤関連急性腎障害の予防",
+  "nameEn": "Prevention of contrast-associated acute kidney injury",
+  "questionIds": [
+    "medical-115-C-070",
+    "medical-115-C-071"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・用語",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "造影剤関連急性腎障害（contrast-associated acute kidney injury, CA-AKI）は、ヨード造影剤投与後48時間以内に生じる急性腎障害を指す用語で、時間的な関連を示すものであり、造影剤が原因であることを証明するものではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "造影剤誘発性急性腎障害（contrast-induced acute kidney injury, CI-AKI）は、CA-AKIのうち造影剤投与と因果関係が結び付けられる一部の症例を指す。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "CA-AKIの診断基準として、造影剤投与後48〜72時間以内の血清クレアチニン上昇（0.3 mg/dL以上の上昇、またはベースラインの1.5倍以上の上昇）が用いられる。旧来の基準では0.5 mg/dL以上または25%以上の上昇が用いられることもあった。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "日本の「腎障害患者におけるヨード造影剤使用に関するガイドライン2018」では、一貫して造影剤腎症（contrast-induced nephropathy, CIN）の用語が用いられており、CA-AKIという用語体系は採用されていない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態生理",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "造影剤による腎障害の機序は、腎血管収縮による髄質虚血、造影剤の尿細管上皮への直接毒性、酸化ストレスの複合と考えられている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "造影剤投与後は一過性の血管拡張に続いて持続的な血管収縮が起こり、腎髄質の血流が低下する。腎髄質はもともと酸素分圧が低く、虚血に脆弱である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "NSAIDはプロスタグランジン合成を阻害し、輸入細動脈を拡張させるプロスタグランジンの作用を失わせるため、腎血流がプロスタグランジン依存となっている慢性腎臓病・脱水・心不全・高齢者では糸球体濾過量を低下させやすい。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "ACE阻害薬は輸出細動脈を拡張して糸球体内圧を下げるため、腎灌流圧が低下した状態では糸球体濾過量が低下しうる。このため高リスク患者では造影剤投与前の一時的な中止が検討されることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "脱水状態では尿細管内の造影剤濃度が高まり、尿細管との接触時間が長くなる。輸液による容量拡張は造影剤を希釈し、尿細管通過を速めることで腎障害を軽減すると考えられている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC9"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "疫学・リスク因子",
+      "statements": [
+        {
+          "id": "C10",
+          "text": "CA-AKIの最も強いリスク因子は既存の腎機能低下であり、eGFRが低いほど発症リスクは高くなる。eGFR 30 mL/min/1.73 m2未満は高リスクとされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "その他のリスク因子には、糖尿病、高齢、心不全、貧血、脱水、低血圧、造影剤の大量投与、短期間での造影剤の繰り返し投与、腎毒性薬物の併用がある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "冠動脈造影のような動脈内投与は静脈内投与よりもCA-AKIのリスクが高く、動脈内投与でも造影剤が腎臓を最初に通過するfirst-pass曝露は、腎臓を二番目に通過するsecond-pass曝露よりもリスクが高いとされる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "AMACING試験では、eGFR 30〜59 mL/min/1.73 m2の待機的造影検査患者660例において、予防的輸液なしは輸液ありに対して非劣性であり、造影剤腎症の発症率は輸液なし群2.6%、輸液あり群2.7%と同等であった。輸液を受けた患者の5.5%に心不全などの輸液関連合併症がみられた。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症状・診断",
+      "statements": [
+        {
+          "id": "C14",
+          "text": "CA-AKIは多くの場合無症状であり、血清クレアチニンの上昇で発見される。重症例では乏尿、電解質異常、代謝性アシドーシスを呈することがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "造影剤投与前にベースラインの血清クレアチニンとeGFRを確認し、高リスク患者では投与後48〜72時間にeGFRを再評価することが推奨されている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "筋肉量の少ない高齢者やフレイル患者では、クレアチニンを基にしたeGFRが真の糸球体濾過量を過大評価することがある。そのような場合にはシスタチンCを併用したeGFRによる確認が推奨されている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "冠動脈造影後の急性腎障害では、造影剤そのものによるものと、コレステロール塞栓症などのアテローム塞栓性疾患や血行動態の変化によるものを鑑別する必要がある。時間的な関連だけでは因果関係は証明されない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC9"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "予防・治療",
+      "statements": [
+        {
+          "id": "C18",
+          "text": "CA-AKIの予防として最も有効性が確立しているのは、造影剤投与前後の等張性晶質液による静脈内輸液である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "生理食塩液による予防的輸液の代表的な方法は、0.9%生理食塩液を1 mL/kg/時で造影前6〜12時間から造影後6〜12時間まで投与する方法であり、1〜1.5 mL/kg/時で造影前12時間から造影後24時間まで投与する方法も示されている。時間的余裕がない場合は、造影前1時間に3 mL/kgを投与する短縮法が用いられることがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "日本のガイドライン2018では、冠動脈造影などの動脈からの侵襲的造影ではeGFR 60 mL/min/1.73 m2未満、造影CTなどの静脈からの非侵襲的造影ではeGFR 45 mL/min/1.73 m2未満の患者で、造影剤腎症の説明と造影前後の補液などの予防策を講ずることが推奨されている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "ACR-NKFコンセンサス2020では、維持透析を受けていない患者で急性腎障害がある場合またはeGFR 30 mL/min/1.73 m2未満の場合に生理食塩液による予防が適応とされ、eGFR 30〜44 mL/min/1.73 m2では個別の高リスク状況において検討されるとしている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "心不全や容量過負荷がある患者では、輸液の速度と量を心機能に応じて調整する必要があり、漫然とした大量輸液は避けるべきである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "造影剤の投与量は診断に必要な最小量にとどめ、低浸透圧性または等浸透圧性造影剤を用い、可能な限り48〜72時間以内の造影剤の繰り返し投与を避ける。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "高リスク患者では、可能であれば造影剤投与の前後に必須でない腎毒性薬物を中止することが推奨される。ACR-NKFコンセンサスは、待機的な造影CTの少なくとも48時間前からレニン・アンジオテンシン系阻害薬の中止を検討することを示している。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "ESURガイドライン10.0では、ACE阻害薬やアンジオテンシン受容体拮抗薬は造影剤投与前に中止する必要はないとされ、NSAIDなどの腎毒性薬物の中止を推奨する十分なエビデンスはないとされている。すなわち、ガイドライン間で薬物中止に関する立場は異なり、判断は個別化される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "PRESERVE試験（高リスク血管造影患者5,177例）では、静脈内炭酸水素ナトリウムは生理食塩液に対して優越性を示さず、経口アセチルシステインはプラセボに対して優越性を示さなかった。いずれもCA-AKI予防効果に有意差はなかった。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "ドパミン、フェノルドパム、ヒト心房性ナトリウム利尿ペプチド（hANP）は、ランダム化試験でCA-AKI予防効果が示されておらず、予防目的での routine 使用は推奨されない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8",
+            "SRC10",
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "短期的な高用量スタチン投与は、ESURガイドラインでCA-AKI予防として推奨されていない。スタチンは長期の心血管リスク低減のための薬物であり、急性の腎保護目的で投与するものではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "造影剤除去のみを目的とした予防的な血液透析や血液濾過は、CA-AKIの予防効果が示されておらず推奨されない。透析は造影剤投与だけを理由に開始または変更すべきではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "生理食塩液にフロセミドやマンニトールを併用すると、かえって血清クレアチニンが上昇するため、CA-AKI予防目的の利尿薬併用は避けるべきである。利尿薬は容量過負荷の治療に用いるものであり、予防薬ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "メトホルミンは腎毒性薬物ではないが、急性腎障害またはeGFR 30 mL/min/1.73 m2未満の場合には造影剤投与時から中止し、腎機能が安定していることを確認してから再開する。これは乳酸アシドーシスを防ぐための措置であり、腎保護が目的ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prognosis",
+      "title": "予後",
+      "statements": [
+        {
+          "id": "C32",
+          "text": "CA-AKIの多くは数日から数週間で可逆的であるが、重症例では透析を要することがあり、CA-AKIの発症は入院期間の延長や死亡率の上昇と関連する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "いったん発症した造影剤腎症に対する特異的な治療法はなく、補液と体液・電解質バランスの調整、さらなる腎毒性曝露の回避を行いながら腎機能の回復を待つ。難治性の乏尿、電解質異常、代謝性アシドーシスがある重症例では血液透析が検討される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9",
+            "SRC11"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "その他",
+      "statements": [
+        {
+          "id": "C34",
+          "text": "高リスク患者において、経口水分摂取のみを唯一の予防策とすることは推奨されない。予防には静脈内輸液が必要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C35",
+          "text": "CA-AKIへの懸念だけを理由に適応のある造影検査を差し控えるべきではない。診断の遅れによる害が造影剤のリスクを上回ることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "CA-AKIは造影剤投与後48時間以内のAKI全般を指す相関的な診断名であり、CI-AKIはそのうち造影剤が原因と結び付けられる部分集合である。旧来のCIN（造影剤腎症）は因果関係を暗に含むため、現在のガイドラインではCA-AKI／PC-AKIが用いられる。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "CA-AKIとCI-AKIの用語"
+    },
+    {
+      "points": "冠動脈造影のような動脈内投与は静脈内投与よりCA-AKIリスクが高く、first-pass曝露はsecond-pass曝露より高リスクである。ACR-NKFコンセンサスは静脈内投与のみを対象としており、動脈内投与にはアテローム塞栓などの固有の考慮点がある。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "静脈内投与と動脈内投与"
+    },
+    {
+      "points": "PRESERVE試験で炭酸水素ナトリウムは生理食塩液に対して優越性を示さず、ESURも両者の有効性は同等としている。標準は生理食塩液である。",
+      "sourceIds": [
+        "SRC2",
+        "SRC6"
+      ],
+      "topic": "生理食塩液と炭酸水素ナトリウム"
+    },
+    {
+      "points": "アセチルシステインはPRESERVE試験でプラセボに対する優越性を示さず、ESURも推奨していない。輸液への追加投与は不要である。",
+      "sourceIds": [
+        "SRC2",
+        "SRC6"
+      ],
+      "topic": "生理食塩液とアセチルシステイン"
+    },
+    {
+      "points": "高リスク患者の予防策は静脈内輸液であり、経口水分摂取のみを唯一の予防策とすることはESURで推奨されていない。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "静脈内輸液と経口水分摂取"
+    },
+    {
+      "points": "NSAIDはプロスタグランジン合成阻害により輸入細動脈の拡張を失わせ、腎機能低下・脱水・高齢者でGFRを下げやすいため、造影前の中止検討の筆頭となる。ACE阻害薬についてはESURは中止不要、ACR-NKFは待機的造影CTの48時間前からの中止検討としており、ガイドライン間で立場が異なる。国家試験115回ではNSAIDが中止検討薬として選ばれている。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4",
+        "SRC8"
+      ],
+      "topic": "NSAIDの中止とACE阻害薬の中止"
+    },
+    {
+      "points": "フロセミドやマンニトールを生理食塩液に併用すると腎機能は悪化するため予防目的では用いない。一方、利尿薬はCA-AKIに伴う容量過負荷の治療には用いられる。",
+      "sourceIds": [
+        "SRC9",
+        "SRC11"
+      ],
+      "topic": "利尿薬の予防的使用と容量過負荷への使用"
+    },
+    {
+      "points": "スタチンは慢性腎臓病患者の長期心血管リスク低減に用いられるが、造影前の短期高用量投与はCA-AKI予防として推奨されていない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC5"
+      ],
+      "topic": "スタチンの慢性使用と急性予防投与"
+    },
+    {
+      "points": "ドパミンは腎血流増加が期待されたが、複数の試験でCA-AKI予防効果は示されず、生理食塩液による輸液に代わるものではない。",
+      "sourceIds": [
+        "SRC8",
+        "SRC10"
+      ],
+      "topic": "ドパミンと生理食塩液"
+    },
+    {
+      "points": "ヒト心房性ナトリウム利尿ペプチドはランダム化プラセボ対照試験でCA-AKI予防効果を示さず、利尿薬と同様の作用を持つため予防薬として避けるべきとされている。",
+      "sourceIds": [
+        "SRC8",
+        "SRC10"
+      ],
+      "topic": "hANPと生理食塩液"
+    },
+    {
+      "points": "造影剤除去のみを目的とした予防的透析はCA-AKIを予防しない。一方、CA-AKI発症後に難治性の乏尿や電解質異常、アシドーシスを来した場合は血液透析が検討される。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4",
+        "SRC11"
+      ],
+      "topic": "予防的透析と確立したAKIへの透析"
+    },
+    {
+      "points": "メトホルミンの中止は腎保護ではなく乳酸アシドーシス予防が目的であり、対象は急性腎障害またはeGFR 30未満である。NSAIDの中止は腎血流低下の回避が目的である。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "メトホルミン中止とNSAID中止の目的の違い"
+    },
+    {
+      "points": "日本のガイドライン2018は造影CTでeGFR 45未満、冠動脈造影でeGFR 60未満を予防策の目安としており、ACR-NKFのeGFR 30未満より保守的である。本症例のeGFR 37は冠動脈造影では日本の基準で予防策の対象となる。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4"
+      ],
+      "topic": "日本の閾値（eGFR 45／60）と国際的な閾値（eGFR 30）"
+    },
+    {
+      "points": "AMACING試験はeGFR 30〜59の待機的患者で予防輸液なしの非劣性を示したが、eGFR 30未満や緊急・重症例は除外されており、その結果をeGFR 30未満に一般化できない。ACR-NKFはeGFR 30未満で予防輸液を適応としている。",
+      "sourceIds": [
+        "SRC4",
+        "SRC7"
+      ],
+      "topic": "AMACING試験のeGFR 30〜59とeGFR 30未満"
+    }
+  ],
+  "eraConsiderations": [
+    "用語の変遷：旧来のCIN（造影剤腎症）は因果関係を暗に含むため、2015年以降のACRやACR-NKFコンセンサスではCA-AKI／PC-AKI（時間的関連のみを示す用語）への移行が進んだ。日本のガイドライン2018はCINの用語を維持している。",
+    "AMACING試験（2017年）により、eGFR 30〜59の待機的患者では予防輸液の利益が疑問視され、ACR-NKFコンセンサス（2020年）は静脈内造影の予防輸液の適応をAKIまたはeGFR 30未満に絞った。一方、日本のガイドライン2018は冠動脈造影でeGFR 60未満を対象とする保守的な立場を維持している。",
+    "PRESERVE試験（2018年）により、炭酸水素ナトリウムとアセチルシステインの予防効果は否定され、現在のガイドラインではいずれも推奨されていない。",
+    "KDIGO 2024 CKDガイドラインでは、筋肉量が少ない患者などクレアチニンによるeGFRが不正確となりうる場合にシスタチンC併用eGFRによる確認が推奨されており、本症例のような低体重・筋肉量減少のある高齢者の腎機能評価に関連する。",
+    "ESURガイドライン10.0（2018年）は、ACE阻害薬・ARBの中止不要、NSAID中止のエビデンス不十分という立場をとっており、NSAID中止を重視する従来の実務や国家試験の出題意図とは立場が異なることに注意が必要である。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "ACR Manual on Contrast Media",
+      "url": "https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Contrast-Manual",
+      "publisher": "American College of Radiology",
+      "kind": "guideline",
+      "points": "等張性生理食塩液による輸液がCA-AKI予防の基本であること、代表的な輸液プロトコル、利尿薬・マンニトールの非推奨を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Post-contrast acute kidney injury. Part 2: risk stratification, role of hydration and other prophylactic measures, patients taking metformin and chronic dialysis patients",
+      "url": "https://link.springer.com/article/10.1007/s00330-017-5247-4",
+      "publisher": "European Society of Urogenital Radiology (European Radiology, 2018)",
+      "kind": "guideline",
+      "points": "ESURガイドライン10.0のPC-AKI予防策。診断基準、リスク層別化、輸液プロトコル、ACE阻害薬中止不要、NSAID中止のエビデンス不十分、スタチン・NAC・予防的透析の非推奨、メトホルミンの扱いを支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Guideline on the use of iodinated contrast media in patients with kidney disease 2018",
+      "url": "https://d-nb.info/1208199099/34",
+      "publisher": "Japanese Society of Nephrology, Japan Radiological Society, and Japanese Circulation Society Joint Working Group (Clinical and Experimental Nephrology, 2020)",
+      "kind": "guideline",
+      "points": "日本のヨード造影剤ガイドライン2018。造影CTでeGFR 45未満、冠動脈造影でeGFR 60未満を予防策の目安とすること、CINの用語を支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Use of Intravenous Iodinated Contrast Media in Patients with Kidney Disease: Consensus Statements from the American College of Radiology and the National Kidney Foundation",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7525144/",
+      "publisher": "American College of Radiology and National Kidney Foundation (Radiology / Kidney Medicine, 2020)",
+      "kind": "society",
+      "points": "CA-AKIとCI-AKIの定義、静脈内造影の予防輸液適応（AKIまたはeGFR 30未満）、RAAS阻害薬の48時間前中止の検討、腎毒性薬物の中止、予防的透析の否定、適応のある造影検査を差し控えるべきでないことを支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
+      "url": "https://www.guidelinecentral.com/guideline/25092/",
+      "publisher": "Kidney Disease: Improving Global Outcomes",
+      "kind": "guideline",
+      "points": "CKDの定義・GFR区分、筋肉量が少ない場合などクレアチニンによるeGFRが不正確となりうる場合のシスタチンC併用eGFRによる確認、スタチンの慢性使用を支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Outcomes after Angiography with Sodium Bicarbonate and Acetylcysteine (PRESERVE trial)",
+      "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1710933",
+      "publisher": "New England Journal of Medicine, 2018;378:603-14",
+      "kind": "primary",
+      "points": "炭酸水素ナトリウムは生理食塩液に対して、アセチルシステインはプラセボに対して、CA-AKI予防および90日複合転帰の予防で優越性を示さなかったことを支持する。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Prophylactic hydration to protect renal function from intravascular iodinated contrast material in patients at high risk of contrast-induced nephropathy (AMACING)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28233565/",
+      "publisher": "The Lancet, 2017;389:1312-22",
+      "kind": "primary",
+      "points": "eGFR 30〜59の待機的造影検査患者で予防輸液なしが輸液ありに対して非劣性であり、発症率が同等（2.6%対2.7%）で、輸液群の5.5%に輸液関連合併症がみられたことを支持する。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Contrast-induced nephropathy in interventional cardiology",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3165908/",
+      "publisher": "International Journal of Nephrology and Renovascular Disease, 2011;4:85-99",
+      "kind": "review",
+      "points": "CA-AKIの病態生理（髄質虚血・直接毒性）、リスク因子、ドパミン・フェノルドパム・心房性ナトリウム利尿ペプチド・スタチンなどの薬物予防の無効性を支持する。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Contrast-Induced Acute Kidney Injury",
+      "url": "https://www.msdmanuals.com/professional/nephrology/tubulointerstitial-diseases/contrast-induced-acute-kidney-injury",
+      "publisher": "MSD Manual Professional Version",
+      "kind": "review",
+      "points": "CA-AKIの定義、生理食塩液による輸液プロトコル（1〜1.5 mL/kg/時、短縮法3 mL/kg）、心不全での注意、利尿薬併用の有害性を支持する。"
+    },
+    {
+      "id": "SRC10",
+      "title": "Prophylaxis of Contrast-Induced Nephrotoxicity",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4000949/",
+      "publisher": "International Journal of Nephrology, 2014;2014:308316",
+      "kind": "review",
+      "points": "ドパミン、フェノルドパム、心房性ナトリウム利尿ペプチドの予防効果がランダム化試験で示されなかったこと、NSAIDを含む腎毒性薬物の機序を支持する。"
+    },
+    {
+      "id": "SRC11",
+      "title": "急性腎不全（重篤副作用疾患別対応マニュアル関連資料）",
+      "url": "https://www.mhlw.go.jp/shingi/2007/03/dl/s0322-10k_06.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "造影剤による急性腎不全の予防として造影前後の生理食塩液輸液（1 mL/kg/時で前後12時間）が推奨されること、フロセミド・マンニトール併用の有害性、アセチルシステインの有用性が確立していないこと、特異的治療法がなく支持療法が中心であることを支持する。"
+    },
+    {
+      "id": "SRC12",
+      "title": "KDIGO Clinical Practice Guideline for Acute Kidney Injury (2012)",
+      "url": "https://kdigo.org/wp-content/uploads/2016/10/KDIGO-2012-AKI-Guideline-English.pdf",
+      "publisher": "Kidney Disease: Improving Global Outcomes (KDIGO)",
+      "kind": "guideline",
+      "points": "低用量ドパミンのAKI予防・治療への不使用を推奨（3.5.1、1A）、フェノルドパムの不使用を提案（3.5.2、2C）、心房性ナトリウム利尿ペプチド（ANP）の予防・治療への不使用を提案（3.5.3、2C/2B）、造影剤関連AKI予防でのフェノルドパム不使用を推奨（4.4.5、1B）。"
+    }
+  ],
+  "researchedBy": "Muse survey (wave38)",
+  "researchedAt": "",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

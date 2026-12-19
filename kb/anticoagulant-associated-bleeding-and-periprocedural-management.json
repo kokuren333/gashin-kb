@@ -1,0 +1,538 @@
+{
+  "conceptId": "anticoagulant-associated-bleeding-and-periprocedural-management",
+  "nameJa": "抗凝固薬関連出血と周術期管理",
+  "nameEn": "Anticoagulant-associated bleeding and periprocedural management",
+  "questionIds": [
+    "medical-113-C-056",
+    "medical-113-F-068"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・分類",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "抗凝固薬は血液凝固カスケードを阻害して血栓形成を抑える薬剤群であり、ワルファリン（ビタミンK拮抗薬）、ヘパリン類、直接経口抗凝固薬（DOAC）に大別される。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "ワルファリンはビタミンK依存性凝固因子（第II・VII・IX・X因子）とプロテインC・Sの合成を阻害し、効果発現まで数日を要し、PT-INRでモニタリングする。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "DOACはダビガトラン（直接トロンビン阻害薬）とリバーロキサバン・アピキサバン・エドキサバン（直接Xa阻害薬）からなり、速やかに効果を発現し半減期は約12時間前後と短い。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "抗凝固薬関連出血は抗凝固療法の最も重要な合併症であり、消化管出血や頭蓋内出血など生命を脅かす出血を含む。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態生理・出血機序",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "ワルファリンによる出血リスクは抗凝固作用の強さと強く関連し、INRが1単位上昇するごとに頭蓋内出血のリスクは約2倍になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "INRが4.5を超えることは、ワルファリン使用者における出血の最も強い独立した危険因子である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "高齢、出血の既往、腎機能障害・肝機能障害、高血圧、INRの不安定性、抗血小板薬などの併用はワルファリン使用者の出血リスクを高める。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "DOACはワルファリンと比較して頭蓋内出血のリスクが低く、4つの第III相試験のメタ解析では頭蓋内出血が52%減少した。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "疫学",
+      "statements": [
+        {
+          "id": "C9",
+          "text": "ワルファリン使用者の頭蓋内出血は、心房細動患者では年0.5～1.0%に発生する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "ワルファリン長期投与患者の入院または死亡に至る出血のリスクは年1～3%である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "DOACはワルファリンと比較して脳卒中・全身性塞栓症を19%減少させ、全死亡を10%減少させた。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "DOACはワルファリンと比較して消化管出血を25%増加させる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症状",
+      "statements": [
+        {
+          "id": "C13",
+          "text": "抗凝固薬関連の消化管出血では吐血・下血・血便を、頭蓋内出血では頭痛・意識障害・片麻痺などの神経症状を呈しうる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "頭蓋内出血は抗凝固薬関連出血の中で最も重篤な病態の一つであり、生命を脅かす。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "ワルファリン使用者の出血リスクは投与開始後最初の3か月で最も高い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断・評価",
+      "statements": [
+        {
+          "id": "C16",
+          "text": "ワルファリンの抗凝固効果はPT-INRで評価し、非弁膜症性心房細動に対する日本の目標は年齢によらずINR 1.6～2.6である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "DOAC服用中の出血評価では最終服薬時刻、腎機能、併用薬の確認が重要であり、ダビガトランではトロンビン時間、Xa阻害薬では抗Xa活性の測定が参考になる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "出血リスクの評価にはHAS-BLEDスコアなどが用いられ、高血圧、腎・肝機能異常、脳卒中既往、出血既往・素因、INR不安定、高齢、薬物・アルコールが評価項目となる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "頭蓋内出血が疑われる場合は速やかに頭部CT検査を行い、抗凝固薬の内服歴と最終服薬時刻、PT-INRを確認する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療・周術期管理",
+      "statements": [
+        {
+          "id": "C20",
+          "text": "軽度のDOAC関連出血では、経過観察とDOAC 1回もしくは1日分の休薬で対応する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "生命を脅かすワルファリン関連出血には、4因子プロトロンビン複合体製剤とビタミンKの投与が推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "ダビガトラン関連の重大な出血には、特異的中和薬イダルシズマブ5 gを静脈内投与する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "Xa阻害薬関連の重大な出血には、特異的中和薬アンデキサネット アルファが用いられ、日本では2022年3月にオンデキサとして承認された。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "急性消化管出血を来した抗凝固薬服用者では、止血を図るため抗凝固薬を中止する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "重篤な消化管出血がありINRが2.5未満であれば、内視鏡治療を遅らせるべきではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "内視鏡的ポリペクトミーは出血高危険度の手技に分類され、抗凝固薬の休薬・再開管理が必要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "出血高危険度の消化器内視鏡では、DOACは前日まで内服を継続し、処置当日の朝から中止し、翌日の朝から再開する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "出血低危険度の内視鏡や粘膜生検では、ワルファリンはPT-INRが治療域であることを確認すれば休薬なく施行できる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "選択的手術・処置の前には、DOACを出血リスクに応じて1～2日休薬し（ダビガトランでは腎機能低下時に最大4日）、術後は低・中等度リスクで約24時間後、高リスクで48～72時間後に再開する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "ワルファリンは選択的手術の5日前に中止し、血栓塞栓リスクが高い場合にヘパリン置換（ブリッジング）を検討する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "DOACの周術期管理では、ヘパリンによるブリッジングは推奨されず、出血リスクを増やす。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "出血高危険度の消化器内視鏡におけるワルファリン服用者では、ヘパリン置換は後出血リスクを上げる可能性があり、INRが治療域であればワルファリン継続下での処置や、非弁膜症性心房細動でのDOACへの一時的変更も考慮される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prognosis",
+      "title": "予後・再開時期",
+      "statements": [
+        {
+          "id": "C33",
+          "text": "抗凝固薬関連頭蓋内出血後の抗凝固療法の再開時期に統一された基準はなく、出血部位・大きさや血栓塞栓リスクに応じて個別に判断する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C34",
+          "text": "中和薬投与後も血栓塞栓症のリスクに注意が必要であり、止血が確認されれば抗凝固療法の再開を検討する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "DOACはワルファリンより頭蓋内出血が52%少ない一方、消化管出血は25%多い。頭蓋内出血の予測ではワルファリン内服歴が最も注意すべき因子である。",
+      "sourceIds": [
+        "SRC7"
+      ],
+      "topic": "ワルファリン vs DOAC：頭蓋内出血と消化管出血"
+    },
+    {
+      "points": "ワルファリンはPT-INRの定期測定と用量調節が必要だが、DOACは通常定期的モニタリングを要しない。",
+      "sourceIds": [
+        "SRC4",
+        "SRC6"
+      ],
+      "topic": "ワルファリン vs DOAC：モニタリング"
+    },
+    {
+      "points": "ワルファリンは効果発現まで数日かかり半減期が長いが、DOACは速やかに発現し半減期は約12時間前後と短いため、休薬期間も短くてすむ。",
+      "sourceIds": [
+        "SRC3",
+        "SRC6"
+      ],
+      "topic": "ワルファリン vs DOAC：作用発現と持続"
+    },
+    {
+      "points": "ワルファリンはビタミンKと4因子プロトロンビン複合体製剤で中和できるが、DOACは薬剤ごとに特異的中和薬（イダルシズマブ、アンデキサネット アルファ）を要する。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "ワルファリン vs DOAC：中和"
+    },
+    {
+      "points": "ダビガトランにはイダルシズマブ、Xa阻害薬（アピキサバン・リバーロキサバン・エドキサバン）にはアンデキサネット アルファが特異的中和薬として用いられる。",
+      "sourceIds": [
+        "SRC4",
+        "SRC8"
+      ],
+      "topic": "ダビガトラン vs Xa阻害薬：中和薬"
+    },
+    {
+      "points": "抗凝固薬は凝固カスケードを、抗血小板薬は血小板凝集を抑える。ポリペクトミーでは両者とも出血リスクを高めるが、休薬・再開の管理方法が異なる。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "抗凝固薬 vs 抗血小板薬"
+    },
+    {
+      "points": "ワルファリンでは血栓塞栓高リスク例でヘパリン置換を検討するが、消化器内視鏡ではヘパリン置換が後出血リスクを上げる可能性が指摘されている。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "ヘパリン置換あり vs なし：ワルファリン周術期"
+    },
+    {
+      "points": "DOACでは休薬期間が短いためヘパリンによるブリッジングは推奨されず、出血リスクを増やす。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "ヘパリン置換あり vs なし：DOAC周術期"
+    },
+    {
+      "points": "観察のみ・生検・低危険度手技では抗凝固薬を継続できる場合が多いが、ポリペクトミーなど高危険度手技では休薬が必要である。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "出血低危険度 vs 高危険度内視鏡"
+    },
+    {
+      "points": "ワルファリンは選択的手術の5日前に中止するが、DOACは出血リスクに応じて1～2日（ダビガトランでは腎機能低下時に最大4日）の休薬でよい。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "ワルファリン vs DOAC：周術期休薬期間"
+    },
+    {
+      "points": "生命を脅かすワルファリン関連消化管出血には4因子プロトロンビン複合体製剤とビタミンKが推奨され、新鮮凍結血漿は代替手段である。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "4因子PCC＋ビタミンK vs 新鮮凍結血漿：ワルファリン関連出血"
+    },
+    {
+      "points": "降圧薬は通常継続可能だが、抗凝固薬は出血高危険度手技のため休薬・再開管理が必要であり、ポリペクトミー時に特に気を付けるべき薬剤である。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "降圧薬 vs 抗凝固薬：ポリペクトミー時の注意"
+    },
+    {
+      "points": "ビグアナイド薬の主なリスクは乳酸アシドーシスであり、頭蓋内出血の予測因子としては確立していない。ワルファリンはINR上昇とともに頭蓋内出血リスクを高める。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "ビグアナイド薬 vs ワルファリン：頭蓋内出血予測"
+    },
+    {
+      "points": "睡眠薬は転倒リスクを高めうるが、頭蓋内出血の出現を予測する上で最も注意すべき薬剤歴はワルファリンである。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "ベンゾジアゼピン系睡眠薬 vs ワルファリン：頭蓋内出血予測"
+    }
+  ],
+  "eraConsiderations": [
+    "DOAC登場以前はワルファリンが経口抗凝固療法の中心であったが、2010年代以降、非弁膜症性心房細動ではDOACが優先されるようになった。",
+    "JGES 2012年ガイドラインでは抗凝固薬休薬時のヘパリン置換が推奨されていたが、2017年追補でヘパリン置換の後出血リスクが指摘され、DOACは短期間の休薬のみで対応することに変更された。",
+    "アンデキサネット アルファは2020年6月時点では日本未承認とされていたが、2022年3月28日にオンデキサとして承認され、同年5月に販売が開始された。",
+    "CHESTの周術期ガイドラインは2012年版から2022年版への改訂でDOACの管理が新たに体系化され、2020年改訂の日本循環器学会ガイドラインでは非弁膜症性心房細動のワルファリンINR目標が年齢によらず1.6～2.6に統一された。",
+    "JGESガイドラインの2026年改訂草案（第2稿）の存在がSNS上の講演紹介で示唆されているが、一次資料（学会誌・学会サイト）での確認はできておらず、未確認である [?]。",
+    "アンデキサネット アルファの米国での販売状況（2025年後半の市場撤退の報道）については一次資料で確認できておらず、未確認である [?]。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Perioperative Management of Antithrombotic Therapy: An American College of Chest Physicians Clinical Practice Guideline",
+      "url": "https://doi.org/10.1016/j.chest.2022.07.025",
+      "publisher": "American College of Chest Physicians (CHEST)",
+      "kind": "guideline",
+      "points": "DOACの術前休薬期間（出血リスク別1～2日、ダビガトランでは腎機能低下時に最大4日）、術後再開時期（低・中等度リスク約24時間後、高リスク48～72時間後）、ワルファリンの5日前中止と高血栓リスク例でのヘパリン置換、DOACでのブリッジング非推奨。"
+    },
+    {
+      "id": "SRC2",
+      "title": "The management of antithrombotic agents for patients undergoing GI endoscopy",
+      "url": "https://www.asge.org/docs/default-source/education/practice_guidelines/doc-antithrombotics.pdf?sfvrsn=8",
+      "publisher": "American Society for Gastrointestinal Endoscopy (ASGE)",
+      "kind": "guideline",
+      "points": "内視鏡手技の出血リスク分類（ポリペクトミーは高危険度）、抗凝固薬の休薬・再開、ワルファリン関連の生命を脅かす消化管出血に対する4因子PCC＋ビタミンK、INR 2.5未満での内視鏡治療の遅延不要。"
+    },
+    {
+      "id": "SRC3",
+      "title": "抗血栓薬服用者に対する消化器内視鏡診療ガイドライン 直接経口抗凝固薬（DOAC）を含めた抗凝固薬に関する追補2017",
+      "url": "https://www.jstage.jst.go.jp/article/gee/59/7/59_1547/_html/-char/ja",
+      "publisher": "日本消化器内視鏡学会",
+      "kind": "guideline",
+      "points": "ワルファリン・DOACの内視鏡時対応ステートメント：低危険度手技での休薬不要、高危険度手技でのDOAC当日休薬・翌朝再開、ヘパリン置換の後出血リスク、DOACの半減期約12時間。"
+    },
+    {
+      "id": "SRC4",
+      "title": "2021 European Heart Rhythm Association Practical Guide on the use of non-vitamin K antagonist oral anticoagulants in patients with atrial fibrillation",
+      "url": "https://openaccess.sgul.ac.uk/id/eprint/113215/1/2021%20NOAC%20Guide%20%28last%20version%20before%20acceptance%20by%20Journal%29.pdf",
+      "publisher": "European Heart Rhythm Association (EHRA)",
+      "kind": "society",
+      "points": "NOACの分類・用量・相互作用、出血時の管理、周術期の中断・再開、DOACでのヘパリン置換の非推奨、血漿中濃度測定、中和薬（イダルシズマブ、アンデキサネット アルファ）。"
+    },
+    {
+      "id": "SRC5",
+      "title": "非弁膜症性心房細動における抗凝固療法のガイドライン改訂",
+      "url": "https://www.jsth.org/wordpress/wp-content/uploads/2021/04/oyakudachi_202104_02.pdf",
+      "publisher": "日本血栓止血学会誌",
+      "kind": "review",
+      "points": "2020年改訂版不整脈薬物治療ガイドラインの解説：非弁膜症性心房細動でのDOAC優先、ワルファリンINR目標1.6～2.6への統一、周術期の出血リスク別対応、ヘパリン置換の推奨クラスIIb、DOAC出血時の対応。"
+    },
+    {
+      "id": "SRC6",
+      "title": "An update of consensus guidelines for warfarin reversal",
+      "url": "https://www.mja.com.au/journal/2013/198/4/update-consensus-guidelines-warfarin-reversal",
+      "publisher": "Australasian Society of Thrombosis and Haemostasis (Medical Journal of Australia)",
+      "kind": "guideline",
+      "points": "ワルファリンのINR目標域、頭蓋内出血の発生率（心房細動で年0.5～1.0%）、INR 1単位上昇ごとの頭蓋内出血リスク約2倍、INR 4.5超が最強の出血危険因子、出血リスク因子、HAS-BLED、手術時のINR 1.5以下。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Comparison of the efficacy and safety of new oral anticoagulants with warfarin in patients with atrial fibrillation: a meta-analysis of randomised trials",
+      "url": "https://www.medscape.com/medline/abstract/24315724",
+      "publisher": "The Lancet",
+      "kind": "primary",
+      "points": "4つの第III相試験71,683例のメタ解析：DOACは脳卒中・全身性塞栓症19%減、頭蓋内出血52%減、全死亡10%減、消化管出血25%増。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Reversal of direct oral anticoagulants: Highlights from the Anticoagulation Forum guideline",
+      "url": "https://www.CCJM.org/content/88/2/98",
+      "publisher": "Cleveland Clinic Journal of Medicine",
+      "kind": "review",
+      "points": "Anticoagulation Forum 2019ガイドラインの解説：イダルシズマブ5 g静注、アンデキサネット アルファの低用量・高用量レジメン、4因子PCCによる代替。"
+    },
+    {
+      "id": "SRC9",
+      "title": "オンデキサ静注用200mgに係る医薬品リスク管理計画書",
+      "url": "https://www.pmda.go.jp/RMP/www/670227/2c383158-3225-430d-b15f-a78a6c892a31/670227_3399414D1022_006RMP.pdf",
+      "publisher": "医薬品医療機器総合機構（PMDA）",
+      "kind": "official",
+      "points": "アンデキサネット アルファ（オンデキサ）の承認年月日2022年3月28日、販売開始2022年5月、効能・効果（Xa阻害薬投与中の生命を脅かす出血又は止血困難な出血の発現時の中和）。"
+    },
+    {
+      "id": "SRC10",
+      "title": "Timing for the Resumption of Anticoagulants after Intracranial Hemorrhage",
+      "url": "https://www.jkns.or.kr/journal/view.php?doi=10.3340%2Fjkns.2025.0112",
+      "publisher": "Journal of Korean Neurosurgical Society",
+      "kind": "primary",
+      "points": "頭蓋内出血後の抗凝固療法再開時期に明確な推奨はなく、出血部位・大きさや血栓塞栓リスクに応じた個別判断が必要。報告される至適時期は研究により3週から10～30週まで幅がある。"
+    }
+  ],
+  "researchedBy": "Muse survey (wave36)",
+  "researchedAt": "",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

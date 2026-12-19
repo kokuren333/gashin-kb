@@ -1,0 +1,530 @@
+{
+  "conceptId": "breast-cancer-staging",
+  "nameJa": "乳癌の病期分類",
+  "nameEn": "Breast cancer staging",
+  "questionIds": [
+    "medical-117-D-032"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・病期分類の枠組み",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "乳癌の病期（ステージ）は、原発腫瘍の大きさと局所進展、所属リンパ節転移、遠隔転移の組み合わせで決まるTNM分類に基づいて定められる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "乳癌の病期は0期からⅣ期まであり、数字が大きいほど進行した状態を示す。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "AJCC第8版では、解剖学的なTNM分類に加え、組織学的グレード、エストロゲン受容体、プロゲステロン受容体、HER2の状態を組み込んだ予後病期が導入された。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "治療前に身体診察・画像検査・生検の結果から評価するものを臨床病期といい、手術で得られた組織所見を加えて評価するものを病理病期という。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "病期は治療方針の決定と予後の推定の基盤となる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "T分類：原発腫瘍",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "Tisは非浸潤癌（上皮内癌）であり、浸潤性乳管癌はT1からT4のいずれかに分類される。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "T1は最大径2cm以下、T2は2cmを超え5cm以下、T3は5cmを超える腫瘍である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "T4は腫瘍の大きさに関わらず、胸壁または皮膚への直接浸潤があるもので、潰瘍、皮膚結節、皮膚浮腫、炎症性乳癌を含む。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "N分類：所属リンパ節",
+      "statements": [
+        {
+          "id": "C9",
+          "text": "N0は所属リンパ節転移がなく、cN1は可動性の同側腋窩リンパ節（レベルⅠ・Ⅱ）への転移である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "cN2は固定または癒着した同側腋窩リンパ節への転移、または腋窩転移のない臨床的に検出された同側内胸リンパ節への転移である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "cN3は同側鎖骨下リンパ節、腋窩転移を伴う内胸リンパ節、または同側鎖骨上リンパ節への転移である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "病理学的には、pN1は1〜3個、pN2は4〜9個、pN3は10個以上の同側腋窩リンパ節への転移である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "微小転移は0.2mmを超え2mm以下の転移巣で、孤立性腫瘍細胞は0.2mm以下の転移巣であり、孤立性腫瘍細胞のみではN分類は変わらない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "M分類と病期群",
+      "statements": [
+        {
+          "id": "C14",
+          "text": "M0は遠隔転移がなく、M1は遠隔転移があることで、乳癌の遠隔転移の好発部位は骨、肺、肝臓、脳である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "遠隔転移があれば、腫瘍の大きさやリンパ節転移の有無に関わらずⅣ期に分類される。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "0期はTis N0 M0、ⅠA期はT1 N0 M0、ⅡA期はT0〜T1 N1 M0またはT2 N0 M0、ⅡB期はT2 N1 M0またはT3 N0 M0である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "ⅢA期はT0〜T2 N2 M0またはT3 N1〜N2 M0、ⅢB期はT4 N0〜N2 M0、ⅢC期は任意のT N3 M0である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "病期診断のための検査",
+      "statements": [
+        {
+          "id": "C18",
+          "text": "局所病期の評価には、視触診、マンモグラフィ、乳房超音波検査に加え、乳房造影MRIが用いられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "術前の乳房造影MRIで検出され、術式の決定に影響する悪性が疑われる病変については、組織診断を行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "全身病期の評価には、胸部造影CT、腹部・骨盤造影CTまたは造影MRI、骨シンチグラフィなどが用いられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "遠隔転移の徴候がないⅠ〜Ⅱ期の乳癌では術前の全身検索の意義は低く、検査の要否は病期、サブタイプ、腫瘍グレード、症状から決める。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "神経症状がある場合には造影頭部MRIを行い、脳転移の有無を評価する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "頭痛やめまいは、乳癌の脳転移の症状となりうる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "腋窩リンパ節の評価では、センチネルリンパ節生検が標準的な病期診断手技となり、腋窩リンパ節郭清に代わって用いられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "腋窩リンパ管造影は、現在の標準的な乳癌の病期診断検査には含まれていない[?]。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC8",
+            "SRC9"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "BRCA遺伝子検査と病期診断",
+      "statements": [
+        {
+          "id": "C26",
+          "text": "BRCA1/2遺伝子検査は、遺伝性乳癌・卵巣癌のリスク評価のための検査であり、TNM病期の決定には用いない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "遺伝カウンセリングと遺伝子検査は、乳癌や卵巣癌の個人歴・家族歴など、リスク因子がある場合に検討される。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "乳癌の家族歴がないことは、遺伝性乳癌のリスク評価において考慮される要素の一つである。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "45歳以下での乳癌診断は、NCCNの基準では遺伝子検査を検討する条件の一つとされる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療方針と病期",
+      "statements": [
+        {
+          "id": "C30",
+          "text": "0期からⅢA期では手術を中心とした治療が行われ、ⅢB期からⅣ期では主に薬物療法が行われる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "病理検査でエストロゲン受容体、プロゲステロン受容体、HER2、Ki67を調べ、サブタイプ分類を行って薬物療法の選択に用いる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "浸潤性乳管癌は、浸潤がんの中で最も多い組織型である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "臨床病期は、治療前に身体診察・画像検査・生検の結果から評価する病期で、cTNMと表記される。病理病期は、手術で切除した組織とリンパ節の顕微鏡所見を加えて評価する病期で、pTNMと表記される。臨床的にリンパ節転移がないと判断されても、センチネルリンパ節生検で転移が見つかり、手術前後で評価が変わることがある。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "臨床病期と病理病期"
+    },
+    {
+      "points": "T1は最大径2cm以下の腫瘍、T2は2cmを超え5cm以下の腫瘍である。2cmという境界がT1とT2を分け、同じN0でもT1 N0 M0はⅠA期、T2 N0 M0はⅡA期となる。腫瘍径は触診や画像検査で測定されるが、病理学的なT分類では浸潤成分の大きさで評価される。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "T1とT2（腫瘍径2cmの境界）"
+    },
+    {
+      "points": "cN1は可動性の同側腋窩リンパ節（レベルⅠ・Ⅱ）への転移である。cN2は固定または癒着した同側腋窩リンパ節への転移、または腋窩転移のない臨床的に検出された同側内胸リンパ節への転移である。リンパ節の可動性と固定・癒着の有無がN1とN2を分ける臨床的な鍵となる。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "N1とN2（可動性と固定・癒着）"
+    },
+    {
+      "points": "Ⅲ期は胸壁・皮膚への進展や広範囲の所属リンパ節転移を伴う局所進行乳癌で、遠隔転移はない。Ⅳ期は腫瘍の大きさやリンパ節転移の有無に関わらず、骨・肺・肝臓・脳などへの遠隔転移がある状態である。遠隔転移の有無がⅢ期とⅣ期を分ける決定的な違いであり、治療方針も大きく異なる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "Ⅲ期（局所進行）とⅣ期（遠隔転移）"
+    },
+    {
+      "points": "乳房造影MRIは乳房内の病変の広がりや多発病変、対側病変といった局所の評価に用いられ、術式決定の根拠となる。頸部・胸腹部造影CTは所属リンパ節転移の範囲と肺・肝臓などへの遠隔転移といった全身の評価に用いられる。両者は評価する範囲が異なり、互いに補完する検査である。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5"
+      ],
+      "topic": "乳房造影MRIと頸部・胸腹部造影CT"
+    },
+    {
+      "points": "頭部MRIは、頭痛やめまいなどの神経症状がある場合に脳転移を評価するための検査で、脳転移の検出に最も感度が高い。全身CTは肺・肝臓・リンパ節などの遠隔転移を検索するが、脳の小さな転移の検出には頭部MRIほど適さない。脳転移が疑われる症状があるときは、全身CTとは別に頭部MRIが必要となる。",
+      "sourceIds": [
+        "SRC6",
+        "SRC5"
+      ],
+      "topic": "頭部MRIと全身CT（脳転移の評価）"
+    },
+    {
+      "points": "センチネルリンパ節生検は、がん細胞が最初にたどりつくリンパ節を採取して転移の有無を調べる検査で、臨床的に腋窩リンパ節転移がない症例における標準的な病期診断手技である。腋窩リンパ節郭清は腋窩リンパ節を広範囲に切除する手術で、転移が確認された場合などに行われるが、リンパ浮腫などの負担が大きい。センチネルリンパ節生検で転移がない、あるいはわずかな場合は郭清が省略されることがある。",
+      "sourceIds": [
+        "SRC8",
+        "SRC9",
+        "SRC2"
+      ],
+      "topic": "センチネルリンパ節生検と腋窩リンパ節郭清"
+    },
+    {
+      "points": "BRCA遺伝子検査は、BRCA1/2遺伝子の病的バリアントの有無を調べる遺伝性乳癌・卵巣癌のリスク評価のための検査で、遺伝カウンセリングとともに検討される。病期診断検査はTNM分類を決めるための検査で、乳房造影MRIや造影CT、頭部MRIなどが該当する。BRCA検査の結果は手術の選択肢に影響することがあるが、TNM病期そのものを決める検査ではない。",
+      "sourceIds": [
+        "SRC7",
+        "SRC10"
+      ],
+      "topic": "BRCA遺伝子検査と病期診断検査"
+    },
+    {
+      "points": "浸潤性乳管癌は、がん細胞が乳管を超えて周囲組織へ広がっている浸潤がんで、浸潤がんの中で最も多い組織型であり、リンパ節や遠隔臓器へ転移しうる。非浸潤性乳管癌は、がん細胞が乳管内にとどまっている状態で、適切な治療を行えば転移することはなく、0期に分類される。浸潤の有無が病期と治療方針を大きく分ける。",
+      "sourceIds": [
+        "SRC2",
+        "SRC1"
+      ],
+      "topic": "浸潤性乳管癌と非浸潤性乳管癌"
+    },
+    {
+      "points": "解剖学的病期はTNM分類のみの組み合わせで決まる従来の病期である。AJCC第8版で導入された予後病期は、解剖学的TNMに組織学的グレード、エストロゲン受容体、プロゲステロン受容体、HER2の状態を加えて決まる病期で、同じ解剖学的病期でもバイオマーカーにより予後病期が変わることがある。",
+      "sourceIds": [
+        "SRC3",
+        "SRC1"
+      ],
+      "topic": "解剖学的病期と予後病期（AJCC第8版）"
+    },
+    {
+      "points": "腋窩リンパ管造影は、リンパ管に造影剤を注入してリンパ節を描出する検査で、現在の標準的な乳癌の病期診断検査には含まれていない。センチネルリンパ節生検は、放射性同位元素や色素を用いて最初に転移するリンパ節を同定・採取する手技で、現在の腋窩評価の標準である。腋窩の病期診断は画像診断とセンチネルリンパ節生検を中心に行われる。",
+      "sourceIds": [
+        "SRC8",
+        "SRC9"
+      ],
+      "topic": "腋窩リンパ管造影とセンチネルリンパ節生検"
+    },
+    {
+      "points": "乳房超音波検査は、しこりの性状や腋窩リンパ節の評価に用いられる基本的な画像検査で、若年者や高濃度乳房でも有用である。乳房造影MRIは、造影剤を用いて乳房内の病変の広がりや多発病変、対側病変を評価する検査で、術前の広がり診断に優れる。超音波検査が基本検査であるのに対し、造影MRIは術式決定のための追加的な精査として用いられる。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5"
+      ],
+      "topic": "乳房超音波検査と乳房造影MRI"
+    },
+    {
+      "points": "造影CTは、肺・肝臓・リンパ節などの遠隔転移を形態的に検索する検査で、胸部・腹部・骨盤を一度に評価できる。骨シンチグラフィは、放射性医薬品を用いて骨転移を全身的に検索する検査で、骨の異常集積を検出する。遠隔転移の検索では、病期や症状に応じて造影CTと骨シンチグラフィが組み合わせて用いられることがある。",
+      "sourceIds": [
+        "SRC5",
+        "SRC4"
+      ],
+      "topic": "造影CTと骨シンチグラフィ（遠隔転移検索）"
+    },
+    {
+      "points": "炎症性乳癌は、皮膚のびまん性の発赤・浮腫・オレンジの皮様変化を特徴とし、明らかな腫瘤を伴わないこともあり、T4dに分類される。通常の浸潤性乳管癌は、しこりを主訴とし、腫瘍径によりT1からT3に分類される。炎症性乳癌は大きさに関わらずT4dとなり、ⅢB期以上に分類される進行性の病態である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "炎症性乳癌と通常の浸潤性乳管癌"
+    }
+  ],
+  "eraConsiderations": [
+    "AJCC第8版（2018年発効）が現行の病期分類であり、予後病期にバイオマーカーを組み込む。日本乳癌学会の乳癌診療ガイドラインは2022年版が参照され、がん情報サービスは臨床・病理 乳癌取扱い規約第19版（2025年）を引用している。NCCNガイドラインは頻繁に改訂されるため、病期診断の検査適応は版により変わりうる。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Breast tumours (ICD10 C50) — TNM 8th edition staging data sheet",
+      "url": "https://digital.nhs.uk/ndrs/data/cancer-data-training-materials/staging-sheets/breast-tumours",
+      "publisher": "NHS England (National Disease Registration Service)",
+      "kind": "official",
+      "points": "NHS England NDRSのTNM第8版乳癌シート。T分類（Tis、T1≦2cm、T2 2〜5cm、T3＞5cm、T4胸壁・皮膚浸潤・炎症性乳癌）、N分類（cN1可動性腋窩、cN2固定・癒着または内胸、cN3鎖骨下・鎖骨上、pN1 1〜3個・pN2 4〜9個・pN3 10個以上）、M分類、病期群（0期〜Ⅳ期）を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "乳がん 治療",
+      "url": "https://ganjoho.jp/public/cancer/breast/treatment.html",
+      "publisher": "国立がん研究センター がん情報サービス",
+      "kind": "official",
+      "points": "国立がん研究センターがん情報サービスの乳がん治療ページ。病期は腫瘍の大きさ・リンパ節転移・遠隔転移で決まること、0期〜Ⅳ期の表、臨床病期と病理病期、浸潤性乳管癌が最も多い組織型であること、ER・PR・HER2・Ki67によるサブタイプ分類、0〜ⅢA期は手術中心・ⅢB〜Ⅳ期は薬物療法中心、BRCA変異が手術の選択肢に影響しうることを支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Breast Cancer Stages",
+      "url": "https://www.cancer.org/cancer/types/breast-cancer/understanding-a-breast-cancer-diagnosis/stages-of-breast-cancer.html",
+      "publisher": "American Cancer Society",
+      "kind": "society",
+      "points": "米国癌協会（ACS）の乳癌病期ページ。AJCC TNMシステム、T・N・M各分類の詳細（T1≦2cm、T2 2〜5cm、T3＞5cm、T4胸壁・皮膚、N1 1〜3個、N2 4〜9個、N3 10個以上・鎖骨下・鎖骨上、M0/M1）、第8版でのグレード・ER・PR・HER2・Oncotype DXを組み込んだ予後病期、臨床病期と病理病期を支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "The Japanese breast cancer society clinical practice guidelines for breast cancer screening and diagnosis, 2022 edition",
+      "url": "https://link.springer.com/article/10.1007/s12282-023-01521-x",
+      "publisher": "Japanese Breast Cancer Society (Springer/Breast Cancer)",
+      "kind": "guideline",
+      "points": "日本乳癌学会の乳癌診療ガイドライン（検診・診断）2022年版。BQ1（術前造影乳房MRIで検出された悪性疑い病変で術式に影響するものは組織診断を行う）、BQ2（遠隔転移の徴候がないⅠ〜Ⅱ期では術前CT・PET-CT全身検索の意義は低く、術前化学療法の対象では病期・サブタイプ・グレード・背景により検討する）を支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Role of [18F]FDG PET/CT in patients with invasive breast carcinoma of no special type: Literature review and comparison between guidelines",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11440802/",
+      "publisher": "European Journal of Nuclear Medicine and Molecular Imaging (PMC)",
+      "kind": "review",
+      "points": "GroheuxらのFDG PET/CT総説（Eur J Nucl Med Mol Imaging 2024、PMC11440802）。NCCN・ESMO・ABCの病期診断ワークアップ比較表を含み、局所病期評価（マンモグラフィ・超音波±乳房MRI）、全身病期評価（胸部造影CT・腹部骨盤造影CTまたは造影MRI・骨シンチグラフィ）、Ⅳ期での中枢神経症状がある場合の造影頭部MRI、T2以上またはN+での追加検査を支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Brain MRI to Diagnose Brain Metastasis",
+      "url": "https://www.breastcancer.org/screening-testing/brain-mri",
+      "publisher": "Breastcancer.org",
+      "kind": "society",
+      "points": "Breastcancer.orgの頭部MRIページ。乳癌の脳転移は頭痛・めまい・記憶障害・けいれんなどをきたすこと、脳関連症状があるときに頭部MRIが指示されること、脳転移の検索では常に造影を用いること、脳転移検出に最も感度の高い検査は頭部MRIであること、無症状では通常頭部MRIは行われないことを支持する。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Risk Assessment, Genetic Counseling, and Genetic Testing for BRCA-Related Cancer: Recommendation Statement",
+      "url": "https://www.aafp.org/afp/2020/0215/p233",
+      "publisher": "American Academy of Family Physicians",
+      "kind": "society",
+      "points": "AAFPによるUSPSTFのBRCA関連癌リスク評価・遺伝カウンセリング・遺伝子検査勧告の要約。乳癌・卵巣癌などの個人歴・家族歴がある女性を家族歴評価ツールで評価し、陽性なら遺伝カウンセリング、適応があれば遺伝子検査を行うこと、家族歴がリスクと関連しない女性にはルーチンの遺伝子検査を推奨しないことを支持する。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Current approach of the axilla in patients with early-stage breast cancer",
+      "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(17)31451-4/abstract",
+      "publisher": "The Lancet",
+      "kind": "review",
+      "points": "The Lancetの腋窩手術総説。腋窩リンパ節郭清が病期診断の標準であったが、臨床的に腋窩陰性の早期乳癌ではセンチネルリンパ節生検がこれに代わったこと、限局したセンチネルリンパ節転移では郭清の省略や腋窩照射への置換が可能であることを支持する。"
+    },
+    {
+      "id": "SRC9",
+      "title": "From Axillary Lymph Node Dissection to Sentinel Node Biopsy in Breast Cancer: A 23-Year Population-Based Large-Sample Study with Long-Term Survival Outcomes",
+      "url": "https://www.tandfonline.com/doi/full/10.2147/BCTT.S573154",
+      "publisher": "Breast Cancer: Targets and Therapy (Taylor & Francis)",
+      "kind": "primary",
+      "points": "センチネルリンパ節生検から腋窩リンパ節郭清への移行を検証した集団ベース研究（Breast Cancer: Targets and Therapy）。センチネルリンパ節生検が早期乳癌の病期診断において腋窩リンパ節郭清にほぼ取って代わったこと、ACOSOG Z0011などの試験で郭清省略の安全性が示されたことを支持する。"
+    },
+    {
+      "id": "SRC10",
+      "title": "Few women with history of breast cancer and ovarian cancer take recommended genetic test",
+      "url": "https://ph.ucla.edu/news-events/news/few-women-history-breast-cancer-and-ovarian-cancer-take-recommended-genetic-test",
+      "publisher": "UCLA Fielding School of Public Health",
+      "kind": "official",
+      "points": "UCLA Fielding School of Public Healthの記事。NCCNガイドラインに基づく遺伝子検査の基準として、45歳以下での乳癌診断、50歳以下での診断＋近親者の乳癌、近親者の50歳以下での乳癌または卵巣癌、卵巣癌の既往などを挙げていることを支持する。"
+    }
+  ],
+  "researchedBy": "Muse survey (wave56)",
+  "researchedAt": "",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

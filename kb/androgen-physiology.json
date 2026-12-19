@@ -1,0 +1,184 @@
+{
+  "conceptId": "androgen-physiology",
+  "nameJa": "アンドロゲン生理",
+  "nameEn": "Androgen Physiology",
+  "questionIds": [
+    "medical-111-G-020"
+  ],
+  "sections": [
+    {
+      "type": "pathophysiology",
+      "title": "視床下部—下垂体—精巣系",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "視床下部から拍動性に分泌されるGnRHは、前葉下垂体に作用してLHとFSHの分泌を促進する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "LHは精巣のLeydig細胞表面の受容体に作用し、cAMP経路を介してコレステロールからのテストステロン合成を促進する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "FSHはSertoli細胞に作用し、テストステロンと協調して精子形成やSertoli細胞機能を調節する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "definition",
+      "title": "アンドロゲン受容体",
+      "statements": [
+        {
+          "id": "C4",
+          "text": "アンドロゲン受容体（AR）はステロイドホルモン核内受容体スーパーファミリーに属するリガンド依存性転写因子であり、典型的には細胞内に存在する。アンドロゲン結合後、核へ移行してアンドロゲン応答配列を介した遺伝子転写を調節する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "テストステロンと5α還元酵素",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "5α還元酵素はテストステロンをジヒドロテストステロン（DHT）へ変換する。DHTはテストステロンより強力なアンドロゲンであり、前立腺などの組織ではアンドロゲン作用を増幅するため、5α還元酵素はテストステロンを単純に不活化する酵素ではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "副腎アンドロゲンの合成",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "副腎皮質網状帯で産生されるDHEA、DHEA-S、アンドロステンジオンなど、本記述で対象とする古典的な副腎アンドロゲンおよび前駆体は、ステロイドホルモン共通の前駆物質であるコレステロールから、まずプレグネノロンを経て合成される。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "DHEA、DHEA-S、アンドロステンジオンなどの古典的な副腎アンドロゲンは、循環中で比較的弱いアンドロゲンまたは前駆体として存在し、末梢組織でテストステロンやDHTなどへ変換され得る。ただし、11-酸素化アンドロゲン系には、末梢代謝を経て強い活性を示す11-ケトテストステロンなども含まれ、これらを一律に弱いアンドロゲンまたは単なる前駆体とは扱わない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "LHとFSHの標的細胞",
+      "points": "ヒトの正常な視床下部—下垂体—精巣系では、LHの主要な直接標的はLeydig細胞であり、LHはテストステロン産生を促進する。LHがSertoli細胞機能に関与する場合は、主としてLeydig細胞由来テストステロンを介した間接作用である。一方、FSHの主要な直接標的はSertoli細胞で、精子形成やインヒビンなどのSertoli細胞機能を調節する。したがって「LHはSertoli細胞に直接作用する」は誤りである。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "GnRHの作用部位",
+      "points": "正常なヒトでは、GnRHの主要な直接作用部位は前葉下垂体の性腺刺激ホルモン産生細胞であり、LH・FSHの分泌を調節する。GnRHがLeydig細胞を直接刺激するのではなく、下垂体から分泌されたLHがLeydig細胞に直接作用してテストステロン産生を促進する。したがって「GnRHはLeydig細胞に直接作用する」は誤りである。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "アンドロゲン受容体の局在",
+      "points": "転写を調節する古典的ARは、典型的には細胞内の可溶性核内受容体であり、リガンド結合後に核へ移行して転写を調節する。したがって「古典的アンドロゲン受容体は膜蛋白である」は誤りである。ただし、アンドロゲンには膜関連受容体や膜を介する非ゲノム性シグナルが報告されており、それらまで否定する記述ではない。",
+      "sourceIds": [
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "5α還元酵素の作用",
+      "points": "5α還元酵素はテストステロンをDHTへ変換する。DHTはより強力なアンドロゲンであるため、「テストステロンは5α還元酵素で不活化される」は誤りである。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "副腎アンドロゲンの起源",
+      "points": "DHEA、DHEA-S、アンドロステンジオンなどの古典的な副腎アンドロゲンは、副腎皮質でコレステロールを起点に合成され、末梢でより強力なアンドロゲンへ変換され得る。したがって、本設問の「これらの副腎アンドロゲンはコレステロールから合成される」は正しい。なお、11-酸素化アンドロゲン系には11-ケトテストステロンなど活性の強い代謝物も含まれるため、副腎由来アンドロゲン全体を一律に弱い前駆体と表現してはならない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4",
+        "SRC5"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第111回（2017年頃）から第120回（2026年頃）まで、GnRHが下垂体を介してLH・FSHを調節し、LHがLeydig細胞、FSHがSertoli細胞に作用するという基本生理に大きな標準変更はない。",
+    "ARを古典的には細胞内の核内受容体、5α還元酵素をテストステロンからDHTへの変換酵素とする理解も、出題期間を通じて基本的に不変である。一方、膜関連AR・非ゲノム性アンドロゲンシグナルは研究上報告されており、古典的ARの説明と区別する必要がある。",
+    "近年は11-酸素化アンドロゲンなど副腎由来アンドロゲン代謝物の知見が拡大した。2020年の総説では、11-酸素化アンドロゲンが健康および疾患における重要なアンドロゲン群として整理されている。したがって、古典的なDHEA、DHEA-S、アンドロステンジオンを弱いアンドロゲンまたは前駆体とする説明は対象を限定して用いる。",
+    "本設問は治療推奨や診断閾値を問わない基礎生理であり、版が変わる治療ガイドラインの適用はない。最新の11-酸素化アンドロゲン研究は基礎・臨床研究段階であり、本設問の「副腎アンドロゲンはコレステロール由来」という基本判定を変更しない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "The Immunophysiology of Male Reproduction",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7158304/",
+      "publisher": "National Library of Medicine, PubMed Central",
+      "kind": "review",
+      "points": "GnRHによる下垂体LH・FSH分泌、LHのLeydig細胞作用、FSHおよびテストステロンのSertoli細胞作用、テストステロンからDHTへの変換を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Androgen Receptor Structure, Function and Biology: From Bench to Bedside",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4810760/",
+      "publisher": "National Library of Medicine, PubMed Central",
+      "kind": "review",
+      "points": "古典的ARがステロイドホルモン核内受容体に属する細胞内転写因子であること、テストステロンが5α還元酵素によりDHTへ変換されること、膜関連・非ゲノム性アンドロゲンシグナルが別途報告されていることを支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Adrenal androgens and androgen precursors: definition, synthesis, regulation and physiologic actions",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4437668/",
+      "publisher": "Frontiers in Endocrinology / PubMed Central",
+      "kind": "review",
+      "points": "副腎由来DHEA、DHEA-S、アンドロステンジオンなどの産生、コレステロールを共通前駆体とするステロイド合成、弱いアンドロゲンまたは前駆体としての性質、末梢での変換、11-酸素化副腎C19ステロイドの活性化を支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Steroid hormones: relevance and measurement in the clinical laboratory",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3636985/",
+      "publisher": "National Library of Medicine, PubMed Central",
+      "kind": "review",
+      "points": "副腎皮質・性腺などで産生されるステロイドホルモンがコレステロール由来であること、副腎皮質がDHEA、DHEA-Sなどの副腎アンドロゲンを産生することを支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "11-Oxygenated androgens in health and disease",
+      "url": "https://doi.org/10.1038/s41574-020-0336-x",
+      "publisher": "Nature Reviews Endocrinology",
+      "kind": "review",
+      "points": "11-酸素化アンドロゲンを健康および疾患におけるアンドロゲン群として整理し、11-ケトテストステロンなどの活性アンドロゲンを古典的な弱い副腎アンドロゲン・前駆体と区別して扱う根拠を提供する。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（公開情報源を実取得して確認、人間による十分な検証は未実施）"
+}

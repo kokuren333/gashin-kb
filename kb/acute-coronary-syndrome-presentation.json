@@ -1,0 +1,545 @@
+{
+  "conceptId": "acute-coronary-syndrome-presentation",
+  "nameJa": "急性冠症候群の症候・診断",
+  "nameEn": "Acute Coronary Syndrome Presentation and Diagnosis",
+  "questionIds": [
+    "medical-111-E-064",
+    "medical-112-B-044",
+    "medical-112-E-050",
+    "medical-113-A-061",
+    "medical-113-F-071",
+    "medical-116-B-038",
+    "medical-116-C-045"
+  ],
+  "sections": [
+    {
+      "type": "definition_classification",
+      "title": "定義・分類・不安定化",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "急性冠症候群（ACS）は、冠動脈プラークの破綻と血栓形成により高度狭窄または閉塞を来し急性心筋虚血を呈する病態で、不安定狭心症（UA）、急性心筋梗塞（AMI）、虚血による心臓突然死を包括する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "ACSは心電図の持続性ST上昇の有無でSTEMIと非ST上昇型ACS（NSTE-ACS）に分け、NSTE-ACSは心筋壊死を示すトロポニン上昇があればNSTEMI、なければUAと分類する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "UAの臨床像は、安静時狭心症、新規発症の重症狭心症（最近2か月以内）、増悪型狭心症（頻度・強さ・持続の増大、閾値低下）である。労作で数分、休息2〜3分で消える発作が1週間続いた後に安静でも持続するようになる経過は増悪型からACSへの移行を示す。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "数か月、坂道・階段で前胸部圧迫感が5分程度の安静で改善していた患者に、安静でも45分改善しない痛みが出れば、安定狭心症ではなくACS／AMIを考える。持続時間と安静時発症への変化が決め手である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "冠危険因子は年齢、喫煙、脂質異常症、糖尿病、高血圧、家族歴（若年発症は男性55歳未満・女性65歳未満）、腎機能障害などであり、ACSを疑う症状に3つ以上の危険因子が重なると可能性が高くなる。既往の心筋梗塞と類似した症状、またはより強い症状もACSの可能性を上げる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "typical_presentation",
+      "title": "典型的な胸痛の性状",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "ACSの胸痛は前胸部・胸骨後部の重苦しさ、圧迫感、絞扼感、息が詰まる感じ、焼け付くような感じとして訴えられることが多く、単なる不快感のこともある。「焼けるような痛み」だけでは逆流性食道炎と決められず、持続と経過で判断する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "放散部位は顎・下顎、頸部・咽頭部、肩、腕（とくに左腕）、背部、心窩部である。胸部症状を伴わず放散部位だけに限局することもある。下顎や咽頭部への放散は虚血性胸痛を支持する有用な情報である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "狭心症・UAの胸痛は数分程度が多く長くても15〜20分で、安静やニトログリセリンで1〜5分で消失すれば狭心症らしい。20分以上持続し性状がACSに合えばAMIの可能性が高く、20秒以下の痛みは狭心痛の可能性が低い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "随伴症状として冷汗、悪心・嘔吐、呼吸困難、息苦しさ、苦悶様表情がみられる。男性では冷汗、女性では悪心・嘔吐・呼吸困難感が多いとされる。突然の前胸部全体の痛み＋咽頭部放散＋冷汗で、呼吸による変動も胸部圧痛もなければACSを最優先に疑う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "刺されるような痛み、チクチクする痛み、触って痛む痛みは狭心痛ではないことが多く、ACSの痛みは呼吸・咳・体位変換の影響を受けない。吸気時に増悪する痛みは胸膜炎・心膜炎・肺血栓塞栓症など胸膜性疼痛を示唆し、虚血の可能性を下げる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "左乳房付近など非常に限局した部位の痛み、衣類が触れただけで痛むような表在性・圧痛性の痛みは、内臓痛である虚血性胸痛らしくない。飲水で増悪する痛みは食道疾患など嚥下と関連する病態を示唆し、ACS診断に有用な情報ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "atypical_equivalents",
+      "title": "非典型症状・狭心症等価症状",
+      "statements": [
+        {
+          "id": "C12",
+          "text": "非典型的な症状や軽微な症状が重篤なACSの症状であることはまれではなく、とくに高齢者、糖尿病患者、女性でしばしばみられる。症状の性状のみでACSを除外してはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "高齢者では心筋虚血の症状として息切れを訴えることがあり、全身倦怠感、食欲不振、失神、意識レベル低下が唯一の症状のこともある。80歳女性で食欲不振・冷汗・息苦しさが前日から持続する像は、胸痛がなくてもACSの等価症状として扱う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "発汗と悪心だけが安静時に出現し数分で改善する発作を繰り返す高齢者でも、高血圧・糖尿病・陳旧性心筋梗塞があればACSを疑う。胸痛の欠如は除外根拠にならず、まず心電図とトロポニンで評価する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "呼吸困難、疲労、上腹部痛、顎・頸・腕・肩・背部の不快感は狭心症等価症状として胸痛と同等に扱う。2021年の胸痛ガイドラインは「非典型胸痛」という語を避け、心臓性・心臓性の可能性・非心臓性と表現することを勧める。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "身体所見はACSでも正常なことが多い。心音・呼吸音の異常がなく血圧・SpO2が保たれていてもACSは否定できず、逆に両側肺下部のcoarse cracklesは左室充満圧上昇・心不全合併（Killip分類II以上）を示唆する重症所見である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "ecg_biomarker_imaging",
+      "title": "心電図・バイオマーカー・画像",
+      "statements": [
+        {
+          "id": "C17",
+          "text": "ACSが疑われる患者では、ただちに（10分以内に）12誘導心電図を記録する。初回心電図で診断できず症状が持続すれば5〜10分ごとに再記録し、経時変化を比較する。発汗・悪心のみの症例でも、血液検査とともにまず行うべき検査は12誘導心電図である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "ST上昇の診断基準は、隣接する2つ以上の誘導でJ点計測し、V2〜V3では40歳以上男性2.0mm以上、40歳未満男性2.5mm以上、女性は年齢を問わず1.5mm以上、それ以外の誘導では1.0mm以上である（左室肥大・左脚ブロックのない場合）。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "前胸部の広範なST上昇は前壁の貫壁性虚血を示し、V1〜V3のST上昇にII・III・aVF・V5〜V6のST低下（対側性変化）を伴えば前壁梗塞として矛盾しない。ST低下をみたら対側誘導のST上昇がないか必ず確認する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "ST低下0.5mm以上は心内膜下虚血を反映し予後不良の予測因子である。V2〜V4のST低下に心エコーで左室前壁の壁運動低下を伴い心囊液貯留がなければ、NSTE-ACSが最も可能性が高い。ただしV1〜V3中心のST低下は純後壁梗塞の対側性変化のこともあり、背側部誘導V7〜V9（隣接2誘導以上で0.5mm以上のST上昇）で確認する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "初回心電図に異常がないことでACSを除外できない。NSTE-ACSでは30％超で心電図が正常でありうる。洞性頻脈のみ、上室性頻拍や完全房室ブロックといった調律異常だけでは、放散痛と冷汗を伴う持続性前胸部痛の説明にならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "心筋トロポニン上昇は健常人の99パーセンタイル値を超える場合と定義され、AMIの診断には上昇・下降の経時変化に加え、虚血を示唆する症状・心電図変化・画像所見などが必要である。トロポニン陽性だけでACSと確定せず、心不全、腎不全、心筋炎、肺血栓塞栓症、敗血症などでも上昇する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "発症早期はトロポニンがまだ上昇しないことがある。高感度トロポニンでは初回から1〜3時間後（ESCの0/1時間・0/2時間アルゴリズム）に再検し、定性検査では発症6時間以降に再検する。STEMIでは採血結果を待って再灌流を遅らせてはならない。CKは発症3〜8時間で上昇し10〜24時間で最大となり3〜6日で正常化するため、前日発症例でCK 450 U/L・CK-MB 42 U/Lは経過に合う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "differential",
+      "title": "鑑別疾患の決め手",
+      "statements": [
+        {
+          "id": "C24",
+          "text": "逆流性食道炎は胸焼けのような灼熱感を訴え、食後の仰臥位で増強し制酸薬で軽減する。労作性圧迫感の既往、安静で45分持続する痛み、トロポニン陽性がそろえば、夕食後の発症でも食道炎よりAMIを優先する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "急性大動脈解離は突然の引き裂かれるような激烈な胸背部痛で、解離の進行とともに痛みが腰部・下肢へ移動し、四肢血圧差（15mmHg超）や大動脈弁逆流雑音を伴いうる。放散痛と冷汗があっても、移動性・血圧差・雑音がなければACSが優位であり、逆にそれらがあれば造影CTを急ぐ。Stanford A型では約5％で冠動脈入口部を巻き込みSTEMIを合併する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "急性肺血栓塞栓症は呼吸困難・頻呼吸を伴い、胸膜性疼痛、頻脈、低酸素血症、深部静脈血栓症や術後安静臥床・悪性腫瘍などの背景が手がかりになる。SpO2 99％で呼吸性の痛み変動がなく咽頭部放散と冷汗が主体ならPEよりACSらしく、確定には臨床的確率に応じDダイマーとCT肺動脈造影を用いる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "急性心膜炎の診断は、①心膜性胸痛（鋭く胸膜性・体位性で仰臥位増悪、前傾で軽減）、②心膜摩擦音、③広範なST上昇またはPR低下、④新規・増悪する心囊液貯留、の4項目中2項目以上である。限局したST低下と前壁壁運動低下、心囊液なしの像は心膜炎らしくない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "たこつぼ症候群は一過性の左室壁運動異常が単一冠動脈支配域を超えて広がり、典型的には心尖部無収縮（apical ballooning）と心基部過収縮を示し、トロポニン上昇は壁運動異常の範囲に比して比較的小さくBNPが著明に上昇する。閉経後女性に多いが、労作性狭心症の既往とトロポニン陽性・持続痛ではAMIをまず考える。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "ウイルス性心筋炎は最近のウイルス感染を背景に胸痛、不整脈、心不全で発症し、トロポニン上昇と心電図変化を伴いうるためACSと鑑別が要る。増悪型の労作時胸部重苦しさ、限局したST低下、冠動脈支配に一致する前壁壁運動低下は心筋炎よりACSを示す。自然気胸は突然の胸痛と呼吸困難、患側呼吸音減弱・過清音が主体で、トロポニン陽性や放散痛・冷汗の説明にならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "initial_workup_cases",
+      "title": "初期検査の順序と症例の読み方",
+      "statements": [
+        {
+          "id": "C30",
+          "text": "胸部造影CTは大動脈解離や肺血栓塞栓症を疑う場合の確定検査であり、発汗・悪心のみでACSが疑われる段階で心電図より先に行う検査ではない。心エコーは壁運動・心囊液・右室拡大などの鑑別に有用だが、心電図の代替にはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "運動負荷心電図と心筋シンチグラフィは、急性期の不安定な症状がある患者にまず行う検査ではない。負荷検査は胸痛再燃がなく心電図・トロポニンに異常がないがACSを否定できない低〜中等度リスク患者で、急性期評価の後に検討する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "胸部X線は心拡大、肺うっ血・肺水腫、胸水、縦隔拡大の評価と鑑別に有用だが、正常でもACSや肺血栓塞栓症を除外できない。心エコーで局所壁運動異常の部位・範囲から責任冠動脈を推察でき、壁運動異常のない心囊液は心膜炎、右房・右室拡大は肺血栓塞栓症を示唆する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "肺気腫は慢性の労作時呼吸困難が主体で、甲状腺機能亢進症は体重減少（食欲亢進にもかかわらず）、頻脈・不整脈、振戦、発汗・暑さ不耐、頻回の排便などを示し、上腸間膜動脈血栓症は所見に比して強い突然の腹痛が主体である。前日からの冷汗・息苦しさ・食欲低下にCK・CK-MB上昇とV1〜V3のST上昇があれば、これらではなくACSである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC9",
+            "SRC10"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "持続性ST上昇（基準はV2〜V3で男性40歳以上2.0mm・40歳未満2.5mm・女性1.5mm、他誘導1.0mm、隣接2誘導以上）があればSTEMIとして再灌流を急ぐ。ST上昇がなければNSTE-ACSとしてトロポニンとリスク評価で方針を決める。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "STEMI vs NSTE-ACS"
+    },
+    {
+      "points": "安定狭心症は労作で誘発され数分・安静1〜5分で消失する再現性のある発作。安静時発症、2か月以内の新規重症発症、頻度・持続の増悪（増悪型）はUAであり、20分以上持続すればAMIを疑う。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "不安定狭心症 vs 安定狭心症"
+    },
+    {
+      "points": "どちらもST上昇のないACSで、トロポニンが99パーセンタイルを超え上昇・下降を示せばNSTEMI、上昇がなければUA。発症早期の陰性は再検（高感度で1〜3時間後、定性で6時間以降）が必要。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "NSTEMI vs 不安定狭心症"
+    },
+    {
+      "points": "虚血痛は圧迫感・重苦しさで呼吸・咳・体位の影響を受けず顎・腕へ放散する。吸気で増悪する鋭い痛みは胸膜炎・心膜炎・肺血栓塞栓症・気胸を示唆する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "虚血性胸痛 vs 胸膜性疼痛"
+    },
+    {
+      "points": "下顎・咽頭部・頸部・肩・腕への放散はACS診断に有用。左乳房付近の限局痛、衣類接触で痛む表在痛、触って痛む痛みは虚血らしくない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "下顎・咽頭部放散 vs 限局痛・圧痛"
+    },
+    {
+      "points": "食道炎は灼熱感が食後仰臥位で増強し制酸薬で軽減、飲水・嚥下で変動する。ACSでも焼けるような痛みはありうるため、労作性既往・安静持続45分・冷汗・トロポニン陽性があればACSを優先する。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "ACS vs 逆流性食道炎"
+    },
+    {
+      "points": "解離は突然激烈で引き裂かれる痛みが背部から腰部・下肢へ移動し、四肢血圧差15mmHg超や大動脈弁逆流雑音を伴う。ACSは圧迫感と放散・冷汗が主体。解離が疑われれば造影CTが確定検査で、A型の約5％はSTEMIを合併する。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "ACS vs 急性大動脈解離"
+    },
+    {
+      "points": "PEは呼吸困難・頻呼吸・胸膜性疼痛・低酸素血症と静脈血栓の背景が主体で、確定は臨床的確率に応じたDダイマーとCT肺動脈造影。放散痛・冷汗主体でSpO2正常ならACSが優位。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ],
+      "topic": "ACS vs 急性肺血栓塞栓症"
+    },
+    {
+      "points": "心膜炎は鋭い胸膜性・体位性疼痛、摩擦音、広範ST上昇・PR低下、心囊液の4項目中2項目以上。限局ST低下＋冠支配に一致する壁運動低下＋心囊液なしはACSである。",
+      "sourceIds": [
+        "SRC6",
+        "SRC1"
+      ],
+      "topic": "ACS vs 急性心膜炎"
+    },
+    {
+      "points": "たこつぼは壁運動異常が単一冠支配域を超え心尖部ballooningと基部過収縮を示し、トロポニンは範囲に比して小さくBNP著増。労作性狭心症既往と持続痛・トロポニン陽性ではAMIを先に考える。",
+      "sourceIds": [
+        "SRC7"
+      ],
+      "topic": "ACS vs たこつぼ症候群"
+    },
+    {
+      "points": "心筋炎はウイルス感染後の胸痛・不整脈・心不全でトロポニンも上がる。増悪型労作症状、限局ST低下、前壁壁運動低下という冠支配に一致する像はACSを示す。",
+      "sourceIds": [
+        "SRC8",
+        "SRC1"
+      ],
+      "topic": "ACS vs ウイルス性心筋炎"
+    },
+    {
+      "points": "胸膜炎は吸気で増悪する胸膜性疼痛と発熱・摩擦音、気胸は突然の胸痛・呼吸困難と患側呼吸音減弱が主体。放散痛・冷汗・トロポニン陽性・ST変化は説明できない。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "ACS vs 胸膜炎・自然気胸"
+    },
+    {
+      "points": "高齢・糖尿病・女性のACSは食欲不振・息切れ・冷汗・悪心のみでも起こる。甲状腺機能亢進症は体重減少・振戦・暑さ不耐、上腸間膜動脈血栓症は所見に比して強い腹痛、肺気腫は慢性労作時呼吸困難が主体で、CK-MB上昇とST上昇は説明できない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC9",
+        "SRC10"
+      ],
+      "topic": "非典型ACS vs 甲状腺機能亢進症・上腸間膜動脈血栓症・肺気腫"
+    },
+    {
+      "points": "ACS疑いでは10分以内の12誘導心電図が第一選択で、トロポニンと並行する。造影CTは解離・PE疑い、心エコーは鑑別・合併症評価、運動負荷とシンチグラフィは急性期が落ち着いた低〜中等度リスクの評価に用い、急性症状の初手ではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "まず12誘導心電図 vs 造影CT・心エコー・負荷検査・シンチグラフィ"
+    }
+  ],
+  "eraConsiderations": [
+    "出題は第111回（2017年）〜第116回（2022年）で、日本循環器学会「急性冠症候群ガイドライン（2018年改訂版）」が期間中の現行ガイドラインである。10分以内の12誘導心電図、ST上昇基準、トロポニン99パーセンタイル、20分以上持続でAMI疑いという骨格は出題期間を通じて共通する。",
+    "ESCのACSガイドラインは2023年に統合版が公表され、UA・NSTEMI・STEMIを一つのスペクトラムとして扱い、高感度トロポニンの0/1時間・0/2時間アルゴリズムを推奨する。第116回時点の日本では定性トロポニン迅速検査の施設もあり、再検は発症6時間以降という運用が併記されていた。",
+    "「非典型症状」という表現は、2021年のAHA/ACC胸痛ガイドラインで心臓性・心臓性の可能性・非心臓性への言い換えが推奨された。ただし高齢者・糖尿病・女性で胸痛を欠くACSが多いという臨床事実自体は変わっていない。",
+    "心膜炎の診断基準は出題期間中はESC 2015の4項目中2項目以上が標準であり、その後も中核項目は同じである。たこつぼ症候群は2018年にInterTAK診断基準が提唱され、単一冠支配域を超える一過性壁運動異常という定義が整理された。",
+    "第111回E-064は共有症例文が、112回B-044と116回B-038は心電図・胸部X線の図が問題ファイルに含まれていないため、図の具体的所見は未確認である。本KBでは選択肢と正答から読み取れる鑑別の決め手のみを一般論として記録し、図所見を推測で補っていない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "急性冠症候群ガイドライン（2018年改訂版）",
+      "url": "https://jscvs.or.jp/wp-content/uploads/JCS2018_kimura.pdf",
+      "publisher": "日本循環器学会ほか合同研究班",
+      "kind": "guideline",
+      "points": "ACS定義と分類、胸痛の性状・放散・持続時間（15〜20分、20分以上でAMI疑い、20秒以下は低可能性）、非典型症状は高齢者・糖尿病・女性に多い、10分以内の12誘導心電図と5〜10分ごとの再記録、ST上昇基準（V2〜V3男性40歳以上2.0mm・未満2.5mm・女性1.5mm、他1.0mm）、ST低下0.5mm以上、トロポニン99パーセンタイルと再検時期、CKの経時変化、鑑別疾患表と解離・PE・食道炎の特徴、心エコー・胸部X線の位置づけ"
+    },
+    {
+      "id": "SRC2",
+      "title": "2023 ESC Guidelines for the management of acute coronary syndromes",
+      "url": "https://doi.org/10.1093/eurheartj/ehad191",
+      "publisher": "European Society of Cardiology / European Heart Journal",
+      "kind": "guideline",
+      "points": "ACSをUA・NSTEMI・STEMIのスペクトラムとして扱う、初期評価は病歴・症状・バイタル・身体所見・12誘導心電図・高感度トロポニン、心電図は初回医療接触から10分以内、0/1時間・0/2時間トロポニンアルゴリズム、胸痛の鑑別診断"
+    },
+    {
+      "id": "SRC3",
+      "title": "2021 AHA/ACC/ASE/CHEST/SAEM/SCCT/SCMR Guideline for the Evaluation and Diagnosis of Chest Pain",
+      "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001029",
+      "publisher": "American Heart Association / American College of Cardiology",
+      "kind": "guideline",
+      "points": "胸痛は胸部だけでなく肩・腕・頸・背部・上腹部・顎の痛みや呼吸困難・疲労も狭心症等価症状、「非典型」という語を避ける、鋭い胸膜性・体位性疼痛や限局した圧痛は虚血の可能性を下げる、高感度トロポニンが標準"
+    },
+    {
+      "id": "SRC4",
+      "title": "Guideline 14.1 – Acute Coronary Syndromes: Presentation",
+      "url": "https://www.anzcor.org/home/acute-coronary-syndromes/guideline-14-1-acute-coronary-syndromes-presentation/downloadpdf",
+      "publisher": "Australian and New Zealand Committee on Resuscitation (ANZCOR)",
+      "kind": "guideline",
+      "points": "胸骨後部圧迫感と腕・顎・頸への放散、随伴症状、非特異的症状は高齢者・女性・糖尿病で多い、胸壁圧痛による再現性はACSの陰性予測因子、NSTE-ACSの30％超で心電図正常、トロポニン99パーセンタイル超の動的上昇でMI、トロポニン上昇は心筋炎・PE・解離などでも起こる"
+    },
+    {
+      "id": "SRC5",
+      "title": "2019 ESC Guidelines for the Diagnosis and Management of Acute PE（ACC要約）",
+      "url": "https://www.ACC.org/latest-in-cardiology/articles/2020/07/10/08/44/2019-esc-guidelines-for-the-diagnosis-and-management-of-acute-pe",
+      "publisher": "American College of Cardiology",
+      "kind": "guideline",
+      "points": "PEの検査前確率（Wells・改訂Geneva）、低〜中等度確率ではDダイマー、高確率ではCT肺動脈造影が確定検査、心エコー単独ではPEを除外できない"
+    },
+    {
+      "id": "SRC6",
+      "title": "Acute Pericarditis: A Diagnosis of Exclusion",
+      "url": "https://www.acepnow.com/article/acute-pericarditis-a-diagnosis-of-exclusion/3/?singlepage=1",
+      "publisher": "ACEP Now（American College of Emergency Physicians）",
+      "kind": "review",
+      "points": "ESC 2015心膜炎診断基準（心膜性胸痛・摩擦音・広範ST上昇/PR低下・心囊液の4項目中2項目以上）、疼痛は鋭く胸膜性・体位性で仰臥位増悪・前傾で軽減、広範な凹型ST上昇とPR低下、トロポニン上昇は約3分の1"
+    },
+    {
+      "id": "SRC7",
+      "title": "Stress Cardiomyopathy Diagnosis and Treatment: JACC State-of-the-Art Review",
+      "url": "https://www.jacc.org/doi/10.1016/j.jacc.2018.07.072",
+      "publisher": "Journal of the American College of Cardiology",
+      "kind": "review",
+      "points": "たこつぼ症候群は単一冠支配域を超える一過性左室壁運動異常、心尖部ballooningと基部過収縮、トロポニン上昇は比較的小さくBNP著増、閉経後女性に多い、InterTAK・HFA-ESC診断基準"
+    },
+    {
+      "id": "SRC8",
+      "title": "ACC ECDP for Diagnosis and Management of Myocarditis: Key Points",
+      "url": "https://www.acc.org/Latest-in-Cardiology/ten-points-to-remember/2024/12/09/21/53/2024-acc-ecdp-on-myocarditis",
+      "publisher": "American College of Cardiology",
+      "kind": "consensus",
+      "points": "急性心筋炎は胸痛・不整脈・心不全で発症し最近のウイルス感染が手がかり、心電図・心エコー・トロポニンが初期検査、正常でも除外できない、CMRが診断に有用"
+    },
+    {
+      "id": "SRC9",
+      "title": "Hyperthyroidism (Overactive Thyroid)",
+      "url": "https://www.niddk.nih.gov/health-information/endocrine-diseases/hyperthyroidism",
+      "publisher": "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)",
+      "kind": "official",
+      "points": "甲状腺機能亢進症の症状は食欲亢進にもかかわらず体重減少、頻脈・不整脈、振戦、発汗・暑さ不耐、頻回の排便、甲状腺腫。高齢者では食欲低下や引きこもりなど異なる症状のこともある"
+    },
+    {
+      "id": "SRC10",
+      "title": "European Society for Vascular Surgery (ESVS) 2025 Clinical Practice Guidelines on the Management of Diseases of the Mesenteric and Renal Arteries and Veins",
+      "url": "https://doi.org/10.1016/j.ejvs.2025.06.010",
+      "publisher": "European Society for Vascular Surgery / European Journal of Vascular and Endovascular Surgery",
+      "kind": "guideline",
+      "points": "急性腸間膜虚血は所見に比して強い突然の腹痛が主体で、疑えば遅滞なくCT血管造影を行う。上腸間膜動脈血栓症は腹痛の病態であり、冷汗・息苦しさ・ST上昇・CK-MB上昇の説明にならない"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

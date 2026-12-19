@@ -1,0 +1,562 @@
+{
+  "conceptId": "amniotic-fluid-volume-disorders",
+  "nameJa": "羊水量異常（羊水過多・過少）",
+  "nameEn": "Amniotic Fluid Volume Disorders (Polyhydramnios and Oligohydramnios)",
+  "questionIds": [
+    "medical-111-G-017",
+    "medical-111-I-074",
+    "medical-114-C-059",
+    "medical-115-C-028",
+    "medical-120-F-044"
+  ],
+  "sections": [
+    {
+      "type": "physiology",
+      "title": "羊水の産生・吸収の生理",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "妊娠初期の羊水は主に母体血漿の透析様成分が胎児膜（羊膜・絨毛膜）を介して移行したもので、胎児皮膚からの移行も加わる。妊娠14〜16週頃から胎児尿が主たる産生源となり、後半は胎児尿が最大の供給源である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "胎児肺（気道）分泌液も羊水産生に寄与し、肺の発達・成熟に関わる。羊水の嚥下と気道への出入りが肺・消化管の発達を促す。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "羊水の吸収・除去の主経路は胎児の嚥下→消化管吸収であり、満期には1日500〜1000mL程度嚥下される。膜内経路（羊膜・胎盤胎児面血管への吸収）も1日200〜500mL程度寄与する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "胎児皮膚は角化が進む前は水分移行に関与するが、角化完了後はその寄与は小さくなる。それでも産生・吸収への関与という枠では選択肢に挙がる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "胎児直腸は通常、胎便を羊水腔へ排出する経路ではなく、羊水の産生・吸収への関与は最も小さい。胎便排出は分娩前後のストレス等で起こりうる例外である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "羊水量は産生（主に胎児尿＋肺分泌）と除去（主に嚥下＋膜内吸収）のバランスで決まる。したがって尿産生低下・尿路閉塞・破水は過少へ、嚥下障害・上部消化管閉塞・尿産生亢進は過多へ傾く。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC9"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "definitions_measurement",
+      "title": "定義と超音波測定（AFI・羊水ポケット）",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "羊水指数〈AFI〉は子宮を4象限に分け、各象限の最深羊水ポケット（臍帯・胎児部分を含まない）の垂直径を合計した値である。正常はおおむね5cm超〜24cm未満とされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "羊水ポケット（単一最深ポケット、SDP/DVP/MVP）は最も深い1つのポケットの垂直径で、正常は2cm以上8cm未満である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "羊水過少はAFI≦5cmまたは羊水ポケット<2cmで定義される。AFI 3.8cm、ポケット1cmはいずれも羊水過少に該当する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "羊水過多は単胎でAFI≧24cmまたは羊水ポケット≧8cmで定義される（SMFM）。AFI 28cmは軽度羊水過多の範囲である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "AFIは羊水過少を過大診断しやすく、羊水ポケットの方が不要な介入を減らすため、過少の診断ではポケット法が好まれる傾向がある。測定法により境界値付近の判定がずれる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "日本の産婦人科診療ガイドライン産科編にも羊水過多・羊水過少の診断と取り扱いがCQ306-1／306-2として独立に置かれており、量の異常は原因検索と管理方針に直結する所見として扱われる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7",
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "oligohydramnios_causes",
+      "title": "羊水過少の原因（胎児・胎盤・破水・薬剤）",
+      "statements": [
+        {
+          "id": "C13",
+          "text": "羊水過少の主な原因は、前期破水、子宮胎盤機能不全（妊娠高血圧症候群、胎児発育不全、常位胎盤早期剝離、過期妊娠等）、胎児尿産生低下を来す先天異常（両側腎無形成・異形成、膀胱出口閉塞等の尿路異常）、染色体異常、薬剤、特発性である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "胎児尿が後半の主産生源であるため、腎・尿路の先天異常は羊水過少の重要な原因であり、過少を認めたら胎児形態（特に腎・膀胱・尿路）の精密超音波検査が必要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "ACE阻害薬（およびARB等のレニン・アンジオテンシン系作用薬）は胎児腎血流・腎機能を低下させ、羊水過少、腎不全、肺低形成、骨格変形、胎児・新生児死亡を来しうるため妊娠中は避ける。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "NSAIDは胎児腎機能障害を介して羊水過少を来しうる。FDAは妊娠20週以降の使用回避を勧告し、20〜30週で必要な場合は最小量・最短期間とし、48時間超では羊水量モニタリングを考慮、30週以降は動脈管早期閉鎖のリスクも加わる。低用量アスピリンはこの勧告の例外である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "副腎皮質ステロイド、カルシウム拮抗薬、抗甲状腺薬は、羊水過少の代表的原因として挙がる薬剤ではない（それぞれ別の胎児・母体リスクや適応で評価する）。過少の薬剤原因としてまず押さえるのはACE阻害薬／ARBとNSAIDである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "羊水過少では臍帯圧迫が起こりやすく、分娩時の胎児心拍数異常（変動一過性徐脈など）や分娩耐容能低下、帝王切開、胎児死亡のリスクが上がる。早期発症・長期持続では肺低形成や四肢拘縮も問題になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC9"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "oligohydramnios_management",
+      "title": "羊水過少の評価と管理・分娩時期",
+      "statements": [
+        {
+          "id": "C19",
+          "text": "羊水過少と診断したら、破水の有無、胎児形態異常、胎児発育、胎盤所見、母体原因（高血圧・薬剤等）を評価する。BTB試験紙で色調変化がなければ前期破水を積極的には支持しないが、臨床所見と合わせて判断する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "管理は原因・週数・胎児状態で決まり、連続超音波による羊水量・発育評価とNST／BPP等による胎児モニタリングが中心である。絶対安静が一律に必要なわけではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "合併症のない孤立性羊水過少では36週0日〜37週6日頃の分娩、37週以降に診断されれば診断時点での分娩が多くの専門家に推奨される。34週台で胎児状態が保たれていれば、羊水過少のみで即日分娩とはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "陣痛発来し子宮口開大が進んだ羊水過少例では、羊水のクッション低下と臍帯頸部巻絡・辺縁付着等が重なると臍帯血流障害（圧迫）が疑われ、変動一過性徐脈として現れやすい。基線頻脈や基線細変動減少とは別の所見として読む。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "推定体重が週数相当（例：33週台で約1,988g、34週台で約2,050g）であれば、それだけで胎児発育不全とはいえない。発育不全は週数別標準に対する低値と経時的推移・血流所見で判断する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "polyhydramnios_causes",
+      "title": "羊水過多の原因と精査",
+      "statements": [
+        {
+          "id": "C24",
+          "text": "軽度羊水過多の多くは特発性だが、病的原因として最も多いのは母体糖尿病と胎児形態異常（食道閉鎖・十二指腸閉鎖等の上部消化管閉塞、嚥下障害を来す中枢神経・胸部異常、染色体・遺伝性疾患等）である。先天感染や同種免疫（胎児貧血）も原因になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "羊水過多を認めたら、詳細な胎児形態超音波検査と、母体糖代謝異常のスクリーニングを含む原因検索を行う。ただし既に50g経口ブドウ糖負荷試験が基準未満（例：125mg/dL、基準140未満）で陰性なら、75gOGTTを最優先の次手とする根拠は弱い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "羊水過多では子宮の過伸展により子宮収縮・切迫早産・前期破水・早産のリスクが上がり、胎位異常、破水時の臍帯脱出、常位胎盤早期剝離、分娩後出血も問題になる。重症では母体の呼吸困難や強い腹部不快感を来す。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "AFI 28cm（軽度）で胎児発育正常・明らかな形態異常なし・糖スクリーニング陰性の30週例では、まず早産リスク評価として子宮頸管長測定が優先される。頸管短縮の有無で安静・入院・経過観察や早産予防策の要否が変わる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "polyhydramnios_management",
+      "title": "羊水過多の管理（羊水除去・薬剤・分娩時期）",
+      "statements": [
+        {
+          "id": "C28",
+          "text": "羊水除去（amnioreduction）は、重症羊水過多で母体の強い不快感・呼吸困難がある場合にのみ考慮する。軽度・無症状例へのルーチン実施は推奨されず、破水・早産・剝離・感染等のリスクを伴う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "インドメタシン等のNSAIDを羊水量減少のみを目的に使うことは推奨されない（胎児腎機能・動脈管への影響）。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "ベタメタゾン筋注は早産が差し迫り胎児肺成熟促進が期待できる時期の投与が前提であり、羊水過多というだけで、切迫早産の評価なしにまず行う対応ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "塩酸リトドリン点滴静注は切迫早産に対する子宮収縮抑制が適応であり、収縮・頸管変化等の切迫早産所見を評価する前に羊水過多のみで開始するものではない。母体頻脈・肺水腫等の副作用も考慮する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "軽度特発性羊水過多では、羊水過多のみを理由とする胎児モニタリングは必須ではなく、満期の自然陣痛発来を待ち、他の適応がなければ39週未満の誘発は避け、分娩様式は通常の産科適応で決める。重症例は胎児異常の可能性を考え高次施設での分娩が推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "AFI≧30cm等の中等度以上では胎児死亡リスク上昇を踏まえ、32週頃からNST等のモニタリング開始や39週頃の分娩計画が検討される。重症度で管理が変わる点が軽度例との違いである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "産生 vs 吸収",
+      "points": "産生は主に胎児尿＋肺分泌（初期は膜・皮膚経由の母体血漿成分）、吸収は主に嚥下→消化管＋膜内経路。直腸はどちらにもほぼ関与しない。",
+      "sourceIds": [
+        "SRC4",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "羊水過少 vs 羊水過多の定義",
+      "points": "過少：AFI≦5cmまたはポケット<2cm。過多：AFI≧24cmまたはポケット≧8cm。正常AFIは5超〜24未満、ポケットは2以上8未満。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "AFI vs 羊水ポケット",
+      "points": "AFIは4象限合計で過少を過大診断しやすい。ポケット法は過少診断で不要介入を減らす。境界値では測定法の明示が重要。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "尿産生低下（過少） vs 嚥下障害（過多）",
+      "points": "腎無形成・尿路閉塞・腎血流低下は過少、食道／十二指腸閉鎖・嚥下障害は過多。胎児形態精査の着目点が正反対になる。",
+      "sourceIds": [
+        "SRC4",
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "破水による過少 vs 産生低下による過少",
+      "points": "前期破水は流出による過少でBTB試験紙・羊水流出所見が手がかり。BTB変化なしなら破水を積極支持せず、胎児異常・胎盤機能・薬剤を精査する。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "ACE阻害薬・NSAID vs その他薬剤",
+      "points": "ACE阻害薬／ARBとNSAIDは胎児腎機能低下を介し過少の原因。ステロイド・カルシウム拮抗薬・抗甲状腺薬は代表的原因ではない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC5",
+        "SRC11"
+      ]
+    },
+    {
+      "topic": "NSAIDの2つの胎児リスク",
+      "points": "20週以降は腎機能障害→羊水過少、30週以降は加えて動脈管早期閉鎖。低用量アスピリンはFDA勧告の例外。",
+      "sourceIds": [
+        "SRC5",
+        "SRC10"
+      ]
+    },
+    {
+      "topic": "羊水過少＋陣痛の臍帯圧迫 vs 基線異常",
+      "points": "クッション低下＋頸部巻絡では変動一過性徐脈＝臍帯血流障害が典型。胎児頻脈（基線上昇）や基線細変動減少とは読み分ける。",
+      "sourceIds": [
+        "SRC2",
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "羊水過少 vs 胎児発育不全",
+      "points": "両者は合併しうるが同義ではない。推定体重が週数相当なら過少があっても発育不全とはいえない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "即日分娩 vs 経過観察（過少34週台）",
+      "points": "孤立性過少の分娩目安は36〜37週台。34週台で胎児状態良好なら即日分娩や絶対安静ではなく、原因精査とモニタリングが優先。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "軽度過多 vs 重症過多",
+      "points": "AFI28cmは軽度で多くは特発性、頸管長等で早産リスク評価が先。重症・母体呼吸困難では羊水除去や高次施設分娩を考慮する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "頸管長測定 vs 羊水除去・リトドリン・ベタメタゾン",
+      "points": "過多ではまず切迫早産リスクを頸管長で評価する。羊水除去は重症症状例、リトドリンは切迫早産、ベタメタゾンは早産切迫時の肺成熟目的で、いずれも評価なしの第一手ではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "糖スクリーニング陰性 vs 75gOGTT優先",
+      "points": "糖尿病は過多の主要原因だが、50g負荷125mg/dL（基準140未満）陰性例では75gOGTTをまず行う優先度は下がり、頸管長測定が先になる。未検査・疑い例では糖代謝精査が重要。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "特発性軽度過多の分娩 vs 過少の分娩時期",
+      "points": "軽度特発性過多は39週未満誘発を避け自然発来を待つ。孤立性過少は36〜37週台分娩が目安で、方向が逆である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第111回（2017年）・第114回（2020年）・第115回（2021年）・第120回（2026年）を通じて、AFI≦5cm／ポケット<2cm＝過少、AFI≧24cm前後＝過多という骨格は共通する。ただし過多のAFI上限は文献により24cmと25cmの表記があり、第120回では基準5〜24cmと明示されている。",
+    "過少診断ではAFIの過大診断が問題となり、羊水ポケット法を好む流れが強まった。古い問題でもポケット1cmは明確に過少であり判定は変わらない。",
+    "NSAIDの羊水過少リスクは2020年10月のFDA勧告で妊娠20週以降の回避が明確化された。第115回（2021年）の出題はこの時期と重なり、ACE阻害薬と並ぶ薬剤原因として定着している。",
+    "SMFM Consult Series #46（2018年、2024年再確認）は過多をポケット≧8cmまたはAFI≧24cmと定義し、羊水除去は重症症状例のみ、軽度特発性では39週未満誘発回避を推奨しており、第120回の軽度例（AFI28cm）の判断と整合する。",
+    "日本の産婦人科診療ガイドライン産科編は2017年版案の時点でCQ306-1羊水過多・CQ306-2羊水過少を置き、2023年版・2026年版へ改訂が続く。国内管理は同ガイドラインが正本であり、海外基準と数値が微妙に異なる場合は国内基準を優先する。",
+    "胎児心拍数陣痛図の判読（変動一過性徐脈＝臍帯圧迫、基線・細変動の評価）は時代を通じて共通だが、別冊図版を見ないと基線値・細変動の有無は確定できない。本KBでは正答と整合する読み分けのみを記録する。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Society for Maternal-Fetal Medicine Consult Series #46: Evaluation and management of polyhydramnios (reaffirmed 2024)",
+      "url": "https://publications.smfm.org/publications/263-society-for-maternal-fetal-medicine-consult-series-46/",
+      "publisher": "Society for Maternal-Fetal Medicine",
+      "kind": "guideline",
+      "points": "過多の定義（ポケット≧8cmまたはAFI≧24cm）、主要原因は糖尿病と胎児異常、羊水除去は重症症状例のみ、インドメタシン不推奨、軽度特発性は39週未満誘発回避・重症は高次施設分娩"
+    },
+    {
+      "id": "SRC2",
+      "title": "Oligohydramnios - Gynecology and Obstetrics",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/antenatal-complications/oligohydramnios",
+      "publisher": "MSD Manual Professional Edition",
+      "kind": "reference",
+      "points": "過少の定義（AFI≦5cm、ポケット<2cm）、原因（胎盤機能不全・破水・ACE阻害薬・NSAID・胎児異常等）、形態精査、モニタリング、孤立性過少は36〜37週台分娩目安"
+    },
+    {
+      "id": "SRC3",
+      "title": "Polyhydramnios - Gynecology and Obstetrics",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/antenatal-complications/polyhydramnios#v50206807",
+      "publisher": "MSD Manual Professional Edition",
+      "kind": "reference",
+      "points": "過多の定義（AFI≧24cm、ポケット≧8cm）、原因、形態超音波と糖負荷検査、AFI≧30cmで32週からNST・39週頃分娩、羊水除去は重症症状時のみ"
+    },
+    {
+      "id": "SRC4",
+      "title": "Oligohydramnios - StatPearls",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK562326/",
+      "publisher": "NCBI Bookshelf (StatPearls)",
+      "kind": "reference",
+      "points": "羊水生理（胎児尿が主産生、嚥下と膜内経路が吸収）、過少の原因（破水・腎尿路異常・胎盤機能不全・ACE阻害薬／ARB／NSAID）、測定法と分娩時期"
+    },
+    {
+      "id": "SRC5",
+      "title": "FDA recommends avoiding use of NSAIDs in pregnancy at 20 weeks or later because they can result in low amniotic fluid",
+      "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-recommends-avoiding-use-nsaids-pregnancy-20-weeks-or-later-because-they-can-result-low-amniotic?fbclid=IwAR1bYbhFt-2d17vXlnf6NspLBR0z4SbNftkoTr9pB5QC1_JCSdIcWD7G5gE",
+      "publisher": "U.S. Food and Drug Administration",
+      "kind": "official",
+      "points": "NSAIDは妊娠20週以降で胎児腎障害→羊水過少、48時間超で羊水モニタリング考慮、中止で多くは可逆的"
+    },
+    {
+      "id": "SRC6",
+      "title": "Embryology, Amniotic Fluid - StatPearls",
+      "url": "https://www.statpearls.com/point-of-care/32457",
+      "publisher": "StatPearls",
+      "kind": "reference",
+      "points": "初期は母体血漿由来、後期は胎児尿と肺分泌が主産生、嚥下と膜内吸収が除去の主経路、皮膚角化後は皮膚経由移行が低下"
+    },
+    {
+      "id": "SRC7",
+      "title": "産婦人科診療ガイドライン―産科編2017（案）抜粋 CQ306-1／306-2",
+      "url": "https://fa.kyorin.co.jp/jsog/readPDF.php?file=68/9/068091853.pdf",
+      "publisher": "日本産科婦人科学会雑誌（杏林大学）",
+      "kind": "guideline",
+      "points": "国内ガイドラインに羊水過多・羊水過少の診断と取り扱いが独立CQとして置かれていること"
+    },
+    {
+      "id": "SRC8",
+      "title": "産婦人科診療ガイドライン 産科編 2023 [版]",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I033008262",
+      "publisher": "国立国会図書館サーチ",
+      "kind": "official",
+      "points": "日本産科婦人科学会・日本産婦人科医会編の国内産科ガイドライン2023年版の書誌（国内管理の正本）"
+    },
+    {
+      "id": "SRC9",
+      "title": "Polyhydramnios and Oligohydramnios",
+      "url": "https://emedicine.medscape.com/article/975821-print",
+      "publisher": "Medscape (eMedicine)",
+      "kind": "reference",
+      "points": "後半の羊水は主に胎児尿、嚥下が減少側に働くこと、過少では臍帯圧迫・肺低形成、過多・過少の合併症"
+    },
+    {
+      "id": "SRC10",
+      "title": "FDA warns pregnant women to avoid NSAIDs after 20 weeks",
+      "url": "https://publications.aap.org/aapnews/news/9205/FDA-warns-pregnant-women-to-avoid-NSAIDs-after-20",
+      "publisher": "American Academy of Pediatrics (AAP News)",
+      "kind": "official",
+      "points": "20週以降NSAID回避、低用量アスピリン例外、20〜30週は最小量最短期間・48時間超で羊水モニタリング、30週以降は動脈管閉鎖リスク"
+    },
+    {
+      "id": "SRC11",
+      "title": "FDA Safety Changes: Lotrel (amlodipine/benazepril)",
+      "url": "https://www.medscape.com/viewarticle/720915",
+      "publisher": "Medscape (FDA safety labeling)",
+      "kind": "official",
+      "points": "ACE阻害薬の妊娠中曝露で胎児腎機能低下、羊水過少、肺低形成、四肢拘縮、腎不全・死亡の報告"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

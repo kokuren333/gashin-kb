@@ -1,0 +1,529 @@
+{
+  "conceptId": "burn-depth-assessment",
+  "nameJa": "熱傷深度の評価",
+  "nameEn": "Burn Depth Assessment",
+  "questionIds": [
+    "medical-111-D-027"
+  ],
+  "sections": [
+    {
+      "type": "definition_diagnosis",
+      "title": "定義・分類",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "熱傷の深度は皮膚のどの層まで損傷が及んでいるかで決まり、日本ではI度・II度（浅達性・深達性）・III度に分類される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "皮膚は表皮と真皮の2層からなり、真皮は浅い乳頭層と深い網状層に分かれる。深度の判定にはこの層構造の理解が必要である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "I度熱傷は表皮のみの損傷、II度熱傷は真皮に及ぶ損傷、III度熱傷は真皮全層の損傷である。IV度は皮下組織・筋・骨に及ぶ損傷を指す。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "熱傷の重症度は深度だけでなく面積・部位・年齢・合併症でも決まるため、深度判定と面積評価を併せて行う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "assessment",
+      "title": "深度判定の方法",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "深度判定の4つの要素は、外見、水疱の有無と水疱底の色、圧迫による蒼白化、疼痛と知覚である。これらを組み合わせて判定する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "水疱底の色は最も有用な指標の一つで、ピンク色なら浅達性II度、蒼白色なら深達性II度を示唆する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "圧迫して蒼白化する部位は血流が保たれており浅い深度を示し、蒼白化しない部位は血流が途絶えた深い深度を示唆する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "ピンプリックテストでは、針刺しを鋭い痛みとして感じる部位は浅く、圧迫感としてのみ感じる部位は深い深度を示唆する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "superficial_depth",
+      "title": "I度・浅達性II度",
+      "statements": [
+        {
+          "id": "C9",
+          "text": "I度熱傷は発赤・疼痛・熱感のみで水疱を生じず、通常数日で治癒し瘢痕を残さない。日焼けが代表例である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "I度熱傷は熱傷面積（TBSA）の計算に含めない。面積評価の対象はII度とIII度の熱傷のみである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "浅達性II度熱傷は水疱を形成し、水疱底の真皮はピンク色で湿潤し、強い疼痛を伴い、圧迫で速やかに蒼白化する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "浅達性II度熱傷は通常1～2週間で上皮化して治癒し、肥厚性瘢痕を残さないことが多い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "deep_depth",
+      "title": "深達性II度・III度・IV度",
+      "statements": [
+        {
+          "id": "C13",
+          "text": "深達性II度熱傷は水疱底の真皮が蒼白色で、浅達性II度より疼痛が少なく知覚が鈍麻し、蒼白化は遅いか認められない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "深達性II度熱傷の治癒には通常3～4週間を要し、肥厚性瘢痕や瘢痕ケロイドを残す可能性が高い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "深達性II度とIII度の鑑別に必要な所見は24～48時間かけて出現することがあり、受傷直後の判定は暫定的である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "III度熱傷は真皮全層が破壊され、白色・褐色・黒色で乾燥し、羊皮紙様または革様で、水疱は通常みられない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "III度熱傷では知覚神経も破壊されるため中心部は無痛で、毛は容易に抜け、圧迫しても蒼白化しない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "III度熱傷は周囲からのみ上皮化するため自然治癒はせず、小さいものを除き切除と植皮を要する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "IV度熱傷は皮下組織・筋・骨に及び、炭化や深部組織の露出を伴い、再建や切断を要することがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis_pitfalls",
+      "title": "判定の限界・経時的変化",
+      "statements": [
+        {
+          "id": "C20",
+          "text": "受傷直後には深度の正確な判定は難しく、治癒の過程で深度が確定していくため、経時的な創部の観察と再評価が必要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "写真だけでの深度判定には限界があり、触診・疼痛・知覚・蒼白化の診察所見と組み合わせて判断する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "浮腫や水疱の状態は時間とともに変化するため、同一部位でも受傷からの時間で見かけの深度が変わりうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "深達性II度とIII度の両方の特徴を併せもつ創は、III度とみなして扱うのが安全である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pediatric_scald",
+      "title": "小児・熱湯熱傷の特徴",
+      "statements": [
+        {
+          "id": "C24",
+          "text": "小児の皮膚は成人より薄いため、同じ熱源でも深い熱傷になりやすい傾向がある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "小児の熱傷の原因はみそ汁・スープ・麺類・熱湯などの高温液体が大半で、ほとんどが予防可能とされる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "熱湯による熱傷の深度は液体の温度と接触時間で決まり、温度が高いほど、接触が長いほど深くなる。液体がたまった部位や衣服に覆われて接触が長引いた部位ほど深くなりやすい[?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "乳幼児では広範囲熱傷の際に低体温になりやすく、輸液には低血糖を防ぐための糖分の追加も考慮される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "severity",
+      "title": "面積評価",
+      "statements": [
+        {
+          "id": "C28",
+          "text": "熱傷面積はII度とIII度の合計で算定し、I度は含めない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "小児では頭部の占める割合が大きく下肢の割合が小さいため、9の法則より年齢別のLund-Browder表による評価が正確である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "患者本人の手掌（指まで含む）は体表面積の約1%に相当し、小範囲・散在性の熱傷面積の推定に用いる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment_referral",
+      "title": "治療・紹介基準",
+      "statements": [
+        {
+          "id": "C31",
+          "text": "III度熱傷は年齢を問わず熱傷センターへの紹介基準に該当する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "深達性II度またはIII度熱傷が顔面・手・足・外陰部・会陰・関節上にあれば、面積にかかわらず紹介基準に該当する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "小児（14歳以下または30kg未満）の熱傷はすべて熱傷センターへの紹介の対象となりうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C34",
+          "text": "熱傷の初期対応はまず流水による冷却で、受傷後3時間以内に20分間の冷却が植皮の可能性を下げるとされる。広範囲熱傷では低体温に注意する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C35",
+          "text": "浅達性II度熱傷の局所治療は湿潤環境の維持が目的で、外用剤と創傷被覆材が用いられる。III度熱傷に対しては創傷被覆材は積極的に推奨されていない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "I度熱傷は発赤のみで水疱を生じず数日で治癒するのに対し、浅達性II度熱傷は水疱を形成し水疱底がピンク色で湿潤し、1～2週間で治癒する。水疱の有無が両者の分かれ目である。",
+      "sourceIds": [
+        "SRC4",
+        "SRC3"
+      ],
+      "topic": "I度 vs 浅達性II度"
+    },
+    {
+      "points": "浅達性II度では水疱底の真皮がピンク色で圧迫により速やかに蒼白化し強い疼痛があるのに対し、深達性II度では水疱底が蒼白色で蒼白化は遅いかなく、疼痛は少なく知覚が鈍麻する。水疱底の色が最も有用な指標である。",
+      "sourceIds": [
+        "SRC4",
+        "SRC3"
+      ],
+      "topic": "浅達性II度 vs 深達性II度（水疱底の色）"
+    },
+    {
+      "points": "深達性II度は真皮深層までの損傷で毛包などからの上皮化が残るため3～4週間で治癒しうるのに対し、III度は真皮全層が破壊され自然治癒せず、切除と植皮を要する。",
+      "sourceIds": [
+        "SRC4",
+        "SRC2"
+      ],
+      "topic": "深達性II度 vs III度"
+    },
+    {
+      "points": "浅い深度の熱傷は圧迫で蒼白化し、毛細血管再充満が保たれているのに対し、深い深度では血流が途絶えて蒼白化しない。蒼白化の有無は深度判定の4要素の一つである。",
+      "sourceIds": [
+        "SRC3",
+        "SRC2"
+      ],
+      "topic": "蒼白化あり vs 蒼白化なし"
+    },
+    {
+      "points": "浅い深度では神経終末が露出して強い疼痛を訴えるのに対し、III度では知覚神経が破壊されて中心部は無痛となる。痛みが強いほど浅い、という逆説的な関係が深度判定の手がかりになる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "強い疼痛 vs 無痛"
+    },
+    {
+      "points": "II度熱傷は水疱を形成するのが特徴だが、III度熱傷では通常水疱はみられず、乾燥した革様・羊皮紙様の創面となる。水疱の有無だけでは深達性II度とIII度は区別できない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "水疱あり vs 水疱なし"
+    },
+    {
+      "points": "浅達性II度は湿潤したピンク色の創面なのに対し、深達性II度はより乾燥し、III度は乾燥した革様の創面となる。湿潤か乾燥かは血流と真皮の残存を反映する。",
+      "sourceIds": [
+        "SRC3",
+        "SRC1"
+      ],
+      "topic": "湿潤 vs 乾燥"
+    },
+    {
+      "points": "I度は数日、浅達性II度は1～2週間、深達性II度は3～4週間、III度は1～3か月以上と、深度が深いほど治癒に要する期間が長くなる。治癒期間は深度の逆算の手がかりになる。",
+      "sourceIds": [
+        "SRC4",
+        "SRC3"
+      ],
+      "topic": "治癒期間の違い"
+    },
+    {
+      "points": "I度と浅達性II度は瘢痕を残さないことが多いのに対し、深達性II度は肥厚性瘢痕や瘢痕ケロイドを残す可能性が高く、III度は瘢痕形成が必発である。",
+      "sourceIds": [
+        "SRC4",
+        "SRC2"
+      ],
+      "topic": "瘢痕が残らない vs 残る"
+    },
+    {
+      "points": "I度熱傷は熱傷面積（TBSA）の計算に含めないのに対し、II度とIII度は含める。面積評価の対象はII度以上である。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "TBSAに含める vs 含めない"
+    },
+    {
+      "points": "受傷直後の深度判定は暫定的で、深達性II度とIII度の区別に必要な所見は24～48時間かけて出現することがあるため、経時的な再評価が必須である。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "受傷直後の判定 vs 経時的再評価"
+    },
+    {
+      "points": "成人では9の法則で面積を概算できるが、小児では頭部の割合が大きく下肢の割合が小さいため、年齢別のLund-Browder表による評価が正確である。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "小児 vs 成人の面積評価"
+    },
+    {
+      "points": "熱湯熱傷は液体の温度と接触時間で深度が決まるのに対し、火炎熱傷はより高温で深部まで及びやすく、電撃熱傷は皮膚所見が軽くても深部組織の損傷が大きいことがある。受傷機転が深度の予測に役立つ。",
+      "sourceIds": [
+        "SRC3",
+        "SRC2"
+      ],
+      "topic": "熱湯熱傷 vs 火炎・電撃熱傷"
+    },
+    {
+      "points": "浅達性II度は保存的治療で上皮化するのに対し、III度は切除と植皮を要し、深達性II度は経過次第で植皮が必要になる。治療方針は深度判定の結果で大きく変わる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "保存的治療 vs 植皮"
+    }
+  ],
+  "eraConsiderations": [
+    "第111回（2017年）の出題時点で、I度・浅達性II度・深達性II度・III度の4段階分類と、水疱底の色・蒼白化・疼痛・知覚による判定法は確立した知見であった。",
+    "ABAの熱傷センター紹介基準は出題当時から維持されており、III度熱傷は年齢を問わず紹介基準に該当すること、小児は14歳以下または30kg未満が対象となることに変わりはない。",
+    "StatPearlsのBurn Classificationは2023年更新後にアーカイブ扱いとなったが、深度分類の内容そのものは現行のABA・MSD Manualの記述と一致している。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Guidelines for Burn Patient Referral",
+      "url": "https://www.ameriburn.org/burn-care-team/resources/guidelines-for-burn-patient-referral",
+      "publisher": "American Burn Association",
+      "kind": "society",
+      "points": "深度別の所見（表皮・浅達性II度・深達性II度・III度）、I度はTBSAに含めない、紹介基準（III度は年齢不問、深達性II度・III度が顔面・手・足・外陰部・会陰・関節上、小児14歳以下または30kg未満）、9の法則・Lund-Browder・手掌法"
+    },
+    {
+      "id": "SRC2",
+      "title": "Burns",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/burns/burns",
+      "publisher": "MSD Manual Professional Edition",
+      "kind": "reference",
+      "points": "深度分類（表皮・真皮浅層・真皮深層・真皮全層）、各深度の所見（蒼白化・疼痛・水疱・毛の抜けやすさ）、深達性II度とIII度の区別は24～48時間で出現、境界例はIII度とみなす、Lund-Browder表、Parkland公式"
+    },
+    {
+      "id": "SRC3",
+      "title": "Burn Classification",
+      "url": "https://www.statpearls.com/articlelibrary/viewarticle/18714",
+      "publisher": "StatPearls / NCBI Bookshelf",
+      "kind": "review",
+      "points": "深度判定の4要素（外見・蒼白化・疼痛・知覚）、各深度の所見と治癒期間（I度5～10日、浅達性II度2～3週、深達性II度は瘢痕必発、III度8週超・手術要）、温度と接触時間の相乗効果、TBSA算定法"
+    },
+    {
+      "id": "SRC4",
+      "title": "子どもの熱傷に対する処置",
+      "url": "https://www.radionikkei.jp/uptodate/uptodate_pdf/uptodate-210223.pdf",
+      "publisher": "あいち小児保健医療総合センター（ラジオNIKKEI 小児科診療UP-to-DATE）",
+      "kind": "reference",
+      "points": "小児の深度分類（水疱底ピンク＝浅達性II度、蒼白＝深達性II度）、治癒期間（浅達性II度1～2週、深達性II度3～4週、III度1～3か月以上・植皮要）、受傷直後の判定困難、冷却（3時間以内20分）、Lund-Browder・手掌法、小児の皮膚は薄く深くなりやすい、原因は高温液体が大半"
+    },
+    {
+      "id": "SRC5",
+      "title": "Burn Classification",
+      "url": "https://michiganburn.org/sbcc_ww/content/burn_classification_v1.pdf",
+      "publisher": "University of Michigan Burn Center (Michigan Burn Injury Information)",
+      "kind": "reference",
+      "points": "ABA深度分類、浅達性II度の所見（発赤・腫脹・薄い水疱・毛残存・湿潤・激痛・速い蒼白化・ピンプリック可）、深達性II度（白・斑状、遅い蒼白化、知覚低下）、III度（革様・白・暗赤・褐色・炭化、無毛、乾燥・硬い、無痛、蒼白化なし、ピンプリック不可）"
+    },
+    {
+      "id": "SRC6",
+      "title": "Burn Assessment (ABLS excerpt)",
+      "url": "https://www.kansashealthsystem.com/-/media/Files/PDF/For-Professionals/BurnFlierUpdate_Aug2017.pdf?la=en&hash=A1319EF3DA220F46AC1D335045B35CA9E1B1522C",
+      "publisher": "The University of Kansas Health System (Gene and Barbara Burnett Burn Center)",
+      "kind": "reference",
+      "points": "ABA 2016 ABLSに基づく深度分類表、I度（表皮のみ・ピンク・乾燥・水疱なし・3～5日治癒・蒼白化あり）、浅達性II度（明赤・真珠様ピンク・疼痛・湿潤・水疱・10日～2週治癒）、深達性II度、III度（黄褐・革様・炭化・白・周囲より陥凹・辺縁のみ疼痛・蒼白化なし）"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

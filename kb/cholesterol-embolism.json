@@ -1,0 +1,555 @@
+{
+  "conceptId": "cholesterol-embolism",
+  "nameJa": "コレステロール塞栓症",
+  "nameEn": "Cholesterol Embolism Syndrome (Atheroembolism / Cholesterol Crystal Embolization)",
+  "questionIds": [
+    "medical-111-D-042",
+    "medical-114-A-018",
+    "medical-118-C-001"
+  ],
+  "sections": [
+    {
+      "type": "definition_and_pathophysiology",
+      "title": "定義と病態",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "コレステロール塞栓症は、大動脈などの大血管のアテローム斑が破綻し、コレステロール結晶を含む破片が血流に乗って末梢の小動脈・細動脈に飛散し、機械的閉塞と炎症反応で多臓器障害を起こす疾患である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "結晶は直径150〜200μm程度の小動脈に詰まり、異物反応としてマクロファージや巨細胞の浸潤と内膜増殖を起こし、管腔の狭窄・閉塞へ進む。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "組織標本の作製過程でコレステロール結晶自体は溶け出すため、病理像では両凸の針状の裂隙として観察される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "血栓塞栓症とは異なり、血栓が大きな血管を突然閉塞させるのではなく、結晶のシャワーによる緩徐で亜急性の多臓器障害である点が特徴である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "腎臓は腹部大動脈に近く血流が豊富なため最も侵されやすく、次いで皮膚、消化管の順に侵されやすい。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "アテローム塞栓症、コレステロール結晶塞栓症とも呼ばれ、趾の虚血症状を指してブルートゥ症候群と呼ばれることもある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "triggers_timing_epidemiology",
+      "title": "誘因・発症時期・疫学",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "約80%は動脈内手技が誘因で、冠動脈造影、心臓カテーテル、経皮的冠動脈形成術・ステント留置、大血管手術などが代表的である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "抗凝固療法や血栓溶解療法も誘因になる。潰瘍化したプラークを覆う保護的な血栓が溶けることで、コレステロール結晶が放出されやすくなると考えられている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "明らかな誘因のない自然発生もあり、全体の約20%以下とされる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "発症は手技の直後ではなく数日〜数週間の遅れが特徴で、典型的には手技の2〜6週間後に腎不全と皮膚症状が出現する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "好発するのは60歳以上の男性で、高血圧、糖尿病、喫煙、動脈硬化性疾患を背景にもつことが多い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical_manifestations",
+      "title": "臨床像：皮膚・腎・全身",
+      "statements": [
+        {
+          "id": "C12",
+          "text": "皮膚症状は最も早期に現れやすく、網状皮斑が最も多い皮膚所見で、両側の下肢・足部を中心にみられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "疼痛を伴う趾の暗紫色変化は特徴的で、太い動脈は閉塞されないため足背動脈の触知は保たれ、足関節上腕血圧比の低下を伴わないことが多い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "腎障害は亜急性・階段状に進行するクレアチニン上昇で、軽度の蛋白尿と顕微鏡的血尿を伴い、尿沈渣は比較的おとなしい。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "全身症状として発熱、倦怠感、体重減少、筋肉痛、食欲不振などの炎症症状を伴うことがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "眼では網膜動脈のコレステロール塞栓がみられ、一過性黒内障や視力障害の原因になる。眼底検査で確認できることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "消化管では腹痛、消化管出血、腸管虚血、膵炎など、中枢神経では意識障害や脳梗塞様の症状を起こすことがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "網状皮斑や趾の色調変化がなく、腎障害だけを呈することもあるため、皮膚症状がなくても本症を否定できない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "laboratory_and_diagnosis",
+      "title": "検査所見と確定診断",
+      "statements": [
+        {
+          "id": "C19",
+          "text": "末梢血の好酸球増加は最も多い検査所見の一つで、報告により14〜71%、多い報告では80%にみられ、通常は一過性である。好酸球尿を伴うこともある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "一過性の低補体血症、赤沈・CRP上昇、白血球増加、貧血、血小板減少を伴うことがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "尿所見は軽度蛋白尿と顕微鏡的血尿が中心で、赤血球円柱などの活動性沈渣に乏しいことが多い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "確定診断は生検によるコレステロール裂隙の証明によってのみ可能で、皮膚、筋、腎、消化管のいずれの生検でもよい。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "皮膚生検は簡便で侵襲が小さく、病変部から採取すると診断に有用である。ある報告では皮膚生検を受けた24例中92%で結晶が検出された。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "典型的な三徴、すなわち誘因となる手技、亜急性の腎不全、末梢の塞栓徴候がそろえば、臨床的に診断することもできる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "differential_diagnosis",
+      "title": "鑑別診断",
+      "statements": [
+        {
+          "id": "C25",
+          "text": "造影剤腎症は造影検査の直後にクレアチニンが上昇し、約1週間でピークとなり10〜14日で回復に向かうのに対し、本症は手技から数日〜数週間遅れて発症し、遷延して進行性に悪化する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "ANCA関連血管炎はANCA陽性で腎炎性の活動性尿沈渣を伴い、手技との時間的関連を欠くことが多く、生検では壊死性血管炎を示しコレステロール裂隙を認めない。鑑別にはANCA検査と尿沈渣の評価が有用である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "悪性腎硬化症は高度の高血圧と網膜症、微小血管障害性溶血性貧血を伴う腎障害で、網状皮斑や趾の塞栓徴候、好酸球増加を欠く。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC12",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "腎静脈血栓症はネフローゼ症候群を背景に側腹部痛、肉眼的血尿、LDHの著明な上昇をきたし、診断はCT・MR静脈造影による。皮膚の塞栓徴候や好酸球増加はみられない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment_and_prognosis",
+      "title": "治療と予後",
+      "statements": [
+        {
+          "id": "C29",
+          "text": "特異的な治療はなく支持療法が中心で、誘因となる動脈内手技や抗凝固療法は可能な限り中止・回避する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "スタチンはプラーク安定化と抗炎症作用を期待して全例に投与すべきとされるが、ランダム化試験による裏付けはない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "ステロイドの有効性は証明されておらず、有害な可能性もあるため、定型的な治療とはされていない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "腎障害例の30〜55%が腎代替療法を要し、1年以内の死亡率は15〜30%と予後不良である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "造影剤腎症は造影直後にクレアチニンが上昇し約1週間でピークとなり10〜14日で回復に向かう。本症は手技から数日〜数週間遅れて発症し、階段状に悪化して透析に至ることもある。発症時期と経過、皮膚所見・好酸球増加の有無が鑑別の軸になる。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "コレステロール塞栓症 vs 造影剤腎症：発症時期と経過"
+    },
+    {
+      "points": "ANCA関連血管炎はANCA陽性で腎炎性の活動性尿沈渣を伴い、生検では壊死性血管炎を示す。本症はANCA陰性で尿沈渣はおとなしく、生検ではコレステロール裂隙を示す。ANCA検査は活動期の血管炎に対する感度が95%とされ、鑑別に有用である。",
+      "sourceIds": [
+        "SRC2",
+        "SRC8"
+      ],
+      "topic": "コレステロール塞栓症 vs ANCA関連血管炎：ANCAと尿沈渣と生検"
+    },
+    {
+      "points": "急性間質性腎炎も発熱・発疹・好酸球増加・好酸球尿と急速な腎機能悪化をきたし、本症と区別が難しい。薬剤の新規開始との時間的関連と発疹の有無が手がかりになり、確定には腎生検を要することが多い。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "コレステロール塞栓症 vs 急性間質性腎炎：薬剤と発疹"
+    },
+    {
+      "points": "本症では小動脈の閉塞のため趾が暗紫色になっても足背動脈の触知は保たれ、ABIは低下しないことが多い。末梢動脈疾患や急性下肢虚血では太い動脈の閉塞により脈拍の減弱・消失とABI低下を伴う。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "趾の暗紫色変化と脈拍の保たれ：末梢動脈疾患との違い"
+    },
+    {
+      "points": "本症の網状皮斑は網目状の青紫色のまだら模様で、下肢・足部に両側性にみられる。IgA血管炎などの触知性紫斑は隆起した点状・斑状の紫斑で、病態は血管炎による血管壁の炎症と破綻である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3",
+        "SRC7"
+      ],
+      "topic": "網状皮斑 vs 触知性紫斑"
+    },
+    {
+      "points": "両者とも著明な好酸球増加をきたす。好酸球性多発血管炎性肉芽腫症では成人発症の喘息・慢性副鼻腔炎・鼻茸が先行し、好酸球数が1,500/μL以上または白血球の10%以上になる。ANCAは約30〜40%でのみ陽性である。",
+      "sourceIds": [
+        "SRC8"
+      ],
+      "topic": "好酸球増加：コレステロール塞栓症 vs 好酸球性多発血管炎性肉芽腫症"
+    },
+    {
+      "points": "多発血管炎性肉芽腫症はPR3-ANCA陽性の壊死性肉芽腫性血管炎で、上気道の破壊性病変・肺・腎病変を主徴とする。血中好酸球は通常正常〜軽度上昇にとどまり、著明な好酸球増加は同疾患の定義的特徴ではない。",
+      "sourceIds": [
+        "SRC8"
+      ],
+      "topic": "好酸球増加：コレステロール塞栓症 vs 多発血管炎性肉芽腫症"
+    },
+    {
+      "points": "皮膚生検は簡便で侵襲が小さく、病変部からの採取で高い診断率が得られる。腎生検は侵襲が大きく出血リスクがあるため、皮膚病変がある場合は皮膚生検が優先される。非腎生検で約80%の症例で結晶が同定されたとの報告がある。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "皮膚生検 vs 腎生検：侵襲と診断率"
+    },
+    {
+      "points": "下肢血管造影では太い動脈は開存していることが多く、コレステロール結晶の証明にはならないうえ、動脈穿刺・造影操作自体がプラーク破綻の誘因になりうる。確定診断になるのは生検によるコレステロール裂隙の証明のみである。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "皮膚生検 vs 下肢血管造影：確定診断になるかどうか"
+    },
+    {
+      "points": "悪性腎硬化症は高度の高血圧と網膜症、微小血管障害性溶血性貧血を伴い、病理では線維素様壊死と玉ねぎ状の細動脈硬化を示す。網状皮斑や趾の塞栓徴候、好酸球増加はみられない。",
+      "sourceIds": [
+        "SRC12",
+        "SRC1"
+      ],
+      "topic": "悪性腎硬化症 vs コレステロール塞栓症：血圧と皮膚所見"
+    },
+    {
+      "points": "腎静脈血栓症はネフローゼ症候群を背景に側腹部痛・肉眼的血尿・LDH著増をきたし、診断は血管画像による。抗凝固療法が治療の中心になる点も本症と対照的である。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "腎静脈血栓症 vs コレステロール塞栓症：痛み・血尿・背景"
+    },
+    {
+      "points": "本症では抗凝固薬がプラーク破綻の誘因になりうるため、他に適応がなければ中止する。一方、腎静脈血栓症では抗凝固療法が治療の中心であり、方針が正反対になるため鑑別が治療を左右する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC6"
+      ],
+      "topic": "抗凝固療法：コレステロール塞栓症では中止、腎静脈血栓症では治療"
+    },
+    {
+      "points": "本症ではステロイドの有効性は証明されておらず、有害な可能性もある。ANCA関連血管炎では高用量ステロイドと免疫抑制療法が中心治療であり、両者を誤ると治療方針を大きく誤る。",
+      "sourceIds": [
+        "SRC4",
+        "SRC2"
+      ],
+      "topic": "ステロイド：コレステロール塞栓症では未証明、ANCA血管炎では中心治療"
+    },
+    {
+      "points": "2000年の総説では1年死亡率64〜87%とされたが、2012年の総説では15〜30%とされ、腎代替療法を要する割合も30〜55%とされた。支持療法とスタチンの普及による改善が示唆されるが、数値を引用する際は年代を添える必要がある。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "予後数値の時代差：2000年と2012年の報告"
+    }
+  ],
+  "eraConsiderations": [
+    "第111回（2017年）、第114回（2020年）、第118回（2024年）のいずれの時点でも、皮膚生検によるコレステロール裂隙の証明が確定診断であるという枠組みは変わっていない。",
+    "好酸球増加の頻度は報告により14〜80%と幅があり、検査時期によって一過性に消失する点は時代を通じて一貫している。好酸球増加がないことだけで本症を否定できない。",
+    "2022年のACR/EULAR分類基準で好酸球性多発血管炎性肉芽腫症の好酸球基準（1×10^9/L以上など）が明確化され、多発血管炎性肉芽腫症との区別がより形式化された。第118回（2024年）の時点ではこの基準が現行である。",
+    "治療におけるスタチンの位置づけは時代で変わった。2000年の総説では脂質低下療法の役割は不確実とされていたが、2012年の総説ではプラーク安定化・抗炎症作用を期待して全例への投与が推奨されるようになった。ステロイドが有効性未証明である点は一貫している。",
+    "予後数値は時代で大きく異なる。2000年の総説では1年死亡率64〜87%とされたが、2012年の総説では15〜30%とされた。数値を引用する際は年代を添えること。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Cholesterol Emboli",
+      "url": "https://www.statpearls.com/point-of-care/19462",
+      "publisher": "StatPearls",
+      "kind": "review",
+      "points": "定義・病態、誘因（動脈内手技80%、抗凝固・血栓溶解）、好発（60歳以上男性）、三臓器（腎・皮膚・消化管）、網状皮斑・ブルートゥと脈拍保たれ、好酸球増加・低補体血症、確定診断は生検のみ、非腎生検で約80%同定、抗凝固中止・スタチン、鑑別疾患一覧"
+    },
+    {
+      "id": "SRC2",
+      "title": "Cholesterol Crystal Embolism: A Recognizable Cause of Renal Disease (Scolari et al., AJKD 2000;36:1089-1109)",
+      "url": "https://iris.unibs.it/bitstream/11379/24501/1/ajkd-scol-chol.pdf",
+      "publisher": "American Journal of Kidney Diseases",
+      "kind": "review",
+      "points": "病態（150〜200μmの小動脈、異物反応・巨細胞）、誘因と頻度、古典的三徴、好酸球増加14〜71%・最大80%・通常一過性・好酸球尿、低補体血症、皮膚生検の有用性（24例中92%）、造影剤腎症との時期の違い、ANCA検査・尿沈渣・急性間質性腎炎との鑑別、抗凝固回避・ステロイド論争、1年死亡率64〜87%（2000年時点）"
+    },
+    {
+      "id": "SRC3",
+      "title": "Cutaneous Cholesterol Embolization (Avci et al., 2009)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3157794/",
+      "publisher": "Journal of Clinical and Experimental Dermatology Research (via PMC)",
+      "kind": "review",
+      "points": "皮膚症状が最も早期に現れやすい、網状皮斑・チアノーゼ趾が最多の皮膚所見、末梢脈拍は通常正常、皮膚生検で小動脈内のコレステロール裂隙を証明、抗凝固中止・ステロイド論争、皮膚病変は69.4%にみられる"
+    },
+    {
+      "id": "SRC4",
+      "title": "Cholesterol embolism syndrome: a rare, but severe complication in patients with atherosclerosis (Frank, 2012)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22588660/",
+      "publisher": "Deutsche Medizinische Wochenschrift (via PubMed)",
+      "kind": "review",
+      "points": "手技の2〜6週間後に腎不全と皮膚症状、網状皮斑・ブルートゥは典型的だが必発ではない、血管炎が重要な鑑別、確定診断は皮膚・筋・腎生検、眼底で網膜塞栓、ステロイド有効性なし・有害の可能性、スタチンを全例に、30〜55%が腎代替療法、1年死亡率15〜30%"
+    },
+    {
+      "id": "SRC5",
+      "title": "Cholesterol embolization syndrome: A case report and literature review",
+      "url": "https://www.jvscit.org/article/S2468-4287(26)00306-0/fulltext",
+      "publisher": "Journal of Vascular Surgery Cases, Innovations and Techniques",
+      "kind": "case-report",
+      "points": "大動脈手技1週間後のブルートゥ・網状皮斑・消化管出血、著明な好酸球増加と多臓器障害、皮膚生検で特徴的所見、確定診断のゴールドスタンダードは生検でのコレステロール結晶証明、眼底のcherry-red spot"
+    },
+    {
+      "id": "SRC6",
+      "title": "Renal Vein Thrombosis",
+      "url": "https://www.msdmanuals.com/professional/nephrology/renovascular-disorders/renal-vein-thrombosis",
+      "publisher": "MSD Manual Professional Edition",
+      "kind": "reference",
+      "points": "原因はネフローゼ症候群（膜性腎症が最多）・過凝固・悪性腫瘍、症状は側腹部痛・肉眼的血尿・腎機能悪化、LDH著増、診断はCT・MR静脈造影、治療は抗凝固"
+    },
+    {
+      "id": "SRC7",
+      "title": "Immunoglobulin A Nephropathy",
+      "url": "https://www.msdmanuals.com/professional/nephrology/glomerular-disorders/immunoglobulin-a-nephropathy",
+      "publisher": "MSD Manual Professional Edition",
+      "kind": "reference",
+      "points": "IgAのメサンギウム沈着による糸球体腎炎、主徴は血尿・蛋白尿（咽頭感染1〜2日後の肉眼的血尿）、尿沈渣は変形赤血球・赤血球円柱、診断は腎生検の免疫蛍光"
+    },
+    {
+      "id": "SRC8",
+      "title": "Approach to Eosinophilia Presenting With Pulmonary Symptoms",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8039005/",
+      "publisher": "PubMed Central",
+      "kind": "review",
+      "points": "好酸球増加は通常500/μL以上、好酸球性多発血管炎性肉芽腫症は喘息・副鼻腔炎・好酸球1,500/μL超または白血球の10%超が特徴でANCA陽性は約30%、2022年ACR/EULAR分類基準、多発血管炎性肉芽腫症では好酸球は正常〜軽度上昇"
+    },
+    {
+      "id": "SRC9",
+      "title": "約5年間安定して外来慢性血液透析を施行できたコレステロール塞栓症による末期腎不全の1例（日本透析医学会雑誌 2007;40:183-188）",
+      "url": "https://cir.nii.ac.jp/crid/1390282679651816320",
+      "publisher": "日本透析医学会",
+      "kind": "case-report",
+      "points": "心臓カテーテル・PTCA・ステント留置後に両下腿の網状皮斑と足趾痛、皮膚生検で診断、腎不全が進行して透析導入、ヘパリンで皮疹増悪、プレドニゾロンで好酸球増加が速やかに改善"
+    },
+    {
+      "id": "SRC10",
+      "title": "Hereditary angioedema",
+      "url": "https://www.genomicseducation.hee.nhs.uk/genotes/knowledge-hub/hereditary-angioedema/",
+      "publisher": "NHS England Genomics Education Programme",
+      "kind": "reference",
+      "points": "SERPING1遺伝子によるC1インヒビター欠損、反復性の非掻痒性・非陥凹性の血管性浮腫、腹痛、抗ヒスタミン薬無効、診断はC1インヒビター機能・量とC4低値"
+    },
+    {
+      "id": "SRC11",
+      "title": "Antiphospholipid Syndrome (APS)",
+      "url": "https://www.msdmanuals.com/professional/hematology/thrombotic-disorders/antiphospholipid-syndrome-aps",
+      "publisher": "MSD Manual Professional Edition",
+      "kind": "reference",
+      "points": "動静脈血栓症または妊娠合併症と持続する抗リン脂質抗体が特徴、診断は血栓症・妊娠合併症の臨床基準と抗リン脂質抗体検査、血小板減少・溶血性貧血・血栓性微小血管症を伴うことがある"
+    },
+    {
+      "id": "SRC12",
+      "title": "Nephrosclerosis Differential Diagnoses",
+      "url": "https://emedicine.medscape.com/article/244342-differential",
+      "publisher": "Medscape",
+      "kind": "reference",
+      "points": "悪性高血圧の特徴（収縮期150〜290mmHg、Keith-Wagener III〜IV度の網膜変化、微小血管障害性溶血性貧血）、コレステロール微小塞栓症が腎硬化症の鑑別に挙がること、腎生検で針状結晶を認めること"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-19)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

@@ -1,0 +1,538 @@
+{
+  "conceptId": "colorectal-cancer-surgery",
+  "nameJa": "大腸癌・直腸癌の手術",
+  "nameEn": "Colorectal Cancer Surgery",
+  "questionIds": [
+    "medical-111-D-035",
+    "medical-111-I-011",
+    "medical-116-D-075",
+    "medical-119-D-003",
+    "medical-120-D-016"
+  ],
+  "sections": [
+    {
+      "type": "vascular_anatomy_lymphadenectomy",
+      "title": "支配動脈とリンパ節郭清（D3）",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "下腸間膜動脈（IMA）は腹部大動脈から分枝し、左結腸動脈・S状結腸動脈・上直腸動脈を介して横行結腸左側1/3、下行結腸、S状結腸、上部直腸を栄養する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "肛門から約20cm口側の病変は直腸S状部〜S状結腸領域に相当し、その支配血管はIMA系であるため、根治手術で根部結紮切離の対象となるのは下腸間膜動脈である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "上腸間膜動脈（SMA）は中腸由来の回腸・盲腸・上行結腸・横行結腸右側2/3を栄養し、回結腸動脈と中結腸動脈はその分枝である。左側結腸・S状結腸癌の根部処理血管ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "内腸骨動脈は骨盤内臓・会陰部へ分枝し、中・下直腸動脈は下部直腸・肛門管の血流に関与するが、S状結腸癌の主リンパ節郭清に伴う根部結紮血管ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "大腸癌手術のリンパ節郭清度は術前・術中のリンパ節転移の有無と壁深達度で決め、転移を認めるか疑う場合はD3郭清（主リンパ節まで）を行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "D3郭清では支配動脈の根部で血管を処理して主リンパ節を含む腸間膜を一括切除する考え方が基本であり、切離腸管長は腸管傍リンパ節が郭清されるよう決める。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "staging_ct_operability",
+      "title": "術前造影CTによる病期・手術適応評価",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "結腸癌の術前病期診断では胸部・腹部・骨盤造影CTで原発巣の局所進展、リンパ節転移、肝・肺・腹膜など遠隔転移を評価する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "肝転移の有無はStage IVかどうかと切除方針（同時切除・二期的切除・全身療法優先）を左右するため、手術適応判断で造影CTにより必ず確認する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "リンパ節腫大はN因子と郭清範囲・術前治療の要否に関わり、造影CTで確認すべき所見である。ただしCTの腫大だけで転移と確定はできない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "腹水は腹膜播種や進行癌を示唆しうる所見であり、存在すれば根治切除の可否や腹腔内精査の必要性を左右するため確認対象になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "腸管癒着は造影CTで確実に診断できる所見ではなく、既往手術歴などから推定し術中所見で判断するもので、手術適応を決めるCT確認項目としては優先度が低い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "内臓脂肪量は手術手技の難易度や合併症リスクの参考にはなっても、それ自体で癌の根治手術適応を決める所見ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "apr_stoma_site",
+      "title": "腹会陰式直腸切断術と人工肛門造設部位",
+      "statements": [
+        {
+          "id": "C13",
+          "text": "腹会陰式直腸切断術（APR、Miles手術）は直腸・肛門管・肛門括約筋を切除し、永久的な単孔式人工肛門（end colostomy）を造設する術式である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "APRの人工肛門は通常、S状結腸〜下行結腸を用いて左下腹部に造設する。右下腹部は回腸人工肛門の典型部位である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "ストーマは腹直筋を貫いて造設し、臍・上前腸骨棘・恥骨結節を結ぶ三角形の中心付近の平坦な皮膚に置くのが原則である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "ストーマ部位は術前にマーキングし、臥位・座位・立位で本人が見えて管理できること、皮膚のしわ・瘢痕・ベルトライン・骨突出を避けることを確認する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "第111回I-011の腹壁模式図では、左下腹部の腹直筋上に相当する④がAPRの人工肛門造設部位である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "rectal_surgery_position",
+      "title": "直腸癌手術の体位とTME",
+      "statements": [
+        {
+          "id": "C18",
+          "text": "直腸癌の開腹手術では、腹部操作と会陰部からの操作・肛門側確認を同時に行える砕石位（lithotomy位、変法としてLloyd-Davies位）が標準的な体位である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "砕石位では経肛門的な直腸洗浄、自動吻合器の経肛門挿入、会陰操作、術中内視鏡確認が可能になる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "直腸切除の原則は直腸間膜全切除（TME）または腫瘍特異的直腸間膜切除（TSME）であり、括約筋温存は肛門側・剥離面の陰性確保と術後肛門機能が条件になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "仰臥位のみでは会陰部へのアクセスが得られず、腹臥位は一部の会陰操作（extralevator APR等）で用いられることがあっても開腹直腸手術の標準体位ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "座位・側臥位は直腸癌根治手術の体位として用いられない。側臥位は腎・胸部手術などで用いる体位である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "perioperative_preparation",
+      "title": "周術期管理：術前準備",
+      "statements": [
+        {
+          "id": "C23",
+          "text": "喫煙は術後呼吸器・循環器合併症、創感染、治癒遅延を増やし、手術前約4週間以上の禁煙で合併症リスクが低下する。待機手術では早期から禁煙支援を行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "待機的大腸手術では、機械的腸管前処置に経口抗菌薬（非吸収性抗菌薬を含む）を組み合わせる方法が手術部位感染を減らすとしてWHO等が推奨してきた。投与は通常手術前日に行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "機械的前処置単独（経口抗菌薬なし）では手術部位感染の減少効果は乏しいとされ、抗菌薬との併用かどうかが重要である。施設・ガイドラインにより推奨の強さには差がある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "浣腸は直腸内の残渣を排出させる機械的前処置の一つで、左側結腸・直腸手術では手術当日朝など搬入前に行うプロトコルがある。実施時刻は施設の前処置手順に従う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC12",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "清澄水・経口補水液は、誤嚥リスクのない待機手術では麻酔導入2時間前まで摂取可能とされ、手術室搬入3時間前までの摂取はその範囲内で許容される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "長時間の絶飲食は口渇・脱水・インスリン抵抗性を招くため避け、固形物と清澄水で絶食時間を分けて管理する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "postoperative_mobilization",
+      "title": "周術期管理：術後早期離床",
+      "statements": [
+        {
+          "id": "C29",
+          "text": "大腸手術後は早期離床が原則で、術当日〜術後1日目から座位・歩行を開始する。術後72時間以上のベッド上安静は誤りである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "長期臥床は静脈血栓塞栓症、肺炎・無気肺、腸管麻痺（イレウス）、筋力低下を増やすため、早期離床はこれらの予防策になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "腹腔鏡下手術は創痛が軽く早期離床に有利であり、早期経口摂取・早期カテーテル抜去・多角的鎮痛と組み合わせた回復促進プログラム（ERAS）の一部である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC11",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "離床の可否は循環・呼吸状態、出血、疼痛コントロールで判断し、特別な合併症がない限り安静を漫然と続けない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC11"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "IMA vs SMAの支配域",
+      "points": "IMAは横行結腸左側1/3〜上部直腸、SMAは回腸〜横行結腸右側2/3。肛門から20cmのS状結腸病変はIMA系で、根部結紮はIMA。",
+      "sourceIds": [
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "回結腸動脈・中結腸動脈 vs 下腸間膜動脈",
+      "points": "回結腸動脈は回盲部、中結腸動脈は横行結腸の支配血管でいずれもSMA分枝。左側結腸癌の主郭清血管ではない。",
+      "sourceIds": [
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "内腸骨動脈 vs 下腸間膜動脈",
+      "points": "内腸骨動脈系の中・下直腸動脈は下部直腸・肛門管の血流に関与するが、S状結腸癌のD3郭清で根部処理するのはIMA。",
+      "sourceIds": [
+        "SRC4",
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "D2 vs D3郭清",
+      "points": "D2は中間リンパ節まで、D3は支配動脈根部の主リンパ節まで。転移を認める・疑う場合はD3、転移がなければ壁深達度に応じる。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "肝転移・リンパ節腫大・腹水 vs 腸管癒着・内臓脂肪量",
+      "points": "前3者は病期と根治切除の可否を左右し造影CTで確認する。癒着はCTで確実に診断できず、内臓脂肪量は適応決定因子ではない。",
+      "sourceIds": [
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "腹水 vs 単なる液体貯留",
+      "points": "癌患者の腹水は腹膜播種を示唆しうるため手術適応判断で重視する。ただし腹水の存在だけで播種と確定はせず、細胞診・術中所見等で評価する。",
+      "sourceIds": [
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "左下腹部の結腸人工肛門 vs 右下腹部の回腸人工肛門",
+      "points": "APRの永久的結腸人工肛門は左下腹部、回腸人工肛門は右下腹部が典型。左右を取り違えない。",
+      "sourceIds": [
+        "SRC6",
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "腹直筋上 vs 腹直筋外・しわ・瘢痕上",
+      "points": "ストーマは腹直筋を貫く平坦な皮膚に置く。しわ・瘢痕・ベルトライン上では装具が密着せず漏れや皮膚障害の原因になる。",
+      "sourceIds": [
+        "SRC5",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "永久人工肛門（APR） vs 一時的 diverting stoma",
+      "points": "APRでは肛門がなくなるため人工肛門は永久的。低位前方切除術後の一時的回腸人工肛門は吻合部保護目的で、後に閉鎖しうる。",
+      "sourceIds": [
+        "SRC7",
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "砕石位 vs 仰臥位",
+      "points": "直腸手術は腹部と会陰部の両方へのアクセスが必要で砕石位が標準。仰臥位のみでは経肛門操作・会陰操作ができない。",
+      "sourceIds": [
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "砕石位 vs 腹臥位",
+      "points": "腹臥位（jackknife位）は一部のextralevator APRの会陰操作で用いられることがあるが、開腹直腸手術全般の標準体位は砕石位である。",
+      "sourceIds": [
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "機械的前処置＋経口抗菌薬 vs 機械的前処置単独",
+      "points": "WHOは併用を推奨し、機械的前処置単独ではSSI減少目的に用いないとする。経口抗菌薬の有無が判別点。",
+      "sourceIds": [
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "清澄水2時間前まで vs 前夜からの絶飲食",
+      "points": "誤嚥リスクのない待機手術では清澄水・経口補水液は麻酔2時間前まで可。搬入3時間前までなら許容範囲。固形物はより長く絶食する。",
+      "sourceIds": [
+        "SRC10",
+        "SRC11"
+      ]
+    },
+    {
+      "topic": "早期離床 vs 72時間以上のベッド上安静",
+      "points": "術当日〜翌日から離床・歩行するのが原則。長期臥床は血栓・肺炎・イレウスを増やすため、72時間以上の安静指示は誤り。",
+      "sourceIds": [
+        "SRC11"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第111回（2017年）のIMA根部結紮とAPR人工肛門部位の問題は解剖・術式の基本であり、現行の大腸癌治療ガイドライン2024年版でもD3郭清と永久人工肛門の考え方は変わっていない。",
+    "ロボット支援手術は2018年4月に直腸癌、2022年4月に結腸癌で保険適用となったが、支配血管の処理、TME、ストーマ部位、砕石位という原則は開腹・腹腔鏡・ロボットで共通する。",
+    "第116回（2022年）の造影CTによる肝転移・リンパ節・腹水の確認は、ASCRS結腸癌ガイドライン2022年版の胸部・腹部・骨盤CTによる病期診断と一致する。",
+    "経口抗菌薬併用の腸管前処置はWHO SSIガイドライン（2016年、2018年更新）で推奨された一方、NICE等は機械的前処置のルーチン使用に慎重で、国際的に推奨の強さに差がある。第119回（2025年）は術前日経口抗菌薬を正しい管理として扱っている。",
+    "術前禁煙4週間以上という目安は2020年のWHOの喫煙と術後転帰に関する知見で裏付けられ、4週間未満でも禁煙自体は有害ではないとされる。",
+    "麻酔前清澄水はASAガイドラインで2時間前までとされ、2023年改訂でも維持された。経口補水液を搬入3時間前までとする第119回の選択肢はこの範囲内である。",
+    "早期離床を含むERASの考え方は2010年代から標準化し、第119回（2025年）でも72時間以上のベッド上安静が誤りとして問われた。長期安静が標準だった時代の管理とは異なる。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "大腸癌治療ガイドライン 2024年版 各論（手術治療）",
+      "url": "https://www.jsccr.jp/guideline/2024/particular.html",
+      "publisher": "日本大腸癌研究会（JSCCR）",
+      "kind": "guideline",
+      "points": "リンパ節郭清度は転移の有無と壁深達度で決定し転移を認める・疑う場合はD3、直腸切除の原則はTME/TSME、括約筋温存の条件、腹腔鏡・ロボット手術の位置づけ"
+    },
+    {
+      "id": "SRC2",
+      "title": "Japanese Society for Cancer of the Colon and Rectum (JSCCR) guidelines 2024 for the treatment of colorectal cancer",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12644182/",
+      "publisher": "International Journal of Clinical Oncology / PMC",
+      "kind": "guideline",
+      "points": "JSCCRガイドライン2024年版英語版。D3郭清の適応、壁深達度に応じた郭清、直腸癌手術の原則"
+    },
+    {
+      "id": "SRC3",
+      "title": "Management of Colon Cancer (2022) — ASCRS Clinical Practice Guidelines",
+      "url": "https://www.ascrsu.com/ascrs/view/ASCRS-Evidence-Based-Guidelines-and-Expert-Consensus/3982018/3/Management_of_Colon_Cancer__2022_",
+      "publisher": "American Society of Colon and Rectal Surgeons",
+      "kind": "guideline",
+      "points": "結腸癌の病期診断は胸部・腹部・骨盤造影CT、肝転移など遠隔転移とリンパ節の評価が治療方針を左右する"
+    },
+    {
+      "id": "SRC4",
+      "title": "Anatomy, Abdomen and Pelvis: Inferior Mesenteric Artery (StatPearls)",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK482156/?report=reader",
+      "publisher": "NCBI Bookshelf",
+      "kind": "reference",
+      "points": "IMAは左結腸・S状結腸・上直腸動脈を分枝し横行結腸左側1/3、下行・S状結腸、上部直腸を栄養。SMAとの支配域の境界"
+    },
+    {
+      "id": "SRC5",
+      "title": "WOCN Society and ASCRS Position Statement on Preoperative Stoma Site Marking",
+      "url": "https://cdn.ymaws.com/member.wocn.org/resource/resmgr/Publications/ASCRS_Stoma_Site_Marking_PS_.pdf",
+      "publisher": "Wound, Ostomy and Continence Nurses Society / ASCRS",
+      "kind": "guideline",
+      "points": "術前ストーママーキング、腹直筋内に造設、しわ・瘢痕・ベルトラインを避け複数体位で評価する"
+    },
+    {
+      "id": "SRC6",
+      "title": "Perfect stoma: tips from a stoma nurse",
+      "url": "https://academic.oup.com/bjs/article/110/10/1249/7111499",
+      "publisher": "British Journal of Surgery (Oxford Academic)",
+      "kind": "review",
+      "points": "臍・上前腸骨棘・恥骨結節の三角形中心、回腸人工肛門は右下腹部・結腸人工肛門は左側、平坦で本人が見える部位に造設"
+    },
+    {
+      "id": "SRC7",
+      "title": "Abdominoperineal Resection (StatPearls)",
+      "url": "https://www.statpearls.com/articlelibrary/viewarticle/17028",
+      "publisher": "StatPearls",
+      "kind": "reference",
+      "points": "APRは直腸・肛門管・括約筋を切除し永久的単孔式人工肛門を造設、砕石位・腹臥位の使い分け"
+    },
+    {
+      "id": "SRC8",
+      "title": "WHO Surgical Site Infection Prevention Guidelines, Web Appendix 6: mechanical bowel preparation and oral antibiotics",
+      "url": "https://cdn.who.int/media/docs/default-source/integrated-health-services-(ihs)/ssi/evidence/appendix6.pdf",
+      "publisher": "World Health Organization",
+      "kind": "guideline",
+      "points": "待機的大腸手術で機械的前処置＋経口抗菌薬を推奨、機械的前処置単独ではSSI減少効果乏しい、非吸収性抗菌薬は手術前日に分割投与"
+    },
+    {
+      "id": "SRC9",
+      "title": "Smoking greatly increases risk of complications after surgery",
+      "url": "https://www.who.int/news/item/20-01-2020-smoking-greatly-increases-risk-of-complications-after-surgery",
+      "publisher": "World Health Organization",
+      "kind": "official",
+      "points": "手術前約4週間以上の禁煙で術後合併症リスク低下、禁煙期間が長いほど転帰改善"
+    },
+    {
+      "id": "SRC10",
+      "title": "Safety and efficacy of oral rehydration therapy until 2 h before surgery: a multicenter randomized controlled trial",
+      "url": "https://www.springermedizin.de/safety-and-efficacy-of-oral-rehydration-therapy-until-2-h-before/8590530",
+      "publisher": "Journal of Anesthesia (Springer Medizin)",
+      "kind": "primary",
+      "points": "ASAガイドラインでは清澄水は手術2時間前まで可、経口補水液を2時間前まで摂取しても胃内容量は絶食群と同等"
+    },
+    {
+      "id": "SRC11",
+      "title": "Clinical practice guidelines for enhanced recovery after colon and rectal surgery (ASCRS/SAGES guideline summary)",
+      "url": "https://ales.amegroups.org/article/view/4428/5237",
+      "publisher": "Annals of Laparoscopic and Endoscopic Surgery",
+      "kind": "guideline",
+      "points": "清澄水は麻酔2時間前まで、機械的前処置＋経口抗菌薬が望ましい前処置、早期離床・早期経口摂取を含む回復促進プログラム"
+    },
+    {
+      "id": "SRC12",
+      "title": "Bowel Preparation for Colorectal Surgery",
+      "url": "https://stanfordhealthcare.org/medical-treatments/c/colorectal-cancer-surgery/what-to-expect/colorectal-surgery-bowel-prep.html",
+      "publisher": "Stanford Health Care",
+      "kind": "official",
+      "points": "大腸手術の腸管前処置として手術前日・当日の浣腸や下剤を用いるプロトコルの例"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

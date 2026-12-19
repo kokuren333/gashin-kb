@@ -1,0 +1,516 @@
+{
+  "conceptId": "contact-lens-associated-keratitis",
+  "nameJa": "コンタクトレンズ関連角膜炎",
+  "nameEn": "Contact Lens-Associated Keratitis",
+  "questionIds": [
+    "medical-111-I-052"
+  ],
+  "sections": [
+    {
+      "type": "cl_keratitis_definition_epidemiology",
+      "title": "定義と疫学",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "コンタクトレンズ装用は、米国における微生物性角膜炎の最大の危険因子である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "感染性角膜炎は角膜の感染症で、微生物性角膜炎（細菌・真菌・寄生虫）とウイルス性角膜炎に分類され、世界で5番目に多い失明原因である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "細菌性角膜炎は微生物性角膜炎の中で最も多く、眼科救急として迅速に進行しうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "細菌性角膜炎の症状は、眼痛、充血、羞明、視力低下、異物感である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "角膜炎は米国で年間約100万件の外来・救急受診を生じ、コンタクトレンズ装用者のほぼ全員が少なくとも1つの感染リスク行動を報告している。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pseudomonas_risk_factors",
+      "title": "緑膿菌と危険因子",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "緑膿菌は、世界中でコンタクトレンズ関連細菌性角膜炎の最も多い原因菌である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "コンタクトレンズ関連角膜感染症のFDA報告のうち病原体が記載されたものでは、緑膿菌が最も多く挙げられていた。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "コンタクトレンズ関連の微生物性角膜炎では、緑膿菌のほかにブドウ球菌、連鎖球菌、セラチアも原因菌となる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "夜間装用は、コンタクトレンズ関連の微生物性角膜炎の主要な危険因子である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "睡眠中のコンタクトレンズ装用は、コンタクトレンズ関連眼感染症のリスクを6〜8倍に高める。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "コンタクトレンズの長期装用、不適切な洗浄、水道水でのすすぎ、保存液の汚染、レンズの共用、水泳時の装用は、いずれも細菌性角膜炎の危険因子である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical_features",
+      "title": "臨床像",
+      "statements": [
+        {
+          "id": "C12",
+          "text": "細菌性角膜炎の典型像は、角膜浸潤とその上の上皮欠損、結膜充血である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "緑膿菌による角膜潰瘍は、発症時の重症度が高く、治療が困難で、他の一般的な細菌性病原体によるものより視力予後が悪い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "緑膿菌性角膜炎は急速に進行し、ときに数時間単位で悪化するため、眼科救急として扱い、緊急の眼科紹介を要する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "Gram陰性桿菌による角膜炎では、急速な炎症性経過、濃厚な間質化膿、周囲角膜の混濁、免疫輪がみられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "緑膿菌性角膜炎では、大きな角膜潰瘍と前房蓄膿がみられることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "細菌性角膜炎を放置すると、視力障害、失明、さらには眼球の喪失に至ることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis_smear_culture",
+      "title": "診断—塗抹と培養",
+      "statements": [
+        {
+          "id": "C18",
+          "text": "角膜擦過物の培養は、原因菌を同定するための推奨される最初の検査である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "Gram染色の感度は60〜75%、培養の感度は38〜66%である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "角膜擦過物の塗抹と培養は、潰瘍が大きい場合、中心部にある場合、慢性または治療抵抗性の場合、非典型的な所見の場合に行うことが推奨される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "塗抹検査ではGram染色とギムザ染色が行われ、培養は血液寒天培地、チョコレート寒天培地、サブロー寒天培地など複数の培地に接種される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "コンタクトレンズや保存液の培養も、原因菌の同定に役立つことがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment_prognosis",
+      "title": "治療と経過・予後",
+      "statements": [
+        {
+          "id": "C23",
+          "text": "微生物性角膜炎が疑われる場合、コンタクトレンズの装用は直ちに中止する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "緑膿菌性角膜炎が疑われる場合、フルオロキノロンなどの広域抗菌薬点眼を30〜60分毎に速やかに開始する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "細菌性角膜炎の経験的治療は、フルオロキノロン単剤、または強化抗菌薬による治療である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "角膜炎の治療において、副腎皮質ステロイドは、原因菌が同定され、抗菌薬治療に反応した後、48時間以降に検討される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "ステロイド点眼は、アカントアメーバ、ノカルジア、真菌が疑われる場合には避けるべきである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "緑膿菌性角膜炎では、潰瘍が治癒した後も角膜瘢痕が残り、視力が制限されることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "differential_prevention",
+      "title": "鑑別と予防",
+      "statements": [
+        {
+          "id": "C29",
+          "text": "アカントアメーバ角膜炎は、コンタクトレンズ装用者に最も多くみられる寄生虫性角膜炎で、所見に比して強い疼痛と、遅れて出現する輪状の間質浸潤を特徴とする。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "アカントアメーバ角膜炎の危険因子は、コンタクトレンズ装用、汚染水への曝露、角膜外傷であり、患者の80%以上がコンタクトレンズ装用者である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "アカントアメーバ角膜炎の治療は抗アメーバ薬による多剤併用療法で、ポリヘキサメチレンビグアニドやクロルヘキシジンが用いられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "コンタクトレンズ関連感染症の予防には、レンズを処方どおりに交換すること、睡眠中に装用しないこと、レンズを水に曝露させないことが重要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "緑膿菌性角膜炎は急速に進行する化膿性潰瘍で、粘膿性眼脂や輪状浸潤、角膜菲薄化・穿孔の危険を伴う細菌感染症である。アカントアメーバ角膜炎は水曝露のあるコンタクトレンズ装用者に多く、所見に比して強い疼痛と放射状角膜神経炎、遅れて出現する輪状浸潤を特徴とし、経過は数週間単位で緩徐である。両者ともコンタクトレンズ関連だが、塗抹でGram陰性桿菌がみられれば細菌性、特に緑膿菌が優先される。",
+      "sourceIds": [
+        "SRC5",
+        "SRC12"
+      ],
+      "topic": "緑膿菌性角膜炎 vs アカントアメーバ角膜炎"
+    },
+    {
+      "points": "ブドウ球菌などGram陽性球菌による角膜炎は、境界明瞭な限局性の円形・楕円形潰瘍で灰白色の間質浸潤をきたすことが多い。緑膿菌などGram陰性桿菌による角膜炎は、急速で炎症性の経過、濃厚な間質化膿、周囲角膜の混濁、免疫輪をきたす。塗抹のGram染色で球菌か桿菌かを見分けることが最初の分岐点になる。",
+      "sourceIds": [
+        "SRC5"
+      ],
+      "topic": "Gram陰性桿菌 vs Gram陽性球菌による角膜炎"
+    },
+    {
+      "points": "淋菌はGram陰性双球菌で、眼では主に大量の膿性眼脂を伴う超急性結膜炎・角結膜炎を起こし、性器分泌物との直接接触や新生児の産道感染で発症する。塗抹では好中球内のGram陰性双球菌としてみられる。緑膿菌はGram陰性桿菌で、コンタクトレンズ関連角膜炎の最多原因菌である。形態が桿菌か双球菌かで両者は区別される。",
+      "sourceIds": [
+        "SRC11"
+      ],
+      "topic": "緑膿菌（Gram陰性桿菌） vs 淋菌（Gram陰性双球菌）"
+    },
+    {
+      "points": "真菌性角膜炎はフィラメント状真菌では乾燥した隆起性壊死組織、菌糸状の辺縁をもつ間質浸潤、衛星病変をきたし、経過は緩徐である。細菌性角膜炎、特に緑膿菌性は数時間から数日で急速に進行する。治療も異なり、真菌にはナタマイシンなどの抗真菌薬、細菌にはフルオロキノロンなどの抗菌薬が用いられる。",
+      "sourceIds": [
+        "SRC5"
+      ],
+      "topic": "細菌性角膜炎 vs 真菌性角膜炎"
+    },
+    {
+      "points": "単純ヘルペス角膜炎は樹枝状・地図状潰瘍をきたすウイルス性角膜炎で、疼痛は比較的軽いことが多い。細菌性角膜炎は化膿性浸潤と上皮欠損を伴い、眼痛・充血・羞明が強い。アカントアメーバ角膜炎の初期は偽樹枝状病変でヘルペスと誤診されやすいが、緑膿菌性角膜炎の塗抹でGram陰性桿菌がみられれば細菌性が確定方向になる。",
+      "sourceIds": [
+        "SRC5",
+        "SRC12"
+      ],
+      "topic": "細菌性角膜炎 vs 単純ヘルペス角膜炎"
+    },
+    {
+      "points": "無菌性浸潤はコンタクトレンズ装用そのものや細菌内毒素に対する免疫反応で、多くは周辺部に生じ、上皮欠損を伴わないことが多い。微生物性角膜炎は浸潤に上皮欠損を伴い、疼痛・充血が強く、培養や塗抹で原因微生物が検出されうる。両者の区別がつきにくい初期には、微生物性角膜炎として扱い、緊密な経過観察を行う。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "微生物性角膜炎 vs 無菌性浸潤"
+    },
+    {
+      "points": "クラミジア・トラコマティスによるトラコーマは、繰り返す結膜感染による瘢痕化と内反症で角膜を障害する慢性の眼疾患で、失明に至るまで数年単位の経過を要する。コンタクトレンズ関連の緑膿菌性角膜炎は、装用歴のある若年者に数日で発症する急性化膿性角膜炎である。クラミジアは偏性細胞内寄生菌で、通常のGram染色塗抹で桿菌として検出されることはない。",
+      "sourceIds": [
+        "SRC8"
+      ],
+      "topic": "コンタクトレンズ関連角膜炎 vs トラコーマ（クラミジア）"
+    },
+    {
+      "points": "淋菌性角結膜炎は大量の膿性眼脂が数分で再出現する超急性結膜炎で、角膜穿孔に至ることもあり、全身性セフトリアキソンによる治療を要する眼科救急である。緑膿菌性角膜炎も眼科救急だが、コンタクトレンズ装用歴とGram陰性桿菌の検出が手がかりとなり、治療は頻回の点眼抗菌薬が中心である。",
+      "sourceIds": [
+        "SRC11",
+        "SRC7"
+      ],
+      "topic": "緑膿菌性角膜炎 vs 淋菌性角結膜炎"
+    },
+    {
+      "points": "サルモネラ感染は主に汚染食品による急性胃腸炎で、下痢・腹痛・発熱をきたし、診断は便培養が基本である。眼の角膜炎の原因菌としては位置づけられていない。緑膿菌は土壌や水中に広く存在し、コンタクトレンズや保存液を介して角膜に感染する。同じGram陰性桿菌でも、感染部位と感染経路が全く異なる。",
+      "sourceIds": [
+        "SRC9"
+      ],
+      "topic": "サルモネラ vs 緑膿菌：感染部位と感染経路"
+    },
+    {
+      "points": "レジオネラはGram陰性桿菌だが、感染は汚染水のエアロゾル吸入による肺炎（レジオネラ症）が中心で、咳・高熱・呼吸困難をきたす。角膜炎の原因菌としては位置づけられていない。緑膿菌もGram陰性桿菌で水中に存在するが、コンタクトレンズ関連では角膜に感染する。Gram染色の形態だけでは両者は区別できず、臨床像と感染部位で判断する。",
+      "sourceIds": [
+        "SRC10"
+      ],
+      "topic": "レジオネラ vs 緑膿菌：同じGram陰性桿菌でも病型が異なる"
+    },
+    {
+      "points": "睡眠中の装用は、コンタクトレンズ関連眼感染症のリスクを6〜8倍に高める。処方期間を超えた長期装用（本問では2週間使い捨てを4週間使用）も、FDAへの報告で感染症と関連する変更可能な因子として挙げられている。両者とも角膜の酸素不足と細菌の付着・増殖を助長するが、睡眠中装用の方がリスクの定量的な根拠が強い。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "睡眠中装用 vs 処方期間超過の長期装用"
+    },
+    {
+      "points": "Gram染色塗抹は感度60〜75%で、迅速にGram陽性・陰性や球菌・桿菌の区別がつき、初期治療の選択に役立つ。培養は感度38〜66%と低いが、菌種の同定と薬剤感受性が得られるため、原因菌の確定に必須である。塗抹が陰性でも培養陽性になることがあり、両者は補完的に行う。",
+      "sourceIds": [
+        "SRC5"
+      ],
+      "topic": "塗抹Gram染色 vs 培養"
+    },
+    {
+      "points": "軽症から中等症の細菌性角膜炎では、フルオロキノロン点眼の単剤療法が経験的治療として用いられることが多い。重症・中心部・急速進行性の潰瘍では、強化抗菌薬（バンコマイシン＋トブラマイシンやセフタジジムなど）の併用が検討される。緑膿菌が疑われる場合は、抗緑膿菌作用のある薬剤の選択が重要である。",
+      "sourceIds": [
+        "SRC5",
+        "SRC7"
+      ],
+      "topic": "フルオロキノロン単剤 vs 強化抗菌薬併用"
+    },
+    {
+      "points": "本問の決め手は3点である。第一に、2週間使い捨てレンズの4週間使用という長期装用歴があること。第二に、病変部擦過物と保存液の塗抹でGram陰性桿菌が検出されたこと。第三に、コンタクトレンズ関連細菌性角膜炎の最多原因菌が緑膿菌であること。淋菌は双球菌、クラミジアは偏性細胞内寄生菌、サルモネラは胃腸炎、レジオネラは肺炎の菌であり、いずれもこの組み合わせには合わない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC6",
+        "SRC7"
+      ],
+      "topic": "本問の解法：長期装用＋Gram陰性桿菌＋コンタクトレンズ関連最多菌"
+    }
+  ],
+  "eraConsiderations": [
+    "第111回医師国家試験（2017年）の出題であり、本KBの主要な根拠（AAO細菌性角膜炎PPP 2023、CDC MMWR 2016、Hatamiらのシステマティックレビュー2021）は出題後に公表されたものを含むが、緑膿菌がコンタクトレンズ関連角膜炎の最多原因菌であるという中核的事実は出題前から確立していた。",
+    "日本の感染性角膜炎診療ガイドラインの一次資料は本KBでは確認していない [?]。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Bacterial Keratitis Preferred Practice Pattern 2023",
+      "url": "https://www.aao.org/education/preferred-practice-pattern/bacterial-keratitis-ppp-2023",
+      "publisher": "American Academy of Ophthalmology",
+      "kind": "guideline",
+      "points": "コンタクトレンズ装用は米国で微生物性角膜炎の最大の危険因子、夜間装用が主要因子、ステロイドは原因菌同定・改善後48時間以降に検討、アカントアメーバ・ノカルジア・真菌疑いではステロイド回避、緑膿菌性では初期24〜48時間の炎症増悪あり、MRSAと緑膿菌のフルオロキノロン耐性増加"
+    },
+    {
+      "id": "SRC2",
+      "title": "Bacterial Keratitis",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK574509/",
+      "publisher": "StatPearls (NCBI Bookshelf)",
+      "kind": "reference",
+      "points": "細菌性角膜炎の危険因子（コンタクトレンズの夜間装用・長期装用・不適切な洗浄・水道水でのすすぎ・保存液汚染・共用・水泳時装用）、最多菌はブドウ球菌と緑膿菌、緑膿菌は最多のGram陰性菌、塗抹・培養の適応、レンズ・保存液培養の有用性"
+    },
+    {
+      "id": "SRC3",
+      "title": "Contact Lens–Related Corneal Infections — United States, 2005–2015 (MMWR)",
+      "url": "https://www.cdc.gov/mmwr/volumes/65/wr/mm6532a2.htm",
+      "publisher": "Centers for Disease Control and Prevention (CDC)",
+      "kind": "official",
+      "points": "角膜炎は年間約100万件の受診、FDA報告1,075件中病原体記載137件で緑膿菌48件が最多、変更可能因子25.1%に睡眠中装用・処方期間超過装用、睡眠中装用でリスク6〜8倍、予防は処方どおりの交換・睡眠中装用回避・水曝露回避"
+    },
+    {
+      "id": "SRC4",
+      "title": "Contact Lens Complications",
+      "url": "https://eyewiki.org/Contact_Lens_Complications",
+      "publisher": "American Academy of Ophthalmology (EyeWiki)",
+      "kind": "society",
+      "points": "コンタクトレンズ関連微生物性角膜炎の最多病原体は緑膿菌、他にブドウ球菌・連鎖球菌・セラチア、アカントアメーバは患者の88%がコンタクトレンズ装用、無菌性浸潤との鑑別、視力を脅かす潰瘍は培養とGram染色・フルオロキノロン経験的治療、装用即中止"
+    },
+    {
+      "id": "SRC5",
+      "title": "Infectious keratitis: A review (Cabrera-Aguas et al., 2022)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9542356/",
+      "publisher": "Clinical & Experimental Ophthalmology (PMC9542356)",
+      "kind": "review",
+      "points": "感染性角膜炎は世界で5番目に多い失明原因、細菌性角膜炎が最多で眼科救急、Gram染色感度60〜75%・培養38〜66%、Gram陰性桿菌は急速な炎症性経過・濃厚な間質化膿・免疫輪、経験的治療はフルオロキノロン単剤または強化抗菌薬、真菌はナタマイシン、アカントアメーバはPHMB・クロルヘキシジン"
+    },
+    {
+      "id": "SRC6",
+      "title": "Contact Lens Associated Bacterial Keratitis: Common Organisms, Antibiotic Therapy, and Global Resistance Trends: A Systematic Review (Hatami et al., 2021)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38983972/",
+      "publisher": "Frontiers in Ophthalmology (PubMed 38983972)",
+      "kind": "review",
+      "points": "26論文・2,916エピソードのシステマティックレビュー、緑膿菌・ブドウ球菌・セラチアが最多3菌、緑膿菌は世界中でコンタクトレンズ関連細菌性角膜炎の最多原因菌でシプロフロキサシンにほぼ完全感受性、92.3%がソフトコンタクトレンズ使用"
+    },
+    {
+      "id": "SRC7",
+      "title": "Contact lens–related Pseudomonas aeruginosa keratitis in a 49-year-old woman (Gjerde & Mishra, 2018)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5770254/",
+      "publisher": "Canadian Medical Association Journal (PMC5770254)",
+      "kind": "primary",
+      "points": "緑膿菌はコンタクトレンズ使用と最も関連する強毒菌、潰瘍は重症で治療困難・視力予後不良、急速進行のため眼科救急、フルオロキノロン＋強化アミノグリコシド等を30〜60分毎に開始、装用中止、治癒後も角膜瘢痕で視力制限"
+    },
+    {
+      "id": "SRC8",
+      "title": "Trachoma (fact sheet)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/trachoma",
+      "publisher": "World Health Organization (WHO)",
+      "kind": "official",
+      "points": "トラコーマはクラミジア・トラコマティスによる眼疾患で世界で主要な感染性失明原因、偏性細胞内寄生菌、繰り返し感染による瘢痕・内反症で角膜を障害し失明に至るまで years 単位の経過"
+    },
+    {
+      "id": "SRC9",
+      "title": "Clinical Overview of Salmonellosis",
+      "url": "https://www.cdc.gov/salmonella/hcp/clinical-overview/index.html",
+      "publisher": "Centers for Disease Control and Prevention (CDC)",
+      "kind": "official",
+      "points": "サルモネラ症は主に急性胃腸炎、下痢・腹痛・発熱、診断は便培養が基本、腸管外感染は尿・血液・骨などに広がることがあるが角膜炎の原因菌としては位置づけられていない"
+    },
+    {
+      "id": "SRC10",
+      "title": "Legionnaires' Disease",
+      "url": "https://medlineplus.gov/legionnairesdisease.html",
+      "publisher": "National Library of Medicine (MedlinePlus)",
+      "kind": "official",
+      "points": "レジオネラ症は汚染水エアロゾルの吸入による肺炎、咳・高熱・呼吸困難、診断は胸部X線と尿・喀痰検査、角膜炎の原因菌としては位置づけられていない"
+    },
+    {
+      "id": "SRC11",
+      "title": "Hyperacute Gonococcal Keratoconjunctivitis (Lessing, 2019)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6420672/",
+      "publisher": "Journal of General Internal Medicine (PMC6420672)",
+      "kind": "primary",
+      "points": "淋菌性角結膜炎は細胞内Gram陰性双球菌、大量の膿性眼脂が数分で再出現、角膜穿孔に至る眼科救急、全身性セフトリアキソンによる治療、性器分泌物との直接接触・新生児の産道感染で発症"
+    },
+    {
+      "id": "SRC12",
+      "title": "Acanthamoeba Keratitis",
+      "url": "https://eyewiki.org/Acanthamoeba_Keratitis",
+      "publisher": "American Academy of Ophthalmology (EyeWiki)",
+      "kind": "society",
+      "points": "アカントアメーバ角膜炎は所見に比して強い疼痛、遅れて出現する輪状間質浸潤、80%以上がコンタクトレンズ装用者、水曝露が危険因子、治療はPHMB・クロルヘキシジンなど抗アメーバ薬の多剤併用、ステロイドは悪化させうる"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

@@ -1,0 +1,519 @@
+{
+  "conceptId": "accommodation",
+  "nameJa": "調節（調節力）",
+  "nameEn": "Accommodation (amplitude of accommodation)",
+  "questionIds": [
+    "medical-112-A-010"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・全体像",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "調節とは、異なる距離にある対象に網膜上で鮮明な像を結ぶため、眼の屈折力を変える過程である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "調節力とは、眼が発揮できる屈折力の最大の変化量であり、ジオプトリー（D）で表される。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "ジオプトリーは焦点距離の逆数で、距離をメートルで表したとき、屈折力Dは1を距離で割った値になる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "調節力は、遠点のジオプトリー値と近点のジオプトリー値の差、すなわち近点の逆数から遠点の逆数を引いた値である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical",
+      "title": "調節の機序",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "調節に関わる構造は、毛様体筋、水晶体、チン小帯（毛様小帯）、瞳孔である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "Helmholtz説では、毛様体筋が収縮して前方・内方へ動くとチン小帯の緊張がゆるみ、弾性のある水晶体が丸くなって厚みと曲率が増し、屈折力が上がる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "遠方を見るときは毛様体筋が弛緩し、チン小帯の緊張で水晶体が扁平に引かれて屈折力が下がる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "調節時の水晶体の変化は前面の曲率変化が最も大きく、直径は小さくなり、厚みは増す。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC7",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "眼全体の屈折力は通常58〜60Dで、そのうち角膜が75〜80%を担い、水晶体は老視のない状態で12〜15D程度の可変分を担う。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical",
+      "title": "遠点・近点と調節力の計算",
+      "statements": [
+        {
+          "id": "C10",
+          "text": "遠点とは、調節していない眼で明視できる最も遠い点であり、正視眼では無限遠、近視眼では眼の前方、遠視眼では眼の後方の仮想点にある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "近点とは、最大調節で小さい文字を鮮明に保てる最も近い点である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "遠点が無限遠の眼では遠点のジオプトリー値は0Dになるため、調節力は近点の逆数だけで求められ、近点25cmなら4.0Dになる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "遠点50cmの眼では、遠点のジオプトリー値は1/0.50m＝2.0Dである。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "近点25cmの眼では、近点のジオプトリー値は1/0.25m＝4.0Dである。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "遠点50cm・近点25cmの眼の調節力は、4.0Dから2.0Dを引いた2.0Dである。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical",
+      "title": "調節力の測定",
+      "statements": [
+        {
+          "id": "C16",
+          "text": "近点の測定は、遠用矯正を装用した状態で片眼ずつ行い、近見視標を眼に近づけて初めて持続的にぼやける距離を記録するpush-up法が最も広く用いられる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "push-up法では、距離をセンチメートルで測り、100をその距離で割ると調節力がジオプトリーで得られる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "push-up法は被写界深度や視標の拡大の影響で調節力を1〜2D程度過大評価しやすく、マイナスレンズ法では一般にそれより低い値が出る。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "主観的調節力は被写界深度を含むため客観的調節力より大きく出やすく、客観的測定では調節反応は刺激よりやや不足するラグを示すことが多い。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical",
+      "title": "加齢変化と老視",
+      "statements": [
+        {
+          "id": "C20",
+          "text": "調節力は加齢とともに低下し、幼小児では約20Dあったものが60歳頃には約1Dまで減る。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "老視は加齢による調節能力の不可逆的な低下で、50歳頃には調節力は約0.5Dまで減り、50〜55歳頃にほぼ完全に失われる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "老視の症状を初めて自覚する平均年齢は42〜44歳で、近見のぼやけ、眼精疲労、頭痛、明るさの要求の増加などがみられる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "老視の主な原因は水晶体の硬化と弾性の低下であり、毛様体筋の働き自体は老齢でも保たれることが多い。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "Hofstetterの式では、最小期待調節力は15−0.25×年齢、平均は18.5−0.3×年齢、最大は25−0.4×年齢で表され、40歳の最小期待値は約5Dになる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical",
+      "title": "近見反応と神経支配",
+      "statements": [
+        {
+          "id": "C25",
+          "text": "近見反応は、調節、両眼の輻輳、瞳孔の縮瞳の3つが同時に起こる連合運動であり、近見三徴とも呼ばれる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "調節反射の求心路は視神経を通り、遠心路はEdinger-Westphal核から動眼神経、毛様体神経節、短毛様体神経を経て毛様体筋と瞳孔括約筋に至る。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "毛様体筋の収縮と瞳孔の縮瞳は副交感神経性であり、副交感神経遮断薬は調節を麻痺させ、副交感神経作動薬は調節を誘発する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "調節と輻輳の連関はAC/A比で表され、調節1Dあたりに誘発される調節性輻輳量を示し、正常値はメートル角で1MA/1D、プリズムジオプトリーで4〜5Δ/1Dとされる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical",
+      "title": "調節の異常と鑑別",
+      "statements": [
+        {
+          "id": "C29",
+          "text": "調節不全は近見時のピント合わせが不足する両眼視機能障害で、調節力が年齢の最小期待値を2D以上下回ることで診断されることが多い。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "調節不全では近方のぼやけ、眼精疲労、前頭部頭痛、読書の持続困難がみられる一方、遠方視力は正常なことが多い。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "調節痙攣は毛様体筋の持続的収縮で屈折力が過剰になり遠方がぼやける仮性近視を生じ、毛様体筋麻痺下の屈折検査では見かけの近視が大きく減る。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "調節力はジオプトリーで表す屈折力の変化量であるのに対し、調節範囲は遠点と近点のあいだの直線距離である。遠点50cm・近点25cmの眼では調節範囲は25cmだが、調節力は2.0Dであり、cmの差をそのままDと読んではならない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "調節力と調節範囲"
+    },
+    {
+      "points": "遠点は調節を弛緩させた状態で明視できる最も遠い点であるのに対し、近点は最大調節で明視できる最も近い点である。調節力はこの2点のジオプトリー値の差であり、どちらか一方だけでは決まらない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "遠点と近点"
+    },
+    {
+      "points": "正視眼の遠点は無限遠にあり、遠点のジオプトリー値は0Dになるため、調節力は近点の逆数だけで求められる。これに対し近視眼の遠点は眼前にあり有限のジオプトリー値をもつため、近点の逆数から遠点の逆数を引く必要がある。",
+      "sourceIds": [
+        "SRC3",
+        "SRC5"
+      ],
+      "topic": "正視眼と近視眼の遠点"
+    },
+    {
+      "points": "近視は遠点が眼前に近づく屈折異常で遠方がぼやけるのに対し、遠視は遠点が眼の後方の仮想点にあり、調節を強いられるため近方も遠方も負担が大きい。遠点が有限だからといって、それだけで近視と断定はできない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC7"
+      ],
+      "topic": "近視と遠視の遠点"
+    },
+    {
+      "points": "調節は水晶体の形状変化による屈折力の増加であるのに対し、輻輳は両眼の視線を近くの対象へ向ける眼球運動である。両者は近見反応として同時に起こるが、別の機構であり、調節力の計算に輻輳量は入らない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "調節と輻輳"
+    },
+    {
+      "points": "調節は水晶体の屈折力を変える能動的なピント合わせであるのに対し、縮瞳は瞳孔を絞って被写界深度を深め、周辺光線を遮ることで像を鮮明にする補助的な働きである。縮瞳だけでは近点は大きく変わらない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "調節と縮瞳"
+    },
+    {
+      "points": "Helmholtz説では毛様体筋の収縮でチン小帯の緊張がゆるみ、水晶体が弾性で丸くなって屈折力が増すとする。これに対しSchachar説では毛様体筋の収縮で赤道部のチン小帯の緊張が増し、水晶体中央が steep になるとする。両説はチン小帯の緊張の向きが逆であり、定説はHelmholtz説である。",
+      "sourceIds": [
+        "SRC2",
+        "SRC7",
+        "SRC9"
+      ],
+      "topic": "Helmholtz説とSchachar説"
+    },
+    {
+      "points": "老視は加齢による水晶体の硬化・弾性低下で調節力が生理的に低下するもので、誰にでも起こる。これに対し調節不全は年齢相応の期待値を2D以上下回る調節力の不足で、若年者にもみられ、老視とは区別される。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4",
+        "SRC5"
+      ],
+      "topic": "老視と調節不全"
+    },
+    {
+      "points": "調節不全は調節力が不足して近方がぼやける状態であるのに対し、調節痙攣は毛様体筋が持続的に収縮して屈折力が過剰になり、遠方がぼやける仮性近視を生じる。両者は調節の過不足が逆であり、毛様体筋麻痺下の屈折検査で痙攣は近視の見かけの度数が減る。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5"
+      ],
+      "topic": "調節不全と調節痙攣"
+    },
+    {
+      "points": "push-up法は近見視標を眼に近づけて初めて持続的にぼやける距離を測る主観的方法で、簡便だが被写界深度や視標の拡大で調節力を1〜2D程度過大評価しやすい。これに対しマイナスレンズ法は視標の距離を固定してマイナスレンズを加えていく方法で、一般にpush-up法より低い値が出る。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5"
+      ],
+      "topic": "push-up法とマイナスレンズ法"
+    },
+    {
+      "points": "主観的調節力は被験者のぼやけの申告に基づき、被写界深度を含むため客観的調節力より大きく出やすい。これに対し客観的調節力はオートレフラクトメーターなどで屈折変化を直接測るもので、老視が進むと50〜55歳頃にほぼ0に近づく。",
+      "sourceIds": [
+        "SRC4",
+        "SRC6"
+      ],
+      "topic": "主観的調節力と客観的調節力"
+    },
+    {
+      "points": "調節ラグは近見刺激に対して調節反応がやや不足する状態で、近見では通常0.25〜0.75D程度みられ、生理的な範囲である。これに対し調節リードは反応が刺激を上回る状態で、低刺激時や調節過剰などでみられる。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "調節ラグと調節リード"
+    },
+    {
+      "points": "調節力は眼が発揮できる最大の屈折力の変化量であるのに対し、調節需要はある距離の対象にピントを合わせるのに必要な屈折力で、距離の逆数で決まる。40cmの読書には2.5Dの需要があり、調節力が2.5Dちょうどでは余裕がなく疲れやすい。",
+      "sourceIds": [
+        "SRC3",
+        "SRC5"
+      ],
+      "topic": "調節力と調節需要"
+    },
+    {
+      "points": "近点は最大調節で明視できる最も近い点で、片眼ずつ測る調節の指標である。これに対し近点輻輳点は両眼で単一視を保ちながら近づけられる最も近い点で、輻輳の指標であり、調節力の計算には使わない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4"
+      ],
+      "topic": "近点と近点輻輳点"
+    }
+  ],
+  "eraConsiderations": [
+    "Hofstetterの式は20世紀半ばのDuaneらのデータに基づく集団の目安であり、個人の調節力を式から断定してはならず、実測で評価することが重要である。",
+    "調節力の年齢別正常値は測定法によって系統的に異なり、push-up法はマイナスレンズ法より高く出やすいため、方法と年齢基準をそろえて比較する必要がある。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Physiology, Accommodation",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31194346/",
+      "publisher": "StatPearls, PubMed",
+      "kind": "review",
+      "points": "調節反射は調節・輻輳・縮瞳の連合運動であること、Helmholtz説による毛様体筋収縮とチン小帯弛緩による水晶体の肥厚、Edinger-Westphal核から動眼神経・毛様体神経節を経る副交感神経性経路、副交感神経遮断薬による調節麻痺を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Presbyopia",
+      "url": "https://eyewiki.org/Presbyopia",
+      "publisher": "American Academy of Ophthalmology, EyeWiki",
+      "kind": "society",
+      "points": "老視は加齢による調節能力の不可逆的低下で、20〜50歳で最も大きく低下し、50歳で調節力約0.5D、症状自覚は42〜44歳、完全な喪失は50〜55歳であること、Helmholtz説と水晶体硬化を支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Accommodation and Convergence (Ocular Motility, Chapter 6)",
+      "url": "https://open.umich.edu/sites/default/files/downloads/2015-08-ocular_motility-iiacobucci-chap._6.pdf",
+      "publisher": "University of Michigan, Open.Michigan",
+      "kind": "review",
+      "points": "調節力は遠点と近点のジオプトリー値の差であること、遠点は正視眼で無限遠・近視眼で眼前・遠視眼で眼後方の仮想点にあること、近点の定義、AC/A比の正常値、調節力が幼小児約20Dから60歳頃約1Dへ低下することを支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Assessment and Clinical Classification of Accommodative Dysfunctions in Non-presbyopic Patients: A Narrative Clinical Review",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13102466/",
+      "publisher": "PMC (Cureus)",
+      "kind": "review",
+      "points": "調節力は眼が発揮できる最大のジオプトリー変化で加齢とともに低下すること、push-up法・マイナスレンズ法・主観的／客観的測定の違い、調節ラグの正常範囲、調節不全・痙攣・疲労・麻痺などの分類を支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Accommodative Insufficiency",
+      "url": "https://www.statpearls.com/point-of-care/142915",
+      "publisher": "StatPearls",
+      "kind": "review",
+      "points": "眼全体の屈折力58〜60Dと角膜・水晶体の分担、近見三徴、AC/A比、調節不全の診断基準（年齢最小期待値を2D以上下回る）、push-up法による近点測定、Hofstetterの式を支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Longitudinal changes in objective accommodative response, pupil size and spherical aberration: A case study",
+      "url": "https://link.springer.com/article/10.1111/opo.13250",
+      "publisher": "Ophthalmic and Physiological Optics (Springer)",
+      "kind": "primary",
+      "points": "客観的調節力が加齢とともに直線的に低下し50歳頃にほぼ0になること、主観的調節力が被写界深度を含むため客観値より大きく出ること、調節反応のラグとリードを支持する。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Accommodation (eye): anatomy, definition, pathway",
+      "url": "https://www.kenhub.com/en/library/physiology/accommodation",
+      "publisher": "Kenhub",
+      "kind": "review",
+      "points": "調節に関わる毛様体筋・水晶体・瞳孔の構造、Helmholtz説・Schachar説・Coleman説、調節時の水晶体前面曲率の変化、老視・調節痙攣・近視の臨床像を支持する。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Presbyopia and Its Correction (Basic Optics, Chapter 24)",
+      "url": "https://www.aao.org/Assets/5b435989-5fd8-48da-904f-8ebb72d8e915/637151349618070000/bo24-pdf?inline=1",
+      "publisher": "American Academy of Ophthalmology",
+      "kind": "society",
+      "points": "老視は加齢に伴う調節の喪失で、水晶体の弾性低下によること、若年者の調節力は約14D、40歳で約6D、48歳で約3Dまで低下すること、近見に必要な調節需要を支持する。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Gradient moduli lens models: how material properties and application of forces can affect deformation and distributions of stress",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4979009/",
+      "publisher": "PMC (Scientific Reports)",
+      "kind": "primary",
+      "points": "水晶体は眼の屈折力の約3分の1を担い調節を担うこと、Helmholtz説とSchachar説の対立点がチン小帯の緊張の向きにあること、調節時の水晶体形状変化を支持する。"
+    }
+  ],
+  "researchedBy": "Muse survey (wave51)",
+  "researchedAt": "",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

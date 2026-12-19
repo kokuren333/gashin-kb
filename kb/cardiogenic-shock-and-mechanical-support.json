@@ -1,0 +1,527 @@
+{
+  "conceptId": "cardiogenic-shock-and-mechanical-support",
+  "nameJa": "心原性ショック・補助循環",
+  "nameEn": "Cardiogenic Shock and Mechanical Circulatory Support",
+  "questionIds": [
+    "medical-112-E-051",
+    "medical-112-F-078",
+    "medical-113-D-025",
+    "medical-115-C-073",
+    "medical-118-F-074",
+    "medical-119-F-071"
+  ],
+  "sections": [
+    {
+      "type": "definition_hemodynamics",
+      "title": "定義・血行動態",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "心原性ショックは心ポンプ失調により心拍出量が低下し、血圧低下と組織低灌流（意識障害、乏尿、四肢冷感、乳酸上昇など）を来す病態である。血圧値だけでなく低灌流の有無が予後と重症度を決める。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "典型的な血行動態は心拍出量・心係数の減少、肺動脈楔入圧の上昇、中心静脈圧・右房圧の上昇、代償性末梢血管抵抗の上昇である。すなわち前向き流量は少なく、後ろ向きのうっ血圧は高い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "Forrester分類は急性心筋梗塞で心係数2.2L/min/m2と肺毛細血管圧18mmHgを境に4群に分け、心係数低下かつ楔入圧上昇のIV群が肺うっ血と末梢低灌流を伴う最重症群である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "肺動脈カテーテルでは心係数約2.0L/min/m2、平均右房圧15mmHg、平均肺動脈圧25mmHg、肺動脈楔入圧20mmHgという組合せが、両心不全を伴う心原性ショックに一致する。心係数4〜6で充満圧が正常なら低拍出ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "左室拡張末期圧・肺動脈楔入圧の上昇は左房圧を介して肺毛細血管圧を上げ、肺うっ血・肺水腫、crackles、低酸素血症を来す。右心不全が加わると中心静脈圧上昇、頸静脈怒張、肝うっ血、腎うっ血による乏尿が目立つ。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "末梢血管抵抗上昇は血圧を保つ代償だが、左室後負荷を増やして一回拍出量をさらに減らす悪循環にもなる。したがって心原性ショックで末梢血管抵抗が低下する、という組合せは典型像ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "右室主体の梗塞・右心不全では中心静脈圧が高くても肺動脈楔入圧は正常〜低値のことがある。右室拍出低下で左室前負荷が減り、肺うっ血が目立たないまま低拍出になる点が左室主体型と異なる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "SCAIショックステージはA（リスク）からE（極期・心停止や難治性低血圧）まで低灌流と治療反応性で段階づけ、D・Eでは死亡率が著しく高い。短時間で悪化しうるため反復評価と早期の薬物・補助循環導入が重要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "signs_differential",
+      "title": "身体所見・ショックの鑑別",
+      "statements": [
+        {
+          "id": "C9",
+          "text": "心原性ショックの末梢所見は四肢末梢の冷感、冷汗、皮膚湿潤、毛細血管再充填遅延、脈圧狭小化であり、いわゆるcold and wet（冷たく、肺うっ血で湿っている）像をとる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "III音・奔馬調律、頸静脈怒張、両肺cracklesは充満圧上昇と肺うっ血を示し、急性心筋梗塞や劇症型心筋炎による低拍出と組み合わされば心原性ショックを強く支持する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "口唇・舌の腫脹や皮膚紅潮・蕁麻疹は血管性浮腫・アナフィラキシーの所見であり、血管拡張と血管透過性亢進による血液分布異常性ショックを示唆する。心筋梗塞後の血圧低下でまず期待される所見ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "テタニーは低カルシウム血症やアルカローシスによる神経筋興奮性亢進で生じる手足の痙攣であり、心原性ショックの末梢低灌流所見ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "下肢の紫斑は血小板減少、凝固異常、DIC、血管炎などを考える所見である。ショックにDICが合併すれば出現しうるが、急性心筋梗塞で血圧が下がった直後に最も可能性が高い所見は四肢冷感である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "血液分布異常性ショックでは末梢血管抵抗が低下し四肢は温かいことが多く、心拍出量は正常〜増加する。循環血液量減少性ショックでは心拍出量と充満圧がともに低下する点が心原性と異なる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "iabp",
+      "title": "IABP（大動脈内バルーンパンピング）",
+      "statements": [
+        {
+          "id": "C15",
+          "text": "IABPは下行大動脈内に留置したバルーンを心拡張期に膨張させて拡張期大動脈圧と冠動脈灌流を増やし、心収縮期直前に急速に収縮させて後負荷を減らし心拍出量を増やすカウンターパルセーションである。収縮期に膨張させるのは誤りである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "IABPの効果は心筋酸素供給の増加と酸素需要の減少であり、補助流量そのものは小さく自己心機能に依存する。著明な低血圧、不整脈、著しい頻脈では有効性が低下し、心停止例には使えない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "バルーン先端は左鎖骨下動脈分岐より末梢の下行大動脈に置き、弓部大動脈にかからないようにする。低すぎると腹腔動脈など腹部大動脈分枝の虚血を招くため透視下で位置を確認する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "IABP駆動中は血栓塞栓症予防のため適切な抗凝固療法が必要である。ただし出血合併症とのバランスをみて調整する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "IABPの合併症として挿入側下肢虚血が重要であり、下肢の色調・冷感・脈拍を監視する。その他、血管損傷、大動脈解離、血小板減少、感染、塞栓症がある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "中等度以上の大動脈弁逆流、大動脈解離・瘤、重度の大動脈粥状硬化や腸骨動脈狭窄・蛇行ではIABPは不適または困難である。拡張期膨張が逆流を悪化させるためである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "IABP-SHOCK IIで急性心筋梗塞合併心原性ショックの30日死亡率はIABP群39.7％、対照群41.3％と差がなく、機械的合併症のない例へのルーチン使用は現在推奨されない。一方、乳頭筋断裂や心室中隔穿孔などの機械的合併症では手術への橋渡しとして位置づけが残る。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "IABPには人工肺がないため血液の酸素化は行えず、大静脈内ではなく大動脈内に留置される。酸素化を担うのはECMOの膜型人工肺である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "ecmo_impella_vad",
+      "title": "VA-ECMO・Impella・VADとデバイス選択",
+      "statements": [
+        {
+          "id": "C23",
+          "text": "VA-ECMO（PCPS）は大静脈・右房系から脱血し、膜型人工肺で酸素化・二酸化炭素除去を行って動脈へ送血するため、循環と呼吸の両方を強力に補助できる。IABP単独では不足する重症例や心停止・難治性不整脈でも導入できる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "VA-ECMOは右心系から脱血して右室・左室前負荷を減らすが、動脈送血により左室後負荷は増え、肺うっ血や左室拡張が悪化しうる。その場合はIABPやImpellaによる左室減負荷（ECPELLA等）を検討する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "右心不全が主体で中心静脈圧が高く、左室補助だけでは左室への還流が得られない場合は、右心系を脱血するVA-ECMOが選択肢になる。日本では右心補助用Impella RPは未承認で、VA-ECMOやその併用が用いられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "Impellaは大動脈弁を越えて左室内に置くポンプカテーテルで、左室から脱血して上行大動脈へ送血し、左室減負荷と冠血流改善を図る。人工肺はないため重度低酸素血症や右心不全ではVA-ECMO追加が必要になることがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "植込型補助人工心臓（VAD）は開胸手術を要する中長期の重症心不全治療で、心臓移植への橋渡しや長期在宅治療を目的とする。急性心筋梗塞のカテーテル室で平均血圧が保てない局面で即時に選ぶ補助循環ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "植込み型除細動器（ICD）は致死性心室不整脈の治療・予防、永久ペースメーカは徐脈性不整脈の治療が目的であり、いずれも心拍出量そのものを補助しない。洞調律復帰後に血圧維持が困難なショックでは補助循環が優先する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "平均血圧60mmHg以上の維持が困難で頻脈・不穏を伴う難治性心原性ショックでは、補助能が小さく頻脈で効きにくいIABPより、強力な循環・酸素化補助が可能なVA-ECMOが適切な次の一手になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "causes_treatment",
+      "title": "原因別病態と根本治療",
+      "statements": [
+        {
+          "id": "C30",
+          "text": "急性冠症候群による心原性ショックでは、補助循環は橋渡しであり、責任病変の早期血行再建が予後を左右する重要な治療である。冠動脈評価と再灌流を遅らせないことが原則である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "劇症型心筋炎は感冒様症状に続く急速なポンプ失調と致死性不整脈で進行し、VA-ECMOやImpellaによる迅速な補助で急性期を乗り切れば心機能回復が期待できる場合がある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "下壁梗塞に右室梗塞を合併すると右室壁運動低下、中心静脈圧上昇、左室前負荷低下による低拍出を来す。硝酸薬や利尿による前負荷減少、PDE5阻害薬併用時の硝酸薬は低血圧を悪化させうるため注意する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "慢性高度狭窄・閉塞では中隔枝などを介した側副血行が発達し、冠動脈造影で閉塞部末梢が側副路から造影されることがある。側副血行の存在は急性の責任病変の有無とは別に読影する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "心原性は心拍出量減少・楔入圧上昇・末梢血管抵抗上昇・四肢冷感。分布異常性（敗血症・アナフィラキシー）は血管抵抗低下・四肢温暖・心拍出量正常〜増加、紅潮や血管性浮腫を伴いうる。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "心原性 vs 血液分布異常性ショック"
+    },
+    {
+      "points": "どちらも心拍出量減少・血管抵抗上昇・四肢冷感だが、楔入圧と中心静脈圧は心原性で上昇、血液量減少で低下する。",
+      "sourceIds": [
+        "SRC6",
+        "SRC5"
+      ],
+      "topic": "心原性 vs 循環血液量減少性ショック"
+    },
+    {
+      "points": "左室主体は楔入圧上昇と肺水腫。右室主体（右室梗塞）は中心静脈圧上昇が目立ち楔入圧は正常〜低値で、肺うっ血が乏しいまま低拍出になる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ],
+      "topic": "左室主体 vs 右室主体の心原性ショック"
+    },
+    {
+      "points": "拡張期（大動脈弁閉鎖時）に膨張して冠灌流を増やし、収縮期直前に収縮して後負荷を減らす。収縮期膨張は後負荷を増やす誤り。",
+      "sourceIds": [
+        "SRC1",
+        "SRC7"
+      ],
+      "topic": "IABP膨張・収縮のタイミング"
+    },
+    {
+      "points": "IABPは自己心依存で補助は小さく頻脈・著明低血圧・心停止で無効。VA-ECMOは強力な循環補助と酸素化が可能で心停止・右心不全・低酸素にも対応する。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "IABP vs VA-ECMOの補助能"
+    },
+    {
+      "points": "IABPは下行大動脈の圧補助、Impellaは左室から上行大動脈へ直接送血する流量補助で左室減負荷が強い。どちらも人工肺はなく酸素化はできない。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "IABP vs Impella"
+    },
+    {
+      "points": "VAは静脈脱血・動脈送血で循環＋呼吸補助、VVは静脈脱血・静脈送血で呼吸補助のみ。心原性ショックに用いるのはVA-ECMOである。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "VA-ECMO vs VV-ECMO"
+    },
+    {
+      "points": "右心脱血で前負荷は減るが動脈送血で左室後負荷は増え肺うっ血が悪化しうる。左室減負荷デバイスの併用を検討する。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "VA-ECMOの前負荷と後負荷"
+    },
+    {
+      "points": "ICDは致死性心室不整脈、ペースメーカは徐脈への電気治療で拍出量は補助しない。血圧維持困難なポンプ失調にはECMO等の補助循環が必要。",
+      "sourceIds": [
+        "SRC8",
+        "SRC1"
+      ],
+      "topic": "補助循環 vs ICD・ペースメーカ"
+    },
+    {
+      "points": "IABP・VA-ECMO・Impellaは経皮的で緊急導入できる一時的補助。植込型VADは開胸手術による中長期治療で移植橋渡し・長期治療が目的。",
+      "sourceIds": [
+        "SRC4",
+        "SRC1"
+      ],
+      "topic": "一時的補助循環 vs 植込型VAD"
+    },
+    {
+      "points": "冷感・冷汗は低拍出と血管収縮。紅潮・口唇腫脹は血管拡張と血管性浮腫でアナフィラキシーを示唆する。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "四肢冷感 vs 紅潮・口唇腫脹"
+    },
+    {
+      "points": "テタニーは低Ca等による痙攣、紫斑は血小板・凝固異常やDICの所見。梗塞後ショック直後の典型的所見は四肢冷感。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ],
+      "topic": "四肢冷感 vs テタニー・紫斑"
+    },
+    {
+      "points": "IV群は心係数2.2以下かつ楔入圧18超で肺うっ血＋低灌流。II群はうっ血のみ、III群は低灌流のみで充満圧は高くない。",
+      "sourceIds": [
+        "SRC5"
+      ],
+      "topic": "Forrester IV群 vs 他群"
+    },
+    {
+      "points": "機械的合併症のない梗塞性ショックへのルーチンIABPはIABP-SHOCK II以降推奨されない。乳頭筋断裂・心室中隔穿孔では手術までの橋渡しとして位置づけが残る。",
+      "sourceIds": [
+        "SRC1",
+        "SRC10"
+      ],
+      "topic": "IABPルーチン使用 vs 機械的合併症"
+    }
+  ],
+  "eraConsiderations": [
+    "第112回（2019年）・第113回（2020年）時点では急性・慢性心不全診療ガイドライン2017年改訂版が骨格で、Forrester分類とcold and wetの身体所見、IABPの拡張期膨張・収縮期収縮という古典的機序が問われた。Impellaは2017年10月に日本で臨床使用が開始された直後であった。",
+    "IABP-SHOCK II（2012年）で梗塞性心原性ショックへのルーチンIABPの死亡率改善は否定されており、第112回F-078のようにIABPを留置した前提で管理を問う出題は、適応の是非ではなく機序・合併症・抗凝固の知識を測っている。",
+    "第115回（2022年）時点では2021年改訂版植込型補助人工心臓治療ガイドラインが発行され、SCAIショックステージ分類の更新（2022年）も公表された。透視像でIABPを同定し、酸素化不可・冠血流増加・大動脈内留置を判別させる形式である。",
+    "第118回（2025年）・第119回（2026年）時点では2023年JCSガイドラインフォーカスアップデート（PCPS/ECMO/Impellaの適応・操作）と2023年心筋炎ガイドライン、ESC急性冠症候群ガイドライン2023が現行で、ルーチンIABPは推奨されず、難治性ショックではVA-ECMOやImpellaを含むデバイス選択が中心論点になっている。",
+    "第119回F-071で平均血圧維持困難・頻脈・不穏という条件が明示されるのは、IABPが頻脈と著明低血圧で有効性を失い、強力なVA-ECMOへエスカレーションすべき局面を切り取るためである。植込型VAD・ICD・永久ペースメーカは急性期の拍出補助にならない。",
+    "血行動態の方向（心拍出量減少、楔入圧・中心静脈圧上昇、末梢血管抵抗上昇）はガイドライン改訂を通じて不変であり、第113回D-025の数値表と第118回F-074の方向表は同じ知識を異なる形式で問うている。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "2023年JCS/JSCVS/JCC/CVITガイドラインフォーカスアップデート版 PCPS/ECMO/循環補助用心内留置型ポンプカテーテルの適応・操作",
+      "url": "https://www.j-circ.or.jp/cms/wp-content/uploads/2023/03/JCS2023_nishimura.pdf",
+      "publisher": "日本循環器学会ほか",
+      "kind": "guideline",
+      "points": "IABPは拡張期膨張で冠血流増加・収縮期収縮で後負荷減少、抗凝固、下肢虚血、弓部回避と位置、頻脈・著明低血圧・心停止で無効、VA-ECMOは強力な循環・呼吸補助と右心脱血、左室後負荷増加と減負荷、右心不全ではVA-ECMO、SCAIステージ、IABP-SHOCK II 39.7％対41.3％、劇症型心筋炎への補助循環"
+    },
+    {
+      "id": "SRC2",
+      "title": "急性・慢性心不全診療ガイドライン（2017年改訂版）",
+      "url": "https://www.mhlw.go.jp/file/05-Shingikai-10901000-Kenkoukyoku-Soumuka/0000202651.pdf",
+      "publisher": "日本循環器学会／日本心不全学会",
+      "kind": "guideline",
+      "points": "心不全・心原性ショックの定義と分類、Forrester分類、肺うっ血と低灌流の評価、急性心不全の初期対応"
+    },
+    {
+      "id": "SRC3",
+      "title": "JCS 2023 Guideline on the Diagnosis and Treatment of Myocarditis",
+      "url": "https://www.jstage.jst.go.jp/article/circj/87/5/87_CJ-22-0696/_html/-char/en",
+      "publisher": "Japanese Circulation Society / Circulation Journal",
+      "kind": "guideline",
+      "points": "劇症型心筋炎の補助循環、IABPは挿入容易だが自己心依存で極重症では不足、中等度以上大動脈弁逆流と大動脈解離は禁忌、挿入側下肢虚血の確認"
+    },
+    {
+      "id": "SRC4",
+      "title": "2021年改訂版 重症心不全に対する植込型補助人工心臓治療ガイドライン",
+      "url": "https://www.j-circ.or.jp/cms/wp-content/uploads/2021/03/JCS2021_Ono_Yamaguchi.pdf",
+      "publisher": "日本循環器学会ほか",
+      "kind": "guideline",
+      "points": "植込型VADは重症心不全の中長期治療・移植橋渡し、IABPやVA-ECMO等の一時的補助循環との位置づけの違い"
+    },
+    {
+      "id": "SRC5",
+      "title": "Correlative classification of clinical and hemodynamic function after acute myocardial infarction (Forrester et al., Am J Cardiol 1977)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/835473",
+      "publisher": "PubMed",
+      "kind": "primary",
+      "points": "心係数2.2L/min/m2以下と肺毛細血管圧18mmHg超を境とするForrester分類、肺うっ血と末梢低灌流の臨床像との対応、IV群の予後不良"
+    },
+    {
+      "id": "SRC6",
+      "title": "Management of Shock (Internal Medicine Residency Handbook)",
+      "url": "https://vimbook.vumc.org/critical-care/management-shock",
+      "publisher": "Vanderbilt University Medical Center",
+      "kind": "official",
+      "points": "心原性ショックは心係数低下・楔入圧上昇・血管抵抗上昇・cold and wet、分布異常性は血管抵抗低下と心拍出量増加、右心不全では楔入圧が低〜正常のことがある"
+    },
+    {
+      "id": "SRC7",
+      "title": "Left sided Heart Failure: Short term Mechanical Circulatory Support in Acute Heart Failure",
+      "url": "https://collaboration.esicm.org/Left+sided+Heart+Failure%3A+Short+term+Mechanical+Circulatory+Support+%28MCS%29+in+Acute+Heart+Failure%3A+Additional+Device+Characteristics?page_ref_id=3053",
+      "publisher": "European Society of Intensive Care Medicine",
+      "kind": "review",
+      "points": "IABPは下行大動脈で拡張期膨張し冠血流を増やし収縮期収縮で後負荷を減らす、下肢虚血・塞栓・感染・溶血などの合併症、大動脈弁逆流は禁忌"
+    },
+    {
+      "id": "SRC8",
+      "title": "JCS/JHRS 2019 Guideline on Non-Pharmacotherapy of Cardiac Arrhythmias",
+      "url": "https://www.jstage.jst.go.jp/article/circj/advpub/0/advpub_CJ-20-0637/_html/-char/en",
+      "publisher": "Japanese Circulation Society / Circulation Journal",
+      "kind": "guideline",
+      "points": "ペースメーカは徐脈性不整脈、ICDは心室頻拍・心室細動など致死性不整脈の治療であり、拍出量補助ではない"
+    },
+    {
+      "id": "SRC9",
+      "title": "Priorities for Early Revascularization or Introduction of Mechanical Circulatory Support in ACS Complicated by Cardiogenic Shock: Systematic Review and Meta-Analysis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40937035/",
+      "publisher": "Japan Resuscitation Council / Circulation Reports (PubMed)",
+      "kind": "review",
+      "points": "急性冠症候群合併心原性ショックにおける早期血行再建と補助循環導入時期のエビデンス、VA-ECMO・Impella・IABPの位置づけ"
+    },
+    {
+      "id": "SRC10",
+      "title": "Mechanical Support in Myocardial Infarction Complicated by Cardiogenic Shock: What Have We Learned from Trials?",
+      "url": "https://www.mdpi.com/2077-0383/15/12/4453",
+      "publisher": "Journal of Clinical Medicine / MDPI",
+      "kind": "review",
+      "points": "IABP-SHOCK IIで死亡率改善なくESC 2023は機械的合併症のない梗塞性ショックへのルーチンIABPをClass III、機械的合併症では橋渡しとして残る"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

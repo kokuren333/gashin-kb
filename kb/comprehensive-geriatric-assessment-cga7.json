@@ -1,0 +1,501 @@
+{
+  "conceptId": "comprehensive-geriatric-assessment-cga7",
+  "nameJa": "高齢者総合機能評価（CGA7）",
+  "nameEn": "Comprehensive Geriatric Assessment short version (CGA7)",
+  "questionIds": [
+    "medical-118-C-018",
+    "medical-120-F-063"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "CGAとCGA7の定義",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "高齢者総合機能評価（CGA）は、疾患の診断だけでなく、日常生活動作（ADL）、認知機能、気分や意欲、社会的背景などを多面的に評価し、治療やケアの方針に生かす手法である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "CGA7はCGAのスクリーニング版であり、短時間で問題のある領域を拾い上げるための7項目からなる簡易評価である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "CGA7の7項目は、意欲、認知機能（復唱と遅延再生）、手段的ADL、基本的ADL（入浴と排泄）、情緒である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "CGA7は診断ではなくスクリーニングであり、1項目でも問題があれば、その領域を詳しい評価尺度で調べ、多職種連携へつなげる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "CGAは多職種による多次元的な評価と、統合された治療・フォローアップ計画の作成を含む過程である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "CGAの最もよい対象は、老年疾患や老年症候群を抱えて日常生活機能が低下した人であり、必ずしも65歳以上とは限らず、明確な年齢上の区分は設けないとされる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "経済状況や住環境などの社会的背景はCGA全体の評価領域に含まれるが、CGA7の7項目には経済状況を問う項目は含まれない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "CGA7の7項目と詳細評価",
+      "statements": [
+        {
+          "id": "C8",
+          "text": "CGA7の項目1（意欲）は、外来では診察時に患者が自分から進んで挨拶するかを観察し、入院患者・施設入所者では自ら定時に起床するか、リハビリその他の活動に積極的に参加するかで判断する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "CGA7の項目2（認知機能・復唱）は、「これから言う言葉を繰り返して下さい（桜、猫、電車）。あとでまた聞きますから覚えておいて下さい」と3語を復唱させる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "項目2で復唱ができない場合、難聴や失語などがなければ中等度の認知症が疑われると解釈される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "CGA7の項目3（手段的ADL）は、外来では「ここまでどうやって来ましたか」と尋ね、自分でバス、電車、自家用車を使って移動できるかをみる。入院患者では普段バスや電車、自家用車を使って買い物に出かけるかを尋ねる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "CGA7の項目4（認知機能・遅延再生）は、「先程覚えていただいた言葉を言って下さい」と先の3語をヒントなしで思い出させる。できない場合は遅延再生（近時記憶）の障害として軽度の認知症が疑われる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "CGA7の項目5（基本的ADL・入浴）は、「お風呂は自分ひとりで入って、洗うのに手助けは要らないか」を尋ねる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "CGA7の項目6（基本的ADL・排泄）は、「トイレで失敗してしまうことはありませんか」と尋ねる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "CGA7の項目7（情緒・気分）は、「自分が無力だと思いますか」と尋ねる。無力だと思う場合はうつの傾向があると解釈される。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "各項目の異常時には次の詳細評価へつなぐ。意欲はVitality Index、認知機能はMMSE・HDS-R、手段的ADLはIADL尺度、基本的ADLはBarthel Index、情緒はGDS-15である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "改訂長谷川式簡易知能評価スケール（HDS-R）は9問・30点満点の認知症スクリーニング検査で、カットオフ20/21において感度0.90、特異度0.82で認知症と非認知症を判別すると報告されている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "MMSEとHDS-Rはいずれも30点満点の認知機能スクリーニング検査であり、MMSEのカットオフは23/24、HDS-Rのカットオフは20/21とされることが多い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "IADL尺度は機能低下の早期警告となりうる評価であり、認知機能の低下は基本的ADLより先に手段的ADLに現れやすいとされる [?]。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "聴力や視力を直接問う項目はCGA7に含まれない。ただし項目2の復唱ができない場合の解釈では、難聴の可能性を考慮する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "関連する老年症候群とスクリーニング",
+      "statements": [
+        {
+          "id": "C21",
+          "text": "フレイルは、加齢に伴う予備能力の低下のためストレスに対する回復力が低下した状態を表す概念で、日本老年医学会が2014年に提唱した用語である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "Friedのフレイル基準（CHS基準）は、体重減少、筋力低下、疲労感、歩行速度低下、身体活動低下の5項目からなり、該当がなければロバスト、1〜2項目でプレフレイル、3項目以上でフレイルと判定する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "基本チェックリストは25項目の自記式調査票で、手段的ADL、社会的ADL、運動・転倒、栄養、口腔機能、閉じこもり、認知症、うつに関する内容を含む。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "後期高齢者の質問票は15項目からなり、健康状態、心の健康状態、食習慣、口腔機能、体重変化、運動・転倒、認知機能、喫煙、社会参加・サポートを問う。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "難聴は認知症の修正可能な危険因子の一つであり、2024年のLancet Commissionでは中年期の難聴の人口寄与割合は7%と推計されている。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC12"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "評価後の対応",
+      "statements": [
+        {
+          "id": "C26",
+          "text": "CGAの結果は退院支援やケアプラン立案の基盤となり、リハビリテーションや介護サービスへの橋渡しに用いられる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "CGAでは薬剤（ポリファーマシー）の評価も行われ、薬剤師は処方の見直しに際してCGAを実施することが求められる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "意欲の低下がみられた場合、その原因として脳血管障害後遺症によるアパシーや薬剤（睡眠薬など）の影響などを除外して考える。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "意欲の指標（Vitality Index）は、起床、意思疎通、食事、排泄、リハビリ・活動の5項目を各0〜2点で採点し、合計10点満点とする。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC9"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prognosis",
+      "title": "CGAの効果と予後",
+      "statements": [
+        {
+          "id": "C30",
+          "text": "入院患者に対するCGAは、通常の診療と比べて、退院後3〜12か月時点で自宅で生活している可能性を高め（リスク比1.06）、施設入所の可能性を下げる（リスク比0.80）ことが、29試験・13,766人を対象としたCochraneレビューで示されている。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "CGAは疾患・ADL・認知機能・気分・意欲・社会的背景を多職種で詳細に評価し統合計画を作るのに対し、CGA7は7項目のスクリーニングで問題のある領域を短時間に拾い上げ、異常があれば詳細評価へつなぐ入口である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC11"
+      ],
+      "topic": "CGA（本格版）とCGA7（簡易版）"
+    },
+    {
+      "points": "BADLは食事・移動・整容・更衣・入浴・排泄などの身の回りの基本動作で、CGA7では入浴と排泄の2項目で代表させる。IADLは買い物・交通機関の利用・服薬管理・金銭管理など自立した社会生活に必要なより複雑な動作で、CGA7では来院手段の1項目でみる。認知機能の低下はBADLより先にIADLに現れやすいとされる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ],
+      "topic": "基本的ADL（BADL）と手段的ADL（IADL）"
+    },
+    {
+      "points": "CGA7は医療者が診察時に行う7項目のスクリーニングであるのに対し、基本チェックリストは本人が記入する25項目の自記式調査票で、フレイル判定への応用性も示唆される。CGA7が意欲・認知・ADL・情緒に絞るのに対し、基本チェックリストは栄養・口腔機能・閉じこもりなども含む。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "CGA7と基本チェックリスト"
+    },
+    {
+      "points": "後期高齢者の質問票は15項目の自記式で、健康状態・食習慣・口腔機能・体重変化・運動・転倒・認知機能・喫煙・社会参加を広く問う。CGA7は医療者による7項目の機能評価で、復唱・遅延再生による認知機能の実測や入浴・排泄のADL確認を含む点が異なる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC10"
+      ],
+      "topic": "CGA7と後期高齢者の質問票"
+    },
+    {
+      "points": "復唱は即時記憶・注意をみるもので、できなければ難聴・失語がなければ中等度の認知症が疑われる。遅延再生は近時記憶をみるもので、ヒントなしで3語すべて言えなければ軽度の認知症が疑われる。同じ3語を用い、項目2と項目4の間に項目3を挟む構成である。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "復唱（項目2）と遅延再生（項目4）"
+    },
+    {
+      "points": "いずれも30点満点の認知機能スクリーニング検査で、CGA7の認知項目の異常時に用いられる。HDS-Rは9問で記憶機能への配点が大きく、カットオフは20/21である。MMSEは見当識・記銘・注意と計算・遅延再生・言語・描画など11課題からなり、カットオフは23/24とされることが多い。",
+      "sourceIds": [
+        "SRC6",
+        "SRC7"
+      ],
+      "topic": "HDS-RとMMSE"
+    },
+    {
+      "points": "GDS-15は情緒・気分（うつ傾向）の詳細評価で、CGA7項目7の異常時に用いられる。Vitality Indexは意欲の詳細評価で、CGA7項目1の異常時に用いられる。うつと意欲低下は重なりうるが、評価する領域と尺度が異なる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC9"
+      ],
+      "topic": "GDS-15とVitality Index"
+    },
+    {
+      "points": "意欲は挨拶や起床・活動への積極性などの観察で評価し、情緒は「自分が無力だと思いますか」という質問でうつの傾向をみる。CGA7では両者を別項目として扱い、異常時の詳細評価もVitality IndexとGDS-15で分かれる。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "意欲（項目1）と情緒（項目7）"
+    },
+    {
+      "points": "聴力そのものを問う項目はCGA7に含まれないが、難聴は復唱不能の原因となりうるため、項目2の解釈では難聴を考慮する。また難聴は認知症の修正可能な危険因子であり、臨床ではCGA7とは別に聴力の確認が重要である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC12"
+      ],
+      "topic": "聴力と認知機能"
+    },
+    {
+      "points": "経済状況はCGA全体の社会的背景の評価領域に含まれるが、CGA7の7項目には含まれない。CGA7は意欲・認知・ADL・情緒に絞ったスクリーニングであり、経済状況を含む社会的背景は本格的なCGAで評価する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "経済状況とCGA7"
+    },
+    {
+      "points": "いずれも基本的ADLの代表項目である。入浴は一人で入って洗うのに手助けが要らないか、排泄はトイレで失敗してしまうことがないかを尋ねる。入浴と排泄が自立していれば、他の基本的ADLも自立していることが多いとされる。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "入浴（項目5）と排泄（項目6）"
+    },
+    {
+      "points": "項目1は外来では診察時の挨拶の観察、入院・施設では自ら定時に起床するかリハビリへの積極性で判断する。項目3は外来では「ここまでどうやって来ましたか」、入院患者では普段バスや電車、自家用車を使って買い物に出かけるかを尋ねる。場面に応じて質問が変わる。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "外来と入院・施設での項目1・項目3"
+    },
+    {
+      "points": "CGA7やHDS-R・MMSE・GDS-15はいずれもスクリーニングであり、陽性所見だけで認知症やうつの診断は確定しない。異常があれば詳細な診察・検査・面接による診断的評価へ進む。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ],
+      "topic": "スクリーニングと診断"
+    },
+    {
+      "points": "フレイルは予備能力低下によるストレスへの脆弱性という包括的な状態で、Fried基準の5項目で判定する。サルコペニアは骨格筋量と筋力の低下という身体的な状態で、フレイルの身体的側面の一要素である。両者は重なりうるが同じ概念ではない。",
+      "sourceIds": [
+        "SRC11"
+      ],
+      "topic": "フレイルとサルコペニア"
+    }
+  ],
+  "eraConsiderations": [
+    "わが国のCGAガイドラインは2003年の『高齢者総合的機能評価ガイドライン』発刊後20年以上更新されず、2024年に『高齢者総合機能評価（CGA）に基づく診療・ケアガイドライン2024』として刷新された。",
+    "CGA7の原典は日本老年医学会雑誌2005年（42:177-180）で、『健康長寿診療ハンドブック』の評価表として日本老年医学会のサイトで公開されている。",
+    "「高齢者」の定義は65歳以上から75歳以上へ見直す動きがあるが、2024年ガイドラインはCGAの対象を年齢だけで決めず、機能低下のある人を対象とする立場をとっている。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "CGA7 高齢者総合機能評価：評価内容、成否、解釈、次のステップ",
+      "url": "https://jpn-geriat-soc.or.jp/tool/pdf/tool_04.pdf",
+      "publisher": "日本老年医学会",
+      "kind": "society",
+      "points": "CGA7の7項目の質問文・正否の解釈・異常時の次のステップ（Vitality Index、MMSE・HDS-R、IADL尺度、Barthel Index、GDS-15）を全文で支持する。原典は日老医誌2005;42:177-180。"
+    },
+    {
+      "id": "SRC2",
+      "title": "高齢者総合機能評価（CGA）とは─新ガイドライン作成の経緯や趣旨、全体像、ツールの有用性─",
+      "url": "https://www.tyojyu.or.jp/kankoubutsu/aging-and-health/2026-34-4/koreishasogokinohyokaCGAtoha.html",
+      "publisher": "公益財団法人長寿科学振興財団（Aging & Health 2026年 第34巻第4号）",
+      "kind": "review",
+      "points": "『高齢者総合機能評価（CGA）に基づく診療・ケアガイドライン2024』の構成・CGAの構成要素と代表的ツール・基本チェックリストの内容・対象を年齢で区切らない方針を支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Comprehensive geriatric assessment for older adults admitted to hospital",
+      "url": "https://www.cochrane.org/evidence/CD006211_comprehensive-geriatric-assessment-older-adults-admitted-hospital",
+      "publisher": "Cochrane Database of Systematic Reviews",
+      "kind": "review",
+      "points": "入院患者へのCGAが退院後3〜12か月時点で自宅で生活している可能性を高め（RR 1.06）、施設入所の可能性を下げる（RR 0.80）ことを支持する。29試験・13,766人。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Functional evaluation: The Barthel Index",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14258950/",
+      "publisher": "Maryland State Medical Journal（PubMed PMID: 14258950）",
+      "kind": "primary",
+      "points": "Barthel Indexの原著（Mahoney & Barthel, 1965）。基本的ADLの評価尺度としての位置づけを支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Instrumental Activities of Daily Living Scale (IADL)",
+      "url": "https://psycnet.apa.org/doi/10.1037/t06803-000",
+      "publisher": "American Psychological Association PsycTESTS（Lawton & Brody, 1969）",
+      "kind": "primary",
+      "points": "Lawton & BrodyのIADL尺度の8領域（電話・買い物・食事準備・家事・洗濯・交通・服薬・金銭管理）と、機能低下の早期警告となりうる点を支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "The Revised Hasegawa's Dementia Scale (HDS-R) — Evaluation of its Usefulness as a Screening Test for Dementia",
+      "url": "https://www.easap.asia/index.php/advanced-search/item/503-v4n2-9402-p20-24",
+      "publisher": "East Asian Archives of Psychiatry（Imai & Hasegawa, 1994）",
+      "kind": "primary",
+      "points": "HDS-Rが9問・30点満点で、カットオフ20/21で感度0.90・特異度0.82、MMSEとの相関0.94であることを支持する。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Oral health status in relation to cognitive function among older Japanese",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5839238/",
+      "publisher": "Clinical and Experimental Dental Research（PMC5839238）",
+      "kind": "primary",
+      "points": "MMSEとHDS-Rがいずれも0〜30点で、HDS-Rのカットオフ20/21、MMSEのカットオフ23/24とされることを支持する。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Geriatric Depression Scale (GDS-15)",
+      "url": "https://web.stanford.edu/~yesavage/GDS.html",
+      "publisher": "Stanford University（Yesavage）",
+      "kind": "primary",
+      "points": "GDSの原著者による公式ページ。GDS-15が老年期うつのスクリーニング尺度であることを支持する。カットオフ値の一次確認は未了のため本KBでは数値を主張していない。"
+    },
+    {
+      "id": "SRC9",
+      "title": "意欲の指標（Vitality index）",
+      "url": "https://www.jpn-geriat-soc.or.jp/tool/pdf/tool_12.pdf",
+      "publisher": "日本老年医学会",
+      "kind": "society",
+      "points": "Vitality Indexの5項目（起床・意思疎通・食事・排泄・リハビリ活動、各0〜2点・合計10点）と除外規定・判定上の注意を支持する。原著はToba et al., Geriatr Gerontol Int 2002;2:23-29。"
+    },
+    {
+      "id": "SRC10",
+      "title": "高齢者の保健事業と介護予防の一体的な実施について（後期高齢者の質問票）",
+      "url": "https://kouseikyoku.mhlw.go.jp/tokaihokuriku/000381906.pdf",
+      "publisher": "厚生労働省保険局高齢者医療課",
+      "kind": "official",
+      "points": "後期高齢者の質問票の15項目と各質問文を支持する。"
+    },
+    {
+      "id": "SRC11",
+      "title": "高齢者診療に活かす！CGA",
+      "url": "https://www.jstage.jst.go.jp/article/dysarthria/15/1/15_59/_pdf/-char/ja",
+      "publisher": "日本ディサースリア臨床研究会誌（J-STAGE）",
+      "kind": "review",
+      "points": "CGAの定義・2024年ガイドラインへの刷新・スクリーニングツールとしてのCGA7・フレイルの定義とFried基準・CGAの評価項目と代表的ツールを支持する。"
+    },
+    {
+      "id": "SRC12",
+      "title": "Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission",
+      "url": "https://doi.org/10.1016/S0140-6736(24)01296-0",
+      "publisher": "The Lancet",
+      "kind": "primary",
+      "points": "14の修正可能な認知症危険因子と、中年期の難聴の人口寄与割合7%、全体で約45%の認知症が予防・遅延可能と推計されることを支持する。"
+    }
+  ],
+  "researchedBy": "Muse survey (wave38)",
+  "researchedAt": "",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

@@ -1,0 +1,515 @@
+{
+  "conceptId": "bacteremia",
+  "nameJa": "菌血症",
+  "nameEn": "Bacteremia",
+  "questionIds": [
+    "medical-113-B-017"
+  ],
+  "sections": [
+    {
+      "type": "definition_diagnosis",
+      "title": "定義・分類",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "菌血症とは、厳密には血液中に生きた細菌が存在する状態をいう。血液培養で細菌が検出されれば血流感染症と確認される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "菌血症と敗血症は別の概念である。敗血症は感染に対する宿主反応の調節不全によって生じる生命を脅かす臓器障害で、臨床的には感染が疑われる患者でSOFAスコアがベースラインから2点以上増加することで同定される。菌血症があっても臓器障害がなければ敗血症ではなく、敗血症は血液培養陰性でも起こりうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "菌血症は一過性・間欠性・持続性に分けられる。一過性菌血症は歯科処置や軽微な粘膜損傷などで起こり、無症状で自然に消失しうる。持続性菌血症は感染性心内膜炎や血管内感染巣、感染した血管内デバイスの存在を示唆する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC6",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "血流感染症は原発性と二次性に分けられる。原発性は他の部位の感染巣と無関係に血流へ直接侵入したもので、中心静脈カテーテル関連が代表的である。二次性は尿路・呼吸器・腹部などの局所感染巣からの波及である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC11"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "etiology",
+      "title": "原因・感染源",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "市中発症の菌血症で最も多い感染源は未治療の尿路感染症であり、入院患者では呼吸器と中心静脈カテーテルなどの留置デバイスが主な感染源である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "グラム陰性菌血症で最も多い原因菌は大腸菌、グラム陽性菌血症で最も多い原因菌は黄色ブドウ球菌である。黄色ブドウ球菌菌血症は感染性心内膜炎や転移性感染巣を伴いやすい。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "血管内カテーテルは血流感染症の重要な感染源である。皮膚常在菌が挿入部からカテーテル外面を伝って侵入する経路と、ハブやコネクタの汚染から内腔へ侵入する経路があり、予防には最大限の無菌バリア・クロルヘキシジンによる皮膚消毒・不要なカテーテルの速やかな抜去が推奨される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "菌血症のリスク因子には、免疫抑制、悪性腫瘍、糖尿病、慢性腎臓病、留置デバイス、最近の侵襲的処置、静脈内薬物使用がある。発熱患者ではこれらの背景と局所感染巣の有無をあわせて評価する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC11"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical_features",
+      "title": "症状・身体所見",
+      "statements": [
+        {
+          "id": "C9",
+          "text": "発熱患者において、悪寒戦慄は菌血症を最も示唆する症状である。悪寒戦慄は厚い毛布にくるまっても全身が震えるほどの強い寒気とふるえと定義され、系統的レビュー・メタ解析（19研究、14,641例）では菌血症に対する特異度0.87、感度0.37であった。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "悪寒の程度が強いほど菌血症のリスクは高い。急性発熱患者526例の前向き研究では、悪寒なしと比較した菌血症のリスク比は軽度で1.8、中等度で4.1、悪寒戦慄で12.1であり、悪寒戦慄の特異度は90.3%、陽性尤度比は4.65であった。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "悪寒戦慄は特異度が高い一方で感度は低いため、悪寒戦慄がみられれば血液培養と早期の抗菌薬開始を検討すべきだが、悪寒戦慄がないことは菌血症を否定せず、抗菌薬治療の遅れの理由にはならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "菌血症の典型的な症状は発熱であるが、発熱・悪寒・頻脈・低血圧などの全身症状は非特異的で、菌血症だけでは診断できない。確定診断には血液培養が必要である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "悪心・頭痛・関節痛・リンパ節腫脹は発熱患者でみられうるが、いずれも菌血症に特異的な症状ではない。悪心は消化器感染症や薬剤性など、頭痛はウイルス感染症や髄膜炎など、関節痛はウイルス感染症や自己免疫疾患など、リンパ節腫脹は局所のリンパ節炎やウイルス感染症など多様な原因で起こる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "laboratory",
+      "title": "検査・血液培養",
+      "statements": [
+        {
+          "id": "C14",
+          "text": "敗血症や敗血症性ショックが疑われる患者では、抗菌薬投与前に血液培養を含む適切な微生物学的培養を採取することが推奨される。ただし培養採取のために抗菌薬開始を45分以上遅らせてはならず、採取できなければ抗菌薬を先行させる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "血液培養は1回の敗血症エピソードにつき2セット採取し、1セットは好気性ボトルと嫌気性ボトルからなる。2セットで約90%の菌血症が検出される。血液培養の感度を最も左右するのは採血量で、成人では1セットあたり20〜30mL（各ボトル10mL）が推奨され、1mL増えるごとに検出率が約3%上がる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "血液培養は原則として別々の静脈穿刺部位から採取する。カテーテル関連感染が疑われる場合は、カテーテルからの採血と末梢静脈からの採血を同時に採取し、採取部位を明記する。発熱のピークを待って採血する必要はない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "血液培養で黄色ブドウ球菌・グラム陰性桿菌・カンジダ・肺炎球菌などが検出されれば、通常は真の菌血症として扱う。一方、コアグラーゼ陰性ブドウ球菌・コリネバクテリウム・バシラス属などが1セットのみで陽性の場合は、皮膚常在菌の混入（コンタミネーション）を疑い、臨床像と照合して判断する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "カテーテル関連血流感染症の確定診断には、同一菌が末梢血培養とカテーテル先端培養の両方から検出されること、またはカテーテル採血と末梢採血の定量培養・陽性化時間差の基準を満たすことが用いられる。カテーテル採血が末梢採血より2時間以上早く陽性になる場合や、カテーテル側のコロニー数が3倍以上の場合が基準となる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "severity_emergency",
+      "title": "重症化・敗血症",
+      "statements": [
+        {
+          "id": "C19",
+          "text": "敗血症性ショックは敗血症のうち循環・細胞・代謝の異常が特に重篤な病態で、十分な輸液にもかかわらず平均動脈圧65mmHg以上を維持するために昇圧薬を要し、血清乳酸値が2mmol/Lを超える状態と定義される。この組合せは40%を超える院内死亡率と関連する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "未治療で臨床的に意味のある菌血症は全身性炎症反応症候群、敗血症、敗血症性ショック、多臓器不全へ進行しうる。菌血症からは感染性心内膜炎、化膿性関節炎、椎体炎、膿瘍などの転移性感染巣も生じうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "ベッドサイドでの敗血症のスクリーニングにはqSOFAが用いられる。呼吸数22回/分以上、意識変容、収縮期血圧100mmHg以下のうち2項目以上を満たす場合、転帰不良のリスクが高い感染患者としてさらなる評価と治療開始を検討する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "敗血症性ショックの可能性がある成人、または敗血症の可能性が高い成人では、抗菌薬を直ちに、理想的には認識から1時間以内に投与することが推奨される。ショックを伴わない敗血症でも迅速な評価のうえ早期投与が求められる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C23",
+          "text": "菌血症は緊急の抗菌薬治療を要する。グラム染色結果が出る前は、グラム陽性菌とグラム陰性菌の両方をカバーする広域抗菌薬で経験的治療を開始し、培養結果と感受性に基づいて狭域化（de-escalation）する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "菌血症の治療は抗菌薬だけでなく感染源コントロールが不可欠である。膿瘍のドレナージ、感染したカテーテルの抜去、感染巣の除去などを行い、感染源が残れば抗菌薬のみでは菌血症は持続しうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "MRSA菌血症では、非合併性であればバンコマイシンまたはダプトマイシンで少なくとも2週間、合併性菌血症では4〜6週間の治療が推奨される。成人では全例に心エコー検査が推奨され、初回陽性から2〜4日後にフォローアップ血液培養を行い菌血症の陰性化を確認する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "カテーテル関連血流感染症では、黄色ブドウ球菌・緑膿菌・カンジダ・抗酸菌によるもの、敗血症・化膿性血栓性静脈炎・心内膜炎を伴うもの、72時間を超えて菌血症が持続するものではカテーテルの抜去が推奨される。低病原性の凝固酵素陰性ブドウ球菌による長期カテーテル感染では、抗菌薬ロック療法と全身投与による温存が検討されうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "血液培養が陽性となった後は、菌種と感受性に応じて抗菌薬を最適化し、持続性菌血症がないかフォローアップ培養で確認する。持続性菌血症では心内膜炎や転移性感染巣、未除去の感染デバイスの検索が必要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prevention_prognosis",
+      "title": "予防・予後",
+      "statements": [
+        {
+          "id": "C28",
+          "text": "中心静脈カテーテル関連血流感染症の予防には、挿入前の手指衛生と最大限の無菌バリア、0.5%を超えるクロルヘキシジン含有アルコールによる皮膚消毒、不要なカテーテルの毎日の見直しと速やかな抜去、ハブの使用前消毒が含まれる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "菌血症の転帰は早期の認識と適切な抗菌薬治療、感染源コントロールに左右される。発熱患者で悪寒戦慄を認めた場合は菌血症の可能性を高く見積もり、血液培養の採取と早期治療を検討する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "日本版敗血症診療ガイドライン2020でも、血液培養を抗菌薬投与前に採取し、敗血症が疑われる場合は早期に抗菌薬を投与することが推奨されており、国際ガイドラインと原則は共通である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "菌血症は血液中に生菌が存在する状態そのもので、血液培養陽性で確認される。敗血症は感染に対する宿主反応の調節不全による生命を脅かす臓器障害であり、菌血症があっても臓器障害がなければ敗血症とは呼ばず、逆に敗血症は血液培養陰性でも起こりうる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC6"
+      ],
+      "topic": "菌血症 vs 敗血症"
+    },
+    {
+      "points": "悪寒戦慄は菌血症に対する特異度が約87〜90%と高く、陽性尤度比は約4.7と発熱患者で最も菌血症を示唆する症状の一つである。ただし感度は約37〜45%と低く、悪寒戦慄がないことは菌血症を否定しない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4"
+      ],
+      "topic": "悪寒戦慄の特異度 vs 感度"
+    },
+    {
+      "points": "軽度の悪寒は菌血症リスク比が約1.8と弱く、中等度で約4.1、悪寒戦慄で約12.1と、悪寒の程度が強いほど菌血症のリスクが高い。程度の評価が重要である。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "悪寒の程度と菌血症リスク"
+    },
+    {
+      "points": "悪心は発熱性疾患・消化器感染症・薬剤性など多様な原因でみられる非特異的症状で、菌血症に特異的ではない。頭痛もウイルス感染症・髄膜炎など幅広い原因でみられ、菌血症の示唆所見にはならない。",
+      "sourceIds": [
+        "SRC6",
+        "SRC11"
+      ],
+      "topic": "悪心・頭痛 vs 悪寒戦慄"
+    },
+    {
+      "points": "関節痛は菌血症に伴う化膿性関節炎や反応性関節炎でもみられうるが、ウイルス感染症・自己免疫疾患などでも一般的で、菌血症に特異的ではない。悪寒戦慄に比べて菌血症の予測力は低い。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "関節痛 vs 悪寒戦慄"
+    },
+    {
+      "points": "リンパ節腫脹は局所のリンパ節炎やウイルス感染症・血液疾患などを示唆する所見で、血流感染そのものの特徴ではない。発熱＋リンパ節腫脹からは局所感染巣の検索が優先される。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "リンパ節腫脹 vs 悪寒戦慄"
+    },
+    {
+      "points": "一過性菌血症は歯科処置や軽微な粘膜損傷などで起こり、無症状で自然に消失しうる。持続性菌血症は感染性心内膜炎や血管内感染巣・未除去の感染デバイスを示唆し、精査と長期治療を要する。",
+      "sourceIds": [
+        "SRC6",
+        "SRC8"
+      ],
+      "topic": "一過性菌血症 vs 持続性菌血症"
+    },
+    {
+      "points": "原発性血流感染症は他の部位の感染巣と無関係に血流へ直接侵入したもので、中心静脈カテーテル関連が代表的である。二次性血流感染症は尿路・呼吸器・腹部などの局所感染巣からの波及で、感染源の同定と制御が治療の中心になる。",
+      "sourceIds": [
+        "SRC6",
+        "SRC11"
+      ],
+      "topic": "原発性 vs 二次性血流感染症"
+    },
+    {
+      "points": "黄色ブドウ球菌・グラム陰性桿菌・カンジダなど真の病原体が1本でも陽性なら真の菌血症として扱う。一方、コアグラーゼ陰性ブドウ球菌・コリネバクテリウム・バシラス属などが1セットのみ陽性の場合は皮膚常在菌の混入（コンタミネーション）を疑う。",
+      "sourceIds": [
+        "SRC9",
+        "SRC6"
+      ],
+      "topic": "真の菌血症 vs コンタミネーション"
+    },
+    {
+      "points": "血液培養は抗菌薬投与前に採取することが原則だが、採取のために抗菌薬開始を45分以上遅らせてはならない。敗血症性ショックでは認識から1時間以内の抗菌薬投与が推奨される。",
+      "sourceIds": [
+        "SRC1",
+        "SRC7"
+      ],
+      "topic": "培養採取 vs 抗菌薬開始のタイミング"
+    },
+    {
+      "points": "血液培養の感度を最も左右するのは採血量で、成人では1セット20〜30mL（好気・嫌気ボトル各10mL）が推奨され、1mL増えるごとに検出率が約3%上がる。発熱のピークを待つことより十分量の採血が重要である。",
+      "sourceIds": [
+        "SRC9"
+      ],
+      "topic": "採血量 vs 採血タイミング"
+    },
+    {
+      "points": "カテーテル関連血流感染症の診断では、カテーテルと末梢静脈からの同時採血で、カテーテル側が2時間以上早く陽性になる時間差（DTP）や、カテーテル側のコロニー数が3倍以上であることが根拠になる。カテーテル先端培養だけでは定着と感染を区別できない。",
+      "sourceIds": [
+        "SRC5"
+      ],
+      "topic": "DTP・定量培養 vs カテーテル先端培養"
+    },
+    {
+      "points": "非合併性MRSA菌血症はバンコマイシンまたはダプトマイシンで少なくとも2週間の治療、合併性菌血症や心内膜炎では4〜6週間の治療が推奨される。治療期間は菌血症の陰性化と合併症の有無で決まる。",
+      "sourceIds": [
+        "SRC8"
+      ],
+      "topic": "非合併性 vs 合併性MRSA菌血症の治療期間"
+    },
+    {
+      "points": "菌血症の治療は抗菌薬だけでなく感染源コントロール（膿瘍ドレナージ・感染カテーテルの抜去・感染巣の除去）が不可欠である。感染源が残れば抗菌薬のみでは菌血症は持続しうる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ],
+      "topic": "抗菌薬 vs 感染源コントロール"
+    }
+  ],
+  "eraConsiderations": [
+    "第113回（2019年）の出題時点では、敗血症の定義はSepsis-3（2016年）が現行で、菌血症と敗血症の区別、悪寒戦慄の菌血症予測能はすでに知られていた。",
+    "Surviving Sepsis Campaignガイドラインは2016年版から2021年版へ更新されたが、血液培養を抗菌薬投与前に採取すること、抗菌薬開始を45分以上遅らせないこと、敗血症性ショックでは1時間以内の抗菌薬投与という枠組みは維持されている。",
+    "日本版敗血症診療ガイドラインはJ-SSCG 2016からJ-SSCG 2020へ改訂されたが、血液培養の抗菌薬投与前採取と早期抗菌薬投与の原則は不変である。",
+    "悪寒戦慄の診断精度に関する系統的レビュー・メタ解析は2024年に公表され（特異度0.87、感度0.37）、出題当時の知見を裏付ける結果となっている。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021 (Intensive Care Med 2021;47:1181-1247)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8486643/",
+      "publisher": "Society of Critical Care Medicine / European Society of Intensive Care Medicine",
+      "kind": "guideline",
+      "points": "血液培養は抗菌薬投与前に採取（遅延は45分以内）、敗血症性ショックでは認識から1時間以内の抗菌薬投与、感染源コントロール"
+    },
+    {
+      "id": "SRC2",
+      "title": "The Third International Consensus Definitions for Sepsis and Septic Shock (Sepsis-3) (JAMA 2016;315:801-810)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4968574/",
+      "publisher": "JAMA",
+      "kind": "primary",
+      "points": "敗血症の定義（感染に対する宿主反応の調節不全による生命を脅かす臓器障害、SOFA 2点以上の増加）、敗血症性ショックの臨床基準（昇圧薬＋乳酸>2mmol/L）、qSOFA"
+    },
+    {
+      "id": "SRC3",
+      "title": "Utility of shaking chills as a diagnostic sign for bacteremia in adults: a systematic review and meta-analysis (BMC Med 2024;22:240)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38863066/",
+      "publisher": "BMC Medicine",
+      "kind": "primary",
+      "points": "悪寒戦慄の菌血症予測能の系統的レビュー・メタ解析（19研究、14,641例）：特異度0.87、感度0.37。特異度は高いが感度は低く、悪寒戦慄がなくても菌血症を除外できない"
+    },
+    {
+      "id": "SRC4",
+      "title": "The degree of chills for risk of bacteremia in acute febrile illness (Am J Med 2005;118:1417)",
+      "url": "https://www.amjmed.com/article/S0002-9343(05)00510-3/fulltext",
+      "publisher": "The American Journal of Medicine",
+      "kind": "primary",
+      "points": "急性発熱患者526例の前向き研究：悪寒の程度別リスク比（軽度1.8・中等度4.1・悪寒戦慄12.1）、悪寒戦慄の特異度90.3%・陽性尤度比4.65"
+    },
+    {
+      "id": "SRC5",
+      "title": "Clinical Practice Guidelines for the Diagnosis and Management of Intravascular Catheter-Related Infection: 2009 Update (Clin Infect Dis 2009;49:1-45)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4039170/",
+      "publisher": "Infectious Diseases Society of America",
+      "kind": "guideline",
+      "points": "カテーテル関連血流感染症の診断（DTP 2時間以上・定量培養3倍以上・先端培養>15CFU）、カテーテル抜去の適応、抗菌薬ロック療法"
+    },
+    {
+      "id": "SRC6",
+      "title": "Bacteremia (StatPearls, NBK441979)",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK441979/",
+      "publisher": "StatPearls / NCBI Bookshelf",
+      "kind": "review",
+      "points": "菌血症の定義（血液中の生菌）、原因菌（大腸菌・黄色ブドウ球菌）、感染源（尿路・呼吸器・カテーテル）、発熱が典型症状、血液培養2セット、広域抗菌薬による緊急治療、SIRS・敗血症への進行"
+    },
+    {
+      "id": "SRC7",
+      "title": "The Japanese Clinical Practice Guidelines for Management of Sepsis and Septic Shock 2020 (J-SSCG 2020) (J Intensive Care 2021;9:53)",
+      "url": "https://doi.org/10.1186/s40560-021-00555-7",
+      "publisher": "日本集中治療医学会 / 日本救急医学会",
+      "kind": "guideline",
+      "points": "日本版敗血症診療ガイドライン2020：118の臨床課題、血液培養の抗菌薬投与前採取と早期抗菌薬投与の原則"
+    },
+    {
+      "id": "SRC8",
+      "title": "Clinical Practice Guidelines by the Infectious Diseases Society of America for the Treatment of Methicillin-Resistant Staphylococcus Aureus Infections in Adults and Children (Clin Infect Dis 2011;52:285-322)",
+      "url": "https://www.nebraskamed.com/sites/default/files/documents/for-providers/asp/IDSA-MRSA-Tx-Guidelines.pdf",
+      "publisher": "Infectious Diseases Society of America",
+      "kind": "guideline",
+      "points": "MRSA菌血症：非合併性はバンコマイシンまたはダプトマイシンで少なくとも2週間、合併性は4〜6週間、心エコーは成人全例に推奨、2〜4日後のフォローアップ血液培養"
+    },
+    {
+      "id": "SRC9",
+      "title": "A Guide to Utilization of the Microbiology Laboratory for Diagnosis of Infectious Diseases: 2018 Update (Clin Infect Dis 2018;67:e1-e94)",
+      "url": "https://academic.oup.com/cid/article/67/6/813/5088024",
+      "publisher": "Infectious Diseases Society of America / American Society for Microbiology",
+      "kind": "guideline",
+      "points": "血液培養：2セット採取で約90%検出、1セット20〜30mL（各ボトル10mL）、採血量が感度を最も左右し1mL増加で約3%検出率上昇、真の病原体とコンタミネーションの区別"
+    },
+    {
+      "id": "SRC10",
+      "title": "Guidelines for the Prevention of Intravascular Catheter-Related Infections (CDC 2011)",
+      "url": "https://www.cdc.gov/infectioncontrol/guidelines/bsi/index.html",
+      "publisher": "Centers for Disease Control and Prevention",
+      "kind": "official",
+      "points": "血管内カテーテル関連血流感染症の予防：手指衛生、最大限の無菌バリア、0.5%超クロルヘキシジン含有アルコールによる皮膚消毒、不要なカテーテルの抜去、ハブ消毒"
+    },
+    {
+      "id": "SRC11",
+      "title": "Bloodstream infections: mechanisms of pathogenesis and opportunities for intervention (Nat Rev Microbiol 2025;23:210-224)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12519459/",
+      "publisher": "Nature Reviews Microbiology",
+      "kind": "review",
+      "points": "血流感染症の病態・主要病原体・感染源・転移性感染巣、原発性と二次性の区別、持続性菌血症と心内膜炎の関連"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

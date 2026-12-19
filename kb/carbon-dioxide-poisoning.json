@@ -1,0 +1,550 @@
+{
+  "conceptId": "carbon-dioxide-poisoning",
+  "nameJa": "二酸化炭素中毒",
+  "nameEn": "Carbon Dioxide Poisoning",
+  "questionIds": [
+    "medical-119-C-047"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・性質",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "二酸化炭素は無色・無臭の気体であり、空気の約1.5倍の重さがあるため、低い場所や閉鎖空間にたまりやすい。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "ドライアイスは二酸化炭素の固体で、−78.5℃で固体から直接気体に変化（昇華）し、1kgが約500Lの気体に膨らむ。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "二酸化炭素は体内代謝の産物であり、血液中では重炭酸-二酸化炭素緩衝系により運ばれ、血液pHの調節に関わっている。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "二酸化炭素中毒は酸素が十分にあっても起こりうる。高濃度の二酸化炭素を吸うと、息から二酸化炭素を出す働きが妨げられ、中毒症状が現れる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態・機序",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "高濃度の二酸化炭素の吸入は血中の二酸化炭素分圧を上昇させ、高炭酸ガス血症と呼吸性アシドーシスを来す。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "高炭酸ガス血症は動脈血二酸化炭素分圧が42mmHgを超えた状態と定義される。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "二酸化炭素中毒の死因機序として、呼吸性アシドーシスに伴いカリウムが細胞外に放出されて致死的不整脈を来すこと、または延髄呼吸中枢の抑制により短時間で呼吸停止に至ることが推定されている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "高濃度の二酸化炭素は中枢神経系を抑制し、意識消失から昏睡に至る。70,000〜100,000ppmに数分曝露すると意識消失が起こる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "高炭酸ガス血症では頻脈、呼吸困難、顔面紅潮、錯乱、頭痛、めまいがみられ、重症では痙攣、乳頭浮腫、筋攣縮を伴い呼吸不全に至る。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "concentration_response",
+      "title": "濃度と症状",
+      "statements": [
+        {
+          "id": "C10",
+          "text": "職場における二酸化炭素の許容濃度は、OSHAの許容曝露限界とNIOSHの推奨曝露限界がいずれも5,000ppm（0.5%）の時間加重平均で、NIOSHの短期曝露限界は30,000ppm（3%）、直ちに生命・健康に危険な濃度（IDLH）は40,000ppm（4%）である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "二酸化炭素濃度5%では、めまい、頭痛、錯乱、呼吸困難が現れる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "二酸化炭素濃度8〜10%では、激しい頭痛、発汗、目のかすみ、ふるえが現れ、5〜10分で意識消失に至る。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "二酸化炭素濃度30%では、ほとんど即時に意識消失する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "50,000ppm（5%）に30分間曝露すると中毒症状が現れ、100,000ppm（10%）に数分間曝露すると意識消失に至ることが報告されている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "ヒトの致死濃度として、90,000ppmに5分間曝露した例が報告されている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "coffin_dry_ice",
+      "title": "棺・ドライアイス事故",
+      "statements": [
+        {
+          "id": "C16",
+          "text": "葬儀では遺体の保冷のため棺内にドライアイスが置かれ、亡くなってから火葬までの間、棺の中は二酸化炭素が充満した状態になる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "消費者庁には、2020年から2021年にかけて宮城県・宮崎県・沖縄県で、棺内のドライアイスによる二酸化炭素中毒が疑われる死亡事故3件の情報が寄せられた。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "3件のうち2件は棺の中に顔を入れた状態で発見され、残る1件は棺の小窓を開けたそばで意識不明の状態で発見された。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "国民生活センターの再現実験では、棺にドライアイス約10kgを入れて蓋を閉めると、20分後に二酸化炭素濃度が30%を超え、4時間後には90%前後でほぼ一定になった。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "蓋を全部開けた直後でも二酸化炭素濃度は約60%までしか下がらず、50分後でも30%以上が保たれた。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "Nakamuraらの剖検例では、通夜の最中に家族の遺体にすがりつき頭を棺の中に入れた状態で発見された60歳代男性が、二酸化炭素中毒と診断された。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "同例の現場再現実験では、ドライアイス設置から9時間後に頭部に最も近い位置の二酸化炭素濃度は24%に達し、致死濃度と判断された。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "同例では酸素濃度は低下したものの、いずれの測定点でも致死濃度には達せず、酸素欠乏による窒息は死因から除外された。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis_autopsy",
+      "title": "診断・死後所見",
+      "statements": [
+        {
+          "id": "C24",
+          "text": "二酸化炭素中毒の剖検所見や組織所見には特異的なものがなく、剖検所見だけでは死因の診断は困難である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "二酸化炭素中毒の診断には、死者や死亡現場の詳細な情報収集と、現場再現実験による致死濃度の二酸化炭素の発生確認が不可欠である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "二酸化炭素中毒では、死後の剖検で特異的所見が得られないため、法医は現場の状況から二酸化炭素中毒を疑わなければ見逃しやすい。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment_prevention",
+      "title": "治療・予防",
+      "statements": [
+        {
+          "id": "C27",
+          "text": "棺に顔を近づけて気分が悪くなったら、すぐに棺から離れて換気のよい場所に移動し、呼吸や意識に異常があれば直ちに119番通報する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "予防の要点は、棺の中に顔を入れないこと、室内の換気を十分に行うこと、線香番などで一人にならないことである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "棺は完全に密閉されているわけではなく、内部の二酸化炭素は室内に漏れ出すため、室内の換気が重要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "differential",
+      "title": "鑑別",
+      "statements": [
+        {
+          "id": "C30",
+          "text": "一酸化炭素は燃料の燃焼により生じる無色・無臭の気体で、ヘモグロビンと結合してカルボキシヘモグロビンを形成し、血液の酸素運搬能を低下させる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "一酸化炭素中毒の最も多い症状は頭痛で、他にめまい、脱力、眠気、嘔気、嘔吐、胸痛、錯乱がみられ、重症では意識消失、痙攣、昏睡、死に至る。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "硫化水素は腐卵臭をもつ無色の気体で、チトクロムオキシダーゼを阻害して細胞の酸素利用を障害する。高濃度では2〜15分で嗅覚疲労が起こり、臭いが感じられなくなるため、臭いの有無で安全を判断できない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "トルエンはガソリン・塗料・シンナーなどに含まれる有機溶剤で、吸入により頭痛、めまい、嘔気、錯乱、脱力、酩酊様の行動、記憶障害を起こす。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C34",
+          "text": "ホルマリンはホルムアルデヒド水溶液で、刺激臭をもち、眼・鼻・咽頭・呼吸器への刺激、流涙、咳嗽、肺水腫を起こす。37%溶液30mLの経口摂取で成人の死亡例が報告されている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C35",
+          "text": "本症例では燃焼源・排気ガスへの曝露や腐卵臭、有機溶剤の使用、ホルマリンへの接触を示す所見がなく、棺に上半身を入れた状態で一夜を過ごして発見されたことが、二酸化炭素中毒を示唆する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "Nakamuraらの剖検例では、酸素濃度は低下したもののいずれの測定点でも致死濃度には達せず、酸素欠乏による窒息は死因から除外され、二酸化炭素そのものの毒性が死因とされた。酸素欠乏による窒息とは機序が異なる。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "二酸化炭素中毒 vs 酸素欠乏による窒息"
+    },
+    {
+      "points": "二酸化炭素は無色・無臭で空気より重く、高炭酸ガス血症と呼吸性アシドーシスを起こす。一酸化炭素はヘモグロビンと結合してカルボキシヘモグロビンを形成し、血液の酸素運搬能を低下させる。",
+      "sourceIds": [
+        "SRC4",
+        "SRC12"
+      ],
+      "topic": "二酸化炭素 vs 一酸化炭素"
+    },
+    {
+      "points": "両者とも無色で空気より重いが、硫化水素は腐卵臭がありチトクロムオキシダーゼを阻害して細胞の酸素利用を障害する。二酸化炭素は無臭で、高炭酸ガス血症が主機序である。",
+      "sourceIds": [
+        "SRC4",
+        "SRC9",
+        "SRC10"
+      ],
+      "topic": "二酸化炭素 vs 硫化水素"
+    },
+    {
+      "points": "トルエンは揮発性有機溶剤で酩酊様の中枢神経症状を起こすが、棺内環境では発生源がない。二酸化炭素はドライアイスの昇華で棺内に蓄積する。",
+      "sourceIds": [
+        "SRC7",
+        "SRC4"
+      ],
+      "topic": "二酸化炭素 vs トルエン"
+    },
+    {
+      "points": "ホルマリンは刺激臭と粘膜刺激・腐食性が特徴で、経口摂取で消化管損傷を起こす。二酸化炭素は無臭で、吸入による高炭酸ガス血症が主である。",
+      "sourceIds": [
+        "SRC8",
+        "SRC4"
+      ],
+      "topic": "二酸化炭素 vs ホルマリン"
+    },
+    {
+      "points": "二酸化炭素濃度5%ではめまい・頭痛・錯乱・呼吸困難が現れるのに対し、30%ではほとんど即時に意識消失する。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "濃度5% vs 30%"
+    },
+    {
+      "points": "棺の蓋を閉じると20分で二酸化炭素濃度が30%を超え、4時間で90%前後になる。蓋を開けても直後は約60%までしか下がらず、50分後も30%以上が保たれる。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "閉じた棺 vs 開けた棺"
+    },
+    {
+      "points": "ドライアイスは−78.5℃で昇華して気体になり、1kgで約500Lに膨張する。氷は融解して水になるだけでガスを生じない。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "ドライアイス vs 通常の氷"
+    },
+    {
+      "points": "二酸化炭素中毒の剖検・組織所見は非特異的で、死因診断には現場情報と再現実験が必須である。所見だけで死因を決めることはできない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC11"
+      ],
+      "topic": "剖検所見の有無"
+    },
+    {
+      "points": "二酸化炭素中毒は酸素が十分にあっても起こるとされる。高濃度の二酸化炭素の吸入が、息から二酸化炭素を出す働きを妨げるためである。単なる酸素置換による窒息とは異なる。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "酸素が十分でも中毒が起きる vs 単なる窒息"
+    },
+    {
+      "points": "消費者庁は線香番などで一人にならないよう助言している。高濃度の二酸化炭素では、症状を自覚してから意識消失までの時間が短い特徴があるためである。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "一人での見守り vs 複数人での見守り"
+    },
+    {
+      "points": "二酸化炭素は空気の約1.5倍重く低い場所にたまるため、蓋を開けても棺の底に滞留しやすく、室内換気が重要である。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "二酸化炭素の重さと換気"
+    },
+    {
+      "points": "職場の許容濃度5,000ppm（0.5%）に対し、IDLHは40,000ppm（4%）で、70,000〜100,000ppmでは数分で意識消失し、30%ではほとんど即時に意識消失する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "許容濃度 vs 致死濃度"
+    },
+    {
+      "points": "葬儀では遺体の保冷のため常にドライアイスが棺内に置かれ、棺内は二酸化炭素が充満した状態になる。日常の室内ではこのような高濃度環境は生じない。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "通夜の環境 vs 日常環境"
+    }
+  ],
+  "eraConsiderations": [
+    "第119回（2025年2月）の出題時点で、棺内のドライアイスによる二酸化炭素中毒の危険性は、消費者庁の2023年9月の注意喚起とNakamuraらの2023年の剖検例で既に公知であった。",
+    "NIOSHのIDLH値（40,000ppm）やOSHAの許容濃度（5,000ppm）は出題当時から変わっていない。",
+    "本問の症例設定（通夜、棺に上半身を入れた状態で発見）は、消費者庁が2023年に公表した死亡事故事例と酷似している。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Carbon dioxide - IDLH",
+      "url": "https://www.cdc.gov/niosh/idlh/124389.html",
+      "publisher": "National Institute for Occupational Safety and Health (CDC)",
+      "kind": "official",
+      "points": "NIOSH REL 5,000ppm TWA・30,000ppm STEL、OSHA PEL 5,000ppm、IDLH 40,000ppm、50,000ppmで30分曝露により中毒症状、70,000〜100,000ppmで数分で意識消失、ヒトLCLo 90,000ppm・5分"
+    },
+    {
+      "id": "SRC2",
+      "title": "CARBON DIOXIDE | Occupational Safety and Health Administration",
+      "url": "https://www.OSHA.gov/chemicaldata/183",
+      "publisher": "Occupational Safety and Health Administration",
+      "kind": "official",
+      "points": "OSHA PEL-TWA 5,000ppm、NIOSH REL-TWA 5,000ppm・STEL 30,000ppm、IDLH 40,000ppm"
+    },
+    {
+      "id": "SRC3",
+      "title": "Accidental carbon dioxide poisoning due to dry ice during a funeral wake: An autopsy case",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37506607/",
+      "publisher": "Legal Medicine (Elsevier) / PubMed",
+      "kind": "primary",
+      "points": "通夜で棺に頭を入れた60歳代男性の剖検例、剖検・組織所見は非特異的、再現実験で9時間後に頭部付近24%（致死濃度）、酸素濃度は致死濃度に達せず窒息を除外、法医は疑わなければ見逃しやすい"
+    },
+    {
+      "id": "SRC4",
+      "title": "棺内のドライアイスによる二酸化炭素中毒に注意",
+      "url": "https://www.pref.gifu.lg.jp/uploaded/attachment/369562.pdf",
+      "publisher": "消費者庁・国民生活センター（岐阜県掲載の注意喚起全文）",
+      "kind": "official",
+      "points": "消費者庁2023年9月21日注意喚起、死亡事故3件（宮城・宮崎・沖縄、2020〜2021年）、ドライアイス−78.5℃で昇華・1kgで約500L、無色無臭・空気の約1.5倍、20分で30%超・4時間で90%前後・蓋を開けても50分後30%以上、濃度別症状表（5%・8〜10%・30%）、予防の助言"
+    },
+    {
+      "id": "SRC5",
+      "title": "Physiology, Carbon Dioxide Retention",
+      "url": "https://www.statpearls.com/ArticleLibrary/viewarticle/18844",
+      "publisher": "StatPearls / NCBI Bookshelf",
+      "kind": "review",
+      "points": "高炭酸ガス血症はPaCO2 42mmHg超と定義、呼吸性アシドーシス、頻脈・呼吸困難・顔面紅潮・錯乱・頭痛・めまい、重症では痙攣・乳頭浮腫・筋攣縮、重炭酸-二酸化炭素緩衝系"
+    },
+    {
+      "id": "SRC6",
+      "title": "CDC Health Advisory: Hurricane Ida — Clinical Guidance for Carbon Monoxide (CO) Poisoning",
+      "url": "https://stacks.cdc.gov/view/cdc/109322/cdc_109322_DS1.pdf",
+      "publisher": "Centers for Disease Control and Prevention",
+      "kind": "official",
+      "points": "一酸化炭素中毒の最多症状は頭痛、めまい・脱力・眠気・嘔気・嘔吐・胸痛・錯乱、重症では意識消失・痙攣・昏睡・死、COHb 2%以上（非喫煙者）・9%以上（喫煙者）が診断を支持、100%酸素投与"
+    },
+    {
+      "id": "SRC7",
+      "title": "Toluene | ToxFAQs",
+      "url": "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=160&toxid=29",
+      "publisher": "Agency for Toxic Substances and Disease Registry (CDC)",
+      "kind": "official",
+      "points": "トルエン吸入による頭痛・めまい・嘔気・錯乱・脱力・酩酊様の行動・記憶障害、ガソリン・塗料・シンナーに含有"
+    },
+    {
+      "id": "SRC8",
+      "title": "Formaldehyde | Medical Management Guidelines",
+      "url": "https://wwwn.cdc.gov/tsp/MMG/MMGDetails.aspx?mmgid=216&toxid=39",
+      "publisher": "Agency for Toxic Substances and Disease Registry (CDC)",
+      "kind": "official",
+      "points": "ホルムアルデヒドは刺激臭をもつ無色の気体、眼・鼻・咽頭・呼吸器刺激、流涙・咳嗽・肺水腫、37%溶液30mLの経口摂取で成人死亡例、腐食性消化管損傷、代謝性アシドーシス・中枢神経抑制・昏睡"
+    },
+    {
+      "id": "SRC9",
+      "title": "Hydrogen Sulfide | Medical Management Guidelines",
+      "url": "https://wwwn.cdc.gov/TSP/MMG/MMGDetails.aspx?mmgid=385&toxid=67",
+      "publisher": "Agency for Toxic Substances and Disease Registry (CDC)",
+      "kind": "official",
+      "points": "硫化水素は腐卵臭をもつ無色の気体、臭いは信頼できる警告にならない、100ppm超で2〜15分で嗅覚疲労、OSHA上限20ppm、NIOSH IDLH 100ppm、比重1.2"
+    },
+    {
+      "id": "SRC10",
+      "title": "Health Assessment Document for Hydrogen Sulfide",
+      "url": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=30001FYP.TXT",
+      "publisher": "U.S. Environmental Protection Agency",
+      "kind": "official",
+      "points": "硫化水素はチトクロムcオキシダーゼとの相互作用により酸化的代謝を停止させる、150〜200ppmで嗅覚喪失、250〜500ppmで肺水腫、2,000ppm超で直ちに致死的"
+    },
+    {
+      "id": "SRC11",
+      "title": "New molecular markers to differentiate carbon dioxide intoxication from asphyxia due to oxygen deficiency",
+      "url": "https://link.springer.com/article/10.1007/s12024-025-00981-1",
+      "publisher": "Forensic Science, Medicine and Pathology (Springer)",
+      "kind": "primary",
+      "points": "二酸化炭素中毒の死因機序として呼吸性アシドーシスに伴うカリウム放出による致死的不整脈または延髄呼吸中枢抑制による呼吸停止が推定される、剖検所見は非特異的、診断は現場再現実験による"
+    },
+    {
+      "id": "SRC12",
+      "title": "Toxicological Profile for Carbon Monoxide, Chapter 2: Relevance to Public Health",
+      "url": "https://atsdr.cdc.gov/toxprofiles/tp201-c2.pdf",
+      "publisher": "Agency for Toxic Substances and Disease Registry (CDC)",
+      "kind": "official",
+      "points": "カルボキシヘモグロビン形成により血液の酸素運搬能が低下し組織への酸素放出が障害される、一酸化炭素中毒の最多症状は頭痛・めまい、重症では錯乱・意識消失"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

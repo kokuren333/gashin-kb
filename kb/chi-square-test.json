@@ -1,0 +1,481 @@
+{
+  "conceptId": "chi-square-test",
+  "nameJa": "カイ二乗検定",
+  "nameEn": "Chi-Square Test",
+  "questionIds": [
+    "medical-119-F-009"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・適用",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "χ2検定はカテゴリカルデータ（度数・カウント）の検定であり、観測度数と帰無仮説のもとで期待される期待度数のずれを評価する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "独立性の検定では、2つのカテゴリカル変数が独立であることを帰無仮説とし、分割表の行変数と列変数の関連を調べる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "適合度検定では、1つのカテゴリカル変数の観測度数があらかじめ指定された分布に従うかどうかを調べる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "均一性の検定では、複数の群（母集団）でカテゴリカル変数の分布が同じかどうかを比較する。独立性の検定と同じ検定統計量を用いる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "χ2検定はノンパラメトリック（分布によらない）検定であり、従属変数が名義尺度で測定される場合に用いられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "computation",
+      "title": "計算・自由度",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "検定統計量はχ2=Σ(観測度数−期待度数)²/期待度数であり、すべてのセルについて合計する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "独立性・均一性の検定では、各セルの期待度数は（行合計×列合計）/総数で計算する。これは2変数が独立である場合にそのセルに入ると期待される人数である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "2×2分割表の自由度は(2−1)×(2−1)=1であり、一般にr行c列の表では自由度は(r−1)(c−1)である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "適合度検定の自由度はカテゴリ数から1を引いた値であり、分布のパラメータをデータから推定した場合はさらに差し引く。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "χ2統計量は常に0以上であり、大きいほど帰無仮説と矛盾する証拠が強い。検定は右側検定であり、統計量が臨界値を上回れば帰無仮説を棄却する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC8",
+            "SRC9"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "assumptions",
+      "title": "仮定・前提条件",
+      "statements": [
+        {
+          "id": "C11",
+          "text": "各セルに入るデータは度数（カウント）でなければならず、割合や百分率をそのまま用いてはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "各変数のカテゴリは互いに排他的であり、1人の対象者は各変数につき1つのカテゴリにのみ属する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "各対象者は分割表の1つのセルにのみ寄与し、観測は互いに独立でなければならない。対応のあるデータには通常のχ2検定は使えない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "期待度数が小さいとχ2分布による近似が崩れるため、5未満の期待度数をもつセルが全体の20%を超える場合や、期待度数が1未満のセルがある場合は検定結果が信頼できない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "期待度数が小さい場合の代替として、2×2表ではFisherの正確確率検定が用いられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "interpretation",
+      "title": "解釈・限界",
+      "statements": [
+        {
+          "id": "C16",
+          "text": "有意なχ2検定の結果は2変数間に関連があることを示すが、関連の方向や強さ、因果関係は示さない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "有意な結果が得られた場合は、CramérのVなどの関連の強さを示す統計量を併せて報告するのが望ましい。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "χ2統計量は標本サイズに依存して大きくなるため、大きな標本では実質的に小さい差でも有意になりうる。p値だけでなく効果の大きさも見る必要がある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "有意でない結果は「独立であることの証明」ではなく、関連があるとする十分な証拠が得られなかったことを意味する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "対応のある（ペアになった）カテゴリカルデータには通常のχ2検定は使えず、二値の対応データではMcNemar検定を用いる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "test_selection",
+      "title": "他の検定との使い分け",
+      "statements": [
+        {
+          "id": "C21",
+          "text": "t検定は2群の連続変数の平均を比較する検定であり、データがおおむね正規分布に従い、分散が等しいことを前提とする。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "アウトカムが二値のカテゴリカル変数である場合、平均の比較であるt検定は適用できず、χ2検定やFisherの正確確率検定が選択肢になる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "生存分析はイベント発生までの時間を扱う解析であり、打ち切りを考慮してKaplan-Meier法やログランク検定を用いる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "1時点の割合の比較だけが目的で、時間経過や打ち切りを扱わない場合は生存分析は適用できない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "線形回帰は2つの連続変数の関係を調べ、予測変数の値から連続のアウトカムを予測する手法である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "比例ハザードモデル（Cox回帰）は、イベント発生までの時間に対する複数の説明変数の影響を、ハザード比として推定する半パラメトリックな回帰モデルである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "title": "本問への適用",
+      "statements": [
+        {
+          "id": "C27",
+          "text": "治療群とプラセボ群の2群で、症状消失の有無という二値アウトカムの割合を比較する設計は、2×2分割表に対するχ2検定の典型例である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "3日目症状消失率は「消失した／しなかった」の2カテゴリに分けられるため、アウトカムはカテゴリカル変数であり、平均や時間ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "2群×2カテゴリの分割表は自由度1のχ2検定となり、帰無仮説は治療群と症状消失が独立であること、すなわち両群の症状消失率が等しいことである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "ランダム化比較試験では解析手法は主要評価項目の型に合わせて事前に規定されるべきであり、ICH E9は統計解析の事前規定と推定対象の明確化を求めている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "χ2検定は2群のカテゴリカルなアウトカムの割合を比較するのに対し、t検定は2群の連続変数の平均を比較する。t検定はデータがおおむね正規分布に従うことを前提とし、割合や度数には適用できない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4",
+        "SRC7"
+      ],
+      "topic": "χ2検定 vs t検定"
+    },
+    {
+      "points": "期待度数が十分に大きい場合はχ2検定による近似が使えるが、期待度数が小さいセルがある場合（5未満のセルが20%超、または1未満のセルがある場合）は、2×2表ではFisherの正確確率検定が用いられる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "χ2検定 vs Fisherの正確確率検定"
+    },
+    {
+      "points": "独立性の検定は2つのカテゴリカル変数の関連を調べるのに対し、適合度検定は1つのカテゴリカル変数の観測度数があらかじめ指定された分布に従うかどうかを調べる。検定統計量の式は同じだが、期待度数の求め方と自由度が異なる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "独立性の検定 vs 適合度検定"
+    },
+    {
+      "points": "独立性の検定は1つの標本を2つのカテゴリカル変数で分類して関連を調べるのに対し、均一性の検定は複数の群（母集団）でカテゴリカル変数の分布が同じかどうかを比較する。計算手順と検定統計量は同じである。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "独立性の検定 vs 均一性の検定"
+    },
+    {
+      "points": "通常のχ2検定は独立した観測を前提とするが、McNemar検定は対応のある（同じ対象者を前後で測るなど）二値データに用いる。対応のあるデータに通常のχ2検定を使うと誤った結論になる。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "χ2検定 vs McNemar検定"
+    },
+    {
+      "points": "χ2検定は1時点の割合を比較するのに対し、生存分析はイベント発生までの時間を扱い、打ち切りを考慮してKaplan-Meier法やログランク検定を用いる。観察期間中のイベント発生時刻が問題になる場合に生存分析を選ぶ。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "χ2検定 vs 生存分析"
+    },
+    {
+      "points": "線形回帰は2つの連続変数の関係を調べ、予測変数から連続のアウトカムを予測する。アウトカムが二値のカテゴリカル変数である場合、線形回帰ではなくχ2検定やロジスティック回帰が選択肢になる。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "χ2検定 vs 線形回帰"
+    },
+    {
+      "points": "比例ハザードモデル（Cox回帰）はイベント発生までの時間に対する複数の説明変数の影響をハザード比として推定する半パラメトリックな回帰モデルである。1時点の割合の比較だけが目的ならχ2検定で十分であり、Cox回帰は不要である。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "χ2検定 vs 比例ハザードモデル"
+    },
+    {
+      "points": "二値アウトカムに複数の予測変数や連続の予測変数を同時に検討する場合はロジスティック回帰が用いられる。単に2群の割合が異なるかどうかだけを問う場合はχ2検定がより直接的である。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "χ2検定 vs ロジスティック回帰"
+    },
+    {
+      "points": "Mann-Whitney U検定は連続変数の分布が歪んでいる場合に2群を比較するノンパラメトリック検定である。アウトカムがカテゴリカルな度数の場合はMann-Whitney U検定ではなくχ2検定を用いる。",
+      "sourceIds": [
+        "SRC4",
+        "SRC7"
+      ],
+      "topic": "χ2検定 vs Mann-Whitney U検定"
+    },
+    {
+      "points": "有意なχ2検定は関連の存在を示すが、関連の強さは示さない。関連の強さを評価するにはCramérのVなどの強さの統計量を併せて報告する。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "有意なχ2値 vs 関連の強さ"
+    },
+    {
+      "points": "2×2表の自由度は1であるのに対し、r行c列の表では自由度は(r−1)(c−1)となる。表が大きくなるほど自由度が増え、同じχ2値でもp値の解釈が変わる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "2×2表 vs より大きな分割表"
+    },
+    {
+      "points": "期待度数の条件を満たす場合はχ2分布による近似が使えるが、条件を満たさない場合は近似が崩れて結果が信頼できなくなる。その場合はカテゴリの併合やFisherの正確確率検定を検討する。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "期待度数の条件を満たす場合 vs 満たさない場合"
+    },
+    {
+      "points": "適合度検定の自由度はカテゴリ数から1を引いた値であるのに対し、独立性・均一性の検定の自由度は(r−1)(c−1)である。自由度の数え方は検定の種類によって異なる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "適合度検定の自由度 vs 独立性検定の自由度"
+    }
+  ],
+  "eraConsiderations": [
+    "第119回（2025年2月）の出題時点で、χ2検定の定義・計算・前提条件は長年変わっておらず、ICH E9の統計原則（1998年発効）およびE9(R1)追加文書（2020年発効）の枠組みのもとで解析手法の事前規定が求められていた。",
+    "本問の症例設定（2群のランダム化比較で3日目症状消失率を比較）は、Bellolioらがχ2検定の典型例として挙げる「治療がプラセボより死亡を減らすかを2×2表で検討する」設計と同型である。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "1.3.5.15. Chi-Square Goodness-of-Fit Test",
+      "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda35f.htm",
+      "publisher": "National Institute of Standards and Technology (NIST/SEMATECH e-Handbook of Statistical Methods)",
+      "kind": "official",
+      "points": "χ2適合度検定の定義（H0：データは指定された分布に従う）、検定統計量χ2=Σ(O−E)²/E、自由度k−c、期待度数は5以上が目安、十分な標本サイズが必要"
+    },
+    {
+      "id": "SRC2",
+      "title": "The Chi-square test of independence (McHugh, 2013)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3900058/",
+      "publisher": "Biochemia Medica / PMC",
+      "kind": "primary",
+      "points": "χ2検定は名義尺度の従属変数に対するノンパラメトリック検定、仮定（セル内は度数、カテゴリは互いに排他的、1対象者は1セルのみ）、期待度数の条件（5未満のセルは20%以下、すべての期待度数は1以上）、有意な結果にはCramérのVなど強さの統計量を併せること、標本サイズへの依存"
+    },
+    {
+      "id": "SRC3",
+      "title": "17.2 - Test for Independence",
+      "url": "https://online.stat.psu.edu/stat415/lesson/17/17.2",
+      "publisher": "Penn State Eberly College of Science (STAT 415)",
+      "kind": "reference",
+      "points": "独立性の検定と均一性の検定の違い（標本抽出方法）、帰無仮説（変数Aと変数Bは独立）、検定統計量Q=Σ(観測−期待)²/期待、自由度(h−1)(k−1)、同じχ2検定が使えること"
+    },
+    {
+      "id": "SRC4",
+      "title": "Understanding statistical tests in the medical literature: which test should I use? (Bellolio et al., 2008)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2657277/",
+      "publisher": "International Journal of Emergency Medicine / PMC",
+      "kind": "primary",
+      "points": "検定選択の考え方（変数の型・分布・対応の有無）、二値変数2つでは2×2表でχ2検定（治療vsプラセボの例）、期待度数5以下ではFisherの正確確率検定、連続変数2つでは線形回帰、対応のある二値データではMcNemar検定、検定選択表（連続アウトカム：t検定、線形回帰／二値アウトカム：χ2検定、ロジスティック回帰）"
+    },
+    {
+      "id": "SRC5",
+      "title": "ICH E9: Statistical Principles for Clinical Trials",
+      "url": "https://www.ema.europa.eu/en/documents/scientific-guideline/ich-e-9-statistical-principles-clinical-trials-step-5_en.pdf",
+      "publisher": "European Medicines Agency / ICH",
+      "kind": "guideline",
+      "points": "臨床試験の統計原則（CPMP/ICH/363/96、1998年9月発効）、主要評価項目の事前規定、解析計画の事前規定、E9(R1)追加文書（2020年発効）による推定対象（estimand）の枠組み"
+    },
+    {
+      "id": "SRC6",
+      "title": "Statistics review 12: Survival analysis (Bewick et al., 2004)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1065034/",
+      "publisher": "Critical Care / PMC",
+      "kind": "review",
+      "points": "生存分析の解説（生存関数S(t)、ハザード関数h(t)、Kaplan-Meier法、ログランク検定、Cox比例ハザードモデルは重回帰に類似し応答変数はハザード、ハザード比は時間によらず一定という仮定）"
+    },
+    {
+      "id": "SRC7",
+      "title": "To test or not to test: Preliminary assessment of normality when comparing two independent samples (Rochon et al., 2012)",
+      "url": "https://link.springer.com/article/10.1186/1471-2288-12-81",
+      "publisher": "BMC Medical Research Methodology / Springer",
+      "kind": "primary",
+      "points": "Studentのt検定は正規分布・等分散からの独立標本を前提とし、検定統計量Tは自由度nX+nY−2のt分布に従う、前提が崩れると第1種の過誤や検出力に影響、ノンパラメトリック検定（Mann-Whitney U検定）が代替になる"
+    },
+    {
+      "id": "SRC8",
+      "title": "11.3 - Chi-Square Test of Independence",
+      "url": "https://online.stat.psu.edu/stat200/book/export/html/230",
+      "publisher": "Penn State Eberly College of Science (STAT 200)",
+      "kind": "reference",
+      "points": "χ2独立性検定の例題（期待度数はすべて5以上、自由度(2−1)(2−1)=1、p=0.389で帰無仮説を棄却できない、有意でない結果は独立の証明ではない）、右側検定の考え方"
+    },
+    {
+      "id": "SRC9",
+      "title": "11.2: Test for Independence",
+      "url": "https://stats.libretexts.org/Courses/Citrus_College/Statistics_C1000:_Introduction_to_Statistics/11:_Chi-Square_Test/11.02:_Test_for_Independence",
+      "publisher": "LibreTexts (Citrus College, Statistics C1000)",
+      "kind": "reference",
+      "points": "χ2独立性検定の定義（2つのカテゴリカル変数の独立性を検定）、期待度数E=(行合計×列合計)/総数、自由度(R−1)(C−1)、期待度数は各セル5以上、右側検定"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

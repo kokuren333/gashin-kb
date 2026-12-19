@@ -1,0 +1,570 @@
+{
+  "conceptId": "acute-meningitis",
+  "nameJa": "急性髄膜炎",
+  "nameEn": "Acute meningitis",
+  "questionIds": [
+    "medical-112-B-046",
+    "medical-114-E-033"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "髄膜炎は、脳と脊髄を覆う髄膜の炎症であり、急性髄膜炎は発熱・頭痛・髄膜刺激症状を伴って急速に発症する髄膜の急性炎症である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "急性髄膜炎は原因により細菌性とウイルス性に大別され、細菌性は進行が速く重症化しやすいため、原因が確定する前から細菌性を想定した緊急対応が必要になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "細菌性髄膜炎は化膿性髄膜炎とも呼ばれ、髄液中に好中球優位の著明な細胞増加を来すことが多い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "ウイルス性髄膜炎は無菌性髄膜炎の大部分を占め、細菌培養が陰性でリンパ球優位の髄液細胞増加を示すことが多い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC9"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態生理・起炎菌",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "細菌性髄膜炎の主な起炎菌は肺炎球菌と髄膜炎菌であり、成人ではこの2菌が大部分を占める。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "50歳以上や免疫不全、妊婦などではリステリア菌による髄膜炎のリスクが高まるため、経験的治療の抗菌薬選択で考慮する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "新生児から乳児早期ではB群レンサ球菌や大腸菌が重要な起炎菌であり、年齢によって想定する起炎菌が異なる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "髄膜炎菌や肺炎球菌、インフルエンザ菌は鼻咽頭に保菌されることがあり、飛沫や唾液を介した接触で伝播しうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "細菌が血行性に髄膜へ到達し、くも膜下腔で炎症を起こすと、髄液の細胞増加・蛋白上昇・糖低下と頭蓋内圧上昇を来しうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "疫学・予防",
+      "statements": [
+        {
+          "id": "C10",
+          "text": "細菌性髄膜炎は世界的にみると約6人に1人が死亡し、生存者の約5人に1人に重い後遺症が残るとされる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "髄膜炎菌、肺炎球菌、インフルエンザ菌b型に対するワクチンは、ワクチンで予防可能な細菌性髄膜炎の発症を減らす最も有効な手段である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "日本では侵襲性髄膜炎菌感染症は五類感染症の全数把握対象であり、診断した医師は直ちに最寄りの保健所へ届け出る。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10",
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "髄膜炎菌、肺炎球菌、インフルエンザ菌を原因として同定された場合を除く細菌性髄膜炎は、日本では基幹定点把握対象である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症状・身体所見",
+      "statements": [
+        {
+          "id": "C14",
+          "text": "急性髄膜炎の典型症状は発熱、頭痛、項部硬直、意識障害、羞明、悪心・嘔吐であり、発症は数時間から数日で進行しうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "発熱・項部硬直・意識障害の古典的三徴がそろう成人は少数であり、三徴がそろわないことは髄膜炎を否定しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "項部硬直は、仰臥位で頭部を他動的に前屈させたときの抵抗であり、髄膜刺激症状の代表的所見である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "Kernig徴候は股関節と膝関節を屈曲した状態から膝を伸展させるときの抵抗や疼痛であり、Brudzinski徴候は頸部前屈で股関節・膝関節の屈曲が誘発される所見である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "jolt accentuationは頭部を水平方向に2〜3回毎秒で回旋させ頭痛が増悪するかをみる手技であり、陽性は髄膜炎の可能性を高めるが、陰性でも髄膜炎を除外できない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "髄膜刺激症状の個々の感度は低く、項部硬直やKernig徴候が陰性でも髄膜炎は否定できないため、臨床像全体と髄液検査で判断する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "髄膜炎菌感染症では点状出血や紫斑などの皮疹、敗血症によるショックを伴うことがあり、皮疹の出現を待って治療を開始してはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断",
+      "statements": [
+        {
+          "id": "C21",
+          "text": "髄膜炎の診断の中心は腰椎穿刺による髄液検査であり、初圧、細胞数と分画、蛋白、糖、グラム染色、培養を調べる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "細菌性髄膜炎の髄液は典型的に好中球優位の著明な細胞増加、高蛋白、低糖を示し、髄液糖と血糖の比が0.4未満は細菌性を強く支持する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "ウイルス性髄膜炎の髄液は典型的にリンパ球優位の軽度から中等度の細胞増加で、蛋白は正常から軽度上昇、糖は正常であることが多い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "血液培養は抗菌薬投与前に採取することが望ましいが、採取のために抗菌薬開始を遅らせてはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "頭部CTを腰椎穿刺の前に行うのは、巣症状、新規の痙攣、乳頭浮腫、高度の意識障害、重度の免疫不全、既知の中枢神経病変などがある場合に限るのが原則である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "腰椎穿刺やCTのために抗菌薬投与が遅れる場合は、血液培養採取後に抗菌薬を先行投与する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C27",
+          "text": "細菌性髄膜炎が疑われる場合、経験的抗菌薬治療は来院後1時間以内の開始を目標とする。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "成人の市中感染細菌性髄膜炎の経験的治療は、第三世代セフェムにバンコマイシンを併用することが基本とされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "50歳以上やリステリアのリスクがある場合、経験的治療にアンピシリンまたはアモキシシリンを追加する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "デキサメタゾンは抗菌薬の初回投与と同時またはその直前に開始することが推奨され、聴力障害や神経学的後遺症を減らすことが示されている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "髄膜炎菌感染症の濃厚接触者には、リファンピシン、シプロフロキサシン、セフトリアキソンのいずれかによる化学予防が推奨され、できるだけ早期に行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC11"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prognosis",
+      "title": "予後・合併症",
+      "statements": [
+        {
+          "id": "C32",
+          "text": "細菌性髄膜炎の合併症には痙攣、意識障害、脳浮腫、脳ヘルニア、水頭症、聴力障害、神経学的後遺症がある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "生存者では聴力評価を含むフォローアップが重要であり、肺炎球菌ワクチン接種など再発予防も検討する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "細菌性は好中球優位の著明な細胞増加、高蛋白、低糖が典型で、ウイルス性はリンパ球優位の軽度から中等度の細胞増加で糖は正常なことが多い。ただし早期のウイルス性で好中球が混じることや、部分治療後の細菌性でリンパ球優位になることがあり、単一項目では鑑別できない。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5"
+      ],
+      "topic": "細菌性髄膜炎とウイルス性髄膜炎"
+    },
+    {
+      "points": "結核性は亜急性の経過でリンパ球優位、蛋白高値、糖が著しく低いことが多く、細菌性は急性経過で好中球優位が典型である。経過の速さと髄液分画を合わせて判断する。",
+      "sourceIds": [
+        "SRC4",
+        "SRC2"
+      ],
+      "topic": "細菌性髄膜炎と結核性髄膜炎"
+    },
+    {
+      "points": "髄膜炎は髄膜の炎症が主体で髄膜刺激症状が目立ち、脳炎は脳実質の炎症が主体で意識障害や巣症状、痙攣が目立ちやすい。両者が併存することもあり、ヘルペス脳炎が疑われる場合はアシクロビルの併用が検討される。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "髄膜炎と脳炎"
+    },
+    {
+      "points": "両者とも激しい頭痛と項部硬直、嘔吐を来しうる。くも膜下出血は突然の最強の頭痛で発症し、髄液は血性で、CTでくも膜下腔の高吸収を認めることが多い。髄膜炎は発熱を伴うことが多い。",
+      "sourceIds": [
+        "SRC4",
+        "SRC2"
+      ],
+      "topic": "髄膜炎とくも膜下出血"
+    },
+    {
+      "points": "項部硬直は頸部前屈に対する抵抗であり髄膜刺激を示唆する。パーキンソン症候群などの筋強剛は前後左右あらゆる方向への抵抗であり、髄膜刺激とは機序が異なる。112-B-046の選択肢bの筋強剛は髄膜炎の診断所見ではない。",
+      "sourceIds": [
+        "SRC4",
+        "SRC8"
+      ],
+      "topic": "項部硬直と頸部筋強剛"
+    },
+    {
+      "points": "Kernig徴候は膝伸展時の抵抗、Brudzinski徴候は頸部前屈時の下肢屈曲であり、いずれも髄膜刺激症状である。感度は低く特異度は比較的高いとされ、陰性でも髄膜炎を除外できない。",
+      "sourceIds": [
+        "SRC8",
+        "SRC4"
+      ],
+      "topic": "Kernig徴候とBrudzinski徴候"
+    },
+    {
+      "points": "jolt accentuationは頭痛の増悪をみる手技で、項部硬直は頸部前屈の抵抗をみる所見である。いずれも髄膜刺激を示唆するが、診断精度は研究によりばらつきがあり、単独で髄膜炎の有無を確定できない。",
+      "sourceIds": [
+        "SRC7",
+        "SRC8"
+      ],
+      "topic": "jolt accentuationと項部硬直"
+    },
+    {
+      "points": "腰椎穿刺は髄液診断の中心であり、CTは穿刺前のスクリーニングではない。CTが先に必要なのは巣症状や高度意識障害などの場合に限られ、それ以外ではCTを待たずに腰椎穿刺を行う。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "腰椎穿刺と頭部CT"
+    },
+    {
+      "points": "髄膜炎が疑われる場合に優先される培養は血液培養と髄液培養である。尿・便・咽頭・喀痰培養は髄膜炎の診断を確定せず、114-E-033では発熱・頭痛・嘔吐に髄膜刺激所見があり、尿所見も陰性のため、次に行うべきは腰椎穿刺である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "血液培養と尿培養・便培養・咽頭培養・喀痰培養"
+    },
+    {
+      "points": "眼振は前庭障害や小脳障害などでみられる所見であり、髄膜炎の診断のためにまず確認すべき所見ではない。発熱・頭痛・嘔吐の症例では項部硬直など髄膜刺激症状を確認する。",
+      "sourceIds": [
+        "SRC4",
+        "SRC8"
+      ],
+      "topic": "眼振と髄膜刺激症状"
+    },
+    {
+      "points": "Barré徴候やBabinski徴候は錐体路障害を示す所見であり、髄膜炎の診断のためにまず確認すべき所見ではない。髄膜炎では髄膜刺激症状の確認が優先される。",
+      "sourceIds": [
+        "SRC4",
+        "SRC8"
+      ],
+      "topic": "Barré徴候・Babinski徴候と髄膜刺激症状"
+    },
+    {
+      "points": "肺炎球菌性は成人で最も多く、髄膜炎菌性は若年層に多く、点状出血・紫斑や敗血症を伴いやすい。いずれも経験的治療は第三世代セフェムを基本とし、原因菌判明後に狭域化する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "肺炎球菌性髄膜炎と髄膜炎菌性髄膜炎"
+    },
+    {
+      "points": "リステリアは第三世代セフェムに自然耐性があり、アンピシリンが必要である。50歳以上や免疫不全では経験的治療にアンピシリンを追加する点が、他の細菌性髄膜炎と異なる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "リステリア髄膜炎とその他の細菌性髄膜炎"
+    },
+    {
+      "points": "デキサメタゾン併用は全体の死亡率を有意に下げるとまでは示されていないが、重度聴力障害や神経学的後遺症を減らすことが示されている。肺炎球菌性では死亡率低下も示されている。",
+      "sourceIds": [
+        "SRC6",
+        "SRC1"
+      ],
+      "topic": "デキサメタゾン併用と抗菌薬単独"
+    }
+  ],
+  "eraConsiderations": [
+    "日本では細菌性髄膜炎・単純ヘルペス脳炎診療ガイドライン2026が2026年3月に発刊され、2014年版から経験的治療の薬剤選択や遺伝子検査の位置づけが見直されたが、本KBの主要な診断・治療原則は2016年ESCMIDガイドラインと2004年IDSAガイドラインで裏付けた。",
+    "Hibワクチンや肺炎球菌ワクチンの定期接種化により、小児のインフルエンザ菌性髄膜炎は大幅に減少し、起炎菌の年齢分布は時代とともに変化している。",
+    "FilmArray髄膜炎・脳炎パネルなどの多項目PCR検査が2022年10月に日本で保険収載され、迅速な病原体同定が可能になったが、培養やグラム染色を省略できない点は変わらない。",
+    "感染症法の分類では侵襲性髄膜炎菌感染症は五類感染症の全数把握対象であり、届出期限や対象の整理は厚生労働省の届出基準の改定により変わりうるため、最新の届出基準を確認する必要がある。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "ESCMID guideline: diagnosis and treatment of acute bacterial meningitis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27062097/",
+      "publisher": "European Society of Clinical Microbiology and Infectious Diseases / Clinical Microbiology and Infection",
+      "kind": "guideline",
+      "points": "細菌性髄膜炎の診断・治療の中心ガイドライン。三徴の頻度、腰椎穿刺前CTの適応、1時間以内の経験的治療、年齢・リスク別の抗菌薬選択、デキサメタゾン併用を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Practice Guidelines for the Management of Bacterial Meningitis",
+      "url": "https://academic.oup.com/cid/article/39/9/1267/402080",
+      "publisher": "Infectious Diseases Society of America / Clinical Infectious Diseases",
+      "kind": "guideline",
+      "points": "IDSAの細菌性髄膜炎ガイドライン。血液培養と腰椎穿刺の即時実施、髄液所見の典型像、経験的治療とデキサメタゾンの考え方を支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Meningitis",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/meningitis",
+      "publisher": "World Health Organization",
+      "kind": "official",
+      "points": "髄膜炎の定義、主要な細菌性起炎菌、症状、死亡率と後遺症の割合、ワクチンによる予防を支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Bacterial Meningitis",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK470351/?report=reader",
+      "publisher": "StatPearls / NCBI Bookshelf",
+      "kind": "review",
+      "points": "細菌性髄膜炎の定義、年齢別起炎菌、症状、髄液検査、予後と合併症の概説を支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Meningitis, Viral",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7173614/",
+      "publisher": "PMC / Clinical Microbiology Reviews",
+      "kind": "review",
+      "points": "ウイルス性髄膜炎の髄液所見（リンパ球優位、蛋白軽度上昇、糖正常）と、細菌性との鑑別の考え方を支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Corticosteroids for bacterial meningitis",
+      "url": "https://www.cochrane.org/evidence/CD004405_corticosteroids-bacterial-meningitis",
+      "publisher": "Cochrane",
+      "kind": "review",
+      "points": "デキサメタゾンを含む副腎皮質ステロイドの効果。全体死亡率の有意な低下は示されず、重度聴力障害・神経学的後遺症の減少と肺炎球菌性での死亡率低下を支持する。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Diagnostic test accuracy of jolt accentuation for headache in acute meningitis in the emergency setting",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32524581/",
+      "publisher": "Cochrane Database of Systematic Reviews / PubMed",
+      "kind": "review",
+      "points": "jolt accentuationの診断精度の系統的レビュー。感度・特異度のばらつきが大きく、陰性でも髄膜炎を除外できないことを支持する。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Does this adult patient have acute meningitis?",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10411200/?dopt=Abstract",
+      "publisher": "JAMA / PubMed",
+      "kind": "review",
+      "points": "成人急性髄膜炎の身体所見の診断精度。項部硬直・Kernig徴候などの感度・特異度と、jolt accentuationの補助的価値を支持する。"
+    },
+    {
+      "id": "SRC9",
+      "title": "細菌性髄膜炎（詳細版）",
+      "url": "https://id-info.jihs.go.jp/infectious-diseases/bacterial-meningitis/detail/index.html",
+      "publisher": "国立健康危機管理研究機構 感染症情報提供サイト",
+      "kind": "official",
+      "points": "日本の細菌性髄膜炎の年齢別起炎菌、症状、髄液グラム染色、抗菌薬選択の概説と感染症法上の取り扱いを支持する。"
+    },
+    {
+      "id": "SRC10",
+      "title": "感染症法に基づく医師の届出のお願い",
+      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/kekkaku-kansenshou11/01.html",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "侵襲性髄膜炎菌感染症の直ちの届出、細菌性髄膜炎の基幹定点把握対象であることを支持する。"
+    },
+    {
+      "id": "SRC11",
+      "title": "Prevention and Control of Meningococcal Disease: Recommendations of the Advisory Committee on Immunization Practices",
+      "url": "https://www.cdc.gov/mmwr/preview/mmwrhtml/rr6202a2.htm",
+      "publisher": "Centers for Disease Control and Prevention / MMWR",
+      "kind": "official",
+      "points": "髄膜炎菌感染症の濃厚接触者への化学予防の対象、開始時期、リファンピシン・シプロフロキサシン・セフトリアキソンの有効性を支持する。"
+    },
+    {
+      "id": "SRC12",
+      "title": "感染症の予防及び感染症の患者に対する医療に関する法律",
+      "url": "https://laws.e-gov.go.jp/law/410AC0000000114",
+      "publisher": "e-Gov法令検索",
+      "kind": "law",
+      "points": "感染症法の目的と感染症の分類の法的根拠を支持する。"
+    }
+  ],
+  "researchedBy": "Muse survey (wave36)",
+  "researchedAt": "",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

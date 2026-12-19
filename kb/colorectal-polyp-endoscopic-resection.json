@@ -1,0 +1,540 @@
+{
+  "conceptId": "colorectal-polyp-endoscopic-resection",
+  "nameJa": "大腸ポリープ・内視鏡的切除",
+  "nameEn": "Colorectal polyp and endoscopic resection",
+  "questionIds": [
+    "medical-116-F-073",
+    "medical-118-C-065"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "大腸ポリープは大腸粘膜が隆起した病変の総称であり、腫瘍性ポリープ（腺腫・癌）と非腫瘍性ポリープ（過形成性ポリープなど）に大別される。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "腺腫は大腸癌の前癌病変であり、腺腫を切除することで大腸癌になりにくくなると考えられている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "側方発育型腫瘍（LST）は径10mm以上で側方への進展が目立つ腫瘍性病変の発育様式を指す概念であり、病理組織診断そのものではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "内視鏡的切除は診断（切除生検）と治療の両面の目的をもち、切除標本の組織学的検索によって根治性と外科的追加腸切除の必要性を判定する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態生理",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "大腸癌の多くは、正常粘膜から腺腫を経て癌へと段階的に進展するadenoma-carcinoma sequenceをたどり、その過程は平均10〜15年かかるとされる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "腺腫の癌化の可能性は大きさ・発育様式・上皮異型度と関連し、2cmを超える腺腫では癌合併率が10〜20%程度とされる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "無茎性鋸歯状病変（SSL）などは腺腫とは異なる鋸歯状経路で癌化しうるため、腺腫と区別して扱われる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "粘膜内癌ではリンパ節転移はほとんどないが、癌が粘膜下層まで深く浸潤した場合は約10%にリンパ節転移が生じるとされる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "疫学",
+      "statements": [
+        {
+          "id": "C9",
+          "text": "ポリープ切除後も異時性大腸腫瘍が発生しうるため、切除後のサーベイランス大腸内視鏡が必要になる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症状",
+      "statements": [
+        {
+          "id": "C10",
+          "text": "大腸ポリープの多くは無症状であり、検診やスクリーニングの大腸内視鏡検査で偶然発見されることが多い。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断",
+      "statements": [
+        {
+          "id": "C11",
+          "text": "内視鏡治療の適応と治療法を決める際には、腫瘍の大きさ・予測壁深達度・肉眼形態・LST亜分類の情報が不可欠である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "色素拡大内視鏡観察によるpit pattern評価や、NBI拡大内視鏡観察によるJNET分類の評価により、深達度診断の精度が向上する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "LST-G結節混在型は癌の頻度が高く、LST-NG偽陥凹型はpT1癌の頻度が高いなど、亜分類によって浸潤リスクが異なる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "深い陥凹・緊満感・伸展不良・潰瘍形成・茎部の太まりなどは深部浸潤を示唆する所見であり、これらがある場合は内視鏡治療の適応を慎重に判断する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "大きな非有茎性病変では、生検よりも高画質の写真・動画記録による病理予測と専門施設への紹介が推奨される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C16",
+          "text": "ポリペクトミーは病変の茎部にスネアをかけて高周波電流で焼灼切除する方法で、主として隆起型病変に用いられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "5mm以下の微小ポリープおよび6〜9mmの小ポリープには、1〜2mmの正常粘膜マージンを含めたコールドスネアポリペクトミーが推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "10〜19mmの非有茎性腺腫性ポリープにはホットスネアポリペクトミーが推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "EMRは粘膜下層に生理食塩水などを局注して病変を挙上させ、スネアで焼灼切除する方法で、主として表面型腫瘍や大きな無茎性病変に用いられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "20mm以上の大きな非有茎性腺腫性ポリープには従来型EMRが推奨され、underwater EMRも代替として考慮できる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "スネアポリペクトミーやEMRで無理なく一括切除できる大きさの目安は20mmである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "ESDは病変周囲に薬液を局注して挙上させ、専用ナイフで病変周辺の切開と粘膜下層の剥離を進めて腫瘍を一括切除する手技で、主としてEMRで一括切除できない大きな腫瘍、特に早期癌が適応である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "表在性浸潤癌が疑われ、標準的ポリペクトミーやEMRでは一括切除できない場合は、ESDなどの一括切除法が選択される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "コールドポリペクトミーは深部断端が十分に確保されないため癌は適応にならず、術前の拡大観察による腺腫・SSL・癌の鑑別が重要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "分割EMR後の切除欠損の辺縁に対する熱焼灼（スネア先端ソフト凝固またはアルゴンプラズマ凝固）は再発を減らし、無作為化試験では残存ポリープ率が無処置21.4%に対しスネア先端ソフト凝固4.6%、アルゴンプラズマ凝固9.3%であった。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "右側結腸の大きな病変に対するEMR後は、遅発性出血を減らすため予防的クリップによる粘膜欠損の閉鎖が推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "ESDおよびEMRはともに出血高危険度の手技とみなされ、抗血栓薬服用者では出血リスクと血栓塞栓リスクの双方を理解したうえで休薬の可否と期間を決定する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "内視鏡治療の代表的な偶発症は穿孔と出血であり、術中穿孔率はポリペクトミー0.05%、EMR0.58〜0.8%、ESD2〜14%、後出血率はそれぞれ1.6%、1.1〜1.7%、0.7〜3.1%と報告されている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "治療中に穿孔を来した場合は、部位にかかわらず可能な限りまずクリップ閉鎖を試みることが推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prognosis",
+      "title": "予後・経過観察",
+      "statements": [
+        {
+          "id": "C30",
+          "text": "粘膜内癌または粘膜下層軽度浸潤癌で、リンパ節転移の可能性がほとんどなく一括切除できる病変は内視鏡治療の適応となる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "内視鏡切除されたpT1大腸癌で垂直断端陽性の場合は、外科切除の追加が強く推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "SM浸潤度1,000μm以上、脈管侵襲陽性、低分化腺癌・印環細胞癌・粘液癌、浸潤先進部の簇出BD2/3のいずれか一因子でも認めれば、リンパ節郭清を伴う腸切除の追加が弱く推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "20mm以上の腺腫またはSSLを分割切除した場合は、6か月後のサーベイランス大腸内視鏡が推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C34",
+          "text": "1〜2個の10mm未満管状腺腫の完全切除後は7〜10年、進行腺腫（10mm以上・絨毛成分・高度異型など）の切除後は3年の間隔でのサーベイランスが推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "ポリペクトミーは茎部にスネアをかけて切除し隆起型病変が主対象であるのに対し、EMRは粘膜下層への局注で病変を挙上させてからスネア切除し、表面型・大きな無茎性病変が主対象である。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "ポリペクトミー vs EMR"
+    },
+    {
+      "points": "ポリペクトミーはスネアによる一括切除で手技が簡便だが切除できる大きさに限界があるのに対し、ESDはナイフによる周囲切開・粘膜下層剥離で大きな病変も一括切除できる反面、手技難度と穿孔率が高い。",
+      "sourceIds": [
+        "SRC2",
+        "SRC1"
+      ],
+      "topic": "ポリペクトミー vs ESD"
+    },
+    {
+      "points": "EMRは局注挙上＋スネア切除で20mm程度までの一括切除が目安であり、分割切除では再発率が上がるのに対し、ESDは大きさにかかわらず一括切除が可能だが、術中穿孔率2〜14%とEMR（0.58〜0.8%）より高く、術者の技量を考慮して施行する。",
+      "sourceIds": [
+        "SRC2",
+        "SRC1"
+      ],
+      "topic": "EMR vs ESD"
+    },
+    {
+      "points": "ホットスネアは高周波電流で焼灼切除し、10〜19mmの非有茎性腺腫性ポリープや有茎性ポリープに用いられるのに対し、コールドスネアは通電せずに切除し、10mm未満のポリープや異型のないSSLに推奨されるが、癌には適応にならない。",
+      "sourceIds": [
+        "SRC4",
+        "SRC2"
+      ],
+      "topic": "ホットスネア vs コールドスネア"
+    },
+    {
+      "points": "一括切除は切除断端と最深部の癌浸潤を正確に診断でき、根治性の判定に必須であるのに対し、分割切除では病理評価が不正確になりやすく、20mm以上の病変の分割EMR後は再発確認のため6か月後のサーベイランスが必要になる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC6"
+      ],
+      "topic": "一括切除 vs 分割切除"
+    },
+    {
+      "points": "従来型EMRは粘膜下層への局注で病変を挙上させるのに対し、underwater EMRは浸水下で浮力を利用して挙上させ、局注を要しない。ESGE 2024ではunderwater EMRは従来型EMRの代替として考慮できるとされている。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "EMR vs underwater EMR"
+    },
+    {
+      "points": "ESDは低侵襲で一括切除が可能だが、pT1癌で垂直断端陽性やSM浸潤度1,000μm以上などのリンパ節転移リスク因子がある場合は、リンパ節郭清を伴う外科的腸切除の追加が推奨される。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "ESD vs 外科手術（追加腸切除）"
+    },
+    {
+      "points": "いずれも分割EMR後の切除欠損辺縁の熱焼灼に用いられ、無作為化試験で残存ポリープ率はスネア先端ソフト凝固4.6%、アルゴンプラズマ凝固9.3%、無処置21.4%であり、両法に有意差はなく、スネア先端ソフト凝固の方が速く追加デバイスを要しない。",
+      "sourceIds": [
+        "SRC8"
+      ],
+      "topic": "アルゴンプラズマ凝固 vs スネア先端ソフト凝固"
+    },
+    {
+      "points": "腺腫は腫瘍性ポリープで大腸癌の前癌病変であり切除対象となるのに対し、直腸・S状結腸に多発する5mm以下の白色の過形成性ポリープは非腫瘍性で、経過観察でよいとされる。",
+      "sourceIds": [
+        "SRC7"
+      ],
+      "topic": "腺腫 vs 過形成性ポリープ"
+    },
+    {
+      "points": "腺腫はadenoma-carcinoma sequenceで癌化するのに対し、SSLは鋸歯状経路で癌化しうる。ESGE 2024では異型のないSSLは大きさにかかわらずコールドスネアポリペクトミーまたはコールドEMRが推奨される。",
+      "sourceIds": [
+        "SRC4",
+        "SRC9"
+      ],
+      "topic": "腺腫 vs SSL（無茎性鋸歯状病変）"
+    },
+    {
+      "points": "LST-Gは表面に顆粒・結節が集簇し、結節混在型では癌の頻度が高いのに対し、LST-NGは平坦で顆粒に乏しく、偽陥凹型ではpT1癌の頻度が高く、線維化を伴いやすいため治療選択が異なる。",
+      "sourceIds": [
+        "SRC10"
+      ],
+      "topic": "LST-G（顆粒型） vs LST-NG（非顆粒型）"
+    },
+    {
+      "points": "粘膜内癌ではリンパ節転移はほとんどなく内視鏡治療で根治が期待できるのに対し、粘膜下層浸潤癌では浸潤度1,000μm以上（T1b）でリンパ節転移リスクが上がり、追加腸切除の検討が必要になる。",
+      "sourceIds": [
+        "SRC7",
+        "SRC3"
+      ],
+      "topic": "粘膜内癌（Tis） vs 粘膜下層浸潤癌（T1）"
+    },
+    {
+      "points": "内視鏡的硬化療法は静脈瘤などに硬化剤を注入する治療で、病変組織を回収できないのに対し、内視鏡的切除（ポリペクトミー・EMR・ESD）は病変を切除して標本を回収し、病理診断と治療を同時に行う。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "内視鏡的硬化療法 vs 内視鏡的切除"
+    },
+    {
+      "points": "ステント留置は狭窄・閉塞した腸管の開存を目的とする姑息的処置で病変を除去しないのに対し、ポリープ切除は病変そのものを除去して診断と治療を行う。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "ステント留置 vs ポリープ切除"
+    },
+    {
+      "points": "異物除去術は摂取した異物などの非生体物質を把持・回収する処置であるのに対し、ポリペクトミーは生体組織であるポリープをスネアで切除して回収する処置であり、対象と目的が異なる。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "異物除去術 vs ポリペクトミー"
+    }
+  ],
+  "eraConsiderations": [
+    "大腸ESDは2012年4月に早期悪性腫瘍に対して保険適用となり、2018年4月の改訂で腫瘍径の上限が撤廃され、最大径20mm以上の早期大腸癌および20mm以下でも線維化を伴う早期大腸癌が適応となった。",
+    "日本消化器内視鏡学会の大腸ESD/EMRガイドラインは2014年に初版、2019年に第2版が発刊され、コールドポリペクトミーの普及やSSLの病態解明が反映された。",
+    "ESGEの結腸ポリープ切除ガイドラインは2024年に更新され、コールドスネアの推奨範囲が拡大し、underwater EMRや分割EMR後の断端熱焼灼、右側結腸EMR後の予防的クリップ閉鎖が明記された。",
+    "USMSTFのポリープ切除後サーベイランス推奨は2020年に更新され、1〜2個の10mm未満管状腺腫の間隔が5〜10年から7〜10年に延長された。",
+    "大腸ポリープ診療ガイドラインは2014年初版、2020年改訂第2版が発刊され、2023年には患者向けガイドが発行された。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "大腸ESD/EMRガイドライン 第2版",
+      "url": "https://www.jstage.jst.go.jp/article/gee/61/6/61_1321/_html/-char/en",
+      "publisher": "日本消化器内視鏡学会",
+      "kind": "guideline",
+      "points": "EMR・ESDの適応と棲み分け、抗血栓薬管理、偶発症（穿孔・出血）の頻度と対応を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "大腸癌治療ガイドライン 2024年版 各論（内視鏡治療）",
+      "url": "https://www.jsccr.jp/guideline/2024/particular.html",
+      "publisher": "大腸癌研究会",
+      "kind": "guideline",
+      "points": "内視鏡切除の適応原則、ポリペクトミー・EMR・ESD・UEMRの定義、一括切除の20mmの目安、ESDの保険適用の変遷を支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "大腸癌治療ガイドライン 2024年版 CQ（内視鏡切除後の追加治療・サーベイランス）",
+      "url": "https://www.jsccr.jp/guideline/2024/cq.html",
+      "publisher": "大腸癌研究会",
+      "kind": "guideline",
+      "points": "pT1癌の追加腸切除の適応基準（垂直断端陽性、SM浸潤度1,000μm以上、脈管侵襲、低分化組織型、簇出BD2/3）と切除後サーベイランスを支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Colorectal polypectomy and endoscopic mucosal resection: ESGE Guideline – Update 2024",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38670139/",
+      "publisher": "European Society of Gastrointestinal Endoscopy",
+      "kind": "guideline",
+      "points": "コールドスネア・ホットスネア・EMR・ESDの大きさ別推奨、SSLへのコールド切除、断端熱焼灼、予防的クリップ閉鎖を支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Colorectal polypectomy and endoscopic mucosal resection: ESGE Guideline – Update 2024",
+      "url": "https://www.esge.com/colorectal-polypectomy-and-endoscopic-mucosal-resection-esge-guideline-update-2024",
+      "publisher": "European Society of Gastrointestinal Endoscopy",
+      "kind": "guideline",
+      "points": "大きな病変での写真・動画記録による病理予測と専門施設紹介、ESDの位置づけを支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "GI societies issue updated colorectal cancer screening recommendations (USMSTF 2020)",
+      "url": "https://gastro.org/press-releases/gi-societies-issue-updated-colorectal-cancer-screening-recommendations/",
+      "publisher": "American Gastroenterological Association",
+      "kind": "society",
+      "points": "ポリープ切除後のサーベイランス間隔（1〜2個の小腺腫7〜10年、進行腺腫3年、分割切除20mm以上は6か月）を支持する。"
+    },
+    {
+      "id": "SRC7",
+      "title": "患者さんとご家族のための大腸ポリープガイド 2023",
+      "url": "https://www.jsge.or.jp/committees/guideline/disease/pdf/cp_2023.pdf",
+      "publisher": "日本消化器病学会",
+      "kind": "society",
+      "points": "ポリープの分類、腺腫切除による大腸癌予防、内視鏡治療の適応（6mm以上の良性ポリープなど）、粘膜下層深部浸潤でのリンパ節転移約10%を支持する。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Snare Tip Soft Coagulation vs Argon Plasma Coagulation vs No Margin Treatment After Large Nonpedunculated Colorectal Polyp Resection: a Randomized Trial",
+      "url": "https://www.cghjournal.org/article/S1542-3565(23)00843-1/fulltext",
+      "publisher": "Clinical Gastroenterology and Hepatology",
+      "kind": "primary",
+      "points": "分割EMR後の断端熱焼灼の効果（残存ポリープ率 STSC 4.6%、APC 9.3%、無処置 21.4%）と両法の同等性を支持する。"
+    },
+    {
+      "id": "SRC9",
+      "title": "The adenoma-carcinoma sequence",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/359943/",
+      "publisher": "PubMed / Muto T, Bussey HJR, Morson BC",
+      "kind": "primary",
+      "points": "大腸癌の多くが腺腫から発生し、その過程が平均10〜15年かかること、悪性化の可能性が大きさ・発育様式・異型度と関連することを支持する。"
+    },
+    {
+      "id": "SRC10",
+      "title": "大腸腫瘍に対する内視鏡診断の進歩―早期大腸癌を中心に―",
+      "url": "https://www.kitasato-u.ac.jp/ktms/kaishi/pdf/KI50-1/KI50-1p01-08.pdf",
+      "publisher": "北里大学医学部（北里医学 2020; 50: 1-8）",
+      "kind": "review",
+      "points": "LSTの分類と亜分類別浸潤リスク、pit pattern・JNET分類による深達度診断、深部浸潤を示唆する内視鏡所見を支持する。"
+    },
+    {
+      "id": "SRC11",
+      "title": "Efficacy and Safety of Thermal Ablation after Endoscopic Mucosal Resection: A Systematic Review and Network Meta-Analysis",
+      "url": "https://www.mdpi.com/2077-0383/13/5/1298",
+      "publisher": "Journal of Clinical Medicine (MDPI)",
+      "kind": "review",
+      "points": "EMR後の熱焼灼（APC・STSC）による再発率低下のメタ解析結果を支持する。"
+    }
+  ],
+  "researchedBy": "Muse survey (wave37)",
+  "researchedAt": "",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

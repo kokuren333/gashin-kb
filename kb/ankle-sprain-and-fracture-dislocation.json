@@ -1,0 +1,522 @@
+{
+  "conceptId": "ankle-sprain-and-fracture-dislocation",
+  "nameJa": "足関節捻挫・脱臼骨折",
+  "nameEn": "Ankle Sprain and Fracture-Dislocation",
+  "questionIds": [
+    "medical-113-B-036",
+    "medical-116-F-052"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "足関節捻挫は、関節に生理的な可動範囲を超える力が加わり、関節包や靱帯、腱などに破綻が生じる外傷であり、受傷時に一時的には亜脱臼の状態となる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "足関節脱臼骨折は、距骨が果間関節窩から脱臼し、内外果や後果などの骨折を伴う損傷であり、大半は後方脱臼または後内側脱臼である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "足関節は脛骨・腓骨・距骨で構成され、内果・外果と距骨が果間関節窩を形成し、内外側の靱帯群と遠位脛腓関節が安定性を担う。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態生理・受傷機転",
+      "statements": [
+        {
+          "id": "C4",
+          "text": "外側靱帯損傷は足を内側にひねる内反・底屈位での受傷が典型的で、前距腓靱帯が最も多く損傷し、力が強ければ踵腓靱帯、さらに後距腓靱帯へと及ぶ。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "底屈位では距骨後方の幅の狭い部分が果間関節窩に入るため骨性安定性が低下し、安定性を靱帯に依存する度合いが増す。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "足関節骨折の多くは回旋力によるもので、受傷時の足の位置（回内・回外）と外力の方向（内転・外転・外旋）によって、靱帯と骨が損傷する順序が決まる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "回外-外旋型は最も頻度の高い骨折機序で、前下脛腓靱帯の損傷、腓骨遠位の斜骨折、後下脛腓靱帯損傷または後果骨折、内果骨折または三角靱帯損傷の順に進行する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "疫学",
+      "statements": [
+        {
+          "id": "C8",
+          "text": "足関節骨折の発生率は人口10万人あたり年間約169件であり、最も多い骨折型は外果単独骨折で全体の55%を占める。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "受傷機転は転倒が61%、スポーツが22%で、若年男性ではスポーツ、高齢女性では転倒が多い二峰性の年齢分布を示す。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "足関節捻挫はスポーツ外傷で最も多い損傷の一つで、外傷性足関節損傷の約40%がスポーツ中に発生し、受傷者の約半数は医療機関を受診しない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症状・所見",
+      "statements": [
+        {
+          "id": "C11",
+          "text": "急性外側靱帯損傷では外果の前下方に疼痛・腫脹・圧痛と皮下出血がみられ、重症例では荷重ができなくなる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "脱臼骨折では足関節全体の腫脹と圧痛に加えて明らかな変形を認め、歩行困難となることが多い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "慢性足関節不安定症では、初回捻挫から12か月以上にわたり疼痛・腫脹・ぐらつき感と捻挫の反復が持続する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断",
+      "statements": [
+        {
+          "id": "C14",
+          "text": "Ottawa ankle rulesでは、果部に痛みがあり、内果または外果の後縁・先端の骨圧痛、または受傷直後と救急外来の両方で4歩の荷重ができない場合に、足関節X線撮影の適応となる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "Ottawa ankle rulesは導出研究で感度100%、特異度40.1%であり、臨床的に重要な骨折を除外するための感度の高いルールである。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "足関節X線は正面・側面・mortise viewの3方向で撮影し、距骨が脛骨直下に整復され、距骨偏位がないことを確認する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "靱帯損傷の重症度は受傷4〜5日後の遅延身体診察で最も信頼性高く評価でき、その時点の前方引き出しテストは感度84%、特異度96%と報告されている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "ストレスX線写真では距骨傾斜角と距骨前方移動を健側と比較して評価するが、正常値と損傷値のばらつきが大きく、単独では診断の根拠としにくい。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "ストレスX線の再現性は限定的であり、1回の検査結果だけで慢性足関節不安定症の手術適応を決めるべきではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療・初期対応",
+      "statements": [
+        {
+          "id": "C20",
+          "text": "変形のある足関節骨折・脱臼骨折は、適切な鎮痛のもとで受診後2時間以内に緊急に整復し、副子固定を行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "神経血管障害を伴う脱臼骨折や、皮膚穿通の恐れがある皮膚のテント状隆起を伴う脱臼骨折は、直ちに整復する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "整復は牽引-対抗牽引で距骨を脛骨遠位部から引き離した後、距骨ドームを果間関節窩へ整位し、最終的な整形外科的治療まで副子固定で維持する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "整復後は神経血管所見を再評価し、整復後の足関節X線写真を撮影して整復位を確認する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "安定した骨折は保存的に治療し、鎮痛と必要に応じた副子固定を行い、耐えられる範囲で荷重させる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "不安定骨折は受傷後7日以内に早期の手術的固定が推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "急性外側靱帯損傷は、テープまたは装具と運動プログラムによる機能的治療が基本であり、短期間の固定が疼痛と腫脹の軽減に有用な場合がある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "開放骨折では抗菌薬を速やかに投与し、1時間以内が望ましいとされ、手術的デブリードマンと整形外科的評価を急ぐ。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prognosis",
+      "title": "予後",
+      "statements": [
+        {
+          "id": "C28",
+          "text": "脱臼を伴う足関節骨折は、脱臼のない骨折より機能予後が悪く、外傷性変形性関節症の発生率が高い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "整復の質は、脱臼骨折後の機能予後および外傷性変形性関節症の発症リスクと直接関連する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "手術を受けた足関節骨折の長期成績はおおむね良好だが、11〜30%が中等度〜不良の転帰を報告し、中等度〜重度の変形性関節症が18〜100%に認められる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "急性捻挫の一部は慢性足関節不安定症へ移行し、再発予防には装具の使用とバランス訓練を含む運動プログラムが有効である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "捻挫は靱帯のみの損傷、骨折は骨の損傷であり、治療と予後が異なる。Ottawa ankle rulesがX線撮影の要否を分け、骨折が疑われればX線で確認する。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "足関節捻挫 vs 足関節骨折"
+    },
+    {
+      "points": "安定骨折（遠位腓骨骨折など）は保存的治療でよいが、不安定骨折（脱臼骨折、両果・三果骨折、距骨偏位を伴う腓骨骨折）は早期手術が推奨される。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "安定骨折 vs 不安定骨折"
+    },
+    {
+      "points": "急性捻挫は受傷直後の疼痛・腫脹であるのに対し、慢性足関節不安定症は初回捻挫から12か月以上続く疼痛・腫脹・ぐらつき感と捻挫の反復である。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "急性捻挫 vs 慢性足関節不安定症"
+    },
+    {
+      "points": "機械的不安定性は靱帯弛緩による客観的な関節の動揺、機能的不安定性は固有感覚障害による主観的なぐらつき感であり、両者は重なることもあれば別々に存在することもある。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "機械的不安定性 vs 機能的不安定性"
+    },
+    {
+      "points": "腓骨骨折の高位で分類する。Aは遠位脛腓関節より下方で靱帯は通常 intact、Bは関節レベルで安定性は可変、Cは関節より上方で遠位脛腓関節は破綻し不安定である。",
+      "sourceIds": [
+        "SRC8"
+      ],
+      "topic": "Weber A vs Weber B vs Weber C"
+    },
+    {
+      "points": "回外-外旋型は前下脛腓靱帯から順に損傷が進み腓骨斜骨折を生じるのに対し、回外-内転型は腓骨横骨折から始まり内果の垂直骨折へ進む。",
+      "sourceIds": [
+        "SRC8"
+      ],
+      "topic": "Lauge-Hansen 回外-外旋型 vs 回外-内転型"
+    },
+    {
+      "points": "足関節脱臼の大半は骨折を伴う脱臼骨折であり、骨折を伴わない単独脱臼はまれである。脱臼骨折は本質的に不安定である。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "脱臼骨折 vs 単独脱臼"
+    },
+    {
+      "points": "徒手検査は受傷4〜5日後の遅延診察で精度が高いのに対し、ストレスX線は正常値と損傷値のばらつきが大きく、単独での診断価値は限定的である。",
+      "sourceIds": [
+        "SRC2",
+        "SRC6"
+      ],
+      "topic": "徒手前方引き出しテスト vs ストレスX線写真"
+    },
+    {
+      "points": "閉鎖骨折では抗菌薬の初期投与は不要だが、開放骨折では速やかな抗菌薬投与と手術的デブリードマンが必要であり、対応が大きく異なる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC10"
+      ],
+      "topic": "閉鎖骨折 vs 開放骨折"
+    },
+    {
+      "points": "内反捻挫では外側靱帯（前距腓靱帯）が、外反捻挫では内側の三角靱帯や内果が損傷しやすく、損傷部位と合併骨折のパターンが異なる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC8"
+      ],
+      "topic": "内反捻挫 vs 外反捻挫"
+    },
+    {
+      "points": "急性捻挫はテープ・装具と運動プログラムによる機能的治療が基本で、長期ギプス固定は現在ほとんど行われない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC12"
+      ],
+      "topic": "機能的治療 vs 長期ギプス固定（捻挫）"
+    },
+    {
+      "points": "単果骨折は安定していることが多いが、両果・三果骨折は本質的に不安定で手術適応となりやすく、脱臼を伴えば長期予後も悪い。",
+      "sourceIds": [
+        "SRC1",
+        "SRC9"
+      ],
+      "topic": "単果骨折 vs 両果・三果骨折"
+    },
+    {
+      "points": "強直は関節の完全な可動域消失、拘縮は軟部組織短縮による可動域制限、変形は形態の異常であり、いずれも受傷翌日の急性捻挫の所見ではない。ストレスX線で示されるのは靱帯弛緩による異常な動揺、すなわち不安定性である。",
+      "sourceIds": [
+        "SRC2",
+        "SRC7"
+      ],
+      "topic": "強直 vs 拘縮 vs 変形 vs 不安定性"
+    },
+    {
+      "points": "テーピングは捻挫の機能的治療の一手段であり、脱臼骨折の変形を整復・維持するには不十分である。整復後の固定には副子が用いられる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "テーピング固定 vs 副子・ギプス固定"
+    }
+  ],
+  "eraConsiderations": [
+    "Ottawa ankle rulesは1992年の導出研究では年齢55歳以上も基準に含まれていたが、現在の検証版では年齢基準は用いられていない。",
+    "足関節捻挫の治療は長期ギプス固定から、テープ・装具と早期運動を主体とする機能的治療へ移行してきた。",
+    "後果骨折の固定適応は断片サイズのみで判断する考え方から、解剖学的整復と遠位脛腓関節の安定性を重視する考え方へ変わりつつある[?]。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Clinical Guidelines: Management of Closed Ankle Fractures",
+      "url": "https://online.ao-alliance.org/images/PDF/Clinical_Guidelines_Closed_Ankle_Fractures_2024.pdf",
+      "publisher": "AO Alliance",
+      "kind": "guideline",
+      "points": "変形のある足関節は受診後2時間以内に緊急整復・副子固定すること、X線3方向撮影、安定骨折の保存治療、不安定骨折の7日以内手術を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Diagnosis, treatment and prevention of ankle sprains: update of an evidence-based clinical guideline",
+      "url": "https://bjsm.bmj.com/content/52/15/956",
+      "publisher": "British Journal of Sports Medicine",
+      "kind": "guideline",
+      "points": "急性外側靱帯損傷の疫学、遅延身体診察と前方引き出しテストの精度、機能的治療、慢性足関節不安定症の定義と再発予防を支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "How To Reduce an Ankle Dislocation",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/how-to-reduce-dislocations-and-subluxations/how-to-reduce-an-ankle-dislocation",
+      "publisher": "MSD Manual Professional Version",
+      "kind": "review",
+      "points": "足関節脱臼の大半は脱臼骨折であること、神経血管障害や皮膚テントを伴う場合の直ちの整復、牽引-対抗牽引による整復手技、整復後の再評価を支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "A study to develop clinical decision rules for the use of radiography in acute ankle injuries",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1554175/",
+      "publisher": "Annals of Emergency Medicine",
+      "kind": "primary",
+      "points": "Ottawa ankle rulesの導出研究。感度100%、特異度40.1%で、果部痛に骨圧痛または4歩の荷重不能を組み合わせた基準を支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Population-based epidemiology of 9767 ankle fractures",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29413771/",
+      "publisher": "Foot and Ankle Surgery (Elsevier)",
+      "kind": "primary",
+      "points": "足関節骨折の発生率168.7/10万人/年、外果単独骨折55%、受傷機転は転倒61%・スポーツ22%、二峰性の年齢分布を支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Is stress radiography necessary in the diagnosis of acute or chronic ankle instability?",
+      "url": "https://europepmc.org/article/MED/10336051",
+      "publisher": "Clinical Journal of Sport Medicine",
+      "kind": "review",
+      "points": "距骨傾斜角と距骨前方移動のストレスX線は正常値と損傷値のばらつきが大きく、診断の根拠として信頼性が不十分であることを支持する。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Consistency and Reliability of Ankle Stress Radiography in Patients With Chronic Lateral Ankle Instability",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8135217/",
+      "publisher": "Orthopaedic Journal of Sports Medicine (SAGE)",
+      "kind": "primary",
+      "points": "ストレスX線の測定者間信頼性は高いが再現性は限定的で、1回の検査だけで手術適応を決めるべきではないことを支持する。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Classifications in Brief: Lauge-Hansen Classification of Ankle Fractures",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4562928/",
+      "publisher": "Clinical Orthopaedics and Related Research (Springer)",
+      "kind": "review",
+      "points": "Lauge-Hansen分類（足位と外力方向による4型・13亜型）とDanis-Weber分類（腓骨骨折高位によるA/B/C）を支持する。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Patient-reported outcomes and prognostic factors in ankle fracture-dislocation: a systematic review",
+      "url": "https://eprints.whiterose.ac.uk/212063/1/ahmed-et-al-2023-patient-reported-outcomes-and-prognostic-factors-in-ankle-fracture-dislocation-a-systematic-review.pdf",
+      "publisher": "Trauma (SAGE)",
+      "kind": "review",
+      "points": "脱臼を伴う足関節骨折は機能予後が悪く、整復の質が機能予後と外傷性変形性関節症のリスクに直接関連することを支持する。"
+    },
+    {
+      "id": "SRC10",
+      "title": "UAB Trauma Open Fracture Guidelines",
+      "url": "https://www.ccts.cme.uab.edu/medicine/surgery/images/Trauma_and_Acute_Care_Surgery/Protocols/open-fracture-abx-and-mgt.pdf",
+      "publisher": "University of Alabama at Birmingham",
+      "kind": "guideline",
+      "points": "開放骨折では受傷後1時間以内の抗菌薬投与、Gustilo-Anderson分類に基づく抗菌薬選択、早期の手術的デブリードマンを支持する。"
+    },
+    {
+      "id": "SRC11",
+      "title": "Long-term outcomes after ankle fracture - Where do we stand?",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42886267/",
+      "publisher": "Springer Nature",
+      "kind": "review",
+      "points": "手術を受けた足関節骨折の長期成績はおおむね良好だが、11〜30%が中等度〜不良の転帰で、中等度〜重度の変形性関節症が18〜100%に認められることを支持する。"
+    },
+    {
+      "id": "SRC12",
+      "title": "「捻挫」｜日本整形外科学会 症状・病気をしらべる",
+      "url": "https://www.joa.or.jp/public/sick/condition/sprain.html",
+      "publisher": "公益社団法人日本整形外科学会",
+      "kind": "society",
+      "points": "捻挫の定義（生理的可動範囲を超える力による関節包・靱帯の破綻と一時的亜脱臼）、長期ギプス固定から早期運動開始への治療の移行を支持する。"
+    }
+  ],
+  "researchedBy": "Muse survey (wave36)",
+  "researchedAt": "",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

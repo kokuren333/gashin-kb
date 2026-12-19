@@ -1,0 +1,266 @@
+{
+  "conceptId": "bioaccumulation-of-environmental-toxicants",
+  "nameJa": "環境有害物質の生物濃縮",
+  "nameEn": "Bioaccumulation of environmental toxicants",
+  "questionIds": [
+    "medical-119-C-016"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "生物濃縮・生体内蓄積の定義",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "生物濃縮（bioconcentration）は、餌を介さず、主に周囲の水などの環境媒体から直接取り込まれた化学物質が、生物体内、とくに脂質組織で環境媒体中より高濃度になる現象である。水からの直接取り込みを指すため、餌からの取り込みを含む生体内蓄積とは区別する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "生体内蓄積（bioaccumulation）は、水からの直接取り込みによる生物濃縮に加え、汚染された餌の摂取など食物経由の取り込みを含む概念である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "生物濃縮と生体内蓄積は、食物連鎖を通じて上位栄養段階ほど濃度が高くなる生物学的増幅（biomagnification）とは区別される。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "濃縮されやすい物質の性質",
+      "statements": [
+        {
+          "id": "C4",
+          "text": "生物濃縮を受けやすい物質は、一般に疎水性・親油性が強く、水より脂質に分配されやすい。高いオクタノール／水分配係数（log KOW）は、主として中性の有機化合物で、脂質様相への分配と水生生物への生物濃縮可能性を評価する指標となるが、イオン化する物質ではpHに応じた化学形態を考慮し、金属等では脂質以外の組織成分への結合も考慮する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "水溶性が高い物質は水中を移動しやすく、一般に生体内からも排出されやすいため、疎水性・低水溶性の物質より生物濃縮しにくい。ただし、組織結合性の強い金属イオンなどには例外がある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "環境中で分解されにくい残留性は、対象媒体中の濃度が長く保たれ、曝露期間が延びる場合に生物濃縮を助長し得る。ただし、環境残留性は曝露媒体中に残る時間の性質であり、生物濃縮係数（BCF：通常は水中濃度に対する生体内濃度の比）そのものではない。BCFは、直接取り込みの速度、体内からの消失・脱離速度、代謝などにも左右される。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "親化合物が生体内で速やかに代謝される物質は、親化合物としては体内から除去されやすく、生物濃縮しにくい方向になる。ただし、親化合物の速やかな代謝だけで代謝物の挙動を推定してはならず、生成した代謝物が体内に残留・蓄積し得るかを別に評価する必要がある。OECDの魚類生物蓄積試験でも、親化合物の取り込み・消失と代謝物の生成・残留を区別して扱う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "高沸点は、標準沸点なら標準圧力（通常1気圧）で定義され、測定された沸点は圧力条件に依存する。一定の温度・圧力条件で比較すれば、一般に沸点が高い物質ほど蒸気圧が低く揮発しにくい方向にあり、水中から気相への移行が主要な消失経路である場合には環境媒体からの揮発損失が小さく、残留・長期曝露に寄与し得る。ただし、水中からの揮発は温度、蒸気圧、水への溶解性、Henry則による気液分配、媒体への吸着や分解などにも左右され、高沸点だけで生物濃縮能は決まらない。このため、選択肢の中では高沸点が最も適切だが、疎水性・親油性、残留性、代謝・排泄速度などを総合して判断する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC5",
+            "SRC7",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "急性毒性の強さは、物質が体内に長期間蓄積する性質とは別の概念である。残留性、生物蓄積性、毒性は、PBT特性として独立した評価軸で扱われる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "代表的な環境有害物質と食物連鎖",
+      "statements": [
+        {
+          "id": "C10",
+          "text": "PCBやDDTなどの疎水性・親油性有機化合物は、底質や植物プランクトンに取り込まれ、魚類などを経て食物連鎖上位の捕食者で高濃度となり得る。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "残留性有機汚染物質（POPs）は、環境中で長期間残留し、生物体内に蓄積し、食物連鎖を通じて生物学的増幅を起こし得る。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "a. 沸点が高い",
+      "points": "正しい。標準沸点は標準圧力で定義され、測定沸点は圧力に依存する。一定の温度・圧力で比較した高沸点は低い蒸気圧・低揮発性の方向を示し、水中から気相への移行が主要な消失経路である条件では揮発損失を抑え、残留・長期曝露に寄与し得る。ただし、高沸点単独では生物濃縮能を決定せず、温度、水中溶解性、Henry則、吸着・分解、疎水性・親油性、代謝・排泄速度も考慮する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5",
+        "SRC7",
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "b. 水溶性である",
+      "points": "誤り。高水溶性物質は一般に脂質組織へ分配されにくく、生物濃縮しにくい。ただし、体内からの排出は物質の化学形態と組織結合性にも左右され、脂質以外の組織成分に強く結合する一部の金属などは単純なlog KOW・脂質分配の説明から外れる例外となり得る。",
+      "sourceIds": [
+        "SRC2",
+        "SRC5",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "c. 急性毒性が強い",
+      "points": "誤り。急性毒性は短時間曝露での有害作用の強さであり、生体内に長期間蓄積する性質とは別である。毒性（T）と生物蓄積性（B）はPBT評価上も別の特性である。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "d. 化学的に不安定である",
+      "points": "誤り。化学的に不安定で環境中で分解されやすい物質は、同じ曝露条件では媒体中の濃度と曝露期間が保たれにくい。濃縮されやすい物質では分解抵抗性・残留性が重要だが、環境残留性はBCFそのものではなく、BCFは取り込みと体内からの消失・代謝にも依存する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "e. 生体内で代謝されやすい",
+      "points": "誤り。親化合物が生体内で速やかに代謝・排泄される場合、親化合物の体内残留は少なく、生物濃縮しにくい方向になる。ただし、生成した代謝物が体内に残留・蓄積し得るかは別問題であり、魚類生物蓄積試験でも親化合物と代謝物の挙動を区別して評価する。",
+      "sourceIds": [
+        "SRC4"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第119回医師国家試験は2025年実施で、厚生労働省の公式問題PDFにC016の設問（生物濃縮を受けやすい物質の特徴）が掲載され、公式正答値表はC016をAとしている。2026年12月11日の確認時点でも、この公式出題・正答と、環境省、EPA、OECD等で確認した物性・生物蓄積の整理との間に、正答を変更するような差は確認できない。",
+    "生物濃縮（bioconcentration）、生体内蓄積（bioaccumulation）、生物学的増幅（biomagnification）は、近年の化学物質評価でも区別して用いられている。出題時期によって用語の説明が簡略化されていても、疎水性・親油性、低水溶性、残留性、代謝抵抗性が主要な対比軸である点は共通する。",
+    "第119回の出題時点（2025年）に参照可能だったOECD TG305は2012年版であり、今回の確認時点（2026年12月11日）もOECDの公式出版ページは同TG305（2012年刊）を案内している。2017年の関連ガイダンスも確認した。新版本文の存在を完全に否定する調査ではないため、ここでは確認できた公式ページ・版の範囲に限定するが、代謝・脱離速度、BCF、BMFを評価する基本的枠組みは設問の概念説明と整合する。",
+    "環境省の今回確認資料は、残留性、生物蓄積性、毒性をPBT特性として整理している。最新の国内教科書・各回の出題委員会資料との完全な版差比較は実施していないため、出題時点の細かな用語選択までは断定しない。高沸点から低揮発性を推論する説明は、標準圧力・比較温度・水中からの揮発が主要な消失経路である条件に限定した。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "POPs－残留性有機汚染物質",
+      "url": "https://www.env.go.jp/content/900408378.pdf",
+      "publisher": "環境省",
+      "kind": "official",
+      "points": "残留性、脂溶性、環境媒体から生物脂質への濃縮、生体内蓄積、生物学的増幅、PBT特性の区別を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "1998 National Water Quality Inventory Report to Congress",
+      "url": "https://www.epa.gov/sites/default/files/2015-09/documents/1998_national_water_quality_inventory_report_to_congress.pdf",
+      "publisher": "U.S. Environmental Protection Agency",
+      "kind": "official",
+      "points": "PCB・DDTの疎水性、親油性、脂肪組織への蓄積、水中濃度を超える生体内濃度、食物連鎖による生物学的増幅を支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Food safety: Persistent organic pollutants (POPs)",
+      "url": "https://www.who.int/news-room/questions-and-answers/item/food-safety-persistent-organic-pollutants-%28pops%29",
+      "publisher": "World Health Organization",
+      "kind": "official",
+      "points": "POPsの残留性、生物蓄積性、生物学的増幅、食物連鎖上位での高濃度化を支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Test No. 305: Bioaccumulation in Fish: Aqueous and Dietary Exposure",
+      "url": "https://www.oecd.org/en/publications/test-no-305-bioaccumulation-in-fish-aqueous-and-dietary-exposure_9789264185296-en.html",
+      "publisher": "Organisation for Economic Co-operation and Development",
+      "kind": "guideline",
+      "points": "魚類の生物蓄積評価、BCF・BMF、取り込み・脱離速度、代謝物の評価、低水溶性物質への試験上の考慮を支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Guidance Manual for Conducting RCRA Facility Assessments at Publicly Owned Treatment Works",
+      "url": "https://www.epa.gov/sites/default/files/2020-04/documents/1987-09-00._guidance_-_conducting_rcra_facility_assessments_at_public_owned_treatment_works.pdf",
+      "publisher": "U.S. Environmental Protection Agency",
+      "kind": "official",
+      "points": "高いlog KOWと生物濃縮可能性、低水溶性、揮発性と環境媒体への残留・移行の関係を支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "第119回医師国家試験問題および正答について",
+      "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp250428-01.html",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "2025年実施の第119回医師国家試験について、C問題を含む公式問題PDFと正答PDFへのリンクを掲載している。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Product Properties Test Guidelines OPPTS 830.7220 Boiling Point/Boiling Range",
+      "url": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P100J6YY.TXT",
+      "publisher": "U.S. Environmental Protection Agency",
+      "kind": "official",
+      "points": "標準沸点は標準圧力で定義され、測定沸点は大気圧など圧力条件に依存すること、蒸気圧との関係を支持する。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Element 2: Environmental Fate and Transport",
+      "url": "https://atsdr.cdc.gov/pha-guidance/conducting_scientific_evaluations/exposure_pathways/environmental_fate_and_transport.html",
+      "publisher": "Agency for Toxic Substances and Disease Registry, CDC",
+      "kind": "official",
+      "points": "蒸気圧、揮発性、Henry則、温度・pH・溶解性の影響、およびKowと動物脂肪への分配の関係を支持する。"
+    },
+    {
+      "id": "SRC9",
+      "title": "第119回医師国家試験問題および正答について：C問題PDF",
+      "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp250428-01c_01.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "第119回C問題の公式PDFで、C016の設問と選択肢a〜eを確認できる。"
+    },
+    {
+      "id": "SRC10",
+      "title": "第119回 医師国家試験 正答値表",
+      "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp250428-01seitou.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "第119回C016の公式正答がAであることを確認できる。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

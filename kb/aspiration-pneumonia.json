@@ -1,0 +1,534 @@
+{
+  "conceptId": "aspiration-pneumonia",
+  "nameJa": "誤嚥性肺炎",
+  "nameEn": "Aspiration pneumonia",
+  "questionIds": [
+    "medical-111-I-004"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "誤嚥性肺炎は、口腔咽頭の分泌物や胃内容物などに定着した細菌が気道へ誤嚥されることで生じる肺の感染症である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "誤嚥性肺炎は独立した疾患単位というより、市中肺炎や院内肺炎と連続する病態スペクトラムの一部として捉えられる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "健康な人でも睡眠中に少量の口腔咽頭分泌物を誤嚥することはあるが、通常は気道防御機構により肺炎には至らない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "大量誤嚥が誤嚥性肺炎の必須条件であり、誤嚥の量と細菌量、宿主防御の低下が発症を左右する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "definition",
+      "title": "病態生理・リスク因子",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "嚥下障害、意識障害、脳血管障害の後遺症、認知症、パーキンソン病などが誤嚥性肺炎の主要なリスク因子である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "誤嚥性肺炎はADLや全身機能の低下を有する高齢者に好発し、日本における主要な死因の一つとなっている。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC6",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "意識レベルの低下、仰臥位での摂食、鎮静薬の使用などは誤嚥のリスクを高める。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "原因微生物",
+      "statements": [
+        {
+          "id": "C8",
+          "text": "誤嚥性肺炎の原因微生物は口腔内常在菌が主体であり、16S rRNA遺伝子解析では口腔レンサ球菌が第一優占菌として最も多く検出される。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC6",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "16S rRNA解析では、誤嚥リスクのある肺炎患者で口腔レンサ球菌が最優占菌として検出される割合は31.0%で、誤嚥リスクのない患者の14.7%より有意に高かった。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "市中発症の誤嚥性肺炎では肺炎球菌、インフルエンザ菌、黄色ブドウ球菌、腸内細菌科細菌なども主要な検出菌である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "1970年代の研究では嫌気性菌が70〜100%に検出されたと報告されたが、その後の研究では嫌気性菌の関与は大きくないことが示されている。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC6",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "16S rRNA解析では嫌気性菌の検出率は6.0%にとどまり、従来の培養法に基づく評価では嫌気性菌が過大評価されていた可能性がある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "嫌気性菌は肺膿瘍や膿胸などの合併症がある場合に重要となる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "院内発症や人工呼吸器関連の誤嚥性肺炎では、緑膿菌を含むグラム陰性桿菌や黄色ブドウ球菌の関与が増える。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "腸球菌属は呼吸器検体から分離されても多くは気道への定着であり、肺炎の原因菌となることはまれである。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "放線菌属は口腔の常在菌であるが、肺放線菌症は慢性に経過するまれな感染症で、通常の誤嚥性肺炎の原因菌ではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "Candida属は口腔・気道の常在真菌であり、呼吸器検体からの分離は通常は定着を意味し、真のカンジダ肺炎はまれである。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "真のカンジダ肺炎の確定診断には、肺組織での真菌浸潤の組織学的証明が必要である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断・鑑別",
+      "statements": [
+        {
+          "id": "C19",
+          "text": "誤嚥性肺炎の確立した診断基準はなく、診断は目撃された誤嚥の病歴、リスク因子、胸部画像所見を組み合わせて臨床的に行う。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "画像では重力依存性の肺区域の浸潤影が特徴的である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "誤嚥性肺炎の発症様式は緩徐で、数日かけて発熱、咳嗽、喀痰などが出現する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "化学性肺臓炎は胃内容物の誤嚥による急性の化学的肺損傷で、誤嚥後数分から数時間で急速に発症し、感染ではないため抗菌薬は不要とされる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC11"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C23",
+          "text": "市中発症の誤嚥性肺炎の経験的治療は、原則として市中肺炎に準じた標準的な抗菌薬治療で十分である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "入院患者の誤嚥性肺炎疑い例では、肺膿瘍や膿胸が疑われる場合を除き、標準治療への嫌気性菌カバーのroutineな追加は推奨されない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "市中発症の誤嚥性肺炎ではアンピシリン・スルバクタムが第一選択薬の一つであり、セフトリアキソンも選択肢となる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "院内発症の誤嚥性肺炎では、緑膿菌やMRSAのリスク因子に応じて抗緑膿菌薬や抗MRSA薬を加える。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "市中肺炎に準じた治療では、臨床的に安定すれば最短5日間の治療が推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "肺膿瘍や膿胸が疑われる場合は、嫌気性菌に対するカバーを追加することが推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "予防・予後・注意点",
+      "statements": [
+        {
+          "id": "C29",
+          "text": "嚥下機能評価、嚥下リハビリテーション、口腔ケア、栄養管理などの包括的介入が誤嚥性肺炎の再発予防に重要である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC11",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "誤嚥性肺炎の死亡率は他の肺炎より高く、予後不良の肺炎である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "喀痰培養で口腔常在菌が検出されても、それが必ずしも起炎菌とは限らず、定着との区別が必要である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "呼吸器検体からのCandida分離だけでは抗真菌薬開始の根拠にはならず、組織学的証拠がない限り抗真菌薬治療は推奨されない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "誤嚥性肺炎は口腔咽頭分泌物に定着した細菌の誤嚥による感染症で、発症は数日かけて緩徐に進行する。化学性肺臓炎（誤嚥性肺臓炎）は酸性の胃内容物の誤嚥による急性の化学的肺損傷で、誤嚥後数分から数時間で急速に発症し、24〜48時間で改善することが多い。化学性肺臓炎は感染ではないため抗菌薬による治療の対象とはならず、気道確保と酸素投与などの支持療法が中心となる。両者の区別は発症のタイミングと経過が鍵となる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC11"
+      ],
+      "topic": "誤嚥性肺炎と化学性肺臓炎"
+    },
+    {
+      "points": "口腔レンサ球菌は口腔内の常在菌群で、16S rRNA遺伝子解析では誤嚥性肺炎患者の気管支肺胞洗浄液から第一優占菌として最も多く検出される。肺炎球菌は口腔にも定着するが、市中肺炎の代表的な起炎菌として確立しており、単一菌として肺炎を起こすことが多い。両者はともに連鎖球菌属に属するが、口腔レンサ球菌は多菌性の誤嚥性肺炎の主体、肺炎球菌は定型的な市中肺炎の主体という位置づけの違いがある。",
+      "sourceIds": [
+        "SRC3",
+        "SRC6"
+      ],
+      "topic": "口腔レンサ球菌と肺炎球菌"
+    },
+    {
+      "points": "1970年代の研究では嫌気性菌が誤嚥性肺炎の70〜100%に検出され、「誤嚥性肺炎＝嫌気性菌主体」という考え方が形成された。しかしその後の培養研究やメタアナリシス、16S rRNA解析では、嫌気性菌の検出率は低く、好気性菌やグラム陰性桿菌が主要な病原体であることが示されている。現在では嫌気性菌は肺膿瘍や膿胸などの合併症がある場合に限って重要と考えられている。",
+      "sourceIds": [
+        "SRC6",
+        "SRC7"
+      ],
+      "topic": "嫌気性菌の旧来の位置づけと現在の位置づけ"
+    },
+    {
+      "points": "市中発症の誤嚥性肺炎では口腔レンサ球菌、肺炎球菌、インフルエンザ菌、黄色ブドウ球菌、腸内細菌科細菌が主要な検出菌である。院内発症や人工呼吸器関連の誤嚥性肺炎では、緑膿菌を含むグラム陰性桿菌や黄色ブドウ球菌（MRSAを含む）の関与が増える。発症した場所と耐性菌リスクにより、想定すべき原因菌と経験的治療のスペクトラムが異なる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4",
+        "SRC5",
+        "SRC6"
+      ],
+      "topic": "市中発症と院内発症の誤嚥性肺炎の原因菌"
+    },
+    {
+      "points": "誤嚥性肺炎は誤嚥した口腔内細菌による肺実質の感染症で、通常は数日かけて発症する。肺膿瘍は嫌気性菌を多く含む口腔内細菌の誤嚥により生じる限局性の化膿性壊死で、空洞とエア・フルイドレベルを形成し、1〜2週間かけて進行する。肺膿瘍では嫌気性菌カバーを含む長期の抗菌薬治療が必要となり、誤嚥性肺炎の標準治療とは治療方針が異なる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4",
+        "SRC11"
+      ],
+      "topic": "誤嚥性肺炎と肺膿瘍"
+    },
+    {
+      "points": "連鎖球菌属は口腔咽頭の常在菌で、口腔レンサ球菌は誤嚥性肺炎の最も頻度の高い原因菌群である。腸球菌属は主に腸管の常在菌で、呼吸器検体から分離されても多くは気道への定着とみなされ、肺炎の原因菌となることはまれである。両者はともにグラム陽性球菌であるが、誤嚥性肺炎における病原性と頻度は大きく異なる。",
+      "sourceIds": [
+        "SRC3",
+        "SRC6",
+        "SRC10"
+      ],
+      "topic": "連鎖球菌属と腸球菌属"
+    },
+    {
+      "points": "連鎖球菌属は誤嚥性肺炎の最も頻度の高い原因菌群で、口腔レンサ球菌が主体である。放線菌属も口腔の常在菌であるが、肺放線菌症は慢性に経過するまれな感染症で、硫黄顆粒を伴う化膿性・肉芽腫性炎症をきたし、肺癌や結核と誤診されやすい。通常の誤嚥性肺炎の原因菌として放線菌属が挙げられることはない。",
+      "sourceIds": [
+        "SRC6",
+        "SRC9"
+      ],
+      "topic": "連鎖球菌属と放線菌属"
+    },
+    {
+      "points": "Candida属は口腔・気道の常在真菌で、呼吸器検体から分離されることは多いが、通常は定着を意味し、感染ではない。真のカンジダ肺炎はまれで、確定診断には肺組織での真菌浸潤の組織学的証明が必要である。呼吸器検体からのCandida分離だけでは抗真菌薬開始の根拠にはならない。",
+      "sourceIds": [
+        "SRC8"
+      ],
+      "topic": "Candida属の定着と感染"
+    },
+    {
+      "points": "緑膿菌は院内肺炎や人工呼吸器関連肺炎では重要な起炎菌で、経験的治療では抗緑膿菌薬によるカバーが考慮される。一方、市中発症の誤嚥性肺炎では緑膿菌は頻度の高い原因菌ではなく、抗菌薬の既投与や免疫不全、好中球減少などのリスク因子がある場合に疑う。緑膿菌を想定するかどうかは発症環境と耐性菌リスクで決まる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4",
+        "SRC5"
+      ],
+      "topic": "緑膿菌と市中発症の誤嚥性肺炎の原因菌"
+    },
+    {
+      "points": "誤嚥性肺炎疑い例では、肺膿瘍や膿胸が疑われる場合を除き、標準的な市中肺炎治療への嫌気性菌カバーのroutineな追加は推奨されない。嫌気性菌カバーを追加するのは、肺膿瘍や膿胸が疑われる場合、あるいは腐敗臭のある喀痰や重度の歯周病がある場合に限られる。routineな追加は有益性を示さず、クロストリディオイデス・ディフィシレ感染症などの有害事象を増やす可能性がある。",
+      "sourceIds": [
+        "SRC4",
+        "SRC11"
+      ],
+      "topic": "嫌気性菌カバーの追加と標準治療"
+    },
+    {
+      "points": "誤嚥性肺炎は市中肺炎や院内肺炎と連続する病態スペクトラムの一部で、誤嚥リスクを有する宿主に発症する肺炎として捉えられる。市中肺炎は誤嚥とは無関係に発症する肺炎も含む広い概念で、誤嚥性肺炎はその中で誤嚥を発症機序とする一群である。治療は発症環境（市中か院内か）に基づく市中肺炎・院内肺炎の枠組みに沿って行われる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ],
+      "topic": "誤嚥性肺炎と市中肺炎"
+    },
+    {
+      "points": "院内肺炎は入院48時間以降に発症する肺炎、人工呼吸器関連肺炎は気管挿管48時間以降に発症する肺炎である。誤嚥性肺炎は発症機序による分類で、院内で発症した誤嚥性肺炎は院内肺炎の枠組みで治療される。院内発症では緑膿菌やMRSAなどの耐性菌の関与が増えるため、市中発症より広いスペクトラムの経験的治療が必要になる。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5"
+      ],
+      "topic": "誤嚥性肺炎と院内肺炎・人工呼吸器関連肺炎"
+    },
+    {
+      "points": "通常の喀痰培養では口腔内常在菌の混入や酸素曝露のため、嫌気性菌は分離されにくく、口腔レンサ球菌も過小評価されやすい。16S rRNA遺伝子解析では培養困難な菌も含めた細菌叢を評価でき、誤嚥リスクのある患者では口腔レンサ球菌が第一優占菌として最も多く検出される。培養結果と分子解析では原因菌の見え方が異なる。",
+      "sourceIds": [
+        "SRC3",
+        "SRC7"
+      ],
+      "topic": "喀痰培養と16S rRNA解析"
+    },
+    {
+      "points": "誤嚥性肺炎の合併症として肺膿瘍、膿胸、壊死性肺炎などがある。肺膿瘍や膿胸では嫌気性菌の関与が重要となり、嫌気性菌カバーを含む治療が必要になる。合併症のない誤嚥性肺炎では嫌気性菌カバーのroutineな追加は推奨されないため、合併症の有無が治療方針を分ける。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4",
+        "SRC11"
+      ],
+      "topic": "誤嚥性肺炎と肺膿瘍・膿胸の合併症"
+    }
+  ],
+  "eraConsiderations": [
+    "日本呼吸器学会の成人肺炎診療ガイドラインは2017年版が長く用いられ、2024年に改訂された。嫌気性菌の位置づけや経験的治療の考え方は改訂を経て変化しており、参照するガイドラインの版により推奨が異なる場合がある。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Aspiration Pneumonia",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30763196/",
+      "publisher": "New England Journal of Medicine (PubMed)",
+      "kind": "review",
+      "points": "MandellとNiedermanによるNEJM 2019年の総説。誤嚥性肺炎はCAP・HAPと連続する病態スペクトラムであり、大量誤嚥が必須条件であること、原因菌が嫌気性菌から好気性菌へシフトしたこと、化学性肺臓炎との区別、診断基準が確立していないこと、重力依存性区域の浸潤影、緩徐な発症を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "成人肺炎診療ガイドライン2017ポケット版",
+      "url": "https://www.jrs.or.jp/publication/file/adult_pneumonia_p.pdf",
+      "publisher": "日本呼吸器学会",
+      "kind": "guideline",
+      "points": "日本呼吸器学会成人肺炎診療ガイドライン2017ポケット版。誤嚥性肺炎のリスク判断を診療フローの起点とすること、市中肺炎の経験的治療でスルバクタム・アンピシリンやセフトリアキソンが挙げられていること、緑膿菌による重症市中肺炎は頻度が低いことを支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "The significance of oral streptococci in patients with pneumonia with risk factors for aspiration: the bacterial floral analysis of 16S ribosomal RNA gene using bronchoalveolar lavage fluid",
+      "url": "https://link.springer.com/article/10.1186/s12890-016-0235-z",
+      "publisher": "BMC Pulmonary Medicine (Springer Nature)",
+      "kind": "primary",
+      "points": "16S rRNA遺伝子による細菌叢解析の原著論文。誤嚥リスクのある肺炎患者では口腔レンサ球菌が最優占菌として31.0%に検出され、誤嚥リスクのない患者の14.7%より有意に高く、嫌気性菌は6.0%にとどまったことを支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Diagnosis and Treatment of Adults with Community-acquired Pneumonia. An Official Clinical Practice Guideline of the American Thoracic Society and Infectious Diseases Society of America",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6812437/",
+      "publisher": "American Thoracic Society / Infectious Diseases Society of America (PMC)",
+      "kind": "guideline",
+      "points": "ATS/IDSA 2019年市中肺炎ガイドライン。入院患者の誤嚥性肺炎疑い例では肺膿瘍や膿胸が疑われる場合を除き嫌気性菌カバーのroutineな追加をしないこと、市中肺炎の最短5日間治療、MRSA・緑膿菌は局所で検証されたリスク因子がある場合にのみ経験的にカバーすることを支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "The 2016 Guidelines for Hospital-acquired and Ventilator-associated Pneumonia. A Selection Correction?",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5439659/",
+      "publisher": "American Journal of Respiratory and Critical Care Medicine (PMC)",
+      "kind": "review",
+      "points": "ATS/IDSA 2016年院内肺炎・人工呼吸器関連肺炎ガイドラインの解説。院内肺炎の経験的治療では黄色ブドウ球菌、緑膿菌、その他のグラム陰性桿菌をカバーし、緑膿菌やMRSAのリスク因子がある場合に2剤併用やMRSAカバーを加えること、HCAP概念の廃止を支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "誤嚥性肺炎の起炎菌",
+      "url": "https://www.jstage.jst.go.jp/article/jbes/77/5/77_301/_article/-char/ja",
+      "publisher": "日本気管食道科学会 (J-STAGE)",
+      "kind": "review",
+      "points": "日本気管食道科学会会報2026年の総説「誤嚥性肺炎の起炎菌」。1970年代の嫌気性菌70〜100%という報告から形成されたコンセンサスと、その後の研究で嫌気性菌の関与は大きくないことが示された経緯、16S rRNA解析で口腔レンサ球菌が第一優占菌として最も多く検出されること、誤嚥性肺炎は予後不良でCAP・NHCAP・HAPを横断することを支持する。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Microbiology of Aspiration Pneumonia",
+      "url": "https://www.jstage.jst.go.jp/article/juoeh/41/2/41_185/_article/",
+      "publisher": "Journal of UOEH (J-STAGE)",
+      "kind": "review",
+      "points": "J UOEH誌の総説「Microbiology of Aspiration Pneumonia」。嫌気性菌が1970年代のデータで主要起炎菌とされた経緯とMarikによる過大評価の指摘、16S rRNA解析で口腔レンサ球菌が31.0%と最多で嫌気性菌は6.0%にとどまったことを支持する。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Candida Pneumonia: An Innocent Bystander or a Silent Killer?",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8995637/",
+      "publisher": "Medical Mycology / Oxford (PMC)",
+      "kind": "review",
+      "points": "Candida肺炎に関するミニレビュー。Candida肺炎はまれで存在自体が議論の対象であること、呼吸器検体からのCandida分離は通常は定着を意味すること、確定診断には肺生検での組織学的証明が必要であること、真の発生率は0.23〜0.4%とされることを支持する。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Clinical characteristics, diagnostic challenges, and management of pulmonary actinomycosis: a 10-year retrospective cohort study",
+      "url": "https://link.springer.com/article/10.1186/s12879-026-14124-6",
+      "publisher": "BMC Infectious Diseases (Springer Nature)",
+      "kind": "primary",
+      "points": "肺放線菌症の10年後方視的コホート研究。放線菌症はまれで慢性に進行する化膿性・肉芽腫性感染症であり、肺放線菌症は結核や肺癌に類似して誤診されやすく、確定診断には硫黄顆粒と分岐状フィラメントの組織学的証明が標準であることを支持する。"
+    },
+    {
+      "id": "SRC10",
+      "title": "Enterococcus faecalis-associated lung abscess in a male adolescent - a case report",
+      "url": "https://link.springer.com/article/10.1186/s12887-020-2003-8",
+      "publisher": "BMC Pediatrics (Springer Nature)",
+      "kind": "primary",
+      "points": "Enterococcus faecalis関連肺膿瘍の症例報告。腸球菌は肺の病原体とみなされることはまれで、呼吸器検体からの分離は通常は気道への定着とみなされること、腸球菌性肺炎はまれであることを支持する。"
+    },
+    {
+      "id": "SRC11",
+      "title": "Antibiotics for Aspiration Pneumonia",
+      "url": "https://www.jstage.jst.go.jp/article/jbes/77/5/77_317/_article/-char/en",
+      "publisher": "日本気管食道科学会 (J-STAGE)",
+      "kind": "review",
+      "points": "日本気管食道科学会会報2026年の総説「Antibiotics for Aspiration Pneumonia」。嫌気性菌の関与は限定的で好気性菌とグラム陰性桿菌が主要病原体であること、アンピシリン・スルバクタムとセフトリアキソンの選択は個別化すべきこと、嚥下評価・口腔ケアを含む包括的管理が再発予防に必須であることを支持する。"
+    }
+  ],
+  "researchedBy": "Muse survey (wave54)",
+  "researchedAt": "",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

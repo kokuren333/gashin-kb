@@ -1,0 +1,538 @@
+{
+  "conceptId": "cluster-headache",
+  "nameJa": "群発頭痛",
+  "nameEn": "Cluster Headache",
+  "questionIds": [
+    "medical-112-D-072",
+    "medical-115-A-011",
+    "medical-117-D-052"
+  ],
+  "sections": [
+    {
+      "type": "diagnostic_criteria_and_clinical_features",
+      "title": "診断基準と臨床像（ICHD-3 3.1）",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "群発頭痛は三叉神経・自律神経性頭痛に分類される一次性頭痛であり、頭痛そのものが疾患であって、他の病気が原因の二次性頭痛ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "診断には、基準を満たす発作が5回以上あることが必要である。単発の発作だけでは診断できない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "痛みは重度から極めて重度の片側性で、眼窩部・眼窩上部・側頭部のいずれか、またはその組み合わせに生じる。痛む側は発作期を通じてほぼ同じ側に固定される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "未治療の発作持続時間は15分から180分である。発作は数分でピークに達し、速やかに終息する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "痛みと同側に、結膜充血・流涙、鼻閉・鼻漏、眼瞼浮腫、前額部・顔面の発汗、縮瞳・眼瞼下垂のうち少なくとも1つの自律神経症状を伴う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "自律神経症状がなくても、発作中の落ち着きのなさ・興奮があれば診断基準を満たしうる。発作中は歩き回る、体を揺する、頭を押さえるなどの行動が典型的である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "発作の頻度は2日に1回から1日8回である。群発期には毎日、多いときは1日に数回の発作が繰り返される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "挿間性群発頭痛では群発期が7日から1年続き、3か月以上の無痛期間で隔てられる。慢性群発頭痛では発作が1年以上続き、寛解がないか3か月未満である。全体の約8〜9割が挿間性である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "発作は概日リズムを示し、夜間・睡眠中に毎日ほぼ同じ時刻に起こりやすく、群発期には季節性もみられる。背景には視床下部の関与が確認されている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "男性に多く、発症は20〜40歳代の若年成人に多い。有病率は人口1000人あたり0.5〜1.0人程度とされる。群発期中の飲酒は発作を誘発する代表的な誘因であり、寛解期には誘発しない。喫煙者にも多い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "acute_treatment",
+      "title": "急性期治療：酸素とトリプタン",
+      "statements": [
+        {
+          "id": "C11",
+          "text": "急性期治療の第一選択は高流量酸素吸入とスマトリプタン皮下注射であり、欧州神経学会ガイドライン2023では両者に強い推奨が与えられている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "酸素は100%酸素を毎分12リットル以上、15分間、リザーバー付き非再呼吸マスクで吸入する。日本の頭痛診療ガイドライン2021ではフェイスマスクで毎分7リットル、15分間の吸入から始める方法が示されている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "酸素吸入の有効性はプラセボ対照試験で示されており、吸入開始15分後に痛みが消失または十分に軽減した発作の割合は酸素で78%、空気で20%だった。鼻カニュラでは十分な濃度の酸素が得られず、マスクを用いる必要がある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "スマトリプタン皮下注射は6mgを1回量とし、15分以内に痛みが消失またはほぼ消失した発作の割合は74%で、プラセボの26%を大きく上回った。日本では3mg製剤が用いられ、1日最大量は6mgである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "発作が15〜180分と短いため、吸収に時間のかかる経口薬は急性期治療として推奨されない。経口トリプタンは群発頭痛の急性期には用いない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC6",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "パラセタモール、NSAID、オピオイド、麦角製剤、経口トリプタンは群発頭痛の急性期治療として提供しないことが、NICEガイドラインのdo not do推奨として明記されている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "スマトリプタンは5-HT1B/1D受容体作動薬で、血管収縮作用をもつ。禁忌には虚血性心疾患・冠動脈攣縮、脳卒中・一過性脳虚血発作の既往、末梢血管疾患、コントロール不良の高血圧などがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "スマトリプタンは予防投与の適応がなく、発作が起こってから用いる急性期治療薬である。投与前に群発頭痛の診断が確立していることが前提になる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "スマトリプタン皮下注射の1日最大量は12mgで、投与間隔は1時間以上あける。24時間以内の麦角製剤や他のトリプタンとの併用は禁忌である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "preventive_and_transitional_treatment",
+      "title": "予防治療と橋渡し治療",
+      "statements": [
+        {
+          "id": "C20",
+          "text": "予防治療の第一選択はベラパミルであり、欧州神経学会ガイドライン2023では1日240mg以上を推奨している。日本では群発頭痛に対する適応外使用が認められているが、上限は1日240mgである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "ベラパミルは徐々に増量する必要があり、房室伝導障害による徐脈や心不全などの有害事象が報告されている。心臓への影響に注意しながら用いる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "予防薬が効果を発揮するまでの橋渡し治療として、経口プレドニゾロンなどの副腎皮質ステロイド短期間投与または大後頭神経ブロックが用いられる。欧州ガイドラインではプレドニゾン1日100mg以上を5日間などが推奨されている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "予防の代替薬としてリチウムとトピラマートが推奨されている。ガルカネズマブは挿間性群発頭痛でのみ有効性が示されており、慢性群発頭痛では同じ効果は示されていない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "バルプロ酸（ジバルプロエクスナトリウム）は群発頭痛の予防として有効かもしれない段階の薬剤であり、急性期治療薬ではない。急性期の発作を止める目的では用いない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "三環系抗うつ薬は群発頭痛の急性期治療の推奨には含まれず、群発頭痛の標準的な予防薬でもない。片頭痛ではアミトリプチリンなどが確立した予防薬であるのと対照的である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4",
+            "SRC11"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "differential_diagnosis_and_secondary_headache",
+      "title": "鑑別診断と二次性頭痛の除外",
+      "statements": [
+        {
+          "id": "C26",
+          "text": "片頭痛の発作は未治療で4〜72時間続き、悪心、光過敏・音過敏を伴い、患者は暗い静かな部屋でじっと横になりたがる。群発頭痛の15〜180分という短さと落ち着きのなさとは対照的である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "片頭痛では経口トリプタンやNSAIDが急性期治療として有効だが、群発頭痛では経口薬は発作の速さに追いつかず、NSAIDも無効である。治療反応の違い自体が鑑別の手がかりになる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "くも膜下出血は数秒から1分で最大強度に達する雷鳴頭痛が特徴で、群発頭痛のように毎日同じ時刻に繰り返す短時間発作のパターンとは異なる。雷鳴頭痛ではくも膜下出血をまず除外する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "髄膜炎は発熱、項部硬直、意識障害などを伴う。発熱や髄膜刺激症状がなく、意識清明で神経学的異常がない反復性の短時間頭痛は、髄膜炎の典型像ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "脳腫瘍による頭痛は、進行性の経過、局所神経症状、けいれん、横になると悪化するなどの特徴で疑う。反復性で発作性、発作間に無症状の頭痛は腫瘍の典型像ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "頭痛のred flagには、雷鳴頭痛、新たな局所神経脱落症状、全身症状（発熱など）、50歳以降の新規頭痛、パターンの変化、進行性の経過、体位による変化、乳頭浮腫などがある。いずれかがあれば二次性頭痛の精査が必要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "群発頭痛の診断は臨床的になされるが、初回の群発期では神経画像検査について専門医と相談することが推奨される。画像で異常がないこと自体は一次性頭痛の診断を支持するが、診断の根拠は発作のパターンである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "ヘパリン静注、t-PA静注、グリセリン点滴静注はいずれも脳卒中の治療に用いられる薬剤であり、群発頭痛の治療ではない。t-PA静注は発症4.5時間以内の急性期脳梗塞に対する血栓溶解療法、グリセリンは大きな脳梗塞に伴う脳浮腫の治療に用いられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "発作持続時間が最も明確な鑑別点である。1時間程度で終わる激痛の反復は群発頭痛に合致し、数時間から数日続く発作は片頭痛に合致する。",
+      "sourceIds": [
+        "SRC2",
+        "SRC11"
+      ],
+      "topic": "群発頭痛15〜180分 vs 片頭痛4〜72時間"
+    },
+    {
+      "points": "群発頭痛では発作中に歩き回る・体を揺するなどの落ち着きのなさがみられ、診断基準にも含まれる。片頭痛では暗い静かな部屋でじっとしていることを好み、動くと悪化する。",
+      "sourceIds": [
+        "SRC2",
+        "SRC5",
+        "SRC11"
+      ],
+      "topic": "落ち着きがない vs じっと横になる"
+    },
+    {
+      "points": "群発頭痛の結膜充血・流涙・鼻閉などは痛む側に限局し、発作とともに消長する。片頭痛でも自律神経症状は出うるが、軽度で一貫性に乏しく、両側性のこともある。",
+      "sourceIds": [
+        "SRC2",
+        "SRC11"
+      ],
+      "topic": "同側の自律神経症状 vs 両側性・軽度の随伴症状"
+    },
+    {
+      "points": "群発頭痛の急性期は発作が短いため、速効性の酸素吸入と皮下注射が第一選択である。経口トリプタンやNSAIDは吸収が間に合わず、急性期には用いない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6",
+        "SRC7"
+      ],
+      "topic": "酸素・スマトリプタン皮下注 vs 経口薬"
+    },
+    {
+      "points": "欧州ガイドラインは100%酸素を毎分12リットル以上15分間とする。日本のガイドライン2021はフェイスマスクで毎分7リットル15分間から始める方法を示しており、流量の推奨が国で異なる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "酸素100%・12L/分以上（欧州） vs 7L/分（日本）"
+    },
+    {
+      "points": "海外の標準は皮下注6mgである。日本では3mg製剤が用いられ、1日最大量は6mgである。いずれも皮下注射という速効性の剤形が要点である。",
+      "sourceIds": [
+        "SRC3",
+        "SRC6"
+      ],
+      "topic": "スマトリプタン6mg（海外） vs 3mg製剤（日本）"
+    },
+    {
+      "points": "NSAIDは片頭痛の軽症から中等症の急性期治療として有効だが、群発頭痛の急性期には提供しないことがNICEで明記されている。NSAID内服が選択肢にある問題では、群発頭痛の急性期治療としては誤りになる。",
+      "sourceIds": [
+        "SRC4",
+        "SRC7",
+        "SRC11"
+      ],
+      "topic": "NSAIDが効く片頭痛 vs 効かない群発頭痛"
+    },
+    {
+      "points": "群発頭痛の予防第一選択はベラパミルである。バルプロ酸は予防として有効かもしれない段階で急性期薬ではなく、三環系抗うつ薬は群発頭痛の標準治療に含まれない。両者は片頭痛の予防薬として確立している薬剤である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6",
+        "SRC11"
+      ],
+      "topic": "ベラパミル予防 vs バルプロ酸・三環系抗うつ薬"
+    },
+    {
+      "points": "ベラパミルなどの予防薬は副作用を避けて徐々に増量するため効果発現まで時間がかかる。その間を埋めるのがステロイド短期間投与や大後頭神経ブロックによる橋渡し治療である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ],
+      "topic": "予防薬の緩徐な増量 vs ステロイドの橋渡し"
+    },
+    {
+      "points": "3か月以上の無痛期間で隔てられる群発期が7日から1年続くのが挿間性で、約8〜9割を占める。1年以上続き寛解が3か月未満なのが慢性である。ガルカネズマブは挿間性でのみ有効性が示されている。",
+      "sourceIds": [
+        "SRC2",
+        "SRC6"
+      ],
+      "topic": "挿間性 vs 慢性群発頭痛"
+    },
+    {
+      "points": "くも膜下出血は単発の雷鳴頭痛で発症する。群発頭痛は毎日同じ時刻に繰り返す短時間発作が数週間続く。反復性・周期性があるかどうかが分かれ目になる。",
+      "sourceIds": [
+        "SRC5",
+        "SRC8"
+      ],
+      "topic": "雷鳴頭痛（くも膜下出血） vs 群発頭痛の反復発作"
+    },
+    {
+      "points": "髄膜炎は発熱・項部硬直・意識障害、脳腫瘍は進行性経過や局所神経症状を伴う。発熱がなく意識清明で、発作間に無症状の反復性頭痛は群発頭痛に合致する。",
+      "sourceIds": [
+        "SRC8"
+      ],
+      "topic": "髄膜炎・脳腫瘍 vs 群発頭痛"
+    },
+    {
+      "points": "ヘパリン、t-PA、グリセリンはいずれも脳卒中・脳浮腫の治療薬であり、群発頭痛の急性期治療ではない。頭痛の治療薬と脳卒中の治療薬を混同しない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC9"
+      ],
+      "topic": "群発頭痛の治療 vs 脳卒中の治療（ヘパリン・t-PA・グリセリン）"
+    },
+    {
+      "points": "アルコールは群発期中の発作を誘発するが、寛解期には誘発しない。飲酒歴があること自体が群発頭痛の診断を否定するわけではなく、群発期との対応が要点である。",
+      "sourceIds": [
+        "SRC5"
+      ],
+      "topic": "飲酒が誘発するのは群発期のみ"
+    }
+  ],
+  "eraConsiderations": [
+    "ICHD-3は2018年に国際頭痛学会から公表され、日本頭痛学会による日本語版も同年に公表された。第112回（2018年）・第115回（2021年）・第117回（2023年）のいずれの時点でも、群発頭痛の診断基準の骨格（15〜180分、同側自律神経症状、2日に1回〜1日8回）は同じである。",
+    "日本の頭痛診療ガイドラインは2013年版の慢性頭痛の診療ガイドラインから2021年版の頭痛の診療ガイドラインへ更新された。2021年版では群発頭痛の急性期に酸素吸入（フェイスマスクで毎分7リットル・15分）とスマトリプタン皮下注射、予防にベラパミルとステロイドが推奨されている。第115回（2021年）の時点では2021年版がちょうど公表された年であり、2013年版の推奨も同じ骨格だった。",
+    "欧州神経学会の群発頭痛治療ガイドラインは2023年に公表され、酸素100%・毎分12リットル以上・15分間とスマトリプタン皮下注6mgに強い推奨を与えた。第117回（2023年）の時点ではこの最新ガイドラインが利用可能だったが、日本の診療では流量や製剤用量が異なる点に注意が必要である。",
+    "NICEガイドラインCG150は2012年に公表され、2025年6月に最終更新された。パラセタモール・NSAID・オピオイド・麦角・経口トリプタンを群発頭痛の急性期に提供しないとする推奨は、第112回・第115回・第117回のいずれの時点でも同じである。",
+    "ガルカネズマブは挿間性群発頭痛の予防として2019年頃から海外で用いられるようになったが、慢性群発頭痛では有効性が示されていない。2018年の第112回の時点ではまだ新しい選択肢であり、国家試験の3問の判別には関与しない。",
+    "スマトリプタンの皮下注射は、群発頭痛・片頭痛の急性期治療薬として各回の出題時点で既に確立していた。血管収縮作用に基づく禁忌（虚血性心疾患、脳卒中既往、コントロール不良の高血圧）は時代を通じて変わらない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "European Academy of Neurology guidelines on the treatment of cluster headache",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37515405/",
+      "publisher": "European Academy of Neurology",
+      "kind": "guideline",
+      "points": "急性期は100%酸素・毎分12L以上・15分間とスマトリプタン皮下注6mgに強い推奨。予防はベラパミル1日240mg以上。ステロイド橋渡し（プレドニゾン1日100mg以上5日間）、リチウム・トピラマート・ガルカネズマブ（挿間性のみ）を代替治療として推奨"
+    },
+    {
+      "id": "SRC2",
+      "title": "Phenotype of Cluster Headache: Clinical Variability, Persisting Pain Between Attacks, and Comorbidities—An Observational Cohort Study in 825 Patients",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8586113/",
+      "publisher": "Neurology and Therapy (Göbel et al.)",
+      "kind": "original",
+      "points": "ICHD-3診断基準の全文表（5回以上、15〜180分、同側自律神経症状または落ち着きのなさ、2日に1回〜1日8回）、挿間性・慢性の定義（群発期7日〜1年・寛解3か月以上 vs 1年以上・寛解3か月未満）"
+    },
+    {
+      "id": "SRC3",
+      "title": "Clinical Practice Guideline for Headache Disorders 2021",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/ncn3.70042",
+      "publisher": "日本頭痛学会・日本神経学会・日本神経治療学会",
+      "kind": "guideline",
+      "points": "群発頭痛の急性期に酸素吸入（フェイスマスクで毎分7L・15分）とスマトリプタン皮下注射（日本は3mg製剤・1日最大6mg）、予防にベラパミル（日本では適応外使用・上限240mg/日）とステロイド、リチウム・メラトニンなど"
+    },
+    {
+      "id": "SRC4",
+      "title": "Headaches in over 12s: diagnosis and management (CG150) — Treatments for cluster headache",
+      "url": "https://www.Nice.org.uk/guidance/cg150/ifp/chapter/Treatments-for-cluster-headache",
+      "publisher": "National Institute for Health and Care Excellence (NICE)",
+      "kind": "guideline",
+      "points": "群発頭痛には酸素とトリプタン（注射または点鼻）を提供する。パラセタモール・NSAID・オピオイド・麦角・経口トリプタンは提供しない。予防にはベラパミル。初回群発期は画像検査について専門医と相談"
+    },
+    {
+      "id": "SRC5",
+      "title": "Cluster headache",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2517059/",
+      "publisher": "Orphanet Journal of Rare Diseases (Leroux & Ducros)",
+      "kind": "review",
+      "points": "一次性頭痛としての定義、15〜180分の激痛と同側自律神経症状、概日・概年リズムと視床下部関与、男性優位・若年成人発症・有病率0.5〜1.0/1000、アルコールは群発期のみの誘因、喫煙者に多い、落ち着きのなさ、診断は臨床的"
+    },
+    {
+      "id": "SRC6",
+      "title": "Drug Treatment of Cluster Headache",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8748342/",
+      "publisher": "Drugs (Diener & May)",
+      "kind": "review",
+      "points": "急性期は100%酸素・スマトリプタン皮下注6mg・点鼻トリプタン、経口薬は推奨されない。スマトリプタン皮下注の有効性（15分以内74% vs プラセボ26%）と禁忌。酸素は最大60%程度に有効で鼻カニュラは不十分。予防はベラパミル・リチウムが最も根拠があり、トピラマート・ガバペンチン・バルプロ酸・メラトニン・ガルカネズマブ（挿間性）は有効かもしれない段階。橋渡しは経口プレドニゾロンまたは大後頭神経ブロック"
+    },
+    {
+      "id": "SRC7",
+      "title": "Do not offer paracetamol, NSAIDS, opioids, ergots or oral triptans for the acute treatment of cluster headache",
+      "url": "https://alpha.nice.org.uk/donotdo/do-not-offer-paracetamol-nsaids-opioids-ergots-or-oral-triptans-for-the-acutetreatment-of-cluster-headache",
+      "publisher": "National Institute for Health and Care Excellence (NICE)",
+      "kind": "guideline",
+      "points": "CG150のdo not do推奨：群発頭痛の急性期治療としてパラセタモール・NSAID・オピオイド・麦角・経口トリプタンを提供しない"
+    },
+    {
+      "id": "SRC8",
+      "title": "National headache pathway",
+      "url": "https://www.rightdecisions.scot.nhs.uk/borders-ref-help-toolkit/headache/1-national-headache-pathway/",
+      "publisher": "NHS Scotland / Healthcare Improvement Scotland (Right Decision Service)",
+      "kind": "official",
+      "points": "二次性頭痛のred flag：雷鳴頭痛（くも膜下出血を考慮）、新たな局所神経脱落症状、全身症状（髄膜炎・脳炎など）、50歳以降の新規頭痛。脳腫瘍を疑う頭痛（進行性局所神経症状・けいれん・人格変化）、発熱・項部硬直・皮疹では髄膜炎を考慮"
+    },
+    {
+      "id": "SRC9",
+      "title": "Medical Management of Acute Stroke based on Japan Stroke Society Guidelines and the Japan Stroke Data Bank",
+      "url": "https://www.jstage.jst.go.jp/article/jat/31/12/31_RV22027/_html/-char/en",
+      "publisher": "Journal of Atherosclerosis and Thrombosis",
+      "kind": "review",
+      "points": "rt-PA静注は発症4.5時間以内の急性期脳梗塞に強く推奨。ヘパリンは心原性脳塞栓症の急性期に考慮される抗凝固薬。高張グリセリンは大きな脳梗塞に伴う頭蓋内圧亢進時の脳浮腫治療に考慮される"
+    },
+    {
+      "id": "SRC10",
+      "title": "SUMATRIPTAN SUCCINATE injection, for subcutaneous use — Prescribing Information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?audience=consumer&setid=7d3602a1-1cd5-41c2-a0a3-3d20e90a92fa",
+      "publisher": "U.S. National Library of Medicine (DailyMed / FDA label)",
+      "kind": "official",
+      "points": "スマトリプタン注射は片頭痛と群発頭痛の急性期治療の適応で、予防投与の適応はない。群発頭痛は6mg皮下注、1日最大12mgで1時間以上あける。禁忌：虚血性冠動脈疾患、脳卒中・TIA既往、末梢血管疾患、コントロール不良の高血圧、24時間以内の麦角製剤・他トリプタン併用"
+    },
+    {
+      "id": "SRC11",
+      "title": "Cluster Headache vs Migraine, Symptoms, Timing and Treatment",
+      "url": "https://www.cerebraltorque.com/blogs/migrainescience/cluster-headache-vs-migraine",
+      "publisher": "Cerebral Torque",
+      "kind": "reference",
+      "points": "ICHD-3に基づく群発頭痛と片頭痛の比較表：発作持続時間15〜180分 vs 4〜72時間、落ち着きがない vs じっと横になる、同側自律神経症状の有無、NSAIDが群発頭痛に無効で片頭痛に有効、アミトリプチリン・プロプラノロールは片頭痛の確立した予防薬で群発頭痛には用いない、酸素78% vs 空気20%（Cohen 2009）"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-19)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

@@ -1,0 +1,578 @@
+{
+  "conceptId": "anisakiasis",
+  "nameJa": "アニサキス症",
+  "nameEn": "Anisakiasis",
+  "questionIds": [
+    "medical-112-A-055"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・病因",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "アニサキス症は、アニサキス属などの線虫の第3期幼虫が寄生した海産魚介類を生または加熱・冷凍不十分な状態で食べることで発症する寄生虫症である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "原因となるのは主にAnisakis simplex複合体（A. simplex sensu stricto、A. pegreffiiなど）で、Pseudoterranova decipiens複合体やContracaecum osculatum複合体もヒトに感染する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "アニサキス幼虫は長さ2〜3cm、幅0.5〜1mm程度の白色の糸状で、主にサバ、アジ、サンマ、カツオ、イワシ、イカなどの内臓表面に寄生する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "終宿主はクジラ類やアザラシ類などの海生哺乳類であり、ヒトは偶発宿主であって幼虫はヒト体内で成虫になれず、やがて死滅する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "摂取された幼虫は胃壁や腸壁に刺入し、周囲粘膜の浮腫・発赤やびらんをきたす。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "疫学・季節性",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "日本では刺身や寿司など生鮮魚介類の生食習慣と強く関連して多数の症例が発生している。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "健康保険レセプトに基づく推計では、日本のアニサキス症の年間発症数は2018〜2019年に平均約19,737例とされ、食中毒統計の報告数を大きく上回る。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "日本の症例の原因種はAnisakis simplex sensu strictoが88.4%と最多である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "アニサキスによる食中毒は年間を通して発生し、夏季に限定されない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "健診内視鏡で偶然発見された無症候性胃アニサキス症の検討では、発生は冬季に最も多かった。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical",
+      "title": "病型・臨床像",
+      "statements": [
+        {
+          "id": "C11",
+          "text": "胃アニサキス症が最も多い病型で、報告例の約93%を占め、小腸が約2.6%、大腸は約1.1%とまれである。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "急性胃アニサキス症は食後1〜12時間で突然の悪心・嘔吐、心窩部痛、微熱をきたす。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "腸アニサキス症は食後十数時間から数日後に激しい下腹部痛や腹膜炎症状をきたすことがある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "幼虫が腸管に及ぶと腸閉塞や腹膜炎をきたすことがあり、まれに腸管穿孔を起こす。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "診断が遅れて慢性化すると、間欠的な腹痛・悪心・嘔吐が数週から数年にわたり、炎症性腸疾患や腫瘍と紛らわしい経過をとることがある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC9"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断",
+      "statements": [
+        {
+          "id": "C16",
+          "text": "診断の手がかりは生魚介類の摂取歴とその後の急性腹症であり、緊急上部消化管内視鏡で胃粘膜に刺入する白色の糸状幼虫を直接確認することで確定する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "内視鏡所見では幼虫の刺入部周囲に浮腫・発赤・びらん・潰瘍を認め、粘膜下腫瘍様の隆起を呈することもある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "腸アニサキス症は内視鏡での確認が難しく、CTで小腸壁の肥厚などを認めることが診断の助けになる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "末梢血の好酸球増多を伴うことがあるが、認めない例もあり、診断は摂取歴と内視鏡・画像所見を総合して行う。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "management",
+      "title": "治療・管理",
+      "statements": [
+        {
+          "id": "C20",
+          "text": "胃アニサキス症の確定治療は、内視鏡で生きた幼虫を摘出することであり、摘出により症状は速やかに軽快する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "アニサキス幼虫に対する効果的な治療薬はなく、プロトンポンプ阻害薬を含め薬物療法は確定治療にはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "腸アニサキス症は対症療法が中心で、幼虫はやがて死滅するため保存的に管理されることが多い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "腸閉塞・虫垂炎・腹膜炎をきたす場合には外科的処置が必要になることがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "アルベンダゾール400mgを1日2回6〜21日間投与して有効であったとの報告があるが、この適応はFDA未承認である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "allergy",
+      "title": "アレルギー反応",
+      "statements": [
+        {
+          "id": "C25",
+          "text": "アニサキス症の病態には即時型（IgE依存性）アレルギー反応が関与し、蕁麻疹・血管性浮腫・アナフィラキシーをきたすことがある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC6",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "胃腸症状にアレルギー症状を伴う病型は胃アレルギー性アニサキス症と呼ばれ、急性寄生とIgEを介した全身性アレルギー反応が同時にみられる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC6",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "アニサキス特異的IgEの検出や皮膚プリックテストが、胃アレルギー性アニサキス症の診断の助けになる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "幼虫が冷凍などで死滅して抗原だけが魚肉中に残っている場合でも、アレルギー反応を起こしうる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "アニサキスアレルギーに対しては対症療法を行い、アナフィラキシーの場合は緊急の医療処置が必要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prevention",
+      "title": "予防",
+      "statements": [
+        {
+          "id": "C30",
+          "text": "予防には-20℃で24時間以上の冷凍、または70℃以上（60℃なら1分）の加熱が有効である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "食酢での処理、塩漬け、醤油やわさびを付けてもアニサキス幼虫は死滅しない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "新鮮な魚を選び、速やかに内臓を取り除き、調理時に目視で幼虫を確認して除去することが予防の要点である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "differential",
+      "title": "鑑別・関連疾患",
+      "statements": [
+        {
+          "id": "C33",
+          "text": "胃アニサキス症は消化性潰瘍、胃炎、食中毒、胃食道逆流症と症状が重なり誤診されやすい。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C34",
+          "text": "腸アニサキス症は虫垂炎やクローン病と紛らわしい腹痛をきたすことがあり、腹痛の部位と発症までの時間経過が鑑別の手がかりになる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C35",
+          "text": "慢性例では炎症性腸疾患との鑑別が問題になり、摂取歴の聴取と内視鏡・画像所見の総合的な評価が必要である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "胃アニサキス症は生魚介類の摂取後数時間で突然の心窩部痛・悪心・嘔吐をきたし、内視鏡で胃粘膜に刺入する白色の糸状幼虫を認める。急性胃炎や消化性潰瘍も心窩部痛をきたすが、生魚介類の摂取歴や内視鏡での虫体所見はなく、潰瘍やびらんが主所見である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3",
+        "SRC5"
+      ],
+      "topic": "胃アニサキス症と急性胃炎・消化性潰瘍"
+    },
+    {
+      "points": "細菌性食中毒は汚染食品の摂取後に腹痛・嘔吐・下痢をきたす点で似るが、アニサキス症は生魚介類中の幼虫が胃壁・腸壁に刺入して起こる寄生虫症であり、内視鏡で虫体を確認できる点が異なる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "アニサキス症と細菌性食中毒"
+    },
+    {
+      "points": "腸アニサキス症は激しい下腹部痛や腹膜炎症状をきたし、急性虫垂炎と紛らわしい。虫垂炎は右下腹部痛と反跳痛・筋性防御が進行する外科的疾患であるのに対し、腸アニサキス症は生魚介類の摂取から十数時間〜数日後の発症で、幼虫の死滅とともに対症療法で軽快することが多い。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "腸アニサキス症と急性虫垂炎"
+    },
+    {
+      "points": "腸アニサキス症では幼虫による好酸球性肉芽腫性反応がクローン病に似た症状をきたすことがある。クローン病は慢性・再発性の炎症性腸疾患で縦走潰瘍や敷石像を特徴とするのに対し、腸アニサキス症は生魚介類の摂取を契機とする急性〜亜急性の経過である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC9"
+      ],
+      "topic": "腸アニサキス症とクローン病"
+    },
+    {
+      "points": "胃アレルギー性アニサキス症はアニサキス幼虫の抗原に対するIgEを介した即時型アレルギー反応であり、蕁麻疹やアナフィラキシーを伴う。魚肉そのものへの魚アレルギーも即時型反応をきたすが、抗原は魚肉タンパクであり、アニサキス特異的IgEや摂取した魚介類中の幼虫の有無で区別される。死滅した幼虫の抗原でもアレルギー反応は起こりうる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6",
+        "SRC7"
+      ],
+      "topic": "胃アレルギー性アニサキス症と魚アレルギー"
+    },
+    {
+      "points": "胃アニサキス症は胃食道逆流症と紛らわしい胸やけ・心窩部痛をきたすことがある。胃食道逆流症は胃酸の逆流による慢性・反復性の症状で、制酸薬に反応する。胃アニサキス症は生魚介類の摂取後数時間の急性発症で、内視鏡で虫体を認め、摘出により速やかに軽快する。",
+      "sourceIds": [
+        "SRC5",
+        "SRC11"
+      ],
+      "topic": "胃アニサキス症と胃食道逆流症"
+    },
+    {
+      "points": "アニサキスによる食中毒は2013年から食中毒統計で個別に集計される寄生虫性食中毒である。クドアやサルコシスティスも寄生虫性食中毒として個別集計されるが、原因寄生虫が異なり、クドアはヒラメなどの筋肉に寄生する粘液胞子虫、サルコシスティスは馬肉などが原因食品となる。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "アニサキス症と他の寄生虫性食中毒"
+    },
+    {
+      "points": "胃アニサキス症は食後1〜12時間で突然の心窩部痛・悪心・嘔吐をきたし、内視鏡的摘出が確定治療となる。腸アニサキス症は食後十数時間〜数日後に下腹部痛・腹膜炎症状をきたし、内視鏡での確認が難しく対症療法が中心となる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3",
+        "SRC5"
+      ],
+      "topic": "胃アニサキス症と腸アニサキス症"
+    },
+    {
+      "points": "胃アニサキス症の確定治療は内視鏡による虫体の摘出であり、摘出により症状は速やかに軽快する。アルベンダゾール400mgを1日2回6〜21日間投与して有効であった報告があるが、この適応はFDA未承認であり、第一選択の治療ではない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "内視鏡的摘出とアルベンダゾール"
+    },
+    {
+      "points": "アニサキス症では生きた幼虫が胃壁・腸壁に刺入して腹痛を起こす。一方、アニサキスアレルギーは幼虫の抗原に対するIgEを介した反応であり、幼虫が冷凍などで死滅して抗原だけが残っている場合でも蕁麻疹やアナフィラキシーを起こしうる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3",
+        "SRC7"
+      ],
+      "topic": "アニサキス症とアニサキスアレルギー"
+    },
+    {
+      "points": "急性胃アニサキス症は摂取後数時間の激しい心窩部痛で発症する。慢性アニサキス症は診断が遅れると間欠的な腹痛・悪心・嘔吐が数週から数年にわたり、炎症性腸疾患や腫瘍と紛らわしい経過をとることがある。",
+      "sourceIds": [
+        "SRC5",
+        "SRC9"
+      ],
+      "topic": "急性胃アニサキス症と慢性アニサキス症"
+    },
+    {
+      "points": "無症候性胃アニサキス症は健診内視鏡で偶然発見されるもので、通常は虫体が1匹のみで、胃角から胃体部の大弯が好発部位である。有症候性例はより若年で、白血球増多が強く、虫体数も多い傾向がある。",
+      "sourceIds": [
+        "SRC10"
+      ],
+      "topic": "無症候性と有症候性胃アニサキス症"
+    },
+    {
+      "points": "異所性アニサキス症は幼虫が消化管壁を越えて腹腔・腸間膜・食道・舌などに迷入したまれな病型である。通常の胃・腸アニサキス症は消化管内に限局し、内視鏡的摘出や対症療法で対応できる。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "消化管アニサキス症と異所性アニサキス症"
+    },
+    {
+      "points": "アニサキス幼虫の死滅には-20℃で24時間以上の冷凍または70℃以上（60℃なら1分）の加熱が有効である。食酢での処理、塩漬け、醤油やわさびを付けても幼虫は死滅しないため、しめさばなどを作る際は酢でしめる前後に冷凍する必要がある。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4"
+      ],
+      "topic": "有効な予防法と無効な処理"
+    }
+  ],
+  "eraConsiderations": [
+    "アニサキスによる食中毒は2013年から食中毒統計で個別に集計されるようになった。2012年以前は寄生虫を原因とする食中毒は「その他」に分類されていた。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "CDC - DPDx - Anisakiasis",
+      "url": "https://www.cdc.gov/dpdx/anisakiasis/index.html",
+      "publisher": "Centers for Disease Control and Prevention",
+      "kind": "official",
+      "points": "アニサキス症の原因（Anisakis simplex複合体、Pseudoterranova decipiens複合体、Contracaecum osculatum複合体）、生活環（海生哺乳類が終宿主、甲殻類・魚介類が中間宿主・待機宿主）、ヒト摂取後に幼虫が胃・腸粘膜に穿入すること、急性腹症は通常摂取後数時間以内に発症し消化性潰瘍・食中毒・虫垂炎と紛らわしいこと、腸管に及ぶと1〜2週間後に好酸球性肉芽腫性反応でクローン病様症状やまれに穿孔をきたすこと、異所性感染（腹腔・腸間膜・食道・舌）、多くは自己限定性であること、死滅した幼虫の抗原でもアレルギー反応が起こりうることを支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Clinical Care of Anisakiasis",
+      "url": "https://www.cdc.gov/anisakiasis/hcp/clinical-care/index.html",
+      "publisher": "Centers for Disease Control and Prevention",
+      "kind": "official",
+      "points": "胃アニサキス症は内視鏡による虫体の除去で診断と治療が可能であること、腸アニサキス症は診断が難しく虫体はやがて死滅するため保存的に管理できること、腸閉塞・虫垂炎・腹膜炎では手術が必要になることがあること、アルベンダゾール400mgを1日2回6〜21日間投与して有効であった報告があること（FDA未承認）を支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "アニサキス食中毒に関するQ&A",
+      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/syokuchu/05107.html",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "アニサキス幼虫の形態（長さ2〜3cm、幅0.5〜1mmの白色糸状）と寄生魚種（サバ、アジ、サンマ、カツオ、イワシ、イカなど）、胃壁・腸壁への刺入による発症、急性胃アニサキス症は食後数時間〜十数時間後に心窩部激痛・悪心・嘔吐、急性腸アニサキス症は食後十数時間〜数日後に激しい下腹部痛・腹膜炎症状、幼虫が刺入しなくても蕁麻疹やアナフィラキシーなどのアレルギー症状をきたすこと、効果的な治療薬はなく胃では内視鏡的摘出、腸では対症療法・外科的処置、アレルギーには対症療法でアナフィラキシーは緊急処置、予防は-20℃24時間以上の冷凍または70℃以上・60℃1分の加熱で食酢・塩漬け・醤油・わさびは無効、2013年から食中毒統計で個別集計、を支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "海の幸を安全に楽しむために 〜アニサキスの予防〜",
+      "url": "https://www.maff.go.jp/j//syouan/seisaku/foodpoisoning/f_encyclopedia/anisakis.html",
+      "publisher": "農林水産省",
+      "kind": "official",
+      "points": "アニサキスによる食中毒は年間を通して発生していること、予防の要点（鮮度・目視・冷凍/加熱）、-20℃24時間以上の冷凍または中心温度60℃1分以上の加熱が有効であること、酢・塩・醤油・わさびでは死なないことを支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Gastrointestinal manifestations and management of anisakiasis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3732148/",
+      "publisher": "Canadian Journal of Gastroenterology (PMC)",
+      "kind": "primary",
+      "points": "胃アニサキス症は通常摂取後1〜12時間で悪心・嘔吐・心窩部痛・微熱をきたすこと、内視鏡で粘膜に刺入する幼虫を直接確認し生検鉗子で摘出することで症状が軽快すること、内視鏡所見（発赤・びらん・潰瘍・粘膜下腫瘍様病変）、腸管への侵入では小腸閉塞や壁肥厚をきたし末梢血好酸球増多を伴うこと、確定治療は内視鏡的摘出であること、予防は70℃の加熱または-20℃72時間以上の冷凍であることを支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Clinical Characteristics of Gastroallergic Anisakiasis and Diagnostic Implications of Immunologic Tests",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4021241/",
+      "publisher": "Allergy, Asthma & Immunology Research (PMC)",
+      "kind": "primary",
+      "points": "アニサキス症の症状はAnisakis抗原に対する即時型IgE依存性免疫反応によること、胃アレルギー性アニサキス症は急性胃アニサキス症様の消化器症状に皮膚粘膜・呼吸器・全身症状を伴う病型であること、症例ではAnisakis特異的IgEが高値で皮膚プリックテスト陽性であること、特異的IgE高値が胃アレルギー性アニサキス症の診断を強く支持することを支持する。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Allergic Anisakiasis: An Integrated Review of Human, Animal and Cellular Evidence",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13204007/",
+      "publisher": "Biomolecules (PMC)",
+      "kind": "review",
+      "points": "Anisakis simplexが主要な原因種であること、胃腸症状とIgE依存性（I型）または細胞性（IV型）症状、胃アレルギー性アニサキス症は寄生と急性IgE依存性食物アレルギーの重なりであること、アレルゲンタンパクが通常の食品加工でも残存すること、職業曝露による鼻結膜炎・喘息・接触皮膚炎があることを支持する。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Anisakiasis Annual Incidence and Causative Species, Japan, 2018–2019",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9514333/",
+      "publisher": "Emerging Infectious Diseases (PMC)",
+      "kind": "primary",
+      "points": "健康保険レセプトから推計した日本の年間発症数は平均19,737例（2018年21,511例、2019年17,962例）で食中毒統計の報告数（平均407例）の40倍以上であること、原因種はAnisakis simplex sensu strictoが88.4%と最多であること、1999年に食品衛生法施行規則で食中毒に加えられ2012年にAnisakisとして登録されたことを支持する。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Orphanet: Anisakiasis",
+      "url": "https://www.orpha.net/en/disease/detail/1070",
+      "publisher": "Orphanet",
+      "kind": "review",
+      "points": "急性胃型は摂取後1〜7時間で悪心・嘔吐・腹痛・下痢をきたすこと、急性腸型は摂取後5〜7日で同様の症状をきたすこと、慢性型では間欠的な腹痛・悪心・嘔吐が数週〜数年続くこと、アレルギー症状として蕁麻疹・血管性浮腫・アナフィラキシーショックがあり職業曝露で喘息・結膜炎・皮膚炎もみられることを支持する。"
+    },
+    {
+      "id": "SRC10",
+      "title": "Characteristics of Asymptomatic Gastric Anisakiasis Found by Screening Endoscopy During a Health Checkup",
+      "url": "https://www.jstage.jst.go.jp/article/jhep/52/4/52_2024-16/_article",
+      "publisher": "日本ヘリコバクター学会誌 (J-STAGE)",
+      "kind": "primary",
+      "points": "健診内視鏡で偶然発見された無症候性胃アニサキス症は34,727例中17例（0.049%）で、発生は冬季に最も多く、70.6%が数日以内にサバ・イカなどの魚介類を食べていたこと、通常は虫体1匹のみで胃角から胃体部の大弯が好発部位であること、有症候例はより若年で白血球増多が強く虫体数が多いことを支持する。"
+    },
+    {
+      "id": "SRC11",
+      "title": "Gastric Anisakiasis Masquerading as Gastroesophageal Reflux Disease",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9931486/",
+      "publisher": "Case Reports in Gastrointestinal Medicine (PMC)",
+      "kind": "primary",
+      "points": "アニサキス症は消化性潰瘍・胃炎・胃食道逆流症と誤診されうること、確定診断は内視鏡での幼虫の直接確認によること、内視鏡的摘出が治療の中心で摘出により症状は速やかに軽快すること、腸アニサキス症は保存的に管理され幼虫は1週間以内に死滅すること、を支持する。"
+    },
+    {
+      "id": "SRC12",
+      "title": "Incidental Detection of Asymptomatic Colonic Anisakiasis During Surveillance Colonoscopy: A Case Report and Literature Review",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13107408/",
+      "publisher": "Internal Medicine (PMC)",
+      "kind": "primary",
+      "points": "消化管アニサキス症は胃型・腸型・異所性に分類され、胃アニサキス症が最も多く報告例の93.2%を占め、小腸2.6%、大腸約1.1%とまれであること、腸アニサキス症では無症候例が約40%と胃型（約20%）より多いことを支持する。"
+    }
+  ],
+  "researchedBy": "Muse survey (wave53)",
+  "researchedAt": "",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

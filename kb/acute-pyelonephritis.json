@@ -1,0 +1,433 @@
+{
+  "conceptId": "acute-pyelonephritis",
+  "nameJa": "急性腎盂腎炎",
+  "nameEn": "Acute Pyelonephritis",
+  "questionIds": [
+    "medical-119-E-011",
+    "medical-120-B-018"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "腎盂腎炎は、主に腸管由来菌の上行性感染により生じる腎実質・腎盂の感染症で、発熱を伴うことが多いが、上行性以外（まれに血行性）の感染経路や発熱を欠く症例もあり、血流感染を合併し得る。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "急性腎盂腎炎の単純性・複雑性という区分はJAID/JSC感染症治療ガイドライン2015の枠組みであり、明らかな基礎疾患を伴わないものを単純性、尿路または全身性の基礎疾患を伴うものを複雑性とする。同版では男性の腎盂腎炎をすべて複雑性として扱うが、妊娠、小児、尿路の構造・機能異常、免疫抑制や高齢などは、基礎疾患の有無だけでなく個別の分類・画像・入院管理を要する。これは2015年版の分類であり、EAU 2025は『単純性・複雑性』を用いず、性別を問わず局所性尿路感染症（膀胱炎）と全身性尿路感染症（腎盂腎炎・前立腺炎など）に分け、重症化・治療失敗に関わるリスク因子を別に評価する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC9",
+            "SRC12"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態生理",
+      "statements": [
+        {
+          "id": "C3",
+          "text": "多くは腸管由来菌による下部尿路からの上行性感染であり、尿路閉塞、結石、カテーテル、神経因性膀胱、糖尿病などがあると複雑化しやすい。血行性腎感染は少数だが、上行性感染だけが唯一の経路ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "疫学・原因菌",
+      "statements": [
+        {
+          "id": "C4",
+          "text": "基礎疾患を伴わない急性単純性腎盂腎炎は、性的活動期の女性に好発する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "JAID/JSC感染症治療ガイドライン2015（日本の単純性尿路感染症の記載）では、急性単純性腎盂腎炎の原因菌としてEscherichia coliが最も多く、同版が参照する単純性例では約7割を占めるとされる。この割合は2015年版の対象・時期の記載であり、複雑性例、医療関連例、他地域・他時期にそのまま適用しない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "複雑性腎盂腎炎では原因菌が多様で、Escherichia coli、Klebsiella属、Proteus属などのグラム陰性桿菌に加え、Enterococcus属などのグラム陽性球菌やPseudomonas aeruginosaもみられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症状・身体所見",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "典型的な症状の組合せは発熱などの全身症状、患側の腰背部痛または肋骨脊柱角部叩打痛、悪心・嘔吐であるが、発熱や局所所見は高齢者・免疫抑制患者などでそろわないことがあり、典型像の欠如だけでは除外できない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "肋骨脊柱角部叩打痛は、診察者が患側の肋骨脊柱角（肋骨と脊柱が接する部位）を叩打して疼痛・圧痛を誘発する所見であり、腎盂腎炎で確認する身体診察に対応する。ただし陽性でも腎盂腎炎に特異的とは限らず、陰性でも除外できないため、病歴、尿検査・尿培養、必要時の画像と合わせて解釈する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9",
+            "SRC11",
+            "SRC14"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "膀胱炎に先行する排尿痛や頻尿を伴うことがあるが、下部尿路症状を自覚しない症例もある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC9",
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "examinations",
+      "title": "検査",
+      "statements": [
+        {
+          "id": "C10",
+          "text": "尿検査では膿尿と細菌尿を認めることが多く、血液検査では白血球増多、左方移動、CRP上昇、プロカルシトニン上昇などの炎症所見を認めることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "尿培養と薬剤感受性試験は腎盂腎炎で必須で、可能なら初回抗菌薬投与前に採取する。ただし敗血症・ショックでは採取のために緊急抗菌薬を遅らせず、投与後でも直ちに採取して結果を解釈する。先行抗菌薬後の陰性培養は感染を除外しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "JAID/JSC 2015はSIRSを伴う敗血症例で血液培養2セットを積極的に採取すべきと記載する。第119回出題時点で参照可能だったSurviving Sepsis Campaign 2021では、成人の可能性・疑い・確定敗血症または敗血症性ショックで血液培養をできるだけ早く、理想的には抗菌薬前に採取し、培養採取によって抗菌薬開始が45分以上遅れる見込みなら採取を待って抗菌薬を遅らせない。2026年版SSCも可能な限り早く、理想的には抗菌薬前の採取を推奨するが、45分という時間閾値の記載は2021年版の文脈として扱う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4",
+            "SRC13"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "閉塞、結石、膿瘍・気腫性変化などの合併症が疑われる例、重症例、治療反応不良例では画像で緊急の泌尿器科疾患を評価する。非妊娠成人では臨床状況と腎機能・造影剤禁忌を踏まえて造影CTまたは非造影CTを選択し、水腎症単独や結石単独だけでドレナージ適応が決まるわけではない。妊娠中または放射線・造影剤に制約がある場合は超音波を優先し、必要時MRIを考慮する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5",
+            "SRC9"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断",
+      "statements": [
+        {
+          "id": "C14",
+          "text": "発熱などの全身症状に加えて肋骨脊柱角部叩打痛または腰背部痛を認め、尿検査で膿尿・細菌尿を確認した場合は急性腎盂腎炎を典型的に疑う。ただし肋骨脊柱角部叩打痛は陽性でも特異的ではなく、発熱・局所痛がない症例や抗菌薬先行後の培養陰性例もあるため、臨床経過、尿所見、必要時の画像を合わせて判断する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC9",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "男性の腎盂腎炎は、JAID/JSC感染症治療ガイドライン2015では複雑性腎盂腎炎として扱う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C16",
+          "text": "抗菌薬は腎排泄性だけでなく腎実質への移行性を満たす薬剤を、地域の耐性率、既往培養、重症度、腎機能、妊娠、薬剤アレルギー、培養・感受性に基づいて選択する。βラクタム系薬やキノロン系薬などが候補となる一方、膀胱炎には使えるnitrofurantoinや経口fosfomycinは腎実質濃度が不十分で腎盂腎炎には適さない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC9",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "成人の軽症・中等症で、ショックや臓器障害がなく、尿路閉塞・膿瘍などの緊急病態が疑われず、内服と水分摂取が可能で、外来で再診・培養結果確認が確実な場合は経口抗菌薬を検討できる。SIRSの有無だけで入院を決めず、妊娠中・小児・免疫抑制・高齢・尿路異常は別枠で評価する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC9",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "重症例、経口摂取不能例、敗血症例では入院と静脈内抗菌薬を考慮する。感染を伴う尿路閉塞・閉塞性腎盂腎炎は緊急の感染源制御を要し、蘇生・抗菌薬と並行して泌尿器科的ドレナージを急ぐが、結石や水腎症の存在だけで一律にドレナージするのではなく、感染・閉塞・臓器障害を総合して判断する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC4",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "抗菌薬開始後おおむね3日目は、安定している症例の経験的治療を再評価し、培養・感受性結果が判明すれば標的治療へ狭域化する目安である。悪化または新たな臓器障害があれば3日を待たず直ちに、閉塞・膿瘍・耐性菌・別診断を再検討し画像・感染源制御を急ぐ。一方、適切な抗菌薬を開始した安定例で、48〜72時間たっても発熱または臨床症状が持続する場合は、追加のCT/MRIなどで合併症を評価する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4",
+            "SRC9"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "management",
+      "title": "管理上の要点",
+      "statements": [
+        {
+          "id": "C20",
+          "text": "感染性尿路閉塞・閉塞性腎盂腎炎では、蘇生と抗菌薬に加えて緊急の尿路減圧・感染源制御を行う。膿瘍、気腫性変化、重症敗血症、または治療反応不良では画像評価と感染源制御を速やかに判断するが、膿瘍のドレナージは閉塞性感染の減圧と同一視せず、部位・大きさ、全身状態、適切な抗菌薬への反応、到達可能性を踏まえて要否を決める。水腎症・結石の存在だけではドレナージ適応を確定しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC4",
+            "SRC9",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "敗血症性ショックでは緊急の敗血症対応として血行動態の監視・蘇生、抗菌薬投与、感染源制御を並行して進める。尿流障害の解除は感染性尿路閉塞がある場合の感染源制御であり、閉塞がなければ一律のドレナージを意味しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "設問の正答④とEscherichia coli",
+      "points": "Escherichia coliはグラム陰性桿菌であり、設問画像④の小型の赤染桿菌という形態と整合する。単純性急性腎盂腎炎ではEscherichia coliが最も多い原因菌であるため、公式正答は④となる。ただし、Gram染色像だけではEscherichia coliと他のグラム陰性桿菌を確定できず、培養・同定が必要である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "Klebsiella属・Proteus属",
+      "points": "Klebsiella属とProteus属も腎盂腎炎の原因となるグラム陰性桿菌だが、単純性急性腎盂腎炎で最も多い原因菌はEscherichia coliである。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "Enterococcus属などのグラム陽性球菌",
+      "points": "Enterococcus属などのグラム陽性球菌は、とくに複雑性腎盂腎炎や特定の患者背景で原因となり得るが、赤染桿菌ではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "設問画像①〜⑤の観察所見と除外",
+      "points": "厚生労働省公開の第120回医師国家試験B問題別冊No. 1を確認すると、①は大型の染色不均一な球状〜短桿状像、②は青染する小型桿菌、③は細胞・球菌様構造が主体、④は多数の小型赤染桿菌、⑤は球菌様の像である。したがって、腎盂腎炎の最多菌E. coli（グラム陰性桿菌）と形態・染色性が整合するのは④で、①・③・⑤は桿菌像でなく、②は赤染ではないため除外する。Gram染色像だけで菌種を確定することはできず、これは設問上の形態判定である。",
+      "sourceIds": [
+        "SRC3",
+        "SRC6",
+        "SRC7",
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "第119回 E-011の選択肢別判定根拠",
+      "points": "公式正答値表で第119回 E-011はe。肋骨脊柱角の叩打診は、患側の肋骨脊柱角を叩打して疼痛を誘発する診察で、EAUが全身性尿路感染症の症状として挙げる肋骨脊柱角痛・圧痛に対応する。aの振水音は胃内の液体・ガス移動をみる所見、bのTraube三角の打診は主に脾濁音・脾腫の評価、cの鼠径リンパ節触診は鼠径部リンパ節病変の評価、dの腹部血管雑音は血管性病変の評価であり、本問の腎盂腎炎を示唆する代表的な腎診察所見ではない。a〜dが他疾患の診察で有用となる場面を否定するものではなく、本問の所見選択としてeが該当するという意味である。",
+      "sourceIds": [
+        "SRC9",
+        "SRC11",
+        "SRC14"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "JAID/JSC感染症治療ガイドライン2015の急性単純性腎盂腎炎（同ガイドラインpp.8-9、軽症・中等症の記載）は、注射薬から経口薬への切替を解熱などの症状寛解後とし、抗菌薬投与期間を合計14日間（AⅠ）としている。ただしこれは2015年版の対象レジメン・患者群における歴史的記載であり、抗菌薬の選択・投与期間を現在の全症例の標準と断定しない。",
+    "第120回医師国家試験の本設問は原因菌の頻度とGram染色形態の対比が主題であり、設問の正誤判定には、単純性急性腎盂腎炎でEscherichia coliが最多であることと、Escherichia coliがグラム陰性桿菌であることが重要である。",
+    "第119回 E-011（2025年）の出題時点ではJAID/JSC 2015とSSC 2021が参照可能な主要資料であり、公式正答はe。2025年のEAUは、旧来の単純性・複雑性分類から局所性・全身性尿路感染症とリスク因子評価へ整理を改めている。SSC 2026は2026年3月23日公開の現行版で、血液培養を可能な限り早く、理想的には抗菌薬前に採取する推奨を維持するが、45分閾値はSSC 2021の記載として区別する。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "JAID/JSC感染症治療ガイドライン2015―尿路感染症・男性性器感染症―",
+      "url": "https://www.kansensho.or.jp/uploads/files/guidelines/guideline_JAID-JSC_2015_urinary-tract.pdf",
+      "publisher": "日本感染症学会・日本化学療法学会",
+      "kind": "guideline",
+      "points": "急性腎盂腎炎の定義、単純性・複雑性の分類、原因菌、症状、尿培養・血液培養、画像検査、治療原則、重症例と尿路ドレナージの要点を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "腎盂腎炎（Pyelonephritis）｜感染症クイック・リファレンス",
+      "url": "https://www.kansensho.or.jp/ref/d32.html",
+      "publisher": "日本感染症学会",
+      "kind": "society",
+      "points": "Escherichia coliが原因菌の大半を占めること、その他の原因菌、感染経路、重症例・閉塞例の入院および泌尿器科的処置の要点を支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Escherichia coli MeSH Descriptor Data",
+      "url": "https://meshb.nlm.nih.gov/record/ui?name=Escherichia+coli",
+      "publisher": "U.S. National Library of Medicine",
+      "kind": "database",
+      "points": "Escherichia coliがグラム陰性の桿菌であることを支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8486643/",
+      "publisher": "Society of Critical Care Medicine / European Society of Intensive Care Medicine",
+      "kind": "guideline",
+      "points": "成人の疑い・可能性・確定敗血症での血液培養、抗菌薬開始を遅らせない条件、感染源制御、敗血症性ショックの初期蘇生・抗菌薬・感染源制御の並行対応を支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "ACR Appropriateness Criteria® Acute Pyelonephritis: 2022 Update",
+      "url": "https://acsearch.acr.org/docs/69489/narrative/",
+      "publisher": "American College of Radiology",
+      "kind": "guideline",
+      "points": "単純例では画像をroutineに行わず、高齢、妊娠、糖尿病、免疫抑制、結石・閉塞、治療反応不良などの高リスク例で画像選択を検討する枠組みを支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "第120回医師国家試験問題冊子 B問題",
+      "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp260424-01b_01.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "問題18が『急性腎盂腎炎の原因菌で最も多いのはどれか』で、Gram染色標本（別冊No.1①〜⑤）を参照することを確認できる。"
+    },
+    {
+      "id": "SRC7",
+      "title": "第120回医師国家試験 別冊B（No.1）",
+      "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp260424-01b_02.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "別冊BのNo.1、B問題18に対応する①〜⑤のGram染色画像を直接確認できる。"
+    },
+    {
+      "id": "SRC8",
+      "title": "第120回医師国家試験 正答値表",
+      "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken01/dl/seitou.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "B問題18の公式正答がd（④）であることを確認できる。"
+    },
+    {
+      "id": "SRC9",
+      "title": "EAU Guidelines on Urological Infections 2025",
+      "url": "https://uroweb.org/guidelines/urological-infections/chapter/the-guideline",
+      "publisher": "European Association of Urology",
+      "kind": "guideline",
+      "points": "腎盂腎炎の尿培養、閉塞性腎盂腎炎の迅速な画像評価、妊娠中の超音波・MRI、腎実質移行性の乏しい膀胱炎薬の腎盂腎炎への不適、全身性尿路感染症の画像・入院・治療原則を支持する。"
+    },
+    {
+      "id": "SRC10",
+      "title": "Acute Pyelonephritis in Adults: Rapid Evidence Review",
+      "url": "https://www.aafp.org/pubs/afp/issues/2020/0801/p173.html",
+      "publisher": "American Family Physician",
+      "kind": "review",
+      "points": "発熱が常にあるわけではないこと、免疫抑制などの高リスク背景、腎組織濃度が不十分なnitrofurantoin・fosfomycinを腎盂腎炎に用いないこと、外来適応と画像選択の条件を支持する。"
+    },
+    {
+      "id": "SRC11",
+      "title": "第119回 医師国家試験 正答値表",
+      "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp250428-01seitou.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "第119回 E問題11（E011）の公式正答がeであることを確認できる。"
+    },
+    {
+      "id": "SRC12",
+      "title": "New classification of UTIs: from uncomplicated/complicated to localised/systemic UTIs",
+      "url": "https://uroweb.org/news/new-classification-of-utis-from-uncomplicated-complicated-to-localised/systemic-utis",
+      "publisher": "European Association of Urology",
+      "kind": "guideline",
+      "points": "EAUの分類改訂として、単純性・複雑性を用いず、局所性尿路感染症と全身性尿路感染症に分け、両者に重症化・治療失敗のリスク因子を付加的に評価する枠組みを支持する。"
+    },
+    {
+      "id": "SRC13",
+      "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026",
+      "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026",
+      "publisher": "Society of Critical Care Medicine / European Society of Intensive Care Medicine",
+      "kind": "guideline",
+      "points": "2026年版SSCの公開推奨ページ。成人の可能性・疑い・確定敗血症または敗血症性ショックでは血液培養をできるだけ早く、理想的には抗菌薬投与前に採取することを支持する。"
+    },
+    {
+      "id": "SRC14",
+      "title": "第119回 医師国家試験 E問題冊子",
+      "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp250428-01e_01.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "E問題11が『腎盂腎炎の診察に有用なのはどれか』で、a振水音の聴診、b Traube三角の打診、c鼠径リンパ節の触診、d腹部血管雑音の聴診、e肋骨脊柱角の叩打診という選択肢であることを確認できる。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-10",
+  "verificationState": "AI調査（出典つき文単位データ）"
+}

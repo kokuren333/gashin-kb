@@ -1,0 +1,498 @@
+{
+  "conceptId": "chronic-kidney-disease-management",
+  "nameJa": "慢性腎臓病の管理",
+  "nameEn": "Chronic Kidney Disease Management",
+  "questionIds": [
+    "medical-117-F-039",
+    "medical-117-F-045"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "慢性腎臓病（CKD）は、腎障害または腎機能低下が3か月を超えて持続し、健康に影響を及ぼす状態と定義される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "診断は、GFR 60 mL/min/1.73m2未満、または尿蛋白0.15 g/gCr以上（アルブミン尿30 mg/gCr以上）などの腎障害所見のいずれかが3か月を超えて持続することで行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "重症度は原因（Cause）・GFR区分（G1〜G5）・アルブミン尿区分（A1〜A3）を組み合わせたCGA分類で評価する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "疫学",
+      "statements": [
+        {
+          "id": "C4",
+          "text": "日本のCKD患者は約1,330万人、成人の約12.9％と推計されている[?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "日本の透析導入の主要な原疾患は糖尿病性腎臓病、高血圧性腎硬化症、慢性糸球体腎炎である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態生理",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "CKDの進行の中心機序はネフロンの不可逆的な喪失と、残存ネフロンの代償性過剰濾過によるさらなる障害である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "蛋白尿・アルブミン尿は末期腎不全への進行、心血管イベント、全死亡の独立した危険因子である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "糖尿病性腎臓病では長期の高血糖による糸球体過剰濾過や基底膜肥厚などが進行し、アルブミン尿の出現とGFRの低下をきたす。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "高血圧性腎硬化症では長期の高血圧による腎細動脈硬化で腎機能が緩徐に低下し、蛋白尿は比較的少量にとどまることが多い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症状",
+      "statements": [
+        {
+          "id": "C10",
+          "text": "CKDはかなり進行するまで無症状のことが多く、健診での蛋白尿やeGFR低下を契機に発見されることが多い。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "進行すると浮腫、労作時呼吸困難、全身倦怠感などがみられ、体液過剰、腎性貧血、心不全の合併を反映する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断・重症度評価",
+      "statements": [
+        {
+          "id": "C12",
+          "text": "腎機能は血清クレアチニン単独ではなく、年齢・性別・血清クレアチニンから日本人向け推算式（JSN eGFRcr）で求めたeGFRで評価する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "GFR区分はG1が90以上、G2が60〜89、G3aが45〜59、G3bが30〜44、G4が15〜29、G5が15未満（mL/min/1.73m2）である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "蛋白尿区分は尿蛋白/クレアチニン比でA1が0.15 g/gCr未満、A2が0.15〜0.49、A3が0.50以上であり、糖尿病では尿アルブミン/クレアチニン比（A1：30未満、A2：30〜299、A3：300以上 mg/gCr）を用いる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "異常所見は再検査で確認し、eGFR 30未満、高度蛋白尿（A3）、急速な腎機能悪化などがあれば腎臓専門医・専門医療機関へ紹介する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療・管理",
+      "statements": [
+        {
+          "id": "C16",
+          "text": "食塩摂取制限は、日本のガイドラインでは6 g/日未満、KDIGO 2024では食塩5 g/日未満（ナトリウム2 g/日未満）が推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "蛋白質摂取はCKD G3〜G5で0.8 g/kg/日が目安とされ、日本ではG3aで0.8〜1.0、G3b以降で0.6〜0.8 g/kg標準体重/日とされる。制限する際は必要エネルギー摂取量を維持し、低栄養やサルコペニアを避ける。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "喫煙はCKD進行と心血管イベントの独立した危険因子であり、CKD患者には禁煙を強く勧める。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "肥満はCKD進行の危険因子であり、BMI 25未満を目標とした減量と、週150分以上の中等度身体活動が推奨される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "降圧目標はKDIGO 2024では忍容性があれば収縮期血圧120 mmHg未満とされ、標準化された診察室血圧測定で評価する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "アルブミン尿を伴うCKDではACE阻害薬またはARBなどのRA系阻害薬を用い、ACE阻害薬・ARB・直接レニン阻害薬の併用は避ける。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "SGLT2阻害薬は、2型糖尿病合併CKDでeGFR 20以上の場合、またはeGFR 20以上で尿アルブミン/クレアチニン比200 mg/g以上もしくは心不全合併の場合に推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "2型糖尿病合併CKDで最大耐用量のRA系阻害薬を用いてもアルブミン尿が残存し、血清カリウムが正常な場合、非ステロイド型ミネラルコルチコイド受容体拮抗薬フィネレノンの追加が検討される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "50歳以上の非透析CKD成人には、スタチンまたはスタチンとエゼチミブの併用による脂質管理が推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "浮腫・肺うっ血・呼吸困難などのうっ血を伴う心不全では、ループ利尿薬の静注が第一選択であり、速やかな除水が症状改善につながる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "高カリウム血症ではカリウムを含む輸液やカリウム保持性薬剤を避け、原因薬の見直しと、利尿などによるカリウム排泄の促進やカリウム降下薬による管理を行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "腎性貧血の主因はエリスロポエチン産生低下であり、鉄欠乏を是正したうえで赤血球造血刺激因子製剤を用い、ヘモグロビン目標は10〜11.5 g/dLとし、11.5 g/dLを超える目標設定は避ける。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "CKDに伴う骨・ミネラル代謝異常（CKD-MBD）では、G3a以降、血清カルシウム・リン・副甲状腺ホルモン・ビタミンDを定期的に評価し、高リン血症や二次性副甲状腺機能亢進症を管理する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "NSAIDs・RA系阻害薬・利尿薬の3剤併用（トリプルワミー）は急性腎障害の危険を高めるため、体調不良時（シックデイ）にはこれらの薬剤の一時休薬を検討する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prognosis",
+      "title": "予後・腎代替療法",
+      "statements": [
+        {
+          "id": "C30",
+          "text": "CKD患者では心血管死のリスクが高く、eGFRの低下と蛋白尿・アルブミン尿の増加の双方が予後を悪化させる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "透析導入はeGFRの数値のみで決めず、尿毒症症状、体液過剰、電解質・酸塩基異常などと合わせて判断し、日本ではeGFR 15未満で腎不全症状が保存的治療で改善しない場合に導入を考慮する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "CKDは腎障害・腎機能低下が3か月を超えて持続する慢性の状態であるのに対し、AKIは数日〜数週間での急速な腎機能悪化であり、原因除去で回復しうる。CKDにAKIが重なると進行が加速するため、両者の鑑別とAKIの予防が重要である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "CKDと急性腎障害（AKI）"
+    },
+    {
+      "points": "ネフローゼ症候群は高度蛋白尿（3.5 g/日以上）・低アルブミン血症・浮腫・脂質異常を呈する症候群で、CKDの原因にも経過中の病態にもなりうる。CKDの管理は進行抑制が中心だが、ネフローゼ症候群では原疾患の免疫抑制療法などが別途検討される。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "CKDとネフローゼ症候群"
+    },
+    {
+      "points": "糖尿病性腎臓病はアルブミン尿が先行し高度蛋白尿を呈しやすく進行が比較的速いのに対し、高血圧性腎硬化症は長年の高血圧による緩徐な機能低下で蛋白尿は少量にとどまることが多い。両者とも血圧・血糖管理とRA系阻害薬が管理の軸になる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "糖尿病性腎臓病と高血圧性腎硬化症"
+    },
+    {
+      "points": "RA系阻害薬は輸出細動脈拡張により糸球体内圧を下げ蛋白尿を減らすのに対し、SGLT2阻害薬は輸入細動脈収縮（尿細管糸球体フィードバック）により糸球体過剰濾過を是正する。両者は併用で相加的な腎保護・心保護効果が期待される。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "RA系阻害薬とSGLT2阻害薬"
+    },
+    {
+      "points": "ループ利尿薬はヘンレ係蹄上行脚に作用し強力な利尿効果をもち、腎機能低下例やうっ血の強い場合の第一選択である。サイアザイド系利尿薬は遠位尿細管に作用し、eGFR低下例では単独の効果が減弱する。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "ループ利尿薬とサイアザイド系利尿薬"
+    },
+    {
+      "points": "低アルブミン血症・浮腫があっても、アルブミン製剤の投与はうっ血の根本治療にはならず、体液過剰・肺うっ血を伴う場合はループ利尿薬による除水が優先される。アルブミン製剤は循環血漿量の補充が目的の限られた場面で用いられる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "アルブミン製剤とループ利尿薬（浮腫の治療）"
+    },
+    {
+      "points": "腎性貧血の慢性期管理は鉄補充と赤血球造血刺激因子製剤が中心であり、輸血は一過性の対症療法にすぎない。血行動態が安定した入院患者ではHb 7 g/dL未満を目安とする制限的輸血戦略が推奨され、Hb 8.6 g/dLでの安易な輸血は体液過剰を悪化させうる。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5"
+      ],
+      "topic": "赤血球輸血とESA・鉄剤（腎性貧血）"
+    },
+    {
+      "points": "新鮮凍結血漿は臨床的に有意な出血を伴う凝固異常など限られた適応にのみ用い、出血のない凝固異常の是正や低アルブミン血症・循環血漿量補充には用いない。ワルファリン効果の是正にはビタミンKやプロトロンビン複合体製剤が用いられる。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "新鮮凍結血漿とビタミンK・プロトロンビン複合体製剤"
+    },
+    {
+      "points": "日本のガイドラインは食塩6 g/日未満を推奨するのに対し、KDIGO 2024は食塩5 g/日未満（ナトリウム2 g/日未満）を提案している。いずれも減塩が血圧低下と蛋白尿減少に有用である点では一致する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "食塩制限：日本6 g/日未満とKDIGO 5 g/日未満"
+    },
+    {
+      "points": "過剰な蛋白質摂取は腎機能低下を加速させるため制限するが、エネルギー摂取が不足すると低栄養・サルコペニアを招く。蛋白質制限は必要エネルギー量を維持し、管理栄養士を含む医療チームの管理のもとで行う。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "蛋白質制限とエネルギー確保"
+    },
+    {
+      "points": "KDIGO 2024は忍容性があれば収縮期血圧120 mmHg未満を目標とするのに対し、日本では130/80 mmHg未満が目安とされることが多い[?]。高齢者やフレイル例では過度の降圧による転倒・腎機能悪化に注意し、個別化する。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "降圧目標：KDIGO収縮期120 mmHg未満と日本の130/80 mmHg目安[?]"
+    },
+    {
+      "points": "血液透析は施設で週3回程度の通院治療、腹膜透析は在宅で連日行う治療、腎移植は生体・死体腎による根治的治療である。いずれも末期腎不全の腎代替療法であり、eGFR低下の早期からモダリティ教育とアクセス準備を行う。",
+      "sourceIds": [
+        "SRC2",
+        "SRC7"
+      ],
+      "topic": "血液透析と腹膜透析と腎移植"
+    },
+    {
+      "points": "腎性貧血はエリスロポエチン産生低下が主因で正球性正色素性貧血を呈するのに対し、鉄欠乏性貧血は小球性低色素性でフェリチン・トランスフェリン飽和度が低下する。CKDでは両者が合併しやすく、ESA開始前に鉄欠乏の是正が必要である。",
+      "sourceIds": [
+        "SRC5"
+      ],
+      "topic": "腎性貧血と鉄欠乏性貧血"
+    },
+    {
+      "points": "血清カリウム6.5 mEq/L以上や心電図変化を伴う高カリウム血症は緊急対応を要するが、軽度〜中等度の慢性高カリウム血症では食事指導、原因薬の見直し、利尿薬やカリウム吸着薬・カリウム降下薬による管理を行う。カリウムを含む輸液は高カリウム血症例では避ける。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "高カリウム血症の緊急対応と慢性期管理"
+    },
+    {
+      "points": "eGFRcrは血清クレアチニンに基づく推算式で、筋肉量の極端な増減や浮腫では精度が落ちる。シスタチンC併用式（eGFRcr-cys）はクレアチニンが信頼できない場合や判断に精度を要する場合に用いる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "eGFRcrとeGFRcys"
+    }
+  ],
+  "eraConsiderations": [
+    "第117回医師国家試験は2023年2月に実施され、当時の現行ガイドラインは日本腎臓学会「エビデンスに基づくCKD診療ガイドライン2023」であった。",
+    "KDIGO 2024 CKDガイドラインは2024年3月に刊行され試験後の改訂であり、SGLT2阻害薬・フィネレノン・GLP-1受容体作動薬の位置づけが強化され、収縮期血圧120 mmHg未満の目標が示された。",
+    "KDIGO貧血ガイドラインは2026年に改訂され、ESA治療時のヘモグロビン目標は11.5 g/dL未満とされ、HIF-PH阻害薬よりESAが第一選択とされた。",
+    "心不全診療ガイドラインは2025年に全面改訂され、うっ血に対するループ利尿薬静注の第一選択の位置づけは維持された一方、カルペリチドのルーチン使用は推奨されなくなった。",
+    "eGFR推算式は日本では日本腎臓学会式が用いられ、KDIGO 2024は人種項を含まないCKD-EPI 2021式を採用している。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Essential points from evidence-based clinical practice guideline for chronic kidney disease 2023",
+      "url": "https://link.springer.com/article/10.1007/s10157-024-02497-4",
+      "publisher": "日本腎臓学会（Clinical and Experimental Nephrology, Springer）",
+      "kind": "guideline",
+      "points": "CKDの定義（3か月超の持続、GFR 60未満、蛋白尿0.15 g/gCr以上）、CGA分類、JSN eGFR推算式、食塩6 g/日未満、蛋白質制限の目安、禁煙、シックデイ・トリプルワミー、専門医紹介基準を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
+      "url": "https://www.kidney-international.org/article/S0085-2538(23)00766-4/fulltext",
+      "publisher": "Kidney Disease: Improving Global Outcomes（Kidney International）",
+      "kind": "guideline",
+      "points": "CKDの定義・CGA分類、eGFRcrとeGFRcr-cys、食塩5 g/日未満、蛋白質0.8 g/kg/日、運動150分/週、収縮期血圧120 mmHg未満、RA系阻害薬、SGLT2阻害薬、フィネレノン、スタチン、高カリウム血症管理、CKD-MBDを支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "2025年改訂版 心不全診療ガイドライン",
+      "url": "https://j-circ.or.jp/cms/wp-content/uploads/2025/03/JCS2025_Kato.pdf",
+      "publisher": "日本循環器学会・日本心不全学会",
+      "kind": "guideline",
+      "points": "うっ血を伴う心不全に対するループ利尿薬静注の第一選択、心不全の定義・分類、CKDをステージAの危険因子とすること、体液過剰の管理を支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Red Blood Cell Transfusion: 2023 AABB International Guidelines",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37824153/",
+      "publisher": "Association for the Advancement of Blood & Biotherapies（JAMA）",
+      "kind": "guideline",
+      "points": "血行動態が安定した入院成人ではHb 7 g/dL未満を目安とする制限的赤血球輸血戦略を支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "KDIGO 2026 Clinical Practice Guideline for the Management of Anemia in CKD: Key Takeaways for Healthcare Professionals",
+      "url": "https://kdigo.org/wp-content/uploads/2026/03/KDIGO-2026-Anemia-Guideline-Key-Takeaways-for-HCPs.pdf",
+      "publisher": "Kidney Disease: Improving Global Outcomes",
+      "kind": "guideline",
+      "points": "貧血の診断基準（男性Hb 13未満、女性12未満 g/dL）、ESAのヘモグロビン目標11.5 g/dL未満、ESA第一選択、鉄欠乏の是正を支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Blood transfusion (NG24): Fresh frozen plasma transfusion",
+      "url": "https://www.nice.org.uk/guidance/ng24/chapter/Fresh-frozen-plasma-transfusion",
+      "publisher": "National Institute for Health and Care Excellence（NICE）",
+      "kind": "guideline",
+      "points": "新鮮凍結血漿は臨床的に有意な出血を伴う凝固異常に限って検討し、出血のない凝固異常の是正やビタミンK拮抗薬の reversal には用いないことを支持する。"
+    },
+    {
+      "id": "SRC7",
+      "title": "維持透析関連のガイドライン（透析導入基準・CKD-MBD管理目標）",
+      "url": "https://www.touseki-ikai.or.jp/htm/05_publish/dld_doc_public/30-3/30-3_387.pdf",
+      "publisher": "日本透析医会（日本透析医会雑誌 Vol.30 No.3）",
+      "kind": "society",
+      "points": "日本透析医学会2013年の透析導入基準（eGFR 15未満で腎不全症状が保存的治療で改善しない場合に導入）およびCKD-MBD管理目標値を支持する。"
+    }
+  ],
+  "researchedBy": "Muse survey (wave37)",
+  "researchedAt": "",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

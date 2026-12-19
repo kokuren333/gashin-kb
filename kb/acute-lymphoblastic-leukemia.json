@@ -1,0 +1,506 @@
+{
+  "conceptId": "acute-lymphoblastic-leukemia",
+  "nameJa": "急性リンパ性白血病",
+  "nameEn": "Acute lymphoblastic leukemia",
+  "questionIds": [
+    "medical-111-I-042",
+    "medical-112-E-041",
+    "medical-113-D-054",
+    "medical-118-A-015",
+    "medical-119-D-040"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・病態",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "急性リンパ芽球性白血病（ALL）は、B細胞またはT細胞系前駆細胞由来の腫瘍であり、リンパ芽球が骨髄または髄外組織に蓄積する疾患である。骨髄浸潤が主体の場合をALL、骨髄浸潤が少なく腫瘤形成が主体の場合をリンパ芽球性リンパ腫（LBL）と呼ぶ。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC11",
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "日本血液学会ガイドライン第3.1版（WHO分類2017準拠）では、骨髄中の細胞がリンパ芽球と同定され、骨髄浸潤が主体である場合、リンパ芽球が一般に25％以上でALLと診断する目安とされる。腫瘤形成が主体で骨髄リンパ芽球が少ない場合はLBLとして扱う。この25％は第3.1版に基づく一般的な区分の目安であり、WHO第5版、ICC 2022、各治療プロトコールの病型定義・遺伝子異常別基準と機械的に互換ではない。ALLとLBLの境界は必ずしも明瞭ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC11",
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "白血病細胞による正常造血の抑制により、貧血、血小板減少、好中球減少または感染症を来し、発熱、倦怠感、出血傾向、紫斑、骨痛などを呈する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "疫学",
+      "statements": [
+        {
+          "id": "C4",
+          "text": "ALLは小児で最も多い悪性腫瘍であり、発症率は1〜4歳に明瞭なピークを示す。したがって3歳児の発熱・骨痛と血球減少はALLを重要な鑑別に含める。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "ALLは小児に多いが成人にも発症し、成人では小児より一般に予後不良である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症状・検査所見",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "発熱、倦怠感、貧血症状、紫斑・出血、反復感染、リンパ節腫脹、肝脾腫、骨痛または関節痛がみられる。骨痛のみが先行し、感染症や整形外科疾患として扱われることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC13"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "末梢血白血球数は増加、正常、または減少のいずれもあり得るため、白血球数だけではALLを否定できない。貧血と血小板減少に加え、末梢血または骨髄中の芽球が診断の手掛かりとなる。末梢血分画に芽球の記載がなくても、好中球絶対数低下、血小板減少、骨髄の芽球様細胞があれば急性白血病を支持し得る。正常な下肢単純X線、肝脾腫やリンパ節腫脹の欠如は急性白血病の除外所見ではない。112-E-041および118-A-015の提示図からは急性白血病までは支持できるが、形態だけでALLの系統までは確定できない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC13"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "111-I-042および113-D-054の骨髄塗抹像では、細胞質に乏しく核が細胞の大半を占める芽球様細胞が多数みられる。111-I-042では芽球様形態とMPO陰性が選択肢中のALLを支持するが、形態とMPO陰性だけで系統や病型を確定してはならない。113-D-054ではCD19陽性・TdT陽性が前駆B細胞系を支持するが、免疫表現型・遺伝学的検査を含めて判断する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC14"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "112-E-041および118-A-015の骨髄塗抹像は、同一視野の中央に細胞質が乏しく核の占める割合が大きい芽球様細胞を5個認める所見として読影できる。提示画像からALLの系統を確定するのではなく、血球減少と合わせて急性白血病を疑い、骨髄検査・フローサイトメトリーへ進む。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "119-D-040の脊椎側面像では胸腰椎の複数椎体に椎体高低下を伴う圧迫変形がみられ、小児ALLでは治療前から椎体圧迫骨折様変化がみられ得る。ただし、貧血、血小板減少、末梢血芽球11％がある場合、末梢血芽球割合を骨髄の診断閾値に代用せず、基礎疾患の確定を目的とする骨髄検査を行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC13"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "骨痛があり、単純X線で異常を認めなくても、血球減少や芽球出現を伴えば骨髄疾患を疑い、骨髄検査を行う。単純X線は骨髄炎や白血病性骨病変の早期に正常となり得るため、正常所見だけで骨髄疾患を除外しない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC13",
+            "SRC16"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断",
+      "statements": [
+        {
+          "id": "C12",
+          "text": "診断には末梢血・骨髄の形態学的評価、フローサイトメトリーによる免疫表現型、染色体・遺伝子検査を組み合わせる。骨髄検査は基礎疾患の確定診断に有用であり、119-D-040では貧血、血小板減少、末梢血芽球を背景に脊椎画像所見だけでなく骨髄検査を優先する。ただし、進行する筋力低下、感覚障害、膀胱直腸障害などから脊髄・馬尾圧迫が疑われる場合は、骨髄検査の結果を待たず、緊急の脊椎MRIなど画像評価を行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC16"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "前駆B細胞性ALLでは、CD19、CD10、CD34、核内TdTなどが発現し得る。CD19陽性、CD20陰性、CD33陰性、TdT陽性、ペルオキシダーゼ陰性という組合せは、成熟B細胞腫瘍や骨髄系白血病より前駆B細胞性ALLに合致するが、CD19とTdTの陽性だけではB系統を確定できない。CD19の発現強度、CD10、CD79a、PAX5など他のB系マーカー、細胞質または表面CD3、骨髄系マーカー、遺伝学的所見を総合し、混合表現型急性白血病も検討する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC14"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "T細胞性ALLではCD2、細胞質または表面CD3、CD7、CD34、TdTなどが発現し得る。T-ALLとB-ALLは免疫表現型が異なるが、初発Ph陰性成人ALLでは現行日本血液学会ガイドライン上、両者を別個の治療体系に分ける根拠は確立していない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "ALLでは通常、ペルオキシダーゼ染色は陰性である。ペルオキシダーゼ陰性だけで確定せず、MPO陰性AMLもあり得るため、形態、免疫表現型、染色体・遺伝子所見を総合して診断する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "Ph染色体またはBCR::ABL1融合遺伝子の有無は、予後評価と治療選択に重要であり、フローサイトメトリーに加えて染色体検査、FISHまたは分子検査で評価する。通常核型が正常でも、低レベルまたは潜在性のBCR::ABL1融合を完全には除外できない。BCR::ABL1陽性例では、初発B-ALLとCMLリンパ芽球性急性転化の鑑別のため、CMLの既往、慢性期を示す白血球増多・顆粒球系分化・脾腫、非芽球系細胞におけるBCR::ABL1の有無などを確認する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC6",
+            "SRC14"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C17",
+          "text": "初回治療は、寛解導入療法、寛解後療法（地固め療法・維持療法）を組み合わせた多剤併用化学療法が主体であり、中枢神経系再発予防を含む。適用するレジメンと治療強度は、Ph/BCR::ABL1、年齢、臓器機能、全身状態、併存症、治療プロトコールの適格性で決める。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "成人Ph陽性ALLでは、寛解導入にTKIを含む治療が推奨される。65歳以上ではTKI＋ステロイドによる寛解導入が推奨され、可能なら減弱化学療法を地固め・維持に加えるが、年齢だけで一律に決めず、臓器機能、全身状態、併存症、分子学的反応および忍容性に応じて治療計画を調整する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "Ph陰性ALLでは、日本血液学会ガイドライン第3.1版の成人初発Ph陰性ALLに関する推奨として、思春期・若年成人では小児型レジメン、成人では成人型レジメンを基本に検討する。『おおむね40歳まで』と『40〜64歳』は単独の年齢閾値ではなく、臓器機能、全身状態、併存症、レジメン適格性を含めて治療強度を決める。65歳以上または強力治療不適格例は、減弱化学療法や支持療法を含む別の治療計画として扱う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "成人ALLでは、中枢神経系再発予防のため、各レジメンに応じて抗腫瘍薬の髄腔内投与と大量メトトレキサートまたは大量シタラビンを用いる。診断時に中枢神経浸潤がある患者では、単なる予防ではなく、髄液所見・神経症状・使用レジメンに応じた治療を行う。頭部照射は全例に行うものではなく、中枢神経病変、高リスク所見、既往治療および施設プロトコールに基づき限定的に検討する。血小板減少や凝固異常がある患者の診断目的腰椎穿刺は、出血リスクの評価と必要な補正を行ったうえで実施する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "第一寛解期に同種造血幹細胞移植を行わないALLでは、Ph陰性例・Ph陽性例とも維持療法が推奨される。Ph陽性例ではTKIを長期使用し、同種移植を行わない場合に治療開始から5年以上の継続が推奨されるが、5年は一律の終了時点ではなく、該当するガイドラインCQの治療計画、忍容性、MRDなどの分子学的反応を評価しながら継続を判断する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "再発・難治性B-ALLでは、CD19陽性ならブリナツモマブ、CD22陽性ならイノツズマブ オゾガマイシンが治療選択肢となるが、適応は抗原陽性だけで決まらず、再発・難治性という病期、前治療歴、年齢、全身状態、製品電子添文の対象条件を満たす必要がある。イノツズマブ後に同種移植を計画する場合は、肝類洞閉塞症候群／静脈閉塞性疾患のリスクを含む移植前リスクを考慮する。国内承認のチサゲンレクルユーセルは、投与時25歳以下の再発または難治性CD19陽性B細胞性ALLを対象とする製品適応の範囲で検討し、製品の電子添文上の条件を確認する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC15"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prognosis",
+      "title": "予後",
+      "statements": [
+        {
+          "id": "C23",
+          "text": "予後因子には年齢、初診時白血球数、染色体・遺伝子異常、Ph/BCR::ABL1、KMT2A再構成、低二倍体、複雑核型などがあり、治療中のMRDも重要な予後因子である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "小児ALLの5年生存率は近年大きく改善し、米国NCI PDQでは15歳未満で約90％とされるが、治療成績は病型、リスク群、治療プロトコール、地域により異なる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "鑑別診断に必要な要点",
+      "statements": [
+        {
+          "id": "C25",
+          "text": "骨髄中の芽球増加と貧血・血小板減少を認める場合、感染症、骨腫瘍、再生不良性貧血、血球貪食性リンパ組織球症などとの鑑別が必要であり、骨髄塗抹、フローサイトメトリー、染色体・遺伝子検査で評価する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC5"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "急性骨髄性白血病・急性前骨髄球性白血病",
+      "points": "AMLは骨髄系腫瘍であるが、すべてのAMLに一律の骨髄芽球閾値と特定の免疫マーカー要件があるわけではない。疾患を定義する遺伝子異常を持つAMLでは、分類体系・病型により芽球閾値の扱いが異なる。APLでは異常前骨髄球、アウエル小体、CD13/CD33陽性、HLA-DR/CD34陰性、ペルオキシダーゼ強陽性が典型で、PML::RARAまたはt(15;17)の確認が重要である。MPO陰性はALLを支持し得るが、MPO陰性AMLを除外しない。",
+      "sourceIds": [
+        "SRC5",
+        "SRC14"
+      ]
+    },
+    {
+      "topic": "慢性骨髄性白血病",
+      "points": "CMLはBCR::ABL1融合遺伝子を特徴とし、慢性期には白血球・血小板増加、顆粒球系の分化異常、しばしば脾腫を認める。CMLのリンパ芽球性急性転化は初発B-ALLに似ることがあり、通常核型が正常でも潜在性BCR::ABL1を除外できない。CMLの既往・慢性期を示す所見や、非芽球系細胞における融合の有無が鑑別に役立つ。",
+      "sourceIds": [
+        "SRC6",
+        "SRC14"
+      ]
+    },
+    {
+      "topic": "慢性リンパ性白血病",
+      "points": "CLLは成熟B細胞性腫瘍で、慢性経過、持続性リンパ球増加、リンパ節腫脹などを示し、末梢血では成熟小型リンパ球像が主体となる。核が細胞の大半を占める未熟な芽球様細胞像はCLLの典型像ではなく、TdTなどの未熟性マーカーや他のB系マーカーを含めて前駆B-ALLと鑑別する。",
+      "sourceIds": [
+        "SRC7",
+        "SRC3",
+        "SRC14"
+      ]
+    },
+    {
+      "topic": "成人T細胞白血病・リンパ腫",
+      "points": "ATLはHTLV-1関連の成熟T細胞性腫瘍で、成人に発症し、リンパ節腫脹、皮膚病変、高カルシウム血症などを呈し得る。末梢血では花弁状・分葉状核を持つ成熟T細胞がみられ得る。前駆細胞性ALLの芽球様細胞像やTdT陽性所見とは病態・形態・免疫表現型が異なる。",
+      "sourceIds": [
+        "SRC8",
+        "SRC14"
+      ]
+    },
+    {
+      "topic": "骨髄炎",
+      "points": "骨髄炎は感染性骨疾患で、局所疼痛、発熱、炎症反応上昇、画像または培養所見が診断に寄与する。ただし早期には単純X線が正常なことがある。両下肢痛、貧血・血小板減少、芽球出現を伴う場合は骨髄炎単独では説明しにくく、骨髄の芽球様細胞と血球減少を重視して急性白血病を疑う。",
+      "sourceIds": [
+        "SRC3",
+        "SRC13",
+        "SRC16"
+      ]
+    },
+    {
+      "topic": "骨肉腫",
+      "points": "骨肉腫は骨形成性悪性骨腫瘍で、通常は局所骨痛・腫脹と画像上の骨病変が中心となる。多系統の血球減少や末梢血芽球は典型的ではなく、骨髄所見がALLとの鑑別に有用である。",
+      "sourceIds": [
+        "SRC9",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "再生不良性貧血",
+      "points": "再生不良性貧血は骨髄低形成による汎血球減少を来すが、白血病芽球の増加を特徴としない。芽球増加を伴う汎血球減少ではALLなど急性白血病を優先して評価する。",
+      "sourceIds": [
+        "SRC5",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "血球貪食性リンパ組織球症（HLH）",
+      "points": "HLHは発熱、脾腫、血球減少、高フェリチン血症などを示す過剰炎症症候群であり、骨髄で血球貪食像を認めることがある。しかし骨髄の血球貪食像の有無だけでHLHを診断・除外できず、悪性腫瘍関連HLHもある。ALLではリンパ芽球の増加と免疫表現型・遺伝学的異常の評価が診断の中心となる。",
+      "sourceIds": [
+        "SRC10",
+        "SRC1",
+        "SRC14"
+      ]
+    },
+    {
+      "topic": "腰椎MRI・脳脊髄液検査・骨シンチグラフィ・骨塩定量",
+      "points": "腰痛や椎体圧痛があっても、貧血、血小板減少、末梢血芽球があれば基礎疾患として急性白血病を疑い、基礎疾患の確定を目的とする骨髄検査を優先する。ただし進行する筋力低下、感覚障害、膀胱直腸障害などで脊髄・馬尾圧迫が疑われる場合は、骨髄検査を待たず緊急MRIなどを行う。脳脊髄液検査は中枢神経浸潤評価・再発予防の文脈で行い、骨シンチグラフィや骨塩定量検査はALLの確定診断検査ではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3",
+        "SRC16"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第111〜120回（2017〜2026年頃）の出題では、ALLの基本診断は形態、MPO、免疫表現型、骨髄検査を中心とする従来の枠組みで解答可能である。提示された骨髄塗抹像は芽球様細胞の存在を示すが、形態だけでB系・T系やALLの病型を確定しない。",
+    "日本血液学会の2018年版補訂版、2023年版、第3.1版（2024年版）へと更新され、2024年版ではALL/LBLの総論、Ph陽性ALLへのTKI、MRD、CNS再発予防、再発B-ALLへの二重特異性抗体・CAR-Tなどが整理されている。治療に関する本文の『現行』は、調査で詳細本文を確認できた第3.1版（2024年版）の推奨を指す。",
+    "日本血液学会公式ページには造血器腫瘍診療ガイドライン第4版（2026年版、2026年10月10日発行）の掲載が確認できるが、調査時点ではALL章の公開Web本文を取得できなかったため、年齢境界、TKI継続期間、照射適応、CAR-T適格性などの詳細治療推奨は第4版に置き換えず、第3.1版および確認できた電子添文情報に限定した。",
+    "WHO分類2017に基づく第3.1版では、ALL/LBLを同一疾患スペクトラムとして扱い、骨髄中リンパ芽球25％以上をALLの一般的な目安としている。この目安はリンパ芽球と同定された細胞を対象とし、骨髄浸潤主体のALLと腫瘤主体のLBLの区分に用いる。ICC 2022およびWHO第5版では遺伝子異常を重視した病型定義が整理されており、25％閾値をすべての新分類・治療プロトコールへ機械的に適用しない。",
+    "小児ALLの治療成績は2017年頃よりさらに改善しているが、出題問題の正誤判定に必要なのは、発熱・骨痛・血球減少・芽球出現時に急性白血病を疑い、骨髄検査と免疫表現型で確定するという基本事項である。小児ALLでは治療前の椎体圧迫変形が初発所見となり得るため、単純X線の異常または正常だけで白血病を除外しない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "造血器腫瘍診療ガイドライン 第3.1版（2024年版） 急性リンパ芽球性白血病／リンパ芽球性リンパ腫（ALL/LBL）",
+      "url": "https://www.jshem.or.jp/gui-hemali/1_3.html",
+      "publisher": "日本血液学会",
+      "kind": "guideline",
+      "points": "ALL/LBLの定義、骨髄芽球25％の一般的目安、免疫表現型、Ph陽性・陰性ALLの治療、CNS再発予防、MRD、移植、維持療法、再発治療を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "造血器腫瘍診療ガイドラインの版履歴・公式掲載ページ",
+      "url": "https://www.jshem.or.jp/medical/clinical-guideline",
+      "publisher": "日本血液学会",
+      "kind": "society",
+      "points": "2026年版、2024年版、2023年版、2020年版などの発行日と版の変遷を支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Adult Acute Lymphoblastic Leukemia Treatment (PDQ®)",
+      "url": "https://www.cancer.gov/types/leukemia/hp/adult-all-treatment-pdq",
+      "publisher": "National Cancer Institute, National Institutes of Health",
+      "kind": "official",
+      "points": "ALLの症状、B/T前駆細胞由来、CD19/CD10/CD34/TdTなどの免疫表現型、診断に必要な骨髄・細胞遺伝学・フローサイトメトリー、予後因子を支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Childhood Acute Lymphoblastic Leukemia Treatment (PDQ®)",
+      "url": "https://www.cancer.gov/types/leukemia/hp/child-all-treatment-pdq",
+      "publisher": "National Cancer Institute, National Institutes of Health",
+      "kind": "official",
+      "points": "小児ALLの頻度、1〜4歳の発症ピーク、小児で最も多い悪性腫瘍であること、近年の生存率を支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "造血器腫瘍診療ガイドライン 第3.1版：急性骨髄性白血病・急性前骨髄球性白血病",
+      "url": "https://www.jshem.or.jp/gui-hemali/1_1.html",
+      "publisher": "日本血液学会",
+      "kind": "guideline",
+      "points": "AML・APLの診断、骨髄系起源、病型・遺伝子異常に応じた芽球基準、MPO、CD34、HLA-DR、PML::RARAを支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "造血器腫瘍診療ガイドライン 第3.1版：慢性骨髄性白血病／骨髄増殖性腫瘍",
+      "url": "https://www.jshem.or.jp/gui-hemali/1_4.html",
+      "publisher": "日本血液学会",
+      "kind": "guideline",
+      "points": "CMLのBCR::ABL1、Ph染色体、慢性期の血液像と病期進展を支持する。"
+    },
+    {
+      "id": "SRC7",
+      "title": "造血器腫瘍診療ガイドライン 第3.1版：慢性リンパ性白血病／小リンパ球性リンパ腫",
+      "url": "https://www.jshem.or.jp/gui-hemali/1_5.html",
+      "publisher": "日本血液学会",
+      "kind": "guideline",
+      "points": "CLL/SLLの成熟リンパ球性腫瘍としての病態と臨床像を支持する。"
+    },
+    {
+      "id": "SRC8",
+      "title": "造血器腫瘍診療ガイドライン 第3.1版：成人T細胞白血病・リンパ腫（ATL）",
+      "url": "https://www.jshem.or.jp/gui-hemali/2_9.html",
+      "publisher": "日本血液学会",
+      "kind": "guideline",
+      "points": "ATLのHTLV-1関連性、疾患概念、成熟T細胞性腫瘍としての臨床像を支持する。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Osteosarcoma and Malignant Fibrous Histiocytoma of Bone Treatment (PDQ®)",
+      "url": "https://www.cancer.gov/types/bone/hp/osteosarcoma-treatment-pdq",
+      "publisher": "National Cancer Institute, National Institutes of Health",
+      "kind": "official",
+      "points": "骨肉腫の局所骨痛・腫脹・画像評価を支持する。"
+    },
+    {
+      "id": "SRC10",
+      "title": "Hemophagocytic Lymphohistiocytosis",
+      "url": "https://www.nhlbi.nih.gov/health/hemophagocytic-lymphohistiocytosis",
+      "publisher": "National Heart, Lung, and Blood Institute, National Institutes of Health",
+      "kind": "official",
+      "points": "HLHの過剰炎症、発熱、脾腫、血球減少などの臨床像を支持する。"
+    },
+    {
+      "id": "SRC11",
+      "title": "International Consensus Classification of Myeloid and Lymphoid Neoplasms and Acute Leukemias: integrating morphologic, clinical, and genomic data",
+      "url": "https://ashpublications.org/blood/article/140/11/1200/485353/International-Consensus-Classification-of-Myeloid",
+      "publisher": "International Consensus Classification, Blood",
+      "kind": "primary",
+      "points": "ICC 2022における急性白血病・リンパ系腫瘍の遺伝子異常を重視した分類と、病型ごとの診断基準の扱いを支持する。"
+    },
+    {
+      "id": "SRC12",
+      "title": "The 5th edition of the World Health Organization Classification of Haematolymphoid Tumours: Myeloid and Histiocytic/Dendritic Neoplasms",
+      "url": "https://www.nature.com/articles/s41375-022-01613-1",
+      "publisher": "World Health Organization Classification, Leukemia",
+      "kind": "primary",
+      "points": "WHO第5版の造血器腫瘍分類における遺伝子定義病型と分類体系の更新を支持する。"
+    },
+    {
+      "id": "SRC13",
+      "title": "Extensive vertebral compression fractures as the initial manifestation of childhood B-cell acute lymphoblastic leukemia despite limited peripheral blood abnormalities: a case report",
+      "url": "https://doi.org/10.3389/fped.2026.1945539",
+      "publisher": "Frontiers in Pediatrics",
+      "kind": "journal",
+      "points": "小児B-ALLで、末梢血異常が乏しくても治療前の多発椎体圧迫変形・骨痛が初発所見となり得ることを支持する。"
+    },
+    {
+      "id": "SRC14",
+      "title": "WHO Classification of Tumours Editorial Board. Haematolymphoid Tumours, 5th ed.; and International Consensus Classification of Myeloid and Lymphoid Neoplasms and Acute Leukemias",
+      "url": "https://www.iarc.who.int/featured-news/whos-new-classification-of-haematolymphoid-tumours/",
+      "publisher": "WHO Classification of Tumours Editorial Board / International Consensus Classification",
+      "kind": "primary",
+      "points": "MPO陰性AML、混合表現型急性白血病、前駆B/T系統の判定、BCR::ABL1関連病型など、形態単独・単一マーカー単独で確定しない分類上の扱いを支持する。"
+    },
+    {
+      "id": "SRC15",
+      "title": "医療用医薬品 添付文書等情報検索",
+      "url": "https://www.pmda.go.jp/PmdaSearch/iyakuSearch/",
+      "publisher": "独立行政法人 医薬品医療機器総合機構（PMDA）",
+      "kind": "official",
+      "points": "ブリナツモマブ、イノツズマブ オゾガマイシン、チサゲンレクルユーセル等の国内承認適応、対象年齢、再発・難治性条件、警告・重要な副作用を確認するための公式電子添文検索源。"
+    },
+    {
+      "id": "SRC16",
+      "title": "Spinal metastases and metastatic spinal cord compression",
+      "url": "https://www.nice.org.uk/guidance/ng234",
+      "publisher": "National Institute for Health and Care Excellence",
+      "kind": "guideline",
+      "points": "進行する神経症状などから脊髄圧迫が疑われる場合に、診断を遅らせず緊急脊椎MRIを行う原則を支持する。ALL固有の骨髄検査の代替を示す資料ではなく、脊髄・馬尾圧迫が疑われる場合の例外的緊急対応に限定して引用する。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（公開一次情報をシェルで確認。人間による十分な検証は未実施）"
+}

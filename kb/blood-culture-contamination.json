@@ -1,0 +1,506 @@
+{
+  "conceptId": "blood-culture-contamination",
+  "nameJa": "血液培養のコンタミネーション",
+  "nameEn": "Blood Culture Contamination",
+  "questionIds": [
+    "medical-118-E-003"
+  ],
+  "sections": [
+    {
+      "type": "definition_diagnosis",
+      "title": "定義・コンタミネーションとは",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "血液培養のコンタミネーションとは、採血の際に皮膚や環境に存在する常在菌が血液培養ボトルに混入し、実際には血流中に存在しない菌が陽性になることである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "陽性となった血液培養のうち3分の1から2分の1は、感染症医の判定でコンタミネーションと判断されるとする大規模な臨床研究の集計がある。陽性だからといって直ちに菌血症と断定できない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "血液培養の汚染菌として最も多いのはコアグラーゼ陰性ブドウ球菌で、汚染された血液培養の70〜80%を占める。そのほかコリネバクテリウム属、炭疽菌以外のバシラス属、ミクロコッカス属、Cutibacterium acnesなどが代表的な汚染菌である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "血液培養で検出されれば90%以上が真の菌血症または真菌血症である菌には、黄色ブドウ球菌、肺炎球菌、大腸菌をはじめとする腸内細菌科、緑膿菌、Candida albicansが含まれる。これらは1セットのみの陽性でもコンタミネーションとは解釈しない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "血液は本来無菌であり、血液培養は血流感染の確定診断に最も重要な検査である。しかし採取時の混入があるため、陽性結果の解釈には菌名と陽性パターン、臨床像の照合が不可欠である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "etiology",
+      "title": "原因菌・皮膚常在菌",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "Staphylococcus epidermidisはヒトの皮膚に最も多く存在するコアグラーゼ陰性ブドウ球菌で、血液培養の汚染菌として最も頻繁に検出される。救急外来の検討では陽性血液培養の汚染菌のうち33.4%がS. epidermidisであった。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "ある大規模調査では、コアグラーゼ陰性ブドウ球菌が陽性となった血液培養の82%がコンタミネーションと判定された。コアグラーゼ陰性ブドウ球菌は陽性血液培養全体の44.3%を占める最も多い検出菌群である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "日本の施設の検討では、103,339セットの血液培養のうちコアグラーゼ陰性ブドウ球菌が陽性となったのは3,126セットで、その56.7%にStaphylococcus epidermidisが含まれていた。コンタミネーションと判定された2,142例のうち78.9%がコアグラーゼ陰性ブドウ球菌によるものであった。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "コアグラーゼ陰性ブドウ球菌は通常は汚染菌だが、中心静脈カテーテルや人工弁・人工関節などの人工物が留置されている患者では真の血流感染の原因菌になりうる。デバイスの有無が解釈を左右する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "Staphylococcus lugdunensisはコアグラーゼ陰性ブドウ球菌の一種だが例外で、黄色ブドウ球菌と同様に破壊的な感染性心内膜炎を起こしうる。血液培養で検出されれば真の病原体として扱い、コンタミネーション扱いしてはならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "laboratory",
+      "title": "判定の手がかり：陽性セット数と陽性化時間",
+      "statements": [
+        {
+          "id": "C11",
+          "text": "血液培養は1回の敗血症エピソードにつき2セット採取し、1セットは好気性ボトルと嫌気性ボトルからなる。2セット採取することで約90%の菌血症が検出され、1セットのみの採取ではコンタミネーションか真の菌血症かの判定ができない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "皮膚常在菌が2セット中1セットのみで陽性の場合、コンタミネーションを疑う。同一菌が複数セットで陽性であれば真の菌血症の可能性が高く、陽性セット数が多いほど真の菌血症である予測値は上がる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "コンタミネーションの判定には、菌名のほかに陽性セット数、1セット内の陽性ボトル数、陽性化までの時間、同一菌種かどうか、抗菌薬感受性パターンの一致、臨床像との整合性を総合して判断する。単一の指標だけでは判定できない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "コンタミネーションによる陽性は、真の病原体による陽性に比べて陽性化までの時間が遅れる傾向がある。ただし陽性化時間は菌種や抗菌薬投与の影響も受けるため、補助的な手がかりにとどまる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "血液培養で皮膚常在菌が1セットのみ陽性の場合でも、発熱・悪寒などの臨床像、血管内カテーテルや人工物の有無、免疫状態を照合して判断する。臨床的に真の感染が疑われれば追加の血液培養を採取して確認する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "検査室は、コアグラーゼ陰性ブドウ球菌・緑膿菌以外の菌群などの代表的な汚染菌について、略式の同定と感受性試験の省略、コンタミネーションの可能性を示すコメント付き報告の方針を持つことが推奨される。臨床的に重要と考えられる場合は検査室に連絡して追加検討を依頼する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "血液培養の感度を最も左右するのは採血量で、成人では1セットあたり20〜30mL（各ボトル8〜10mL）が推奨される。採血量が不足すると真の菌血症を見逃すだけでなく、コンタミネーションとの判定も困難になる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical_features",
+      "title": "各選択肢の菌の意義",
+      "statements": [
+        {
+          "id": "C18",
+          "text": "Candida albicansが血液培養で検出されれば、90%以上が真の真菌血症（カンジダ血症）である。皮膚常在菌のコンタミネーションとは異なり、1セットのみの陽性でも治療対象とし、コンタミネーションと解釈して放置してはならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "大腸菌は血液培養で検出されれば90%以上が真の菌血症である腸内細菌科の代表菌である。救急外来の検討では真の菌血症の原因菌として最も多く21%を占めた。1セットのみの陽性でも感染巣の検索と治療を行う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "緑膿菌は血液培養で検出されれば90%以上が真の菌血症であるグラム陰性桿菌である。皮膚常在菌ではなく、1セットのみの陽性でも真の菌血症として抗菌薬治療の対象になる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "黄色ブドウ球菌は血液培養で検出されれば90%以上が真の菌血症であり、1セットのみの陽性でも真の菌血症として扱う。コンタミネーションと解釈して治療しない選択肢にはならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "Staphylococcus epidermidisはコアグラーゼ陰性ブドウ球菌で皮膚常在菌であり、2セット中1セットのみの陽性であればコンタミネーションと解釈して治療しない場合がある。ただし人工物留置例や複数セット陽性例では真の血流感染として扱う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "対応・治療",
+      "statements": [
+        {
+          "id": "C23",
+          "text": "皮膚常在菌が1セットのみ陽性でコンタミネーションが疑われる場合、直ちに抗菌薬を開始せず、追加の血液培養を採取して臨床経過を観察する対応がとられることがある。不要な抗菌薬投与を避けることが目的である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "カンジダ血症と診断されれば、エキノキャンディン（カスポファンギン・ミカファンギン・アニデュラファンギン）を初期治療として推奨する。カンジダ血症の治療期間は、血流からの菌の消失と症状の改善が確認されてから2週間である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "黄色ブドウ球菌菌血症では、初回陽性から2〜4日後にフォローアップ血液培養を行い菌血症の陰性化を確認し、成人では全例に心エコー検査が推奨される。非合併性であればバンコマイシンまたはダプトマイシンで少なくとも2週間、合併性菌血症では4〜6週間の治療が推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "コンタミネーションを真の菌血症と誤って治療すると、不要なバンコマイシン投与による腎毒性や耐性菌選択、検査の追加、入院期間の延長と医療費の増加を招く。陽性血液培養の3分の1から2分の1がコンタミネーションであることを踏まえた慎重な解釈が求められる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prevention_prognosis",
+      "title": "予防・質指標",
+      "statements": [
+        {
+          "id": "C27",
+          "text": "施設の血液培養コンタミネーション率の基準は3%未満とされ、最良の実践により1%以下を目標とすることが提唱されている。汚染率の低減は抗菌薬の適正使用と医療費削減につながる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "皮膚消毒にクロルヘキシジン（アルコール含有の有無を問わない）を用いることが推奨され、コンタミネーションを平均57%減らす。初期検体分流デバイスの使用も推奨され、平均64%の減少が得られる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "血液培養のコンタミネーション低減には、末梢静脈穿刺での採取、専任の採血チームによる採取、無菌操作の標準化、教育・訓練プログラムが有効である。カテーテルからの採血はコンタミネーション率が高く、末梢静脈穿刺が推奨される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "コンタミネーションの主な原因は、皮膚消毒の不十分さと採血手技の問題である。皮膚の深部に常在する菌は表面消毒だけでは除去しきれず、穿刺時に針が皮膚片をボトル内に持ち込むことが混入の機序である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "コンタミネーションは採血時に皮膚常在菌などが混入して陽性になるもので、血流中には菌が存在しない。真の菌血症は菌が実際に血流中に存在する状態で、感染巣からの持続的な菌の流入や血管内感染を反映する。菌名と陽性パターン、臨床像をあわせて区別する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "コンタミネーション vs 真の菌血症"
+    },
+    {
+      "points": "2セット中1セットのみの陽性は、皮膚常在菌であればコンタミネーションを強く疑うパターンである。複数セットで同一菌が陽性であれば真の菌血症の可能性が高くなり、陽性セット数が多いほど真の菌血症である予測値は上がる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "1セット陽性 vs 複数セット陽性"
+    },
+    {
+      "points": "Staphylococcus epidermidisは皮膚の代表的な常在菌で、1セットのみの陽性ではコンタミネーションと解釈されることが多い。一方Staphylococcus aureusは皮膚にも存在するが、血液培養で検出されれば90%以上が真の菌血症であり、1セットのみの陽性でも治療対象とする。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "S. epidermidis vs S. aureus"
+    },
+    {
+      "points": "Staphylococcus lugdunensisはコアグラーゼ陰性ブドウ球菌の一種だが、S. aureusと同様に破壊的な心内膜炎を起こしうるため、コンタミネーション扱いしてはならない例外である。S. epidermidisとは異なり、1セットの陽性でも真の病原体として扱う。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "S. epidermidis vs S. lugdunensis"
+    },
+    {
+      "points": "コアグラーゼ陰性ブドウ球菌は汚染菌の70〜80%を占める最も多いコンタミネーション原因菌である。グラム陰性桿菌（大腸菌・緑膿菌など）は血液培養で検出されれば90%以上が真の菌血症であり、コンタミネーションと解釈することはほとんどない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "コアグラーゼ陰性ブドウ球菌 vs グラム陰性桿菌"
+    },
+    {
+      "points": "Candida albicansは血液培養で検出されれば90%以上が真の真菌血症であり、コンタミネーションとみなさない。皮膚常在菌であるコアグラーゼ陰性ブドウ球菌などとは異なり、1セットのみの陽性でも抗真菌薬治療と感染源検索の対象になる。",
+      "sourceIds": [
+        "SRC3",
+        "SRC6"
+      ],
+      "topic": "Candida albicans vs 皮膚常在菌"
+    },
+    {
+      "points": "大腸菌は血液培養陽性例のうち真の菌血症が最も多い菌の一つで、救急外来の検討では真の菌血症の21%を占めた。コアグラーゼ陰性ブドウ球菌が1セットのみ陽性ならコンタミネーションを疑うのと対照的に、大腸菌の陽性は感染巣の検索と治療を要する。",
+      "sourceIds": [
+        "SRC3",
+        "SRC9"
+      ],
+      "topic": "大腸菌 vs コアグラーゼ陰性ブドウ球菌"
+    },
+    {
+      "points": "緑膿菌は腸内細菌科と並んで血液培養で検出されれば90%以上が真の菌血症であるグラム陰性桿菌である。皮膚常在菌のコンタミネーションとは異なり、1セットのみの陽性でも真の菌血症として抗菌薬治療を行う。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "緑膿菌 vs コアグラーゼ陰性ブドウ球菌"
+    },
+    {
+      "points": "真の病原体は陽性化までの時間が比較的短い傾向があり、コンタミネーションでは陽性化が遅れる傾向がある。ただし陽性化時間だけで判定はできず、菌名・陽性セット数・臨床像とあわせて判断する。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "陽性化時間が早い vs 遅い"
+    },
+    {
+      "points": "陽性ボトル数は1セット内の陽性本数であり、陽性セット数は別々の採血回での陽性数である。判定に重要なのはセット数で、1セット内で2本とも陽性でも、もう1セットが陰性なら皮膚常在菌のコンタミネーションを疑う。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "陽性ボトル数 vs 陽性セット数"
+    },
+    {
+      "points": "コンタミネーションと判断されれば、抗菌薬を開始せず再培養で経過をみる場合がある。一方、真の病原体と判断されれば直ちに抗菌薬治療と感染源検索を行う。誤ってコンタミネーションを治療すれば不要なバンコマイシン投与や入院延長を招き、誤って真の菌血症を見逃せば重症化する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ],
+      "topic": "治療しない vs 治療する"
+    },
+    {
+      "points": "カテーテルから採取した血液培養は末梢静脈穿刺よりコンタミネーション率が高い。カテーテル関連血流感染症の評価以外では末梢静脈穿刺で採取することが推奨され、カテーテル採血の陽性だけではコンタミネーションと真の感染の区別がつきにくい。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "カテーテル採血 vs 末梢静脈採血"
+    },
+    {
+      "points": "施設の血液培養コンタミネーション率の従来の基準は3%未満である。近年の指針では最良の実践により1%以下が達成可能な目標とされており、3%を満たすだけでは十分とはいえない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "汚染率3%未満 vs 目標1%以下"
+    },
+    {
+      "points": "皮膚消毒はクロルヘキシジン含有アルコールが推奨され、コンタミネーションを平均57%減らす。ポビドンヨードは推奨されず、初期検体分流デバイスの併用でさらに平均64%の減少が得られる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "クロルヘキシジン消毒 vs ポビドンヨード"
+    }
+  ],
+  "eraConsiderations": [
+    "第118回（2024年2月）の出題時点では、IDSA/ASM微生物検査利用ガイド2018年版が現行で、血液培養は2セット採取し、皮膚常在菌の1セットのみ陽性はコンタミネーションを疑うという枠組みはすでに確立していた。",
+    "ASMの血液培養コンタミネーション低減ガイドラインは2024年11月に公表され、出題後にまとめられたが、クロルヘキシジン消毒・分流デバイス・専任採血チームの有効性は出題当時から知られていた知見の確認である。",
+    "コンタミネーション率の目標1%以下という考え方はDoernら2019年の総説で提唱されており、出題当時すでに議論されていた。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Practical Guidance for Clinical Microbiology Laboratories: A Comprehensive Update on the Problem of Blood Culture Contamination and a Discussion of Methods for Addressing the Problem (Clin Microbiol Rev 2019;33:e00009-19)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6822992/",
+      "publisher": "American Society for Microbiology (Clinical Microbiology Reviews)",
+      "kind": "review",
+      "points": "コンタミネーションの定義と規模（陽性培養の3分の1〜2分の1）、汚染菌リスト（CoNS・コリネバクテリウム・バシラス属・ミクロコッカス・Cutibacterium）、真の病原体リスト（S. aureus・肺炎球菌・腸内細菌科・緑膿菌・Candida属はほとんどコンタミネーションではない）、汚染率基準3%未満・目標1%以下、採血量20〜30mL/セット、S. lugdunensisの例外、コンタミネーションの臨床的・経済的影響"
+    },
+    {
+      "id": "SRC2",
+      "title": "Updated Review of Blood Culture Contamination (Clin Microbiol Rev 2006;19:788-802)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1592696/",
+      "publisher": "American Society for Microbiology (Clinical Microbiology Reviews)",
+      "kind": "review",
+      "points": "コンタミネーションの検出法（菌名・陽性セット数・陽性ボトル数・陽性化時間・菌量・採取部位）、CoNSが汚染菌の70〜80%、CoNS陽性の82%がコンタミネーション、汚染菌リスト、予防法"
+    },
+    {
+      "id": "SRC3",
+      "title": "Blood Culture Contamination: Persisting Problems and Partial Progress (J Clin Microbiol 2003;41:2275-2278)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC156489/",
+      "publisher": "American Society for Microbiology (Journal of Clinical Microbiology)",
+      "kind": "review",
+      "points": "90%以上が真の菌血症・真菌血症である菌（S. aureus・肺炎球菌・大腸菌など腸内細菌科・緑膿菌・Candida albicans）、CoNSの臨床的意義判断の難しさ、汚染菌の検査室対応"
+    },
+    {
+      "id": "SRC4",
+      "title": "American Society for Microbiology Evidence-Based Laboratory Medicine Practice Guidelines to Reduce Blood Culture Contamination Rates: A Systematic Review and Meta-Analysis (Clin Microbiol Rev 2024;37:e00087-24)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11629619/",
+      "publisher": "American Society for Microbiology",
+      "kind": "guideline",
+      "points": "血液培養コンタミネーション低減のASMエビデンスに基づくガイドライン：クロルヘキシジン皮膚消毒で平均57%減、分流デバイスで平均64%減、専任採血チーム・無菌操作・教育訓練の推奨、汚染率目標1%"
+    },
+    {
+      "id": "SRC5",
+      "title": "A Guide to Utilization of the Microbiology Laboratory for Diagnosis of Infectious Diseases: 2018 Update (Clin Infect Dis 2018;67:e1-e94)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7108105/",
+      "publisher": "Infectious Diseases Society of America / American Society for Microbiology",
+      "kind": "guideline",
+      "points": "血液培養は2セット採取で約90%検出、1セット20〜30mL、代表的汚染菌の略式対応（略式同定・感受性省略・コメント付き報告）、汚染率3%以下"
+    },
+    {
+      "id": "SRC6",
+      "title": "Clinical Practice Guideline for the Management of Candidiasis: 2016 Update (Clin Infect Dis 2016;62:e1-e50)",
+      "url": "https://www.idsociety.org/practice-guideline/candidiasis",
+      "publisher": "Infectious Diseases Society of America",
+      "kind": "guideline",
+      "points": "カンジダ血症の初期治療はエキノキャンディン、治療期間は血流クリアランスと症状改善から2週間、フォローアップ血液培養、眼科診察"
+    },
+    {
+      "id": "SRC7",
+      "title": "Clinical Practice Guidelines for the Treatment of Methicillin-Resistant Staphylococcus aureus Infections in Adults and Children (Clin Infect Dis 2011;52:e18-e55)",
+      "url": "https://academic.oup.com/cid/article/52/3/e18/306145",
+      "publisher": "Infectious Diseases Society of America",
+      "kind": "guideline",
+      "points": "MRSA菌血症：非合併性はバンコマイシンまたはダプトマイシンで少なくとも2週間、合併性は4〜6週間、初回陽性から2〜4日後のフォローアップ血液培養、成人全例に心エコー推奨"
+    },
+    {
+      "id": "SRC8",
+      "title": "Simple indicator of increased blood culture contamination rate by detection of coagulase-negative staphylococci (Sci Rep 2021;11:17538)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8413347/",
+      "publisher": "Scientific Reports (Nature Portfolio)",
+      "kind": "primary",
+      "points": "日本の103,339セットの検討：CoNS陽性3,126セット中S. epidermidis 56.7%、コンタミネーション2,142例中78.9%がCoNS、コンタミネーションの定義は2セット以上中1セットのみの皮膚常在菌陽性"
+    },
+    {
+      "id": "SRC9",
+      "title": "Retrospective Analysis of the Clinical Significance of Positive Blood Cultures in the Emergency Department: A Single-Center Study (Open Forum Infect Dis 2025;12:ofaf352)",
+      "url": "https://academic.oup.com/ofid/article/12/7/ofaf352/8164528",
+      "publisher": "Oxford University Press (Open Forum Infectious Diseases)",
+      "kind": "primary",
+      "points": "救急外来の陽性血液培養の検討：汚染菌の22.5%、S. epidermidisが最頻の汚染菌33.4%、大腸菌が最頻の真の病原体21%、CoNSは最も多い汚染原因菌"
+    },
+    {
+      "id": "SRC10",
+      "title": "Guidelines for the Prevention of Intravascular Catheter-Related Infections (CDC 2011)",
+      "url": "https://www.cdc.gov/infectioncontrol/guidelines/bsi/index.html",
+      "publisher": "Centers for Disease Control and Prevention",
+      "kind": "official",
+      "points": "血管内カテーテル関連血流感染症の予防：手指衛生、最大限の無菌バリア、0.5%超クロルヘキシジン含有アルコールによる皮膚消毒、不要なカテーテルの抜去、末梢静脈穿刺の推奨"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

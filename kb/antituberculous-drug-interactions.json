@@ -1,0 +1,478 @@
+{
+  "conceptId": "antituberculous-drug-interactions",
+  "nameJa": "抗結核薬の相互作用",
+  "nameEn": "Antituberculous drug interactions",
+  "questionIds": [
+    "medical-111-E-031"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・標準治療",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "薬剤感受性肺結核の標準治療は、イソニアジド・リファンピシン・ピラジナミド・エタンブトールの4剤を2か月間用いた後、イソニアジドとリファンピシンの2剤を4か月間用いる計6か月間の治療である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "活動性結核が疑われる場合、感受性試験の結果が出る前から4剤による経験的治療を開始することが推奨される。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "リファンピシンは細菌のDNA依存性RNAポリメラーゼを阻害してRNA合成を止めることで殺菌的に作用する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "イソニアジドはミコール酸の合成を阻害することで殺菌的に作用し、主として分裂中の菌に有効である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical",
+      "title": "リファンピシンと副腎皮質ステロイド",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "リファンピシンはシトクロムP450酵素を誘導し、これらの酵素で代謝される併用薬の消失を加速させる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "リファンピシンの添付文書は、代謝が加速される薬物の一覧に副腎皮質ステロイドを明記している。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "リファンピシン併用中は副腎皮質ステロイドの血中濃度が低下して効果が減弱するため、リファンピシンの開始時と中止時にはステロイドの反応を観察し、必要に応じて用量を調整する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "ステロイド依存性喘息の患者でリファンピシンを併用したところ、プレドニゾロンの血中半減期はリファンピシン投与中の1.29時間から中止4週間後の2.17時間へ延長し、喘息が悪化した症例が報告されている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "リファンピシンはCYP3A4を中心にCYP2C9、CYP2C19、CYP2C8、CYP1A2を誘導し、さらにP-糖蛋白やUGT1A1も誘導する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "management",
+      "title": "リファンピシンのその他の相互作用",
+      "statements": [
+        {
+          "id": "C10",
+          "text": "リファンピシン併用中は経口避妊薬や他の全身性ホルモン避妊薬の信頼性が低下するため、非ホルモン性の避妊法への変更が勧められる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "リファンピシンはクマリン系抗凝固薬の必要量を増加させるため、併用中はプロトロンビン時間を頻回に測定して抗凝固薬の用量を維持する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "リファンピシンは一部の抗レトロウイルス薬の血漿中濃度を大幅に低下させるため、これらの薬剤との併用は禁忌とされている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "リファンピシンによる薬物代謝酵素の誘導は投与開始から約1週間で最大となり、中止後およそ2週間で消失する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "リファンピシンは内因性基質である副腎ホルモン、甲状腺ホルモン、ビタミンDの代謝も促進し、ビタミンD低下に伴い血清カルシウム・リンが低下し、副甲状腺ホルモンが上昇することがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "制酸薬の併用はリファンピシンの吸収を低下させるため、リファンピシンは制酸薬の1時間以上前に投与する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "management",
+      "title": "イソニアジドの相互作用",
+      "statements": [
+        {
+          "id": "C16",
+          "text": "イソニアジドはカルバマゼピンやフェニトインの代謝を遅らせて血清中濃度を上昇させるため、併用中は血中濃度を測定し、中毒症状を観察して用量を調整する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "イソニアジドは食事とともに投与するとバイオアベイラビリティが著しく低下するため、空腹時に投与する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "イソニアジドはモノアミン酸化酵素阻害作用をもつため、チラミンを含む食品やヒスタミンを含む食品との相互作用に注意する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "イソニアジドによる末梢神経障害はビタミンB6代謝への干渉によるもので、神経障害のリスクがある者にはピリドキシン25〜50mg/日を併用する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "management",
+      "title": "ピラジナミド・エタンブトール",
+      "statements": [
+        {
+          "id": "C20",
+          "text": "ピラジナミドの主な副作用は関節痛・関節炎、肝毒性、高尿酸血症、腹部不快感であり、酸性環境で有効な殺菌薬である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "ピラジナミドによる高尿酸血症はよくみられるが、急性痛風発作はまれであり、関節症状がある場合に尿酸を測定する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "エタンブトールの主な毒性は用量依存性の視神経炎であり、15mg/kg/日を超える用量では投与前と毎月の視力および赤緑色覚の検査が推奨される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "エタンブトールは腎排泄性であり、腎機能障害がある場合には注意して用いる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "management",
+      "title": "ストレプトマイシン",
+      "statements": [
+        {
+          "id": "C24",
+          "text": "ストレプトマイシンはアミノグリコシド系抗菌薬で、耳毒性と腎毒性をきたし、前庭機能障害は聴覚障害より強く現れる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "ストレプトマイシンと他の神経毒性・腎毒性薬の併用または連続使用は避けるべきとされている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "ストレプトマイシンの神経毒性は麻酔薬や筋弛緩薬の使用直後に投与すると神経筋遮断による呼吸麻痺をきたすことがあり、腎機能障害者では重篤な神経毒性反応の危険が著しく高まる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "differential",
+      "title": "相互作用の方向性と鑑別",
+      "statements": [
+        {
+          "id": "C27",
+          "text": "リファンピシンは薬物代謝酵素を誘導して併用薬の血中濃度を下げるのに対し、イソニアジドは一部の薬物の代謝を阻害して血中濃度を上げるため、両者の相互作用の方向は逆である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "本問の選択肢のうち副腎皮質ステロイドの代謝を促進して効果を減弱させるのはリファンピシンであり、これが正答である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "リファンピシンとイソニアジドの併用は肝毒性の可能性を高めるため、両剤を併用する患者では肝毒性を注意深く観察する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "リファンピシンはシトクロムP450酵素を誘導して併用薬の血中濃度を下げるのに対し、イソニアジドはカルバマゼピンやフェニトインの代謝を阻害して血中濃度を上げるため、両者の相互作用の方向は逆である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "リファンピシンとイソニアジド（酵素誘導と酵素阻害）"
+    },
+    {
+      "points": "リファンピシンは副腎皮質ステロイドの代謝を促進して効果を減弱させる一方、経口避妊薬や他の全身性ホルモン避妊薬の信頼性も低下させ、妊娠の危険を生じる。いずれもCYP誘導による併用薬の血中濃度低下が機序であり、前者では用量調整と反応の観察、後者では非ホルモン性避妊法への変更が求められる。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "リファンピシンと副腎皮質ステロイド、経口避妊薬"
+    },
+    {
+      "points": "リファンピシン併用中はクマリン系抗凝固薬の必要量が増加し、プロトロンビン時間の頻回測定が必要になる。イソニアジド併用中は逆にフェニトインやカルバマゼピンの血清中濃度が上昇して中毒の危険があるため、血中濃度測定と用量調整が必要になる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "リファンピシンとワルファリン、イソニアジドとフェニトイン"
+    },
+    {
+      "points": "リファンピシンによる酵素誘導は投与開始から約1週間で最大となり、中止後およそ2週間で消失する。そのため副腎皮質ステロイドの用量調整はリファンピシンの開始時と中止時の両方で見直す必要がある。",
+      "sourceIds": [
+        "SRC1",
+        "SRC8"
+      ],
+      "topic": "リファンピシンの酵素誘導の時間経過"
+    },
+    {
+      "points": "ピラジナミドの主な副作用は高尿酸血症に伴う関節痛・関節炎と肝毒性であり、エタンブトールの主な毒性は用量依存性の視神経炎である。両剤とも肝毒性をきたしうるが、特徴的な臓器毒性は異なる。",
+      "sourceIds": [
+        "SRC7"
+      ],
+      "topic": "ピラジナミドとエタンブトール"
+    },
+    {
+      "points": "エタンブトールは視神経炎により視力低下と赤緑色覚障害をきたすのに対し、ストレプトマイシンは第VIII脳神経障害により前庭機能障害と聴覚障害をきたす。いずれも感覚器毒性であるが、障害される神経と検査方法が異なる。",
+      "sourceIds": [
+        "SRC6",
+        "SRC7"
+      ],
+      "topic": "エタンブトールとストレプトマイシン"
+    },
+    {
+      "points": "ストレプトマイシンと他のアミノグリコシド系薬（ネオマイシン、カナマイシン、ゲンタマイシンなど）やポリミキシンB、シクロスポリンなどの神経毒性・腎毒性薬の併用は避けるべきとされている。単独でも耳毒性・腎毒性をきたすが、併用で増強される。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "ストレプトマイシンと他のアミノグリコシド系薬"
+    },
+    {
+      "points": "5剤のうち副腎皮質ステロイドの効果を減弱させるのはリファンピシンであり、プレドニゾロンの血中半減期の短縮とステロイド依存性喘息の悪化が報告されている。ピラジナミド、イソニアジド、エタンブトール、ストレプトマイシンには副腎皮質ステロイドの代謝を促進する作用はない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC9"
+      ],
+      "topic": "副腎皮質ステロイド減弱：リファンピシンと他の4剤"
+    },
+    {
+      "points": "リファンピシンは食後投与で吸収が低下するため食前1時間または食後2時間に投与し、イソニアジドも食事でバイオアベイラビリティが著しく低下するため空腹時に投与する。両剤とも食事の影響を受ける点は共通する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "空腹時投与：リファンピシンとイソニアジド"
+    },
+    {
+      "points": "肝毒性はイソニアジド、リファンピシン、ピラジナミドの3剤に共通する副作用であり、リファンピシンとイソニアジドの併用は肝毒性の可能性を高める。エタンブトールとストレプトマイシンでは肝毒性は主な問題とはならない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC7"
+      ],
+      "topic": "肝毒性：イソニアジド・リファンピシン・ピラジナミドとエタンブトール・ストレプトマイシン"
+    },
+    {
+      "points": "イソニアジドによる末梢神経障害はビタミンB6代謝への干渉によるもので、ピリドキシン併用で予防・治療する。エタンブトールでも末梢神経障害がまれにみられるが、イソニアジドに比べて頻度は低い。",
+      "sourceIds": [
+        "SRC5",
+        "SRC7"
+      ],
+      "topic": "末梢神経障害：イソニアジドとエタンブトール"
+    },
+    {
+      "points": "リファンピシンは尿、汗、喀痰、涙を橙赤色に着色し、ソフトコンタクトレンズを永久に着色することがある。これは無害な色素による変化であり、他の4剤にはこの作用はない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "尿・体液の橙赤色着色：リファンピシン"
+    },
+    {
+      "points": "活動性結核に1剤だけを用いる単剤治療は耐性菌の出現を招くため禁忌であり、感受性のある薬を最低3剤以上、標準的には4剤で開始する。感受性試験の結果が判明すれば、不要な薬剤を中止して治療を簡略化できる。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "耐性防止：単剤治療の禁忌と多剤併用"
+    },
+    {
+      "points": "リファンピシンと副腎皮質ステロイドを併用せざるを得ない場合は、ステロイドの反応を観察しながら用量を増量して調整する。漫然と従来量を継続するとステロイドの治療効果が得られず、喘息やネフローゼ症候群などの原疾患が悪化する危険がある。",
+      "sourceIds": [
+        "SRC1",
+        "SRC9"
+      ],
+      "topic": "ステロイド併用時の対応：用量調整とモニタリング"
+    }
+  ],
+  "eraConsiderations": [
+    "感受性試験でイソニアジドとリファンピシンの両方に感受性と判明すれば、エタンブトールは中止できる。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "DailyMed - RIFAMPIN capsule",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=78c4d20c-9d9b-4f26-bc11-ff193c6c53ca",
+      "publisher": "U.S. National Library of Medicine (DailyMed)",
+      "kind": "official",
+      "points": "リファンピシン添付文書。CYP450酵素誘導による併用薬の消失加速、副腎皮質ステロイドを含む代謝加速薬物一覧、経口避妊薬の信頼性低下と非ホルモン性避妊法への変更、クマリン系抗凝固薬の必要量増加とプロトロンビン時間の頻回測定、抗レトロウイルス薬との併用禁忌、内因性基質（副腎・甲状腺ホルモン、ビタミンD）の代謝促進、制酸薬による吸収低下、イソニアジド併用時の肝毒性増加を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Rifampin",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK557488/",
+      "publisher": "StatPearls (NCBI Bookshelf)",
+      "kind": "review",
+      "points": "リファンピシンのDNA依存性RNAポリメラーゼ阻害による殺菌作用、尿・汗・喀痰・涙の橙赤色着色、CYP3A4・CYP2C9・CYP2C19・CYP2C8・CYP1A2およびP-糖蛋白・UGT1A1の誘導を支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Executive Summary: Official ATS/CDC/IDSA Clinical Practice Guidelines: Treatment of Drug-Susceptible Tuberculosis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6366011/",
+      "publisher": "American Thoracic Society / CDC / IDSA (PMC)",
+      "kind": "guideline",
+      "points": "ATS/CDC/IDSA 2016薬剤感受性結核治療ガイドライン。標準治療（2か月HRZE＋4か月HR、計6か月）、感受性試験前の経験的4剤治療、神経障害リスク者へのピリドキシン25〜50mg/日併用、感受性判明後のエタンブトール中止を支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "DailyMed - ISONIAZID tablet",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b6d6dccc-2577-4bbb-896e-5f75b65ee6ca&version=1",
+      "publisher": "U.S. National Library of Medicine (DailyMed)",
+      "kind": "official",
+      "points": "イソニアジド添付文書。カルバマゼピン・フェニトインの代謝遅延と血清中濃度上昇、食事によるバイオアベイラビリティ低下、モノアミン酸化酵素阻害作用とチラミン・ヒスタミン含有食品との相互作用を支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Isoniazid",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK557617/",
+      "publisher": "StatPearls (NCBI Bookshelf)",
+      "kind": "review",
+      "points": "イソニアジドの末梢神経障害の機序（代謝物によるビタミンB6代謝への干渉）とピリドキシン併用による予防・治療、標準治療におけるピリドキシン25〜50mg/日を支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "DailyMed - Streptomycin for Injection, USP",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=abd1f64e-4283-4370-aae8-3666316aa36e",
+      "publisher": "U.S. National Library of Medicine (DailyMed)",
+      "kind": "official",
+      "points": "ストレプトマイシン添付文書。アミノグリコシド系であること、耳毒性（前庭機能障害が聴覚障害より強い）と腎毒性、他の神経毒性・腎毒性薬との併用回避、麻酔薬・筋弛緩薬使用直後の投与による神経筋遮断と呼吸麻痺、腎機能障害者での重篤な神経毒性反応の危険増加を支持する。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Multidrug-Resistant Tuberculosis and Extensively Drug-Resistant Tuberculosis",
+      "url": "https://perspectivesinmedicine.cshlp.org/content/5/9/a017863/T1.expansion.html",
+      "publisher": "Cold Spring Harbor Laboratory Press",
+      "kind": "review",
+      "points": "多剤耐性結核・超多剤耐性結核の総説の表。イソニアジドのミコール酸合成阻害と末梢神経障害、ピラジナミドの酸性環境での殺菌作用と関節痛・肝毒性・高尿酸血症、エタンブトールの視神経炎と15mg/kg/日超での毎月の視力・赤緑色覚検査、腎排泄性を支持する。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Pharmacokinetic interactions with rifampicin: clinical relevance",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12882588/",
+      "publisher": "PubMed (Clinical Pharmacokinetics)",
+      "kind": "review",
+      "points": "リファンピシンの薬物動態学的相互作用の総説。CYP3A4を中心とする薬物代謝酵素とP-糖蛋白の誘導、誘導が投与開始約1週間で最大となり中止後およそ2週間で消失すること、経口CYP3A4基質への影響が最大であることを支持する。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Rifampin-induced deterioration in steroid-dependent asthma",
+      "url": "https://www.jacionline.org/article/S0091-6749(96)80203-X/fulltext",
+      "publisher": "Journal of Allergy and Clinical Immunology",
+      "kind": "primary",
+      "points": "リファンピシンによるステロイド依存性喘息の悪化の症例報告。プレドニゾロンの血中半減期がリファンピシン投与中1.29時間、中止4週間後2.17時間であり、肝ミクロソーム酵素の誘導による副腎皮質ステロイドの代謝促進とバイオアベイラビリティ低下を支持する。"
+    }
+  ],
+  "researchedBy": "Muse survey (wave54)",
+  "researchedAt": "",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

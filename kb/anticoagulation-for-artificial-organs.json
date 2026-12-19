@@ -1,0 +1,530 @@
+{
+  "conceptId": "anticoagulation-for-artificial-organs",
+  "nameJa": "人工臓器における抗凝固療法",
+  "nameEn": "Anticoagulation for artificial organs",
+  "questionIds": [
+    "medical-118-F-022"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "原則・病態生理",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "人工臓器では血液が人工表面に接触して凝固系が活性化するため、血液と人工表面の接触面積が大きく血流が停滞・乱流する装置では全身性抗凝固が必須となる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "体外循環では血液が体外の回路を循環し、人工表面への曝露の程度と時間に応じて全身抗凝固が必要になる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "抗凝固の要否は装置そのものの血栓形成リスクで決まり、患者の基礎疾患による抗凝固適応とは別に判断される。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "ペースメーカのリードは血液に接するが表面積は小さく、留置後に線維性の被覆が進むとされる [?]。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "ecmo",
+      "title": "ECMO",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "ECMOでは回路内血栓や塞栓を防ぐため、ほとんどの成人・小児で抗凝固が必要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "ECMOでは未分画ヘパリンが最も広く用いられ、カニューレ挿入時に50〜100単位/kgのボーラスを投与し、その後20〜50単位/kg/時の持続静注で投与される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "ECMOの抗凝固モニタリングはACT 180〜220秒、aPTT、抗Xa活性0.3〜0.7単位/mLを組み合わせて行い、ACTは1〜2時間ごと、aPTTは6〜12時間ごとに測定することが推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "ECMOでヘパリン抵抗性やヘパリン起因性血小板減少症がみられる場合、ビバリルジンやアルガトロバンなどの直接トロンビン阻害薬が代替として用いられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "ECMOでは出血と血栓の両方のリスクが高く、術後や外傷後などの出血高リスク例では目標ACTを低めに設定するなど抗凝固強度が個別化される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cardiopulmonary-bypass",
+      "title": "人工心肺装置",
+      "statements": [
+        {
+          "id": "C10",
+          "text": "人工心肺装置では体外循環開始前に十分な抗凝固を確認することが必須であり、未分画ヘパリン300〜400単位/kgを投与してACT 480秒超を目標とする。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC12",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "ACTは手術室でベッドサイドに測定できる全血凝固時間で、人工心肺中のヘパリン効果の標準的なモニタリング法である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "体外循環終了後はプロタミンでヘパリンを中和するが、プロタミンの過量投与は術後の凝固異常や出血を増やすため避ける。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "ヘパリン起因性血小板減少症で緊急に人工心肺を要する場合は、ビバリルジンが代替抗凝固薬として考慮される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC12",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "mechanical-valve",
+      "title": "人工弁（機械弁）",
+      "statements": [
+        {
+          "id": "C14",
+          "text": "機械弁では生涯にわたるビタミンK拮抗薬による抗凝固が推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "機械弁の目標INRは、血栓塞栓リスクのない二葉型大動脈弁で2.5、僧帽弁置換・リスク因子あり・旧世代弁の大動脈弁で3.0である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "On-X大動脈弁で血栓塞栓リスクがない場合、術後3か月以降はINR 1.5〜2.0にアスピリン75〜100mg/日を併用することが合理的とされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "機械弁ではダビガトランなどの直接経口抗凝固薬は禁忌であり、抗Xa薬も推奨されない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "生体弁ではアスピリン75〜100mg/日が合理的とされ、出血リスクが低い場合は術後3〜6か月間のワルファリン（INR 2.5）も考慮される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "lvad",
+      "title": "植込み型補助人工心臓",
+      "statements": [
+        {
+          "id": "C19",
+          "text": "植込み型補助人工心臓では全例にワルファリンによる長期抗凝固が推奨され、目標INRは2.0〜3.0である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "補助人工心臓ではアスピリン81〜325mg/日がワルファリンに追加されることが多く、用量は機種ごとに定められる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "補助人工心臓の術後早期は、出血がなければ術後1〜2日目に静注ヘパリンまたは代替抗凝固を開始し、胸腔ドレーン抜去後にワルファリンとアスピリンを開始する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "補助人工心臓では直接経口抗凝固薬は推奨されない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "HeartMate 3ではARIES-HM3試験により、ワルファリンを含むレジメンにおいてアスピリンが必須でないことが示された。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC11"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pacemaker",
+      "title": "植込み型ペースメーカ",
+      "statements": [
+        {
+          "id": "C24",
+          "text": "植込み型ペースメーカ自体は長期抗凝固の適応にはならず、抗凝固は心房細動などの別の適応がある場合にのみ行われる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC8",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "ペースメーカ植込み時に抗凝固中の患者では、ヘパリンブリッジは推奨されず、ビタミンK拮抗薬の継続が推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "ペースメーカ植込みの周術期に抗凝固を継続してもポケット血腫はブリッジより少なく、ポケット血腫はデバイス感染のリスクを高める。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "ペースメーカのリード関連血栓は多くが無症候性で日常的な抗凝固は行われず、症候性の大きな血栓に対して抗凝固が開始される。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "risks-monitoring",
+      "title": "抗凝固薬とリスク管理",
+      "statements": [
+        {
+          "id": "C28",
+          "text": "未分画ヘパリンはアンチトロンビンに結合してトロンビンと第Xa因子を阻害し、作用はプロタミンで中和できる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "ヘパリン使用中はヘパリン起因性血小板減少症に注意が必要であり、成人での頻度は0.2〜5%とされる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "抗凝固管理は血栓予防と出血回避のバランスであり、過剰な抗凝固は出血を、不足は回路・装置内血栓や塞栓を招く。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC10"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "ECMOの抗凝固モニタリング目標はACT 180〜220秒であるのに対し、人工心肺ではACT 480秒超が目標とされ、人工心肺の方がはるかに深い抗凝固が求められる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4",
+        "SRC12"
+      ],
+      "topic": "ECMOと人工心肺のACT目標値"
+    },
+    {
+      "points": "ECMOでは未分画ヘパリンの持続静注が標準であるのに対し、植込み型補助人工心臓ではワルファリンの経口長期投与が標準であり、投与経路と管理期間が異なる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ],
+      "topic": "ECMOと補助人工心臓の抗凝固薬"
+    },
+    {
+      "points": "機械弁では生涯にわたるビタミンK拮抗薬が必須であるのに対し、生体弁ではアスピリン単独が合理的とされ、術後3〜6か月のワルファリンは選択肢にとどまる。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "機械弁と生体弁の抗凝固"
+    },
+    {
+      "points": "機械弁の目標INRは弁の位置とリスク因子により2.5または3.0であるのに対し、補助人工心臓の目標INRは2.0〜3.0であり、目標範囲の設定が異なる。",
+      "sourceIds": [
+        "SRC3",
+        "SRC6"
+      ],
+      "topic": "機械弁と補助人工心臓のINR目標"
+    },
+    {
+      "points": "機械弁でも補助人工心臓でも直接経口抗凝固薬は推奨されず、機械弁ではダビガトランが禁忌とされている点が共通する。",
+      "sourceIds": [
+        "SRC3",
+        "SRC6"
+      ],
+      "topic": "機械弁と補助人工心臓におけるDOAC"
+    },
+    {
+      "points": "植込み型ペースメーカ自体は長期抗凝固の適応にならないのに対し、機械弁は生涯の抗凝固が必須であり、人工臓器の中でも要否が分かれる。",
+      "sourceIds": [
+        "SRC3",
+        "SRC8"
+      ],
+      "topic": "ペースメーカと機械弁の抗凝固要否"
+    },
+    {
+      "points": "ペースメーカはデバイス自体に抗凝固の適応がないのに対し、植込み型補助人工心臓では全例にワルファリンによる長期抗凝固が推奨される。",
+      "sourceIds": [
+        "SRC6",
+        "SRC8"
+      ],
+      "topic": "ペースメーカと補助人工心臓の抗凝固要否"
+    },
+    {
+      "points": "人工心肺は手術中の短時間の体外循環であるのに対し、ECMOは日単位から週単位の持続的な体外循環であり、抗凝固の管理期間とモニタリング頻度が異なる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "人工心肺とECMOの使用期間"
+    },
+    {
+      "points": "未分画ヘパリンは静注で即効性がありプロタミンで中和できるのに対し、ワルファリンは経口で効果発現が遅く長期維持に用いられ、緊急時の可逆性が異なる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "ヘパリンとワルファリンの特性"
+    },
+    {
+      "points": "ACTはベッドサイドで測定できる全血凝固時間であるのに対し、aPTTや抗Xa活性は血漿ベースの検査であり、ECMOではこれらを組み合わせてモニタリングする。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "ACTとaPTT・抗Xa活性"
+    },
+    {
+      "points": "ペースメーカ植込み時に抗凝固中の患者ではヘパリンブリッジは推奨されないのに対し、機械弁や補助人工心臓の周術期ではヘパリンブリッジが用いられることがあり、対応が対照的である。",
+      "sourceIds": [
+        "SRC6",
+        "SRC7",
+        "SRC9"
+      ],
+      "topic": "ペースメーカ植込みと機械弁・補助人工心臓のブリッジ"
+    },
+    {
+      "points": "ECMOや人工心肺では出血リスクに応じて抗凝固目標を低めに個別化するのに対し、機械弁や補助人工心臓では血栓予防を優先して長期抗凝固を維持する。",
+      "sourceIds": [
+        "SRC3",
+        "SRC6",
+        "SRC10"
+      ],
+      "topic": "出血と血栓のバランスの取り方"
+    },
+    {
+      "points": "ヘパリン起因性血小板減少症の際はECMOでも人工心肺でもヘパリンを避けてビバリルジンなどの直接トロンビン阻害薬が代替として用いられる点が共通する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC12"
+      ],
+      "topic": "HIT時の代替抗凝固薬"
+    },
+    {
+      "points": "ペースメーカのリード関連血栓は多くが無症候性で日常的な抗凝固は不要であるのに対し、機械弁の血栓は弁閉塞や塞栓をきたす重篤な合併症であり、抗凝固の意義が大きく異なる。",
+      "sourceIds": [
+        "SRC3",
+        "SRC8"
+      ],
+      "topic": "リード血栓と機械弁血栓の臨床的意義"
+    }
+  ],
+  "eraConsiderations": [
+    "ARIES-HM3試験（2024年）により、HeartMate 3ではワルファリンにアスピリンを必ずしも併用しなくてよいことが示され、従来のワルファリン＋アスピリン必須の考え方が変わりつつある。",
+    "2020年ACC/AHA弁膜症ガイドラインの機械弁に対するワルファリン推奨は現在も標準であるが、ESC/EACTS弁膜症ガイドラインは2025年に改訂されており、細部の推奨が変わりうる。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "2021 ELSO Adult and Pediatric Anticoagulation Guidelines",
+      "url": "https://www.ovid.com/jnls/asaiojournal/fulltext/10.1097/mat.0000000000001652~2021-elso-adult-and-pediatric-anticoagulation-guidelines?context=FeaturedArticles&collectionId=4",
+      "publisher": "Extracorporeal Life Support Organization (ASAIO Journal)",
+      "kind": "guideline",
+      "points": "ECMOではほとんどの成人・小児で抗凝固が必要であること、未分画ヘパリンが最も広く用いられること、カニューレ挿入時のボーラス50〜100単位/kgと持続静注、ACT 180〜220秒・aPTT・抗Xa活性によるモニタリングと測定頻度、直接トロンビン阻害薬（ビバリルジン・アルガトロバン）の代替、ヘパリン起因性血小板減少症の頻度0.2〜5%を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Update on Anticoagulation Strategies in Patients with ECMO—A Narrative Review",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10532142/",
+      "publisher": "Journal of Clinical Medicine (PMC)",
+      "kind": "review",
+      "points": "ECMOにおける未分画ヘパリンの標準性、ACT 180〜200秒・aPTT・抗Xa活性によるモニタリング、ヘパリン抵抗性や直接トロンビン阻害薬の位置づけ、出血と血栓のバランスを支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "2020 ACC/AHA Heart Valve Disease Guideline: Key Perspectives, Part 3",
+      "url": "https://www.acc.org/Latest-in-Cardiology/ten-points-to-remember/2020/12/16/22/01/2020-ACC-AHA-VHD-GL-Pt-3-GL-VHD",
+      "publisher": "American College of Cardiology",
+      "kind": "guideline",
+      "points": "機械弁ではビタミンK拮抗薬による生涯抗凝固が推奨されること、目標INR（リスクなし二葉型大動脈弁2.5、僧帽弁・リスク因子あり・旧世代弁3.0、On-X弁1.5〜2.0＋アスピリン）、直接経口抗凝固薬の禁忌、生体弁ではアスピリン75〜100mg/日と術後3〜6か月のワルファリン、ブリッジの要否を支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Anticoagulation for cardiopulmonary bypass: part one",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9947996/",
+      "publisher": "British Journal of Anaesthesia (PMC)",
+      "kind": "review",
+      "points": "人工心肺では体外循環前の十分な抗凝固確認が必須であること、ヘパリン300〜400単位/kgとACT 480秒超の目標、ACTが標準的モニタリング法であること、プロタミンによる中和と過量投与の害、ヘパリン抵抗性の管理、人工表面への曝露による凝固活性化を支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Left Ventricular Assist Devices: A Primer for the Non-Mechanical Circulatory Support Provider",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9100630/",
+      "publisher": "Journal of Clinical Medicine (PMC)",
+      "kind": "review",
+      "points": "補助人工心臓では全例にワルファリンによる抗凝固が推奨されること、アスピリン81〜325mg/日の併用、直接経口抗凝固薬が推奨されないことを支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Recommendations for the use of anticoagulation and postoperative management (ISHLT-based table)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6913502/table/T1/",
+      "publisher": "Journal of Heart and Lung Transplantation / PMC",
+      "kind": "guideline",
+      "points": "補助人工心臓の術後抗凝固管理（術後1〜2日目の静注ヘパリン、胸腔ドレーン抜去後のワルファリン＋アスピリン81〜325mg/日開始、目標INR 2.0〜3.0、長期ブリッジには低分子ヘパリン、直接経口抗凝固薬は非推奨）を支持する。2013年ISHLTガイドラインと2019年EACTSエキスパートコンセンサスに基づく表。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Comments on the 2021 ESC guidelines on cardiac pacing and cardiac resynchronization therapy",
+      "url": "https://www.revespcardiol.org/en-comments-on-2021-esc-guidelines-articulo-S1885585721003777",
+      "publisher": "Revista Española de Cardiología (ESC 2021 guideline commentary)",
+      "kind": "guideline",
+      "points": "2021年ESCペーシングガイドラインで、抗凝固中の患者へのヘパリンブリッジは推奨されない（クラスIII、レベルA）こと、ビタミンK拮抗薬の継続が推奨されることを支持する。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Late-onset transvenous pacemaker lead-associated thrombosis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13557141/",
+      "publisher": "British Journal of Cardiology (PMC)",
+      "kind": "primary",
+      "points": "ペースメーカのリード関連血栓は大多数の患者では生じず、日常的な抗凝固は行われないこと、症候性血栓に対しては抗凝固が治療の中心であること、リードが持続的な血栓形成刺激となりうることを支持する。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Anticoagulant therapy during cardiovascular implantable electronic device procedures",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10351075/",
+      "publisher": "Advances in Interventional Cardiology (PMC)",
+      "kind": "review",
+      "points": "ペースメーカ・ICD植込み周術期の抗凝固管理（ビタミンK拮抗薬の中断＋ヘパリンブリッジより継続の方がポケット血腫が少ないこと、直接経口抗凝固薬の継続・中断はいずれも安全であること、ポケット血腫と感染の関連）を支持する。"
+    },
+    {
+      "id": "SRC10",
+      "title": "Anticoagulation Management in High Bleeding-Risk ECMO in Adults",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9020579/",
+      "publisher": "Frontiers in Medicine (PMC)",
+      "kind": "review",
+      "points": "ELSOガイドラインのヘパリンボーラス50〜100単位/kgと持続静注20〜50単位/kg/時、ACT 180〜220秒の目標、出血高リスク例での低めの目標設定、出血と血栓のバランスを支持する。"
+    },
+    {
+      "id": "SRC11",
+      "title": "Antithrombotic Therapy for Mechanical Circulatory Support: Time to Throw the Baby (Warfarin) Out with the Bathwater (Aspirin)?",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11335440/",
+      "publisher": "Circulation: Heart Failure (PMC)",
+      "kind": "review",
+      "points": "2023年ガイドラインの補助人工心臓に対するワルファリン（INR 2.0〜3.0）＋アスピリン81〜325mg、ARIES-HM3試験でHeartMate 3ではアスピリンが必須でないことが示されたこと、直接経口抗凝固薬が推奨されないことを支持する。"
+    },
+    {
+      "id": "SRC12",
+      "title": "Anticoagulation management, monitoring and alternatives to heparin in cardiac surgery with extracorporeal circulation (2024 EACTS guideline table)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12734821/table/medicina-61-02088-t002/",
+      "publisher": "Medicina (PMC)",
+      "kind": "guideline",
+      "points": "人工心肺における標準的抗凝固（未分画ヘパリン300〜400単位/kg、ACT目標480秒、MiECC回路では300秒）、プロタミン過量投与の回避、ヘパリン起因性血小板減少症におけるビバリルジンの考慮、ヘパリンコート回路の使用を支持する。2024年EACTS/EACTAIC/EBCP人工心肺ガイドラインに基づく表。"
+    }
+  ],
+  "researchedBy": "Muse survey (wave53)",
+  "researchedAt": "",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

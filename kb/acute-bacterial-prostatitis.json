@@ -1,0 +1,554 @@
+{
+  "conceptId": "acute-bacterial-prostatitis",
+  "nameJa": "急性細菌性前立腺炎",
+  "nameEn": "Acute Bacterial Prostatitis",
+  "questionIds": [
+    "medical-113-F-066"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・分類・疫学",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "急性細菌性前立腺炎は前立腺の急性細菌感染症であり、NIH分類のカテゴリーIに当たる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "前立腺炎のNIH分類は、Iの急性細菌性、IIの慢性細菌性、IIIの慢性骨盤痛症候群、IVの無症候性炎症性の4カテゴリーからなる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "前立腺炎全体のうち細菌性と確認されるのは5～10％程度で、急性細菌性前立腺炎はその中でもまれな病型だが、敗血症に進みうる泌尿器科的緊急疾患である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "発症年齢は20～40歳と70歳以上にピークをもつ二峰性の分布を示す。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "治療しなければ敗血症、尿閉、前立腺膿瘍など重篤な合併症に進みうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態・起因菌・危険因子",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "主な感染経路は尿道からの上行性感染と感染尿の前立腺管内への逆流であり、まれに血行性播種でも起こる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "最も多い起因菌は大腸菌で約50～90％を占め、次いでProteus属、Klebsiella属、Enterobacter属、Pseudomonas属、Enterococcus属など腸内細菌科のグラム陰性桿菌が続く。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "性行動が活発な若年男性では、淋菌やクラミジアも起因菌として考慮する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "危険因子は前立腺肥大症、尿道狭窄、包茎、尿路カテーテル留置、経尿道的手術や検査、経直腸的前立腺生検、糖尿病や免疫抑制状態などである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "尿路の器械操作後に起こる感染では、緑膿菌や混合感染、耐性菌の割合が高い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "症状・身体所見・診断",
+      "statements": [
+        {
+          "id": "C11",
+          "text": "急性発症の発熱・悪寒・全身倦怠感に、頻尿・排尿時痛・尿意切迫などの刺激症状と、排尿困難・尿勢低下・尿閉などの閉塞症状を伴う。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "会陰部痛、下腹部痛、腰背部痛、直腸痛を伴い、疼痛性射精や排便時痛を認めることもある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "直腸指診では熱感をもつ腫大した著明な圧痛のある軟らかい前立腺を触れ、波動を触れれば前立腺膿瘍を疑う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "直腸指診はやさしく行い、前立腺マッサージは菌血症や敗血症を誘発しうるため急性期には行わない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "中間尿では著明な膿尿・細菌尿を認め、抗菌薬投与前に中間尿培養を採取して起因菌と感受性を調べる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "38.4℃を超える発熱がある場合や敗血症が疑われる場合、免疫抑制状態にある場合には、抗菌薬投与前に血液培養も採取する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "残尿量の超音波測定は重要な検査で、下部尿路閉塞が病態に関与しうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "PSAは急性期に上昇することが多いが診断には不要で、前立腺癌の鑑別にも使えない。上昇は治療後1～2か月持続しうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療：抗菌薬",
+      "statements": [
+        {
+          "id": "C19",
+          "text": "急性細菌性前立腺炎は抗菌薬治療を要する細菌感染症であり、広域抗菌薬を速やかに開始する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "重症例や経口摂取ができない例、尿閉や敗血症を伴う例では入院のうえ静注の広域抗菌薬を用いる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "経口治療では前立腺移行性のよいフルオロキノロン系やトリメトプリムが第一選択となり、培養結果が判明したら感受性に合わせて見直す。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC2",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "総治療期間は2～4週間で、14日で見直し、必要ならさらに14日間継続する。短期間の治療では再発や慢性化を招きやすい。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "ニトロフラントインは前立腺組織に到達しないため、前立腺炎には無効である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "フルオロキノロン系は重篤で持続的な副作用の懸念から使用が制限されており、地域の耐性動向と安全性を踏まえて選ぶ。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療：尿路ドレナージ・支持療法",
+      "statements": [
+        {
+          "id": "C25",
+          "text": "排尿困難や尿閉に対してはカテーテルによる膀胱ドレナージが必要で、恥骨上膀胱瘻造設が最適とされるが、短時間の細径尿道カテーテル留置も許容される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "解熱鎮痛薬としてアセトアミノフェンやNSAIDsを用い、十分な水分摂取などの支持療法を併用する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "α遮断薬は排尿障害の軽減に役立つことがあり、補助的に用いられることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "前立腺膿瘍が疑われる場合や抗菌薬に反応しない場合は経直腸超音波などで確認し、膿瘍があれば広域抗菌薬と速やかな外科的ドレナージが必要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "complications",
+      "title": "合併症・経過・予後",
+      "statements": [
+        {
+          "id": "C29",
+          "text": "合併症として敗血症、精巣上体炎、前立腺膿瘍、腎盂腎炎、慢性細菌性前立腺炎への移行、慢性骨盤痛がある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "急性細菌性前立腺炎の約5～10％が慢性細菌性前立腺炎へ移行し、危険因子は糖尿病、前立腺容積の大きさ、既往の前立腺操作などである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "36時間を超えて発熱が持続する場合は、膿瘍除外のため画像検査を行う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "抗菌薬に反応した例の予後は良好だが、未治療例や反応不良例では膿瘍に対する外科処置が必要になることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "differential",
+      "title": "鑑別・誤選択肢の整理",
+      "statements": [
+        {
+          "id": "C33",
+          "text": "腎瘻造設は腎盂など上部尿路のドレナージであり、前立腺レベルの下部尿路閉塞に対する治療ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C34",
+          "text": "抗コリン薬は排尿筋の収縮を抑えて残尿を増やし尿閉を招きうるため、閉塞を伴う急性期の治療にはならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C35",
+          "text": "LH-RHアゴニストは進行前立腺癌に対するアンドロゲン除去療法であり、急性細菌感染症の治療薬ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "急性細菌性前立腺炎は突然の発熱・全身症状を伴う急性感染症で緊急対応を要するのに対し、慢性細菌性前立腺炎は3か月以上にわたり同一菌による尿路感染症を繰り返す慢性・再発性の経過をとる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC5"
+      ],
+      "topic": "急性細菌性前立腺炎 vs 慢性細菌性前立腺炎"
+    },
+    {
+      "points": "慢性骨盤痛症候群は培養陰性で3か月以上の骨盤痛が主体の除外診断であり抗菌薬単独では治らないのに対し、急性細菌性前立腺炎は培養陽性の急性細菌感染症で抗菌薬が中心治療になる。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5"
+      ],
+      "topic": "急性細菌性前立腺炎 vs 慢性骨盤痛症候群（CP/CPPS）"
+    },
+    {
+      "points": "無症候性炎症性前立腺炎は前立腺生検や精液検査で偶然みつかる炎症で症状がなく治療対象にならないのに対し、急性細菌性前立腺炎は発熱と排尿症状を伴う有症状の感染症である。",
+      "sourceIds": [
+        "SRC4",
+        "SRC2"
+      ],
+      "topic": "急性細菌性前立腺炎 vs 無症候性炎症性前立腺炎"
+    },
+    {
+      "points": "膀胱炎は刺激性排尿症状が主体で前立腺所見は正常なのに対し、急性細菌性前立腺炎は発熱・全身症状と直腸指診での著明な前立腺圧痛を伴う。",
+      "sourceIds": [
+        "SRC5",
+        "SRC2"
+      ],
+      "topic": "急性細菌性前立腺炎 vs 膀胱炎"
+    },
+    {
+      "points": "腎盂腎炎は肋骨脊柱角の圧痛・叩打痛と発熱を伴う上部尿路感染症なのに対し、急性細菌性前立腺炎は会陰部痛と圧痛のある前立腺が特徴で、両者とも発熱を伴う尿路感染症である点は共通する。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5"
+      ],
+      "topic": "急性細菌性前立腺炎 vs 腎盂腎炎"
+    },
+    {
+      "points": "前立腺肥大症は腫大した無痛性の前立腺と閉塞性排尿症状を呈し尿培養は陰性なのに対し、急性細菌性前立腺炎は熱感・著明な圧痛のある前立腺と発熱・膿尿・細菌尿を伴う。",
+      "sourceIds": [
+        "SRC5",
+        "SRC2"
+      ],
+      "topic": "急性細菌性前立腺炎 vs 前立腺肥大症"
+    },
+    {
+      "points": "前立腺癌は前立腺の硬結や全身症状を手がかりに疑う疾患で、急性細菌性前立腺炎では炎症でPSAが上昇するためPSA値は癌の鑑別に使えない。",
+      "sourceIds": [
+        "SRC5",
+        "SRC2"
+      ],
+      "topic": "急性細菌性前立腺炎 vs 前立腺癌"
+    },
+    {
+      "points": "精巣上体炎は罹患側の精巣上体の圧痛が主体なのに対し、急性細菌性前立腺炎は前立腺の圧痛と会陰部痛・排尿症状が主体である。",
+      "sourceIds": [
+        "SRC5",
+        "SRC2"
+      ],
+      "topic": "急性細菌性前立腺炎 vs 精巣上体炎"
+    },
+    {
+      "points": "前立腺マッサージは急性細菌性前立腺炎では菌血症・敗血症を誘発しうるため禁忌だが、慢性細菌性前立腺炎の診断ではマッサージ前後の尿検体を比べるMeares-Stamey検査が用いられる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ],
+      "topic": "前立腺マッサージ：急性期は禁忌 vs 慢性期は診断法"
+    },
+    {
+      "points": "尿閉のドレナージでは恥骨上膀胱瘻造設が最適とされる一方、短時間の細径尿道カテーテル留置も許容される。経尿道的カテーテルは前立腺への刺激になりうるため、長期留置は避ける。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "尿道カテーテル vs 恥骨上カテーテル"
+    },
+    {
+      "points": "腎瘻造設は腎盂など上部尿路のドレナージで、結石や腫瘍による上部尿路閉塞が対象になる。急性細菌性前立腺炎の閉塞は前立腺レベルの下部尿路閉塞であり、膀胱ドレナージが対象になる。",
+      "sourceIds": [
+        "SRC8",
+        "SRC2"
+      ],
+      "topic": "腎瘻造設 vs 膀胱カテーテル（上部閉塞 vs 下部閉塞）"
+    },
+    {
+      "points": "抗コリン薬は排尿筋の収縮を抑えて残尿を増やし尿閉を招きうるのに対し、α遮断薬は前立腺・尿道周囲の平滑筋を弛緩させて排尿を助ける方向に働く。",
+      "sourceIds": [
+        "SRC6",
+        "SRC4"
+      ],
+      "topic": "抗コリン薬 vs α遮断薬"
+    },
+    {
+      "points": "フルオロキノロン系とトリメトプリムは前立腺組織への移行性がよく急性細菌性前立腺炎の治療に適するのに対し、ニトロフラントインは尿中にしか到達せず前立腺炎には無効である。",
+      "sourceIds": [
+        "SRC4",
+        "SRC3"
+      ],
+      "topic": "フルオロキノロン系 vs ニトロフラントイン（前立腺移行性）"
+    },
+    {
+      "points": "重症例や経口摂取不能例では静注の広域抗菌薬で開始し、解熱・改善後に前立腺移行性のよい経口薬へ切り替え、総治療期間は2～4週間とする。軽症例では経口薬から開始できる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3",
+        "SRC5"
+      ],
+      "topic": "静注広域抗菌薬 vs 経口ステップダウン治療"
+    }
+  ],
+  "eraConsiderations": [
+    "第113回（2019年）出題時、NICE NG110（2018年）とEAU尿路感染症ガイドラインは既に刊行されており、急性細菌性前立腺炎に対する抗菌薬投与と尿閉時のカテーテルドレナージという本問の正答の枠組みは当時から現在まで変わっていない。",
+    "フルオロキノロン系の使用制限（欧州委員会2019年の規制条件、MHRAの注意喚起）は第113回出題後に強まったが、地域の耐性動向を踏まえて前立腺移行性のよい薬剤を選ぶという原則自体は変わらず、本問の正答にも影響しない。",
+    "AAUSの急性細菌性前立腺炎ガイドライン（第2版）は恥骨上膀胱瘻を最適としつつ短時間の細径尿道カテーテルも許容しており、尿道カテーテル挿入を正答とする本問の判断と整合する。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "EAU Guidelines on Urological Infections 2024",
+      "url": "https://d56bochluxqnz.cloudfront.net/documents/EAU-Pocket-on-Urological-Infections-2024.pdf",
+      "publisher": "European Association of Urology",
+      "kind": "guideline",
+      "points": "急性細菌性前立腺炎では前立腺マッサージを行わないこと（Strong）、全身性尿路感染症としての治療、経口への切り替え後も総治療期間2～4週間、膿瘍除外の経直腸超音波、フルオロキノロン使用制限への言及"
+    },
+    {
+      "id": "SRC2",
+      "title": "Acute Bacterial Prostatitis — AAUS Guidelines, 2nd edition",
+      "url": "https://www.aaus.asia/guidelines/second-edition/acute-bacterial-prostatitis",
+      "publisher": "Asian Association of Urology",
+      "kind": "guideline",
+      "points": "診断基準（発熱・排尿症状・圧痛のある前立腺）、マッサージ禁忌、中間尿培養、残尿測定、TRUSの位置づけ、広域抗菌薬の速やかな開始、恥骨上膀胱瘻が最適・短時間の細径フォーリーも可、膿瘍のドレナージ、大腸菌50～87％、危険因子"
+    },
+    {
+      "id": "SRC3",
+      "title": "Prostatitis (acute): antimicrobial prescribing (NG110)",
+      "url": "https://www.nice.org.uk/guidance/ng110",
+      "publisher": "National Institute for Health and Care Excellence",
+      "kind": "guideline",
+      "points": "急性前立腺炎には全例に抗菌薬を投与し、投与前に中間尿培養を採取すること、経口第一選択シプロフロキサシン500mg1日2回・オフロキサシン200mg1日2回14日間、14日で見直し、重症例の静注抗菌薬、解熱鎮痛薬の自己管理、48時間改善なければ入院紹介"
+    },
+    {
+      "id": "SRC4",
+      "title": "Acute Bacterial Prostatitis",
+      "url": "https://preview.ncbi.nlm.nih.gov/books/NBK459257/",
+      "publisher": "StatPearls / NCBI Bookshelf",
+      "kind": "review",
+      "points": "NIH分類I～IV、細菌性は前立腺炎の5～10％、大腸菌50～90％、危険因子（BPH・糖尿病・カテーテル等）、前立腺マッサージ禁忌、ニトロフラントイン無効、α遮断薬の補助的役割、慢性化5～10％、合併症（敗血症・膿瘍・精巣上体炎・慢性骨盤痛）"
+    },
+    {
+      "id": "SRC5",
+      "title": "Acute Bacterial Prostatitis: Diagnosis and Management (Am Fam Physician 2016;93(2):114-120)",
+      "url": "https://www.aafp.org/pubs/afp/issues/2016/0115/p114.pdf",
+      "publisher": "American Academy of Family Physicians",
+      "kind": "review",
+      "points": "臨床像・身体所見・鑑別診断表（BPH・膀胱炎・腎盂腎炎・前立腺癌・精巣上体炎）、マッサージ禁忌、血液培養の適応（38.4℃超）、36時間以上の発熱持続時の膿瘍検索、PSA上昇は診断不要、起因菌と耐性菌、入院適応"
+    },
+    {
+      "id": "SRC6",
+      "title": "Anticholinergic therapy for lower urinary tract symptoms associated with benign prostatic hyperplasia",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18294115/",
+      "publisher": "PubMed (Curr Urol Rep / review)",
+      "kind": "review",
+      "points": "抗コリン薬は膀胱出口閉塞のある男性で急性尿閉の懸念から歴史的に禁忌とされ、残尿量を増加させること、使用前の残尿測定の必要性"
+    },
+    {
+      "id": "SRC7",
+      "title": "FDA Approves Relugolix for Advanced Prostate Cancer",
+      "url": "https://www.cancer.gov/news-events/cancer-currents-blog/2021/fda-relugolix-prostate-cancer-androgen-deprivation-therapy",
+      "publisher": "National Cancer Institute",
+      "kind": "official",
+      "points": "LH-RHアゴニスト（リュープロリド等）は進行前立腺癌に対するアンドロゲン除去療法で、テストステロン産生を低下させて前立腺癌を制御する治療であること"
+    },
+    {
+      "id": "SRC8",
+      "title": "Percutaneous Nephrostomy",
+      "url": "https://www.statpearls.com/point-of-care/26932",
+      "publisher": "StatPearls / NCBI Bookshelf",
+      "kind": "review",
+      "points": "経皮的腎瘻造設は腎集合系をドレナージする手技で、最も多い適応は尿路閉塞の解除（85～90％）であり、結石・腫瘍・狭窄など上部尿路の閉塞が対象になること"
+    },
+    {
+      "id": "SRC9",
+      "title": "亀田感染症ガイドライン 男性の尿路感染症（version 3）",
+      "url": "https://medical.kameda.com/general/medical/assets/09.pdf",
+      "publisher": "亀田総合病院 感染症科",
+      "kind": "guideline",
+      "points": "急性前立腺炎の診断（膿尿・細菌尿、直腸診での腫大・熱感・圧痛）、前立腺マッサージは菌血症惹起のおそれがあり繰り返さないこと、治療期間2～4週間、内服は前立腺移行性のよいST合剤・キノロン系、重症例は入院点滴治療"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

@@ -1,0 +1,520 @@
+{
+  "conceptId": "adult-asthma-diagnosis-management",
+  "nameJa": "成人喘息の診断と長期管理",
+  "nameEn": "Adult Asthma Diagnosis and Long-term Management",
+  "questionIds": [
+    "medical-113-D-006",
+    "medical-114-D-056",
+    "medical-114-F-017",
+    "medical-117-A-011",
+    "medical-118-D-050",
+    "medical-118-E-047",
+    "medical-118-E-048",
+    "medical-120-B-016"
+  ],
+  "sections": [
+    {
+      "type": "definition_epidemiology",
+      "title": "定義・疫学・病態",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "成人喘息は慢性気道炎症を基盤とし、喘鳴・呼吸困難・胸苦しさ・咳が時間と強さにおいて変動し、可変性の呼気気流制限を伴う疾患である。長期化すると気道リモデリングにより難治化しうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "日本では成人喘息の有症率は増加傾向にある一方、喘息死は減少しており、2020年の喘息関連死亡は人口10万対0.94であった。高齢者が喘息死の大部分を占める点は残る課題である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "喘息症状は夜間から早朝に悪化しやすく、肺機能（ピークフロー）は明け方4時頃に最低、夕方16時頃に最高となる概日変動を示す。夜中に息苦しさで目覚めることは喘息を強く示唆する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC8",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "アトピー型では通年性吸入抗原への感作と特異的IgEが関与するが、特異的IgE陰性でも喘息は否定できない。非アトピー型・好酸球性炎症型でも末梢血好酸球増多やFeNO高値を伴いうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "小児期喘息が思春期に寛解しても成人期に再燃することがある。既往・家族歴・アレルギー性鼻炎などのアトピー素因は診断を支持するが、必須条件ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "治療目標は症状と増悪をなくし、呼吸機能を正常レベルに維持し、薬剤副作用を避けて健常人と変わらない日常生活を送ることである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断・呼吸機能・聴診所見",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "診断の柱は、①発作性の呼吸困難・喘鳴・咳・胸苦しさの反復、②可逆性の気流制限、③他の心肺疾患の除外である。気道過敏性亢進、アトピー素因、気道炎症の存在は診断を支持する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "気管支拡張薬吸入後のFEV1またはFVCが12％以上かつ200mL以上増加すれば、可逆性気流制限の客観的証拠となる。検査が正常でも、症状が典型的であれば喘息を否定できない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "ピークフロー（PEF）は日内変動を示す代表的指標で、2週間の平均日内変動率が成人で10％超（日本の旧基準では20％以上がコントロール不十分の目安）であれば可変性気流制限を支持する。自宅測定で自己管理にも用いる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "wheezesは狭窄した気道を空気が通る高調性の連続性ラ音で、呼気時にヒューヒューと聴かれるのが典型的である。強制呼気時や頸部で聴取しやすいこともある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "残気量・肺活量・肺拡散能・1回換気量は、喘息で日内変動を認める代表指標ではない。肺拡散能は喘息では通常保たれ、肺気腫や間質性肺疾患との鑑別に役立つ。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "胸部X線や聴診が正常でも喘息はありうる。逆に、診断に苦慮する場合は気道過敏性試験、FeNO、喀痰・末梢血好酸球、特異的IgE、治療的診断を組み合わせる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "differential",
+      "title": "鑑別診断",
+      "statements": [
+        {
+          "id": "C13",
+          "text": "過敏性肺炎は抗原曝露に関連し、画像異常・拡散能低下・拘束性障害などを評価する疾患で、夜間症状と著明な気管支拡張薬可逆性だけでは説明しにくい。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "慢性気管支炎は慢性の咳・痰を主とする概念で、多くは喫煙と関連し、気流制限は完全には可逆的でない。非喫煙で夜間覚醒と大きな可逆性を示す例は喘息が合う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "うっ血性心不全では起座呼吸・夜間発作性呼吸困難に加え、頸静脈怒張・浮腫・心音異常・胸部X線のうっ血所見などを伴う。座位で悪化するのではなく、臥位で悪化し座位で軽快する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "睡眠時無呼吸症候群は睡眠中の無呼吸・いびき・日中眠気が中心で、毎日の咳・痰や気管支拡張薬で改善する可逆性気流制限を説明しない。喘息の併存・悪化因子にはなりうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "COPDは喫煙などの曝露を背景に中高年で多く、気管支拡張薬後もFEV1/FVCが70％未満に残り、肺気腫では拡散能が低下する。喘息との合併（ACO）も考慮する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "ネコなどのペット飼育開始後に夜間症状が出た場合、動物抗原感作による喘息を考える。抗原回避は長期管理の一部だが、ICSによる抗炎症治療の代替にはならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "triggers_exacerbation",
+      "title": "増悪因子・避けるべき薬剤",
+      "statements": [
+        {
+          "id": "C19",
+          "text": "喘息増悪の誘因として最も多いのはウイルス性上気道感染であり、ライノウイルス・インフルエンザなどが代表的である。アレルゲン曝露、大気汚染、運動、冷気、ストレスも誘因になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "β遮断薬は気管支平滑筋のβ2受容体を遮断して気管支攣縮を起こし、喘息増悪や喘息死に関与しうる。点眼薬でも全身吸収されるため注意し、併用薬（点眼含む）を必ず確認する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "アスピリン・NSAIDsは感受性のある患者（NSAIDs過敏喘息／AERD）でCOX-1阻害を介してシステイニルロイコトリエンを増やし、重篤な増悪を起こしうる。鼻茸を伴う慢性副鼻腔炎の合併が手がかりになる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "塩基性NSAIDsは酸性NSAIDsに比べCOX阻害が弱く、喘息増悪の可能性は相対的に低い。ただし完全に安全とはいえず、NSAIDs過敏の既往があれば慎重に扱う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "利尿薬、ヒスタミンH1受容体拮抗薬、アンジオテンシンⅡ受容体拮抗薬は、通常は喘息増悪をきたす代表的薬剤ではない。咳の原因としてはACE阻害薬が知られ、ARBでは頻度が低い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "喫煙は喘息コントロール不良・増悪・肺機能低下の危険因子であり、吸入・経口ステロイド薬の効果を減弱させる。増強させるのではないため、禁煙指導が長期管理の必須要素である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "long_term_management",
+      "title": "長期管理・減薬・急性増悪対応",
+      "statements": [
+        {
+          "id": "C25",
+          "text": "長期管理の土台は吸入ステロイド薬（ICS）であり、日本のガイドラインではいずれの治療ステップでも第一選択に位置づけられる。症状が落ち着いてもICSを安易に中止すべきではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "ICSに併用する追加薬として、長時間作用性β2刺激薬（LABA）、ロイコトリエン受容体拮抗薬（LTRA）、テオフィリン徐放薬、長時間作用性抗コリン薬（LAMA）がある。LABA単独使用は増悪リスクがあり行わない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "コントロール良好な状態が3〜6か月以上維持されればステップダウンを考慮するが、減薬は追加薬の整理やICS減量を段階的に行い、ICS自体の中止は最後に慎重に判断する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "抗IgE抗体（オマリズマブ）はアトピー型喘息の第一選択薬ではなく、高用量ICSと複数薬でもコントロール不十分な重症例で、通年性吸入抗原感作陽性かつ総IgE 30〜1,500 IU/mLの場合に用いる追加治療である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC10",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "急性増悪時の第一選択は長時間作用性β2刺激薬ではなく、短時間作用性β2刺激薬（SABA）吸入（ブデソニド/ホルモテロールによるSMART療法中は同剤追加）であり、中等度以上では全身性ステロイド薬と酸素投与を併用する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "救急外来で安定して帰宅した翌日でも、再増悪予防のためICSを含む長期管理薬を開始する。毎日症状がある例ではICS/LABA配合剤が適切で、LAMA単独・抗ヒスタミン薬・マクロライド・利尿薬は代替にならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "β遮断薬 vs 塩基性NSAIDs",
+      "points": "β遮断薬はβ2遮断により喘息患者全般で気管支攣縮を起こしうる。NSAIDsの増悪は主に感受性患者（AERD）でCOX-1阻害により起こり、塩基性NSAIDsはその作用が弱く相対的に影響が小さい。",
+      "sourceIds": [
+        "SRC2",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "ARB vs ACE阻害薬",
+      "points": "ACE阻害薬はブラジキニン蓄積で乾性咳を起こしやすい。ARBは咳・気管支攣縮の頻度が低く、喘息増悪薬としては代表的でない。",
+      "sourceIds": [
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "ICS中止 vs 追加薬中止",
+      "points": "減薬時に中止すべきでないのは抗炎症治療の土台であるICS。テオフィリン・LABA・LAMA・LTRAは追加薬であり、安定後に整理・減量の対象になりうる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "LABA単独 vs ICS/LABA配合剤",
+      "points": "LABA単独は症状を隠して増悪リスクを上げるため行わない。ICS/LABA配合剤は抗炎症と気管支拡張を同時に行い、アドヒアランスも保ちやすい。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "ピークフロー日内変動 vs 肺拡散能",
+      "points": "PEFは朝低く夕方高い日内変動が喘息の可変性を示す。肺拡散能は喘息で通常保たれ、低下すれば肺気腫・間質性肺疾患などを考える。",
+      "sourceIds": [
+        "SRC2",
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "喘息死の推移 vs 有症率",
+      "points": "成人喘息の有症率は増加傾向でも、ICS普及などにより喘息死は減少している。増加しているのは患者数であり死亡ではない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "ウイルス感染 vs アレルゲン曝露",
+      "points": "どちらも増悪誘因だが、増悪全体で最も多いのはウイルス性上気道感染。アレルゲンは感作患者で重要だが頻度ではウイルスに劣る。",
+      "sourceIds": [
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "喫煙とICS効果",
+      "points": "喫煙はICSの効果を増強せず減弱させ、コントロール不良と増悪を招く。禁煙で肺機能と気道炎症は改善しうる。",
+      "sourceIds": [
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "抗IgE抗体 vs ICS",
+      "points": "ICSは全ステップの第一選択。抗IgE抗体は高用量ICS＋複数薬でも不良な重症アトピー型への追加治療で、第一選択ではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "急性増悪のSABA vs LABA",
+      "points": "急性増悪では速効性のSABA（またはSMART療法のブデソニド/ホルモテロール）が第一選択。LABAは長期管理の追加薬で、発作治療の第一選択ではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "喘息 vs うっ血性心不全の夜間症状",
+      "points": "喘息は夜中〜明け方に悪化し呼気性喘鳴と可逆性を示す。心不全は臥位で悪化し座位で軽快する起座呼吸で、浮腫・頸静脈怒張・X線うっ血を伴う。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "喘息 vs 睡眠時無呼吸症候群",
+      "points": "どちらも夜間に目覚めうるが、喘息は咳・喘鳴・可逆性気流制限を伴う。SASは無呼吸・いびき・日中眠気が中心で呼吸機能の可逆性を説明しない。",
+      "sourceIds": [
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "wheezes vs crackles・rhonchi",
+      "points": "wheezesは呼気時の高調性ヒューヒュー音。パチパチ・ブツブツは吸気時のcrackles、ゴロゴロは低調性のrhonchiであり、喘息の典型的表現ではない。",
+      "sourceIds": [
+        "SRC4",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "LAMA追加 vs LAMA単独開始",
+      "points": "LAMAはICS/LABAでも不良な場合の追加薬（トリプル製剤含む）。増悪直後の外来でICSなしにLAMA単独を開始するのは長期管理として不十分である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第113回（2019年）・第114回（2020年）出題時点の現行は喘息予防・管理ガイドライン2018であり、ICSを全ステップの基本としLABA・LTRA・テオフィリン・LAMAを追加薬とする骨格は現行2024年版でも変わっていない。",
+    "喘息予防・管理ガイドラインは2021年版を経て2024年10月に2024年版が刊行された。2024年版でも治療ステップは4段階で、いずれのステップでもICSが第一選択とされ、コントロール良好が3〜6か月以上続けばステップダウンを考慮する。",
+    "GINAは2019年以降、成人・青年ではSABA単独治療を推奨せず、ICS含有治療（ICS-ホルモテロール頓用を含む）を基本とする方向に転換した。第117回（2023年）・第118回（2024年）の出題はこの流れと整合する。",
+    "生物学的製剤は抗IgE抗体に加え抗IL-5／IL-5Rα／IL-4Rα／TSLP抗体へ拡大したが、いずれも重症例への追加治療であり、アトピー型喘息の第一選択がICSである点は出題期間を通じて不変である。",
+    "β遮断薬については、喘息増悪を起こしうる薬剤として避けるのが原則だが、GINA 2024では心血管疾患で利益が大きい場合に心臓選択性β遮断薬を専門医監視下で症例ごとに判断し、絶対的禁忌とはみなさない記載がある。国試の「最も可能性が高い薬剤」としての正答は変わらない。",
+    "喘息死はICS普及により長期的に減少し2020年は人口10万対0.94まで低下したが、2022年も1,004人の喘息関連死亡が登録され約9割が65歳以上である。高齢者対策が現在の課題である。",
+    "第120回（2026年）のwheezes表現問題は、呼気時高調性連続音という聴診所見の古典的知識を問うもので、ガイドライン改訂による変化はない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "喘息ガイドライン－成人－（岐阜県版）— 喘息予防・管理ガイドライン2024より作成",
+      "url": "https://www.gifu.med.or.jp/file/2026/20260122.pdf",
+      "publisher": "岐阜県喘息・アレルギー系疾患対策事業連絡協議会／岐阜県医師会",
+      "kind": "guideline",
+      "points": "JGL2024の要点：全ステップでICS第一選択、4段階ステップ、コントロール良好3〜6か月でステップダウン考慮、LABA単独不可、急性増悪はSABA／SMARTと全身性ステロイド、抗IgEは通年性抗原陽性・総IgE 30〜1,500 IU/mLで適用"
+    },
+    {
+      "id": "SRC2",
+      "title": "Global Strategy for Asthma Management and Prevention, 2024 update (GINA 2024)",
+      "url": "https://ginasthma.org/wp-content/uploads/2025/05/GINA-2024-strategy-report_24_05_22-WMSA.pdf",
+      "publisher": "Global Initiative for Asthma",
+      "kind": "guideline",
+      "points": "定義・可変性呼気気流制限、FEV1/FVC 12％かつ200mL以上の可逆性、PEF日内変動、夜間・早朝悪化、ウイルス感染が増悪誘因、β遮断薬（点眼含む）とNSAIDsの注意、喫煙によるステロイド効果減弱、3か月良好でステップダウン、ICS含有治療の原則"
+    },
+    {
+      "id": "SRC3",
+      "title": "Executive summary: Japanese guidelines for adult asthma (JGL) 2021",
+      "url": "https://www.sciencedirect.com/science/article/pii/S1323893023000102",
+      "publisher": "Japanese Society of Allergology / Allergology International (ScienceDirect)",
+      "kind": "guideline",
+      "points": "慢性気道炎症・可変性気道狭窄、成人有症率増加の一方で喘息死減少（2020年 人口10万対0.94）、4ステップ各々にICS、LABA・LTRA・テオフィリン・LAMAは追加薬、生物学的製剤は重症喘息用、増悪時はSABA・全身性ステロイド・酸素"
+    },
+    {
+      "id": "SRC4",
+      "title": "成人気管支喘息診療のミニマムエッセンス",
+      "url": "https://www1.med.or.jp/dl-med/chiiki/allergy/bronchial_asthma.pdf",
+      "publisher": "成人気管支喘息診療のミニマムエッセンス作成ワーキンググループ／日本医師会",
+      "kind": "guideline",
+      "points": "診断3柱（反復症状・可逆性気流制限・他疾患除外）、夜間早朝出現、PEF日内変動20％、鑑別疾患表（過敏性肺炎・心不全・ACE阻害薬咳など）、ICS最有効抗炎症薬、LABA単独禁忌、抗IgEの適応条件、急性増悪対応"
+    },
+    {
+      "id": "SRC5",
+      "title": "喘息予防・管理ガイドライン 2024（書誌情報）",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I033769329",
+      "publisher": "国立国会図書館サーチ",
+      "kind": "official",
+      "points": "JGL2024は2024年10月刊行、喘息予防・管理ガイドライン2024 WG監修・作成委員会作成、ISBN 978-4-87794-239-7であることの確認"
+    },
+    {
+      "id": "SRC6",
+      "title": "Safety risks for patients with aspirin-exacerbated respiratory disease after acute exposure to selective NSAIDs and COX-2 inhibitors: Meta-analysis of controlled clinical trials. J Allergy Clin Immunol 2014",
+      "url": "https://www.jacionline.org/article/S0091-6749(13)01774-0/fulltext",
+      "publisher": "Journal of Allergy and Clinical Immunology",
+      "kind": "primary",
+      "points": "NSAIDsは感受性患者（AERD）でCOX-1阻害によりシステイニルロイコトリエンを増やし気管支収縮を起こす。COX-2選択性が高い薬剤ほど呼吸器症状のリスクは小さい"
+    },
+    {
+      "id": "SRC7",
+      "title": "Japanese patients with severe asthma identified as responders to omalizumab. J Asthma Allergy (Dove Medical Press)",
+      "url": "https://www.dovepress.com/japanese-patients-with-severe-asthma-identified-as-responders-to-omali-peer-reviewed-fulltext-article-JAA",
+      "publisher": "Dove Medical Press",
+      "kind": "primary",
+      "points": "日本でのオマリズマブ適応：高用量ICS＋複数薬でもコントロール不十分、通年性吸入抗原特異的IgE陽性、総IgE 30〜1,500 IU/mL"
+    },
+    {
+      "id": "SRC8",
+      "title": "Circadian rhythms in clinical asthma (Figure 5). Clin Sci 2023;137:895-912",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10272937/figure/F5/",
+      "publisher": "PMC / Clinical Science",
+      "kind": "review",
+      "points": "喘息症状は夜間に悪化し4時頃にピーク、ピークフローは4時に最低・16時に最高という概日変動"
+    },
+    {
+      "id": "SRC9",
+      "title": "Asthma-related death trends and biologics use for severe asthma in the super-aged society of Japan. Respirology 2024",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/resp.14729",
+      "publisher": "Wiley / Respirology",
+      "kind": "review",
+      "points": "2022年に日本で喘息関連死亡1,004人、90.5％が65歳以上。高齢者の吸入手技・アドヒアランス・COPD合併がコントロール不良の要因"
+    },
+    {
+      "id": "SRC10",
+      "title": "Novel therapies for severe asthma in children and adults. Breathe 2018;14:59",
+      "url": "https://publications.ersnet.org/content/breathe/14/1/59.full",
+      "publisher": "European Respiratory Society",
+      "kind": "review",
+      "points": "抗IgE抗体は重症持続性アレルギー性喘息でICS/LABAでもコントロール不良な場合の追加治療。生物学的製剤は吸入手技・アドヒアランス・併存症を是正しても不良な重症例に限る"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

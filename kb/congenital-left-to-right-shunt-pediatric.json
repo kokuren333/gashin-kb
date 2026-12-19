@@ -1,0 +1,524 @@
+{
+  "conceptId": "congenital-left-to-right-shunt-pediatric",
+  "nameJa": "先天性心疾患の左右シャント（VSD・ASD・PDA）",
+  "nameEn": "Congenital Left-to-Right Shunt in Children and Adults (VSD, ASD and PDA)",
+  "questionIds": [
+    "medical-111-I-030",
+    "medical-113-A-028",
+    "medical-117-A-072",
+    "medical-117-A-073",
+    "medical-118-D-048"
+  ],
+  "sections": [
+    {
+      "type": "shunt_physiology",
+      "title": "左右シャントの共通病態",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "ASD・VSD・PDAはいずれも通常は左心系から右心系・肺循環への左右シャントを生じ、肺血流量（Qp）が体血流量（Qs）を上回る非チアノーゼ性先天性心疾患である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "Qp/Qsは肺血流と体血流の比で、1.0超が左右シャント優位、1.5以上が血行動態的に有意なシャントの目安になる。Qp/Qs 3.1は肺血流が体血流の約3倍という大きな左右シャントである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "大きな左右シャントが持続すると肺血流増加と容量負荷により心不全を生じ、やがて肺血管病変が進んで肺血管抵抗が上昇するとシャントは減少し、最終的には右左シャントへ逆転するEisenmenger症候群に至りうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "肺高血圧は安静時平均肺動脈圧（mPAP）20mmHg超と定義される（2022年ESC/ERS）。mPAP 30mmHgは肺高血圧に該当するが、閉鎖可否は圧だけでなく肺血管抵抗（PVR）とシャント方向で判断する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "シャント量は欠損孔の大きさだけでなく、肺血管抵抗と体血管抵抗の比や心室コンプライアンス差で決まる。ASDでは主に左右心室のコンプライアンス差がシャント量を規定する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "不可逆的な肺血管病変と右左シャント優位（Eisenmenger生理）では欠損孔閉鎖は禁忌となりうるため、大きなシャントは肺血管病変が固定化する前に閉鎖時期を判断することが重要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "vsd_infant",
+      "title": "乳児の心室中隔欠損症（VSD）と心不全・肺高血圧",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "大きなVSDでは出生後の肺血管抵抗低下に伴い左右シャントが増え、生後2〜3か月頃から哺乳不良・体重増加不良・多呼吸・発汗などのうっ血性心不全症状が現れる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "VSDによるうっ血性心不全の乳児では、利尿薬で肺うっ血と容量負荷を軽減することが内科治療の基本になる。利尿薬はシャント自体を閉じる治療ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "心不全と肺高血圧を伴う大きなVSDの乳児では、薬物療法で粘らず1歳未満での開胸修復手術（欠損孔閉鎖）が適切な治療方針になる。待つほど肺血管病変が進行する危険がある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "高濃度酸素は肺血管を拡張して肺血管抵抗を下げ、左右シャントと肺血流をさらに増やして心不全を悪化させうるため、肺血流増加型のVSD心不全にルーチンに投与しない。低酸素血症への酸素投与とは区別する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "肺血管拡張薬も肺血管抵抗を下げて左右シャントを増やすため、高肺血流による心不全・肺高血圧の乳児VSDでは適切でない。肺動脈性肺高血圧への標的治療薬は、Eisenmenger化や閉鎖適応の文脈で専門的に判断する別問題である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "β遮断薬は乳児の大きなVSDによる高心拍出性心不全の基本治療ではなく、陰性変力作用などで心不全を悪化させうるため、この病態の適切な治療方針には含まれない。Fallot四徴症のチアノーゼ発作でβ遮断薬が使われるのとは対照的である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "小さなVSDは無症状で自然閉鎖も多いが、大きなVSDの心雑音は欠損が大きいほど圧較差が小さく、必ずしも大きくならない。肺高血圧が進むと収縮期雑音は弱まりII音肺動脈成分が亢進する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "catheter_oximetry",
+      "title": "心臓カテーテル検査の酸素飽和度とシャント部位",
+      "statements": [
+        {
+          "id": "C14",
+          "text": "心腔内酸素飽和度のstep-up（段差上昇）が最初に現れる部位で左右シャントの流入部位を推定する。右心房で上昇すれば心房レベル、右心室で上昇すれば心室レベル、肺動脈で上昇すれば大血管レベルである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "ASDでは上大静脈に比べ右心房の酸素飽和度が上昇し、その高値が右心室・肺動脈まで持続する。心房レベルで10%以上の上昇、再現性があれば5%のstep-upも有意とされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "第113回の数値（上大静脈82.5%、右心房92.9%、右心室91.3%、肺動脈92.8%）は右心房でのstep-upでありASDを示す。下大静脈は腎静脈など高酸素血の流入でばらつくため基準には上大静脈が用いられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "VSDでは右心房までは静脈血の飽和度で、右心室でstep-upが生じる。PDAでは右心房・右心室までは上昇せず、肺動脈でstep-upが生じるのが特徴である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "第117回A-072のように右心系の飽和度が肺動脈レベルで初めて大きく上昇する型はPDAであり、心房レベルで上がるASDや心室レベルで上がるVSD、房室中隔欠損症とは部位が異なる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "大動脈縮窄症は左右シャント疾患ではなく酸素飽和度のstep-upを生じず、上肢高血圧と下肢低血圧・大腿動脈拍動減弱が手がかりになる。Ebstein奇形は三尖弁の下方偏位と右心房拡大・三尖弁逆流が主体で、右心房でのstep-upは生じない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "Fallot四徴症は右左シャントによるチアノーゼ性疾患で大動脈血酸素飽和度が低下する。左心房・左心室・大動脈が98%前後で保たれ右心系にstep-upがある所見は、右左シャントではなく左右シャントを示す。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "asd_child",
+      "title": "小児の心房中隔欠損症（ASD）の所見と説明",
+      "statements": [
+        {
+          "id": "C21",
+          "text": "ASDの典型所見はII音の固定性分裂である。右心室容量負荷で肺動脈弁閉鎖が遅れ、呼吸による変動が乏しくなるためである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "ASDの収縮期雑音は欠損孔そのものではなく、増加した血流が肺動脈弁を通過する駆出性雑音で、胸骨左縁第2肋間に最強点を置く。大きなシャントでは三尖弁血流増加による胸骨左縁下部の拡張期雑音（ランブル）も聴取される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "ASDでは右心房・右心室の容量負荷による拡大が生じる。直径12mm程度で右心系拡大を伴えば血行動態的に有意なシャントであり、閉鎖治療の時期を検討する対象になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "小児のASDは多くが無症状で、保育園・学校での運動を一律に制限する必要はない。症状や肺高血圧がある場合に個別に判断する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "ASDの多くは孤発性で、遺伝性発症が多い疾患ではない。家族性や症候群に伴う例はあるが、両親への説明として「遺伝性が多い」とは言わない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "ASDの心房性不整脈は右心房拡大が進む成人期に増え、小児期に多いわけではない。塩分制限も、心不全のないASD小児に心臓の負担を取る目的で一律に課すものではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "ASD閉鎖は、右心室容量負荷がある場合に症状の有無にかかわらず推奨される（肺動脈性肺高血圧がない場合）。二次孔欠損はカテーテルデバイス閉鎖が可能だが、一次孔欠損・静脈洞欠損は外科手術が基本になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "asd_adult_and_prophylaxis",
+      "title": "成人ASDの合併症・閉鎖判断と感染性心内膜炎予防",
+      "statements": [
+        {
+          "id": "C28",
+          "text": "未治療ASDが成人まで残ると、右心房・右心室拡大から心房細動などの心房性不整脈を合併しやすくなり、動悸や息切れの原因になる。加齢で左心室コンプライアンスが低下すると左右シャントはさらに増える。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "成人ASDでmPAP 30mmHg、Qp/Qs 3.1であれば、肺高血圧を認め、肺血流量は体血流量より増加している。心エコーで見られるシャント血流も右房から左房ではなく左房から右房への左右シャントである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "ASD閉鎖の可否はPVRで層別化される。PVR 3Wood単位未満では閉鎖が推奨され、3〜5Wood単位ではQp/Qs 1.5超の有意な左右シャントがあれば閉鎖を考慮し、標的治療でもPVR 5Wood単位以上のままでは閉鎖は推奨されない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "感染性心内膜炎の歯科処置時予防的抗菌薬投与は、人工弁・既往の感染性心内膜炎・未修復チアノーゼ性先天性心疾患・人工材料による修復後6か月以内や残存欠損など高リスク群に限られる。未修復ASD単独は抜歯時の予防投与の対象ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "VSDやPDAはASDより感染性心内膜炎の合併が問題になりやすいが、予防的抗菌薬の適応は疾患名だけでなく高リスク条件（チアノーゼ、人工材料、残存欠損、既往など）で判断する。口腔衛生の維持は全例で重要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7",
+            "SRC8"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "step-upの部位：ASD vs VSD vs PDA",
+      "points": "右心房で上昇すればASD、右心室で上昇すればVSD、肺動脈で上昇すればPDA。最初に段差が現れる部位がシャント流入部位を示す。",
+      "sourceIds": [
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "左右シャント vs 右左シャント",
+      "points": "左右シャントは肺血流増加・非チアノーゼで右心系飽和度が上がる。右左シャント（Fallot四徴症、Eisenmenger化）は大動脈血飽和度が下がりチアノーゼを生じる。",
+      "sourceIds": [
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "大きなVSDの乳児 vs 小さなVSD",
+      "points": "大きなVSDは生後2〜3か月で心不全・肺高血圧を生じ早期手術の対象になる。小さなVSDは無症状で自然閉鎖も多く経過観察になる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "利尿薬 vs 肺血管拡張薬・高濃度酸素（乳児VSD）",
+      "points": "利尿薬は肺うっ血を減らす。肺血管拡張薬と高濃度酸素は肺血管抵抗を下げて左右シャントを増やし、心不全を悪化させうる。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "β遮断薬：VSD心不全 vs Fallot発作",
+      "points": "乳児の大きなVSD心不全ではβ遮断薬は基本治療でない。Fallot四徴症のチアノーゼ発作では右室流出路狭窄の緩和にβ遮断薬が使われる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "肺高血圧の成因：高肺血流 vs 肺血管病変",
+      "points": "乳児VSDの肺高血圧は高肺血流が主因で閉鎖で改善が期待できる。肺血管病変が固定化しPVRが高止まりしたEisenmenger生理では閉鎖が有害になる。",
+      "sourceIds": [
+        "SRC4",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "ASDの雑音 vs VSD・PDAの雑音",
+      "points": "ASDは胸骨左縁第2肋間の肺動脈駆出性収縮期雑音と固定性II音分裂、VSDは胸骨左縁下部の汎収縮期雑音、PDAは連続性雑音が典型である。",
+      "sourceIds": [
+        "SRC2",
+        "SRC10"
+      ]
+    },
+    {
+      "topic": "ASDの容量負荷 vs VSD・PDAの容量負荷",
+      "points": "ASDは右心房・右心室の容量負荷、VSDとPDAは左心房・左心室の容量負荷が主体になる。拡大する心腔がシャント部位の手がかりになる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "小児ASD vs 成人ASD",
+      "points": "小児ASDは多くが無症状で不整脈は少ない。成人まで未治療だと右心房拡大から心房細動、肺高血圧、右心不全が増える。",
+      "sourceIds": [
+        "SRC3",
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "二次孔ASD vs 一次孔・静脈洞ASD",
+      "points": "二次孔欠損は条件が合えばカテーテルデバイス閉鎖が可能。一次孔欠損（房室中隔欠損の一部）と静脈洞欠損は外科手術が基本である。",
+      "sourceIds": [
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "Qp/QsとPVR：閉鎖推奨 vs 閉鎖禁忌",
+      "points": "Qp/Qs 1.5以上でPVRが低ければ閉鎖を推奨・考慮する。PVRが高度で右左シャント優位なら、Qp/Qsが大きく見えても閉鎖は推奨されない。",
+      "sourceIds": [
+        "SRC4",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "感染性心内膜炎予防：未修復ASD vs 高リスク群",
+      "points": "未修復ASD単独では抜歯時の予防的抗菌薬は不要。人工弁・既往感染性心内膜炎・未修復チアノーゼ性疾患・人工材料修復後早期や残存欠損では対象になる。",
+      "sourceIds": [
+        "SRC7",
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "大動脈縮窄症・Ebstein奇形 vs シャント疾患",
+      "points": "大動脈縮窄症は圧較差と上下肢血圧差、Ebstein奇形は三尖弁下方偏位と右心房拡大が主体で、いずれも右心系酸素飽和度のstep-upを生じない。",
+      "sourceIds": [
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "運動制限・塩分制限：心不全なしASD vs 心不全例",
+      "points": "心不全や肺高血圧のない小児ASDに保育園の運動制限や塩分制限を一律に課さない。制限は心不全・肺高血圧など病態に応じて個別に判断する。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第111回（2017年）の乳児VSD問題は、利尿薬と1歳未満の修復手術が正答で、高濃度酸素・肺血管拡張薬・β遮断薬が誤りという骨格は現行の小児先天性心疾患ガイドラインでも変わっていない。",
+    "肺高血圧の定義は2022年ESC/ERSガイドラインで平均肺動脈圧25mmHg以上から20mmHg超へ引き下げられた。第117回（2023年）のmPAP 30mmHgは旧定義でも新定義でも肺高血圧に該当する。",
+    "感染性心内膜炎の予防的抗菌薬投与は2007年のAHA勧告以降、高リスク群に限定する方向が定着し、2023年ESCガイドラインでも未修復ASD単独は対象でない。第117回の抜歯時予防投与はこの限定化を前提に誤りとなる。",
+    "二次孔ASDのカテーテルデバイス閉鎖は普及したが、一次孔欠損・静脈洞欠損は外科手術が基本であり、閉鎖方法は欠損型と辺縁（rim）で決まる点は第118回（2024年）でも前提になる。",
+    "肺動脈性肺高血圧を伴うASDでは標的治療薬でPVRを下げてから閉鎖するtreat-and-repair戦略が議論されているが、これは成人ASD-PAHの専門的判断であり、高肺血流で心不全を呈する乳児VSDに肺血管拡張薬を使うこととは別である。",
+    "心臓カテーテル検査の酸素飽和度によるシャント部位同定は古典的手法で、現在は心エコーが第一選択だが、肺高血圧や閉鎖適応の判定ではカテーテルによる圧・PVR測定が依然重要である。",
+    "ASDの閉鎖基準はQp/Qsだけでなく右心室容量負荷とPVRで判断する方向に整理され、2020年ESC成人先天性心疾患ガイドラインではPVR 3Wood単位未満で閉鎖推奨、3〜5で考慮、標的治療後も5以上では非推奨とされた。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "先天性心疾患並びに小児期心疾患の診断検査と薬物療法ガイドライン（2018年改訂版）",
+      "url": "https://jscvs.or.jp/wp-content/uploads/JCS2018_Yasukochi.pdf",
+      "publisher": "日本循環器学会ほか合同班",
+      "kind": "guideline",
+      "points": "小児先天性心疾患の診断検査と薬物療法（抗心不全治療・小児肺高血圧治療薬を含む）、疾患別の手術適応決定のための検査"
+    },
+    {
+      "id": "SRC2",
+      "title": "Adult congenital heart disease (Cardiology Explained)",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK2212/",
+      "publisher": "NCBI Bookshelf",
+      "kind": "textbook",
+      "points": "大きなVSDは生後2〜3か月で心不全、ASDは固定性II音分裂と肺動脈弁血流増加による収縮期雑音・右心系拡大、PDAは連続性雑音とEisenmenger化"
+    },
+    {
+      "id": "SRC3",
+      "title": "Hemodynamic assessment of atrial septal defects",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6174148/",
+      "publisher": "Journal of Thoracic Disease / PMC",
+      "kind": "review",
+      "points": "小児ASDは左右シャントと右心系拡大・正常肺動脈圧、心房レベル酸素飽和度step-up（10%以上、再現性あれば5%）、Qp/Qs 1.5以上が有意で閉鎖を促す、下大静脈飽和度は不安定"
+    },
+    {
+      "id": "SRC4",
+      "title": "2020 ESC Guidelines for Adult Congenital Heart Disease: Key Points",
+      "url": "https://www.acc.org/Latest-in-Cardiology/ten-points-to-remember/2020/08/29/13/17/2020-ESC-Guidelines-for-Adult-CHD-ESC-2020",
+      "publisher": "American College of Cardiology",
+      "kind": "guideline",
+      "points": "Qp/Qs 1.5超のASD・VSD・PDA閉鎖はPVR 3Wood単位未満でClass I、3〜5でIIa、標的治療後も5以上ではASD閉鎖非推奨"
+    },
+    {
+      "id": "SRC5",
+      "title": "2022 ESC/ERS Guidelines for Pulmonary Hypertension: Key Points",
+      "url": "https://www.acc.org/Latest-in-Cardiology/ten-points-to-remember/2022/08/30/19/11/2022-ESC-Guidelines-for-Pulmonary-Hypertension-ESC-2022",
+      "publisher": "American College of Cardiology",
+      "kind": "guideline",
+      "points": "肺高血圧は安静時平均肺動脈圧20mmHg超、肺動脈性肺高血圧はPVR 2Wood単位超かつ肺動脈楔入圧15mmHg以下、確定は右心カテーテル"
+    },
+    {
+      "id": "SRC6",
+      "title": "Treat-and-Repair Strategy for Atrial Septal Defect and Associated Pulmonary Arterial Hypertension",
+      "url": "https://www.jstage.jst.go.jp/article/circj/80/1/80_CJ-15-1235/_html/-char/en",
+      "publisher": "Circulation Journal (J-STAGE)",
+      "kind": "review",
+      "points": "ASD-PAHではPVRとQp/Qsによる閉鎖適応基準（Qp/Qs 1.5以上など）と、標的治療後に閉鎖するtreat-and-repairの適応と限界"
+    },
+    {
+      "id": "SRC7",
+      "title": "JCS 2017 Guideline on Prevention and Treatment of Infective Endocarditis",
+      "url": "https://www.jstage.jst.go.jp/article/circj/83/8/83_CJ-19-0549/_html/-char/ja",
+      "publisher": "日本循環器学会 (Circulation Journal)",
+      "kind": "guideline",
+      "points": "感染性心内膜炎の予防と治療、予防的抗菌薬投与は高リスク群に限定される"
+    },
+    {
+      "id": "SRC8",
+      "title": "2023 ESC Guidelines for Management of Endocarditis: Key Points",
+      "url": "https://www.acc.org/Latest-in-Cardiology/ten-points-to-remember/2023/08/29/20/49/2023-esc-guidelines-for-endocarditis-esc-2023",
+      "publisher": "American College of Cardiology",
+      "kind": "guideline",
+      "points": "感染性心内膜炎予防は高リスク患者の高リスク歯科処置に限定され、未修復ASD単独は対象でない"
+    },
+    {
+      "id": "SRC9",
+      "title": "Clinical impact of transcatheter atrial septal defect closure on new onset atrial fibrillation in adult patients",
+      "url": "https://www.journal-of-cardiology.com/article/S0914-5087(20)30027-7/fulltext",
+      "publisher": "Journal of Cardiology",
+      "kind": "article",
+      "points": "成人ASDと新規心房細動の関連、閉鎖方法による心房細動発生への影響"
+    },
+    {
+      "id": "SRC10",
+      "title": "Acyanotic Congenital Heart Disease (Harriet Lane Handbook table)",
+      "url": "https://www.unboundmedicine.com/harrietlane/view/Harriet_Lane_Handbook/309379/all/Section_IX_A",
+      "publisher": "Unbound Medicine",
+      "kind": "textbook",
+      "points": "VSDは胸骨左縁下部の汎収縮期雑音、ASDは固定性II音分裂と胸骨左縁上部の収縮期雑音・拡張期ランブル、PDAは連続性機械様雑音"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

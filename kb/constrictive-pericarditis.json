@@ -1,0 +1,557 @@
+{
+  "conceptId": "constrictive-pericarditis",
+  "nameJa": "収縮性心膜炎",
+  "nameEn": "Constrictive Pericarditis",
+  "questionIds": [
+    "medical-114-D-041",
+    "medical-119-D-002"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "収縮性心膜炎は、心膜が肥厚・線維化・石灰化して伸展性を失い、心室の拡張が物理的に制限される病態である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "拡張早期には急速な心室充満が起こるが、硬い心膜の伸展限界に達すると充満が突然停止する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "慢性の収縮性心膜炎は、3〜6か月以上持続する締め付けを指し、炎症による一過性の収縮とは区別される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態生理",
+      "statements": [
+        {
+          "id": "C4",
+          "text": "硬い心膜は心臓全体の容積を固定するため、左右の心室は限られた容積を取り合い、心室相互依存性が亢進する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "吸気時に右室への静脈還流が増えると心室中隔が左室側へ偏位し、左室充満と左室収縮期圧が低下する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC8",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "硬い心膜は胸腔内圧の変動を心腔内に伝えにくくし、胸腔内圧と心腔内圧の解離を生じる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC8",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "拡張期の心室圧波形は、急速充満の後に充満が突然停止することを反映して、dip-and-plateau（square root sign）を示す。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "疫学・原因",
+      "statements": [
+        {
+          "id": "C8",
+          "text": "先進国では、特発性・ウイルス性、心臓手術後、縦隔への放射線治療後が主な原因である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "世界的には結核が最も多い原因であり、結核性心膜液貯留例の約50%が抗結核治療にもかかわらず収縮性心膜炎に進行する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "心膜炎から収縮性心膜炎への進行率は原因により大きく異なり、ウイルス性・特発性では1%未満、免疫介在性・腫瘍性では2〜5%、細菌性（特に化膿性）では20〜30%とされる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "急性心膜炎の約9%が収縮性心膜炎の生理を呈するとの報告がある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症状・身体所見",
+      "statements": [
+        {
+          "id": "C12",
+          "text": "主症状は右心不全症状であり、頸静脈怒張、下腿浮腫、肝腫大、腹水、労作時呼吸困難、易疲労感がみられる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "頸静脈圧は上昇し、吸気時に頸静脈が虚脱せずむしろ怒張するKussmaul徴候がみられることがある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "拡張早期に心室充満が急停止することに対応して、拡張早期過剰心音（pericardial knock）が聴取されることがある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "心音は微弱になることがあり、心房細動を合併しやすい。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "肝うっ血が進行すると肝機能障害をきたし、慢性例では心原性肝硬変に至ることがある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断",
+      "statements": [
+        {
+          "id": "C17",
+          "text": "心エコー図は第一選択の画像検査であり、呼吸性心室中隔偏位、僧帽弁流入血流の呼吸性変動、組織ドプラ所見などを評価する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "僧帽弁流入E波のピーク速度は吸気時に25%以上低下することが収縮の所見とされ、呼気時に回復する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "組織ドプラで内側僧帽弁輪e'速度が保たれる、または亢進する（9 cm/s以上）ことは、心筋自体の弛緩が保たれていることを示し、拘束型心筋症との鑑別に有用である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "心室中隔偏位と、内側e'速度9 cm/s以上または肝静脈呼気時拡張期逆流比0.79以上の組合せは、感度87%、特異度91%で収縮性心膜炎を診断する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "胸部X線・CTで心膜石灰化を認めることがあるが、石灰化の有無だけで収縮性心膜炎の診断は決まらない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "CT・心臓MRIでは心膜肥厚（正常は3 mm未満）を評価するが、手術で確認された収縮性心膜炎の約18%は心膜厚が正常（2 mm以下）であり、肥厚がないことで診断を否定できない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "右心カテーテル検査では、左右心室の拡張末期圧が5 mmHg以内に均等化し、dip-and-plateau波形がみられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "左右心室圧の同時記録では、吸気時に左室収縮期圧が低下する一方で右室収縮期圧が上昇する不協和な呼吸性変動がみられ、拘束型心筋症との鑑別に有用である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "心電図では低電位や心房細動がみられることが多く、BNPの上昇は拘束型心筋症に比べて軽度にとどまることが多い[?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C26",
+          "text": "慢性の収縮性心膜炎に対する根治的治療は心膜切除術（心膜剥皮術）であり、症状のある持続する収縮に対して推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "炎症が残る新規発症の収縮では、抗炎症治療（NSAIDs、コルヒチンなど）をまず試み、手術を回避できる場合がある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "一過性収縮性心膜炎は抗炎症治療により平均約8週間で収縮所見が消失することがあり、3〜6か月持続する場合に慢性と判断して手術を検討する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "手術ができない場合や手術までの待機期間には、利尿薬による体液管理などの対症療法が行われる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "心嚢ドレナージは心タンポナーデの治療であり、心膜液貯留を伴わない慢性収縮性心膜炎の治療にはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "コルヒチンは急性心膜炎・再発性心膜炎の治療薬であり、慢性に線維化した収縮に対する根治治療ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "結核が原因の場合は抗結核治療が原因治療となり、手術適応の判断も含めて専門的評価を要する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prognosis",
+      "title": "予後",
+      "statements": [
+        {
+          "id": "C33",
+          "text": "心膜切除術後の周術期死亡率は約6%であり、長期生存は原因により大きく異なり、7年生存率は特発性88%、心臓手術後66%、放射線治療後27%と報告されている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C34",
+          "text": "日本の45例の報告では、心膜切除術後の5年イベントフリー生存率は65%であり、特発性80%、結核性100%、心臓手術後52%であった。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C35",
+          "text": "術後も症状改善には数か月を要することがあり、術後の右房圧高値は予後不良と関連する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "収縮性心膜炎は心膜が硬くて心臓が広がれない病態、拘束型心筋症は心筋自体が硬くて広がれない病態である。両者とも拡張障害と右心不全症状を呈するため臨床像は酷似するが、治療が手術か内科治療かで全く異なるため鑑別が必須である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "拘束型心筋症（病態の違い）"
+    },
+    {
+      "points": "収縮性心膜炎では内側僧帽弁輪e'速度が保たれるか亢進する（9 cm/s以上）のに対し、拘束型心筋症では著明に低下する。収縮性心膜炎では呼吸性心室中隔偏位がみられるが、拘束型心筋症では目立たない。",
+      "sourceIds": [
+        "SRC4",
+        "SRC1"
+      ],
+      "topic": "拘束型心筋症（心エコー所見）"
+    },
+    {
+      "points": "収縮性心膜炎では左右心室の拡張末期圧が5 mmHg以内に均等化し、左右心室収縮期圧の呼吸性変動は不協和である。拘束型心筋症では左室拡張末期圧が右室拡張末期圧を5 mmHg以上上回ることが多く、左右心室圧の呼吸性変動は協和的である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC8"
+      ],
+      "topic": "拘束型心筋症（心カテーテル所見）"
+    },
+    {
+      "points": "心タンポナーデは心膜液貯留による心臓の圧迫で、奇脈、頸静脈怒張、心音微弱のBeck三徴と急速な血行動態悪化が特徴である。収縮性心膜炎は硬い心膜による慢性の拡張制限で、経過は緩徐であり、治療はドレナージではなく心膜切除術である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "心タンポナーデ"
+    },
+    {
+      "points": "急性心筋炎は心筋の炎症により収縮障害・不整脈・胸痛をきたす疾患で、カテーテル検査でdip-and-plateau波形や左右心室拡張末期圧の均等化は示さない。心筋トロポニン上昇や心臓MRIでの心筋浮腫・遅延造影が診断の手がかりとなる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC1"
+      ],
+      "topic": "急性心筋炎"
+    },
+    {
+      "points": "肥大型心筋症は左室壁の肥厚による拡張障害と左室流出路狭窄をきたす疾患で、収縮期雑音や左室流出路圧較差が特徴である。収縮性心膜炎のような左右心室拡張末期圧の均等化や不協和な呼吸性圧変動はみられない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC8"
+      ],
+      "topic": "肥大型心筋症"
+    },
+    {
+      "points": "大動脈弁狭窄症では左室収縮期圧と大動脈圧の間に圧較差が生じ、収縮期駆出性雑音と左室肥大を呈する。左右心室の拡張末期圧が均等化する収縮性心膜炎の血行動態とは異なる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC8"
+      ],
+      "topic": "大動脈弁狭窄症"
+    },
+    {
+      "points": "大動脈弁閉鎖不全症では拡張期に大動脈から左室への逆流により脈圧開大や拡張期雑音を呈し、左室拡張末期圧が上昇する。dip-and-plateau波形や左右心室圧の均等化は収縮性心膜炎の所見であり、大動脈弁閉鎖不全症ではみられない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC8"
+      ],
+      "topic": "大動脈弁閉鎖不全症"
+    },
+    {
+      "points": "急性心膜炎に伴う一過性の収縮は炎症による可逆的な締め付けで、抗炎症治療により平均約8週間で消失しうる。慢性収縮性心膜炎は線維化・石灰化による不可逆的な締め付けで、抗炎症治療では改善せず心膜切除術が必要である。",
+      "sourceIds": [
+        "SRC7",
+        "SRC1"
+      ],
+      "topic": "急性心膜炎・一過性収縮性心膜炎"
+    },
+    {
+      "points": "滲出性収縮性心膜炎は心膜液貯留と収縮生理が共存する病態で、心嚢液ドレナージ後も右房圧が50%以上低下しない、または10 mmHgを超えて残存することで診断される。治療は臓側心膜の切除を含む心膜切除術が検討される。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "滲出性収縮性心膜炎"
+    },
+    {
+      "points": "肺高血圧や重症三尖弁閉鎖不全症も頸静脈怒張・浮腫・肝腫大をきたすが、収縮性心膜炎のような心室相互依存性の亢進やdip-and-plateau波形は示さない。心エコーのMayo Clinic基準は収縮性心膜炎と重症三尖弁閉鎖不全症の鑑別にも有用である。",
+      "sourceIds": [
+        "SRC4",
+        "SRC1"
+      ],
+      "topic": "右心不全の他原因（肺高血圧・三尖弁閉鎖不全症）"
+    },
+    {
+      "points": "左心不全では肺うっ血による起座呼吸・発作性夜間呼吸困難が前面に出て、左室収縮障害や弁膜症を伴うことが多い。収縮性心膜炎では右心不全症状が前面に出て、左室収縮能は保たれることが多い。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "左心不全"
+    },
+    {
+      "points": "心膜切除術は硬い心膜を取り除く慢性収縮性心膜炎の根治治療、心嚢ドレナージは貯留した心膜液を排出する心タンポナーデの治療である。液貯留のない慢性収縮にドレナージを行っても拡張制限は解除されない。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "心膜切除術と心嚢ドレナージの適応"
+    },
+    {
+      "points": "肝硬変でも腹水・下腿浮腫・肝腫大をきたすが、頸静脈圧の上昇やKussmaul徴候、心膜肥厚・石灰化、dip-and-plateau波形はみられない。収縮性心膜炎による肝うっ血と肝硬変の鑑別には頸静脈所見と心臓画像・カテーテル検査が有用である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "肝硬変による腹水・浮腫"
+    }
+  ],
+  "eraConsiderations": [
+    "2015年ESC心膜疾患ガイドラインが長らく標準であったが、2025年にESC心筋炎・心膜炎ガイドラインが統合版として公表され、心筋炎と心膜炎を炎症性心筋心膜症候群（IMPS）として一体的に扱う概念が導入された。",
+    "診断の重心は心膜肥厚の形態評価から、心室相互依存性・呼吸性変動などの生理学的評価へ移っている（Mayo Clinicエコー基準2014年、心臓カテーテル基準2008年）。",
+    "原因の変遷：先進国では結核・化膿性心膜炎が減少し、特発性・心臓手術後・放射線治療後が中心となった。一方、世界全体では結核が依然として最も多い原因である。",
+    "一過性収縮の認識（1987年Sagrista-Sauledaら、2004年Haleyら）により、炎症性の収縮では抗炎症治療を先行して手術を回避する方針が確立した。",
+    "心臓MRIの遅延造影で心膜の炎症を評価し、可逆性を予測する手法が加わり、手術と抗炎症治療の選択に用いられるようになった。",
+    "2025年ESCガイドラインでは、重症三尖弁逆流を伴う収縮性心膜炎に対する三尖弁修復が新たな推奨項目として加わった。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "2015 ESC Guidelines for the diagnosis and management of pericardial diseases",
+      "url": "https://academic.oup.com/eurheartj/article/36/42/2921/2293375",
+      "publisher": "European Society of Cardiology",
+      "kind": "guideline",
+      "points": "収縮性心膜炎の定義、原因別進行率、右心不全症状、エコー・CT・CMR・カテーテル診断基準、一過性収縮と慢性収縮の区別、心膜切除術の適応を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "2025 ESC Guidelines for the management of myocarditis and pericarditis",
+      "url": "https://academic.oup.com/eurheartj/article/46/40/3952/8234483",
+      "publisher": "European Society of Cardiology",
+      "kind": "guideline",
+      "points": "2015年ガイドラインを更新する統合版。炎症性心筋心膜症候群（IMPS）の概念、炎症を伴う新規発症の収縮に対する抗炎症治療の優先、心膜切除術の位置づけ、三尖弁修復の新規推奨を支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Constrictive Pericarditis",
+      "url": "https://preview.ncbi.nlm.nih.gov/books/NBK459314/",
+      "publisher": "StatPearls, NCBI Bookshelf",
+      "kind": "review",
+      "points": "病態生理、結核が世界最多の原因であること、Kussmaul徴候・pericardial knock・右心不全症状、診断手順、治療選択の概説を支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Echocardiographic diagnosis of constrictive pericarditis: Mayo Clinic criteria",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24633783/",
+      "publisher": "Circulation: Cardiovascular Imaging",
+      "kind": "primary",
+      "points": "呼吸性心室中隔偏位、内側e'速度9 cm/s以上、肝静脈呼気時拡張期逆流比0.79以上などのMayo Clinicエコー基準と、その感度・特異度、拘束型心筋症・重症三尖弁閉鎖不全症との鑑別を支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Constrictive pericarditis in 26 patients with histologically normal pericardial thickness",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14517161/",
+      "publisher": "Circulation",
+      "kind": "primary",
+      "points": "手術で確認された収縮性心膜炎143例のうち18%で心膜厚が正常（2 mm以下）であり、心膜厚が正常でも心膜切除術の効果は変わらないことを支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Constrictive pericarditis: etiology and cause-specific survival after pericardiectomy",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15093882/",
+      "publisher": "Journal of the American College of Cardiology",
+      "kind": "primary",
+      "points": "心膜切除術163例の原因分布（特発性46%、心臓手術後37%、放射線9%）、周術期死亡率6%、7年生存率（特発性88%、手術後66%、放射線後27%）と予後不良因子を支持する。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Transient constrictive pericarditis: causes and natural history",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14736448/",
+      "publisher": "Journal of the American College of Cardiology",
+      "kind": "primary",
+      "points": "一過性収縮性心膜炎36例の検討。抗炎症治療により平均8.3週間で収縮所見が消失し、手術を要しなかったこと、原因として心臓手術後が最多（25%）であったことを支持する。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Value of dynamic respiratory changes in left and right ventricular pressures for the diagnosis of constrictive pericarditis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8640975/",
+      "publisher": "Circulation",
+      "kind": "primary",
+      "points": "左右心室圧の同時記録における不協和な呼吸性変動（吸気時の左室収縮期圧低下と右室収縮期圧上昇）が、収縮性心膜炎を他の心不全原因から区別することを支持する。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Long-Term Clinical Outcomes and Prognostic Factors After Pericardiectomy for Constrictive Pericarditis in a Japanese Population",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27928144/",
+      "publisher": "Circulation Journal (PubMed)",
+      "kind": "primary",
+      "points": "日本人45例の心膜切除術後の長期成績。5年イベントフリー生存率65%、原因別（特発性80%、結核性100%、心臓手術後52%）、術後右房圧9 mmHg以上での予後不良を支持する。"
+    }
+  ],
+  "researchedBy": "Muse survey (wave38)",
+  "researchedAt": "",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

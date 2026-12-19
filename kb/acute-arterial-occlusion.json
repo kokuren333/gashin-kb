@@ -1,0 +1,508 @@
+{
+  "conceptId": "acute-arterial-occlusion",
+  "nameJa": "急性動脈閉塞・動脈塞栓",
+  "nameEn": "Acute Arterial Occlusion and Arterial Embolism",
+  "questionIds": [
+    "medical-114-B-033",
+    "medical-115-A-034",
+    "medical-119-D-057"
+  ],
+  "sections": [
+    {
+      "type": "definition_and_severity",
+      "title": "定義と5P・重症度分類（Rutherford分類）",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "急性動脈閉塞は四肢の動脈が突然閉塞して血流が急減し、肢の存亡が脅かされる血管救急であり、症状の持続期間が2週間未満のものを急性肢虚血と定義する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "典型症状は5P、すなわち突然の疼痛、脈拍消失、蒼白、知覚異常、運動麻痺であり、虚脱を加えて6Pとすることもある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "疼痛は最も早期に現れる症状で、知覚異常や運動麻痺は虚血が進行した後期徴候であり、重症の虚血を示す。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "完全な動脈閉塞では、神経は4〜6時間、筋は6〜8時間、皮膚は8〜12時間で非可逆的変化に至る。骨格筋は虚血に弱く、おおむね6時間以内の血行再建が目標とされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "Rutherford分類では、I（viable）は知覚・運動障害がなく動脈・静脈ドプラ信号とも聴取可能、IIa（marginally threatened）は趾に限局した軽度の知覚障害で動脈ドプラはしばしば聴取不能、IIb（immediately threatened）は趾を越える知覚障害と軽〜中等度の筋力低下、III（irreversible）は深い知覚麻痺と麻痺で動脈・静脈ドプラとも聴取不能の非可逆的虚血である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "Rutherford IIbでは画像検査で血行再建を遅らせてはならず即時の血行再建が必要であり、IIIでは再灌流がかえって危険なため一次切断が選択される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "足背動脈と後脛骨動脈のドプラ聴診と足関節血圧測定が重症度判定に有用で、5Pのうち少なくとも1つがあり足関節血圧が50 mmHg以下の場合は急性動脈閉塞と診断しうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "etiology_embolism_vs_thrombosis",
+      "title": "原因：塞栓症と血栓症の鑑別",
+      "statements": [
+        {
+          "id": "C8",
+          "text": "急性動脈閉塞の原因は、他部位から流れてきた血栓などが末梢動脈を閉塞する塞栓症と、血管内膜病変部に急速に血栓が形成される血栓症に大別される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "塞栓症の多くは心原性塞栓症であり、心房細動が最多の塞栓源で、左心耳に形成された血栓が由来となる。その他に心筋梗塞後の左室壁在血栓、弁膜症や人工弁、感染性心内膜炎の疣贅、心臓腫瘍などがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "塞栓は動脈が狭くなる部位や分岐部に詰まりやすく、最も多いのは大腿動脈分岐部で、次いで膝窩動脈分岐部、大動脈分岐部などである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "塞栓症は側副血行路が発達していないため発症が突然で重篤であり、間歇性跛行の既往がなく、対側肢の脈拍は正常であることが多い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "血栓症は閉塞性動脈硬化症などの慢性狭窄病変に、プラーク破綻や循環不全、過凝固状態などを契機に血栓が形成されて起こり、側副血行路が発達しているため塞栓症より緩徐な経過をとり、間歇性跛行の既往を伴うことが多い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "その他の原因としてバイパスグラフト閉塞、動脈瘤内の血栓、外傷、カテーテル操作などの医原性、大動脈解離、過凝固状態などがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断：身体所見・検査・画像",
+      "statements": [
+        {
+          "id": "C14",
+          "text": "急性動脈閉塞は病歴・視診・触診・ドプラ聴診による臨床診断が中心であり、重症例では検査や画像が治療を遅らせてはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "心電図で心房細動や最近の心筋梗塞などの塞栓源の手がかりを探し、後に心エコーで塞栓源を検索する。凝固系検査や血栓性素因のスクリーニングも行われる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "造影CT（CT血管造影）は第一選択の画像検査で、閉塞部位と範囲の同定、塞栓源の検索、多発塞栓の鑑別に有用であり、治療を遅らせない範囲で行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "血液検査では血清CK、ミオグロビン、LDH、カリウム、乳酸、血液ガス分析でのアシドーシスの有無が、虚血の重症度と再灌流障害の発生予測に重要な指標となる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "血管造影（DSA）は閉塞部位の確定と同時に、血栓除去や血栓溶解などの治療へつなげられ、血行再建の完了時にも血管造影で血流の確認を行うことが推奨される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "reperfusion_injury_mnms",
+      "title": "再灌流障害と筋腎代謝症候群（MNMS）",
+      "statements": [
+        {
+          "id": "C19",
+          "text": "長時間の虚血で筋細胞が壊死し、カリウムイオン、ミオグロビン、クレアチンキナーゼ、乳酸などが患肢内に蓄積する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "血行再建によりこれらの代謝産物が全身に流出すると筋腎代謝症候群を起こし、高カリウム血症、不整脈、肺水腫、代謝性アシドーシス、ミオグロビン尿をきたし、重症では心不全や腎不全で突然死しうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "再灌流後の高カリウム血症は心電図変化や心停止を起こしうるため、血清カリウムと心電図を密に監視し、積極的に治療する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "ミオグロビン尿は褐色から赤褐色の尿を呈し、血清CKの著明な上昇を伴う横紋筋融解による急性腎障害の原因となる。再灌流後に尿中に現れる色素はミオグロビンであり、ビリルビンは筋腎代謝症候群の構成要素には含まれない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "再灌流で毛細血管透過性が亢進して筋浮腫が生じ、筋区画内圧が上昇するとコンパートメント症候群を起こす。区画内圧が30 mmHgを超えると非可逆的な神経・筋壊死が起こりうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "コンパートメント症候群は不釣り合いな疼痛、他動伸展時痛、区画の緊張、知覚異常で疑い、確立すれば緊急の筋膜切開術が必要で、診断から2時間以内の実施が推奨される。予防的な筋膜切開はルーチンとはしない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "再灌流後は十分な輸液で尿量を確保し、ミオグロビンによる急性腎障害の予防と、高カリウム血症やアシドーシスの補正を行う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療：ヘパリン・血行再建・塞栓源対策",
+      "statements": [
+        {
+          "id": "C26",
+          "text": "急性動脈閉塞と診断されれば、禁忌がなければ直ちに未分画ヘパリンを静注し、閉塞部位の近位・遠位への二次血栓の進展を防ぐ。ヘパリンは既存の血栓を溶かすものではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "血行再建は外科的血栓塞栓除去術やバイパス術、カテーテル的血栓溶解療法、経皮的血栓吸引・血栓回収術、ハイブリッド治療から、重症度と原因、施設の体制に応じて選ぶ。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "塞栓による閉塞ではFogartyバルーンカテーテルによる血栓塞栓除去術が標準的治療の一つであり、血栓症では血栓溶解療法や血管形成術、バイパス術が選ばれることが多い。動脈硬化の強い血管では塞栓除去術単独は失敗しやすい。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "カテーテル的血栓溶解療法はRutherford I〜IIaの血栓性閉塞などで選択肢となるが、効果発現に数時間から数日を要するため、直ちに脅かされた肢には適さないことが多い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "血行再建後は塞栓源の検索と再発予防が必須であり、心房細動が原因の場合は長期の抗凝固療法を行う。非弁膜症性心房細動における脳梗塞・全身性塞栓症の予防では、DOACが第一選択とされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "動脈閉塞に対する治療として下大静脈フィルターは適応がない。下大静脈フィルターは静脈血栓塞栓症（深部静脈血栓症・肺塞栓症）において、抗凝固療法が禁忌・不成功・合併症の場合などに肺塞栓予防として用いる静脈側の器具である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "塞栓症は突然発症で重篤、間歇性跛行の既往なし、対側肢の脈拍は正常。血栓症は慢性狭窄を背景に緩徐な経過で、間歇性跛行の既往があり、対側肢の脈拍も低下していることが多い。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "塞栓症 vs 血栓症（発症様式）"
+    },
+    {
+      "points": "疼痛・蒼白・脈拍消失・冷感は早期からみられる。知覚異常と運動麻痺は虚血が進行した後期徴候で、出現すれば肢は脅かされている（Rutherford IIb以上）ことを意味する。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "5Pの早期徴候 vs 後期徴候"
+    },
+    {
+      "points": "Iは知覚・運動障害なしでドプラ両信号あり。IIaは趾限局の知覚障害のみ。IIbは趾を越える知覚障害と筋力低下で即時血行再建。IIIは動脈・静脈ドプラとも聴取不能で非可逆的、一次切断を検討する。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3",
+        "SRC4"
+      ],
+      "topic": "Rutherford I vs IIa vs IIb vs III"
+    },
+    {
+      "points": "再灌流後に尿中に現れるのは筋崩壊由来のミオグロビンで、褐色尿とCK著増を伴う。ビリルビンは筋腎代謝症候群の構成要素ではなく、再灌流障害では生じない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "ミオグロビン尿 vs ビリルビン尿"
+    },
+    {
+      "points": "再灌流では下肢浮腫、高カリウム血症、乳酸アシドーシス、血清CK高値、ミオグロビン尿が起こりうる。ビリルビン尿はこれらに含まれない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "再灌流で起きるもの vs 起きないもの"
+    },
+    {
+      "points": "再灌流で毛細血管透過性が亢進して筋浮腫が生じ、区画内圧上昇でコンパートメント症候群となる。再灌流前の虚血肢では浮腫は乏しいことが多い。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "浮腫・コンパートメント症候群 vs 浮腫なし"
+    },
+    {
+      "points": "ヘパリンは二次血栓の進展を防ぐもので、既存の血栓を溶かさない。血栓溶解療法はカテーテルから血栓溶解薬を投与して血栓を溶かすが、効果まで数時間から数日を要する。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "ヘパリン vs 血栓溶解療法"
+    },
+    {
+      "points": "塞栓による閉塞やIIbの肢ではFogartyカテーテルによる外科的血栓塞栓除去術が速やかで適する。血栓症やI〜IIaではカテーテル的血栓溶解療法も選択肢となる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "外科的血栓除去術 vs カテーテル的血栓溶解療法"
+    },
+    {
+      "points": "下大静脈フィルターは静脈血栓塞栓症で抗凝固が禁忌・不成功の場合に肺塞栓を防ぐ静脈側の器具であり、動脈閉塞の治療には適応がない。動脈と静脈を取り違えない。",
+      "sourceIds": [
+        "SRC5",
+        "SRC6"
+      ],
+      "topic": "動脈閉塞 vs 静脈血栓塞栓症（下大静脈フィルターの適応）"
+    },
+    {
+      "points": "心房細動など心原性塞栓の再発予防には長期の抗凝固療法（DOACが第一選択）を用いる。動脈硬化性血栓症の再発予防には抗血小板薬とスタチン、危険因子管理が中心となる。",
+      "sourceIds": [
+        "SRC4",
+        "SRC7"
+      ],
+      "topic": "DOAC vs 抗血小板薬（再発予防の使い分け）"
+    },
+    {
+      "points": "急性動脈閉塞は突然の痛み・しびれに蒼白・冷感・橈骨動脈拍動減弱を伴う。手根管症候群は正中神経領域の夜間症状、胸郭出口症候群は上肢挙上での誘発、頸椎椎間板ヘルニアはデルマトームに沿う症状と頸部痛・反射変化が特徴で、いずれも蒼白や脈拍消失を説明しない。",
+      "sourceIds": [
+        "SRC4",
+        "SRC8"
+      ],
+      "topic": "上肢の急性動脈閉塞 vs 神経圧迫疾患"
+    },
+    {
+      "points": "脳梗塞は中枢神経症状を呈する。急性動脈閉塞は一肢に限局した疼痛・しびれに蒼白・冷感・動脈拍動消失を伴い、心房細動などの塞栓源を伴うことが多い。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "脳梗塞 vs 急性動脈閉塞"
+    },
+    {
+      "points": "CT血管造影は非侵襲的に閉塞部位と範囲を示す第一選択の画像検査である。DSAは侵襲的だが診断と同時に血栓除去・血栓溶解などの治療へつなげられる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "CTA第一選択 vs DSA"
+    },
+    {
+      "points": "救肢可能な肢では速やかな血行再建を行う。Rutherford IIIの非可逆的虚血では再灌流が大量のカリウム・ミオグロビン・酸を全身に放出して致死的となるため、一次切断をためらわない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "再灌流 vs 一次切断（Rutherford III）"
+    }
+  ],
+  "eraConsiderations": [
+    "日本循環器学会の末梢閉塞性動脈疾患治療ガイドライン（2015年改訂版）とESVS 2020ガイドラインでは、早期ヘパリン投与、Rutherford分類による重症度判定、CT血管造影の第一選択という基本方針が共通しており、時代を通じて一貫している。",
+    "塞栓源である心房細動の抗凝固は、ワルファリン中心の時代からDOACが第一選択となる時代に変わった。非弁膜症性心房細動の脳梗塞・全身性塞栓症予防ではDOACが推奨される。",
+    "血管内治療やハイブリッド治療の普及により、カテーテル的血栓溶解療法や血栓回収術などの選択肢が広がったが、Fogartyバルーンカテーテルによる血栓塞栓除去術は今も標準治療の一つである。",
+    "おおむね6時間以内の血行再建という時間枠の考え方と、筋腎代謝症候群の概念は古くから一貫しており、第114回・第115回・第119回のいずれの時代でも同じ枠組みで理解できる。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "末梢閉塞性動脈疾患の治療ガイドライン（2015年改訂版）",
+      "url": "https://jscvs.or.jp/wp-content/uploads/JCS2015_miyata_h.pdf",
+      "publisher": "日本循環器学会ほか（合同研究班）",
+      "kind": "official",
+      "points": "5P・6Pの症状、塞栓症と血栓症の原因と経過の違い、ヘパリン投与の推奨、虚血の可逆性判定"
+    },
+    {
+      "id": "SRC2",
+      "title": "Acute Limb Ischemia（Obara H, Matsubara K, Kitagawa Y）",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6326052/",
+      "publisher": "Annals of Vascular Diseases（日本血管外科学会）",
+      "kind": "review",
+      "points": "定義と疫学、塞栓症・血栓症の原因、5PとRutherford分類、診断（造影CT・検査）、ヘパリン・血行再建・MNMS・コンパートメント症候群"
+    },
+    {
+      "id": "SRC3",
+      "title": "New European Guidelines on the Management of Lower Limb Acute Ischemia",
+      "url": "https://solaci.org/en/2020/02/07/new-european-guidelines-on-the-management-of-lower-limb-acute-ischemia/",
+      "publisher": "SOLACI（ESVS 2020ガイドラインの要約）",
+      "kind": "guideline",
+      "points": "Rutherford分類の使用、CTA第一選択、ヘパリンと鎮痛、血栓溶解薬の選択、筋膜切開は2時間以内、塞栓源の検索と抗凝固"
+    },
+    {
+      "id": "SRC4",
+      "title": "Acute Limb Ischaemia",
+      "url": "https://finalsaq.com/notes/surgery/acute-limb-ischaemia",
+      "publisher": "FinalSAQ",
+      "kind": "review",
+      "points": "6P、塞栓症と血栓症の鑑別表、Rutherford分類、再灌流障害（高カリウム血症・ミオグロビン尿・アシドーシス・コンパートメント症候群）、治療選択肢"
+    },
+    {
+      "id": "SRC5",
+      "title": "Inferior Vena Cava Filters: Guidelines, Best Practice, and Expanding Indications（DeYoung E, Minocha J）",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4862857/",
+      "publisher": "Seminars in Interventional Radiology（PMC）",
+      "kind": "review",
+      "points": "下大静脈フィルターは静脈血栓塞栓症の管理における選択肢で、抗凝固禁忌・不成功・合併症の場合の適応"
+    },
+    {
+      "id": "SRC6",
+      "title": "Inferior Vena Cava Filters: Indications and Management",
+      "url": "https://www.statpearls.com/articlelibrary/viewarticle/31005/",
+      "publisher": "StatPearls",
+      "kind": "review",
+      "points": "下大静脈フィルターは静脈血栓塞栓症で抗凝固が禁忌・失敗・合併症の場合に肺塞栓を防ぐ器具であること"
+    },
+    {
+      "id": "SRC7",
+      "title": "Direct Oral Anticoagulants (DOACs) for the prevention of stroke and systemic emboli in non-valvular atrial fibrillation (AF)",
+      "url": "https://www.england.nhs.uk/wp-content/uploads/sites/48/2022/10/26.-pan-mersey-doacs_af.pdf",
+      "publisher": "NHS Pan Mersey Area Prescribing Committee",
+      "kind": "official",
+      "points": "NICE NG196に基づき、非弁膜症性心房細動の脳梗塞・全身性塞栓症予防にDOACが第一選択であること"
+    },
+    {
+      "id": "SRC8",
+      "title": "Cervical Radiculopathy vs Thoracic Outlet Syndrome vs Carpal Tunnel",
+      "url": "https://www.usmlemed.com/blog/cervical-radiculopathy-vs-thoracic-outlet-vs-carpal-tunnel",
+      "publisher": "USMLEMed",
+      "kind": "review",
+      "points": "頸椎神経根症はデルマトーム分布・頸部痛・Spurling徴候、胸郭出口症候群は上肢挙上での誘発とC8〜T1領域、手根管症候群は正中神経領域の夜間症状という鑑別点"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-19)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

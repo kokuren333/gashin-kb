@@ -1,0 +1,546 @@
+{
+  "conceptId": "acute-heart-failure-pulmonary-edema",
+  "nameJa": "急性心不全・肺水腫の治療",
+  "nameEn": "Acute Heart Failure and Pulmonary Edema Treatment",
+  "questionIds": [
+    "medical-111-B-003",
+    "medical-111-F-020",
+    "medical-111-G-058",
+    "medical-115-C-050",
+    "medical-120-E-043"
+  ],
+  "sections": [
+    {
+      "type": "assessment_classification",
+      "title": "病態評価・分類（うっ血と低灌流、血圧）",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "急性心不全は新規発症または慢性心不全の急性増悪により、呼吸困難・肺うっ血などの症状・徴候が急速に出現し緊急治療を要する状態である。初期評価ではうっ血の有無と全身灌流の adequacy（warm/cold）を分けて評価し、初期治療を決める。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "うっ血（wet）の徴候は起坐呼吸、肺 crackles、頸静脈怒張、下腿浮腫、胸部X線の肺うっ血・心拡大、体重増加などである。低灌流（cold）の徴候は四肢冷感、意識障害、乏尿、乳酸上昇、脈圧低下、低血圧などである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "クリニカルシナリオ（CS）分類は収縮期血圧を手がかりに初期対応を選ぶ枠組みで、CS1は収縮期血圧140mmHg超で肺水腫主体、CS2は100〜140mmHgで体液貯留主体、CS3は100mmHg未満で低灌流・ショック主体と整理される。血圧だけで決めず、うっ血と灌流を併せて判断する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "高血圧を伴い急激に肺水腫を来し浮腫など体液貯留が乏しい型は、総体液量の増加より後負荷上昇と血管内への体液再分布が主機序であり、血管拡張による前負荷・後負荷軽減が第一手になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "数日かけて浮腫・頸静脈怒張・肺うっ血が進む型は体液貯留が主機序であり、ループ利尿薬による除水が治療の中心になる。血圧が保たれ肺うっ血が強い場合は硝酸薬などの血管拡張薬を併用しうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "BNPの著明高値（例：2,920pg/mL）は心室壁応力の上昇を支持し、奔馬調律・浮腫・肺うっ血と合わせると急性心不全の診断を強く支持する。ただしBNP単独で治療薬は決まらず、血圧・うっ血・灌流で選ぶ。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "ピンク色泡沫状痰・分泌物、両側 coarse crackles、頸静脈怒張、心胸郭比拡大、左室駆出率低下は心原性肺水腫を示す。大量輸液・輸血後は循環血液量過剰が誘因になりうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "respiratory_position",
+      "title": "呼吸管理・体位",
+      "statements": [
+        {
+          "id": "C8",
+          "text": "低酸素血症（SpO2<90％目安）では酸素投与を行い、呼吸数増加・呼吸窮迫が強い心原性肺水腫では非侵襲的陽圧換気（NPPV/CPAP）を早期に考慮する。酸素・換気で改善しない進行性呼吸不全では気管挿管を検討する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "肺水腫で呼吸困難が強い患者は座位（起坐位）にすると静脈還流が減って前負荷が下がり、横隔膜の動きも助けられて呼吸が楽になる。診察・初期対応でも苦痛に配慮し座位を保つ。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "仰臥位は静脈還流を増やし肺うっ血を悪化させ起坐呼吸を強めるため、急性肺水腫の診察体位として不適切である。側臥位も座位ほどの前負荷軽減・呼吸改善は得られない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "Trendelenburg位は下肢から中枢への静脈還流を増やして肺うっ血を悪化させるため、肺水腫では避ける。ショックでも体位だけで灌流を確保する手段にはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "vasodilator_hypertensive",
+      "title": "血管拡張薬（高血圧・肺うっ血）",
+      "statements": [
+        {
+          "id": "C12",
+          "text": "血圧が保たれた（とくに著明な高血圧）急性心原性肺水腫では、硝酸薬などの血管拡張薬が前負荷・後負荷を下げ肺うっ血と呼吸困難を速やかに改善しうる。体液貯留を認めない急激発症例では利尿薬より血管拡張薬がまず行う治療になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "2025年改訂版心不全診療ガイドラインでは、血圧の保たれた急性非代償性心不全への血管拡張薬はうっ血症状改善のため考慮してもよい（クラスIIb）で、主に高度な肺うっ血（起坐呼吸）、著明な高血圧、中等度以上の僧帽弁逆流で考慮する。ルーチン使用の予後改善エビデンスはない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "ESC 2021でも収縮期血圧110mmHg超の急性心不全では静注血管拡張薬を初期治療として考慮しうる（IIb）。一方、重篤な低血圧・心原性ショック・脱水・急性右室梗塞では血管拡張薬を投与すべきでない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "硝酸薬は静脈拡張優位に前負荷を下げ、用量増加で動脈拡張も加わる。急激な血圧低下は腎機能悪化や低灌流を招くため、血圧をモニターしながら漸増する。24時間以上の持続で耐性が生じうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "生理食塩液の急速輸液は前負荷を増やして肺水腫を悪化させるため、高血圧性肺水腫では禁忌的である。輸液を考えるのは体液貯留がなく低灌流・脱水が主病態の場合に限られ、慎重な少量評価を要する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diuretic_congestion",
+      "title": "利尿薬（体液貯留・うっ血）",
+      "statements": [
+        {
+          "id": "C17",
+          "text": "体液貯留のある急性非代償性心不全へのループ利尿薬静注は、急性期薬物治療でクラスIに位置づけられる中心治療である。うっ血を確認したら早期（ER到着1時間以内が目安）に投与し、尿量で反応を評価する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "フロセミドはヘンレ係蹄上行脚のNa-K-2Cl共輸送を阻害して尿量を増やし、循環血漿量と前負荷を減らして肺うっ血・浮腫を改善する。心性浮腫（うっ血性心不全）が適応に含まれる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "反応が不十分ならループ利尿薬の増量、あるいはサイアザイド系・トルバプタンなど他利尿薬の併用を考慮し、低心拍出・低血圧・貧血・感染・低アルブミン血症など利尿薬抵抗性の原因も同時に検索する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "ループ利尿薬の過量・急速な除水は低血圧、腎機能悪化、低カリウム血症・低ナトリウム血症を招く。低カリウム血症は致死性不整脈の誘因になるため電解質・腎機能・血圧・尿量を監視する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "血圧138/86mmHgで頸静脈怒張・下腿浮腫・肺 crackles を伴う急性増悪では、硝酸薬に加えて利尿薬を投与するのが適切である。うっ血が主体であり、除水なしに血管拡張だけでは体液貯留は解消しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "術後3日目に浮腫・奔馬調律・wheezes・BNP著明高値を示し血圧が保たれた例でも、主病態はうっ血であり治療薬はループ利尿薬である。wheezesは心不全でも聴取されうる（心臓喘息）ため、気管支喘息と決めつけずうっ血徴候全体で判断する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "inotrope_low_output",
+      "title": "強心薬・昇圧薬（低心拍出・低灌流）",
+      "statements": [
+        {
+          "id": "C23",
+          "text": "ドブタミンはβ1受容体中心の強心薬で、低心拍出・組織低灌流を有する肺うっ血患者に考慮する（2025年版クラスIIa）。血圧維持が不十分ならノルアドレナリンなど昇圧薬の併用を検討する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "低心拍出・組織低灌流・ショックを伴わない患者への強心薬ルーチン使用は行うべきでない（クラスIII Harm）。不整脈や心筋酸素需要増加、予後悪化の懸念があるため、必要最少量・最短期間にとどめる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "高血圧で肺水腫を来し低灌流徴候のない患者にドブタミンを投与すると、後負荷が高いまま心筋酸素需要と頻脈を増やしうるため、まず行う治療ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "左室駆出率35％、中心静脈圧16mmHg、頸静脈怒張、ピンク色泡沫状分泌物、FiO2 0.6でPaO2 70Torrの術後肺水腫では、うっ血に対するフロセミドと、収縮不全・低心拍出を補うドブタミンの併用が考えられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "ノルアドレナリンは速やかな昇圧が必要なショック・低血圧での第一選択であり、後負荷増大と心筋酸素消費増加のため強心薬としての単独使用は控え、少量を短期間用いる。血圧112/64mmHgでショックでない肺水腫では優先薬ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "ジギタリス（ジゴキシン）は作用発現が比較的緩徐で、急性肺水腫の初期治療の主役ではない。心房細動のレートコントロールなど限られた場面で検討され、洞性頻脈の高血圧性肺水腫でまず投与する薬ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "avoid_and_triggers",
+      "title": "避ける薬・誘因治療",
+      "statements": [
+        {
+          "id": "C29",
+          "text": "β遮断薬は慢性HFrEFの予後改善薬だが、急性非代償性心不全・肺うっ血の最中に新規開始・増量すると陰性変力作用で心拍出量を下げ増悪させうる。既に内服中ならショック等がなければ継続が原則で、新規投与と継続は区別する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "ジルチアゼムなど非ジヒドロピリジン系カルシウム拮抗薬は陰性変力作用があり、収縮不全を伴う急性心不全・肺水腫では心拍出量低下を招きうるため選ばない。カルシウム拮抗薬は急性心不全の除うっ血治療でもない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "副腎皮質ステロイドは急性心不全・心原性肺水腫の標準治療ではなく、体液貯留・高血圧・高血糖・感染リスクを増やしうる。喘息発作や副腎不全など別適応がある場合にのみ検討する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "急性心不全では薬剤選択と並行して誘因（急性冠症候群、高血圧緊急症、不整脈、感染、弁膜症悪化、貧血、輸液過剰、服薬中断など）を検索し治療する。感染を契機に増悪した例では感染源の評価も必要だが、肺うっ血自体への利尿・血管拡張を遅らせない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC4"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "高血圧・体液再分布型 vs 体液貯留型",
+      "points": "前者は急激な肺水腫・高血圧・浮腫なしで血管拡張薬が第一手。後者は数日経過・浮腫・頸静脈怒張でループ利尿薬が中心、血圧が保たれれば硝酸薬併用。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "CS1 vs CS2 vs CS3",
+      "points": "CS1収縮期>140肺水腫主体で血管拡張±利尿、CS2 100〜140体液貯留主体で利尿、CS3<100低灌流・ショックで強心・昇圧と原因治療。血圧にうっ血・灌流評価を重ねる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "warm-wet vs cold-wet",
+      "points": "warm-wetは除うっ血（利尿±血管拡張）。cold-wetは低灌流を伴い強心薬±昇圧薬と慎重な除うっ血が必要で、血管拡張単独は低血圧を招きうる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "血管拡張薬 vs 利尿薬の優先順位",
+      "points": "浮腫なし高血圧肺水腫では血管拡張が先。浮腫・頸静脈怒張を伴ううっ血では利尿薬がクラスIの中心で、硝酸薬は併用。両者は排他ではなく病態で重み付けが変わる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "ドブタミン vs ノルアドレナリン",
+      "points": "ドブタミンは低心拍出・低灌流の強心、ノルアドレナリンはショックの昇圧第一選択。血圧が保たれた肺水腫にノルアドレナリン単独は後負荷を増やす。",
+      "sourceIds": [
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "強心薬の適応 vs ルーチン使用",
+      "points": "低灌流・ショックでは有用だが、warmで血圧が保たれた患者へのルーチン使用はIII Harm。不整脈・心筋酸素需要・予後悪化の懸念。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "ジギタリス vs ドブタミン",
+      "points": "ジギタリスは緩徐で急性肺水腫の主役でなくAFレート調整等が中心。ドブタミンは静注で速やかに心拍出量を上げるが低灌流例に限る。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "β遮断薬の新規開始 vs 継続",
+      "points": "急性増悪中の新規開始・増量は増悪リスク。既存内服はショック等がなければ継続が原則。慢性期の予後改善効果と急性期の陰性変力作用を混同しない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "硝酸薬 vs α遮断薬",
+      "points": "硝酸薬は前負荷軽減で肺うっ血に位置づけがある。α遮断薬は急性心不全の標準血管拡張治療でない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "カルシウム拮抗薬 vs 血管拡張薬（硝酸薬）",
+      "points": "ジルチアゼム等は陰性変力作用で収縮不全を悪化させうる。硝酸薬は前負荷・後負荷軽減が目的で収縮を直接抑えない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "座位 vs 仰臥位・Trendelenburg位",
+      "points": "座位は静脈還流を減らし呼吸を楽にする。仰臥位・Trendelenburg位は静脈還流を増やし肺うっ血と起坐呼吸を悪化させる。",
+      "sourceIds": [
+        "SRC8",
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "心臓喘息（wheezes） vs 気管支喘息",
+      "points": "急性心不全でもwheezesを聴取しうる。浮腫・奔馬調律・BNP著明高値・肺うっ血があればループ利尿薬が治療で、ステロイドを主治療にしない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "輸液過剰の肺水腫 vs 脱水・低灌流",
+      "points": "大量輸液・輸血後で頸静脈怒張・CVP上昇・浮腫があれば除水と強心を考える。脱水・低灌流でうっ血がなければ慎重な輸液評価が逆に必要になりうる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "エンドセリン受容体拮抗薬・ステロイド vs ループ利尿薬",
+      "points": "前二者は急性左心不全の除うっ血薬でなく体液貯留を増やしうる。うっ血主体の急性心不全ではループ利尿薬静注がクラスI。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第111回（2017年2月）時点では日本循環器学会の急性心不全治療ガイドライン2011年改訂版と慢性心不全ガイドライン2010年改訂版が併存し、ESC 2016が最新であった。急性・慢性を一本化したJCS/JHFS 2017年改訂版は2018年に公表されたため、111回の出題骨格はCS分類と血圧・うっ血による薬剤選択である。",
+    "第115回（2021年2月）時点ではJCS/JHFS急性・慢性心不全診療ガイドライン2017年改訂版が国内標準で、ESC 2021とAHA/ACC/HFSA 2022は未公表であった。うっ血へのループ利尿薬、血圧が保たれた肺うっ血への血管拡張薬、低灌流への強心薬という骨格は当時から一貫する。",
+    "第120回（2026年）時点では2025年改訂版心不全診療ガイドライン（2025年3月発行）が国内標準である。血管拡張薬はクラスIIbと弱い推奨に整理され、ループ利尿薬静注のみが急性期薬物治療でクラスI、強心薬ルーチン使用はIII Harmと明記されたが、著明な高血圧・肺水腫で座位と血管拡張を優先する判断は変わらない。",
+    "カルペリチドなど日本で広く使われた血管拡張薬は、2025年版ではルーチン使用は推奨されないと整理された。過去問の「血管拡張薬」「硝酸薬」は薬剤名の流行ではなく前負荷・後負荷軽減という病態生理で読む必要がある。",
+    "β遮断薬・ACE阻害薬など慢性期予後改善薬は時代とともに拡充したが、急性肺うっ血の最中に新規開始しない原則と、既存治療はショック等がなければ継続する原則は区別して理解する。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "JCS 2017/JHFS 2017 Guideline on Diagnosis and Treatment of Acute and Chronic Heart Failure — Digest Version",
+      "url": "https://www.jstage.jst.go.jp/article/circj/advpub/0/advpub_CJ-19-0342/_html/-char/en",
+      "publisher": "日本循環器学会／日本心不全学会（Circulation Journal, J-STAGE）",
+      "kind": "guideline",
+      "points": "CS分類、血管拡張薬は高血圧・肺水腫で第一選択となり体液貯留では利尿薬主体、収縮期<90のショックでは血管拡張薬不可、ドブタミンは低心拍出に用い最少量・最短期間、誘因治療"
+    },
+    {
+      "id": "SRC2",
+      "title": "急性心不全の薬物治療｜血管拡張薬・カテコラミン・利尿薬（2025年改訂版心不全診療ガイドライン解説）",
+      "url": "https://webmedmap.com/heart-failure-02-drugs/",
+      "publisher": "webmedmap",
+      "kind": "review",
+      "points": "2025年版：血管拡張薬IIb（高度肺うっ血・著明高血圧・中等度以上MR）、低血圧・ショック・脱水・右室梗塞はIII Harm、ドブタミンIIa、強心薬ルーチンIII Harm、ループ利尿薬のみクラスIで1時間以内投与"
+    },
+    {
+      "id": "SRC3",
+      "title": "2021 ESC Guidelines for the Diagnosis and Treatment of Acute and Chronic Heart Failure",
+      "url": "https://academic.oup.com/eurjhf/article/24/1/4/8364349?guestAccessKey=",
+      "publisher": "European Society of Cardiology（European Journal of Heart Failure）",
+      "kind": "guideline",
+      "points": "急性心不全・肺水腫の分類と管理、収縮期>110で静注血管拡張薬IIb、酸素・NPPV、利尿薬、強心薬・昇圧薬、オピオイドの位置づけ"
+    },
+    {
+      "id": "SRC4",
+      "title": "Congestive heart failure acute pharmacotherapy（2022 AHA/ACC/HFSA・2021 ESC推奨表）",
+      "url": "https://www.wikidoc.org/index.php/Acute_decompensated_heart_failure",
+      "publisher": "WikiDoc",
+      "kind": "review",
+      "points": "うっ血と灌流の評価、体液過剰への静注ループ利尿薬クラスI、低血圧のない例への静注硝酸薬IIa、ショックへの強心薬、ESCの酸素・NPPV・血管拡張薬・強心薬推奨"
+    },
+    {
+      "id": "SRC5",
+      "title": "急性心不全の評価と対応（クリニカルシナリオ分類）",
+      "url": "https://www.wakayama-med.ac.jp/med/eccm/assets/images/library/bed_side/23.pdf",
+      "publisher": "和歌山県立医科大学 救急・集中治療科",
+      "kind": "official",
+      "points": "CS1収縮期>140肺水腫に血管拡張薬±利尿薬、CS2体液貯留に利尿薬、うっ血と低灌流の徴候、NPPVの目安"
+    },
+    {
+      "id": "SRC6",
+      "title": "急性・慢性心不全診療ガイドライン（2017年改訂版）オピニオン",
+      "url": "https://www.aichi.med.or.jp/webcms/wp-content/uploads/2020/12/67_2_p94-95.pdf",
+      "publisher": "愛知県医師会 現代医学",
+      "kind": "review",
+      "points": "2017年改訂版で慢性2010と急性2011が一本化、急性心不全の時間経過・病態を踏まえたフローチャート新設、LVEF分類"
+    },
+    {
+      "id": "SRC7",
+      "title": "フロセミド細粒4%「EMEC」患者向医薬品ガイド",
+      "url": "https://www.info.pmda.go.jp/downfiles/guide/ph/170329_2139005C1048_2_13G.pdf",
+      "publisher": "PMDA（医薬品医療機器総合機構）",
+      "kind": "official",
+      "points": "フロセミドは腎尿細管に作用し尿量を増やし循環血流量を減らす、心性浮腫（うっ血性心不全）が適応、無尿では使用不可、過量で血圧低下・急性腎障害等"
+    },
+    {
+      "id": "SRC8",
+      "title": "Acute Decompensated Heart Failure and Flash Pulmonary Edema",
+      "url": "https://e3learn.com/education/medical/conditions/acute-heart-failure",
+      "publisher": "E3 Learning",
+      "kind": "review",
+      "points": "血圧と灌流で分類、座位・酸素・CPAP、高血圧肺水腫に硝酸薬、うっ血にフロセミド、cold例に強心・昇圧、誘因検索"
+    },
+    {
+      "id": "SRC9",
+      "title": "Acute Decompensated Heart Failure — ED Management",
+      "url": "https://www.mdsteps.com/library/topic/acute-decompensated-heart-failure-ed",
+      "publisher": "MDSteps",
+      "kind": "review",
+      "points": "うっ血と灌流による分類、静注ループ利尿、肺水腫へのNPPV、著明高血圧への静注血管拡張、ショックは別病態として灌流支持"
+    },
+    {
+      "id": "SRC10",
+      "title": "日本循環器学会会告2025 No.1（2025年改訂版心不全診療ガイドライン セッション）",
+      "url": "https://www.j-circ.or.jp/kaikoku/backnumber/2025_1_kaikoku.pdf",
+      "publisher": "日本循環器学会",
+      "kind": "official",
+      "points": "2025年改訂版心不全診療ガイドラインが2025年3月の第89回日本循環器学会学術集会で取り上げられたことの確認"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

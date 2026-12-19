@@ -1,0 +1,504 @@
+{
+  "conceptId": "cytomegalovirus-pneumonia",
+  "nameJa": "サイトメガロウイルス肺炎",
+  "nameEn": "Cytomegalovirus Pneumonia",
+  "questionIds": [
+    "medical-111-G-052"
+  ],
+  "sections": [
+    {
+      "type": "cmv_definition",
+      "title": "定義と病原体",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "サイトメガロウイルスはヒトヘルペスウイルス5型（HHV-5）にあたる二本鎖DNAウイルスで、ヘルペスウイルス科に属する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "サイトメガロウイルスは初感染後に終生潜伏し、細胞性免疫が低下したときに再活性化して臓器障害をきたす。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "サイトメガロウイルス感染は症状の有無にかかわらずウイルス複製が検出される状態を指し、サイトメガロウイルス病は感染に帰せられる症状・徴候を伴うものを指す。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "サイトメガロウイルス病は、発熱・倦怠感・白血球減少・血小板減少を呈するウイルス症候群と、肺炎・大腸炎・網膜炎などの臓器侵襲性疾患に分けられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "免疫能が正常な人では初感染は無症状か、伝染性単核球症様の軽症で経過することが多い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cmv_host_risk",
+      "title": "宿主とリスク因子",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "サイトメガロウイルス肺炎は、固形臓器移植・造血幹細胞移植のレシピエント、進行したHIV感染症、化学療法や副腎皮質ステロイドなどの免疫抑制治療を受けている人に生じやすい。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "固形臓器移植では、ドナー陽性・レシピエント陰性（D+/R-）の組み合わせが最も高リスクで、移植後1〜4か月に発症することが多い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "造血幹細胞移植後のサイトメガロウイルス肺炎は生着後の早期に多く、重症化しやすい合併症である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "高用量・長期の副腎皮質ステロイド投与はサイトメガロウイルス再活性化の危険因子であり、移植を受けていない高齢者でも発症しうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "進行したHIV感染症ではCD4陽性Tリンパ球数が50/μL未満で重症のサイトメガロウイルス臓器障害が生じやすい。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cmv_presentation_imaging",
+      "title": "臨床像と画像所見",
+      "statements": [
+        {
+          "id": "C11",
+          "text": "サイトメガロウイルス肺炎は発熱、乾性咳嗽、呼吸困難、低酸素血症を呈し、抗菌薬に反応しない経過をとることが多い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "免疫不全患者32例のthin-section CTでは全例に両側性異常がみられ、すりガラス影が21例（66%）にみられた。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "同じ32例では多発結節が19例（59%）、気腔内コンソリデーションが19例（59%）にみられ、すりガラス影・結節・コンソリデーションの混合像が典型的であった。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "CTでは気管支血管束の肥厚やtree-in-bud様陰影、胸水を伴うこともあるが、これらはいずれも非特異的である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "胸部画像所見は非特異的で、画像だけでは他の感染症と鑑別できないため、微生物学的・組織学的確認が必要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cmv_pathology_diagnosis",
+      "title": "病理組織と診断",
+      "statements": [
+        {
+          "id": "C16",
+          "text": "診断的な巨大細胞は、核内封入体と細胞質内封入体の両方を伴い、検討した32例すべての病理検体で確認された。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "感染細胞は25〜40μmに巨大化し、核内には周囲に明るいハローを伴う単一の好塩基性の円形〜卵円形封入体がみられ、フクロウの目様と呼ばれる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "細胞質内封入体は1〜3μmの顆粒状の好塩基性〜両染性の小体で、GMS染色やPAS染色で陽性になる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "免疫組織化学染色によるサイトメガロウイルス抗原の検出は感度・特異度が高く、特に感染の早期に有用である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "免疫抑制薬使用中の81歳女性の剖検例では、肺組織に好酸性のフクロウの目様核内封入体がみられ、酵母や真菌構造はなく、サイトメガロウイルスの免疫染色が陽性であった。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "血液やBALでサイトメガロウイルスDNAが検出されるだけでは肺炎と確定できず、組織でのウイルス証明と臨床・画像所見の一致が診断に必要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cmv_treatment_prognosis",
+      "title": "治療と予防・予後",
+      "statements": [
+        {
+          "id": "C22",
+          "text": "サイトメガロウイルス病の第一選択治療は静注ガンシクロビルまたは経口バルガンシクロビルで、ウイルスDNAポリメラーゼを阻害して作用する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "ガンシクロビルの主な副作用は骨髄抑制、とくに好中球減少であり、投与中は血球数の観察が必要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "ホスカルネットはガンシクロビル耐性例や好中球減少例の代替薬で、腎毒性と電解質異常に注意が必要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "免疫抑制の程度を軽減することはサイトメガロウイルス病の治療の重要な補助であり、可能であれば免疫抑制薬の減量・中止を検討する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "サイトメガロウイルス肺炎は治療を行っても死亡率が高く、重症の免疫不全宿主では呼吸不全に至ることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cmv_case_context",
+      "title": "本問の文脈：ステロイド使用中の遅発性肺炎",
+      "statements": [
+        {
+          "id": "C27",
+          "text": "本問の症例は88歳女性で、特発性間質性肺炎の急性増悪に対して副腎皮質ステロイドを投与されており、ステロイドによる免疫抑制下で日和見感染をきたしやすい状況にあった。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "免疫抑制薬使用中の患者では、抗菌薬に反応しない肺炎が新たに出現したときにサイトメガロウイルス肺炎を鑑別に挙げる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "本問と同様の経過の報告例では、サイトメガロウイルス抗原血症の陽転化とCTの結節影・tree-in-bud様陰影が診断の手がかりとなった。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "剖検肺組織のH-E染色でフクロウの目様の核内封入体をもつ巨大細胞が確認されれば、サイトメガロウイルス肺炎の診断が確定する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC10"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "ニューモシスチス肺炎は両側びまん性のすりガラス影を呈し、乾性咳嗽と進行性呼吸困難、低酸素血症をきたす免疫不全者の日和見肺炎で、確定診断には誘発喀痰やBALでメテナミン銀染色により嚢子を証明する。血清LDHやβ-D-グルカンの上昇が診断を支持するが特異的ではない。サイトメガロウイルス肺炎も両側すりガラス影を呈しうるが、組織ではフクロウの目様の核内封入体をもつ巨大細胞が特徴で、治療薬もガンシクロビルであり、ST合剤では治らない。本問では剖検肺組織のH-E染色で診断がつく点が、BALでの嚢子証明を要するニューモシスチス肺炎と異なる。",
+      "sourceIds": [
+        "SRC3",
+        "SRC6",
+        "SRC10"
+      ],
+      "topic": "サイトメガロウイルス肺炎 vs ニューモシスチス肺炎"
+    },
+    {
+      "points": "肺結核症は乾酪壊死を伴う肉芽腫と抗酸菌が組織学的特徴で、画像では上葉優位の空洞形成が典型的である。サイトメガロウイルス肺炎では肉芽腫や抗酸菌はみられず、巨大化した細胞内のフクロウの目様封入体が特徴である。両者とも免疫不全宿主で発症しうるが、組織像と染色所見が決定的に異なる。",
+      "sourceIds": [
+        "SRC9",
+        "SRC10"
+      ],
+      "topic": "サイトメガロウイルス肺炎 vs 肺結核症"
+    },
+    {
+      "points": "肺ムーコル症は幅広いリボン状の無隔壁菌糸が直角に分岐し、血管侵襲により組織梗塞・壊死をきたす急速進行性の真菌感染症で、糖尿病や好中球減少、副腎皮質ステロイド使用が危険因子である。血清β-D-グルカンやガラクトマンナンは診断に役立たない。サイトメガロウイルス肺炎では菌糸はみられず、ウイルス性の細胞変性効果が主体である。",
+      "sourceIds": [
+        "SRC7",
+        "SRC8",
+        "SRC10"
+      ],
+      "topic": "サイトメガロウイルス肺炎 vs 肺ムーコル症"
+    },
+    {
+      "points": "肺クリプトコックス症は厚い多糖類莢膜をもつ円形〜卵円形の酵母（4〜10μm）で、狭い基部での出芽を示し、ムシカルミン染色で莢膜が赤く染まる。サイトメガロウイルス肺炎では酵母はみられず、核内封入体をもつ巨大細胞が特徴である。両者とも免疫不全宿主の日和見感染症であるが、病原体の形態が全く異なる。",
+      "sourceIds": [
+        "SRC8",
+        "SRC10"
+      ],
+      "topic": "サイトメガロウイルス肺炎 vs 肺クリプトコックス症"
+    },
+    {
+      "points": "ヘルペスウイルス（HSV・VZV）やアデノウイルスも核内封入体を作るが、細胞巨大化と核内封入体・細胞質内封入体の両方を伴うのはサイトメガロウイルスに特徴的である。HSVではすりガラス様の核や多核巨細胞がみられ、アデノウイルスでは核がにじんだようにみえる。サイトメガロウイルスの診断には、細胞巨大化と両種の封入体の組み合わせが有用である。",
+      "sourceIds": [
+        "SRC4",
+        "SRC10"
+      ],
+      "topic": "サイトメガロウイルス vs 他のヘルペスウイルス・アデノウイルス肺炎"
+    },
+    {
+      "points": "特発性間質性肺炎の急性増悪は、両側の浸潤影・網状影と急速な呼吸不全を呈し、副腎皮質ステロイドが治療の中心である。本問では当初は急性増悪と気道感染症が疑われステロイドと抗菌薬で軽快したが、入院10日目に再燃し抗菌薬変更とステロイド継続に奏効しなかった。ステロイド治療中に新たに出現した肺炎で抗菌薬・ステロイド不応の場合は、ステロイドで誘発・増悪した日和見感染を考える。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ],
+      "topic": "サイトメガロウイルス肺炎 vs 特発性間質性肺炎の急性増悪"
+    },
+    {
+      "points": "サイトメガロウイルス感染は、症状の有無にかかわらずウイルス複製が検出される状態を指す。サイトメガロウイルス病は、感染に帰せられる症状・徴候を伴うもので、ウイルス症候群（発熱・倦怠感・白血球減少・血小板減少）と臓器侵襲性疾患（肺炎・大腸炎・網膜炎など）に分けられる。肺炎は臓器侵襲性疾患にあたり、組織でのウイルス証明が診断の鍵となる。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "サイトメガロウイルス感染 vs サイトメガロウイルス病"
+    },
+    {
+      "points": "細菌性肺炎は抗菌薬に反応し、膿性痰や区域性の浸潤影を呈することが多い。サイトメガロウイルス肺炎は抗菌薬に反応せず、発熱・乾性咳嗽・呼吸困難と両側性の間質性陰影を呈する。本問では抗菌薬変更にもかかわらず悪化し呼吸不全に至った経過が、細菌性ではなくウイルス性の日和見肺炎を示唆する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ],
+      "topic": "サイトメガロウイルス肺炎 vs 細菌性肺炎"
+    },
+    {
+      "points": "アスペルギルスは細く隔壁のある菌糸が鋭角に分岐するのに対し、ムーコル目は幅広い無隔壁菌糸が直角に分岐する。サイトメガロウイルス肺炎では菌糸そのものがみられず、巨大細胞と封入体が診断の手がかりである。免疫不全宿主ではこれらの真菌感染とウイルス感染が合併しうるため、組織の注意深い観察が必要である。",
+      "sourceIds": [
+        "SRC7",
+        "SRC8",
+        "SRC10"
+      ],
+      "topic": "サイトメガロウイルス肺炎 vs 侵襲性肺アスペルギルス症"
+    },
+    {
+      "points": "BALや血液でサイトメガロウイルスDNAが検出されるだけでは肺炎と確定できない。ウイルス血症は臓器病変を伴わずに存在しうるため、肺炎の診断には組織での封入体や免疫染色によるウイルス証明と、臨床・画像所見の一致が必要である。BAL中の高ウイルス量は肺炎と関連するが、組織診断が原則である。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "ウイルス検出のみ vs 臓器侵襲性疾患としての肺炎"
+    },
+    {
+      "points": "造血幹細胞移植後のサイトメガロウイルス肺炎は生着後の早期（移植後30〜100日頃）に多く、高い死亡率を伴う。固形臓器移植ではドナー陽性・レシピエント陰性の組み合わせが最も高リスクで、発症は通常移植後1〜4か月である。移植以外の免疫抑制、たとえば長期の副腎皮質ステロイド投与でも発症しうる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "造血幹細胞移植後 vs 固形臓器移植後 vs ステロイド使用中の発症"
+    },
+    {
+      "points": "ガンシクロビル（静注）またはバルガンシクロビル（経口）がサイトメガロウイルス病の第一選択薬で、ウイルスDNAポリメラーゼを阻害する。主な副作用は骨髄抑制（好中球減少）である。ホスカルネットはガンシクロビル耐性例や好中球減少例の代替薬で、腎毒性と電解質異常に注意する。マリバビルは移植後の難治性・耐性例に用いられ、ガンシクロビルとの併用は避ける。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "ガンシクロビル vs ホスカルネット vs マリバビル"
+    },
+    {
+      "points": "サイトメガロウイルス肺炎のCTではすりガラス影が最も多く、32例中66%にみられ、次いで小結節と気腔内コンソリデーションが各59%にみられた。単一パターンだけの症例は少なく、すりガラス影・結節・コンソリデーションの混合像が典型的である。画像所見単独では他の感染症と鑑別できないため、組織学的確認が重要である。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "すりガラス影 vs 結節 vs コンソリデーションのCTパターン"
+    },
+    {
+      "points": "本問の選択肢a（肺結核症）は誤りで、乾酪壊死性肉芽腫や抗酸菌ではなくフクロウの目様封入体がみられる。選択肢b（肺ムーコル症）は誤りで、幅広い無隔壁菌糸の直角分岐や血管侵襲はみられない。選択肢c（ニューモシスチス肺炎）は誤りで、銀染色で証明される嚢子ではなく巨大細胞の封入体がみられる。選択肢d（肺クリプトコックス症）は誤りで、莢膜をもつ酵母はみられない。選択肢e（サイトメガロウイルス肺炎）のみが、ステロイド使用中の免疫抑制宿主における抗菌薬・ステロイド不応の肺炎と剖検での封入体に合致する。",
+      "sourceIds": [
+        "SRC3",
+        "SRC5",
+        "SRC7",
+        "SRC8",
+        "SRC9"
+      ],
+      "topic": "本問の解法：誤った選択肢4つ vs 正しい選択肢1つ"
+    }
+  ],
+  "eraConsiderations": [
+    "第111回医師国家試験（2017年2月）の出題時点では、AJRのCT研究（2003年）やサイトメガロウイルス肺炎の病理・臨床像に関する文献は公表済みであった。",
+    "Kottonらの第3版国際コンセンサスガイドライン（2018年）は出題後の文献であるため、本KBでは定義・診断・治療の補足として用い、試験の正答判断の根拠は出題前に公表されていた知見に置いている。",
+    "StatPearlsのサイトメガロウイルス感染症の項目は2025年12月に更新されたもので、出題後の改訂を含む。基本的事項の確認に用い、試験時点の判断には影響しない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Cytomegalovirus Infections (Nguyen AD, Shorman M)",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK459185/",
+      "publisher": "StatPearls (NCBI Bookshelf)",
+      "kind": "reference",
+      "points": "CMVは二本鎖DNAウイルス・HHV-5、終生潜伏、免疫不全での再活性化、D+/R-が最高リスク、移植後1〜4か月、CD4<50で重症化、ガンシクロビル5mg/kg 1日2回・バルガンシクロビル900mg 1日2回、主副作用は骨髄抑制（好中球減少）、ホスカルネットは耐性・好中球減少例の代替、ステロイド・シクロスポリン・高齢などが再活性化因子"
+    },
+    {
+      "id": "SRC2",
+      "title": "The Third International Consensus Guidelines on the Management of Cytomegalovirus in Solid-organ Transplantation (Kotton CN et al., Transplantation 2018;102:900-931)",
+      "url": "https://journals.lww.com/transplantjournal/fulltext/10.1097/tp.0000000000002191~the-third-international-consensus-guidelines-on-the",
+      "publisher": "The Transplantation Society (Transplantation)",
+      "kind": "guideline",
+      "points": "CMV感染とCMV病の定義、ウイルス症候群と臓器侵襲性疾患の区分、DNAemiaの用語、ドナー・レシピエント血清学的検査、QNAT・抗原血症による診断とモニタリング、予防（普遍的予防・先制治療）、ガンシクロビル・バルガンシクロビル・ホスカルネット・レテルモビル・マリバビル、耐性管理"
+    },
+    {
+      "id": "SRC3",
+      "title": "Thin-Section CT Findings in 32 Immunocompromised Patients with Cytomegalovirus Pneumonia Who Do Not Have AIDS (Franquet T et al., AJR 2003;181:1059-1063)",
+      "url": "https://ajronline.org/doi/full/10.2214/ajr.181.4.1811059",
+      "publisher": "American Journal of Roentgenology (AJR)",
+      "kind": "primary",
+      "points": "AIDSでない免疫不全患者32例のthin-section CT：全例両側性、すりガラス影66%（21/32）、多発結節59%（19/32）、コンソリデーション59%（19/32）、混合パターンが典型、結節は10mm未満、ハロー徴候7例、胸水7例、病理はDAD・II型肺胞上皮過形成・硝子膜、診断的巨大細胞（核内＋細胞質内封入体）を全例で確認"
+    },
+    {
+      "id": "SRC4",
+      "title": "Cytomegalovirus Pneumonia: Community-Acquired Pneumonia in Immunocompetent Hosts",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7126943/",
+      "publisher": "PMC (Clinics in Chest Medicine review)",
+      "kind": "review",
+      "points": "CMV肺炎の臨床像・診断・治療の総説：フクロウの目様核内封入体、細胞質内封入体はCMVのみにみられ活動性感染の診断的所見、HSV・アデノウイルスとの細胞病理鑑別表、組織での封入体証明が活動性感染を示す、血液PCR陽性だけでは臓器病変を確定できない"
+    },
+    {
+      "id": "SRC5",
+      "title": "Cytomegalovirus Pneumonia after Pneumocystis Pneumonia on Immunosuppressants (Intern Med 2024;63:757-758)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10982013/",
+      "publisher": "Internal Medicine (Japanese Society of Internal Medicine)",
+      "kind": "primary",
+      "points": "81歳女性、汎潰瘍性大腸炎にプレドニゾロン＋ゴリムマブ使用中、PJPの後にCMV肺炎を発症、CMV抗原血症陽転化でガンシクロビル静注、剖検肺で好酸性フクロウの目様核内封入体、酵母・真菌構造なし、CMV免疫染色陽性、CTの結節影・tree-in-budが診断に有用、非HIVのPJPとのCMV合併は予後不良"
+    },
+    {
+      "id": "SRC6",
+      "title": "Pneumocystis jirovecii Pneumonia",
+      "url": "https://www.msdmanuals.com/professional/pulmonary-disorders/pneumonia/pneumocystis-jirovecii-pneumonia",
+      "publisher": "MSD Manual Professional Version",
+      "kind": "reference",
+      "points": "PJPは両側びまん性すりガラス影・乾性咳嗽・進行性呼吸困難・低酸素血症、血清LDH・β-D-グルカン上昇が診断を支持、確定診断は誘発喀痰・BAL・肺生検でのP. jirovecii証明、第一選択はTMP/SMX、PaO2<70mmHgで副腎皮質ステロイド併用"
+    },
+    {
+      "id": "SRC7",
+      "title": "Mucormycosis",
+      "url": "https://www.statpearls.com/articlelibrary/viewarticle/25325/",
+      "publisher": "StatPearls",
+      "kind": "reference",
+      "points": "ムーコル症は幅広いリボン状の無隔壁〜乏隔壁菌糸（5-10μm）が直角（90°）に分岐、血管壁侵襲が感染と定着を区別、β-D-グルカン・ガラクトマンナンは診断に無用、肺病型は多発結節・腫瘤様コンソリデーション・ハロー徴候・逆ハロー徴候・空洞化、第一選択はリポソーム化アムホテリシンB"
+    },
+    {
+      "id": "SRC8",
+      "title": "Other fungi (Lung - nontumor)",
+      "url": "https://www.pathologyoutlines.com/topic/lungnontumorotherfungi.html",
+      "publisher": "PathologyOutlines.com",
+      "kind": "reference",
+      "points": "クリプトコックスは4-10μmの円形〜卵円形酵母、厚いムチン性莢膜がムシカルミンで赤く染まる、狭い基部での出芽、Fontana-Masson陽性のメラニン、ムーコルは90度分岐の無隔壁大菌糸で血管侵襲性・組織壊死・出血をきたす"
+    },
+    {
+      "id": "SRC9",
+      "title": "Pathology of post primary tuberculosis of the lung: an illustrated critical review (Hunter RL, Tuberculosis 2011;91:478-486)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21733755/",
+      "publisher": "Tuberculosis (Elsevier)",
+      "kind": "review",
+      "points": "後期結核（post-primary TB）は肺に限局し全臨床例の80%を占める、乾酪壊死性肉芽腫が特徴的病変、空洞は乾酪性肺炎が気管支に破れて形成される、CTのtree-in-budパターンは早期後期結核の特徴、上葉の空洞性病変"
+    },
+    {
+      "id": "SRC10",
+      "title": "Cytomegalovirus (CMV) Pneumonia",
+      "url": "https://thoracickey.com/cytomegalovirus/",
+      "publisher": "Thoracic Key (Thoracic Pathology, High Yield Pathology Series)",
+      "kind": "reference",
+      "points": "CMV肺炎の病理：cytomegaly 25-40μm、核内封入体（20μm、フクロウの目様Cowdry A型、Feulgen陽性）、細胞質内封入体（1-3μm、GMS・PAS陽性）、IHCは高感度・高特異度、鑑別はHSV・VZV・アデノウイルス・麻疹、画像は両側結節・網状影・すりガラス影・胸水（20%）、治療はガンシクロビル・バルガンシクロビル・ホスカルネット・CMV免疫グロブリン"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

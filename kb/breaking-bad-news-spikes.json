@@ -1,0 +1,538 @@
+{
+  "conceptId": "breaking-bad-news-spikes",
+  "nameJa": "悪い知らせの伝え方（SPIKES）",
+  "nameEn": "Breaking Bad News: The SPIKES Protocol",
+  "questionIds": [
+    "medical-111-H-034",
+    "medical-113-B-028",
+    "medical-116-E-050",
+    "medical-118-E-018"
+  ],
+  "sections": [
+    {
+      "type": "overview",
+      "title": "SPIKESの全体像と目的",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "悪い知らせとは、患者の将来への見通しを否定的に大きく変える情報であり、がん・予後不良疾患の診断、再発・転移、治療中止などが含まれる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "SPIKESはBaileらが2000年に提示した6段階の枠組みで、S（Setting：面談環境の設定）、P（Perception：患者の認識の把握）、I（Invitation：情報提供への招待・希望確認）、K（Knowledge：知識・情報の提供）、E（Emotions/Empathy：感情への共感的応答）、最後のS（Strategy and Summary：今後の方針とまとめ）からなる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "SPIKESの目的は、患者から情報を得ること、医学情報を伝えること、患者を支えること、今後の治療・療養方針を患者と協働して作ることの4点である。病名を告げること自体がゴールではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "原則は順序を意識することだが、患者の感情が強く出た場面では情報提供をいったん止めてEに戻るなど、段階を行き来しながら進める。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "日本では患者の希望調査に基づくSHARE（Supportive environment、How to deliver、Additional information、Reassurance and Emotional support）も用いられ、特に安心感と情緒的サポートが重視される。SPIKESと対立するものではなく補い合う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "setting_perception_invitation",
+      "title": "S・P・I：環境、認識、知りたい範囲",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "S（Setting）では、プライバシーが保たれ中断の少ない静かな場所、十分な時間、座って向き合う姿勢、ティッシュの用意などを整える。防音性の高い個室での面談はSに相当する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "Sでは、患者が希望する家族・近しい人の同席を検討する。家族を一律に同席させないのではなく、同席の有無・範囲は患者の希望を中心に調整する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "P（Perception）は、説明の前に患者が病気・症状・検査の意味をどう理解しているか、開かれた質問で確認する段階である。患者の解釈モデル・理解度を聴くことがPであり、聴取しないのは誤りである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "Pで得た認識と医学的現実とのギャップ、否認や誤解、患者が使う言葉の水準を把握し、その後の説明の量・言葉・順序を調整する。否認をこの段階で強く confront しない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "I（Invitation）は、どこまで・どの詳しさで知りたいか、悪い知らせを聞く意思があるかを患者本人に確認する段階である。さらに詳しい説明を希望するか尋ねる行為はIに相当する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "Iでは『知りたくない』『家族に先に聞いてほしい』という希望もありうることを前提にし、知る権利と知らないでいる希望の双方を尊重し、後で質問できる余地を残す。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "予後・余命など情報の種類によって希望は分かれる。日本のがん患者調査では現在の病状・治療選択肢の話し合いを強く望む者が9割を超えた一方、余命情報は希望する者と希望しない者が分かれたため、項目ごとに確認する意義がある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "knowledge",
+      "title": "K：正確な情報を分かりやすく伝える",
+      "statements": [
+        {
+          "id": "C13",
+          "text": "K（Knowledge）では、正確な病名・病状を避けずに伝える。『正確な病状や病名についての説明は避ける』はSPIKESに反し、不適切である。曖昧化やごまかしは信頼と意思決定を損なう。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "Kでは、厳しい話になる旨の予告（warning shot）で心の準備を促し、平易な言葉で、少量ずつ区切って伝え、理解を確認しながら進める。図や画像の提示も理解の助けになる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "患者の理解度にかかわらず手短に一方的に説明するのは誤りである。教育背景・文化的背景・感情状態に合わせ、専門用語を避けて情報量を調整する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "一度説明すれば終わりではない。悪い知らせを受けた直後は内容の一部しか理解・記憶できないことが多く、繰り返しの説明、質問の促し、家族・多職種によるフォローが必要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "Kでは診断だけでなく、治療の選択肢、セカンドオピニオン、生活への影響など患者が知りたい追加情報（SHAREのA）へつなげる。ただし感情が高ぶっているときは詳細を詰め込まない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "emotions_strategy",
+      "title": "E・最後のS：感情への応答と今後の方針",
+      "statements": [
+        {
+          "id": "C18",
+          "text": "E（Emotions/Empathy）では、驚き・混乱・悲しみ・怒り・沈黙などの感情を察し、間をとり、傾聴し、共感を示す。感情に名前をつける、理解を示す、支持を伝える、気がかりを探索する応答（NURSE）が役立つ。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "患者が驚き混乱している様子なら、説明を続ける前に少し間をとって声をかけることが適切である。沈黙で受け止めることも情緒的サポートになる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "ショックを受けているであろう心情に寄り添う行為はEであり、P（認識確認）ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "悪い知らせを小さく見せたり話題を変えたりして感情を抑え込むのではなく、感情を認めてから情報提供に戻る。感情が強い間は情報の吸収が妨げられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "最後のS（Strategy and Summary）では、説明をまとめ、今後の治療・療養の選択肢と次の一手を患者と協働して決め、次回面談や連絡方法を示す。今後の治療の選択肢の説明は主にこの段階（およびSHAREのAdditional information）に位置づく。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "方針提示では希望と現実のバランスを取り、見捨てないこと（non-abandonment）を伝え、患者が準備できていない場合は結論を急がず次回へつなぐ。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "ethics_family",
+      "title": "本人優先・家族・守秘と倫理的基盤",
+      "statements": [
+        {
+          "id": "C24",
+          "text": "診断・病状は原則としてまず患者本人と話し合う。面談前に家族（夫）へ電話で検査結果を伝えてしまうのは、患者本人の知る意思・同席希望を確認する前に情報を家族へ渡す点で誤りである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "家族への配慮は重要だが、本人の意思と家族の意思が異なる場合は調整を図りつつ本人の意思を優先するのが原則である。家族の気持ちへの配慮を望む患者が多いことと、家族を本人より先に置くことは別である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "電話や廊下などプライバシーの保てない手段・場所で悪い知らせを伝えない。直接会い、落ち着いた環境で伝えることがSHAREでも重視される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "医師は患者の人格・権利を尊重し、医療内容をよく説明して信頼を得るよう努め、説明を受けて自らの意思で医療を受ける権利とプライバシーが守られる権利を擁護する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "がん診療では、診断結果や症状の説明時に看護師や医療心理に携わる者等の同席を基本とし、患者・家族の希望に応じて同席者を調整する体制が求められてきた。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "進行がんでも告知の要否を医療者・家族だけで決めず、悪い知らせを聞く意思があるかどうかを患者本人に確認することが適切である（Iの実践）。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "乳癌の診断説明のように本人と母親が同席する場面でも、Pは本人の理解度確認であり、同席家族の認識とのずれも把握して説明を調整する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "全身性アミロイドーシスのような予後不良の非がん疾患でもSPIKESは応用できる。疾患名ががんでなくても、環境・認識・希望・正確な説明・共感・方針の順序は共通する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "P（Perception）vs I（Invitation）",
+      "points": "Pは『今どう理解しているか』、Iは『どこまで知りたいか』である。理解度確認はP、詳しい説明を希望するか尋ねるのはIで、混同が最頻出のひっかけになる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC11"
+      ]
+    },
+    {
+      "topic": "S（Setting）vs 最後のS（Strategy）",
+      "points": "最初のSは個室・プライバシー・同席者など環境設定、最後のSは治療選択肢・今後の計画とまとめである。同じSでも位置で意味が違う。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "E（共感）vs P（認識確認）",
+      "points": "心情に寄り添う・傾聴・共感はE、病気の理解度を確かめるのはPである。感情への応答と認知の確認を分ける。",
+      "sourceIds": [
+        "SRC1",
+        "SRC11"
+      ]
+    },
+    {
+      "topic": "正確に伝える（K）vs 説明を避ける",
+      "points": "配慮とは病名・病状を避けることではなく、予告・平易な言葉・少量ずつ・理解確認という伝え方の工夫である。避ける選択肢は不適切になる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "本人へ先に vs 家族へ先に電話",
+      "points": "家族の同席・配慮は望ましいが、本人の確認前に家族へ電話で結果を伝えるのは順序が逆で誤り。本人の意思確認が先である。",
+      "sourceIds": [
+        "SRC4",
+        "SRC10"
+      ]
+    },
+    {
+      "topic": "家族同席を調整する vs 家族は同席させない",
+      "points": "同席は患者の希望で調整するもので、一律に排除しない。重要な他者の参加はSの要素である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "知りたい範囲の確認 vs 全てを一度に伝える",
+      "points": "知る権利の尊重は全情報の強制投与ではない。Iで範囲を確認し、余命など項目ごとの希望の違いにも配慮する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "手短な一方説明 vs 理解度に合わせた説明",
+      "points": "簡潔さは平易さ・区切り・確認と両立する。理解度を無視した手短な説明はKとして不適切である。",
+      "sourceIds": [
+        "SRC3",
+        "SRC11"
+      ]
+    },
+    {
+      "topic": "一度の説明 vs 繰り返しとフォロー",
+      "points": "告知直後は理解・記憶が限られるため、一度で済ませず繰り返し説明し質問を受け、多職種で支える。",
+      "sourceIds": [
+        "SRC3",
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "解釈モデルを聴く vs 聴取しない",
+      "points": "患者の解釈モデル・認識を聴くPが説明の土台になる。聴取しない選択肢は誤りである。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "間をとる・沈黙 vs 説明を続ける",
+      "points": "驚き・混乱が見えたら間をとり感情に応答するのがEであり、情報提供の継続より優先される場面がある。",
+      "sourceIds": [
+        "SRC6",
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "SPIKES vs SHARE",
+      "points": "SPIKESは6段階の手順、SHAREは日本人患者の希望から抽出された4要素で安心感・情緒的サポートを強調する。試験ではSPIKESの文字対応が問われる。",
+      "sourceIds": [
+        "SRC5",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "治療選択肢の説明の位置づけ",
+      "points": "治療選択肢はKの追加情報としても語られるが、SPIKESの段階対応では主に最後のS（Strategy）であり、Pではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "がん告知 vs 予後不良の非がん疾患",
+      "points": "SPIKESはがん患者への適用として提示されたが、全身性アミロイドーシスのような予後不良疾患の説明にも同じ枠組みが使われる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "希望と現実のバランス vs 悪い知らせの矮小化",
+      "points": "希望を持てる情報を伝えることと、知らせを小さく見せてごまかすことは違う。正確さを保ちながら支える。",
+      "sourceIds": [
+        "SRC3",
+        "SRC6"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "かつて日本では家族へ先に伝える慣行が強かったが、現在は診断をまず患者本人と話し合い、本人の知りたい範囲と同席希望を確認する方向が標準である。第116回の『夫へ先に電話』が誤りとされるのはこの転換を反映する。",
+    "SPIKESは2000年にがん患者への適用として提示され、その後再発・転移・治療中止・終末期など幅広い難しい会話の枠組みとして使われ続けている。第111回のように非がんの予後不良疾患へ応用する出題もこの流れにある。",
+    "日本では2000年代に患者希望調査に基づくSHAREが開発され、緩和ケア研修やコミュニケーション・スキル研修で教えられてきた。SPIKESの文字対応を問う出題と並行して、安心感・情緒的サポートを重視する日本の実践が定着している。",
+    "ASCOの患者―臨床医コミュニケーション指針は更新を重ね、プライバシーの確保、平易な言葉、沈黙と感情への応答、理解と希望の確認、繰り返しの説明といったSPIKESと重なる要素を推奨し続けている。",
+    "電子カルテ・患者ポータル・遠隔診療の普及で、結果が面談前に患者へ届く場面が増えた。現代では結果の受け取り方や同席者の確認など、SettingとInvitationの前倒しの配慮も課題になっている。",
+    "出題の軸は第111回から第118回まで一貫して、文字と行為の対応（特にPとI・Eの区別）、本人優先、正確な説明を避けないことであり、時代で答えが変わる項目ではない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "SPIKES—A Six-Step Protocol for Delivering Bad News: Application to the Patient with Cancer (Baile et al., 2000)",
+      "url": "https://academic.oup.com/oncolo/article/5/4/302/6386019",
+      "publisher": "The Oncologist (Oxford University Press)",
+      "kind": "review",
+      "points": "SPIKES原典。6段階（Setting、Perception、Invitation、Knowledge、Emotions、Strategy and Summary）と4つの目的（情報収集、情報伝達、支援、協働による方針作り）、プライバシー確保、重要な他者の参加、before you tell, ask、平易な言葉、共感的応答"
+    },
+    {
+      "id": "SRC2",
+      "title": "Reflecting on 25 years of SPIKES: bad news communication in our modern era",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12990979/",
+      "publisher": "The Oncologist / PubMed Central",
+      "kind": "review",
+      "points": "SPIKES各段階の現代的整理。私的で静かな環境、認識の確認、知りたい詳しさの確認、平易な言葉と理解確認、感情への共感、協働意思決定、ポータル等の技術的配慮"
+    },
+    {
+      "id": "SRC3",
+      "title": "Patient-Clinician Communication: ASCO Guideline Update",
+      "url": "https://ascopubs.org/doi/10.1200/JCO-26-00118",
+      "publisher": "American Society of Clinical Oncology (Journal of Clinical Oncology)",
+      "kind": "guideline",
+      "points": "理解と希望の確認、平易で直接的な言葉、小さく区切った情報提供と理解確認、感情の命名と妥当化、プライバシー、沈黙、見捨てないことの表明、希望と現実のバランス"
+    },
+    {
+      "id": "SRC4",
+      "title": "Preferences of cancer patients regarding the disclosure of bad news (Fujimori et al., 2007)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16998948/",
+      "publisher": "PubMed (Psycho-Oncology)",
+      "kind": "review",
+      "points": "日本のがん外来患者529名の調査。9割超が病状・治療選択肢の話し合いと家族の気持ちへの配慮を強く希望。余命情報は希望が分かれ、希望要素は伝え方・情緒的サポート・追加情報・設定の4因子"
+    },
+    {
+      "id": "SRC5",
+      "title": "Communication Skills Training in Japan",
+      "url": "https://www.jspm.ne.jp/english/education_careerDevelopment/cst/index.html",
+      "publisher": "Japanese Society for Palliative Medicine",
+      "kind": "official",
+      "points": "SHAREの4次元（支持的環境、伝え方、追加情報、安心感と共感的応答）、REの重視、日本人患者の希望調査に基づくこと、がん対策基本法下の研修"
+    },
+    {
+      "id": "SRC6",
+      "title": "がん医療におけるコミュニケーション・スキル［DVD付］（内富庸介・藤森麻衣子編）",
+      "url": "https://www.igaku-shoin.co.jp/book/detail/31444",
+      "publisher": "医学書院",
+      "kind": "review",
+      "points": "SHAREの具体像。プライバシー配慮、直接会って伝える、理解度確認、治療選択肢とセカンドオピニオン、沈黙で感情を受け止める、希望を持てる情報"
+    },
+    {
+      "id": "SRC7",
+      "title": "領域2 コミュニケーション",
+      "url": "https://jahcm.org/assets/images/project/pdf01/side_2.pdf",
+      "publisher": "日本在宅ケアアライアンス（jahcm.org）",
+      "kind": "official",
+      "points": "SPIKES各段階の日本語での実践説明。環境設定、理解度確認、聞きたくない人への配慮、情報共有、感情への応答、今後の計画と協働意思決定、嘘やごまかしをしないこと"
+    },
+    {
+      "id": "SRC8",
+      "title": "悪い知らせの伝え方",
+      "url": "https://ml-archive.umin.ac.jp/ml/archive/OPCC/ml_dl.cgi?file_no=807&tenp_no=1",
+      "publisher": "UMIN（KEPHsp資料）",
+      "kind": "review",
+      "points": "悪い知らせの定義、SPIKES・SHARE・NURSEの整理、告知直後は内容の一部しか理解できないこと、予告の言葉、正直・明確・丁寧に伝えること"
+    },
+    {
+      "id": "SRC9",
+      "title": "第5回がん診療提供体制のあり方に関する検討会 議論の概要（資料1）",
+      "url": "https://www.mhlw.go.jp/file/05-Shingikai-10901000-Kenkoukyoku-Soumuka/0000127454.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "診断結果や症状の説明時に看護師や医療心理に携わる者等の同席を基本とし、患者と家族の希望に応じて同席者を調整する体制"
+    },
+    {
+      "id": "SRC10",
+      "title": "医師の職業倫理指針［第3版］（2016年）",
+      "url": "https://www.med.or.jp/dl-med/doctor/syokurin3.pdf",
+      "publisher": "日本医師会",
+      "kind": "official",
+      "points": "患者の人格尊重とよく説明して信頼を得る努力、説明を受け自らの意思で医療を受ける権利、プライバシーが守られる権利、患者の権利の尊重と擁護"
+    },
+    {
+      "id": "SRC11",
+      "title": "SPIKES protocol for breaking bad news（Baile et al. 2000に基づく要約）",
+      "url": "https://ubccpd.ca/sites/default/files/documents/SPIKES_Protocol_for_Breaking_Bad_News.pdf",
+      "publisher": "UBC Continuing Professional Development",
+      "kind": "review",
+      "points": "各段階の簡潔な定義。Settingのプライバシーと同席、Perceptionの理解確認、Invitationと知らない権利、Knowledgeの平易な言葉と小分け、Emotionsの共感、Strategy and summary"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

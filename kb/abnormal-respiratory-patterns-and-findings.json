@@ -1,0 +1,435 @@
+{
+  "conceptId": "abnormal-respiratory-patterns-and-findings",
+  "nameJa": "異常呼吸と呼吸器身体所見",
+  "nameEn": "Abnormal Respiratory Patterns and Findings",
+  "questionIds": [
+    "medical-112-E-009",
+    "medical-116-B-002",
+    "medical-118-C-034"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "異常呼吸・呼吸音の基本",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "呼気延長は気道閉塞性疾患でみられ、気管支喘息やCOPDでは吸気に対する呼気の時間が延長する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "口すぼめ呼吸は、鼻から吸気し、すぼめた口からゆっくり呼気する呼吸法で、COPD、とくに肺気腫に伴う呼気障害でみられる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "Kussmaul呼吸は代謝性アシドーシスなどに対する深く大きな代償性過換気であり、単なる過換気症候群に特異的な呼吸ではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "Cheyne-Stokes呼吸は、呼吸の深さ・回数が周期的に増減し、無呼吸を反復する呼吸で、心不全や脳卒中などの神経疾患でみられる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "wheezes（笛音）は、気管支・細気管支の狭窄、気管支攣縮、または気道内腔の閉塞により生じる連続性の高調な呼吸音で、呼気時に目立つことが多い。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "coarse crackles（粗い断続性ラ音）は、肺胞内液体や太い気道内分泌物などに関連する断続性副雑音で、肺水腫・心不全、肺炎、気道分泌物などでみられ、喘息の代表的所見ではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態と疾患の対応",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "気管支喘息では気道平滑筋収縮や気道炎症による可逆性の気流制限が起こり、呼気延長やwheezesを呈することがある。ただし診察時の身体所見が正常なこともあり、重症増悪では気流が著しく減少してwheezesが聴取されない（silent chest）ことがある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC3",
+            "SRC4",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "COPDでは持続性の気流制限により呼気延長、wheezes、呼気時の気流制限がみられ、口すぼめ呼吸を伴うことがある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "左心不全による肺うっ血・肺水腫では、起坐呼吸や発作性夜間呼吸困難を生じ、cracklesを伴うことが多い。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "左心不全による肺うっ血・肺水腫は、いわゆるcardiac asthmaとしてwheezesを呈することがあり、wheezesは気管支喘息やCOPDに限られない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "右心不全では全身静脈うっ血により頸静脈怒張や末梢浮腫などを認めるため、頸静脈怒張は右心不全を示唆する身体所見である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "気胸では胸腔内に空気が貯留するため、患側の呼吸音・声音振盪が低下し、打診では濁音ではなく鼓音ないし過共鳴音を呈することがある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "胸部打診の濁音は、胸水などの液体貯留や肺実質の浸潤・無気肺など、空気量が減少した病変を示唆し、気胸の典型的所見ではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "呼吸不全とSpO2の解釈",
+      "statements": [
+        {
+          "id": "C14",
+          "text": "日本呼吸器学会は、室内気吸入時に動脈血酸素分圧PaO2が60 mmHg以下となる病態を呼吸不全と定義している。Ⅰ型はPaCO2が45 mmHg以下（増加を伴わない）、Ⅱ型はPaCO2が45 mmHgを超える呼吸不全である。この定義は測定条件（室内気）を伴うため、酸素投与中の値にそのまま適用しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "室内気でSpO2 95%という単独の値は、一般的な呼吸不全の定義であるPaO2 60 mmHg以下を直接示さず、SpO2 95%だけで呼吸不全とは判定できない。またSpO2はPaCO2やpHを測定しないため、換気障害・高CO2血症の疑いがある場合、SpO2 95%だけでⅡ型呼吸不全や高CO2血症を除外できず、血液ガス評価が必要になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC7",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "呼吸不全の判定はSpO2だけでなく、動脈血液ガス、臨床症状、測定条件、基礎疾患などを総合して行う。SpO2はPaO2そのものではないため、境界値や臨床状態によっては血液ガス評価が必要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC7",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "Cheyne-Stokes呼吸は上気道閉塞を示す呼吸パターンではなく、上気道閉塞では吸気性stridorなどの異常音や努力性呼吸が問題となる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症状・身体所見の組合せ",
+      "statements": [
+        {
+          "id": "C18",
+          "text": "起坐呼吸は臥位で悪化し座位で軽快する呼吸困難で、心不全による肺うっ血・肺水腫の代表的症状の一つである。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "喘息の典型的な身体所見はwheezes、呼気延長、呼吸困難であり、coarse cracklesは喘息との特異的な組合せではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "wheezesの原因として、気管支喘息、COPD、左心不全による肺水腫が挙げられる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "気胸は通常、wheezesの代表的原因ではなく、患側呼吸音低下、打診過共鳴音、胸痛、呼吸困難などが中心となる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "無気肺では肺胞虚脱によりcracklesが生じることがあるが、wheezesの代表的原因ではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "Kussmaul呼吸と過換気症候群",
+      "points": "Kussmaul呼吸は代謝性アシドーシスに対する深く大きな代償性過換気である。一方、過換気症候群は不安・心理的要因などに伴う過換気を指し、Kussmaul呼吸と同義ではない。したがって「Kussmaul呼吸―過換気症候群」は誤った組合せである。",
+      "sourceIds": [
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "Cheyne-Stokes呼吸と脳梗塞",
+      "points": "Cheyne-Stokes呼吸は心不全だけでなく、脳卒中などの神経疾患でもみられるため、「Cheyne-Stokes呼吸―脳梗塞」は正しい。上気道閉塞に対応する所見ではない。",
+      "sourceIds": [
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "coarse cracklesと喘息",
+      "points": "coarse cracklesは肺胞内液体、肺水腫、肺炎、分泌物などに関連する。喘息の代表的副雑音はwheezesであり、coarse cracklesとの組合せは典型的ではない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "胸部打診の濁音と気胸",
+      "points": "濁音は胸水や肺実質の浸潤・虚脱など、液体または空気量減少を示唆する。気胸では患側の過共鳴音または鼓音が典型的である。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "頸静脈怒張と右心不全",
+      "points": "頸静脈怒張は全身静脈うっ血を反映し、右心不全でみられる。左心不全では肺うっ血による起坐呼吸、発作性夜間呼吸困難、cracklesがより典型的であるが、進行例では両心不全が併存し得る。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "SpO2 95%と呼吸不全",
+      "points": "呼吸不全の基準は室内気でのPaO2 60 mmHg以下であり、SpO2 95%という値だけでは呼吸不全とはいえない。SpO2は測定条件や酸素投与の有無を併記して解釈する必要があり、PaCO2やpHを評価できないため、換気障害・高CO2血症の疑いがあれば血液ガスが必要である。",
+      "sourceIds": [
+        "SRC6",
+        "SRC7",
+        "SRC11"
+      ]
+    },
+    {
+      "topic": "Cheyne-Stokes呼吸と上気道閉塞",
+      "points": "Cheyne-Stokes呼吸は周期性の中枢性呼吸パターンで、心不全や神経疾患に関連する。上気道閉塞ではstridorなどの気道狭窄音が重要であり、両者は異なる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "wheezesと気胸・無気肺",
+      "points": "wheezesは気管支・細気管支の狭窄や攣縮による連続性副雑音で、喘息、COPD、心不全性肺水腫でみられる。気胸では呼吸音低下と打診過共鳴音が、無気肺では肺胞虚脱に伴うcracklesなどがより典型的であるため、両者は本設問の代表的なwheezes原因には含めない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第112回（平成30年・2018年2月実施）の出題時点では、COPDは日本呼吸器学会『COPD診断と治療のためのガイドライン2018〔第5版〕』の時期であり、喘息は当時の喘息予防・管理ガイドライン（2015）を参照する時期、心不全は『急性・慢性心不全診療ガイドライン（2017年改訂版）』の時期であった。現在公開されているCOPD第6版（2022）・第7版（2026）や喘息2024年版を、第112回の出題時点の版として遡及して扱わない。",
+    "第116回（令和4年・2022年2月実施）の出題時点では、COPD第6版（2022年7月公開）刊行前であり、実施時点のCOPDは第5版（2018）であった。喘息は喘息予防・管理ガイドライン2021の時期、心不全は2017年改訂版を含む旧版の時期であり、2025年改訂版を当時の標準として扱わない。",
+    "第118回（令和6年・2024年2月実施）の出題時点では、COPD第6版（2022）が現行であった一方、喘息予防・管理ガイドライン2024は第118回実施後の刊行物であるため、同回の出題時点の喘息標準として遡及しない。心不全は2025年改訂版公開前で、2017年改訂版など旧版の時期であった。",
+    "日本呼吸器学会の公式ガイドライン一覧では、COPD診断と治療のためのガイドライン2026第7版が公開されており、COPD管理の細部は2022年第6版から更新されている。ただし、本問題の基本的な身体所見の対応（呼気延長、口すぼめ呼吸、wheezes）は版をまたいで大きく変わらない。",
+    "心不全については、2025年改訂版心不全診療ガイドラインが公開され、心不全の定義・ステージ分類、症状・身体所見の整理が更新された。第112〜118回の出題時点の標準と現在の標準では、治療薬や病期分類の詳細に差があるが、起坐呼吸、肺うっ血、頸静脈怒張、心不全性wheezesという身体所見の基本対応は共通する。",
+    "呼吸不全のPaO2 60 mmHg以下という定義は、日本呼吸器学会の公開情報で現在も示されている。本ファイルではSpO2からPaO2を一律換算する主張や、単一SpO2値だけで診断する主張は避けた。",
+    "喘息予防・管理ガイドライン2024の全文は学会公式ページから書籍情報として確認できるが、全文の公開範囲には制限があるため、本ファイルでは治療薬の用量・禁忌・急性増悪時の具体的治療推奨を記載していない。GINA 2025本文では身体診察が正常な場合、喘鳴が強制呼気でのみ聴取される場合、重症増悪時に著しい気流低下でsilent chestとなる場合が明記されている。",
+    "第120回は2026年2月実施であり、本概念の対象3問（第112・116・118回）の出題後である。試験実施年の確認には厚生労働省の医師国家試験合格者数等の推移を用いた。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "2025年改訂版 心不全診療ガイドライン",
+      "url": "https://www.j-circ.or.jp/cms/wp-content/uploads/2025/03/JCS2025_Kato.pdf",
+      "publisher": "日本循環器学会・日本心不全学会",
+      "kind": "guideline",
+      "points": "心不全の定義、肺うっ血・呼吸困難・起坐呼吸などの症状、頸静脈圧上昇などのうっ血所見を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Evaluation of the Patient With Pulmonary Issues",
+      "url": "https://www.msdmanuals.com/professional/pulmonary-disorders/approach-to-the-pulmonary-patient/evaluation-of-the-patient-with-pulmonary-issues",
+      "publisher": "MSD Manual Professional Edition",
+      "kind": "review",
+      "points": "口すぼめ呼吸、呼気延長、Cheyne-Stokes呼吸、Kussmaul呼吸、crackles、打診濁音、気胸との身体所見の対比を支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Wheezing",
+      "url": "https://www.msdmanuals.com/professional/pulmonary-disorders/symptoms-of-pulmonary-disorders/wheezing",
+      "publisher": "MSD Manual Professional Edition",
+      "kind": "review",
+      "points": "wheezesの機序、喘息・COPD・左心不全性肺水腫でのwheezing、心不全に伴うcrackles・頸静脈怒張・起坐呼吸を支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "喘息予防・管理ガイドライン2024",
+      "url": "https://www.jsaweb.jp/modules/journal/index.php?content_id=4",
+      "publisher": "日本アレルギー学会",
+      "kind": "guideline",
+      "points": "2024年版喘息予防・管理ガイドラインの学会公式情報。喘息の標準的疾患概念・管理体系の参照元。"
+    },
+    {
+      "id": "SRC5",
+      "title": "COPD（慢性閉塞性肺疾患）診断と治療のためのガイドライン2022〔第6版〕",
+      "url": "https://www.jrs.or.jp/publication/jrs_guidelines/20220512084311.html",
+      "publisher": "日本呼吸器学会",
+      "kind": "guideline",
+      "points": "COPDの疾患概念、診断、治療、自然歴を扱う日本呼吸器学会公式ガイドライン。"
+    },
+    {
+      "id": "SRC6",
+      "title": "慢性呼吸不全",
+      "url": "https://www.jrs.or.jp/citizen/disease/h/h-02.html",
+      "publisher": "日本呼吸器学会",
+      "kind": "society",
+      "points": "呼吸不全をPaO2 60 mmHg以下とする定義、Ⅰ型・Ⅱ型呼吸不全の区分を支持する。"
+    },
+    {
+      "id": "SRC7",
+      "title": "急性呼吸不全・ARDS",
+      "url": "https://www.jrs.or.jp/citizen/disease/h/h-01.html",
+      "publisher": "日本呼吸器学会",
+      "kind": "society",
+      "points": "急性呼吸不全の定義、PaO2 60 mmHg以下という基準を支持する。"
+    },
+    {
+      "id": "SRC8",
+      "title": "ガイドライン（JRS Guidelines）",
+      "url": "https://www.jrs.or.jp/publication/jrs_guidelines/",
+      "publisher": "日本呼吸器学会",
+      "kind": "society",
+      "points": "COPD第6版、第7版、呼吸不全関連資料などの発行年・版の変遷を確認する公式一覧。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Global Strategy for Asthma Management and Prevention: GINA 2025",
+      "url": "https://ginasthma.org/wp-content/uploads/2025/05/GINA-2025_tracked-for-archive-WMSA.pdf",
+      "publisher": "Global Initiative for Asthma",
+      "kind": "guideline",
+      "points": "喘息の身体診察は正常なことがあり、喘鳴は強制呼気でのみ聴取されることがあり、重症増悪では著しい気流低下によりsilent chestとなり得ることを本文で確認した。"
+    },
+    {
+      "id": "SRC10",
+      "title": "呼吸不全に関する検討会報告書（慢性呼吸不全の診断基準）",
+      "url": "https://www.mhlw.go.jp/shingi/2010/04/dl/s0420-6j.pdf",
+      "publisher": "厚生労働省",
+      "kind": "government",
+      "points": "厚生労働省公開PDFの診断基準として、室内気吸入時のPaO2 60 mmHg以下、PaCO2 45 mmHg以下／45 mmHg超によるI型・II型の区分を確認した。"
+    },
+    {
+      "id": "SRC11",
+      "title": "British Thoracic Society Guideline for oxygen use in adults in healthcare and emergency settings",
+      "url": "https://thorax.bmj.com/content/72/Suppl_1/ii1",
+      "publisher": "British Thoracic Society",
+      "kind": "guideline",
+      "points": "パルスオキシメトリは酸素化を評価するが、換気障害・高CO2血症の評価には血液ガスを補う必要があり、リスク患者ではSpO2のみでCO2上昇を除外できないことを支持する。"
+    },
+    {
+      "id": "SRC12",
+      "title": "COPD(慢性閉塞性肺疾患)診断と治療のためのガイドライン2022〔第6版〕本文",
+      "url": "https://www.jrs.or.jp/publication/file/COPD6_20220726.pdf",
+      "publisher": "日本呼吸器学会",
+      "kind": "guideline",
+      "points": "第6版本文を実取得し、COPDの症状・身体所見の章に呼気延長、口すぼめ呼吸、喘鳴等の記載があることを確認した。"
+    },
+    {
+      "id": "SRC13",
+      "title": "COPD診断と治療のためのガイドライン2026〔第7版〕",
+      "url": "https://www.jrs.or.jp/publication/jrs_guidelines/20260209000000.html",
+      "publisher": "日本呼吸器学会",
+      "kind": "guideline",
+      "points": "第7版の刊行情報と目次（症状・問診、身体所見）を学会公式ページで確認した。会員限定本文は取得できなかったため、第6版との本文同一性は主張しない。"
+    },
+    {
+      "id": "SRC14",
+      "title": "第120回医師国家試験の合格発表（医師国家試験 合格者数等の推移）",
+      "url": "https://www.mhlw.go.jp/content/10803000/001674268.pdf",
+      "publisher": "厚生労働省",
+      "kind": "government",
+      "points": "第112回（平成30年）、第116回（令和4年）、第118回（令和6年）の実施年・実施日を確認した。"
+    },
+    {
+      "id": "SRC15",
+      "title": "ガイドライン一覧（循環器病）",
+      "url": "https://www.j-circ.or.jp/guideline/guideline-series/",
+      "publisher": "日本循環器学会",
+      "kind": "society",
+      "points": "日本循環器学会公式のガイドライン一覧を確認し、現在の2025年改訂版心不全診療ガイドラインを旧版と区別した。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-10",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

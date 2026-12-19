@@ -1,0 +1,522 @@
+{
+  "conceptId": "carotid-artery-stenosis",
+  "nameJa": "頸動脈狭窄症",
+  "nameEn": "Carotid artery stenosis",
+  "questionIds": [
+    "medical-113-E-022",
+    "medical-119-B-044"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "頸動脈狭窄症は、頸部の頸動脈、とくに総頸動脈分岐部から内頸動脈起始部にかけて動脈硬化性プラークにより内腔が狭くなる疾患である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "狭窄率は原則としてNASCET法で表す。すなわち、最も狭い部分の内径と、その末梢側の正常な内頸動脈の内径を比較して算出する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "症候性狭窄とは、同側の網膜または半球の虚血イベント（一過性脳虚血発作、脳梗塞、一過性単眼視力障害）が過去6か月以内に生じた狭窄をいう。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "無症候性狭窄とは、同側の脳梗塞・一過性脳虚血発作・網膜虚血症状の既往がない狭窄をいう。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態生理",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "頸動脈分岐部は血流の乱流や低剪断応力が生じやすく、内皮障害と脂質沈着、炎症を介して動脈硬化プラークが形成されやすい部位である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "頸動脈狭窄による脳梗塞の主な機序は、プラークの破綻・潰瘍から生じた血栓やコレステロール debris が末梢へ飛ぶ動脈間塞栓である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "高度狭窄で側副血行路が不十分な場合には、血圧低下時に血行動態性の脳虚血（分水嶺梗塞）が生じうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "狭窄部では血流が乱流となり、聴診で血管雑音（bruit）が生じることがある。ただし雑音の有無だけでは狭窄の有無や程度は確定できない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "疫学・危険因子",
+      "statements": [
+        {
+          "id": "C9",
+          "text": "頸動脈狭窄の危険因子には、高齢、男性、高血圧、喫煙、高コレステロール血症（脂質異常症）、糖尿病、心疾患が挙げられる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "脂質異常症、とくにLDLコレステロール高値は動脈硬化の進行に関わる危険因子であり、頸動脈狭窄の進行にも関与する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "無症候性頸動脈狭窄は一般成人集団では頻度が低く、年齢とともに増加する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症状",
+      "statements": [
+        {
+          "id": "C12",
+          "text": "頸動脈狭窄は高度であっても無症状のことが多く、健診や脳ドックの画像検査で偶然発見されることが多い。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "症候性狭窄では、同側の一過性単眼視力障害（amaurosis fugax）が生じうる。これは眼動脈を介した網膜への塞栓による一過性の片眼視力低下である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "同側半球の虚血では、対側の片麻痺・感覚障害、失語（優位半球の場合）、構音障害などの一過性脳虚血発作や脳梗塞が生じうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "頸部血管雑音は頸動脈狭窄の手がかりになるが、雑音がないからといって狭窄を否定できず、雑音があるからといって高度狭窄と断定できない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "重症貧血などの高心拍出状態では、狭窄がなくても頸部に収縮期雑音が聴取されることがある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断",
+      "statements": [
+        {
+          "id": "C17",
+          "text": "頸動脈デュプレックス超音波検査は、非侵襲的で放射線・造影剤を用いず、狭窄の程度とプラーク性状を評価できる第一選択の検査である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "Society of Radiologists in Ultrasoundの合意基準では、内頸動脈の最高収縮期血流速度が125〜230 cm/sで50〜69%狭窄、230 cm/s超で70%以上の狭窄に相当する目安とされる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "内頸動脈／総頸動脈の最高収縮期血流速度比や内頸動脈の拡張末期血流速度も、狭窄度の補助的な指標として用いられる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "血行再建の適応判断や手術計画のためには、CTAまたはMRAで狭窄率と血管形態を確認することが多い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "一般成人集団に対する無症候性頸動脈狭窄のスクリーニングは、USPSTFにより推奨されていない（グレードD）。頸部雑音の聴診はスクリーニング法として精度が低いとされる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C22",
+          "text": "すべての頸動脈狭窄患者において、禁煙、降圧、脂質管理、抗血小板薬を含む最良の内科的治療と危険因子管理が治療の土台である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "症候性70〜99%狭窄では、頸動脈内膜剥離術（CEA）が再発性脳梗塞の予防に有効であることがNASCETで示された。2年間の同側脳梗塞は内科治療群26%に対しCEA群9%であった。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "症候性50〜69%狭窄ではCEAの利益は中等度であり、年齢・性別・全身状態などの患者因子を考慮して適応を判断する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "症候性狭窄に対する血行再建は、発症から2週間以内を目標に早期に行うことが推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "CEAと頸動脈ステント留置術（CAS）の選択は、患者の併存疾患、外科的リスク、血管解剖によって決める。低外科リスクの症候性患者ではCEAが第一選択とされることが多い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "無症候性高度狭窄では、まず最良の内科的治療を十分に行い、画像所見などから脳梗塞リスクが高いと判断される場合に限って、経験豊富な施設での血行再建を考慮する方針が日本脳卒中学会ガイドラインで示されている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prognosis",
+      "title": "予後",
+      "statements": [
+        {
+          "id": "C28",
+          "text": "CREST-2では、無症候性70%以上狭窄に対する集中的内科治療のみでも4年間の脳卒中発生率は低く、CEAの追加による有意な利益は認められなかった。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "CREST-2のステント試験では、CAS追加群の4年複合イベント発生率は2.8%で内科治療のみ群の6.0%より低かったが、周術期の脳卒中・死亡リスクを伴った。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "症候性狭窄では、発症後早期の再発リスクが高いため、早期の評価と治療方針決定が重要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "症候性は過去6か月以内の同側虚血イベントありで血行再建の利益が大きく、無症候性は内科治療が中心で血行再建は高リスク例に限られる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "症候性狭窄と無症候性狭窄"
+    },
+    {
+      "points": "CEAは頸部切開でプラークを除去する手術、CASはカテーテルでステントを留置する治療。低外科リスクの症候性患者ではCEAが第一選択とされやすく、CASは高外科リスクや頸部解剖が不利な場合に考慮される。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "CEAとCAS"
+    },
+    {
+      "points": "NASCET法は正常な末梢側内頸動脈径を分母とし、ECST法は頸動脈球部の推定径を分母とするため、同じ病変でもECST法の数値の方が高くなる。現在のガイドラインの閾値はNASCET法に基づく。",
+      "sourceIds": [
+        "SRC8",
+        "SRC2"
+      ],
+      "topic": "NASCET法とECST法"
+    },
+    {
+      "points": "頸動脈雑音は動脈の乱流による収縮期雑音であるのに対し、頸静脈ハムは内頸静脈に由来し、体位や頸静脈の圧迫で変化する。両者は発生源と性状が異なる。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "頸動脈雑音と頸静脈ハム"
+    },
+    {
+      "points": "甲状腺機能亢進症では甲状腺血流が著明に増加し、甲状腺上に収縮期雑音を聴取しうる。甲状腺機能低下症は心拍出量が低下し、高拍出による雑音は生じにくい。",
+      "sourceIds": [
+        "SRC6",
+        "SRC10"
+      ],
+      "topic": "甲状腺機能亢進症と甲状腺機能低下症の雑音"
+    },
+    {
+      "points": "重症貧血では高心拍出状態により両側頸動脈に収縮期雑音が生じうるが、これは全身性の血流増加によるもので、局所の狭窄による乱流とは機序が異なる。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "貧血と頸動脈狭窄の雑音"
+    },
+    {
+      "points": "高安動脈炎は大動脈とその主要分枝の炎症性狭窄で若年女性に多く、頸動脈雑音の原因になる。動脈硬化性狭窄は高齢者の分岐部プラークが主体で、危険因子プロファイルが異なる。",
+      "sourceIds": [
+        "SRC6",
+        "SRC1"
+      ],
+      "topic": "高安動脈炎と動脈硬化性狭窄"
+    },
+    {
+      "points": "動静脈瘻では動脈から静脈への大量シャントにより、収縮期に増強する連続性雑音とスリルを生じる。頸動脈狭窄の雑音は通常は収縮期主体である。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "動静脈瘻と頸動脈狭窄の雑音"
+    },
+    {
+      "points": "頸動脈関連脳梗塞の主機序はプラーク破綻による動脈間塞栓であり、血行動態性虚血は高度狭窄かつ側副血行不良時に限られる。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "動脈間塞栓と血行動態性虚血"
+    },
+    {
+      "points": "デュプレックスは非侵襲で血流速度から狭窄度を推定する第一選択検査、CTA・MRAは解剖学的狭窄率と血管形態を確認し、血行再建の計画に用いる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC9"
+      ],
+      "topic": "デュプレックス超音波とCTA・MRA"
+    },
+    {
+      "points": "両者とも頸動脈狭窄の危険因子であるが、問題119の患者ではLDLコレステロール196 mg/dLの脂質異常症があり、空腹時血糖105 mg/dL・HbA1c 5.2%で糖尿病の診断基準を満たさない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ],
+      "topic": "脂質異常症と糖尿病"
+    },
+    {
+      "points": "一般成人への無症候性頸動脈狭窄スクリーニングは推奨されないが、頸部雑音や動脈硬化性疾患のある患者での評価（症例発見）は別であり、所見があれば画像検査を行う。",
+      "sourceIds": [
+        "SRC5",
+        "SRC3"
+      ],
+      "topic": "スクリーニングと症例発見"
+    },
+    {
+      "points": "症候性狭窄では発症2週間以内の早期血行再建が再発予防に有利とされるが、大きな梗塞や出血性変化がある場合は遅らせることがある。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "早期血行再建と遅延血行再建"
+    },
+    {
+      "points": "経大腿CASは大腿動脈からのカテーテル治療、TCARは総頸動脈から直接アクセスし血流反転で塞栓防御を行う新しい手技である。ESVS 2023とSVSガイドラインでは両者の位置づけが異なり、CREST-2はTCARを扱っていない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3",
+        "SRC7"
+      ],
+      "topic": "経大腿CASとTCAR"
+    }
+  ],
+  "eraConsiderations": [
+    "NASCET（1991年）はスタチンや現代の抗血小板療法が普及する前の試験であり、その絶対的利益は現代の内科治療下では小さくなっている可能性がある。",
+    "日本脳卒中学会の脳卒中治療ガイドライン2021は改訂2025で更新されており、無症候性高度狭窄の扱いは最良の内科的治療を十分に検討する方針が示されている。",
+    "CREST-2（2025年）は無症候性高度狭窄に対する集中的内科治療の成績が良好であることを示し、無症候性例への一律の血行再建を支持しなかった。",
+    "ESVSガイドラインは2017年から2023年に改訂され、推奨が133件に拡充された。USPSTFは2021年に一般成人へのスクリーニング非推奨（グレードD）を再確認した。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "2021 Guideline for the Prevention of Stroke in Patients With Stroke and Transient Ischemic Attack",
+      "url": "https://www.ahajournals.org/doi/10.1161/STR.0000000000000375",
+      "publisher": "American Heart Association / American Stroke Association",
+      "kind": "guideline",
+      "points": "症候性頸動脈狭窄の定義、CEA・CASの適応と早期血行再建、危険因子管理の推奨を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "European Society for Vascular Surgery (ESVS) 2023 Clinical Practice Guidelines on the Management of Atherosclerotic Carotid and Vertebral Artery Disease",
+      "url": "https://www.ejves.com/article/S1078-5884(22)00351-3/fulltext",
+      "publisher": "European Society for Vascular Surgery",
+      "kind": "guideline",
+      "points": "症候性・無症候性狭窄の管理、CEA・CASの適応、早期介入、NASCET法による狭窄評価を支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Society for Vascular Surgery clinical practice guidelines for management of extracranial cerebrovascular disease",
+      "url": "https://www.ncbi.nlm.nih.gov/pubmed/34153348",
+      "publisher": "Society for Vascular Surgery",
+      "kind": "guideline",
+      "points": "低外科リスク患者でのCEA第一選択、無症候性70〜99%狭窄でのCEA、スクリーニング非推奨、介入時期を支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "脳卒中治療ガイドライン2021〔改訂2025〕",
+      "url": "https://www.jsts.gr.jp/common/overview_top.html",
+      "publisher": "日本脳卒中学会",
+      "kind": "society",
+      "points": "日本の脳卒中治療ガイドラインの存在と改訂2025、無症候性頸部頸動脈狭窄の管理方針を支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Screening for Asymptomatic Carotid Artery Stenosis: US Preventive Services Task Force Recommendation Statement",
+      "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/carotid-artery-stenosis-screening",
+      "publisher": "US Preventive Services Task Force",
+      "kind": "official",
+      "points": "無症候性狭窄の定義、一般成人へのスクリーニング非推奨（グレードD）、危険因子、雑音聴診の精度の低さを支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Carotid Bruit",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK536913/",
+      "publisher": "StatPearls / NCBI Bookshelf",
+      "kind": "review",
+      "points": "頸部血管雑音の鑑別診断（頸動脈狭窄、高安動脈炎、動静脈瘻、甲状腺機能亢進症、貧血、静脈ハムなど）を支持する。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Medical Management and Revascularization for Asymptomatic Carotid Stenosis (CREST-2)",
+      "url": "https://www.nejm.org/doi/10.1056/NEJMoa2508800",
+      "publisher": "New England Journal of Medicine",
+      "kind": "primary",
+      "points": "無症候性70%以上狭窄での集中的内科治療とCEA・CAS追加の4年成績を支持する。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Beneficial effect of carotid endarterectomy in symptomatic patients with high-grade carotid stenosis (NASCET)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1852179/",
+      "publisher": "New England Journal of Medicine",
+      "kind": "primary",
+      "points": "症候性70〜99%狭窄でのCEAの利益（2年同側脳梗塞26%対9%）とNASCET法を支持する。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Carotid artery stenosis: gray-scale and Doppler US diagnosis — Society of Radiologists in Ultrasound Consensus Conference",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14730262/",
+      "publisher": "Radiology / Society of Radiologists in Ultrasound",
+      "kind": "primary",
+      "points": "デュプレックス超音波による狭窄度分類と血流速度閾値（PSV 125〜230、230超）を支持する。"
+    },
+    {
+      "id": "SRC10",
+      "title": "Oxidative Stress and Heart Failure in Altered Thyroid States",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3354657/",
+      "publisher": "PMC / National Library of Medicine",
+      "kind": "review",
+      "points": "甲状腺機能亢進症の高心拍出状態と甲状腺機能低下症の低心拍出状態という対照的な血行動態を支持する。"
+    }
+  ],
+  "researchedBy": "Muse survey (wave37)",
+  "researchedAt": "",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

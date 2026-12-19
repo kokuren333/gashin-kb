@@ -1,0 +1,537 @@
+{
+  "conceptId": "behavior-change-stages",
+  "nameJa": "行動変容ステージモデル",
+  "nameEn": "Stages of Change Model (Transtheoretical Model)",
+  "questionIds": [
+    "medical-112-E-020",
+    "medical-115-E-004",
+    "medical-117-E-011",
+    "medical-119-B-042",
+    "medical-120-F-026"
+  ],
+  "sections": [
+    {
+      "type": "model_definition",
+      "title": "モデルの定義と位置づけ",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "行動変容ステージモデルは、Prochaskaらが提唱したトランスセオレティカルモデル（TTM）の中心概念で、行動変容への準備状態を無関心期・関心期・準備期・実行期・維持期の5段階でとらえる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "人は一気に行動を変えるのではなく段階を経て進むと考えるため、支援は対象者の現在のステージに合わせて変える（ステージ・マッチング）。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "日本の特定健診の標準的な質問票でも、生活習慣改善への意向・開始時期を問う項目が5ステージに対応づけられ、保健指導で用いられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "ステージは対象行動ごとに評価する。同じ人でも禁煙は関心期、運動は実行期というように行動が違えばステージも異なりうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "原典のTTMでは維持期の先に、誘惑がなく再発の心配もない終結期（termination）を置くことがあるが、日本の保健指導・国家試験では5段階で扱うのが標準である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "ステージ判定の軸は『意図の時間枠』と『実際の行動の持続期間』であり、知識量や疾患の重症度そのものではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "stage_definitions",
+      "title": "5ステージの定義（時間枠で判別）",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "無関心期（precontemplation）は、6か月以内に行動変容に向けた行動を起こす意思がない時期である。問題への気づきが乏しいことも多い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "関心期（contemplation）は、6か月以内に行動を起こす意思があるが、1か月以内の開始までは決まっていない時期で、変える利点と負担の間で迷いやすい。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "準備期（preparation）は、1か月（約30日）以内に行動を起こす意思がある時期で、『来月から』『来週から』『明日から』という近い開始予定が目安になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "実行期（action）は、明確な行動変容が観察されるが持続がまだ6か月未満の時期である。始めて1週間でも、具体的に続けていれば準備期ではなく実行期である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "維持期（maintenance）は、明確な行動変容が6か月以上続いている時期である。7か月・1年以上の継続は維持期に当たる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "『半年後に始める』は1か月以内ではないため準備期ではなく、6か月以内の意図として関心期に寄る。境界は開始予定までの距離で切る。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "単に現状を述べる発言（デザートを食べている、ついお菓子を食べてしまう、漬物がやめられない）だけでは、近い開始意図が示されないため準備期とは判定しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "stage_matched_approach",
+      "title": "ステージ別アプローチ",
+      "statements": [
+        {
+          "id": "C14",
+          "text": "無関心期では、まず問題への気づきを促す。検査値やリスクを本人の生活に引き寄せて情報提供し、疾病認識を確認することが先で、具体的な行動目標の設定を急がない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "厚生労働省の保健指導資料でも、無関心期・関心期では行動目標を設定して実践プログラムに取り組ませることは避け、意識の変化を目指す個別支援を続ける。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "関心期では、変えることの利点・負担（意思決定バランス）を一緒に整理し、自己再評価や情報提供を通じて意図を強める。情報提供だけで完結させず、迷いへの働きかけが要る。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "準備期では、行動計画の作成が適切である。開始日、具体的な行動、頻度・量、障害への対処を一緒に決め、実行可能な小さな目標にする。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "実行期では、できていることを認めて強化し、誘惑場面への対処、環境調整、家族・周囲の支援（援助関係）で継続を支える。罰則の設定は適切なアプローチではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "維持期では、支援を終了するのではなく、再発（逆戻り）予防を続ける。続けられている理由の振り返り、再発しやすい場面への備え、フォローアップが中心になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "特定保健指導の動機付け支援・積極的支援でも、対象者が自ら目標を設定し行動計画を策定・評価する流れが制度化されており、計画作成は意図が固まった段階の支援である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "ステージに合わない支援（無関心期にいきなり目標・計画、実行期に罰則、維持期に支援打ち切り）は、抵抗や脱落、再発を招きやすいため避ける。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "dynamics_and_constructs",
+      "title": "移行・再発と関連構成概念",
+      "statements": [
+        {
+          "id": "C22",
+          "text": "ステージ移行は一方向の直線ではなく、再発して前のステージへ戻ることもよくある。逆戻りを失敗と責めず、再び進めるよう支援する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "TTMにはステージのほかに、変容プロセス、意思決定バランス（pros/cons）、自己効力感（self-efficacy）と誘惑（temptation）という構成概念がある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "初期（無関心期・関心期）では意識の高揚など認知的なプロセスが、後期（準備期以降）では自己解放・刺激統制・強化など行動的なプロセスが相対的に重要になる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "自己効力感は困難な状況でも健康行動を続けられる自信であり、実行・維持が進むにつれて高まり、再発予防に働く。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "補償的な考え（間食してもストレッチすればよい等）は、対象行動そのものを変える近い開始意図を示さない限り、準備期の根拠にはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other_models",
+      "title": "他モデルとの区別（第120回）",
+      "statements": [
+        {
+          "id": "C27",
+          "text": "SPIKESモデルは、がんなど悪い知らせを伝える面談の6手順（Setting、Perception、Invitation、Knowledge、Emotion、Strategy/Summary）であり、行動変容の段階分類ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "ヘルスビリーフモデル（健康信念モデル）は、知覚された罹患性（感受性）・重大性・利益・障害、行動のきっかけ、自己効力感などの信念から健康行動を説明するモデルで、時間枠による5段階ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "プリシード・プロシードモデル（PRECEDE-PROCEED）は、集団・地域の健康プログラムを診断・計画・実施・評価する枠組みであり、個人の準備状態の5段階分類ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "トータルヘルスプロモーションプラン（THP）は、労働安全衛生法に基づく事業場の労働者の健康保持増進措置（健康測定と運動・栄養・保健指導、メンタルヘルスケア等）であり、個人の行動変容ステージ理論ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "無関心期・関心期・準備期・実行期・維持期という5区分が明示されれば、それは行動変容ステージモデルを指す。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "モデル判別では、対象が個人の準備状態か、信念か、集団プログラムの計画評価か、悪い知らせの伝え方か、職場の健康保持増進制度かを見分ける。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8",
+            "SRC9",
+            "SRC10",
+            "SRC11"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "無関心期 vs 関心期",
+      "points": "無関心期は6か月以内の開始意思なし、関心期は6か月以内に始める意思あり。意思の有無と時間枠で切る。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "関心期 vs 準備期",
+      "points": "関心期は6か月以内だが開始が遠い（例：半年後の誕生日から）、準備期は1か月以内（来月・来週・明日から）。国家試験の最頻出の境界である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "準備期 vs 実行期",
+      "points": "準備期はまだ始めていないが1か月以内に始める意思がある。実際に始めて続けていれば、1週間でも実行期である。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "実行期 vs 維持期",
+      "points": "行動変容の持続が6か月未満なら実行期、6か月以上なら維持期。7か月・1年以上の継続は維持期。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "意図の表明 vs 現状の記述",
+      "points": "『来週から歩く』は準備期の意図。『デザートを食べている』『つい食べてしまう』は現状記述で、近い開始意図がなければ準備期ではない。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "無関心期のアプローチ：気づき vs 目標設定",
+      "points": "無関心期は情報提供・リスクの自覚など気づきが先。いきなり目標設定・実践プログラムは避ける。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "関心期のアプローチ：迷いの整理 vs 情報のみ",
+      "points": "関心期は利点・負担の整理と意図強化が中心。情報提供は要素の一つだが、組合せ問題では準備期―行動計画作成が最適切になる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "準備期のアプローチ：行動計画作成",
+      "points": "開始日と具体策を決める行動計画の作成が準備期の定番。意図が固まったからこそ計画が効く。",
+      "sourceIds": [
+        "SRC2",
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "実行期のアプローチ：強化・支援 vs 罰則",
+      "points": "実行期は達成の承認、環境調整、支援関係で継続を支える。罰則の設定は適切でない。",
+      "sourceIds": [
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "維持期のアプローチ：再発予防 vs 支援終了",
+      "points": "維持期でも再発予防とフォローアップを続ける。支援の終了を正解にしない。",
+      "sourceIds": [
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "行動変容ステージモデル vs ヘルスビリーフモデル",
+      "points": "前者は準備状態の時間的段階、後者は罹患性・重大性・利益・障害などの信念の構成。段階か信念かで見分ける。",
+      "sourceIds": [
+        "SRC9",
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "行動変容ステージモデル vs プリシード・プロシード",
+      "points": "前者は個人のステージ、後者は集団プログラムの診断・計画・実施・評価の枠組み。対象の水準が違う。",
+      "sourceIds": [
+        "SRC10",
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "行動変容ステージモデル vs SPIKES",
+      "points": "前者は生活習慣変容の段階、SPIKESは悪い知らせを伝える面談手順。『段階』でも中身が全く違う。",
+      "sourceIds": [
+        "SRC8",
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "行動変容ステージモデル vs THP",
+      "points": "前者は個人の準備状態の理論、THPは労働安全衛生法に基づく職場の健康保持増進措置の制度。理論か制度かで見分ける。",
+      "sourceIds": [
+        "SRC11",
+        "SRC1"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "行動変容ステージモデルは1980年代にProchaskaとDiClementeらが禁煙研究などから発展させたTTMが起源で、第112回（2018年）から第120回（2026年）まで5段階の定義と時間枠（関心期6か月以内、準備期1か月以内、実行期6か月未満、維持期6か月以上）は一貫して問われている。",
+    "日本では2008年開始の特定健診・特定保健指導の標準的な質問票と保健指導にステージ概念が組み込まれ、無関心期・関心期では目標設定を急がず意識変化を目指すという運用が厚生労働省資料に明記されてきた。",
+    "第112回・第115回・第119回はいずれも『近い開始意図（来月・明日・来週から）＝準備期』を判別させる出題で、継続期間による実行期・維持期との対比が繰り返されている。",
+    "第117回はステージとアプローチの組合せを問い、準備期―行動計画の作成が正答。罰則の設定や支援の終了といった不適切な対応を除外させる形式である。",
+    "第120回はモデル名の判別で、SPIKES・ヘルスビリーフモデル・プリシード・プロシードモデル・THPとの区別が問われた。5区分の列挙が行動変容ステージモデルの同定根拠になる。",
+    "原典TTMの終結期を含む6段階表記も文献にはあるが、日本の保健指導と国家試験の標準は維持期までの5段階であり、終結期を加えて数えない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "生活習慣改善に関する行動変容ステージ（特定健診・保健指導関連資料）",
+      "url": "https://www.mhlw.go.jp/shingi/2006/06/dl/s0613-8d05.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "5ステージの定義：無関心期6か月以内に意思なし、関心期6か月以内に意思あり、準備期1か月以内に意思あり、実行期は変容持続6か月未満、維持期は6か月以上。無関心期・関心期では目標設定・実践プログラムを避ける"
+    },
+    {
+      "id": "SRC2",
+      "title": "標準的な健診・保健指導プログラム関連資料（行動変容ステージ）",
+      "url": "https://www.mhlw.go.jp/bunya/kenkou/seikatsu/pdf/02c_0012.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "行動変容ステージの5区分と、ステージごとに支援方法を変えてステップアップを支援すること"
+    },
+    {
+      "id": "SRC3",
+      "title": "保健指導実施時の留意事項（行動変容ステージ無関心期への対応）",
+      "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/15_29.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "無関心期では疾病認識の確認、リスクと発症・障害の関係の説明など気づきへの対応が必要であること、5ステージの定義"
+    },
+    {
+      "id": "SRC4",
+      "title": "Transtheoretical Model core constructs (Table 1)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6045838/table/Tab1/",
+      "publisher": "PubMed Central (PMC)",
+      "kind": "academic",
+      "points": "TTMの核構成概念：5ステージの時間枠（準備期は30日以内）、意思決定バランス、自己効力感、変容プロセス"
+    },
+    {
+      "id": "SRC5",
+      "title": "stages of change",
+      "url": "https://dictionary.apa.org/stages-of-change",
+      "publisher": "APA Dictionary of Psychology (American Psychological Association)",
+      "kind": "official",
+      "points": "TTMの5段階（precontemplation〜maintenance、維持期は6か月以上の継続）とProchaskaによる提唱"
+    },
+    {
+      "id": "SRC6",
+      "title": "Enduring Relevance of the Stages of Change Model for Transforming Lifestyle Behaviors",
+      "url": "https://www.jstage.jst.go.jp/article/circj/87/8/87_CJ-23-0292/_html/-char/en",
+      "publisher": "Circulation Journal (J-STAGE)",
+      "kind": "academic",
+      "points": "5ステージ、厚生労働省監修の標準的質問票の回答とステージの対応（関心期6か月以内、準備期1か月以内、実行期6か月未満、維持期6か月以上）、再発の存在"
+    },
+    {
+      "id": "SRC7",
+      "title": "特定保健指導の実施方法（厚生労働省告示第91号）",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82ab3310&dataType=0&pageNo=1",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "動機付け支援・積極的支援で対象者が自ら目標を設定し、行動計画の策定と実績評価を行う制度的流れ"
+    },
+    {
+      "id": "SRC8",
+      "title": "Reflecting on 25 years of SPIKES: bad news communication in our modern era",
+      "url": "https://academic.oup.com/oncolo/article/31/4/oyag064/8497595?searchresult=1",
+      "publisher": "The Oncologist (Oxford Academic)",
+      "kind": "academic",
+      "points": "SPIKESは悪い知らせを伝える6手順（Setting、Perception、Invitation、Knowledge、Emotion、Strategy and Summary）"
+    },
+    {
+      "id": "SRC9",
+      "title": "感染症用ヘルスビリーフモデル尺度の作成および応用の検討",
+      "url": "https://tohoku.repo.nii.ac.jp/record/2000562/files/1346-5740-2023-72(1)-37.pdf",
+      "publisher": "東北大学大学院教育学研究科研究年報",
+      "kind": "academic",
+      "points": "ヘルスビリーフモデルの構成：知覚された感受性・重症度・利益・障害、行動のきっかけ、自己効力感"
+    },
+    {
+      "id": "SRC10",
+      "title": "PRECEDE-PROCEED Model",
+      "url": "https://med.libretexts.org/Bookshelves/Public_Health/Introduction_to_Public_Health_(Morales)/05%3A_Public_Health_and_Behavioral_Science/5.03%3A_Behavioral_Change_Models_and_Theories/5.3.09%3A_PRECEDE-PROCEED_Model",
+      "publisher": "Medicine LibreTexts",
+      "kind": "academic",
+      "points": "PRECEDE-PROCEEDは地域健康介入の計画・実施・評価の段階を示す頭字語の枠組みであること"
+    },
+    {
+      "id": "SRC11",
+      "title": "健康の保持増進（THP）",
+      "url": "https://jsite.mhlw.go.jp/tokyo-roudoukyoku/hourei_seido_tetsuzuki/anzen_eisei/ae-kenkouhoji.html",
+      "publisher": "東京労働局（厚生労働省）",
+      "kind": "official",
+      "points": "THPはトータル・ヘルスプロモーション・プランの略で労働安全衛生法に基づく健康づくり、健康測定と運動・保健・栄養指導、メンタルヘルスケア"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

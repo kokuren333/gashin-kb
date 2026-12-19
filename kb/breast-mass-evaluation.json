@@ -1,0 +1,494 @@
+{
+  "conceptId": "breast-mass-evaluation",
+  "nameJa": "乳房腫瘤の評価",
+  "nameEn": "Breast Mass Evaluation",
+  "questionIds": [
+    "medical-118-A-053"
+  ],
+  "sections": [
+    {
+      "type": "definition_diagnosis",
+      "title": "定義・臨床評価",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "触知できる乳房腫瘤は乳がんの最も一般的な症状であり、多くは良性であるが、良性か悪性かを決めるには画像検査による評価が必要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "乳房腫瘤の評価では、病歴聴取と視触診で腫瘤の部位・大きさ・可動性・硬さ・皮膚変化・乳頭分泌・腋窩リンパ節を記録し、画像所見と触診所見の対応づけを行う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "乳房腫瘤の鑑別には、乳がんのほかに線維腺腫・嚢胞・乳管内乳頭腫・脂肪壊死・乳腺炎・膿瘍などが含まれる。触診だけでは嚢胞性か充実性かを確実に区別できない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "径25 mmの触知可能な腫瘤は、画像による精査が必要な大きさであり、触診だけで経過観察とすることはできない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical_features",
+      "title": "乳房超音波検査・年齢別検査選択",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "触知腫瘤がマンモグラフィで既に指摘されている場合、次に行う検査として乳房超音波検査が適切である。マンモグラフィ所見が疑わしい場合や悪性を強く示唆する場合、超音波検査はその直後の追加評価として通常適切とされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "40歳以上の女性では診断用マンモグラフィとデジタル乳房トモシンセシスが初回検査として適切であり、超音波検査も初回検査として適切な場合がある。これらの検査は相補的で、併せて行われることがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "30歳未満の女性では乳房超音波検査が初回検査として通常適切であり、妊娠中・授乳中の女性でも超音波検査が初回検査として用いられる。30〜39歳では超音波検査・診断用マンモグラフィ・トモシンセシスのいずれも通常適切とされる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "乳房超音波検査の主な適応には、触知できる腫瘤の評価、マンモグラフィで指摘された異常の評価、腋窩リンパ節の評価、乳房生検の誘導がある。単独でのスクリーニング検査としては適さない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "乳房超音波検査は嚢胞性病変と充実性病変を区別するのに最も優れた検査である。マンモグラフィでは嚢胞は円形の境界明瞭な腫瘤として描出され、充実性腫瘤と区別できない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "laboratory",
+      "title": "超音波検査の所見と鑑別",
+      "statements": [
+        {
+          "id": "C10",
+          "text": "超音波検査で悪性を疑う所見には、不整形・分葉状の形状、不明瞭または棘状の辺縁、不均一で低エコーな内部エコー、後方エコーの減弱、縦横比の増大がある。良性を示唆する所見には、卵円形・境界明瞭・均一な内部エコーがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "単純嚢胞は超音波検査で円形〜卵円形・境界明瞭・内部無エコー・後方エコー増強・薄い壁という特徴を示し、無症状であれば追加の診断的評価は不要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "複雑嚢胞や複合嚢胞では内部エコー・隔壁・壁肥厚・充実成分のいずれかを認め、超音波ガイド下針生検や吸引後の評価が必要になる。血性の吸引液が得られた場合は細胞診を行う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "乳房超音波検査は放射線被曝がなく、リアルタイムで病変を観察でき、腋窩リンパ節の評価や針生検の誘導に有用である。高周波リニアプローブを用い、乳房を4象限に分けて系統的に走査する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "日本乳癌学会の検診・診断ガイドライン2022年版では、診断の場面でトモシンセシスをマンモグラフィの追加として用いること、エラストグラフィや造影超音波検査をBモード超音波検査の追加として用いることが推奨されている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis_workup",
+      "title": "マンモグラフィとの関係・生検への進み方",
+      "statements": [
+        {
+          "id": "C15",
+          "text": "マンモグラフィは石灰化や構築の乱れの描出に優れ、乳管内病変の評価では超音波検査より感度が高い。一方で高濃度乳腺では感度が低下し、嚢胞と充実性腫瘤の区別はできない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "マンモグラフィ所見が正常でも超音波検査による追加評価が適切な場合があり、逆にマンモグラフィ所見が疑わしい場合も超音波検査が通常適切である。両検査がともに良性であれば陰性的中率は高いが、100%ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "画像で良性と判定されても触知腫瘤が残存する場合は、臨床所見と画像所見の不一致として生検を検討する。一部の癌はマンモグラフィと超音波検査の両方で正常に見えることがあるため、持続する触知腫瘤は経過観察だけですませてはならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "生検の前に画像検査による十分な評価を終えることが原則である。生検による変化がその後の画像解釈を妨げるため、疑わしい腫瘤ではまずマンモグラフィと超音波検査で性状を評価し、そのうえで画像ガイド下針生検を行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imaging",
+      "title": "乳房MRIの位置づけ",
+      "statements": [
+        {
+          "id": "C19",
+          "text": "乳房MRIは触知可能な腫瘤の初回評価には通常用いられない。乳房MRIは病変の広がり評価や術前化学療法の効果判定、BRCA変異保有者のサーベイランスなど、診断がついた後の限られた場面で用いられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "術前の乳房MRIは病変の広がりを評価するのに最も感度が高い検査であり、同側乳房の追加病変を約20%で、対側乳房の病変を約5%で検出するとされる。浸潤性小葉癌や乳管内病変の広がり評価では特に有用である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "術前乳房MRIで新たに見つかった病変の44〜64.6%は偽陽性であり、手術方針をMRI所見だけで決めてはならず、手術に影響する疑わしい病変は組織学的確認が必要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "造影乳房MRIによるサーベイランスは日本のBRCA変異保有者に対して推奨されており、MRIを含むサーベイランスは全生存率・感度・偽陽性率の面で良好な結果を示している。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "staging",
+      "title": "全身検索・病期診断",
+      "statements": [
+        {
+          "id": "C23",
+          "text": "胸部造影CTは乳房腫瘤の局所評価や広がり評価には適さない。CTは多発・多中心性病変の検出感度が低く、診断前の触知腫瘤の精査として用いられない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "ステージI〜IIの術前乳がんでは、遠隔転移の頻度が低く、CTやPET-CTによる全身検索を行う意義は低い。全身検索は遠隔転移を示唆する症状がある場合、局所進行例、腋窩リンパ節転移が多い場合、術前薬物療法を検討する場合に考慮される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "骨シンチグラフィは骨転移の検索に用いる全身検査であり、乳房腫瘤の局所評価には使えない。早期乳がん（ステージI〜IIA）の無症状例で骨シンチグラフィをルーチンで施行する根拠はなく、偽陽性の追加精査で治療が遅れるおそれがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "頭部MRIは脳転移が疑われる症状がある場合やステージIVの精査で検討される検査であり、無症状の触知腫瘤の初回評価ではない。無症状の患者に頭部MRIをルーチンで行うことは推奨されない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "確定診断・BI-RADSとフォローアップ",
+      "statements": [
+        {
+          "id": "C27",
+          "text": "超音波検査やマンモグラフィで疑わしい所見（BI-RADS 4または5）が得られた場合、画像ガイド下針生検が通常適切である。針生検は細胞診より感度・特異度・組織型の正確さに優れる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "乳房画像の所見はBI-RADSで0から6のカテゴリーに分類される。0は追加検査が必要な不完全な評価、1は陰性、2は良性、3はおそらく良性、4は疑わしい、5は悪性を強く示唆、6は生検で証明された既知の悪性である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "BI-RADS 3は悪性確率2%以下で6か月後の短期フォローが推奨され、BI-RADS 4は悪性確率2%超〜95%未満、BI-RADS 5は95%以上で組織診が推奨される。BI-RADS 4はさらに4A・4B・4Cに細分される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "BI-RADS 3と判定された場合、直ちに他の画像検査は不要だが、病変が増大・変化しないことを確認するためにフォロー検査が推奨される。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "触知できる乳房腫瘤は乳がんの最も一般的な症状であり、良性が多いとはいえ画像検査による性状評価が必須である。触診だけで良性・悪性を確定することはできず、触診所見と画像所見の対応づけが重要である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "触診 vs 画像評価"
+    },
+    {
+      "points": "乳房超音波検査は嚢胞性か充実性かを区別するのに最も優れた検査であり、被曝がなく腋窩リンパ節の評価や生検の誘導にも使える。一方で石灰化の描出や乳管内病変の評価はマンモグラフィに劣り、単独でのスクリーニングには適さない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4"
+      ],
+      "topic": "超音波検査 vs マンモグラフィ"
+    },
+    {
+      "points": "マンモグラフィは石灰化や構築の乱れの描出に優れ、40歳以上では診断の中心となる検査である。しかし高濃度乳腺では感度が低下し、嚢胞と充実性腫瘤を区別できないため、超音波検査と相補的に用いる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ],
+      "topic": "マンモグラフィ vs 超音波検査"
+    },
+    {
+      "points": "本問の48歳女性では検診マンモグラフィで既に腫瘤が指摘されており、年齢別の初回検査の議論とは段階が異なる。マンモグラフィが済んだ後の次の検査として乳房超音波検査が適切であり、これは「40歳以上では超音波検査よりマンモグラフィが先」という原則と矛盾しない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ],
+      "topic": "本問の段階 vs 年齢別初回検査"
+    },
+    {
+      "points": "30歳未満では乳房超音波検査が初回検査として適切であり、放射線被曝を避けられる。30〜39歳では超音波検査・診断用マンモグラフィ・トモシンセシスのいずれも適切とされる。40歳以上では診断用マンモグラフィとトモシンセシスが初回検査として適切で、超音波検査はその直後またはマンモグラフィ所見が疑わしい場合に追加される。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ],
+      "topic": "年齢別の初回画像検査"
+    },
+    {
+      "points": "乳房MRIは感度が最も高い画像検査の一つで、病変の広がりや多発・多中心性病変の評価、術前化学療法の効果判定、BRCA変異保有者のサーベイランスに有用である。しかし特異度は低く偽陽性が多く、触知可能な腫瘤の初回評価には通常用いられない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC7"
+      ],
+      "topic": "乳房MRI vs マンモグラフィ・超音波検査"
+    },
+    {
+      "points": "乳房MRIは病変の広がり評価に優れるが、MRIで新たに見つかった病変の44〜64.6%は偽陽性であり、手術方針をMRI所見だけで決めてはならず、手術に影響する病変は組織学的確認が必要である。",
+      "sourceIds": [
+        "SRC2",
+        "SRC7"
+      ],
+      "topic": "乳房MRIの感度 vs 偽陽性"
+    },
+    {
+      "points": "胸部造影CTは乳房腫瘤そのものの性状評価には適さず、局所の広がり評価でも感度が低く多発・多中心性病変を見落としやすい。CTの役割は全身の病期診断であり、診断がつく前の触知腫瘤の精査ではない。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "胸部造影CT vs 乳房画像検査"
+    },
+    {
+      "points": "骨シンチグラフィは骨転移の検索に用いる全身検査であり、乳房腫瘤の局所評価には使えない。早期乳がん（ステージI〜IIA）では遠隔転移の頻度が低く、無症状の患者にルーチンで施行する根拠はなく、偽陽性の追加精査で治療が遅れるおそれがある。",
+      "sourceIds": [
+        "SRC6",
+        "SRC9"
+      ],
+      "topic": "骨シンチグラフィ vs 局所画像検査"
+    },
+    {
+      "points": "頭部MRIは脳転移が疑われる症状がある場合やステージIVの精査で検討される検査であり、無症状の触知腫瘤の初回評価ではない。乳がんの脳転移検索を全例にルーチンで行うことは推奨されない。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "頭部MRI vs 局所画像検査"
+    },
+    {
+      "points": "単純嚢胞は超音波検査で円形〜卵円形・無エコー・後方エコー増強・薄い壁という特徴を満たし、追加の精査は不要である。複雑嚢胞や複合嚢胞では内部エコー・隔壁・壁肥厚・充実成分があり、針生検や吸引後の評価が必要になる。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4"
+      ],
+      "topic": "単純嚢胞 vs 複合嚢胞"
+    },
+    {
+      "points": "画像で良性と判定されても触知腫瘤が残存する場合は、臨床所見と画像所見の不一致として生検を検討する。マンモグラフィと超音波検査の両方が陰性でも一部の癌は画像上正常に見えることがあるため、持続する触知腫瘤は経過観察だけですませてはならない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ],
+      "topic": "画像陰性 vs 持続する触知腫瘤"
+    },
+    {
+      "points": "BI-RADS 3（probably benign）は悪性確率2%以下で6か月後の短期フォローが推奨されるのに対し、BI-RADS 4（suspicious）は悪性確率2%超〜95%未満で組織診が推奨され、BI-RADS 5は95%以上で組織診が強く推奨される。カテゴリーが上がるほど次の対応は生検へ移行する。",
+      "sourceIds": [
+        "SRC8"
+      ],
+      "topic": "BI-RADS 3 vs 4 vs 5"
+    },
+    {
+      "points": "画像検査は生検の前に行うのが原則である。生検による変化がその後の画像解釈を妨げるため、疑わしい腫瘤ではまずマンモグラフィと超音波検査で性状を評価し、そのうえで画像ガイド下針生検を行う。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "画像検査 vs 生検の順序"
+    }
+  ],
+  "eraConsiderations": [
+    "第118回（2024年）の出題時点では、ACR Appropriateness Criteria Palpable Breast Masses 2022年改訂版と日本乳癌学会の乳癌診療ガイドライン検診・診断2022年版が現行であり、本問の考え方は両者と整合する。",
+    "ACRの年齢別初回検査の枠組み（30歳未満は超音波検査、40歳以上は診断用マンモグラフィが初回）は2022年改訂版で維持されており、本問は検診マンモグラフィが既に施行済みという段階設定のため、次に行う検査として乳房超音波検査が選ばれる。",
+    "日本乳癌学会の検診・診断ガイドライン2022年版では、ステージI〜IIの術前乳がんにCTやPET-CTによる全身検索を行う意義は低いとされており、診断前の触知腫瘤に対する全身画像検査の位置づけは限定的である。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "ACR Appropriateness Criteria: Palpable Breast Masses, 2022 Update (J Am Coll Radiol 2023;20:S146-S163)",
+      "url": "https://www.jacr.org/article/S1546-1440(23)00184-9/abstract",
+      "publisher": "American College of Radiology",
+      "kind": "guideline",
+      "points": "触知乳房腫瘤の年齢別初回検査（30歳未満は超音波検査、30〜39歳はいずれも可、40歳以上は診断用マンモグラフィが初回、超音波検査はマンモグラフィ所見が疑わしい場合の直後に追加）、MRIは初回評価に通常用いられない、疑わしい所見では画像ガイド下生検、生検前の画像評価"
+    },
+    {
+      "id": "SRC2",
+      "title": "The Japanese Breast Cancer Society Clinical Practice Guidelines for Breast Cancer Screening and Diagnosis, 2022 Edition (Breast Cancer 2024)",
+      "url": "https://link.springer.com/article/10.1007/s12282-023-01521-x",
+      "publisher": "The Japanese Breast Cancer Society",
+      "kind": "guideline",
+      "points": "検診・診断ガイドライン2022年版：トモシンセシス・エラストグラフィ・造影超音波検査の診断場面での推奨、BRCA保有者への造影MRIサーベイランス推奨、術前MRIで新たに見つかった病変の偽陽性44〜64.6%、ステージI〜IIでのCT・PET-CT全身検索の意義は低い"
+    },
+    {
+      "id": "SRC3",
+      "title": "Breast Mass (StatPearls, NBK560757)",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK560757/",
+      "publisher": "StatPearls / NCBI Bookshelf",
+      "kind": "review",
+      "points": "乳房腫瘤の評価（病歴・視触診・鑑別）、超音波検査による嚢胞と充実性の区別、良性・悪性を示唆する超音波所見、単純嚢胞と複合嚢胞の管理、疑わしい所見での針生検"
+    },
+    {
+      "id": "SRC4",
+      "title": "Breast Ultrasound (StatPearls, NBK557837)",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK557837/",
+      "publisher": "StatPearls / NCBI Bookshelf",
+      "kind": "review",
+      "points": "乳房超音波検査の適応（触知腫瘤・マンモグラフィ異常・腋窩リンパ節・生検誘導）、単独スクリーニングには不適切、被曝なし、高周波リニアプローブ、BI-RADSによる報告"
+    },
+    {
+      "id": "SRC5",
+      "title": "Palpable Breast Masses (RadiologyInfo.org)",
+      "url": "https://www.radiologyinfo.org/en/info/palpable-breast-masses",
+      "publisher": "Radiological Society of North America / American College of Radiology",
+      "kind": "society",
+      "points": "30歳以上では診断用マンモグラフィとトモシンセシスが初回検査として通常適切で超音波検査も初回検査となりうること、マンモグラフィ所見が正常でも疑わしくても超音波検査が適切な場合があること、画像陰性でも持続する触知腫瘤は生検を要しうること、BI-RADS 3ではフォロー検査"
+    },
+    {
+      "id": "SRC6",
+      "title": "ACR Appropriateness Criteria: Imaging of Invasive Breast Cancer (J Am Coll Radiol 2024)",
+      "url": "https://www.jacr.org/article/S1546-1440(24)00262-X/fulltext",
+      "publisher": "American College of Radiology",
+      "kind": "guideline",
+      "points": "浸潤性乳がんの画像検査：早期（ステージI〜IIA）では骨シンチグラフィ・胸部CT・FDG-PET/CTは通常不適切、無症状の根治治療後患者に遠隔再発スクリーニング目的の画像検査の役割はない、診断用マンモグラフィと超音波検査で広がりと腫瘍径を評価"
+    },
+    {
+      "id": "SRC7",
+      "title": "MRI-based assessment for optimal breast cancer local therapy in the era of BI-RADS v2025 (Jpn J Radiol 2026)",
+      "url": "https://link.springer.com/article/10.1007/s11604-026-02033-2",
+      "publisher": "Japanese Journal of Radiology / Springer",
+      "kind": "primary",
+      "points": "術前乳房MRIは病変の広がり評価に最も感度が高く同側の追加病変を約20%、対側を約5%で検出すること、国際ガイドラインは選択的な術前MRIを推奨すること、浸潤性小葉癌や乳管内病変での有用性"
+    },
+    {
+      "id": "SRC8",
+      "title": "BI-RADS (Breast Imaging-Reporting and Data System): What It Is",
+      "url": "https://my.clevelandclinic.org/health/articles/bi-rads-breast-imaging-reporting-and-data-system",
+      "publisher": "Cleveland Clinic",
+      "kind": "reference",
+      "points": "BI-RADS 0〜6の定義（0不完全、1陰性、2良性、3おそらく良性、4疑わしい、5悪性を強く示唆、6既知の悪性）、カテゴリー3は悪性確率2%以下で6か月後フォロー、カテゴリー4は2%〜95%、カテゴリー5は95%以上で生検推奨"
+    },
+    {
+      "id": "SRC9",
+      "title": "Need for Staging Investigations in Newly Diagnosed Breast Cancer: Establishing Local Guidelines for Radiological Staging in Bahrain (Eur J Breast Health 2024;20:136-140)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10985570/",
+      "publisher": "European Journal of Breast Health / PMC",
+      "kind": "primary",
+      "points": "NCCNガイドラインは遠隔転移を示唆する症状・局所進行例・腋窩リンパ節転移が多い場合・術前全身療法の前にのみ全身病期診断を推奨すること、骨が最も多い転移部位であること"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

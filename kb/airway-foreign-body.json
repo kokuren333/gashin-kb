@@ -1,0 +1,571 @@
+{
+  "conceptId": "airway-foreign-body",
+  "nameJa": "気道異物",
+  "nameEn": "Airway foreign body",
+  "questionIds": [
+    "medical-112-B-029",
+    "medical-113-B-026"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "気道異物とは、食物や小物などの異物が喉頭・気管・気管支に吸入されて停留した状態である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "異物の停留部位により喉頭異物、気管異物、気管支異物に分けられ、症状と重症度は部位と閉塞の程度で決まる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "気管支異物は全気道異物の80〜90%を占め、喉頭・気管異物より頻度が高い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "完全閉塞では数分で窒息・心停止に至りうるため、気道異物は救急疾患として扱われる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "疫学",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "小児の気道異物は3歳以下に好発し、ピークは1〜2歳で、男児に多い。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "小児の気道異物の原因は食物が多く、ピーナッツや植物の種子が約70〜80%を占める。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "成人の気道異物は小児よりまれで、義歯や歯冠などの歯科材料が代表的な原因である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "高齢者では嚥下機能や咳嗽反射の低下、義歯の使用などが誤嚥の素因となる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "硬い豆やナッツ類による窒息・誤嚥では、平成30年から令和4年までの5年間に5歳未満の子ども43人が死亡している。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態生理",
+      "statements": [
+        {
+          "id": "C10",
+          "text": "部分閉塞した異物は弁として働き、吸気時に空気は入るが呼気時に出にくくなるため、末梢側に空気が貯留して過膨張を生じる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "閉塞が進行すると無気肺や肺炎を生じ、長期停留では気管支拡張症や肺膿瘍に至ることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "有機物（ピーナッツなど）は水分を吸収して膨張し、周囲に炎症・肉芽を起こすため、停留が長いほど摘出が困難になる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "小児では左右主気管支の分岐角度が対称に近く、成人と異なり左肺への迷入も右肺とほぼ同程度に起こる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症状",
+      "statements": [
+        {
+          "id": "C14",
+          "text": "典型的な発症は、食事中や遊戯中の突然のむせ込み・激しい咳嗽であり、目撃された誤嚥エピソードが最も重要な診断の手がかりである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "気管支異物では咳嗽、一側性の喘鳴、患側の呼吸音減弱がみられるが、咳嗽・喘鳴・呼吸音左右差の三徴がそろうのは16〜40%にすぎない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "喉頭・気管異物では嗄声、吸気性喘鳴、著しい呼吸困難、チアノーゼを呈し、完全閉塞では発声も咳嗽もできなくなる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "初期のむせ込みがおさまった後は一時的に無症状となることがあり、診断が遅れると遷延性咳嗽や反復性肺炎として現れる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "成人の気道異物は無症状または軽い咳嗽のみのことが多く、診断が遅れて肺虚脱や治らない肺炎の精査で偶然発見されることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断",
+      "statements": [
+        {
+          "id": "C19",
+          "text": "診断は詳細な病歴聴取と聴診が中心であり、胸部X線は正面と側面の2方向で撮影する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "食物などのX線非透過性でない異物はX線に写らないため、胸部X線が正常でも気道異物は否定できない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "吸気時と呼気時の胸部X線の比較が有用で、呼気時に患側肺が虚脱せず過膨張が残る所見（air trapping）や縦隔の健側への偏位が間接所見となる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "CTは異物の有無・部位・肺炎や無気肺などの二次的変化の評価に有用だが、疑いが強い場合に気管支鏡を遅らせてはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "気管支鏡は診断と治療を兼ね、疑わしい病歴や所見があればX線が正常でも施行が検討される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C24",
+          "text": "有効な咳嗽ができる部分閉塞では咳嗽を促して見守り、盲目的な指での除去や背部叩打などで部分閉塞を完全閉塞に変えてはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "意識があり重度の閉塞（発声・咳嗽・呼吸ができない）がある成人・小児では、まず背部叩打法を行い、効果がなければ腹部突き上げ法（Heimlich法）を繰り返す。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "1歳未満の乳児には腹部突き上げ法を行わず、背部叩打法と胸部突き上げ法を交互に行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "気管支異物の確定的治療は気管支鏡による摘出であり、小児では全身麻酔下の硬性気管支鏡が標準的である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "成人では局所麻酔下の軟性気管支鏡による摘出がまず行われ、困難な場合は硬性気管支鏡に切り替える。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "気管支鏡による摘出が困難な場合や大量出血・気管支穿孔などの合併症リスクが高い場合に限り、外科的摘出が検討される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prognosis",
+      "title": "予後・合併症",
+      "statements": [
+        {
+          "id": "C30",
+          "text": "早期に摘出され合併症がなければ予後は良好である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "診断の遅れは反復性肺炎、無気肺、気管支拡張症、肺膿瘍のリスクを高めるため、疑いがあれば早期の気管支鏡が重要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "摘出後は肺炎を起こしやすいため、抗菌薬投与が検討されることがあるが、抗菌薬は異物摘出の代わりにはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "予防",
+      "statements": [
+        {
+          "id": "C33",
+          "text": "硬くてかみ砕く必要のある豆やナッツ類は5歳以下の子どもには食べさせないことが推奨されている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C34",
+          "text": "歩きながら食べる、口に物を含んだまま走る・笑う・泣くといった「ながら食べ」は誤嚥の危険を高めるため避ける。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C35",
+          "text": "ブドウやミニトマトなどの球状の食品は乳幼児には4等分するなどして与えることが推奨されている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "気道異物は咳嗽・喘鳴・呼吸困難が主で、食道異物は嚥下困難・流涎・胸部違和感が主である。食道異物は上部消化管内視鏡で摘出するが、気道異物には気管支鏡を用いる。",
+      "sourceIds": [
+        "SRC4",
+        "SRC11"
+      ],
+      "topic": "気道異物 vs 食道異物"
+    },
+    {
+      "points": "喘息は両側性の喘鳴で気管支拡張薬に反応するが、気道異物は一側性の喘鳴・呼吸音減弱で、突然のむせ込みの既往がある。治療に抵抗する喘息では気道異物を鑑別に入れる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "気道異物 vs 気管支喘息"
+    },
+    {
+      "points": "細気管支炎はウイルス性前駆症状を伴い両側性の所見を示す乳幼児の疾患で、気道異物は突然発症し一側性所見を示すことが多い。",
+      "sourceIds": [
+        "SRC3",
+        "SRC11"
+      ],
+      "topic": "気道異物 vs 細気管支炎"
+    },
+    {
+      "points": "クループは犬吠様咳嗽と発熱を伴う上気道の炎症で、気道異物は誤嚥エピソードに続く突然の咳嗽・喘鳴である。",
+      "sourceIds": [
+        "SRC3",
+        "SRC11"
+      ],
+      "topic": "気道異物 vs クループ"
+    },
+    {
+      "points": "肺炎は発熱と両側性または片側性の浸潤影を伴う感染で、気道異物による肺炎は同一肺葉に反復し、原因の異物除去なしには治らない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC10"
+      ],
+      "topic": "気道異物 vs 肺炎"
+    },
+    {
+      "points": "喉頭・気管異物は嗄声・吸気性喘鳴・高度呼吸困難と窒息リスクが中心で、気管支異物は一側性喘鳴・呼吸音減弱・遷延性咳嗽が中心である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "喉頭・気管異物 vs 気管支異物"
+    },
+    {
+      "points": "小児ではピーナッツ・種子類などの食物が70〜80%を占め、成人では義歯・歯冠などの歯科材料が代表的である。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "小児 vs 成人の原因物質"
+    },
+    {
+      "points": "小児では左右主気管支の分岐角度が対称に近く左右ほぼ同程度に迷入するが、成人では右主気管支に迷入しやすい。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "小児 vs 成人の迷入側"
+    },
+    {
+      "points": "小児では全身麻酔下の硬性気管支鏡が標準的で、成人では局所麻酔下の軟性気管支鏡がまず用いられる。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "小児 vs 成人の摘出法"
+    },
+    {
+      "points": "部分閉塞で有効な咳嗽がある場合は咳嗽を促して見守るが、完全閉塞（発声・咳嗽・呼吸ができない）では直ちに背部叩打法・腹部突き上げ法などの異物除去を行う。",
+      "sourceIds": [
+        "SRC1",
+        "SRC7"
+      ],
+      "topic": "部分閉塞 vs 完全閉塞の対応"
+    },
+    {
+      "points": "乳児には腹部突き上げ法を行わず背部叩打法と胸部突き上げ法を用いるが、1歳以上の小児・成人では背部叩打法の後に腹部突き上げ法を行う。",
+      "sourceIds": [
+        "SRC7",
+        "SRC8"
+      ],
+      "topic": "乳児 vs 小児・成人の異物除去法"
+    },
+    {
+      "points": "誤嚥性肺炎は液体・胃内容物の誤嚥による肺の炎症で、気道異物は固形物の停留による機械的閉塞とその二次変化が中心である。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "気道異物 vs 誤嚥性肺炎"
+    },
+    {
+      "points": "硬性気管支鏡は気道確保と大きな異物の摘出に優れ小児の標準であり、軟性気管支鏡は成人でまず用いられ、診断と細い気管支の観察に優れる。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5"
+      ],
+      "topic": "硬性気管支鏡 vs 軟性気管支鏡"
+    },
+    {
+      "points": "気管支鏡摘出が第一選択で、摘出困難例や大量出血・穿孔リスクが高い場合にのみ開胸などの外科的摘出が検討される。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "気管支鏡摘出 vs 外科的摘出"
+    }
+  ],
+  "eraConsiderations": [
+    "2020年のAHAガイドラインでは成人・小児の重度気道閉塞に腹部突き上げ法が第一選択とされていたが、2025年の改訂では背部叩打法を先に行う方針に変わったと報じられており[?]、試験問題の想定する手順は出題時点のガイドラインに依存する。",
+    "気管支鏡は硬性から軟性へと技術が進み、成人では軟性気管支鏡による摘出の成功率が約90%と報告されるようになった。",
+    "消費者庁による豆・ナッツ類の注意喚起は2021年以降繰り返し出され、5歳以下に与えないという指針が定着した。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Clinical Practice Guidelines: Foreign body inhalation",
+      "url": "https://www.rch.org.au/clinicalguide/guideline_index/Foreign_body_inhalation/",
+      "publisher": "The Royal Children's Hospital Melbourne",
+      "kind": "guideline",
+      "points": "小児気道異物の症状・部位別所見、疑いの層別化、X線・CT・気管支鏡の位置づけ、硬性気管支鏡による摘出"
+    },
+    {
+      "id": "SRC2",
+      "title": "Foreign Body Aspiration",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK531480/",
+      "publisher": "StatPearls / NCBI Bookshelf",
+      "kind": "review",
+      "points": "定義、疫学、病態生理（小児の左右迷入、気道径と抵抗）、症状、合併症、予後"
+    },
+    {
+      "id": "SRC3",
+      "title": "Airway Foreign Bodies",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK539756/",
+      "publisher": "StatPearls / NCBI Bookshelf",
+      "kind": "review",
+      "points": "鑑別疾患（喘息・肺炎・クループなど）、有機物の膨張と炎症、早期摘出の予後"
+    },
+    {
+      "id": "SRC4",
+      "title": "Tracheobronchial Foreign Body",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36155582/",
+      "publisher": "Kyobu Geka (Japanese Journal of Chest Surgery), PubMed",
+      "kind": "primary",
+      "points": "小児と成人の原因物質、診断（2方向X線・CT）、小児は硬性・成人は軟性気管支鏡、摘出後抗菌薬、外科適応"
+    },
+    {
+      "id": "SRC5",
+      "title": "Flexible Bronchoscopy with Multiple Modalities for Foreign Body Removal in Adults",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0118993",
+      "publisher": "PLOS ONE",
+      "kind": "primary",
+      "points": "成人94例での軟性気管支鏡摘出の成功率90%、歯・骨が最多、右側優位、慢性例の診断遅延"
+    },
+    {
+      "id": "SRC6",
+      "title": "硬い豆やナッツ類をはじめとする食品での窒息や誤嚥に注意!",
+      "url": "https://www.caa.go.jp/policies/policy/consumer_safety/child/project_001/mail/20240122/",
+      "publisher": "消費者庁",
+      "kind": "official",
+      "points": "5歳未満の死亡数、豆・ナッツ類は5歳以下に与えない、球状食品は4等分、ながら食べの危険"
+    },
+    {
+      "id": "SRC7",
+      "title": "Part 3: Adult Basic and Advanced Life Support: 2020 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care",
+      "url": "https://doi.org/10.1161/CIR.0000000000000918",
+      "publisher": "American Heart Association / Circulation",
+      "kind": "guideline",
+      "points": "重度気道閉塞の認識、腹部突き上げ法・胸部突き上げ法、乳児の背部叩打・胸部突き上げ、盲目的指除去の禁止"
+    },
+    {
+      "id": "SRC8",
+      "title": "食品による子どもの窒息・誤嚥事故に注意! ―気管支炎や肺炎を起こすおそれも、硬い豆やナッツ類等は5歳以下の子どもには食べさせないで―",
+      "url": "https://www.caa.go.jp/policies/policy/consumer_safety/child/project_001/mail/20230124/",
+      "publisher": "消費者庁",
+      "kind": "official",
+      "points": "豆・ナッツ類の注意喚起、JRC蘇生ガイドラインに基づく応急手当（背部叩打法・腹部突き上げ法・乳児の胸部突き上げ法）"
+    },
+    {
+      "id": "SRC9",
+      "title": "A heuristic approach to foreign bodies in the paediatric airway",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25465452/",
+      "publisher": "International Journal of Pediatric Otorhinolaryngology, PubMed",
+      "kind": "primary",
+      "points": "急性の病歴と身体所見・画像所見の組み合わせによる硬性気管支鏡の適応判断"
+    },
+    {
+      "id": "SRC10",
+      "title": "Forgotten Foreign Bodies in Bronchial Tree in Adult",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4923956/",
+      "publisher": "Medical Journal Armed Forces India / PMC",
+      "kind": "primary",
+      "points": "成人で忘れられた気管支異物が反復感染・気管支拡張症で発見される経過、義歯の長期停留"
+    },
+    {
+      "id": "SRC11",
+      "title": "Foreign-Body Aspiration",
+      "url": "https://production.emra.org/emresident/article/foreign-body-aspiration-a-pediatric-airway-emergency",
+      "publisher": "Emergency Medicine Residents' Association (EMRA)",
+      "kind": "society",
+      "points": "三徴の感度16〜40%、X線正常例の頻度、呼気時・吸気時X線、診断遅延と誤診（喘息・肺炎など）"
+    }
+  ],
+  "researchedBy": "Muse survey (wave36)",
+  "researchedAt": "",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

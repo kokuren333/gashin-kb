@@ -1,0 +1,545 @@
+{
+  "conceptId": "covid-19-diagnosis",
+  "nameJa": "COVID-19の診断と検査",
+  "nameEn": "Diagnosis and testing of COVID-19",
+  "questionIds": [
+    "medical-117-E-045",
+    "medical-117-E-046"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・病原体",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "COVID-19は重症急性呼吸器症候群コロナウイルス2（SARS-CoV-2）による感染症である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "SARS-CoV-2は主に飛沫やエアロゾル、接触を介して人から人へ伝播する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "SARS-CoV-2はエンベロープをもつ一本鎖RNAウイルスであり、アンジオテンシン変換酵素2（ACE2）受容体を介して宿主細胞に侵入する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "COVID-19の確定診断は、核酸検出検査または抗原検査による病原体の検出で行う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "潜伏期とウイルス動態",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "COVID-19の潜伏期の中央値は初期株で約5.1日（95%信頼区間4.5〜5.8日）であり、発症者の97.5%は感染から11.5日以内に発症する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "上気道のウイルス量は発症直後に最も高く、その後漸減し、約3週間で検出限界付近まで低下する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "感染性は発症前から存在し、二次感染の約44%は指標例の発症前に起こると推定される。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC9"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "疫学・家庭内伝播",
+      "statements": [
+        {
+          "id": "C8",
+          "text": "家庭内二次発症率は54研究のメタ解析で約16.6%（95%信頼区間14.0〜19.3%）と推定され、SARS-CoVやMERS-CoVより高い。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "家庭内二次発症率は、有症状の指標例からが18.0%であるのに対し、無症状の指標例からは0.7%と低い。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "家庭内二次発症率は、成人接触者で28.3%と小児接触者の16.8%より高く、配偶者では37.8%と他の家族接触者より高い。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "オミクロン株によるCOVID-19の潜伏期は平均約3.4日（95%信頼区間2.88〜3.96日）であり、アルファ株の5.0日やデルタ株の4.4日より短い。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "臨床像",
+      "statements": [
+        {
+          "id": "C12",
+          "text": "COVID-19の主な症状は発熱、咳嗽、呼吸困難、咽頭痛、倦怠感、筋肉痛、頭痛などであり、無症状から重症まで幅がある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "嗅覚・味覚障害はCOVID-19で比較的特徴的な症状であるが、すべての患者にみられるわけではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "無症状の感染者も存在し、無症状でも他人へ感染させうる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "重症化すると肺炎から呼吸不全に至り、診療の手引きの重症度分類では酸素投与を要する状態は中等症IIに相当する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断・検査",
+      "statements": [
+        {
+          "id": "C16",
+          "text": "検査前確率（事前確率）は病歴・曝露歴・症状から見積もられるものであり、検査結果の解釈、すなわち陽性・陰性の意味づけを左右する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "確定患者との濃厚接触歴、特に同居家族との接触や会食などのマスクを外した近距離・長時間の接触は、COVID-19の事前確率を高める。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "リアルタイムRT-PCRなどの核酸増幅検査（NAAT）はCOVID-19診断のゴールドスタンダードであり、抗原検査より感度が高い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "抗原定性検査の陽性はCOVID-19の確定診断となるが、陰性は感染を否定しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "抗原迅速検査の統合感度は約72.0%、統合特異度は約98.9%と報告されている（RT-PCRを参照基準としたメタ解析）。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "抗原検査の感度はウイルス量に強く依存し、Ct値が20未満の検体では約97.9%であるのに対し、Ct値が30以上の検体では約18.7%まで低下する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "抗原検査の感度は発症後1週間以内では約81.9%であるのに対し、1週間を過ぎると約51.8%に低下する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "抗原検査の感度は有症状者で約76.2%であるのに対し、無症状者では約56.8%と低い。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "鼻咽頭ぬぐい液は、感染初期に最も標準的で信頼性の高い検体と考えられている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "鼻腔ぬぐい液は被検者自身による採取が可能だが、検出感度は鼻咽頭ぬぐい液と比較するとやや低いとされる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "有症状者で抗原検査が陰性の場合、核酸増幅検査による確認検査を行うことが推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "抗体検査は急性期のCOVID-19の確定診断のための検査には指定されておらず、現症の診断には用いない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "発熱や咳嗽などの症状だけではインフルエンザとCOVID-19を区別できず、確定には検査が必要である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC11"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療との関連",
+      "statements": [
+        {
+          "id": "C29",
+          "text": "COVID-19の抗ウイルス薬は発症早期の投与が前提となるため、迅速な確定診断が治療開始の可否を左右する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "COVID-19による呼吸不全に対しては、重症度に応じた酸素投与などの呼吸管理が行われる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prognosis",
+      "title": "予後・重症化リスク",
+      "statements": [
+        {
+          "id": "C31",
+          "text": "高血圧やワクチン未接種はCOVID-19の重症化リスク因子であるが、感染する確率そのものを高めるものではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "一部の患者では罹患後症状が遷延し、診療の手引きには罹患後症状のマネジメントに関する別冊が設けられている。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "発熱・咳嗽・呼吸困難など症状はCOVID-19と大きく重なり、症状のみでは鑑別できない。潜伏期は通常1〜4日とCOVID-19より短く、感染から発症までの期間も短い。確定にはインフルエンザ迅速抗原検査やPCRなど病原体検査が必要である。",
+      "sourceIds": [
+        "SRC11"
+      ],
+      "topic": "インフルエンザウイルス感染症"
+    },
+    {
+      "points": "抗原定性検査は15〜30分で結果が得られ、陽性は確定診断となるが感度はPCRより低く、陰性は感染を否定しない。PCRなどの核酸増幅検査は感度が高く診断のゴールドスタンダードだが、結果まで1〜3時間程度を要する。有症状者の抗原陰性はPCRで確認する。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4",
+        "SRC6"
+      ],
+      "topic": "抗原定性検査と核酸増幅検査（PCR）"
+    },
+    {
+      "points": "鼻咽頭ぬぐい液は医療者による採取が必要だが最も標準的で信頼性の高い検体である。鼻腔ぬぐい液は鼻孔から約2cmの自己採取が可能で医療者への曝露を減らせるが、検出感度は鼻咽頭ぬぐい液よりやや低い。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "鼻咽頭ぬぐい液と鼻腔ぬぐい液"
+    },
+    {
+      "points": "抗原定性検査は5〜30分で陽性・陰性を判定するイムノクロマト法などによる検査である。抗原定量検査は30〜40分を要し、抗原量を数値で測定できるが、実施には専用機器を要する。いずれも抗原検出であり、核酸増幅検査より感度は低い。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "抗原定性検査と抗原定量検査"
+    },
+    {
+      "points": "抗体検査は過去の感染やワクチン接種による抗体を検出するもので、急性期の現症診断には用いない。核酸検査や抗原検査はウイルスそのもの（遺伝子・蛋白）を検出し、現症の確定診断に用いる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC5"
+      ],
+      "topic": "抗体検査と病原体検査（核酸・抗原検査）"
+    },
+    {
+      "points": "家庭内二次発症率はSARS-CoV-2が約16.6%であるのに対し、SARS-CoVは7.5%、MERS-CoVは4.7%と低い。SARSでは感染性は発症後7〜10日で高まったが、SARS-CoV-2では発症前から感染性があり、発症前伝播が約44%を占める。",
+      "sourceIds": [
+        "SRC7",
+        "SRC9"
+      ],
+      "topic": "SARS-CoV・MERS-CoVとSARS-CoV-2"
+    },
+    {
+      "points": "抗原検査の感度は有症状者で約76.2%であるのに対し、無症状者では約56.8%と低い。無症状者に対する抗原定性検査の使用は、適切な検出性能を発揮できず適さないとされてきた。",
+      "sourceIds": [
+        "SRC6",
+        "SRC1"
+      ],
+      "topic": "有症状者と無症状者における抗原検査の感度"
+    },
+    {
+      "points": "抗原検査の感度は発症後1週間以内で約81.9%と高いが、1週間を過ぎると約51.8%に低下する。発症後10日目以降の陰性例や、臨床経過から感染が疑われる陰性例ではPCR検査などによる確認が必要である。",
+      "sourceIds": [
+        "SRC6",
+        "SRC1"
+      ],
+      "topic": "発症早期と発症後期における抗原検査の感度"
+    },
+    {
+      "points": "高血圧やワクチン未接種は、感染した場合に重症化しやすいかどうかに関わる情報であり、SARS-CoV-2に感染しているかどうかの見込み（事前確率）を高めるものではない。両者は区別して考える必要がある。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "重症化リスク因子と罹患の事前確率"
+    },
+    {
+      "points": "同居家族の発症は明確な曝露歴であり、食事を共にするなどマスクを外した近距離・長時間の接触を伴えば事前確率を最も明確に高める。地域での流行のみでは個別の曝露が特定できず、事前確率の上昇は同居家族の発症ほど大きくない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC7"
+      ],
+      "topic": "同居家族との濃厚接触と地域流行のみの曝露"
+    },
+    {
+      "points": "SARS-CoV-2の感染性は発症の約2〜3日前から始まり、発症時付近でピークに達する。SARSでは感染性が発症後7〜10日に高まるのとは対照的であり、発症前の接触者も感染源となりうる。",
+      "sourceIds": [
+        "SRC9"
+      ],
+      "topic": "発症前感染性と発症後感染性"
+    },
+    {
+      "points": "潜伏期の中央値は初期株で約5.1日であったが、変異株の出現とともに短縮し、オミクロン株では平均約3.4日となった。潜伏期が短いほど、曝露から発症までの期間が短く、接触から数日での発症も矛盾しない。",
+      "sourceIds": [
+        "SRC8",
+        "SRC10"
+      ],
+      "topic": "初期株とオミクロン株の潜伏期"
+    },
+    {
+      "points": "普通感冒も発熱・咳嗽・咽頭痛などをきたし、症状のみでCOVID-19と区別することは困難である。呼吸困難をきたすことは少なく、重症化もまれだが、確定にはSARS-CoV-2の病原体検査が必要である。",
+      "sourceIds": [
+        "SRC11"
+      ],
+      "topic": "普通感冒とCOVID-19"
+    },
+    {
+      "points": "唾液は症状発症から9日以内の者についてPCR検査に用いることができ、採取の負担が小さい。一方、抗原定性検査に唾液検体を用いることは推奨されておらず、抗原定性検査の検体は鼻咽頭ぬぐい液である。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "唾液検体と鼻咽頭ぬぐい液"
+    },
+    {
+      "points": "鼻腔ぬぐい液は医療従事者の管理下で被検者自身が採取でき、医療者への曝露リスクを下げられる。鼻咽頭ぬぐい液は自己採取ができず医療者による採取が必要で、飛沫曝露のリスクがあるため感染予防策を徹底した上で実施する。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "自己採取と医療者による採取"
+    }
+  ],
+  "eraConsiderations": [
+    "第117回医師国家試験は2023年2月4日・5日に施行されており、本問は2023年5月8日の5類感染症への移行前に作成されたものである。出題当時、新型コロナウイルス感染症は感染症法上の新型インフルエンザ等感染症に位置づけられ、全数把握・入院勧告等の措置の対象であった。",
+    "厚生労働省「新型コロナウイルス感染症 COVID-19 診療の手引き」は第10.1版（2024年4月）が最終改訂であり、以後は関連学会などの最新情報を参照することとされている。第10.0版は5類への類型変更後の初めての改訂である。",
+    "抗原定性検査は2020年5月13日から陽性が確定診断として扱われるようになったが、陰性の場合は医師の判断でPCR検査を行うという位置づけは一貫している。",
+    "国立感染症研究所・国立国際医療研究センターの「新型コロナウイルス感染症（COVID-19）病原体検査の指針」は第5版（2022年3月）が最新版であり、検体採取法や各検査法の特性が整理されている。",
+    "変異株の出現により潜伏期は短縮しており、出題当時（2023年2月）の主流株はオミクロン株系統であったため、曝露から数日での発症は初期株の潜伏期（中央値約5.1日）よりもさらに矛盾しない。",
+    "2023年5月8日の5類移行後は、発生届出は全数把握から定点把握へ変わり、検査・療養の公費負担の扱いも変更された。現在の診療では検査の位置づけ自体は大きく変わらないが、届出・隔離の制度は出題当時と異なる。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "新型コロナウイルス感染症 COVID-19 診療の手引き 第10.1版",
+      "url": "https://www.mhlw.go.jp/content/001248424.pdf",
+      "publisher": "厚生労働省（診療の手引き編集委員会）",
+      "kind": "guideline",
+      "points": "確定診断の定義、重症度分類（酸素投与を要する状態は中等症II）、重症化リスク因子、抗原定性検査の位置づけ、罹患後症状、5類移行後の初めての改訂であること"
+    },
+    {
+      "id": "SRC2",
+      "title": "新型コロナウイルス感染症（COVID-19）病原体検査の指針 第5版",
+      "url": "https://www.mhlw.go.jp/content/000904693.pdf",
+      "publisher": "国立感染症研究所・国立国際医療研究センター",
+      "kind": "guideline",
+      "points": "核酸検出検査・抗原検査・抗体検査の種類と意義、鼻咽頭ぬぐい液と鼻腔ぬぐい液の採取法と感度の違い、唾液検体の適応、各種検査法の実施時間"
+    },
+    {
+      "id": "SRC3",
+      "title": "Antigen-detection in the diagnosis of SARS-CoV-2 infection using rapid immunoassays (Interim guidance)",
+      "url": "https://www.who.int/publications/i/item/antigen-detection-in-the-diagnosis-of-SARS-CoV-2infection-using-rapid-immunoassays",
+      "publisher": "World Health Organization",
+      "kind": "guideline",
+      "points": "抗原迅速検査（Ag-RDT）の優先的使用場面、有症状者・濃厚接触者・集団発生調査での利用、核酸増幅検査を参照基準とすること"
+    },
+    {
+      "id": "SRC4",
+      "title": "Testing for COVID-19",
+      "url": "https://www.cdc.gov/covid/testing/",
+      "publisher": "Centers for Disease Control and Prevention",
+      "kind": "official",
+      "points": "NAAT（PCRを含む）がゴールドスタンダードであること、抗原検査はNAATより検出感度が低く単独の陰性では感染を否定できないこと、陰性時の繰り返し検査・NAATによる確認"
+    },
+    {
+      "id": "SRC5",
+      "title": "Overview of Testing for SARS-CoV-2",
+      "url": "https://www.cdc.gov/covid/hcp/clinical-care/overview-testing-sars-cov-2.html",
+      "publisher": "Centers for Disease Control and Prevention",
+      "kind": "official",
+      "points": "NAATと抗原検査の特性、抗原検査陰性の繰り返し・確認検査、抗体検査は現症の診断に用いないこと"
+    },
+    {
+      "id": "SRC6",
+      "title": "Accuracy of rapid point-of-care antigen-based diagnostics for SARS-CoV-2: An updated systematic review and meta-analysis with meta-regression",
+      "url": "https://journals.plos.org/plosmedicine/article/info:doi/10.1371/journal.pmed.1004011",
+      "publisher": "PLOS Medicine",
+      "kind": "review",
+      "points": "抗原迅速検査の統合感度72.0%・特異度98.9%、Ct値・発症からの日数・有症状／無症状による感度の違い、鼻咽頭検体での感度"
+    },
+    {
+      "id": "SRC7",
+      "title": "Household Transmission of SARS-CoV-2: A Systematic Review and Meta-analysis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7737089/",
+      "publisher": "JAMA Network Open",
+      "kind": "primary",
+      "points": "家庭内二次発症率16.6%、有症状指標例・成人接触者・配偶者で高いこと、SARS-CoV・MERS-CoVとの比較"
+    },
+    {
+      "id": "SRC8",
+      "title": "The Incubation Period of Coronavirus Disease 2019 (COVID-19) From Publicly Reported Confirmed Cases: Estimation and Application",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7081172/",
+      "publisher": "Annals of Internal Medicine",
+      "kind": "primary",
+      "points": "潜伏期の中央値5.1日（95%CI 4.5〜5.8日）、97.5%が11.5日以内に発症"
+    },
+    {
+      "id": "SRC9",
+      "title": "Temporal dynamics in viral shedding and transmissibility of COVID-19",
+      "url": "https://www.nature.com/articles/s41591-020-0869-5",
+      "publisher": "Nature Medicine",
+      "kind": "primary",
+      "points": "ウイルス量は発症時に最も高くその後漸減すること、感染性は発症前から始まりピークは発症時付近であること、二次感染の44%が発症前に起こること"
+    },
+    {
+      "id": "SRC10",
+      "title": "Incubation Period of COVID-19 Caused by Unique SARS-CoV-2 Strains: A Systematic Review and Meta-analysis",
+      "url": "https://doi.org/10.1001/jamanetworkopen.2022.28008",
+      "publisher": "JAMA Network Open",
+      "kind": "review",
+      "points": "変異株別の潜伏期（アルファ5.00日、ベータ4.50日、デルタ4.41日、オミクロン3.42日）と短縮傾向"
+    },
+    {
+      "id": "SRC11",
+      "title": "Similarities and Differences between Flu and COVID-19",
+      "url": "https://www.cdc.gov/flu/about/flu-vs-covid19.html",
+      "publisher": "Centers for Disease Control and Prevention",
+      "kind": "official",
+      "points": "インフルエンザとCOVID-19の症状の重なり、症状のみでは区別できず検査が必要なこと、潜伏期の違い（インフルエンザ1〜4日、COVID-19 2〜5日・最大14日）"
+    },
+    {
+      "id": "SRC12",
+      "title": "感染症の予防及び感染症の患者に対する医療に関する法律",
+      "url": "https://laws.e-gov.go.jp/law/410AC0000000114",
+      "publisher": "e-Gov法令検索（デジタル庁）",
+      "kind": "law",
+      "points": "新型コロナウイルス感染症が新型インフルエンザ等感染症として定義されていること、五類感染症の定義"
+    }
+  ],
+  "researchedBy": "Muse survey (wave38)",
+  "researchedAt": "",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

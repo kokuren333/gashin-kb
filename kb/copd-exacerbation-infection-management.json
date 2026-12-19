@@ -1,0 +1,527 @@
+{
+  "conceptId": "copd-exacerbation-infection-management",
+  "nameJa": "COPD増悪時の感染合併と治療（抗菌薬・気管支拡張薬・全身ステロイド・酸素療法）",
+  "nameEn": "COPD Exacerbation with Infection: Antibiotics, Bronchodilators, Systemic Corticosteroids, and Oxygen Therapy",
+  "questionIds": [
+    "medical-117-C-073",
+    "medical-119-B-028",
+    "medical-120-B-042"
+  ],
+  "sections": [
+    {
+      "type": "definition_severity_differential",
+      "title": "増悪の定義・重症度・鑑別診断",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "COPDの急性増悪は、呼吸困難や咳嗽、喀痰の量・性状の悪化が日常の変動を超えて14日未満の経過で生じ、治療の変更を要する事象と定義される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "増悪の重症度は治療の場で分けられる。軽症は短時間作用型気管支拡張薬のみで対応し、中等症は全身ステロイドや抗菌薬を要し、重症は救急受診や入院を要する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "増悪時には動脈血ガス分析を行い、pHとPaCO2、PaO2を評価する。呼吸性アシドーシスの有無が非侵襲的換気や酸素投与量の判断材料になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "増悪と紛らわしい病態として、肺炎、気胸、肺塞栓症、心不全、肺癌を除外する必要がある。胸部画像や心電図、血液検査が鑑別に用いられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "増悪の原因として最も多いのは気道感染であり、ウイルス感染と細菌感染の双方がある。細菌感染の手がかりは膿性痰、発熱、白血球増多、CRP上昇などだが、単独の所見では確定できない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC11"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "exacerbation_pharmacotherapy",
+      "title": "増悪期の薬物療法：気管支拡張薬・全身ステロイド・抗菌薬",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "増悪期の第一選択は短時間作用型β2刺激薬（SABA）の吸入であり、短時間作用型抗コリン薬（SAMA）を併用する。ネブライザーまたはスペーサー付き定量噴霧式吸入器で投与し、反応に応じて1〜4時間ごとに繰り返す。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "SABAとSAMAの併用は、いずれか単独よりも気管支拡張効果が大きい。重症の増悪では両剤の併用が標準である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "全身性グルココルチコイドは中等症以上の増悪に投与し、回復を早め再発を減らす。プレドニゾン40mg（プレドニゾロン30〜40mg）相当を1日1回5日間経口投与するのが標準で、漸減は不要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "REDUCE試験では、プレドニゾン40mgの5日間投与は14日間投与に対して180日以内の再増悪に関して非劣性であり、累積ステロイド量は約半分であった。5日間投与が現在の標準である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "吸入ステロイドは維持療法の薬剤であり、急性期の全身ステロイドの代替にはならない。長時間作用型の気管支拡張薬も急性期の救済薬ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "抗菌薬は、呼吸困難の増悪・喀痰量の増加・喀痰の膿性化という3つの主要症状がすべてある場合、膿性化を含む2症状がある場合、または人工呼吸管理（非侵襲的・侵襲的）を要する場合に投与する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "喀痰の膿性化（黄緑色への変色）は細菌感染を示す最も有用な臨床マーカーである。透明〜白色の粘液性痰で量だけが増えた場合は抗菌薬の利益が乏しい。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "抗菌薬の第一選択はアモキシシリン・クラブラン酸、ドキシサイクリン、マクロライド系のいずれかで、投与期間は5〜7日が目安である。緑膿菌リスクがある場合は抗緑膿菌作用のある薬剤に広げる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "テオフィリンやアミノフィリンなどのメチルキサンチン系薬は、急性増悪にルーチンで用いない。追加の気管支拡張効果が乏しい一方、不整脈や痙攣などの毒性があり治療域が狭い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "急性増悪の標準治療は、短時間作用型気管支拡張薬、全身ステロイド、適応のある抗菌薬、調節酸素療法からなる。NSAID、抗ヒスタミン薬、アルブミン製剤はこの治療束に含まれない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "infection_assessment",
+      "title": "感染の評価と抗菌薬の適応判断",
+      "statements": [
+        {
+          "id": "C16",
+          "text": "入院を要する増悪や重症例では、抗菌薬の開始前に血液培養と喀痰培養を提出する。喀痰培養は、膿性痰がある場合、頻回に増悪を繰り返す場合、高度の気流閉塞がある場合、人工呼吸管理を要する場合に特に有用である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "胸部X線写真は増悪の評価で必須であり、肺炎などの他病態の除外に用いる。肺炎が合併すれば抗菌薬の適応と重症度評価が変わる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "主要症状が1つだけの軽症増悪（Anthonisen Type III）や、膿性化を伴わない増悪では、抗菌薬は原則として投与しない。不要な抗菌薬は耐性化につながる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "抗菌薬の投与期間は合併症のない増悪では5〜7日が目安であり、それ以上の長期投与が転帰を改善する根拠はない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "血中好酸球数は維持療法における吸入ステロイド追加の判断に用いられる。300/µL以上では吸入ステロイドの追加を検討し、100/µL以上で二剤併用への追加を検討する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "インフルエンザワクチン、肺炎球菌ワクチン、COVID-19ワクチンは増悪の予防に推奨される。禁煙も増悪予防の最も重要な介入である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "感染を伴う入院患者では、輸液を含む全身管理やバイタルサインのモニタリングが支持療法として行われる。輸液そのものは急性増悪の標準治療に反するものではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "oxygen_ventilation_vte",
+      "title": "酸素療法・換気補助・血栓予防",
+      "statements": [
+        {
+          "id": "C23",
+          "text": "COPD増悪時の酸素投与の目標はSpO2 88〜92%であり、調節酸素療法を行う。ベンチュリマスクは一定の吸入酸素濃度を供給できるため理想的なデバイスとされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5",
+            "SRC6",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "二酸化炭素貯留のあるCOPD患者に無制限の高濃度酸素を投与すると、Haldane効果や低酸素性肺血管収縮の解除、呼吸ドライブの低下により高二酸化炭素血症が悪化し、死亡率が上昇する。院外での高濃度酸素投与と死亡増加の関連が報告されている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "調節酸素は低流量の鼻カニューラ（1〜2 L/分）やベンチュリマスクで開始し、目標SpO2に滴定して動脈血ガス分析で再評価する。SpO2が92%を超えたら流量を下げる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "リザーバー付マスクによる高流量酸素（10〜15 L/分）は高濃度の酸素を供給するため、二酸化炭素貯留のあるCOPD増悪の初期対応としては不適切である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "すでに在宅酸素療法を受けている患者でも、増悪時の酸素投与は目標SpO2 88〜92%に調節する。在宅での流量をそのまま増やすのではなく、血液ガスを見ながら滴定する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "急性高二酸化炭素血症性呼吸不全（pH 7.35以下かつPaCO2 45 Torr超）や、副呼吸筋の使用を伴う高度の呼吸困難が最適な薬物療法でも改善しない場合は、非侵襲的換気（NIV）が適応となる。NIVは挿管と死亡を減らす。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "COPD増悪で入院した患者は静脈血栓塞栓症のリスクが高く、GOLDは入院患者への血栓予防を推奨している。予防には予防用量の低分子ヘパリンまたは未分画ヘパリンの皮下注が用いられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "治療量のヘパリン持続点滴は、深部静脈血栓症や肺塞栓症が確認された場合の治療であり、予防目的で経験的に投与するものではない。Dダイマーが正常で血栓塞栓症の所見がない場合、治療量の抗凝固療法の適応はない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "増悪期の気管支拡張の第一選択は吸入SABA（±SAMA）である。テオフィリンは追加効果が乏しく毒性が強いためルーチンでは用いない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ],
+      "topic": "SABA vs テオフィリン"
+    },
+    {
+      "points": "REDUCE試験で5日間投与は14日間投与に非劣性であり、累積量は約半分だった。現在の標準は5日間であり、長期投与や漸減は不要である。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "全身ステロイド5日 vs 14日"
+    },
+    {
+      "points": "3つの主要症状がすべてある場合、膿性化を含む2症状がある場合、人工呼吸管理を要する場合に抗菌薬を投与する。膿性化のない軽症増悪には投与しない。",
+      "sourceIds": [
+        "SRC5",
+        "SRC11"
+      ],
+      "topic": "抗菌薬あり vs なし（Anthonisen基準）"
+    },
+    {
+      "points": "膿性痰（黄緑色）は細菌感染の最も有用なマーカーで抗菌薬の適応となる。透明〜白色の粘液性痰のみでは抗菌薬の利益が乏しい。",
+      "sourceIds": [
+        "SRC5",
+        "SRC11"
+      ],
+      "topic": "膿性痰 vs 非膿性痰"
+    },
+    {
+      "points": "目標SpO2は88〜92%で、超えたら流量を下げる。高濃度酸素は二酸化炭素貯留患者で高二酸化炭素血症を悪化させ死亡率を上げる。",
+      "sourceIds": [
+        "SRC6",
+        "SRC7"
+      ],
+      "topic": "調節酸素88〜92% vs 高流量酸素"
+    },
+    {
+      "points": "増悪の初期対応は鼻カニューラ1〜2 L/分やベンチュリマスクによる調節酸素である。リザーバー付マスク10〜15 L/分は高濃度酸素となり、二酸化炭素貯留患者には不適切である。",
+      "sourceIds": [
+        "SRC5",
+        "SRC6",
+        "SRC7"
+      ],
+      "topic": "鼻カニューラ低流量 vs リザーバー付マスク高流量"
+    },
+    {
+      "points": "急性高二酸化炭素血症性呼吸不全では、まずNIVを検討する。NIVは挿管と死亡を減らす。薬物療法と調節酸素で改善しない呼吸性アシドーシスが適応の目安である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ],
+      "topic": "NIV vs 挿管"
+    },
+    {
+      "points": "入院中の血栓予防は予防用量の皮下注ヘパリンで行う。治療量の持続点滴は血栓塞栓症が確認された場合の治療であり、予防目的には用いない。",
+      "sourceIds": [
+        "SRC8"
+      ],
+      "topic": "予防用量ヘパリン皮下注 vs 治療量ヘパリン持続点滴"
+    },
+    {
+      "points": "急性期に必要なのは全身ステロイドである。吸入ステロイドは維持療法の薬剤で、急性期の全身ステロイドの代替にならない。",
+      "sourceIds": [
+        "SRC5"
+      ],
+      "topic": "吸入ステロイド vs 全身ステロイド（急性期）"
+    },
+    {
+      "points": "重症の増悪ではSABAにSAMAを併用する。併用の方が単独より気管支拡張効果が大きい。",
+      "sourceIds": [
+        "SRC5"
+      ],
+      "topic": "SABA単独 vs SABA＋SAMA"
+    },
+    {
+      "points": "入院・重症例では抗菌薬開始前に血液培養と喀痰培養を提出する。培養は起因菌の同定と抗菌薬の適正化に役立つ。",
+      "sourceIds": [
+        "SRC3",
+        "SRC12"
+      ],
+      "topic": "培養提出 vs 経験的抗菌薬のみ"
+    },
+    {
+      "points": "増悪と肺炎は重なりうるが別病態である。胸部画像で肺炎を除外・確認し、肺炎があれば抗菌薬の適応と重症度評価が変わる。",
+      "sourceIds": [
+        "SRC3",
+        "SRC11"
+      ],
+      "topic": "COPD増悪 vs 肺炎"
+    },
+    {
+      "points": "急性増悪の標準治療束は気管支拡張薬・全身ステロイド・適応のある抗菌薬・調節酸素である。NSAID、抗ヒスタミン薬、アルブミン製剤は増悪の治療薬ではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC9"
+      ],
+      "topic": "NSAID・抗ヒスタミン薬・アルブミン vs 標準治療束"
+    },
+    {
+      "points": "血中好酸球数は維持療法でのICS追加の判断に用いる。急性増悪の全身ステロイド投与は好酸球数によらず標準治療である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC10"
+      ],
+      "topic": "血中好酸球と維持療法のICS vs 急性期ステロイド"
+    }
+  ],
+  "eraConsiderations": [
+    "第117回（2023年）時点ではGOLD 2023の大改訂が最新で、ABCD評価はA・B・Eの3群に整理されていた。第119回（2025年）・第120回（2026年）ではGOLD 2025報告が最新であり、増悪の治療束（SABA±SAMA、全身ステロイド5日、適応のある抗菌薬、調節酸素SpO2 88〜92%）は2023年以降変わっていない。",
+    "全身ステロイドの5日間投与は2013年のREDUCE試験以降の標準である。それ以前の14日間投与や漸減を前提とする記述は現在では旧式である。第117回以降の出題は5日間投与を前提とする。",
+    "日本呼吸器学会のCOPDガイドライン第6版は2022年刊行で、増悪期の管理（気管支拡張薬・グルココルチコイド・抗菌薬・酸素療法・換気補助療法）を章立てしている。第117回〜第120回の出題期間を通じて国内の標準である。",
+    "NICE NG115ではプレドニゾロン30mg 5日間、GOLDではプレドニゾン40mg 5日間と用量の記載が異なるが、5日間の短期全身ステロイドという方針は共通である。",
+    "テオフィリンの位置づけは時代とともに後退した。かつて増悪に用いられたが、現在はGOLDがルーチン使用を推奨せず、JRSガイドラインでも安定期の追加療法としてのCQが立てられる程度である。",
+    "GOLD 2026報告が2025年12月に公開されたが、増悪の治療束やSpO2目標、Anthonisen基準の骨格は2025年報告から変わっていない。本KBの内容は2025年報告までの範囲で裏付けたものである。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Global Strategy for the Diagnosis, Management, and Prevention of COPD: 2025 Report",
+      "url": "https://goldcopd.org/2025-gold-report/",
+      "publisher": "Global Initiative for Chronic Obstructive Lung Disease (GOLD)",
+      "kind": "guideline",
+      "points": "増悪の定義（14日未満の悪化）、重症度分類、SABA±SAMA第一選択、全身ステロイド40mg 5日、Anthonisen基準による抗菌薬適応、調節酸素SpO2 88〜92%、NIV適応、入院患者への血栓予防、メチルキサンチン非推奨"
+    },
+    {
+      "id": "SRC2",
+      "title": "COPD（慢性閉塞性肺疾患）診断と治療のためのガイドライン2022〔第6版〕",
+      "url": "https://www.jrs.or.jp/publication/jrs_guidelines/20220512084311.html",
+      "publisher": "日本呼吸器学会",
+      "kind": "guideline",
+      "points": "第III章D「増悪期の管理」：増悪の定義・重症度判定・入院適応、気管支拡張薬・グルココルチコイド・抗菌薬・酸素療法・換気補助療法の章立て、安定期のテオフィリンCQ07"
+    },
+    {
+      "id": "SRC3",
+      "title": "Chronic obstructive pulmonary disease in over 16s: diagnosis and management (NG115)",
+      "url": "https://www.nice.org.uk/guidance/ng115/chapter/Recommendations",
+      "publisher": "National Institute for Health and Care Excellence (NICE)",
+      "kind": "guideline",
+      "points": "診断は呼吸困難・咳嗽と肺活量測定（FEV1/FVC<0.7）、胸部X線で他病態を除外、喀痰培養は膿性痰が持続する場合、増悪時のプレドニゾロン30mg 5日、NIVは薬物療法不応の高二酸化炭素血症性呼吸不全に"
+    },
+    {
+      "id": "SRC4",
+      "title": "Short-term vs conventional glucocorticoid therapy in acute exacerbations of COPD: the REDUCE randomized clinical trial (Leuppi et al., JAMA 2013;309:2223-2231)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23695200/",
+      "publisher": "JAMA",
+      "kind": "original",
+      "points": "プレドニゾン40mgの5日間投与は14日間投与に非劣性（180日以内の再増悪）、累積投与量は379mg vs 793mg、漸減不要"
+    },
+    {
+      "id": "SRC5",
+      "title": "Acute Exacerbations of COPD: IM Board Review",
+      "url": "https://boardstash.org/notes/acute-exacerbations-of-copd",
+      "publisher": "BoardStash",
+      "kind": "review",
+      "points": "Anthonisenの3主要症状とType I/II/III、SABA+SAMA第一選択、プレドニゾン40mg 5日、抗菌薬適応、SpO2 88〜92%目標、NIV適応（pH 7.35以下・PaCO2 45超）、メチルキサンチン非推奨、ワクチン"
+    },
+    {
+      "id": "SRC6",
+      "title": "Guideline-based management of acute respiratory failure and acute respiratory distress syndrome (JRS/JSICM/JSRCM ARDS clinical practice guideline 2021)",
+      "url": "https://link.springer.com/article/10.1186/s40560-023-00658-3",
+      "publisher": "Japanese Respiratory Society / Japanese Society of Intensive Care Medicine / Japanese Society of Respiratory Care Medicine (Springer, Journal of Intensive Care)",
+      "kind": "guideline",
+      "points": "COPD急性増悪ではSaO2 88〜92%が適切な酸素化目標とされること、急性高二酸化炭素血症を伴うCOPDへの対応"
+    },
+    {
+      "id": "SRC7",
+      "title": "Outcomes of acute exacerbations in COPD in relation to pre-hospital oxygen therapy",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4629769/",
+      "publisher": "European Clinical Respiratory Journal (PMC)",
+      "kind": "original",
+      "points": "院外での高濃度酸素療法と死亡増加の関連、目標SpO2 88〜92%の調節酸素療法、92%を超える酸素投与は不適切な酸素療法と定義される"
+    },
+    {
+      "id": "SRC8",
+      "title": "Effectiveness, Safety, and Costs of Thromboprophylaxis with Enoxaparin or Unfractionated Heparin Among Medical Inpatients With COPD or Heart Failure",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10883471/",
+      "publisher": "Journal of Health Economics and Outcomes Research (PMC)",
+      "kind": "original",
+      "points": "COPD・心不全はVTEリスク因子、GOLDはCOPD増悪入院患者への血栓予防を推奨、予防には予防用量のエノキサパリンまたは未分画ヘパリン皮下注を用いる"
+    },
+    {
+      "id": "SRC9",
+      "title": "COPD Exacerbation: Steroids, Antibiotics, Oxygen and NIV",
+      "url": "https://scopemd.net/en/guides/copd-exacerbation-management",
+      "publisher": "scopeMD",
+      "kind": "review",
+      "points": "増悪の治療束：SABA±SAMA、全身ステロイド40mg 5日、2つ以上の主要症状または入院時の抗菌薬、調節酸素、NIVの適応"
+    },
+    {
+      "id": "SRC10",
+      "title": "What's new in the 2025 GOLD report",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12097743/",
+      "publisher": "Jornal Brasileiro de Pneumologia (PMC)",
+      "kind": "review",
+      "points": "GOLD 2025報告の要点：診断はFEV1/FVC<0.7、血中好酸球数によるICS追加判断、維持療法の三剤併用、肺高血圧・心血管リスク・気候変動の新規章"
+    },
+    {
+      "id": "SRC11",
+      "title": "Guideline Recommendations for Bronchitis and COPD Exacerbation Management",
+      "url": "https://praxismed.org/article/42272b42-57c3-4869-b299-71cb855e49db?z=5644",
+      "publisher": "Praxis Medical Insights",
+      "kind": "review",
+      "points": "Anthonisen Type I/II/IIIと抗菌薬適応、膿性痰が細菌感染の最良のマーカー、肺炎・気胸・肺塞栓・心不全・肺癌の除外、治療量の抗凝固は確認されたVTEに限る"
+    },
+    {
+      "id": "SRC12",
+      "title": "Approach to Acute COPD Exacerbation in the Emergency Department",
+      "url": "https://revisemrcem.com/clinical-pathways/copd-exacerbation",
+      "publisher": "ReviseMRCP / MRCEM",
+      "kind": "review",
+      "points": "調節酸素24%ベンチュリ開始・SpO2 88〜92%、サルブタモール＋イプラトロピウム、プレドニゾロン30mg 5日、抗菌薬はGOLD基準、膿性痰時の喀痰培養、NIV適応（pH<7.35・PaCO2>6.5kPa）、NICE NG114第一選択抗菌薬"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-19)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

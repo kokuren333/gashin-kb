@@ -1,0 +1,367 @@
+{
+  "conceptId": "arterial-blood-gas-sampling",
+  "nameJa": "動脈血採血と血液ガス分析",
+  "nameEn": "Arterial Blood Sampling and Blood Gas Analysis",
+  "questionIds": [
+    "medical-111-F-009",
+    "medical-119-B-018"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "血液ガス分析の目的",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "動脈血ガス分析は、動脈血のpH、二酸化炭素分圧（PaCO2）、酸素分圧（PaO2）、重炭酸イオン濃度や塩基過剰などを測定し、酸塩基平衡、換気、酸素化を評価する検査である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "検体は採血後の温度、保存時間、気泡混入、分析遅延などの影響を受けるため、適切に扱い、可能な限り速やかに分析する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "採血部位と選択",
+      "statements": [
+        {
+          "id": "C3",
+          "text": "動脈採血では、血管の拍動を触知して穿刺部位を決める。動脈の走行を目視だけで確認して穿刺するものではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "拍動を触知して直接穿刺する手技が基本だが、拍動の触知が困難な場合は超音波を血管同定・穿刺の補助に用いることができる。既存の動脈ラインがある場合は、末梢動脈を新たに穿刺せず、清潔な採血ポートとラインの手順に従って採血する適用がある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "橈骨動脈は一般に、表在性で触知しやすく、穿刺後の圧迫が容易で、尺骨動脈による側副血行が期待できるため、動脈血ガス採血の代表的な穿刺部位である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "橈骨動脈を選ぶ際は、穿刺部位への到達性、拍動の強さ、圧迫のしやすさに加え、手の側副血行を評価する。modified Allen testで遠位側副血行が不十分または異常と判断される場合は橈骨動脈を避け、患者の循環状態と圧迫可能性を考慮して別の動脈部位を選ぶ。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "大腿動脈は血管径が大きく拍動を確認しやすいため、末梢循環不良時や橈骨動脈を使用できない場合にも採血部位となる。提示選択肢では、橈骨動脈が含まれず、尺骨動脈よりも大腿動脈が適切であり、第119回B018の公式正答もDである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC4",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "穿刺部位に感染、血栓、解剖学的変形がある場合、または穿刺部位に重度の末梢血管疾患やRaynaud症候群がある場合は、その部位を避ける。modified Allen testが遠位側副血行不十分を示す場合も橈骨動脈を避ける。抗凝固療法や凝固異常など出血リスクが高い患者では、穿刺部位の圧迫可能性と出血・血腫リスクを個別に評価し、必要なら代替部位または別の採血方法を選択する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "鎖骨下動脈、膝窩動脈、総頸動脈は、通常の末梢動脈血ガス採血の第一選択部位ではない。特に総頸動脈穿刺は、近接する重要構造や合併症の観点から routine の採血部位として避ける。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "穿刺・採血手技",
+      "statements": [
+        {
+          "id": "C10",
+          "text": "動脈血採血では、採血シリンジをペンを握るように保持して操作する方法が基本となる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "「ペンを握るように」シリンジを保持する表現は、用手的に動脈を触知して直接穿刺する場面の保持法を示す。既存の動脈ラインから採血する場合は、採血ポート、無針接続部または専用アクセス器具を用いるライン固有の手順に従い、直接穿刺の保持法をそのまま適用しない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "動脈血採血の針は、通常、18Gのような太い針ではなく、目的と血管に応じた細めの針を用いる。18Gは一般的な動脈血ガス採血には太すぎる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "針の刺入角度は、血管と穿刺部位に応じて調整するが、15〜20度に固定するのが標準ではない。橈骨動脈では通常、皮膚に対してより大きい角度で血管へ進める。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "動脈血は動脈内圧によってシリンジ内へ流入するため、ピストンに十分な陰圧をかけながら吸引する方法は適切でない。強い吸引は溶血や検体の質への悪影響につながり得る。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "自然充填は、動脈圧で血液が流入するベント付き・ヘパリン化済みの動脈血ガス採血シリンジなど、使用器材の仕様と手順が自然充填を前提としている場合に行う。低灌流などでフラッシュや流入が乏しい場合は強い陰圧を加えず、針先・血管位置・器材を再評価し、施設手順に従う。したがって、自然充填の原則は、どのシリンジでも低圧条件で必ず十分量が得られることを意味しない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "採血後は気泡の混入を避け、採血器具内の抗凝固薬と血液を適切に混和し、検体を速やかに分析する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "抜針後は穿刺部をガーゼで圧迫し、出血が止まるまで圧迫を継続して止血を確認する。採血後は穿刺部の持続出血、末梢循環障害その他の合併症を観察し、出血リスクが高い場合は通常より長い圧迫や追加の個別対応を考慮する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "動脈の走行の確認",
+      "points": "動脈は目視で確認するのではなく、拍動を触知して位置を確認する。目視のみで走行を確認するという選択肢は誤りである。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "超音波補助と既存動脈ライン",
+      "points": "拍動を触知しにくい直接穿刺では超音波を補助に使える。既存の動脈ラインがある場合は、ペンを握るような直接穿刺の保持法ではなく、採血ポートとライン固有の清潔操作を用いる。",
+      "sourceIds": [
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "modified Allen testと橈骨動脈",
+      "points": "橈骨動脈の選択では側副血行を確認し、modified Allen testが遠位側副血行不十分を示す場合は橈骨動脈を避ける。側副血行を確認できないことを、橈骨動脈を常に選べる根拠にしてはならない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "穿刺を避ける条件と止血",
+      "points": "穿刺部位の感染・血栓・解剖学的変形、重度末梢血管疾患、Raynaud症候群、異常なmodified Allen testは部位変更を要する条件である。抜針後は出血が止まるまで圧迫し、持続出血や末梢循環障害を観察する。凝固異常・抗凝固療法など出血リスクが高い場合は個別に圧迫を延長する。",
+      "sourceIds": [
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "18G針",
+      "points": "18Gは針径が大きく、通常の動脈血ガス採血に用いる細めの針より太い。太い針は疼痛、出血、血管損傷の負担が増えるため、一般的な採血針として適さない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "15〜20度の穿刺角度",
+      "points": "15〜20度に固定するのは標準的な動脈採血手技ではない。穿刺角度は血管の深さや部位で調整するが、橈骨動脈では通常これより大きい角度で血管へ進める。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "ペンを握るようなシリンジ保持",
+      "points": "採血シリンジをペンを握るように保持する方法は、穿刺針を安定させ、細かな方向調整を行いやすい基本手技であり、medical-111-F-009では正しい。",
+      "sourceIds": [
+        "SRC3",
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "ピストンへの陰圧",
+      "points": "動脈血は血管内圧でシリンジに流入するため、強い陰圧をかけて吸引する必要はない。過度の吸引は溶血などを招き得るため、選択肢は誤りである。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "自然充填と低灌流",
+      "points": "自然充填はベント付き・ヘパリン化済みなど器材仕様が前提の手順であり、低灌流で流入が乏しい場合にも強い陰圧を加えることを正当化しない。第111回F009の強い吸引の選択肢と、器材に沿った自然充填の原則を区別する。",
+      "sourceIds": [
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "総頸動脈",
+      "points": "総頸動脈は重要な血管であり、通常の動脈血ガス採血の第一選択ではない。提示選択肢では大腿動脈の方が適切である。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "鎖骨下動脈",
+      "points": "鎖骨下動脈は通常の末梢動脈血ガス採血の標準部位ではなく、近接構造への損傷リスクなどから一般的な選択肢にならない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "尺骨動脈",
+      "points": "尺骨動脈は橈骨動脈の側副血行を担うが、動脈血ガス採血の通常の第一選択部位ではない。橈骨動脈が選択肢にない場合、提示された部位の中では大腿動脈がより適切である。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "大腿動脈",
+      "points": "大腿動脈は血管径が大きく、拍動を確認しやすい。提示された総頸動脈、鎖骨下動脈、尺骨動脈、膝窩動脈との比較では、動脈採血に最も適した選択肢となる。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "膝窩動脈",
+      "points": "膝窩動脈は深部にあり、通常の動脈血ガス採血の標準的な穿刺部位ではない。提示選択肢では大腿動脈が優先される。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第111回の実施年は2017年であり、第119回は厚生労働省資料上、2025年2月8日・9日に実施された。両時点の設問判定では、拍動の触知、適切な穿刺部位、過度な陰圧を避けることが中心であり、現行のBCEHS手順でも自然充填・超音波補助・ライン採血・止血観察が明記される。",
+    "現在も橈骨動脈は一般的な第一選択部位だが、medical-119-B-018では橈骨動脈が選択肢に含まれないため、提示された部位の比較として大腿動脈が正答となる。",
+    "動脈血採血の細かな針径・刺入角度・保持法は、施設手順、患者の解剖、使用器材によって幅がある。したがって、15〜20度や18Gを普遍的な標準として扱うことはできない。",
+    "WHO Guidelines on Drawing Bloodは2010年版（第5章）であり、現行の日本国内診療ガイドライン本文で対象2問の採血手技を一括して規定する公開資料は確認できなかった。したがって、WHOで確認される部位・側副血行の原則と、2026年12月時点で取得確認できたBCEHSの現行手順を区別し、未確認の最新日本版の改訂内容までは主張しない。",
+    "第119回の試験上の正答は、厚生労働省の正答値表でB018＝Dと確認した。これは試験問題の正答を示す公的資料であり、現在の臨床手順全体を規定するガイドラインではない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "WHO Guidelines on Drawing Blood: Best Practices in Phlebotomy",
+      "url": "https://www.who.int/publications/i/item/9789241599221",
+      "publisher": "World Health Organization",
+      "kind": "guideline",
+      "points": "採血時の解剖学的確認、穿刺、安全管理、検体取り扱いに関する国際ガイドライン。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Stability of pH, Blood Gas Partial Pressure, Hemoglobin Oxygen Saturation Fraction, and Lactate Concentration",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7295962/",
+      "publisher": "Annals of Laboratory Medicine",
+      "kind": "primary",
+      "points": "血液ガス関連測定値が保存時間、温度、検体条件の影響を受けることを検討した査読論文。"
+    },
+    {
+      "id": "SRC3",
+      "title": "How To Do Arterial Blood Gas Sampling",
+      "url": "https://www.merckmanuals.com/professional/critical-care-medicine/respiratory-failure-and-mechanical-ventilation/how-to-do-arterial-blood-gas-sampling",
+      "publisher": "Merck Manual Professional Edition",
+      "kind": "review",
+      "points": "動脈血ガス採血の穿刺部位、拍動の触知、針・シリンジの扱い、刺入、採血後の検体処理に関する手順資料。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Arterial Blood Gas",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK482340/",
+      "publisher": "StatPearls Publishing, National Center for Biotechnology Information Bookshelf",
+      "kind": "review",
+      "points": "動脈血ガス分析の目的、採血部位、動脈血ガス値の解釈、採血時の一般的注意点に関する医学レビュー。"
+    },
+    {
+      "id": "SRC5",
+      "title": "PR48: Arterial Blood Gas Sampling",
+      "url": "https://handbook.bcehs.ca/clinical-practice-guidelines/pr-clinical-procedure-guide/pr48-arterial-blood-gas-sampling/",
+      "publisher": "British Columbia Emergency Health Services",
+      "kind": "official-procedure",
+      "points": "穿刺部位の禁忌・注意、modified Allen test、超音波補助、ベント付き23G採血シリンジでの自然充填、抜針後の圧迫・観察、既存動脈ライン（VAMP/non-VAMP）からの採血手順を確認した。"
+    },
+    {
+      "id": "SRC6",
+      "title": "第119回 医師国家試験 正答値表",
+      "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken01/dl/seitou.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official-exam-answer",
+      "points": "第119回医師国家試験の公式正答値表で、B018の正答がDであることを確認した。"
+    },
+    {
+      "id": "SRC7",
+      "title": "第119回医師国家試験の合格発表（試験実施日を含む）",
+      "url": "https://www.mhlw.go.jp/content/10803000/001447112.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official-exam-date",
+      "points": "第119回医師国家試験の実施日を令和7年2月8日〜9日（2025年2月8日〜9日）と確認した。"
+    },
+    {
+      "id": "SRC8",
+      "title": "第111回 医師国家試験 正答値表",
+      "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-01seitou.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official-exam-answer",
+      "points": "第111回医師国家試験の公式正答値表で、F009の正答がDであることを確認した。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（公開一次情報をシェルで実取得・内容確認した出典つき文単位データ。人間による最終確認は未実施）"
+}

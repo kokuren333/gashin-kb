@@ -1,0 +1,226 @@
+{
+  "conceptId": "alveolar-gas-equation",
+  "nameJa": "肺胞気方程式",
+  "nameEn": "Alveolar Gas Equation",
+  "questionIds": [
+    "medical-112-D-027"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "基本式と各項の意味",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "肺胞気方程式の簡略式は、PAO2 = FIO2 ×（PB − PH2O）− PaCO2／Rである。PAO2は肺胞気酸素分圧、FIO2は吸入酸素分画、PBは大気圧、PH2Oは37℃で飽和した水蒸気圧、PaCO2は動脈血二酸化炭素分圧を実用上の肺胞気二酸化炭素分圧の代用として用いた値、Rは呼吸商または呼吸交換比である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "気道内の吸入気は体温で水蒸気により飽和するため、肺胞に到達する乾燥ガスの圧はPBではなくPB−PH2Oとして扱う。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "簡略式を用いる前提は、肺胞ガス交換が定常状態に近く、吸気・呼気のガス量差を無視しても必要な精度を保てることである。完全式との差として省略される項は、FIO2×PACO2×（1／R−1）であり、この項はRだけでなくFIO2とPACO2にも依存するため、高FIO2ではR=0.8が一定でも無視できないことがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC5",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "本問では、PAO2 = 1.0 ×（760−47）−32／0.8 = 713−40 = 673 Torrとなるため、正解はeである。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "A–aDO2との関係と式の前提",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "肺胞気−動脈血酸素分圧較差（A–aDO2）は、肺胞気酸素分圧PAO2と動脈血酸素分圧PaO2の差であり、A–aDO2 = PAO2−PaO2で表される。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "PaO2は動脈血の酸素分圧、PAO2は肺胞気の酸素分圧であり、測定部位・定義が異なる。両者の数値は一般に肺胞から血液への酸素移行や換気血流比などを反映して異なり得るが、定義上等しい場合もあり、そのときA–aDO2は0となる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "簡略式は肺胞内ガス量を一定とみなす近似であり、肺胞ガス交換が定常状態に近く、完全式との差を必要な精度内に収められる通常の生理条件では実用的である。一方、吸気・呼気ガス量差を考慮した完全式との差は、呼吸交換比の変化だけでなくFIO2にも依存し、高FIO2ではRが一定でも大きくなり得る。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "本問の数値処理",
+      "statements": [
+        {
+          "id": "C8",
+          "text": "FIO2 1.0では、吸入酸素分圧に相当する項は1.0×（760−47）=713 Torrである。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "PaCO2の補正項はPaCO2／R = 32／0.8 = 40 Torrであり、呼吸商0.8を掛けるのではなく割る。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "したがって本問のA–aDO2は、公式正答の採点で用いられた簡略式ではPAO2−PaO2 = 673−100 = 573 Torrとなる。同じくPaCO2をPACO2の代用とする完全式では、FIO2=1.0のためPAO2=713−32=681 Torr、A–aDO2=681−100=581 Torrとなる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "選択肢a・b：150 Torrを用いる誤り",
+      "points": "150 Torrは、FIO2約0.21の室内気を海面上で吸入した場合の吸入酸素分圧の近似値である。本問はFIO2 1.0なので、150ではなく1.0×（760−47）=713 Torrを用いる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "選択肢c：二酸化炭素補正を省く誤り",
+      "points": "（PB−PH2O）だけでは吸入気側の酸素分圧に相当する項にとどまり、肺胞での酸素摂取に伴うPaCO2／Rの補正を欠くためPAO2ではない。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "選択肢d：呼吸商Rで割らない誤り",
+      "points": "簡略式での二酸化炭素補正はPaCO2／Rであり、本問では32／0.8であるため、簡略式の説明としてPaCO2をそのまま引く形はR=1の場合に限られる。ただし、完全式ではFIO2=1.0のとき、Rの値にかかわらずCO2項の係数が1となる。したがってPaCO2をPACO2の代用とする同じ前提なら、本問の完全式はPAO2=713−32=681 Torrとなる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5",
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "選択肢e：正しい計算",
+      "points": "厚生労働省の第112回医師国家試験正答値表ではD027の正答はEである。本問の採点上は簡略式にFIO2、PB、PH2O、PaCO2、Rを代入し、PAO2=1.0×（760−47）−32／0.8=673 Torrとする。完全式を用いる場合の値は681 Torrだが、これは本問の公式採点値とは区別する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5",
+        "SRC6",
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "PAO2とPaO2の対比",
+      "points": "PAO2は肺胞気の酸素分圧、PaO2は動脈血の酸素分圧で、異なる部位・定義の値である。両者の差がA–aDO2であり、両値が等しい場合はA–aDO2=0となる。問題文で与えられたPaO2をPAO2として肺胞気方程式に代入することはできない。",
+      "sourceIds": [
+        "SRC2"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第111〜120回（2017〜2026年頃）の標準的な国家試験・臨床教育では、PAO2 = FIO2×（PB−PH2O）−PaCO2／Rという簡略式が基本であり、本問の出題年においても現在も式の基本形に実質的な変更はない。",
+    "第112回（2018年）の厚生労働省公式正答値表はD027をEとしており、本問の採点上は簡略式による673 Torr（A–aDO2 573 Torr）が採用された。これは公式採点の記録であり、完全式による理論値681 Torr（A–aDO2 581 Torr）とは区別する。",
+    "簡略式の導出と、吸気・呼気ガス量差を含む正式な肺胞気式（完全式）の関係は、出題前の2008年の日本集中治療医学会誌資料にも記載されているため、高FIO2で近似差が生じ得る点は近年突然生じた標準変更ではない。",
+    "近年の生理学研究では、換気血流比不均等や吸気・呼気ガス量差を考慮した完全な肺胞気方程式、ならびに理想肺胞気の定義の再検討が報告されているが、通常の国家試験計算問題では簡略式を用いる。",
+    "日本の診療ガイドラインに肺胞気方程式そのものの版改訂を示す資料は確認できなかった。したがって、出題時点と現在の差として確認できるのは、公式採点が簡略式を採用したことと、現在の資料でも完全式・近似条件が併記されることまでであり、国家試験全体（第111〜120回）の出題慣行を網羅的に検証したものではない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Temporary hypoxemia at high altitude in an intensive care unit physician",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9909067/",
+      "publisher": "SAGE / Clinical Case Reports",
+      "kind": "primary",
+      "points": "PAO2 = FIO2×（PB−PH2O）−（PACO2/RQ）の式、FIO2、PB、PH2O=47 mmHg、RQ=0.8の扱いを支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Physiology of Oxygen Transport and its Determinants in Intensive Care Unit",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6785823/",
+      "publisher": "Indian Journal of Critical Care Medicine",
+      "kind": "review",
+      "points": "PAO2とPaO2の区別、A–a gradientの定義、PBおよび37℃のPH2Oの意味を支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "A modal definition of ideal alveolar oxygen",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10447219/",
+      "publisher": "Physiological Reports / Wiley",
+      "kind": "primary",
+      "points": "理想肺胞気方程式、Rの意味、実用上PaCO2を肺胞気CO2分圧の代用にすること、完全式と簡略式の関係を支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Extracorporeal CO2 Removal and the Alveolar Gas Equation",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7528807/",
+      "publisher": "American Thoracic Society / American Journal of Respiratory and Critical Care Medicine",
+      "kind": "review",
+      "points": "簡略肺胞気方程式が肺胞内ガス量一定を仮定すること、呼吸交換比の大きな変化では完全式との差が問題となり得ることを支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "肺胞気方程式に関する厚生労働省資料（PDF p.15）",
+      "url": "https://www.mhlw.go.jp/content/11303000/001412462.pdf#page=15",
+      "publisher": "厚生労働省",
+      "kind": "primary",
+      "points": "肺胞気方程式の完全式・簡略式の関係、省略項FIO2×PACO2×（1/R−1）、および高FIO2で近似差が問題となる条件の確認に用いた。"
+    },
+    {
+      "id": "SRC6",
+      "title": "第112回医師国家試験 正答値表",
+      "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp180511-01seitou.pdf",
+      "publisher": "厚生労働省",
+      "kind": "primary",
+      "points": "公式正答値表で第112回D027の正答がEであることを支持する。"
+    },
+    {
+      "id": "SRC7",
+      "title": "呼吸管理に必要な呼吸生理",
+      "url": "https://www.jstage.jst.go.jp/article/jsicm/15/1/15_1_49/_pdf",
+      "publisher": "日本集中治療医学会誌 2008;15:49-56",
+      "kind": "primary",
+      "points": "簡易肺胞気式PAO2=PIO2−PaCO2/R、PIO2=FIO2×（PB−PH2O）、Rの定義、ならびに吸気・呼気ガス量差を含む正式式と簡易式で省略される項を支持する。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（公開資料をcurlで取得・本文照合済み。人間による十分な検証は未実施）"
+}

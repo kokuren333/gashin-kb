@@ -1,0 +1,535 @@
+{
+  "conceptId": "colorectal-cancer-screening-diagnosis",
+  "nameJa": "大腸癌の検診・診断",
+  "nameEn": "Colorectal Cancer Screening and Diagnosis",
+  "questionIds": [
+    "medical-111-B-033",
+    "medical-113-C-042",
+    "medical-116-C-043",
+    "medical-116-F-071",
+    "medical-116-F-072",
+    "medical-118-C-064",
+    "medical-119-C-050",
+    "medical-120-F-064"
+  ],
+  "sections": [
+    {
+      "type": "risk_factors",
+      "title": "危険因子と他癌との対比",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "飲酒は大腸癌の危険因子であり、飲酒量が多いほどリスクは高くなる。喫煙と肥満も大腸癌のリスクを上げる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "身体活動量が高いほど結腸癌のリスクは低下する方向であり、低身体活動を胃癌の代表的危険因子とする組合せは正しくない。胃癌ではHelicobacter pylori感染、高塩分食品、喫煙が重要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "食道癌の代表的危険因子は飲酒と喫煙であり、熱い飲食物も関与する。高脂肪食を食道癌の代表的危険因子とする組合せは正しくない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "乳癌のリスクには飲酒、閉経後の肥満、身体活動不足、エストロゲン曝露などが関与する。高食塩食は乳癌の代表的危険因子ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "ヒトパピローマウイルス〈HPV〉感染が原因となるのは主に子宮頸癌であり、子宮体癌ではない。子宮体癌では肥満やエストロゲンの相対的過剰が重要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "screening_fit",
+      "title": "便潜血検査による検診と精密検査",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "日本の対策型大腸がん検診は40歳以上を対象に、問診と免疫便潜血検査を年1回行う。便潜血検査免疫法は死亡率減少効果の証拠が十分で推奨グレードAである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "2日法で1日目が陽性・2日目が陰性でも判定は要精密検査である。癌や腺腫からの出血は間欠的であり、陰性の1日分で陽性を打ち消せない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "便潜血陽性者への精密検査の第一選択は全大腸内視鏡検査である。全大腸内視鏡が困難な場合に限り、S状結腸内視鏡検査と注腸X線検査（二重造影法）の併用が用いられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "便潜血検査のみを繰り返して精密検査の代わりにすることは、大腸癌の見落としを増やすため行わない。経過観察して数か月後に便潜血を再検する対応も適切でない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "症状がないこと、便通が正常であること、体重減少がないことは、便潜血陽性後の精密検査を省略する理由にならない。早期大腸癌は自覚症状に乏しい。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "内視鏡検査への不安がある受診者には、検査の必要性、方法、苦痛を和らげる鎮静の選択肢、偶発症を説明し、受診を支援することが適切である。腹部超音波検査や腫瘍マーカーで代替できない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms_diagnosis",
+      "title": "症状からの診断",
+      "statements": [
+        {
+          "id": "C12",
+          "text": "進行大腸癌では血便、便表面への血液付着、便柱狭小化、便秘と下痢の交代、残便感、腹部膨満などがみられ、慢性出血による貧血を伴うことがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "血便と貧血があり大腸癌が疑われる場合、診断の中心は下部消化管内視鏡検査による直接観察と生検による病理診断である。直腸指診が正常でもS状結腸より口側の病変は否定できない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "便秘と下痢を繰り返し血便を認める高齢者では、狭窄を伴う大腸癌を考え、腹部造影CTと下部消化管内視鏡検査が診断の柱になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "CEAやCA19-9などの腫瘍マーカーは感度・特異度が不十分で、大腸癌のスクリーニングや診断の代替にはならない。CEAは主に術前基準値や再発・治療効果の経過観察に用いる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "大腸癌の多くは腺癌であり、高分化腺癌も大腸癌の組織型として典型的である。病理で腺癌が確認されれば、次は病期診断へ進む。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "colonoscopy_preparation",
+      "title": "大腸内視鏡検査の前処置と周検査期管理",
+      "statements": [
+        {
+          "id": "C17",
+          "text": "大腸内視鏡検査当日の前処置の中心は、腸管洗浄液（ポリエチレングリコール製剤など）の内服による腸管洗浄である。前日の低残渣食と分割服用で洗浄度が高まる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "下半身の除毛や肛門周囲の消毒は大腸内視鏡検査の前処置ではない。バリウム内服は注腸造影の造影剤であり前処置ではなく、ホルマリン注腸は行わない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "検査前日の腹部X線撮影や便潜血検査は、通常の大腸内視鏡検査の前処置として必要ない。検査翌日の下剤投与も前処置にはならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "インスリン治療中の糖尿病患者では、前処置と絶食による食事量低下で低血糖を来しうるため、検査当日のインスリン投与量・投与法の調整と血糖確認が必要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "高血圧患者では検査当日の降圧薬内服を調整する。一般には少量の水で服用を継続するが、鎮静薬による血圧低下や絶食・脱水を考慮して薬剤ごとに指示する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "鎮静薬を用いる場合は呼吸・循環の監視が必要で、検査後のふらつきに備え当日は自動車・自転車の運転を避ける。出血・穿孔が主な偶発症である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "staging_metastasis",
+      "title": "病期診断と転移",
+      "statements": [
+        {
+          "id": "C23",
+          "text": "生検で大腸癌と診断された後の病期診断では、胸腹部（骨盤を含む）造影CTで肝・肺などの遠隔転移、リンパ節転移、局所進展を評価する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "大腸癌の血行性転移で最も多いのは肝転移である。結腸からの静脈血が門脈を介してまず肝臓へ流入するためである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "肺は肝臓に次ぐ代表的な遠隔転移先であり、腹膜播種、卵巣転移、遠隔リンパ節転移も起こる。脳・骨・副腎転移は頻度が低い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "FDG-PET／PET-CTは大腸癌の初回病期診断に一律に行う検査ではなく、造影CTで判定困難な病変や再発疑診例の検索・確定など、適応を選んで用いる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "MRIは直腸癌の局所病期診断（深達度、直腸間膜筋膜、側方リンパ節）や、CTで疑わしい肝転移の確認に有用である。結腸癌の遠隔転移検索の第一選択は造影CTである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "腹部血管造影は大腸癌の病期診断には用いない。活動性大量出血で循環動態が不安定な場合など、出血源同定と塞栓治療を目的とする場面で用いられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC11"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "anatomy_localization",
+      "title": "大腸の部位と病変局在",
+      "statements": [
+        {
+          "id": "C29",
+          "text": "大腸は口側から盲腸、上行結腸、横行結腸、下行結腸、S状結腸、直腸の順に並ぶ。日本人ではS状結腸と直腸に大腸癌ができやすい。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "直腸はS状結腸に続く最肛門側の大腸であり、直腸S状部、上部直腸、下部直腸に分けられる。内視鏡像の病変部位は挿入長と解剖学的指標から判定する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "盲腸・上行結腸は右側、横行結腸は上腹部を横走し、下行結腸は左側を下降する。右側結腸癌では慢性出血による貧血が、左側・直腸癌では血便や便通異常が目立ちやすい。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "病変部位はリンパ節郭清範囲や術式、直腸癌では側方リンパ節や肛門温存の可否を決めるため、内視鏡と画像で正確に局在を確定する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "どちらか1日でも陽性なら要精密検査。1日陰性で相殺されず、再検で判定をやり直さない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "便潜血2日法：1回陽性 vs 両日陰性"
+    },
+    {
+      "points": "第一選択は全大腸内視鏡。便潜血のみの精密検査は見落としを増やすため行わず、腫瘍マーカーや超音波は代替にならない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC8"
+      ],
+      "topic": "精密検査：全大腸内視鏡 vs 便潜血再検・腫瘍マーカー・腹部超音波"
+    },
+    {
+      "points": "飲酒は大腸癌、食道癌、乳癌のいずれのリスクも上げる。食道癌で高脂肪食、乳癌で高食塩食とする組合せは誤り。",
+      "sourceIds": [
+        "SRC5"
+      ],
+      "topic": "飲酒の帰属：大腸癌・食道癌・乳癌"
+    },
+    {
+      "points": "高塩分食品は胃癌のリスク因子。乳癌では飲酒・閉経後肥満・エストロゲン曝露などが重要。",
+      "sourceIds": [
+        "SRC5"
+      ],
+      "topic": "高塩分の帰属：胃癌 vs 乳癌"
+    },
+    {
+      "points": "HPVは子宮頸癌の原因。子宮体癌は肥満・エストロゲン相対過剰が中心。",
+      "sourceIds": [
+        "SRC5"
+      ],
+      "topic": "HPVの帰属：子宮頸癌 vs 子宮体癌"
+    },
+    {
+      "points": "身体活動は結腸癌リスクを下げる方向。胃癌の代表因子はH. pylori、高塩分、喫煙。",
+      "sourceIds": [
+        "SRC5"
+      ],
+      "topic": "低身体活動の帰属"
+    },
+    {
+      "points": "初回病期診断の基本は胸腹部造影CT。PETは判定困難例・再発疑診など適応を選ぶ。",
+      "sourceIds": [
+        "SRC3",
+        "SRC7"
+      ],
+      "topic": "病期診断：胸腹部造影CT vs FDG-PET"
+    },
+    {
+      "points": "骨盤MRIは直腸癌の局所評価、肝MRIは疑わしい肝転移の確認に有用。遠隔転移検索の第一選択は造影CT。",
+      "sourceIds": [
+        "SRC7",
+        "SRC3"
+      ],
+      "topic": "MRIの役割：直腸局所・肝病変確認 vs 結腸癌の遠隔検索"
+    },
+    {
+      "points": "病期診断には使わない。活動性大量出血・循環不安定時の出血源同定と塞栓が適応。",
+      "sourceIds": [
+        "SRC11"
+      ],
+      "topic": "血管造影の適応"
+    },
+    {
+      "points": "肝転移が最多、次いで肺。脳・骨・副腎などは頻度が低い。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4"
+      ],
+      "topic": "転移先の頻度：肝臓・肺 vs 脳・骨髄・副腎"
+    },
+    {
+      "points": "前処置は腸管洗浄液内服と食事制限。バリウムは造影剤、ホルマリンは固定液で注腸しない。除毛・肛門周囲消毒は不要。",
+      "sourceIds": [
+        "SRC6",
+        "SRC10"
+      ],
+      "topic": "前処置：腸管洗浄液 vs バリウム・ホルマリン・除毛・消毒"
+    },
+    {
+      "points": "絶食・前処置に伴う低血糖と血圧変動への対策として当日のインスリンと降圧薬を調整する。前日のX線・便潜血、翌日の下剤は不要。",
+      "sourceIds": [
+        "SRC9",
+        "SRC10"
+      ],
+      "topic": "当日の服薬調整：インスリン・降圧薬 vs 前日検査・翌日下剤"
+    },
+    {
+      "points": "大腸癌疑いでは下部消化管内視鏡と腹部造影CT。ERCPは胆膵疾患用、便培養は感染性下痢が疑われる場合の検査。",
+      "sourceIds": [
+        "SRC4",
+        "SRC7"
+      ],
+      "topic": "血便・貧血の検査：内視鏡＋造影CT vs ERCP・便培養"
+    },
+    {
+      "points": "盲腸→上行→横行→下行→S状結腸→直腸。直腸は最肛門側で、S状結腸とともに日本人の好発部位。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "大腸の部位順序"
+    }
+  ],
+  "eraConsiderations": [
+    "第111回（2017年）・第113回（2019年）・第116回（2022年）時点でも、飲酒が大腸癌の危険因子であること、便潜血陽性後の精密検査第一選択が全大腸内視鏡であることは現行指針と共通する。",
+    "有効性評価に基づく大腸がん検診ガイドライン2024年度版でも便潜血検査免疫法は推奨グレードAのままである。開始年齢40歳（45歳・50歳開始も可）、終了74歳が望ましい、間隔1〜2年、採便1回法・2回法いずれも可と整理されたが、国の指針は40歳以上・年1回を維持している。",
+    "全大腸内視鏡検査のスクリーニングとしての推奨グレードCは健常者への一次検診の評価であり、便潜血陽性者への精密検査としての重要性は2024年度版でも変わらないと明記されている。",
+    "大腸癌治療ガイドライン2024年版でも、病期・再発検索の中心は胸部・腹部CTとCEA・CA19-9測定であり、PET-CTは再発疑診例など適応を選ぶ位置づけで、定期サーベイランス目的では推奨されない。",
+    "腸管洗浄の分割服用や前日低残渣食はESGEガイドライン2019年更新で強く推奨され、第116回（2022年）・第118回（2024年）の前処置・服薬調整の出題と整合する。洗浄剤の種類や服薬指示の細部は施設・薬剤で異なる。",
+    "第119回（2025年）・第120回（2026年）の転移先・造影CTと内視鏡の組合せは、肝転移最多という解剖学的原則と現行ガイドラインの病期診断の枠組みで一貫して説明できる。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "がん予防重点健康教育及びがん検診実施のための指針について（平成20年3月31日健発第0331058号）",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tb5160&dataType=1&pageNo=1",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "大腸がん検診は40歳以上・問診と免疫便潜血検査、要精検の区分、精密検査第一選択は全大腸内視鏡、困難時はS状結腸内視鏡＋注腸X線併用、便潜血のみによる精密検査は行わない"
+    },
+    {
+      "id": "SRC2",
+      "title": "有効性評価に基づく大腸がん検診ガイドライン 2024年度版（大腸がん検診ガイドライン）",
+      "url": "https://canscreen.ncc.go.jp/guideline/daicyougan.html",
+      "publisher": "国立がん研究センター がん対策研究所",
+      "kind": "guideline",
+      "points": "便潜血検査免疫法は推奨グレードA、開始40歳・終了74歳が望ましい・間隔1〜2年・採便1回法2回法いずれも可、全大腸内視鏡の一次検診評価はグレードCだが便潜血陽性者への精密検査の重要性は不変"
+    },
+    {
+      "id": "SRC3",
+      "title": "大腸癌治療ガイドライン 2024年版 各論（大腸癌研究会）",
+      "url": "https://www.jsccr.jp/guideline/2024/particular.html",
+      "publisher": "大腸癌研究会",
+      "kind": "guideline",
+      "points": "Stage IVの遠隔転移は肝・肺・腹膜・卵巣・遠隔リンパ節・骨・脳・副腎など、再発検索はCEA・CA19-9、胸部CTで肺転移、腹部CTで肝転移、疑診例にMRI、PET-CTは再発疑診例に有用だが定期的サーベイランスには推奨されない"
+    },
+    {
+      "id": "SRC4",
+      "title": "大腸がん（結腸がん・直腸がん）について・検査・治療",
+      "url": "https://ganjoho.jp/public/cancer/colon/print.html",
+      "publisher": "国立がん研究センター がん情報サービス",
+      "kind": "official",
+      "points": "大腸の部位（盲腸・上行・横行・下行・S状結腸・直腸）、S状結腸と直腸が好発部位、早期は無症状、進行で血便・貧血・便通異常、転移しやすいのは肝臓・肺・腹膜・卵巣・骨・脳、大腸内視鏡と生検、CT・MRI・超音波による広がり評価"
+    },
+    {
+      "id": "SRC5",
+      "title": "がん予防（がんと生活習慣・感染症との関係）",
+      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000059490_00004.html",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "飲酒で食道がん・大腸がん・乳がんリスク上昇、高塩分食品で胃がんリスク上昇、HPVは子宮頸がん、H. pyloriは胃がん、喫煙・身体活動・肥満とがんの関係、日本人のためのがん予防法（5＋1）"
+    },
+    {
+      "id": "SRC6",
+      "title": "Bowel preparation for colonoscopy: European Society of Gastrointestinal Endoscopy (ESGE) guideline. Endoscopy 2013",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23335011/",
+      "publisher": "ESGE / PubMed",
+      "kind": "guideline",
+      "points": "前日の低繊維食、ポリエチレングリコール溶液の分割服用（午後検査では当日服用も可）、2L PEG＋アスコルビン酸やピコスルファート＋クエン酸マグネシウムも代替可、最終服用から検査までの間隔を短くする"
+    },
+    {
+      "id": "SRC7",
+      "title": "Staging of Colorectal Cancer（ACR Appropriateness Criteria）",
+      "url": "https://www.radiologyinfo.org/en/info/acs-staging-of-colorectal-cancer?google=amp",
+      "publisher": "American College of Radiology / RadiologyInfo.org",
+      "kind": "guideline",
+      "points": "転移性大腸癌の病期診断は胸部・腹部・骨盤造影CT、直腸癌の局所病期診断は骨盤MRIや経直腸超音波、FDG-PET/CTは症例を選んで用いる"
+    },
+    {
+      "id": "SRC8",
+      "title": "Clinical practice guidelines for the use of tumor markers in breast and colorectal cancer. J Clin Oncol 1996",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8874347/",
+      "publisher": "American Society of Clinical Oncology / PubMed",
+      "kind": "guideline",
+      "points": "大腸癌ではCEAを術前に測定し経過観察に用いる、CA19-9など他のマーカーの日常的使用を推奨する根拠は不十分。腫瘍マーカーはスクリーニング・診断の代替ではない"
+    },
+    {
+      "id": "SRC9",
+      "title": "Endoscopy Information for Patients with Diabetes",
+      "url": "https://www.mkuh.nhs.uk/wp-content/uploads/2025/02/Endoscopy-Information-patient-Diabetes-V25.0.pdf",
+      "publisher": "Milton Keynes University Hospital NHS Foundation Trust",
+      "kind": "official",
+      "points": "腸管前処置を要する内視鏡検査では糖尿病治療の調整が必要で、絶食中は低血糖に注意し血糖測定を増やす、インスリンは前日・当日の用量調整を行う"
+    },
+    {
+      "id": "SRC10",
+      "title": "下部消化管（大腸）内視鏡検査予約票・大腸内視鏡検査説明文書",
+      "url": "https://www.hosp.kaizuka.osaka.jp/data/media/kaizuka-city-hospital/page/chiiki/index/chiiki_naishikyou_kabu_20240221.pdf",
+      "publisher": "市立貝塚病院",
+      "kind": "official",
+      "points": "前日食事制限と当日腸管洗浄液内服、検査当日の糖尿病薬・インスリンは中止または調整し食事再開後に再開、その他の朝の薬は洗浄液服用の1時間以上前に服用、鎮静後は運転を避ける、偶発症は穿孔・出血など"
+    },
+    {
+      "id": "SRC11",
+      "title": "ACR Appropriateness Criteria: Radiologic Management of Lower Gastrointestinal Tract Bleeding: 2021 Update. J Am Coll Radiol 2021",
+      "url": "https://scholars.duke.edu/publication/1481994",
+      "publisher": "American College of Radiology / Duke Scholars",
+      "kind": "guideline",
+      "points": "急性下部消化管出血では大腸内視鏡とCT血管造影が中心、循環動態不安定時はCT血管造影と経カテーテル動脈造影・塞栓術、血管造影は造影剤漏出が見える場合に塞栓へつながる"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

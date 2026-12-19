@@ -1,0 +1,535 @@
+{
+  "conceptId": "copd-stable-management",
+  "nameJa": "COPD安定期の治療・栄養・予防",
+  "nameEn": "Stable COPD Management: Treatment, Nutrition, and Prevention",
+  "questionIds": [
+    "medical-113-C-026",
+    "medical-114-C-038",
+    "medical-119-A-072",
+    "medical-120-F-062"
+  ],
+  "sections": [
+    {
+      "type": "goals_and_prevention",
+      "title": "安定期管理の目標と予防（禁煙・ワクチン）",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "COPD安定期管理の目標は、症状とQOLの改善、運動耐容能と身体活動性の向上・維持という現状の改善と、増悪予防、疾患進行抑制、健康寿命の延長という将来リスクの低減である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "喫煙を続けるCOPD患者には、受診のたびに禁煙を強く勧め支援する。禁煙はCOPDの自然経過に最も大きく影響し、日常症状を改善して増悪頻度を下げる。ニコチン置換療法や禁煙補助薬は長期禁煙率を高める。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "インフルエンザワクチンと肺炎球菌ワクチンは下気道感染症の発生を減らすため、COPD患者は地域の推奨に従って接種を受ける。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "日本の高齢者肺炎球菌ワクチン定期接種の対象は65歳の者と、60〜64歳で心臓・腎臓・呼吸器機能障害により身の回りの生活が極度に制限される者などである。2026年4月からは定期接種に用いるワクチンが23価肺炎球菌莢膜ポリサッカライドワクチン（PPSV23）から沈降20価肺炎球菌結合型ワクチン（PCV20）に変更された。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "安定期の評価では症状と増悪歴に加え、栄養評価、身体活動性、併存症、吸入器の手技とアドヒアランス、喫煙状況を繰り返し確認する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "喘鳴がなくβ2刺激薬吸入で1秒率低下が改善しないことは、喘息よりCOPDを支持する所見であり、喘息治療薬をCOPDの維持療法として流用する根拠にはならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "inhaled_pharmacotherapy",
+      "title": "安定期の吸入薬物療法（LAMA・LABA・ICSと使わない薬）",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "安定期COPDの薬物療法の主軸は長時間作用性気管支拡張薬の定期吸入である。日本のガイドラインではLAMA単剤から開始し、効果不十分ならLAMA/LABA併用へ進めるエスカレーション方式が基本とされてきた。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "GOLDでは症状が強い群や増悪リスクが高い群ではLABA+LAMA併用が初期治療として推奨され、単剤で症状が残る場合もLABA+LAMAへの強化が次の手になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "LAMA単剤で労作時呼吸困難が増強している患者では、吸入手技とアドヒアランスを確認したうえでLABA吸入を追加して二剤併用にすることが適切である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "吸入ステロイド（ICS）を含む3剤療法（ICS/LABA/LAMA）は、増悪を繰り返し末梢血好酸球数が多い患者（目安300/µL以上）や喘息合併例で位置づけられ、肺炎リスクが増えるため全例には用いない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "ロイコトリエン受容体拮抗薬などのロイコトリエン修飾薬はCOPD患者で十分に検証されておらず、使用を支持するエビデンスはない。喘息合併がないCOPDの安定期治療としては不適切である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "抗コリン薬は急性緑内障を誘発しうる。閉塞隅角緑内障の既往があり未治療の患者では抗コリン薬を避け、気管支拡張薬としてはLABA吸入を選択する。内服抗コリン薬はCOPDの維持療法ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "吸入薬は手技が不適切だと十分な薬効が得られないため、繰り返し吸入指導を行い、手技を定期的に評価する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "rehabilitation_and_oxygen",
+      "title": "呼吸リハビリテーションと酸素療法の適応",
+      "statements": [
+        {
+          "id": "C14",
+          "text": "呼吸リハビリテーションは運動療法を中核に疾患特異的教育などを組み合わせ、重症度を問わず運動耐容能、症状、QOLを改善する。症状が残る安定期COPDでは薬物療法と並ぶ柱である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "長期酸素療法が生存率を改善するのは安静時PaO2 55 mmHg以下、または肺性心や二次性多血症を伴いPaO2 60 mmHg未満の重度慢性低酸素血症である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "安静時または労作時の中等度の酸素飽和度低下に対して長期酸素療法をルーチンに処方すべきではない。PaO2 88 Torr、SpO2 94%、6分間歩行最低SpO2 92%の患者にネーザルハイフロー療法の適応はない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "身体活動性の低下はCOPDの予後と関連し、サルコペニアやフレイルの一因になるため、身体活動性の向上・維持が管理目標に含まれる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "増悪の徴候がなく炎症所見も乏しい慢性の呼吸困難増強に対して、抗菌薬や免疫抑制薬は安定期治療として適応がない。まず気管支拡張薬の強化と呼吸リハビリテーションを検討する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "nutrition",
+      "title": "栄養療法（低栄養・体重減少への対応）",
+      "statements": [
+        {
+          "id": "C19",
+          "text": "COPDでは低栄養と異常な体組成が転帰の独立した決定因子であり、体重・BMI・体重減少の経過を評価して栄養介入を個別化する。身長165 cm・体重47 kgのBMIは約17.3、身長168 cm・体重41 kgでは約14.5で、いずれも低体重である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "栄養障害のあるCOPD患者では十分なエネルギー量を摂取し、体重増加による病態安定と増悪回避、運動療法との相加効果を目指す。目標摂取量は段階的に上げ、継続できる内容にする。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "炭水化物は呼吸商が約1.0と脂質（約0.7）より高く、代謝で生じる二酸化炭素量が多いため換気負担を増やす。COPDの栄養療法では炭水化物主体の食事にせず、呼吸商の面から脂質主体が望ましいとされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "1回の食事摂取量を減らして回数を分けることは、満腹による横隔膜の圧迫と食後の呼吸困難を避けながら総摂取量を確保する工夫になる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "塩分の過剰摂取は体液貯留や血圧上昇、右心系への負荷につながるため避ける。ただし低栄養の是正に必要なエネルギー・蛋白摂取まで制限してはならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "分岐鎖アミノ酸（BCAA、特にロイシン）は骨格筋蛋白合成を促し、筋量維持に役立つ。呼吸リハビリテーションとBCAA強化栄養剤の併用で呼吸筋力・大腿四頭筋筋力・運動耐容能が改善した報告がある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "COPD患者の蛋白摂取は筋量維持のため総エネルギーの約20%、体重あたり約1.2 g/kgが目安として提示されている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "栄養介入は低栄養患者で有効性が期待でき、運動プログラムと組み合わせたときに最も効果的である可能性が高い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8",
+            "SRC9"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "exacerbation_vs_stable",
+      "title": "増悪期治療との区別と退院後の維持療法",
+      "statements": [
+        {
+          "id": "C27",
+          "text": "増悪期の酸素投与、グルココルチコイド点滴静注、抗菌薬投与は急性期治療であり、症状が改善した退院後もそのまま内服で継続する維持療法ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "経口グルココルチコイドの長期投与は安定期COPDの維持療法ではなく、副作用の観点からも避ける。退院前に開始すべきなのは長時間作用性気管支拡張薬の定期吸入である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "セフェム系薬の少量長期内服のような予防的抗菌薬投与は安定期COPDの標準治療ではなく、耐性菌などの問題から行わない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "閉塞隅角緑内障の既往がある増悪後患者の退院時維持療法では、抗コリン薬を避けて長時間作用型β2刺激薬（LABA）の吸入を開始することが適切である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "PaCO2 54 Torr、PaO2 58 Torr、HCO3- 32 mEq/Lは慢性の高二酸化炭素血症と代償を示すが、退院時治療の選択肢の判定では維持吸入薬の適否と併存症（緑内障）が決め手になる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "増悪で入院した患者では退院後も増悪予防が重要であり、禁煙、ワクチン、吸入維持療法、呼吸リハビリテーション、身体活動の維持を組み合わせる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "日本の方式はLAMA単剤から開始し効果不十分でLAMA/LABA併用へ進める。症状が強い群ではGOLDは最初からLABA+LAMAを推奨する。LAMA使用中でも呼吸困難が増強すればLABA追加が次の手である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "LAMA単剤 vs LAMA/LABA併用"
+    },
+    {
+      "points": "ICSは増悪頻回で好酸球が多い患者（目安300/µL以上）や喘息合併例に限られ、肺炎リスクが増える。白血球7,800で好酸球1%なら好酸球数は約78/µLと低く、ICSよりLABA追加と呼吸リハビリテーションが優先される。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "ICS追加 vs 気管支拡張薬二剤"
+    },
+    {
+      "points": "ロイコトリエン修飾薬は喘息の薬であり、COPDでの使用を支持するエビデンスはない。喘鳴がなく気管支拡張薬への可逆性も乏しいCOPDでは不適切な選択肢になる。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "ロイコトリエン受容体拮抗薬 vs COPD維持薬"
+    },
+    {
+      "points": "抗コリン薬は急性緑内障を誘発しうるため、閉塞隅角緑内障の既往・未治療例では避ける。この場合はLABA吸入が維持療法の選択肢になる。内服抗コリン薬はそもそもCOPD維持療法ではない。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "抗コリン薬 vs 閉塞隅角緑内障"
+    },
+    {
+      "points": "禁煙はCOPDの自然経過に最も影響する介入であり、吸入薬を開始しても禁煙指導を省略しない。ニコチン置換や禁煙補助薬は長期禁煙率を高める。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "禁煙指導 vs 薬物療法のみ"
+    },
+    {
+      "points": "どちらも下気道感染症を減らしCOPD患者に推奨される。肺炎球菌ワクチンは定期接種の対象年齢・基礎疾患と使用ワクチン（PPSV23からPCV20へ変更）が時代で変わる点に注意する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "肺炎球菌ワクチン vs インフルエンザワクチン"
+    },
+    {
+      "points": "炭水化物は呼吸商が高く二酸化炭素産生が多いため換気負担を増やす。COPDの栄養療法では炭水化物主体にせず、呼吸商の面から脂質主体が望ましい。",
+      "sourceIds": [
+        "SRC7"
+      ],
+      "topic": "炭水化物主体 vs 脂質主体の食事"
+    },
+    {
+      "points": "1回の食事量を減らすのは少量頻回食として食後呼吸困難を避ける工夫であり、総エネルギー摂取は十分に確保する。総量まで減らすと低栄養が悪化する。",
+      "sourceIds": [
+        "SRC7",
+        "SRC8"
+      ],
+      "topic": "食事量を減らす vs エネルギーを減らす"
+    },
+    {
+      "points": "塩分の過剰摂取は体液貯留や右心負荷の面から避けるが、低栄養患者でエネルギーや蛋白まで制限してはならない。制限するのは塩分であり栄養量ではない。",
+      "sourceIds": [
+        "SRC8",
+        "SRC9"
+      ],
+      "topic": "塩分制限 vs 栄養摂取制限"
+    },
+    {
+      "points": "BCAA（特にロイシン）は筋蛋白合成を促し、呼吸リハビリテーションとの併用で筋力・運動耐容能の改善が報告されている。カロリーだけでなく蛋白・アミノ酸の質も考える。",
+      "sourceIds": [
+        "SRC6",
+        "SRC10"
+      ],
+      "topic": "BCAA摂取 vs 単なるカロリー補給"
+    },
+    {
+      "points": "呼吸困難があるからと安静にすると身体活動性が下がりサルコペニア・フレイルが進む。運動療法を中核とする呼吸リハビリテーションが運動耐容能・症状・QOLを改善する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC11"
+      ],
+      "topic": "呼吸リハビリテーション vs 安静"
+    },
+    {
+      "points": "長期酸素療法の適応は安静時PaO2 55 mmHg以下、または肺性心・多血症を伴い60 mmHg未満の重度低酸素血症である。PaO2 88 Torr・歩行時SpO2最低92%では酸素療法やネーザルハイフローの適応はない。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "ネーザルハイフロー vs 長期酸素療法の適応"
+    },
+    {
+      "points": "発熱や炎症所見が乏しく1か月かけて呼吸困難が増強した経過は、抗菌薬や免疫抑制薬の適応ではない。気管支拡張薬の強化と呼吸リハビリテーションが対応になる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "抗菌薬・免疫抑制薬 vs 安定期の慢性増悪"
+    },
+    {
+      "points": "増悪期のグルココルチコイドや抗菌薬は急性期治療であり、改善後に内服で長期継続しない。セフェム少量長期内服も標準ではない。退院前に開始するのは長時間作用性気管支拡張薬の定期吸入である。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "増悪期のステロイド・抗菌薬 vs 退院後の維持療法"
+    },
+    {
+      "points": "身長165 cm・体重47 kgはBMI約17.3、身長168 cm・体重41 kgはBMI約14.5でいずれも低体重であり、栄養評価と介入、呼吸リハビリテーションとの併用が重要になる。体重減少の経過も合わせてみる。",
+      "sourceIds": [
+        "SRC8",
+        "SRC9"
+      ],
+      "topic": "低体重の数値評価"
+    }
+  ],
+  "eraConsiderations": [
+    "第113回（2019年）・第114回（2020年）時点では日本呼吸器学会COPDガイドライン第5版（2018年）が現行で、LAMA単剤から開始し効果不十分でLAMA/LABA併用へ進める方式と、喘息合併例へのICS追加が基本だった。第6版（2022年）でもこの骨格は維持され、増悪頻回かつ好酸球300/µL以上での3剤療法が位置づけられた。",
+    "GOLDは症状が強い群・増悪リスクが高い群でLABA+LAMA併用を初期治療として推奨するようになっており、日本のエスカレーション方式より早い段階で二剤併用になる場合がある。LAMA使用中で症状が残ればLABA追加という結論は両者で一致する。",
+    "高齢者肺炎球菌ワクチンの定期接種は、長く23価肺炎球菌莢膜ポリサッカライドワクチン（PPSV23）が用いられ、第113回で23価ワクチン接種が適切な対応とされた。2026年4月からは定期接種の使用ワクチンが沈降20価肺炎球菌結合型ワクチン（PCV20）に変更されたため、現在の定期接種としてはPPSV23ではない。",
+    "ロイコトリエン受容体拮抗薬がCOPDの維持療法でないこと、経口ステロイドや予防的抗菌薬の長期投与が安定期治療でないことは、時代を問わず一貫している。",
+    "閉塞隅角緑内障患者で抗コリン薬を避けてLABA吸入を選ぶ判断は、抗コリン薬による急性緑内障誘発リスクに基づくもので、現行の考え方でも変わらない。",
+    "栄養療法では低栄養・筋量低下への介入と運動療法の併用が重視されるようになり、BCAAや蛋白摂取量の目安が具体化している。炭水化物主体を避け呼吸商の低い脂質を活かすという古典的な原則は維持されている。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Pocket Guide to COPD Diagnosis, Management, and Prevention: 2025 Edition",
+      "url": "https://goldcopd.org/wp-content/uploads/2024/11/Pocket-Guide-2025-v1.0-12Nov2024_WMV-Draft.pdf",
+      "publisher": "Global Initiative for Chronic Obstructive Lung Disease (GOLD)",
+      "kind": "guideline",
+      "points": "禁煙の重要性、インフルエンザ・肺炎球菌ワクチンによる下気道感染症減少、症状・増悪リスクに基づくLABA+LAMA、好酸球300/µL以上でのICS含む3剤療法の考慮、呼吸リハビリテーションの効果、長期酸素療法の閾値（PaO2 55 mmHg以下、肺性心・多血症で60 mmHg未満）、ロイコトリエン修飾薬を支持するエビデンスがないこと、抗コリン薬による急性緑内障誘発、吸入指導"
+    },
+    {
+      "id": "SRC2",
+      "title": "COPD（慢性閉塞性肺疾患）診断と治療のためのガイドライン 2022",
+      "url": "https://www.radionikkei.jp/yakugaku/docs/yakugaku-230601.pdf",
+      "publisher": "ラジオNIKKEI（薬学の時間）",
+      "kind": "guideline",
+      "points": "日本呼吸器学会COPDガイドライン2022第6版の解説。管理目標（現状の改善と将来リスクの低減）、LAMA治療を強く推奨、症状が強ければLABA併用、増悪頻回かつ好酸球300/µL以上で3剤療法、喘息合併ではICS、吸入指導の重要性"
+    },
+    {
+      "id": "SRC3",
+      "title": "A positioning of triple therapy in COPD at Luncheon seminar 9",
+      "url": "https://www.jstage.jst.go.jp/article/jsrcr/31/2/31_203/_html/-char/en",
+      "publisher": "日本呼吸ケア・リハビリテーション学会誌（J-STAGE）",
+      "kind": "review",
+      "points": "本邦ガイドラインは長時間作用性気管支拡張薬（LAMAとLABA）を主軸とし、初期導入はLAMA単剤、効果不十分でLAMA/LABA併用というエスカレーション方式。喘息合併ではICS追加、3剤療法は増悪頻回・好酸球増多例に限定し肺炎リスクに注意"
+    },
+    {
+      "id": "SRC4",
+      "title": "高齢者の肺炎球菌ワクチン",
+      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/yobou-sesshu/vaccine/pneumococcus-senior/index.html",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "定期接種対象は65歳と60〜64歳で心臓・腎臓・呼吸器機能障害などがある者。2026年4月から定期接種ワクチンがPPSV23から沈降20価肺炎球菌結合型ワクチン（PCV20）に変更"
+    },
+    {
+      "id": "SRC5",
+      "title": "肺炎球菌感染症（高齢者）",
+      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/haienkyukin/index_1.html",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "2024年4月以降の定期接種対象（65歳、60〜64歳で呼吸器機能障害など）と、定期接種で使用されていた23価肺炎球菌莢膜ポリサッカライドワクチン（ニューモバックスNP）の効果"
+    },
+    {
+      "id": "SRC6",
+      "title": "安定期COPD患者に対する分岐鎖アミノ酸強化栄養剤の有用性の検討",
+      "url": "https://cir.nii.ac.jp/crid/1390001205279769472",
+      "publisher": "CiNii Research（日本呼吸ケア・リハビリテーション学会誌）",
+      "kind": "review",
+      "points": "呼吸リハビリテーション継続中の安定期COPD患者でBCAA強化栄養剤摂取群は呼吸筋力・大腿四頭筋筋力・運動耐容能が有意に改善し、併用が有効である可能性"
+    },
+    {
+      "id": "SRC7",
+      "title": "COPD患者の栄養指導の実際",
+      "url": "https://cir.nii.ac.jp/crid/1390001205279655040",
+      "publisher": "CiNii Research（日本呼吸ケア・リハビリテーション学会誌）",
+      "kind": "review",
+      "points": "栄養指導の目的は体重増加に伴う病態安定・増悪回避・運動療法との相加効果。カロリー摂取は呼吸商の面から脂質主体が望ましく、目標摂取量は段階的に上げて継続できる内容にすること"
+    },
+    {
+      "id": "SRC8",
+      "title": "Chronic Obstructive Pulmonary Disease: A 2019 Evidence Analysis Center Evidence-Based Practice Guideline",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32081589/",
+      "publisher": "PubMed（Journal of the Academy of Nutrition and Dietetics）",
+      "kind": "guideline",
+      "points": "COPD患者は肺・全身合併症のリスクが高く、管理栄養士による栄養療法が肺機能・死亡・QOLの維持改善に寄与。体重の評価・モニタリングと、エネルギー量・栄養素組成の個別化を推奨"
+    },
+    {
+      "id": "SRC9",
+      "title": "Practical Guidelines by the Andalusian Group for Nutrition Reflection and Investigation (GARIN) on Nutritional Management of Patients with Chronic Obstructive Pulmonary Disease: A Review",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11434837/",
+      "publisher": "PubMed Central（Nutrients）",
+      "kind": "review",
+      "points": "COPDでは低栄養が多く重症度・肺機能低下と関連。栄養スクリーニング、体組成を含む評価、食事指導と経口栄養補助食品を含む栄養介入の推奨"
+    },
+    {
+      "id": "SRC10",
+      "title": "Medical nutrition therapy in chronic obstructive pulmonary disease: A narrative review",
+      "url": "https://aspenjournals.onlinelibrary.wiley.com/doi/10.1002/ncp.11329",
+      "publisher": "Nutrition in Clinical Practice（Wiley）",
+      "kind": "review",
+      "points": "蛋白摂取は総エネルギーの約20%・約1.2 g/kgが目安（ERS声明）。BCAA、特にロイシンは骨格筋蛋白合成を促し筋量形成に寄与"
+    },
+    {
+      "id": "SRC11",
+      "title": "第99回日本呼吸器学会近畿地方会 プログラム・抄録集（COPD診断と治療のためのガイドライン第6版（2022）改訂のポイント）",
+      "url": "https://www.jrs.or.jp/meeting/kinki/file/no129_program.pdf",
+      "publisher": "日本呼吸器学会",
+      "kind": "official",
+      "points": "第6版では安定期評価項目に栄養評価を追加し、身体活動性の向上・維持とセデンタリー行動への対応を充実。非薬物療法としてワクチン、呼吸リハビリテーション、身体活動性の向上と維持"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

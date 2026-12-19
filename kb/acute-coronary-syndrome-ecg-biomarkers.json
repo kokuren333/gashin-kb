@@ -1,0 +1,521 @@
+{
+  "conceptId": "acute-coronary-syndrome-ecg-biomarkers",
+  "nameJa": "急性冠症候群の心電図・バイオマーカー",
+  "nameEn": "Acute Coronary Syndrome: ECG and Biomarkers",
+  "questionIds": [
+    "medical-111-E-063",
+    "medical-111-E-065",
+    "medical-112-F-079",
+    "medical-112-F-080",
+    "medical-115-E-036",
+    "medical-120-D-021"
+  ],
+  "sections": [
+    {
+      "type": "definition_classification",
+      "title": "定義・分類",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "急性冠症候群（ACS）は冠動脈プラーク破綻・びらんに血栓形成を伴い心筋虚血を来す病態の総称で、不安定狭心症、非ST上昇型心筋梗塞（NSTEMI）、ST上昇型心筋梗塞（STEMI）、虚血による心臓突然死を含む。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "初期分類は心電図のST上昇の有無で行う。STEMIは直ちに再灌流療法の適応を検討し、非ST上昇型ACS（NSTE-ACS）はリスク評価に基づき治療戦略と侵襲的検査の時期を決める。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "急性心筋梗塞の臨床診断には、心筋壊死を示すバイオマーカー（原則として心筋トロポニン）の一過性上昇に加え、遷延性胸痛などの虚血症状または虚血性心電図所見のいずれかが必要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "トロポニン上昇のみでは心筋梗塞とはいえず、心筋傷害と梗塞を区別する。梗塞には急性心筋虚血の臨床的証拠（症状、新規虚血性心電図変化、異常Q波、新規壁運動異常、冠動脈血栓など）が伴う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "不安定狭心症は虚血症状があるがトロポニン上昇（心筋壊死）を認めないNSTE-ACSであり、NSTEMIは持続性ST上昇なしにトロポニンの上昇・下降を認める。高感度トロポニンの普及で不安定狭心症の割合は減っている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "安静時・軽労作で繰り返す締め付け感、咽頭・肩・腕への放散、冷汗を伴う15〜20分以上の胸痛はACSを強く疑う。発作が消失していても、反復・増悪・安静時出現は不安定性を示す。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "ecg_initial",
+      "title": "心電図：初期評価とST変化",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "ACSを疑ったら12誘導心電図を速やかに（ESCでは初回医療接触から10分以内）記録し、過去の心電図と比較する。初回心電図が正常でもACSは除外できず、症状持続・再燃時は繰り返し記録する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "ST上昇は責任冠動脈の完全閉塞による貫壁性虚血を示唆し、梗塞部位に面した誘導に現れる。基準は隣接2誘導以上で、V2〜V3では40歳以上男性2.0mm以上、40歳未満男性2.5mm以上、女性1.5mm以上、その他は1.0mm以上（J点、左室肥大・左脚ブロックなしの場合）。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "新規左脚ブロックを伴う胸部症状や、標準12誘導でST上昇を示さない純後壁梗塞もSTEMIとして扱う。後壁梗塞ではV1〜V3のST低下が対側性変化となり、背側部誘導V7〜V9でST上昇を確認する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "ST低下（0.5mm以上）は心内膜下虚血を反映する重要な所見で、程度・範囲・持続が大きいほど虚血が高度で予後不良である。多くはV4〜V6中心に現れるため、ST低下だけから責任血管の同定は難しい。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "広範なST低下にaVR誘導のST上昇を伴う場合は、左冠動脈主幹部や多枝病変による重症虚血が疑われ、緊急冠動脈造影・緊急CABGも念頭に置く。aVRのST上昇がV1以上であることは主幹部病変と近位部左前下行枝閉塞の鑑別に役立つ。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "左冠動脈主幹部が責任病変では左前下行枝と左回旋枝の両灌流域が虚血となり、広範な壁運動低下・低左室駆出率、心原性ショック、肺うっ血を来しやすい。単一枝病変より血行動態破綻が著しい。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "超急性期にはST上昇に先行してT波が尖鋭・増高するhyperacute T waveがみられることがある。逆に非発作時や発症早期は心電図変化が乏しいことがあり、経時比較で変化が明らかになる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "ecg_negative_t_evolution",
+      "title": "陰性T波・異常Q波・経時変化と誘導部位",
+      "statements": [
+        {
+          "id": "C14",
+          "text": "陰性T波はST低下と並ぶ代表的な虚血性心電図所見である。前胸部誘導の陰性T波は左前下行枝病変を示唆し、貫壁性虚血発作ではSTが上昇した誘導に陰性T波が出現するため、誘導から虚血部位を推定できる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "一般に陰性T波例の予後はST低下例より良好とされるが、6誘導以上に広範に認められる場合は予後不良である。深い陰性T波や二相性T波がV2〜V3にみられる場合は近位部左前下行枝の高度狭窄を警戒する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "異常Q波の存在は心筋梗塞の診断に役立ち、梗塞で電気的に不活性化した心筋を反映する。ただしIII誘導の孤立性Q波やV1誘導のQSパターンは健常でもみられうるため、誘導分布と経時変化で判断する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "心筋梗塞後の心電図は、ST上昇の消退、異常Q波の出現、T波陰転化（冠性T波）、R波減高へと経時的に変化する。発症2日目には前壁・側壁梗塞でI・aVL・前胸部誘導のQ波、V2〜V3のT波陰転化、左側胸部誘導のR波減高がみられうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "誘導と部位の対応は、I・aVLが側壁、II・III・aVFが下壁、V1〜V2が中隔、V3〜V4が前壁、V5〜V6が側壁である。下壁梗塞でない前壁・側壁梗塞ではII誘導のST上昇は期待されず、むしろ対側性ST低下がみられうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "高電位は左室肥大などでみられる所見であり、急性虚血の特異的所見ではない。右軸偏位は右室負荷・肺塞栓などでみられ、前壁虚血の陰性T波とは機序が異なる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "ST-T変化は冠攣縮性狭心症、大動脈解離、肺血栓塞栓症、たこつぼ症候群、心筋炎、心膜炎、心肥大、電解質異常、薬剤などでもみられるため、病歴・臨床所見・他の検査と合わせて総合的に診断する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "biomarkers",
+      "title": "バイオマーカー：トロポニンと逸脱酵素",
+      "statements": [
+        {
+          "id": "C21",
+          "text": "ACSが疑われる胸部症状では、早期リスク層別化のために心筋トロポニン（TまたはI、高感度測定を推奨）を速やかに測定する。トロポニンが測定できる条件下では、ACS診断にCK-MBやミオグロビンは推奨されない（クラスIII No benefit）。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "心筋トロポニンは心筋特異度が高く、健常人の99パーセンタイル値を超える上昇が異常と定義され、CKが上昇しない程度の微小心筋傷害も検出できる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "発症早期にはバイオマーカー上昇を捉えられないことが多い。STEMIでは診断確定のためにトロポニン結果を待って再灌流療法を遅らせてはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "NSTE-ACSで初回トロポニンが上昇していない場合、症状出現から6時間以内では判断が難しいため再検する。高感度トロポニンでは初回から1〜3時間後、定性検査では症状出現後6時間以降に再検し、時間的推移を評価する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "CKは発症後3〜8時間で上昇し10〜24時間で最大となり3〜6日後に正常化する古典的心筋壊死マーカーで、最高値は壊死量を反映する。CK・CK-MB・ミオグロビンはトロポニンより診断感度が低く、陽性化にはより強い組織障害を要する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "トロポニンは心不全、腎不全、心筋炎、急性肺血栓塞栓症、敗血症など虚血以外の心筋傷害でも上昇するため、上昇だけでACSと断定しない。逆にトロポニン陰性でも冠攣縮によるACSは否定できない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "BNP／NT-proBNPは心不全・心室負荷や予後評価に有用なマーカーであり、心筋壊死の診断マーカーではない。ACSの確定診断でまず確認すべきはトロポニンである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "serial_differential_tests",
+      "title": "経時検査と鑑別検査の位置づけ",
+      "statements": [
+        {
+          "id": "C28",
+          "text": "ACS疑いで発作が繰り返す場合、今後繰り返し確認すべきは安静時12誘導心電図と心筋逸脱酵素（トロポニンを含むバイオマーカー）である。心電図は発作時・非発作時で変化し、酵素は時間経過で上昇するため、単回正常で除外しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "Dダイマーはフィブリン分解産物で、肺血栓塞栓症や大動脈解離など血栓・線溶を伴う疾患の鑑別に用いる。心筋壊死の経時確認の指標ではなく、ACSの確定にも経過観察にも中心とはならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "運動負荷心電図は不安定なACS（反復する安静時発作、トロポニン・心電図変化が未確定）の急性期に行う検査ではない。負荷試験は、胸痛再燃がなく心電図・トロポニンに異常がないがACSを否定できない患者や、安定後のリスク評価・リハビリテーション処方で位置づけられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "心筋シンチグラフィ（心臓核医学検査）は灌流・バイアビリティや心機能評価に用いられるが、急性期ACSの診断確定や発作ごとの経時確認の第一選択ではない。梗塞急性期は灌流低下が残存心筋量より過大にみえ、バイアビリティを過小評価しうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "18F-FDG PETは心筋バイアビリティ評価に用いられるが、梗塞急性期には炎症細胞浸潤によるFDG集積もみられ正確な評価が困難である。急性胸痛でまず確認すべき検査ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "心エコーで前壁から心尖部にかけて壁運動低下を認めることは、左前下行枝灌流域の虚血・梗塞を支持し、責任血管の推測と左室機能評価に有用である。ただしSTEMIが明らかな患者では心エコーのために再灌流を遅らせない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "STEMI vs NSTE-ACS",
+      "points": "STEMIは持続性ST上昇（または新規左脚ブロック・純後壁梗塞）で即時再灌流を検討。NSTE-ACSはST低下・陰性T波・正常心電図のいずれもあり、トロポニンとリスクで層別化する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "不安定狭心症 vs NSTEMI",
+      "points": "どちらも持続性ST上昇なし。トロポニン上昇・下降があればNSTEMI、なければ不安定狭心症。高感度トロポニンで境界は移行している。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "陰性T波 vs ST上昇",
+      "points": "陰性T波はST低下と並ぶNSTE-ACSの代表所見で前胸部ではLAD病変示唆。ST上昇は貫壁性虚血・完全閉塞を示唆し再灌流の判断材料になる。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "陰性T波 vs 異常Q波",
+      "points": "陰性T波は虚血・再灌流後の再分極異常で比較的早期から現れる。異常Q波は梗塞による電気的不活性化で、経過とともに出現し陳旧性梗塞でも残る。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "前壁・側壁梗塞 vs 下壁梗塞の誘導",
+      "points": "前壁はV3〜V4、側壁はI・aVL・V5〜V6、下壁はII・III・aVF。前壁梗塞2日目にIIのST上昇は合わず、Q波・T波陰転化・R波減高が前胸部・側壁誘導に出る。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "左主幹部病変 vs 単一枝病変",
+      "points": "主幹部はLAD＋LCX両域の広範虚血で、広範ST低下＋aVR上昇、全周性壁運動低下、ショックを来しやすい。単一枝は灌流域に限局した壁運動低下が中心。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "aVRのST上昇 vs 近位部LAD閉塞",
+      "points": "広範ST低下＋aVR上昇は主幹部・多枝病変示唆。aVR上昇がV1以上なら主幹部寄り、V1優位なら近位部LADも考える。特異的ではなく重症虚血のサインとして扱う。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "トロポニン vs CK／CK-MB",
+      "points": "トロポニンは心筋特異度・感度が高く微小心筋傷害も検出でき第一選択。CKは3〜8時間で上昇し壊死量を反映するが感度が低く、トロポニン測定可能時はCK-MB・ミオグロビンは診断に推奨されない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "トロポニン vs BNP",
+      "points": "トロポニンは心筋壊死・傷害のマーカーでACS確定の中心。BNPは心室負荷・心不全と予後のマーカーで、壊死の有無を決めない。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "トロポニン vs Dダイマー",
+      "points": "トロポニンは心筋傷害、Dダイマーは線溶亢進を反映し肺塞栓・大動脈解離の鑑別用。胸痛の確定診断で優先するのは臨床像に応じた使い分けで、ACS疑いではトロポニン。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "安静時心電図の反復 vs 運動負荷心電図",
+      "points": "不安定な発作が繰り返す急性期は安静時心電図を繰り返し経時変化を見る。運動負荷は不安定例では行わず、安定後・低リスク例のリスク評価に回す。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "心筋逸脱酵素の反復 vs 心筋シンチグラフィ",
+      "points": "酵素・トロポニンは時間経過で上昇するため反復測定が診断の核。シンチグラフィは灌流・バイアビリティ評価で、発作ごとの経時確認には使わない。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "FDG-PET vs トロポニン",
+      "points": "FDG-PETはバイアビリティ評価で急性期は炎症集積で評価困難。急性胸痛でまず確認するのはトロポニンと心電図。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "高電位・右軸偏位 vs 虚血性ST-T変化",
+      "points": "高電位は左室肥大、右軸偏位は右室負荷などを示す軸・電位の所見。ACSの診断はST上昇・ST低下・陰性T波・異常Q波などの虚血性変化と経時変化で判断する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第111回（2017年）・第112回（2018年）時点では、日本循環器学会のガイドラインは「ST上昇型心筋梗塞の診療に関するガイドライン」（2013年改訂版）と「非ST上昇型急性冠症候群の診療に関するガイドライン」（2012年改訂版）に分かれており、ACSを包括したJCS 2018年改訂版は2019年3月29日発行で未刊行であった。",
+    "第4回心筋梗塞普遍的定義は2018年に公表され、トロポニン99パーセンタイル超＋上昇・下降と虚血の臨床的証拠、心筋傷害と梗塞の区別、ST上昇の年齢・性別別基準が整理された。第112回はその公表年と重なる。",
+    "第115回（2021年）時点ではJCS急性冠症候群ガイドライン2018年改訂版が現行で、高感度トロポニンの1〜3時間後再検、トロポニン測定可能時のCK-MB・ミオグロビン非推奨が明記されていた。欧州ではESC STEMI 2017年版とNSTE-ACS 2020年版が別々に存在した。",
+    "第120回（2026年）時点ではESC 2023年版がSTEMIとNSTE-ACSを初めて一つのACSガイドラインに統合し、心電図10分以内と高感度トロポニン0/1時間アルゴリズムが標準化されている。ただし問題の骨格（陰性T波、トロポニン優先、経時心電図・酵素）は全回を通じて変わっていない。",
+    "トロポニン測定は定性検査から高感度定量へ移行が進んだ時期であり、JCS 2018は定性では症状出現後6時間以降、高感度では1〜3時間後の再検と測定法により間隔を分けている。古い回で「心筋逸脱酵素」と総称される選択肢は、現行ではトロポニンを中心に読む。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "急性冠症候群ガイドライン（2018年改訂版）JCS 2018 Guideline on Diagnosis and Treatment of Acute Coronary Syndrome",
+      "url": "https://jscvs.or.jp/wp-content/uploads/JCS2018_kimura.pdf",
+      "publisher": "日本循環器学会ほか合同研究班",
+      "kind": "guideline",
+      "points": "ACS分類、心電図（ST上昇基準・ST低下・陰性T波・aVR・異常Q波）、トロポニン推奨と再検間隔（高感度1〜3時間・定性6時間以降）、CK動態、BNP、負荷試験・核医学・FDG-PETの位置づけ"
+    },
+    {
+      "id": "SRC2",
+      "title": "2023 ESC Guidelines for the management of acute coronary syndromes",
+      "url": "https://www.escardio.org/guidelines/clinical-practice-guidelines/all-esc-practice-guidelines/acute-coronary-syndromes/",
+      "publisher": "European Society of Cardiology",
+      "kind": "guideline",
+      "points": "STEMIとNSTE-ACSを一つのACSスペクトラムとして扱う2023年版。従来はSTEMI 2017年・NSTE-ACS 2020年版が別々にあった"
+    },
+    {
+      "id": "SRC3",
+      "title": "2022 ACC/AHA Key Data Elements and Definitions for Chest Pain and Acute Myocardial Infarction",
+      "url": "https://www.ahajournals.org/doi/10.1161/HCQ.0000000000000112",
+      "publisher": "American Heart Association / American College of Cardiology",
+      "kind": "guideline",
+      "points": "第4回心筋梗塞普遍的定義に基づくSTEMIのST上昇基準（V2〜V3の年齢・性別別カットオフ）とNSTE-ACS・不安定狭心症の定義"
+    },
+    {
+      "id": "SRC4",
+      "title": "Myocardial Infarction (StatPearls)",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK537076/",
+      "publisher": "NCBI Bookshelf",
+      "kind": "review",
+      "points": "臨床像・心電図・バイオマーカーの三要素、10分以内の心電図、経時的心電図、ST低下・T波陰転化・R波減高などの所見"
+    },
+    {
+      "id": "SRC5",
+      "title": "Classical electrocardiographic clues for left main coronary artery disease",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5067725/",
+      "publisher": "PMC (Annals of Noninvasive Electrocardiography)",
+      "kind": "review",
+      "points": "左主幹部病変の古典的心電図：広範なST低下（I・II・V4〜V6中心）＋aVRのST上昇、aVR≧V1で近位部LAD閉塞と鑑別、急性閉塞では重篤な血行動態悪化"
+    },
+    {
+      "id": "SRC6",
+      "title": "日本循環器学会ガイドライン2018年改訂版のポイント（急性冠症候群診療ガイドライン）",
+      "url": "https://therres.jp/r-open/img/open_201905_1.pdf",
+      "publisher": "Therapeutic Research",
+      "kind": "review",
+      "points": "ACSを包括した初のJCSガイドラインであること、トロポニン測定可能時はCK-MB・ミオグロビンを推奨しない（クラスIII No benefit）こと"
+    },
+    {
+      "id": "SRC7",
+      "title": "Acute Coronary Syndromes: ESC 2023 Guideline Expert Insight",
+      "url": "https://reference.medscape.com/cc1/p10/top-tips-acute-coronary-syndrome-2024a1000d4d",
+      "publisher": "Medscape Reference",
+      "kind": "review",
+      "points": "心電図は医療接触10分以内、反復記録、ST低下・陰性T波・二相性T波は高リスク所見、高感度トロポニン0/1時間アルゴリズム"
+    },
+    {
+      "id": "SRC8",
+      "title": "Contemporary Diagnosis and Management of MINOCA: A Scientific Statement From the American Heart Association",
+      "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000000670",
+      "publisher": "Circulation / American Heart Association",
+      "kind": "guideline",
+      "points": "第4回普遍的定義に基づく心筋傷害と心筋梗塞の区別、トロポニン99パーセンタイル超＋経時的上昇・下降の考え方"
+    },
+    {
+      "id": "SRC9",
+      "title": "2023 Pocket Guidelines on Acute Coronary Syndromes",
+      "url": "https://www.escardio.org/guidelines/clinical-practice-guidelines/pocket-guidelines/acute-coronary-syndromes-in-patients-presenting-without-persistent-st-segment-el/",
+      "publisher": "European Society of Cardiology",
+      "kind": "guideline",
+      "points": "ESC 2023の構成：定義、心電図（持続性ST上昇あり／なし）、高感度トロポニン、非侵襲的画像診断の章立て"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

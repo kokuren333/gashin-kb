@@ -1,0 +1,538 @@
+{
+  "conceptId": "cryptococcal-meningitis",
+  "nameJa": "クリプトコックス髄膜炎",
+  "nameEn": "Cryptococcal Meningitis",
+  "questionIds": [
+    "medical-111-D-034"
+  ],
+  "sections": [
+    {
+      "type": "crypto_definition",
+      "title": "定義と病原体",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "クリプトコックス髄膜炎は、莢膜をもつ酵母様真菌クリプトコックスによる中枢神経系の感染症で、亜急性から慢性の髄膜炎の重要な原因である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "主な原因菌はCryptococcus neoformansとCryptococcus gattiiで、ヒトの疾患の大部分はこの2種による。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "感染は環境中の乾燥した酵母細胞や担子胞子の吸入により始まり、肺に定着したのち血行性に中枢神経系へ播種する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "菌の多糖類莢膜とメラニンは主要な病原因子で、免疫回避や食細胞内での生存に寄与する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "Cryptococcus neoformansは世界的に分布し、主に免疫不全宿主に病原性を示すのに対し、Cryptococcus gattiiは比較的免疫能の保たれた宿主にも感染し、肺や中枢神経系にクリプトコッコーマを形成しやすい。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "crypto_host_epidemiology",
+      "title": "宿主と疫学",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "世界的に最も重要なリスク因子は進行したHIV感染症で、特にCD4数が100/μL未満でリスクが最も高い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "臓器移植後、長期の副腎皮質ステロイドや免疫抑制薬の使用、血液悪性腫瘍、サルコイドーシスなどもリスク因子である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "糖尿病は、非HIV宿主におけるクリプトコックス症の素因として報告されている基礎疾患の一つである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "ただし、症例対照研究では、糖尿病は侵襲性Cryptococcus neoformans感染症の独立したリスク因子としては認められなかった。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "高所得国では非HIVの免疫不全宿主における症例の割合が増加しており、見かけ上免疫能が保たれた宿主に発症することもある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "crypto_presentation",
+      "title": "臨床像",
+      "statements": [
+        {
+          "id": "C11",
+          "text": "典型的な経過は亜急性で、進行性の頭痛、発熱、認知機能の変化が数日から数週間かけて出現する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "髄膜刺激症状は乏しいことがあり、特に高度の免疫不全では欠如しうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "意識障害、視覚症状、局所神経症状は、頭蓋内圧亢進、水頭症、クリプトコッコーマなどの合併を反映することがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "肺クリプトコックス症は髄膜炎に次いで多い病型で、非HIV患者では末梢性の単発または多発性の結節・腫瘤影が最も多い画像所見である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "無症候性の髄膜炎もありうるため、肺クリプトコックス症と診断された患者では中枢神経症状がなくても髄液検査が推奨される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "頭部MRIでは髄膜の造影増強やクリプトコッコーマなどの局所病変がみられることがある。拡散強調像で側頭葉に限局する異常はヘルペス脳炎を示唆するが、クリプトコックス髄膜炎における拡散強調像の典型像は確立していない [?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "crypto_diagnosis_csf",
+      "title": "髄液所見と診断",
+      "statements": [
+        {
+          "id": "C17",
+          "text": "クリプトコックス抗原検査は髄液および血清で行われ、疑われる症例では初圧測定を伴う腰椎穿刺と併せて診断の中心となる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "髄液クリプトコックス抗原のラテラルフロー法は感度・特異度ともに99%を超え、血清抗原検査も感度が高い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "墨汁染色では莢膜をもつ酵母がみられ、迅速な推定診断に有用だが、感度は60〜86%程度で菌量に依存する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "髄液培養は確定診断の標準だが、結果までに数日を要する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "典型的な髄液所見は、軽度のリンパ球優位の細胞数増加、蛋白の軽度上昇、糖の低下で、初圧はしばしば上昇する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "クリプトコックスは細胞壁にβ-D-グルカンをほとんど含まないため、血清β-D-グルカン検査は陰性となることが多く、診断マーカーとして有用ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "初圧が25 cmH2Oを超える頭蓋内圧亢進は積極的な管理の対象となり、髄液の除去による減圧が推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "crypto_treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C24",
+          "text": "髄膜脳炎の導入療法はアムホテリシンBとフルシトシンの併用であり、最も速やかに髄液中の真菌を除去できる殺真菌的な組み合わせである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "高所得国ではリポソーム化アムホテリシンB 3〜4 mg/kg/日とフルシトシン100 mg/kg/日の2週間以上の導入療法が推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "非HIV宿主の髄膜炎やCryptococcus gattiiによる中枢神経感染症、クリプトコッコーマがある場合には、導入療法を4〜6週間に延長することがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "導入療法ののち、フルコナゾールによる地固め療法を8週間行い、さらにフルコナゾールによる維持療法を継続する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "WHOは2022年、HIV関連クリプトコックス髄膜炎の導入療法として、リポソーム化アムホテリシンBの単回高用量投与にフルシトシンとフルコナゾールを組み合わせる簡便なレジメンを強く推奨した。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "フルコナゾール単独による導入療法はアムホテリシンBを含むレジメンに劣るため、導入期の単独使用は避ける。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "アムホテリシンBは腎毒性、電解質異常、貧血などの副作用があり、腎機能障害がある場合やそのリスクが高い場合には脂質製剤が用いられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "crypto_icp_prognosis",
+      "title": "頭蓋内圧と合併症・予後",
+      "statements": [
+        {
+          "id": "C31",
+          "text": "頭蓋内圧亢進は早期死亡の主要な可逆的要因であり、初圧25 cmH2O以上で症状がある場合には治療的腰椎穿刺で髄液を除去し、初圧を50%低下させるか20 cmH2O以下にする。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "副腎皮質ステロイドの併用はHIV関連クリプトコックス髄膜炎の死亡率を下げず、障害や有害事象を増やすため、推奨されない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "適切な治療を行っても死亡率はなお高く、生存者にも長期の神経学的・機能的障害が残ることが多い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C34",
+          "text": "HIV感染者では抗レトロウイルス療法の開始時期が重要で、早期開始は免疫再構築炎症症候群のリスクを高めるため、抗真菌療法開始から4〜6週間遅らせる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "結核性髄膜炎とクリプトコックス髄膜炎はともに亜急性の経過で、リンパ球優位の細胞数増加、蛋白上昇、糖低下をきたすため髄液所見だけでは区別が難しい。結核性髄膜炎ではツベルクリン反応やインターフェロンγ遊離試験、髄液の抗酸菌染色・培養・PCR、脳底部の髄膜造影増強や水頭症が手がかりとなり、副腎皮質ステロイドの併用が死亡率を下げる。一方クリプトコックス髄膜炎では墨汁染色やクリプトコックス抗原検査が診断の鍵となり、副腎皮質ステロイドは有害である。本問ではツベルクリン反応が陰性で、髄液の墨汁染色標本が示されている。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5",
+        "SRC10"
+      ],
+      "topic": "クリプトコックス髄膜炎 vs 結核性髄膜炎"
+    },
+    {
+      "points": "細菌性髄膜炎は数時間から1日程度の急性経過で、髄液は好中球優位の著明な細胞数増加（しばしば1000/mm3以上）と高度の蛋白上昇、糖の著明な低下を示し、グラム染色で菌がみられることが多い。クリプトコックス髄膜炎は数日から数週間かけて進行する亜急性経過で、髄液はリンパ球優位の軽度から中等度の細胞数増加にとどまる。本問の10日間の発熱と86/mm3のリンパ球優位の髄液は細菌性髄膜炎より真菌性髄膜炎に合致する。",
+      "sourceIds": [
+        "SRC4",
+        "SRC9"
+      ],
+      "topic": "クリプトコックス髄膜炎 vs 細菌性髄膜炎"
+    },
+    {
+      "points": "ヘルペス脳炎は発熱、意識障害、痙攣などで急性に発症し、頭部MRIで側頭葉・島・帯状回に限局した信号異常を示し、髄液のHSV PCRで診断され、アシクロビルで治療する。クリプトコックス髄膜炎は亜急性の髄膜炎症状が主体で、髄液のクリプトコックス抗原検査や墨汁染色、真菌培養で診断され、アムホテリシンBで治療する。本問の髄液糖が3 mg/dLと著明に低下している点は、糖が通常正常であるヘルペス脳炎とは異なる。",
+      "sourceIds": [
+        "SRC4",
+        "SRC8"
+      ],
+      "topic": "クリプトコックス髄膜炎 vs ヘルペス脳炎"
+    },
+    {
+      "points": "ウイルス性髄膜炎はリンパ球優位の髄液を示す点ではクリプトコックス髄膜炎と似るが、髄液糖は通常正常で蛋白上昇も軽度にとどまり、経過は自己限定的である。クリプトコックス髄膜炎では髄液糖が低下し蛋白が上昇し、初圧も上昇することが多く、抗真菌薬による治療がなければ進行する。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "クリプトコックス髄膜炎 vs ウイルス性髄膜炎"
+    },
+    {
+      "points": "肺クリプトコックス症のみの症例では末梢性の結節・腫瘤影が主体で、軽症例ではフルコナゾール単独で治療されることもある。しかし中枢神経系への播種が判明すれば、アムホテリシンBとフルシトシンによる導入療法と頭蓋内圧管理が必要な髄膜脳炎としての治療に切り替わる。肺クリプトコックス症の患者では無症候性の髄膜炎もありうるため、中枢神経症状がなくても髄液検査が推奨される。",
+      "sourceIds": [
+        "SRC3",
+        "SRC6"
+      ],
+      "topic": "クリプトコックス髄膜炎 vs 肺クリプトコックス症のみ"
+    },
+    {
+      "points": "Cryptococcus neoformansは世界的に分布し、主にHIV感染者や臓器移植後などの免疫不全宿主に髄膜炎を起こす。Cryptococcus gattiiは比較的免疫能の保たれた宿主にも感染し、肺や中枢神経系にクリプトコッコーマを形成しやすく、導入療法の延長を要することがある。両者の区別は培養による菌種同定によるが、初期治療の方針は共通してアムホテリシンBを中心とする。",
+      "sourceIds": [
+        "SRC4",
+        "SRC6"
+      ],
+      "topic": "Cryptococcus neoformans vs Cryptococcus gattii"
+    },
+    {
+      "points": "HIV関連クリプトコックス髄膜炎ではCD4数が100/μL未満でリスクが最も高く、真菌量が多いにもかかわらず髄液の炎症所見が乏しいことがある。非HIV宿主では糖尿病などの基礎疾患を背景に発症し、髄液の炎症所見がより明瞭な傾向があり、導入療法を4〜6週間に延長することがある。抗レトロウイルス療法の開始時期の問題はHIV関連例に特有である。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4"
+      ],
+      "topic": "HIV関連 vs 非HIV宿主のクリプトコックス髄膜炎"
+    },
+    {
+      "points": "アムホテリシンBとフルシトシンの併用は最も速やかに髄液中の真菌を除去できる殺真菌的な導入療法である。フルコナゾール単独による導入療法はこの併用レジメンに劣るため、導入期の単独使用は避け、フルコナゾールは地固め療法と維持療法に用いる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "アムホテリシンB＋フルシトシン vs フルコナゾール単独導入"
+    },
+    {
+      "points": "副腎皮質ステロイドは結核性髄膜炎では抗結核薬への併用で死亡率を約4分の1低下させることが示されている。一方、クリプトコックス髄膜炎ではデキサメタゾンの併用は死亡率を下げず、障害や有害事象を増やし、髄液中の真菌除去も遅らせるため推奨されない。髄膜炎の種類によってステロイドの意味が正反対になる点が重要である。",
+      "sourceIds": [
+        "SRC5",
+        "SRC10"
+      ],
+      "topic": "副腎皮質ステロイド：結核性髄膜炎では有効 vs クリプトコックス髄膜炎では有害"
+    },
+    {
+      "points": "クリプトコックス髄膜炎では初圧25 cmH2O以上の頭蓋内圧亢進が早期死亡の主要な可逆的要因であり、治療的腰椎穿刺で髄液を除去し、初圧を50%低下させるか20 cmH2O以下にすることが推奨される。頭蓋内圧を測定せずに漫然と経過をみることは、失明やヘルニア、死亡のリスクを高める。本問の初圧320 mmH2Oは明らかな頭蓋内圧亢進である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3",
+        "SRC4"
+      ],
+      "topic": "頭蓋内圧亢進：治療的腰椎穿刺 vs 経過観察"
+    },
+    {
+      "points": "血清β-D-グルカン検査はカンジダ症やアスペルギルス症、ニューモシスチス肺炎では陽性となるが、クリプトコックスは細胞壁にβ-D-グルカンをほとんど含まないため陰性となることが多い。したがってβ-D-グルカンが陰性であってもクリプトコックス症は否定できず、診断にはクリプトコックス抗原検査が必要である。本問のβ-D-グルカン5.0 pg/mLはこの所見と合致する。",
+      "sourceIds": [
+        "SRC11"
+      ],
+      "topic": "β-D-グルカン：クリプトコックスでは陰性 vs カンジダ・アスペルギルスでは陽性"
+    },
+    {
+      "points": "墨汁染色は迅速に莢膜をもつ酵母を描出できるが感度は60〜86%程度で菌量に依存する。クリプトコックス抗原検査は感度・特異度ともに高く診断の中心となるが、既往感染でも陽性が残存しうる。髄液培養は確定診断の標準だが結果までに数日を要するため、3つの検査は相補的に用いられる。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "墨汁染色 vs クリプトコックス抗原検査 vs 培養"
+    },
+    {
+      "points": "細菌性髄膜炎やヘルペス脳炎は数時間から数日で意識障害に至る急性経過をとるのに対し、クリプトコックス髄膜炎や結核性髄膜炎は発熱や認知機能の変化が数日から数週間かけて進行する亜急性経過をとる。本問の10日間の発熱ののち4日前から健忘が目立ち、当日に意識障害で搬入された経過は亜急性の髄膜脳炎に合致する。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "急性経過 vs 亜急性経過"
+    },
+    {
+      "points": "本問の選択肢a（アシクロビル）はヘルペス脳炎の治療薬であり、髄液糖の著明な低下や墨汁染色の所見とは合致しない。選択肢c（副腎皮質ステロイド）はクリプトコックス髄膜炎では有害であり、結核性髄膜炎との混同による誤りである。選択肢d（免疫グロブリン製剤）は治療上の位置づけがない。選択肢e（ベンジルペニシリン）はペニシリン感性肺炎球菌による細菌性髄膜炎の治療薬で、亜急性・リンパ球優位の髄液とは合致しない。選択肢b（アムホテリシンB）のみがクリプトコックス髄膜炎の導入療法として正しい。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5",
+        "SRC8",
+        "SRC9"
+      ],
+      "topic": "本問の解法：誤った選択肢4つ vs 正しい選択肢1つ"
+    }
+  ],
+  "eraConsiderations": [
+    "第111回医師国家試験は2017年2月に施行された。出題時点ではIDSA 2010年ガイドラインが現行であり、CryptoDex試験（2016年）も公表済みであった。",
+    "WHO 2022年ガイドラインとECMM/ISHAM/ASM 2024年グローバルガイドラインは出題後の文献であるため、本KBでは治療の更新情報の補足として用い、試験の正答判断の根拠は出題前に公表されていた文献に置いている。",
+    "単回高用量リポソーム化アムホテリシンBのレジメンは出題後に確立したものであり、本問の正答（アムホテリシンB）の判断には影響しない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Clinical practice guidelines for the management of cryptococcal disease: 2010 update by the Infectious Diseases Society of America (Perfect JR et al., Clin Infect Dis 2010;50(3):291-322)",
+      "url": "https://www.idsociety.org/practice-guideline/cryptococcal-disease/",
+      "publisher": "Infectious Diseases Society of America",
+      "kind": "guideline",
+      "points": "髄膜脳炎の導入療法はアムホテリシンBとフルシトシンの併用、のちフルコナゾールによる地固め・維持療法、3つのリスク群（HIV陽性・臓器移植・非HIV非移植）別の推奨、初圧測定と25cmH2O超での減圧、腎機能障害時の脂質製剤アムホテリシンB、肺クリプトコックス症の管理、クリプトコッコーマ・IRIS・薬剤耐性への対応"
+    },
+    {
+      "id": "SRC2",
+      "title": "Guidelines for diagnosing, preventing and managing cryptococcal disease among adults, adolescents and children living with HIV (WHO, 2022)",
+      "url": "https://www.who.int/publications/i/item/9789240052178",
+      "publisher": "World Health Organization",
+      "kind": "official",
+      "points": "HIV感染者におけるクリプトコックス症の診断・予防・管理ガイドライン、単回高用量リポソーム化アムホテリシンB＋フルシトシン＋フルコナゾールによる導入療法の強い推奨、CrAgスクリーニングと腰椎穿刺による診断"
+    },
+    {
+      "id": "SRC3",
+      "title": "Global guideline for the diagnosis and management of cryptococcosis: an initiative of the ECMM and ISHAM in cooperation with the ASM (Chang CC et al., Lancet Infect Dis 2024;24(8):e495-e512)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38346436/",
+      "publisher": "European Confederation of Medical Mycology / International Society for Human and Animal Mycology / American Society for Microbiology (Lancet Infectious Diseases)",
+      "kind": "guideline",
+      "points": "ECMM/ISHAM/ASMグローバルガイドライン、L-AmB 3〜4mg/kg/日＋フルシトシン25mg/kg 1日4回が最適な導入療法、非HIV髄膜炎・C. gattii・クリプトコッコーマでは導入4〜6週間へ延長、フルコナゾール単独導入は劣る、地固め8週間・維持12か月以上、頭蓋内圧管理とART開始4〜6週間延期、血清・髄液CrAgによる診断"
+    },
+    {
+      "id": "SRC4",
+      "title": "Cryptococcal Meningitis (Pescador Ruschel MA, Tristram D)",
+      "url": "https://www.statpearls.com/articlelibrary/viewarticle/20152/",
+      "publisher": "StatPearls (NCBI Bookshelf)",
+      "kind": "reference",
+      "points": "定義（C. neoformans・C. gattii）、吸入感染から血行性播種、莢膜・メラニンの病原因子、亜急性の髄膜脳炎（頭痛・発熱・認知変化）、髄膜刺激症状の欠如、髄液はリンパ球優位・蛋白上昇・糖低下、初圧25cmH2O超と死亡率増、CrAg LFA感度・特異度99%超、墨汁染色感度60〜86%、培養は確定診断の標準、3相の抗真菌療法、治療的腰椎穿刺、HIVでのART開始時期とIRIS、死亡率と後遺症"
+    },
+    {
+      "id": "SRC5",
+      "title": "Adjunctive Dexamethasone in HIV-Associated Cryptococcal Meningitis (Beardsley J et al., N Engl J Med 2016;374(6):542-554)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4778268/",
+      "publisher": "New England Journal of Medicine",
+      "kind": "primary",
+      "points": "CryptoDexランダム化比較試験451例、デキサメタゾン併用は死亡率を下げず（10週47% vs プラセボ41%、6か月57% vs 49%）、10週時点の良好な転帰は13% vs 25%と低下、有害事象667 vs 494件、髄液中の真菌除去の遅延、安全性理由で早期中止"
+    },
+    {
+      "id": "SRC6",
+      "title": "Uncommon mycosis in a patient with diabetes (Prasad KTP et al., BMJ Case Rep 2016;2016:bcr2016214453)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4769443/",
+      "publisher": "BMJ Case Reports",
+      "kind": "primary",
+      "points": "糖尿病を素因とする播種性Cryptococcus gattii症の症例報告、髄膜炎が最多の病型、肺病変は結節・腫瘤影が最多、非HIV患者では末梢性単発・多発結節が最多、無症候性髄膜炎（HIV陰性例の43%）、IDSAの肺クリプトコックス症例全例への髄液検査推奨、C. gattiiは免疫能の保たれた宿主に多い"
+    },
+    {
+      "id": "SRC7",
+      "title": "Risk Factors for Invasive Cryptococcus neoformans Diseases: A Case-Control Study (Lin YY et al., PLoS ONE 2015;10(3):e0119090)",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0119090",
+      "publisher": "PLOS ONE",
+      "kind": "primary",
+      "points": "台湾の症例対照研究、侵襲性C. neoformans感染症の独立リスク因子はAIDS・非代償性肝硬変・細胞性免疫抑制レジメン・自己免疫疾患で、糖尿病は独立リスク因子として認められなかった"
+    },
+    {
+      "id": "SRC8",
+      "title": "The Management of Encephalitis: Clinical Practice Guidelines by the Infectious Diseases Society of America (Tunkel AR et al., Clin Infect Dis 2008;47(3):303-327)",
+      "url": "https://academic.oup.com/cid/article/47/3/303/313455",
+      "publisher": "Infectious Diseases Society of America",
+      "kind": "guideline",
+      "points": "脳炎の管理ガイドライン、ヘルペス脳炎に対するアシクロビル10mg/kg 8時間ごと14〜21日間、疑われる全例へのアシクロビルの早期開始、髄液HSV PCRが診断の標準で陰性時は3〜7日後に再検、側頭葉病変の神経画像所見"
+    },
+    {
+      "id": "SRC9",
+      "title": "Practice Guidelines for the Management of Bacterial Meningitis (Tunkel AR et al., Clin Infect Dis 2004;39(9):1267-1284)",
+      "url": "https://academic.oup.com/cid/article/39/9/1267/402080",
+      "publisher": "Infectious Diseases Society of America",
+      "kind": "guideline",
+      "points": "細菌性髄膜炎の管理ガイドライン、ペニシリン感性肺炎球菌（MIC 0.1mg/mL以下）に対する標準治療はペニシリンGまたはアンピシリン、細菌性髄膜炎の急性経過と髄液グラム染色・培養による診断"
+    },
+    {
+      "id": "SRC10",
+      "title": "Corticosteroids for managing tuberculous meningitis (Prasad K et al., Cochrane Database Syst Rev 2016;(4):CD002244)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4916936/",
+      "publisher": "Cochrane Database of Systematic Reviews",
+      "kind": "review",
+      "points": "結核性髄膜炎に対する副腎皮質ステロイドのCochraneレビュー、9試験1337例で死亡を約4分の1低下（RR 0.75、95%CI 0.65〜0.87、高確実性のエビデンス）、重度障害への効果は乏しい"
+    },
+    {
+      "id": "SRC11",
+      "title": "Utility of Measuring (1,3)-β-d-Glucan in Cerebrospinal Fluid for Diagnosis of Fungal Central Nervous System Infection (Lyons JL et al., J Clin Microbiol 2015;53(1):290-291)",
+      "url": "https://journals.asm.org/doi/10.1128/jcm.02301-14",
+      "publisher": "Journal of Clinical Microbiology (American Society for Microbiology)",
+      "kind": "primary",
+      "points": "髄液β-D-グルカンの検討、Cryptococcusはβ-D-グルカンをほとんど産生せず血清・髄液とも低値にとどまり診断的有用性は限定的で、クリプトコックス抗原検査による迅速・正確な診断が可能"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

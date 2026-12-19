@@ -1,0 +1,542 @@
+{
+  "conceptId": "alcohol-related-neuro-disorders",
+  "nameJa": "アルコール関連神経障害",
+  "nameEn": "Alcohol-Related Neurological Disorders",
+  "questionIds": [
+    "medical-111-I-020",
+    "medical-112-E-029",
+    "medical-120-A-007",
+    "medical-120-D-008"
+  ],
+  "sections": [
+    {
+      "type": "wernicke_definition_diagnosis",
+      "title": "Wernicke脳症の定義・診断",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "Wernicke脳症はビタミンB1（チアミン）欠乏による急性神経精神症候群で、重度アルコール使用に伴う摂取不足・吸収障害・肝貯蔵低下が代表的背景だが、飢餓、妊娠悪阻、透析、胃手術後、がんなど非アルコール性の低栄養でも起こる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "古典的三徴は錯乱・見当識障害などの精神状態変化、眼球運動障害（眼振、外直筋麻痺、共同注視麻痺）、歩行・体幹の運動失調である。三徴がそろう例は少数であり、そろわないことを理由に否定しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "EFNSガイドライン2010はアルコール使用者で、食事性欠乏、眼徴候、小脳機能障害、精神状態変化または軽度記憶障害の4項目中2項目以上を臨床診断の目安とする（Caine基準）。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "眼徴候は水平・垂直眼振と部分的眼筋麻痺が中心で、外眼筋麻痺により複視（ものが2つに見える）を訴える。瞳孔反応が緩慢・不同なこともある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "病変は第3脳室・中脳水道・第4脳室周囲に対称性に分布し、乳頭体、視床背内側部、中脳水道周囲灰白質、眼球運動核、前庭神経核などが障害される。MRIは診断支持に用いるが、正常でも除外できない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "血中チアミン測定は投与前に採血するのが望ましいが、結果を待って治療を遅らせない。血清値が正常でもWernicke脳症は除外されない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "korsakoff_memory",
+      "title": "Korsakoff症候群・記憶障害",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "Wernicke脳症を未治療・治療不十分のまま経過すると、慢性の健忘症候群であるKorsakoff症候群へ移行しうる。両者は同一のチアミン欠乏病態の急性期と慢性期としてWernicke-Korsakoff症候群と総称される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "Korsakoff症候群では前向性健忘（新しいことを記銘できない）が目立ち、逆行性健忘や作話、無関心を伴うことがある。意識清明でも記銘力障害が残る点が、急性期の見当識障害と連続する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "Wernicke脳症の急性期にも不注意、無関心、見当識障害、記憶障害がみられ、進行すれば昏迷・昏睡・死亡に至る。したがって記憶障害・見当識障害はWernicke脳症でみられる所見である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "眼症状は早期チアミン投与で比較的速やかに改善し始めるが、運動失調と錯乱・記憶障害は数日〜数か月残ることがある。未治療では死亡率が高く、生存者の多くにKorsakoff精神症が残るとされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cerebellar_degeneration",
+      "title": "アルコール性小脳変性症・小脳失調",
+      "statements": [
+        {
+          "id": "C11",
+          "text": "慢性多量飲酒では小脳、とくに虫部前上方を中心とする変性により体幹・歩行失調が目立つ。開脚・よろめく歩行となり、つぎ足歩行（tandem gait）が不能になることが小脳失調の所見である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "小脳失調は開眼時から不安定で、視覚で代償しにくい。つぎ足歩行不能、測定障害、構音障害、眼振などが小脳系の局在を示す。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "Romberg徴候陽性（開眼では立てるが閉眼で倒れる）は後索・深部感覚（位置覚・振動覚）の障害による感覚性失調を示し、小脳失調そのものの所見ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "アルコール依存症では小脳失調、末梢神経障害、前庭障害が重なって歩行障害を作ることがあるため、歩行障害だけで局在を決めず、眼徴候、感覚障害、腱反射、深部感覚を分けて評価する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "Wernicke脳症の運動失調も小脳機能障害としてCaine基準の一項目であり、歩行失調は前庭障害・小脳障害・多発神経障害の複合で生じうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "peripheral_neuropathy_thiamine",
+      "title": "末梢神経障害・乾性脚気",
+      "statements": [
+        {
+          "id": "C16",
+          "text": "チアミン欠乏の末梢神経障害（乾性脚気）やアルコール性多発神経障害では、下肢遠位から左右対称にしびれ、痛覚過敏・感覚障害、遠位優位筋力低下が進み、手袋靴下型感覚障害を呈する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "多発神経障害では腱反射は減弱〜消失し、とくに膝蓋腱反射・アキレス腱反射が消失する。Babinski徴候は陰性である。腱反射亢進は錐体路障害を示す所見で、Wernicke脳症・多発神経障害の典型所見ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "偏食（菓子パン・おにぎり中心など炭水化物偏重で副食不足）が続くとチアミン欠乏を来し、1週間単位でふらつき、四肢しびれ、遠位筋力低下、振動覚低下が目立つ感覚運動型多発ニューロパチーを呈しうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "ビタミンB1欠乏ニューロパチーは通常亜急性に進行する軸索性障害で、神経伝導検査では複合筋活動電位・感覚神経活動電位の低下がみられ、伝導速度は比較的保たれることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "湿性脚気では心血管障害（浮腫、心不全、脚気衝心）が主徴となり、乾性脚気では末梢神経障害が主徴となる。同じチアミン欠乏でも主たる臓器により病像が異なる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "アルコール性多発神経障害はチアミンなど栄養欠乏とエタノール自体の神経毒性の両方が関与しうるため、断酒と栄養補充を並行する。手袋靴下型感覚障害は末梢神経の局在であり、小脳失調の所見ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "differential_nutrition_cranial",
+      "title": "栄養欠乏・脳神経の鑑別",
+      "statements": [
+        {
+          "id": "C22",
+          "text": "ビタミンB12欠乏の亜急性連合性脊髄変性症では後索と側索が障害され、振動覚・位置覚低下、感覚性失調、痙性、反射亢進とアキレス腱反射消失の複合、伸展性足底反応がみられうる。痛覚・温度覚は通常保たれ、痛覚過敏と反射消失のみの像とは異なる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "葉酸欠乏は巨赤芽球性貧血や下痢を来すが、亜急性連合性脊髄変性症のような脊髄障害の主因ではなく、遠位優位感覚運動型多発神経障害に補充すべき第一選択でもない。B12欠乏を見逃して葉酸のみで貧血を改善させることには注意する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "ニコチン酸（ナイアシン、ビタミンB3）欠乏のペラグラは、露光部皮膚炎、下痢、認知症・精神神経症状の三徴が特徴で、アルコール依存症でも起こりうるが、反射消失を伴う乾性脚気型多発神経障害の主因ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "亜鉛欠乏は味覚障害・異味症、下痢、発疹などを来すが、遠位優位筋力低下・腱反射消失・振動覚低下の多発神経障害を説明する補充対象ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "顔の痛みは三叉神経（第5脳神経）領域、飲み込みづらさは舌咽・迷走神経（第9・10脳神経）、目が閉じにくいのは顔面神経（第7脳神経）麻痺、耳が聞こえづらいは内耳神経（第8脳神経）障害の局在であり、アルコール多飲に伴うWernicke脳症の特徴的訴えではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "Wernicke脳症では難聴のない前庭機能障害がみられることがある。聴力低下そのものより、眼振・眼筋麻痺による複視が特徴的である。外転神経麻痺の原因の一つにWernicke脳症が挙げられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC12"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment_prevention",
+      "title": "治療・予防",
+      "statements": [
+        {
+          "id": "C28",
+          "text": "Wernicke脳症が疑われれば、検査結果を待たず直ちに非経口チアミンを投与する。EFNSガイドライン2010は炭水化物投与前にチアミン200mgを1日3回、静注が望ましい形で投与することを推奨する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "日本の総説では、国内に確立した治療ガイドラインがない中で、経験的にチアミン500mgを30分かけて1日3回、2〜3日間投与する高用量法が紹介されている。用量は指針により異なるが、早期・非経口・十分量が共通原則である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "チアミン欠乏者にブドウ糖・炭水化物を先に負荷するとWernicke脳症を誘発・悪化させうるため、チアミンをブドウ糖より前、少なくとも同時に投与する。低血糖治療自体を遅らせない配慮も必要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "マグネシウムはチアミン依存性代謝の補因子であり、低マグネシウム血症を補正する。あわせて他のB群ビタミンなど多栄養素欠乏の補充、水分・電解質補正、断酒支援を行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "アルコール関連神経障害の再発予防には断酒が原則であり、重度依存・身体合併症がある場合は減酒ではなく断酒達成と維持が治療目標の原則とされる。栄養指導と離脱管理を併せて行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "Wernicke脳症 vs Korsakoff症候群",
+      "points": "Wernickeは急性の錯乱・眼徴候・失調で治療により可逆性がある。Korsakoffは慢性の前向性健忘・作話が中心で、意識清明でも記銘できない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "古典的三徴 vs Caine基準",
+      "points": "三徴そろう例は少数。Caine/EFNSは食事性欠乏・眼徴候・小脳障害・精神/記憶変化の2/4で疑い、早期治療につなげる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "腱反射亢進 vs 減弱・消失",
+      "points": "亢進は錐体路障害。Wernicke自体や多発神経障害では亢進は典型でなく、末梢神経障害合併では膝蓋・アキレス腱反射が消失する。",
+      "sourceIds": [
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "小脳失調 vs 感覚性失調",
+      "points": "小脳失調は開眼でも不安定でつぎ足歩行不能。感覚性失調は閉眼で悪化しRomberg陽性、振動覚・位置覚低下を伴う。",
+      "sourceIds": [
+        "SRC11"
+      ]
+    },
+    {
+      "topic": "つぎ足歩行不能 vs Romberg徴候陽性",
+      "points": "つぎ足歩行は支持基底面を狭める小脳・体幹失調の検出法。Rombergは視覚除去で後索障害を検出する検査で小脳所見ではない。",
+      "sourceIds": [
+        "SRC11"
+      ]
+    },
+    {
+      "topic": "外眼筋麻痺・複視 vs 顔面神経麻痺・眼瞼閉鎖不全",
+      "points": "複視は第3・4・6脳神経/眼球運動核の障害でWernickeに特徴的。目が閉じにくいのは第7脳神経麻痺の局在。",
+      "sourceIds": [
+        "SRC2",
+        "SRC12"
+      ]
+    },
+    {
+      "topic": "前庭障害 vs 難聴",
+      "points": "Wernickeでは難聴のない前庭機能障害がみられうる。聴力低下は第8脳神経・内耳疾患を考える。",
+      "sourceIds": [
+        "SRC2",
+        "SRC12"
+      ]
+    },
+    {
+      "topic": "乾性脚気 vs 湿性脚気",
+      "points": "乾性は末梢神経障害（しびれ、遠位筋力低下、反射消失）。湿性は浮腫・心不全など心血管障害が主徴。",
+      "sourceIds": [
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "チアミン欠乏 vs ビタミンB12欠乏",
+      "points": "チアミンはWernicke/乾性脚気で反射消失・痛覚過敏。B12は後索+側索障害で振動/位置覚低下、痙性・反射亢進と足底伸展反応が混在しうる。",
+      "sourceIds": [
+        "SRC8",
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "チアミン vs 葉酸",
+      "points": "葉酸欠乏は巨赤芽球性貧血中心。偏食後の感覚運動型多発神経障害で補充すべきはビタミンB1であり、葉酸単独では神経障害を止められない。",
+      "sourceIds": [
+        "SRC9",
+        "SRC10"
+      ]
+    },
+    {
+      "topic": "チアミン vs ニコチン酸（ペラグラ）",
+      "points": "ペラグラは露光部皮膚炎・下痢・認知症。反射消失を伴う遠位感覚運動障害はチアミン欠乏の乾性脚気を優先する。",
+      "sourceIds": [
+        "SRC8",
+        "SRC10"
+      ]
+    },
+    {
+      "topic": "チアミン vs 亜鉛",
+      "points": "亜鉛欠乏は味覚障害・下痢・発疹。しびれ・遠位筋力低下・反射消失の補充対象は亜鉛ではない。",
+      "sourceIds": [
+        "SRC10"
+      ]
+    },
+    {
+      "topic": "手袋靴下型感覚障害 vs 小脳失調",
+      "points": "手袋靴下型は長さ依存性末梢神経障害の分布。小脳失調は体幹・歩行の協調障害で感覚分布では説明しない。",
+      "sourceIds": [
+        "SRC6",
+        "SRC10"
+      ]
+    },
+    {
+      "topic": "記銘力障害 vs 見当識障害",
+      "points": "記銘力障害はKorsakoffで顕著な慢性健忘。見当識障害は急性錯乱でもみられ、両者ともWernicke-Korsakoff病態に含まれうる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第111回（2017年）・第112回（2018年）時点ではEFNSガイドライン2010とCaine基準1997が既に公表されており、古典的三徴がそろわなくても2/4で疑う考え方が骨格であった。",
+    "国内のアルコール・薬物使用障害ガイドラインは2002年版の後、2018年9月に『新アルコール・薬物使用障害の診断治療ガイドライン』が出版された。第112回（2018年2月）はその出版直前であり、断酒原則と減酒の位置づけの整理はその後の版で明確化された。",
+    "Wernicke脳症のチアミン用量は指針で差がある。EFNS 2010は200mg×3回/日静注、日本の総説や英国系実践では500mg×3回/日が紹介される。第111・112・120回はいずれも用量を問わず、所見の有無と補充栄養素が焦点である。",
+    "第120回（2026年）時点では、2024年3月の厚生労働省事業による地域連携ガイドラインや2024年の健康に配慮した飲酒ガイドラインなど、早期発見・連携の枠組みが整備されているが、Wernicke脳症の三徴・眼徴候・小脳失調という神経学的読み方は変わっていない。",
+    "ICD-11ではアルコール関連神経障害やビタミンB1欠乏下のWernicke脳症が分類上整理されたが、国試の選択肢は従来の臨床局在（眼球運動・小脳・末梢神経・後索）で作られている。",
+    "ブドウ糖負荷前にチアミンを投与する原則はEFNS 2010以前から一貫しており、時代によらず高リスク者では治療を検査結果待ちにしないことが重視される。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Wernicke Encephalopathy Guidelines (EFNS guidelines summary)",
+      "url": "https://emedicine.medscape.com/article/794583-guidelines",
+      "publisher": "Medscape / European Federation of Neurological Societies",
+      "kind": "guideline",
+      "points": "EFNS 2010: Caine基準2/4、投与前採血、MRI支持、炭水化物前にチアミン200mg×3回/日静注、救急受診高リスク者への非経口チアミン"
+    },
+    {
+      "id": "SRC2",
+      "title": "ウェルニッケ脳症（Wernicke脳症）",
+      "url": "https://www.msdmanuals.com/ja-jp/professional/24-その他のトピック/違法薬物および中毒性薬物/ウェルニッケ脳症?media=hybrid",
+      "publisher": "MSDマニュアル プロフェッショナル版",
+      "kind": "official",
+      "points": "錯乱・眼振・部分的眼筋麻痺・運動失調、対称性病変部位、難聴のない前庭障害、見当識障害、予後とKorsakoff移行、チアミンとマグネシウム、断酒"
+    },
+    {
+      "id": "SRC3",
+      "title": "Wernicke Encephalopathy: Clinical, nutritional and social problems",
+      "url": "https://www.jstage.jst.go.jp/article/vso/87/11/87_KJ00008989715/_article/-char/en",
+      "publisher": "ビタミン誌 / J-STAGE",
+      "kind": "review",
+      "points": "日本では治療ガイドライン未確立、経験的チアミン500mg×3回/日2〜3日、ブドウ糖負荷で誘発、他ビタミン併用、不十分治療でKorsakoff後遺症"
+    },
+    {
+      "id": "SRC4",
+      "title": "地域におけるアルコール関連問題への対応と医療との円滑な連携に関するガイドライン（令和5年度障害者総合福祉推進事業）",
+      "url": "https://www.mhlw.go.jp/content/12200000/001319915.pdf",
+      "publisher": "厚生労働省 / 筑波大学",
+      "kind": "official",
+      "points": "アルコール健康障害の定義、ウェルニッケ脳症等との関連、早期発見・治療連携、2024年飲酒ガイドラインへの言及"
+    },
+    {
+      "id": "SRC5",
+      "title": "アルコール依存症の新ガイドラインと治療ゴール",
+      "url": "https://journal.jspn.or.jp/jspn/openpdf/1230080475.pdf",
+      "publisher": "精神神経学雑誌（日本精神神経学会）",
+      "kind": "guideline",
+      "points": "2002年版から2018年『新アルコール・薬物使用障害の診断治療ガイドライン』への改訂、治療目標は原則断酒、重症・合併症例では減酒は脱落回避の選択肢にとどまる"
+    },
+    {
+      "id": "SRC6",
+      "title": "Ethanol and Cognition: Indirect Effects, Neurotoxicity and Neuroprotection: A Review",
+      "url": "https://www.mdpi.com/1660-4601/7/4/1540",
+      "publisher": "International Journal of Environmental Research and Public Health / MDPI",
+      "kind": "review",
+      "points": "栄養欠乏による小脳変性・多発神経障害・ペラグラ・Wernicke-Korsakoff、乳頭体・視床・中脳水道周囲病変、精神状態・眼球運動・歩行失調"
+    },
+    {
+      "id": "SRC7",
+      "title": "Wernicke encephalopathy: limitations in a laboratory and radiological diagnosis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10729136/",
+      "publisher": "PMC",
+      "kind": "review",
+      "points": "三徴そろうのは8〜10%、Caine基準感度85%、血中チアミン正常でも除外不可、疑えば直ちに高用量静注チアミン"
+    },
+    {
+      "id": "SRC8",
+      "title": "A case of thiamine deficiency neuropathy with acute progression mimicking Guillain–Barré syndrome",
+      "url": "https://www.jstage.jst.go.jp/article/clinicalneurol/66/10/66_cn-002282/_html/-char/en",
+      "publisher": "臨床神経学 / J-STAGE（日本神経学会）",
+      "kind": "primary",
+      "points": "偏食、遠位優位感覚運動型多発ニューロパチー、腱反射消失・足底反射陰性、感覚過敏・振動覚低下、乾性/湿性脚気、軸索性変化、チアミン補充で改善"
+    },
+    {
+      "id": "SRC9",
+      "title": "亜急性連合性脊髄変性症",
+      "url": "https://www.msdmanuals.com/ja-jp/professional/07-神経疾患/脊髄疾患/亜急性連合性脊髄変性症?media=hybrid",
+      "publisher": "MSDマニュアル プロフェッショナル版",
+      "kind": "official",
+      "points": "B12欠乏、位置覚・振動覚低下、後期の痙性・反射亢進とアキレス腱反射消失・伸展性足底反応、痛覚温度覚は通常保持、B12補給"
+    },
+    {
+      "id": "SRC10",
+      "title": "栄養欠乏症の症状と徴候",
+      "url": "https://www.msdmanuals.com/ja-jp/professional/multimedia/table/栄養欠乏症の症状と徴候",
+      "publisher": "MSDマニュアル プロフェッショナル版",
+      "kind": "official",
+      "points": "手袋靴下型錯感覚はチアミン（脚気）、露光部発疹はナイアシン（ペラグラ）、下痢と異味症は亜鉛、認知障害と感覚障害の栄養素対応"
+    },
+    {
+      "id": "SRC11",
+      "title": "Romberg Test",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33085334/",
+      "publisher": "StatPearls / PubMed",
+      "kind": "review",
+      "points": "Romberg陽性は開眼で立て閉眼で倒れる後索・深部感覚障害の所見で、小脳疾患の検査と混同されやすい"
+    },
+    {
+      "id": "SRC12",
+      "title": "脳神経",
+      "url": "https://www.msdmanuals.com/ja-jp/professional/multimedia/table/脳神経",
+      "publisher": "MSDマニュアル プロフェッショナル版",
+      "kind": "official",
+      "points": "第3・4・6脳神経と眼球運動・複視、第5神経痛、第6神経麻痺原因にWernicke脳症、第7顔面表情筋、第8聴覚・平衡、第9・10嚥下"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

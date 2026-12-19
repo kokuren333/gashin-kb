@@ -1,0 +1,558 @@
+{
+  "conceptId": "atrioventricular-block-and-bradyarrhythmia",
+  "nameJa": "房室ブロック・徐脈性不整脈",
+  "nameEn": "Atrioventricular Block and Bradyarrhythmia",
+  "questionIds": [
+    "medical-112-F-040",
+    "medical-113-A-034",
+    "medical-113-E-013",
+    "medical-115-B-036",
+    "medical-116-E-027",
+    "medical-119-C-061"
+  ],
+  "sections": [
+    {
+      "type": "definition_classification",
+      "title": "定義・分類・心電図",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "房室ブロックは心房から心室への興奮伝導が遅延または途絶する状態で、第1度はPR延長のみで全てのP波が伝導し、第2度は一部のP波が伝導せず、第3度（完全）は心房興奮が全く心室へ伝導しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "完全房室ブロックではP波とQRSが独立して規則的に出現し（房室解離）、心房拍数が心室拍数より多く、PR間隔は一定でない。補充調律が心室拍を維持する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "Wenckebach型（Mobitz I型）はPRが徐々に延長してQRSが脱落し、多くは房室結節レベルで比較的予後がよい。Mobitz II型はPR一定のまま突然QRSが脱落し、His束下病変が多く完全ブロックへ進展しやすい。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "高度房室ブロックは連続する複数のP波が伝導しない状態であり、2:1ブロックは単独ではMobitz I型・II型のどちらとも断定できない。QRS幅や臨床背景からブロック部位を推定する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "補充調律が房室接合部由来ならQRSは狭く心室拍は比較的保たれやすく、His束下・心室由来ならQRSは広く心室拍は遅く不安定になりやすい。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "交代性脚ブロックは両脚の伝導障害を示し完全房室ブロックへ進展する可能性が極めて高いため、ペースメーカ植込み適応となる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "causes",
+      "title": "原因・合併しやすい疾患",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "下壁急性心筋梗塞では右冠動脈領域の房室結節虚血や迷走神経緊張により房室ブロックを合併しやすく、多くは一過性で再灌流や経過とともに改善しうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "前壁心筋梗塞に伴う房室ブロックはHis-Purkinje系の広範な壊死を反映し、下壁梗塞型より重症で恒久的ペーシングを要しやすい。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "心臓サルコイドーシスでは心室中隔基部の肉芽腫・瘢痕や房室結節動脈の巻き込みにより房室ブロックが高頻度（報告により26〜67％）にみられ、比較的若年者の高度・完全房室ブロックで重要な原因である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "心臓サルコイドーシスの房室ブロックはステロイドで改善することがあるが予測困難で再発もありうるため、適応があれば原則として恒久ペースメーカ植込み後に免疫抑制療法を開始する。心機能低下例ではCRTやICDも検討する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "WPW症候群は副伝導路による早期興奮でPR短縮・デルタ波と頻拍が中心であり、完全房室ブロックを合併しやすい疾患ではない。WPWと房室結節ブロックの同時発生はまれと報告される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC12",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "肥大型心筋症では心室性不整脈・心房細動・突然死が主問題であり、完全房室ブロックの代表的原因ではない。ただし伝導系病変や中隔縮小術後などでは生じうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "大動脈弁狭窄症では石灰化が伝導系へ波及すれば房室ブロックを来しうるが、下壁心筋梗塞や心サルコイドーシスのように完全房室ブロックを合併しやすい代表疾患として選ばれない。失神は主に固定した心拍出量低下による。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms_physical",
+      "title": "症状・身体所見",
+      "statements": [
+        {
+          "id": "C14",
+          "text": "徐脈による症状は失神、眼前暗黒感、めまい、ふらつき、息切れ、易疲労感、心不全などであり、症状と徐脈の因果関係の確認がペースメーカ適応判断で最も重要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "Adams-Stokes発作は高度・完全房室ブロックや洞停止などによる一過性の心室停止・著明な徐脈で脳血流が途絶し、数秒の意識消失を繰り返す発作である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "完全房室ブロックでは心房と心室の収縮時期の関係が拍ごとに変わるためⅠ音の強さが変動し、PRが短い拍ではⅠ音が鋭く大きくなる大砲音（cannon sound）が間欠的に聴取される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "大砲音はⅠ音の所見であり、頸静脈でみるcannon a wave（閉じた三尖弁に対して右房が収縮する際の巨大a波）とは別の現象だが、どちらも房室解離で生じる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "著明な徐脈では1回拍出量が増えて収縮期血圧が保たれ脈圧が広くなることがあるが、心拍出量が代償しきれなければ低血圧・心不全・失神を来す。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "reversible_drug_electrolyte",
+      "title": "可逆的原因：薬剤・電解質",
+      "statements": [
+        {
+          "id": "C19",
+          "text": "ペースメーカ適応は可逆的原因を除いて判断するのが原則で、薬剤・電解質異常・虚血など明らかな可逆的原因がある場合はまずその是正を行い、必要不可欠な薬剤による場合に植込みを考慮する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "ジソピラミドはⅠa群抗不整脈薬で、高度房室ブロック・高度洞房ブロックは禁忌であり、PQ延長・QRS幅増大・QT延長・徐脈・血圧低下がみられれば直ちに減量または中止する。房室ブロック、洞停止、失神、心不全悪化が重大な副作用として挙げられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "発作性心房細動に対してジソピラミド開始後にふらつきが出現しHolterで徐脈性異常が指摘された場合は、薬剤性伝導障害をまず疑い、恒久ペースメーカやアブレーションより先にジソピラミド中止と経過観察が適切である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "高カリウム血症ではPR延長、P波平坦化・消失、テント状T波、QRS幅増大、徐脈・房室ブロックが進行し、最終的に心停止に至りうる。K 7.0 mEq/Lは重症高カリウム血症として徐脈・低血圧の原因となりうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "低ナトリウム血症、低クロール血症、低カルシウム血症（QT延長が中心）、高リン血症は、著明な徐脈と眼前暗黒感を直接説明する所見としては高カリウム血症に劣る。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "emergency_and_pacing",
+      "title": "救急対応・ペーシング適応",
+      "statements": [
+        {
+          "id": "C24",
+          "text": "症候性徐脈で低血圧・意識障害・ショック・虚血性胸部不快感・急性心不全を伴う場合は緊急治療の対象であり、アトロピン投与と並行して経皮ペーシングの準備をし、無効なら経皮ペーシングやアドレナリン／ドパミン持続静注、経静脈ペーシングへ進む。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "アトロピンは迷走神経緊張や房室結節レベルのブロックには効きうるが、Mobitz II型・完全房室ブロックなどHis束下ブロックでは無効なことが多く、ペーシングを遅らせてはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "繰り返す意識消失を伴い心拍数14/分のような著明な徐脈を呈する場合は、循環が保たれている間でも次に行うべき治療は緊急ペーシングであり、恒久的ペースメーカ植込みまでの橋渡しとする。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "胸骨圧迫は心停止（無脈性）に対する処置であり、自発循環と血圧がある徐脈患者への第一選択ではない。カルディオバージョンは頻脈性不整脈に対する同期通電で、徐脈・完全房室ブロックには適応がない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "リドカインは心室性頻脈性不整脈の薬剤であり、徐脈では補充調律を抑制して心停止を招きうるため投与しない。アドレナリン静注単回は心停止用であり、徐脈では持続静注としてペーシングまでの橋渡しに用いる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "恒久的ペースメーカは、徐脈による明らかな症状を有する第2度・高度・第3度房室ブロックでクラスI適応であり、無症状の持続性第3度房室ブロックもクラスIIa適応である。覚醒時心室拍数40/分未満・心室停止3秒超が参考値となる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heart_sounds_splitting",
+      "title": "心音・Ⅱ音分裂",
+      "statements": [
+        {
+          "id": "C30",
+          "text": "Ⅱ音は大動脈弁閉鎖（Ⅱa）と肺動脈弁閉鎖（Ⅱp）からなり、通常はⅡaが先行し、吸気で右室駆出が長引いてⅡpが遅れるため分裂が広がる（生理的分裂）。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "完全左脚ブロックでは左室興奮・駆出が遅れてⅡaがⅡpより遅れるため、呼気時に分裂し吸気時に単一化する奇異性分裂（逆分裂）をきたす。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "心房中隔欠損症では右室容量負荷が呼吸周期を通じて持続するため、Ⅱ音は広く分裂したまま呼吸で変化しない固定性分裂を示す。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "肺動脈弁狭窄症や右脚ブロックではⅡpが遅れてⅡ音分裂が開大し、動脈管開存症・心室中隔欠損症は連続性雑音や全収縮期雑音が中心で奇異性分裂の代表的原因ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC11",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C34",
+          "text": "Ⅱ音亢進は肺高血圧などでⅡpが強くなる所見、Ⅲ音は心不全・容量負荷、Ⅳ音は心室コンプライアンス低下時の心房収縮音、心膜摩擦音は心膜炎の所見であり、完全房室ブロックに特徴的なのはⅠ音の大砲音である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC11"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "Wenckebach型 vs Mobitz II型",
+      "points": "前者はPR漸増後に脱落し房室結節レベルが多い。後者はPR一定で突然脱落しHis束下病変が多く完全ブロックへ進展しやすい。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "完全房室ブロック vs 房室解離一般",
+      "points": "完全ブロックでは心房拍＞心室拍で全P波が伝導しない。房室解離は補充調律加速などでも生じ、必ずしも伝導途絶を意味しない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "下壁梗塞の房室ブロック vs 前壁梗塞の房室ブロック",
+      "points": "下壁は房室結節虚血・迷走神経緊張で一過性が多い。前壁はHis-Purkinje壊死で重症・恒久的ペーシングを要しやすい。",
+      "sourceIds": [
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "心サルコイドーシス vs 肥大型心筋症",
+      "points": "サルコイドーシスは中隔基部病変で房室ブロックが高頻度。HCMは心室性不整脈・突然死が中心で完全ブロックの代表原因ではない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "WPW症候群 vs 房室ブロック",
+      "points": "WPWは副伝導路による早期興奮・頻拍。房室ブロックは正常伝導路の遅延・途絶で徐脈。両者の同時発生はまれ。",
+      "sourceIds": [
+        "SRC12"
+      ]
+    },
+    {
+      "topic": "大動脈弁狭窄症の失神 vs Adams-Stokes発作",
+      "points": "ASは労作時の固定心拍出量低下による失神。Adams-Stokesは安静時にも起こる一過性心室停止による数秒の意識消失。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "薬剤性徐脈 vs 一次性洞不全・房室ブロック",
+      "points": "薬剤開始後の発症ではまず被疑薬中止と経過観察。可逆的原因が明らかな例は恒久ペースメーカ適応から除く。",
+      "sourceIds": [
+        "SRC4",
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "ジソピラミド中止 vs 恒久ペースメーカ",
+      "points": "開始2週間後のふらつきとHolter異常では中止が先。必要不可欠な薬剤で徐脈が避けられない場合に植込みを考慮する。",
+      "sourceIds": [
+        "SRC4",
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "高カリウム血症 vs 他の電解質異常",
+      "points": "K高値はPR延長・P波消失・QRS増大・徐脈を来す。低CaはQT延長が中心で、Na・Cl・P異常は著明徐脈の直接原因として弱い。",
+      "sourceIds": [
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "アトロピン vs 緊急ペーシング",
+      "points": "アトロピンは房室結節レベル・迷走神経性に有効なことがある。完全ブロック・His束下では無効が多くペーシングを遅らせない。",
+      "sourceIds": [
+        "SRC10"
+      ]
+    },
+    {
+      "topic": "緊急ペーシング vs カルディオバージョン",
+      "points": "ペーシングは徐脈に脈を作る治療。カルディオバージョンは頻脈性不整脈への同期通電で徐脈には無効・不適。",
+      "sourceIds": [
+        "SRC10"
+      ]
+    },
+    {
+      "topic": "胸骨圧迫 vs ペーシング",
+      "points": "胸骨圧迫は無脈性心停止用。自発循環のある著明徐脈・失神では緊急ペーシングが次の一手。",
+      "sourceIds": [
+        "SRC10"
+      ]
+    },
+    {
+      "topic": "大砲音 vs cannon a wave",
+      "points": "大砲音は短いPR拍で大きくなるⅠ音。cannon a waveは閉じた三尖弁への右房収縮による頸静脈巨大a波。",
+      "sourceIds": [
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "奇異性分裂 vs 固定性分裂",
+      "points": "奇異性はⅡa遅延で呼気時分裂・吸気時単一化（完全左脚ブロック）。固定性は呼吸で変化しない広い分裂（心房中隔欠損）。",
+      "sourceIds": [
+        "SRC7",
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "Ⅱ音分裂開大 vs 奇異性分裂",
+      "points": "開大はⅡp遅延（右脚ブロック・肺動脈弁狭窄）で吸気時にさらに広がる。奇異性はⅡa遅延で順序が逆転する。",
+      "sourceIds": [
+        "SRC11",
+        "SRC9"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第112回（2018年）時点では不整脈非薬物治療ガイドラインは2011年改訂版が現行で、2018年改訂版は2019年3月29日発行である。房室ブロックへのペースメーカ適応の骨格（症候性第2度・高度・第3度はクラスI）は両版で共通する。",
+    "心臓サルコイドーシス診療ガイドラインはJCS 2016が第112回以前から存在し、房室ブロック頻度26〜67％、適応があればステロイド前にペースメーカ植込みという方針が示されていた。",
+    "急性冠症候群ガイドラインはJCS 2018（2019年Circulation Journal掲載）で、下壁梗塞に伴う房室ブロックの扱いは第112回当時のSTEMIガイドラインから大きく変わっていない。",
+    "第113回（2019年）・第115回（2021年）は不整脈非薬物治療ガイドライン2018年改訂版の時期に当たり、2021年3月にフォーカスアップデート版が出た。第116回（2022年）以降も徐脈ペーシング適応の基本は不変である。",
+    "第119回（2025年）時点では2024年3月発行のフォーカスアップデート版（不整脈治療）が追加されているが、症候性完全房室ブロックへの緊急ペーシングと恒久的ペースメーカという対応は変わっていない。",
+    "ACLS徐脈アルゴリズムでは2020年AHA改訂でアトロピン単回量が0.5mgから1mgに変更されたが、アトロピン無効時に経皮ペーシングやアドレナリン／ドパミン持続静注へ進む流れ自体は第112〜119回を通じて共通である。",
+    "ジソピラミド添付文書の禁忌（高度房室ブロック・高度洞房ブロック）と、PQ延長・QRS増大・QT延長・徐脈時の減量・中止という注意は第113回当時から一貫している。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "不整脈非薬物治療ガイドライン（2018年改訂版）",
+      "url": "https://www.j-circ.or.jp/cms/wp-content/uploads/2018/07/JCS2018_kurita_nogami.pdf",
+      "publisher": "日本循環器学会／日本不整脈心電学会",
+      "kind": "guideline",
+      "points": "房室ブロック・2枝3枝ブロック・洞不全・徐脈性AFへのペースメーカ適応表、症候性第2度・高度・第3度はクラスI、無症状持続性第3度はIIa、心室拍40/分未満・心室停止3秒超の参考値、可逆的原因の除外、交代性脚ブロック"
+    },
+    {
+      "id": "SRC2",
+      "title": "2016年版 心臓サルコイドーシスの診療ガイドライン（JCS 2016）",
+      "url": "https://www.j-circ.or.jp/cms/wp-content/uploads/2020/02/JCS2016_terasaki_h.pdf",
+      "publisher": "日本循環器学会ほか合同研究班",
+      "kind": "guideline",
+      "points": "房室ブロックは心臓サルコイドーシスの26〜67％、中隔基部菲薄化・肉芽腫・房室結節動脈虚血が機序、ステロイドで改善しうるが予測困難なため適応があればペースメーカ植込み後に免疫抑制開始、LVEF35％以下ではCRT検討"
+    },
+    {
+      "id": "SRC3",
+      "title": "JCS 2018 Guideline on Diagnosis and Treatment of Acute Coronary Syndrome",
+      "url": "https://www.jstage.jst.go.jp/article/circj/advpub/0/advpub_CJ-19-0133/_html/-char/ja",
+      "publisher": "日本循環器学会（Circulation Journal）",
+      "kind": "guideline",
+      "points": "急性冠症候群の診断・治療、急性心筋梗塞に合併する房室ブロックを含む不整脈合併症の管理"
+    },
+    {
+      "id": "SRC4",
+      "title": "医療用医薬品：ジソピラミド（添付文書情報）",
+      "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00070285",
+      "publisher": "KEGG（JAPIC添付文書）",
+      "kind": "official",
+      "points": "高度房室ブロック・高度洞房ブロックは禁忌、うっ血性心不全も禁忌、PQ延長・QRS幅増大・QT延長・徐脈・血圧低下で直ちに減量または中止、重大な副作用に房室ブロック・洞停止・失神・心不全悪化"
+    },
+    {
+      "id": "SRC5",
+      "title": "ERC心肺蘇生法ガイドライン2005 第7部 特殊状況における心停止（電解質異常）",
+      "url": "https://plaza.umin.ac.jp/GHDNet/erc/ERC-07.htm",
+      "publisher": "ヨーロッパ蘇生協議会（日本語訳）",
+      "kind": "guideline",
+      "points": "高カリウム血症の心電図変化はPR延長、P波平坦化・消失、テント状T波、QRS幅増大、徐脈、心停止へ進行。重症は6.5mmol/L以上。低Ca血症はQT延長・心ブロック"
+    },
+    {
+      "id": "SRC6",
+      "title": "Cannon Sounds",
+      "url": "https://www.jstage.jst.go.jp/article/circj/advpub/0/advpub_CJ-18-0311/_html/-char/en",
+      "publisher": "Circulation Journal",
+      "kind": "primary",
+      "points": "第3度房室ブロックでⅠ音強度が変動し短いPR間隔で最も大きくなる大砲音、心房収縮による過剰心音、P波とQRSの完全解離"
+    },
+    {
+      "id": "SRC7",
+      "title": "Audio: 左脚ブロックにおけるII音の分裂",
+      "url": "https://www.msdmanuals.com/ja-jp/professional/multimedia/audio/split_2nd_heart_sound_left_bundle_branch_block_ja",
+      "publisher": "MSDマニュアル プロフェッショナル版",
+      "kind": "official",
+      "points": "左脚ブロックでは大動脈弁閉鎖遅延により呼気時にP2-A2の奇異性分裂、吸気時に肺動脈弁閉鎖が遅れて単一化"
+    },
+    {
+      "id": "SRC8",
+      "title": "Audio: 心房中隔欠損症におけるII音の分裂",
+      "url": "https://www.msdmanuals.com/ja-jp/professional/multimedia/audio/split_2nd_heart_sound_atrial_septal_defect_ja",
+      "publisher": "MSDマニュアル プロフェッショナル版",
+      "kind": "official",
+      "points": "心房中隔欠損では呼気・吸気ともA2-P2の固定性分裂、右室血流増加が持続し呼吸性の肺動脈弁閉鎖遅延が消失"
+    },
+    {
+      "id": "SRC9",
+      "title": "Mechanisms of Fixed Splitting of the Second Heart Sound",
+      "url": "https://www.ahajournals.org/doi/10.1161/01.CIR.18.5.998",
+      "publisher": "Circulation（米国心臓協会）",
+      "kind": "primary",
+      "points": "心房中隔欠損の固定性分裂機序、完全右脚ブロックでは肺動脈弁閉鎖遅延で分裂開大、完全左脚ブロックでは大動脈・肺動脈弁閉鎖順序が逆転"
+    },
+    {
+      "id": "SRC10",
+      "title": "2020 Bradycardia algorithm review（AHA ACLS 2020徐脈アルゴリズム解説）",
+      "url": "https://acls-algorithms.com/bradycardia/",
+      "publisher": "ACLS-Algorithms.com",
+      "kind": "review",
+      "points": "症候性徐脈ではアトロピン1mg、無効なら経皮ペーシングおよび／またはドパミン・アドレナリン持続静注、経静脈ペーシング検討。原因として虚血・薬剤・電解質異常を評価"
+    },
+    {
+      "id": "SRC11",
+      "title": "心臓聴診の第一歩（Ⅱ音分裂の分類）",
+      "url": "https://primarycarelecture.com/wp-content/uploads/2024/04/20240530「心臓聴診の第一歩」の配布資料はこちらです.pdf",
+      "publisher": "Primary Care Lecture",
+      "kind": "review",
+      "points": "正常分裂・異常分裂（開大：右脚ブロック・肺高血圧）・奇異性分裂（左脚ブロック・大動脈弁狭窄）・固定性分裂（心房中隔欠損）の定義と呼吸性変化"
+    },
+    {
+      "id": "SRC12",
+      "title": "Coexistence of the Wolff-Parkinson-White Syndrome and Atrioventricular Nodal Block",
+      "url": "https://journal.chestnet.org/article/S0012-3692(16)40043-7/fulltext",
+      "publisher": "CHEST",
+      "kind": "primary",
+      "points": "WPW症候群と房室ブロックの同時発生はまれであること"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

@@ -1,0 +1,567 @@
+{
+  "conceptId": "acute-cholecystitis",
+  "nameJa": "急性胆嚢炎",
+  "nameEn": "Acute cholecystitis",
+  "questionIds": [
+    "medical-112-A-070",
+    "medical-113-A-042",
+    "medical-116-E-006",
+    "medical-116-E-029"
+  ],
+  "sections": [
+    {
+      "type": "diagnosis_criteria",
+      "title": "病態と診断基準（TG18）",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "急性胆嚢炎は、胆嚢頸部・胆嚢管への結石嵌頓などによる胆嚢内圧上昇と血流障害を背景に胆嚢壁に急性炎症が起こる病態で、胆石性が大半を占める。無石性は重症患者・外傷・熱傷などで起こりうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "Tokyo Guidelines 2018（TG18）の診断基準は、A局所炎症所見（Murphy徴候、右季肋部痛・圧痛・腫瘤）、B全身炎症所見（発熱、CRP上昇、白血球増加）、C急性胆嚢炎の画像所見の3項目からなる。A＋Bで疑診、A＋B＋Cで確診とする。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "Murphy徴候は、右季肋部を圧迫したまま深吸気させると炎症のある胆嚢が手に触れて痛みのため吸気が止まる所見で、急性胆嚢炎を示唆する。ただし単独では確定せず、発熱・白血球・CRPと画像を組み合わせる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "脂肪食後数時間で右上腹部痛・心窩部痛と嘔吐が出現し、発熱・白血球増加を伴って持続する経過は、胆嚢収縮で嵌頓した結石による急性胆嚢炎に合う。一過性の胆道痛（胆石発作）より痛みが長く、全身炎症を伴う点が異なる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "第116回E-029は、焼肉の5時間後に腹痛・嘔吐、37.8℃、白血球14,500、CRP 1.4 mg/dL、右上腹部圧迫下の深吸気で痛みのため呼吸が止まるMurphy徴候を呈し、総ビリルビン0.9 mg/dLと黄疸がない。TG18のA＋Bを満たし、CTの胆嚢所見（C）が加われば急性胆嚢炎の確診となる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "第112回A-070は、7時間の心窩部痛、38.5℃、右季肋部圧痛、白血球12,400、CRP 13 mg/dLで、肝酵素はほぼ正常範囲である。胆汁うっ滞より胆嚢の局所・全身炎症が主座であり、造影CTで胆嚢腫大・壁肥厚などが示されれば急性胆嚢炎である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "急性胆嚢炎では総ビリルビンやALP・γ-GTは正常〜軽度上昇にとどまることが多い。直接ビリルビン優位の明らかな黄疸と胆汁うっ滞酵素の著増があれば、総胆管結石・急性胆管炎の合併を考える。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "severity_imaging",
+      "title": "重症度判定と画像検査",
+      "statements": [
+        {
+          "id": "C8",
+          "text": "TG18重症度Grade III（重症）は臓器障害を伴うもの、Grade II（中等症）は白血球18,000/µL超、右季肋部の圧痛を伴う腫瘤触知、症状持続72時間超、壊疽性胆嚢炎・胆嚢周囲膿瘍・肝膿瘍・胆汁性腹膜炎・気腫性胆嚢炎などの著明な局所炎症のいずれかを伴うもの、どちらでもなければGrade I（軽症）である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "腹部超音波は迅速・非侵襲で、胆嚢腫大、壁肥厚、胆嚢結石、胆嚢周囲液体貯留、超音波Murphy徴候（プローブ圧迫での圧痛）を評価できるため、急性胆嚢炎疑いの初手として有用である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "造影CTは胆嚢腫大・壁肥厚・壁の造影増強、周囲脂肪織濃度上昇・液体貯留に加え、壊疽・穿孔・膿瘍などの合併症と、総胆管結石・胆管拡張の有無を評価するのに有用である。国試ではCT図で胆嚢の腫大・壁肥厚を読み取ることが診断の決め手になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "重症度は初診時で固定されず、輸液・抗菌薬への反応と臓器障害の有無で再評価する。改善しない場合は手術やドレナージなど感染源コントロールの要否を再検討する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "白血球・CRPの上昇は全身炎症の支持材料だが、単独では胆嚢炎と胆管炎を区別できない。黄疸・胆汁うっ滞酵素・胆管拡張の有無で主座が胆嚢か総胆管かを分ける。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "アミラーゼの軽度上昇は胆道閉塞でもみられうる。著明な上昇や膵腫大がなければ、治療の中心は膵炎治療ではなく胆嚢・胆道の感染源コントロールである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment_cholecystitis",
+      "title": "急性胆嚢炎の治療（胆嚢摘出術と胆嚢ドレナージ）",
+      "statements": [
+        {
+          "id": "C14",
+          "text": "急性胆嚢炎の初期治療は、絶食、輸液・電解質補正、鎮痛、早期の経験的抗菌薬投与と呼吸・循環管理である。ただし感染源である胆嚢自体への処置（摘出またはドレナージ）が根治・制御の柱になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "手術に耐えられる急性胆嚢炎では、早期の腹腔鏡下胆嚢摘出術が標準治療である。TG18では発症からの時間だけでなく全身状態と手術リスクで判断し、可能なら早期に行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "手術リスクが高い、または全身状態が悪く早期手術が困難な急性胆嚢炎では、経皮経肝胆嚢ドレナージ術（PTGBD）で胆嚢内の感染胆汁を排出し炎症を制御し、状態改善後に待機的胆嚢摘出を検討する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "第112回A-070で適切な処置が胆嚢摘出術と経皮経肝胆嚢ドレナージ術の2つであるのは、患者の手術耐容能に応じて根治的摘出とドレナージのどちらも急性胆嚢炎の感染源コントロールとして成立するためである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "結腸切除術は大腸癌など大腸病変の手術であり、急性胆嚢炎の治療ではない。イレウス管留置は腸閉塞の減圧処置であり、胆嚢の炎症・感染を制御しない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "内視鏡的乳頭括約筋切開術（EST）は総胆管結石を除去するための手技であり、胆嚢管嵌頓による急性胆嚢炎そのものの治療ではない。総胆管結石・胆管炎を合併する場合に意味を持つ。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "胆嚢ドレナージは胆嚢を排出する処置であり、総胆管閉塞による胆管炎では閉塞上流の胆汁を十分に排出できない。主座が総胆管なら胆道ドレナージ、主座が胆嚢なら胆嚢摘出・胆嚢ドレナージと使い分ける。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cholangitis_overlap_antithrombotic",
+      "title": "総胆管結石・急性胆管炎の合併と抗血小板薬下の処置選択",
+      "statements": [
+        {
+          "id": "C21",
+          "text": "急性胆管炎は総胆管結石などによる胆道閉塞に細菌感染が加わった病態で、TG18診断基準はA全身炎症・B胆汁うっ滞（黄疸、ALP・γ-GT・AST・ALT上昇）・C画像（胆道拡張、結石などの原因）の組み合わせで、A＋（BまたはC）で疑診、A＋B＋Cで確診とする。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "第113回A-042は、発熱・右季肋部痛に黄疸（総ビリルビン4.9 mg/dL、直接ビリルビン3.9 mg/dL）、AST 282 U/L、ALP 849 U/L、γ-GT 632 U/L、白血球15,300、CRP 10 mg/dLを伴う。胆嚢炎単独より総胆管結石による急性胆管炎が主座であり、まず閉塞胆道のドレナージが必要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "急性胆管炎治療の二本柱は抗菌薬と閉塞胆道のドレナージであり、ドレナージは内視鏡的胆道ドレナージ（ステント留置〈ERBD〉または経鼻胆道ドレナージ〈ENBD〉）が第一選択で、経皮経肝胆道ドレナージより優先される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "ESTは乳頭を切開するため出血リスクを伴う。冠動脈ステント留置後に抗血小板薬2剤を服用中の患者では、抗血小板薬の中止はステント血栓症の危険があり、継続下のESTは出血の危険があるため、まず切開を伴わない内視鏡的胆道ドレナージで減圧するのが適切である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC6",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "状態と出血リスクが許せばドレナージと同時にEST・結石除去まで行うのが望ましいが、不安定例や抗血栓療法下ではまずステント／チューブで減圧し、結石除去は二期的に行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "経皮経肝胆道ドレナージは内視鏡的ドレナージが不可能・不成功な場合の代替であり、肝穿刺を伴うため抗血小板薬2剤服用中では出血の面でも第一選択にならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "体外衝撃波結石破砕術（ESWL）は急性胆管炎の閉塞・感染を速やかに解除する処置ではなく、急性期にまず行う治療ではない。胆嚢摘出術だけでも総胆管閉塞は解除されない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "総胆管結石の除去・胆管炎の制御後は、胆嚢が残っていれば再発予防に腹腔鏡下胆嚢摘出術を検討する。ESGEはERCP後の早期（2週間以内）の胆嚢摘出を推奨する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "differential_signs",
+      "title": "鑑別疾患と身体診察所見の組合せ",
+      "statements": [
+        {
+          "id": "C29",
+          "text": "急性胆管炎は黄疸と胆汁うっ滞酵素上昇、胆管拡張を伴う点で急性胆嚢炎と異なり、治療は胆道ドレナージが中心になる。黄疸がなくMurphy徴候と胆嚢の画像所見が主体なら胆嚢炎である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "胆嚢腺筋症（腺筋腫症）はRokitansky-Aschoff洞を伴う胆嚢壁の良性肥厚で、通常は無症状で、超音波のコメットテール像やMRIの真珠の首飾り像が特徴である。発熱・白血球増加・Murphy徴候を伴う急性炎症の像とは異なる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "慢性胆嚢炎は繰り返す胆石発作と胆嚢壁の線維化・萎縮が中心で、発熱・白血球増加・CRP上昇などの全身炎症は通常伴わない。急性の発熱・炎症反応・Murphy徴候があれば急性胆嚢炎を考える。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "胆嚢捻転症は胆嚢が頸部で捻転して血流障害を来すまれな病態で、急性胆嚢炎に似た右上腹部痛を呈しうるが、頻度は低く、画像で胆嚢の位置異常・捻転所見が手がかりになる。典型的なMurphy徴候と炎症反応、胆嚢腫大・壁肥厚の像ではまず急性胆嚢炎である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "筋性防御は腹膜刺激症状で、急性膀胱炎の所見ではない。腹壁静脈怒張は門脈圧亢進など側副血行路の所見で腹部大動脈瘤の所見ではなく、下腹部腫瘤は尿管結石の所見ではなく、鼠径リンパ節腫大は停留精巣の所見ではない。組合せとして正しいのはMurphy徴候―急性胆嚢炎である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC11",
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C34",
+          "text": "Mirizzi症候群は胆嚢頸部・胆嚢管に嵌頓した結石が総肝管を外から圧迫して閉塞性黄疸・胆管炎を来すまれな病態で、通常の総胆管結石とは閉塞部位が異なる。黄疸を伴う胆道感染では鑑別に入るが頻度は低い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "Murphy徴候 vs 単なる右季肋部圧痛",
+      "points": "Murphy徴候は右季肋部を圧迫したまま深吸気させると痛みで吸気が止まる所見で、急性胆嚢炎を示唆する。圧痛のみより特異的だが、単独では確定せず発熱・炎症反応・画像と組み合わせる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC12"
+      ]
+    },
+    {
+      "topic": "急性胆嚢炎 vs 急性胆管炎",
+      "points": "胆嚢炎は胆嚢管嵌頓による胆嚢の炎症で黄疸は通常軽度、治療は胆嚢摘出・胆嚢ドレナージ。胆管炎は総胆管閉塞＋感染で黄疸・胆汁うっ滞酵素著増を伴い、治療は胆道ドレナージが中心。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "胆石発作 vs 急性胆嚢炎",
+      "points": "胆石発作は脂肪食後の右上腹部痛が数時間で軽快し発熱・炎症反応を伴わない。急性胆嚢炎は痛みが持続し発熱・白血球増加・CRP上昇とMurphy徴候を伴う。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "早期胆嚢摘出術 vs PTGBD",
+      "points": "手術に耐えられれば早期腹腔鏡下胆嚢摘出が標準。手術リスクが高い・全身状態が悪い場合はPTGBDで感染を制御し、改善後に待機的摘出を検討する。第112回では両方が適切な処置として正答になる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "胆嚢ドレナージ vs 胆道ドレナージ",
+      "points": "PTGBDは胆嚢内を排出する処置で急性胆嚢炎用。総胆管閉塞による胆管炎では胆管自体のドレナージ（内視鏡的が第一選択）が必要で、胆嚢ドレナージでは不十分。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "内視鏡的胆道ドレナージ vs EST",
+      "points": "胆道ドレナージ（ステント／ENBD）は切開を伴わず減圧できる。ESTは結石除去に有用だが切開部出血のリスクがあり、抗血小板薬2剤服用中ではまずドレナージのみが適切。",
+      "sourceIds": [
+        "SRC5",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "抗血小板薬継続 vs 中止",
+      "points": "冠動脈ステント留置後6か月の抗血小板薬2剤は、自己判断で中止するとステント血栓症の危険がある。出血リスクの高い手技を避け、切開を伴わないドレナージを選ぶことで両立させる。",
+      "sourceIds": [
+        "SRC6",
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "経皮経肝胆道ドレナージ vs 内視鏡的胆道ドレナージ",
+      "points": "内視鏡的ドレナージが第一選択で、経皮経肝法は内視鏡が不可能・不成功な場合の代替。肝穿刺を伴う経皮法は抗血小板薬服用中では出血面でも不利。",
+      "sourceIds": [
+        "SRC3",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "黄疸の有無による主座の判定",
+      "points": "総ビリルビン0.9 mg/dLで黄疸がなければ胆嚢炎、総ビリルビン4.9 mg/dL・直接優位でALP・γ-GT著増なら総胆管結石・胆管炎を主座と考える。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "急性胆嚢炎 vs 慢性胆嚢炎",
+      "points": "急性は発熱・白血球増加・CRP上昇・Murphy徴候を伴う急性炎症。慢性は繰り返す胆石発作と壁の線維化が中心で全身炎症を通常伴わない。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "急性胆嚢炎 vs 胆嚢腺筋症",
+      "points": "腺筋症はRokitansky-Aschoff洞を伴う良性壁肥厚で通常無症状、超音波コメットテール像が特徴。発熱・炎症反応・Murphy徴候を伴えば急性胆嚢炎。",
+      "sourceIds": [
+        "SRC8",
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "急性胆嚢炎 vs 胆嚢捻転症",
+      "points": "捻転症はまれで画像の位置異常・捻転所見が手がかり。典型的な炎症反応と胆嚢腫大・壁肥厚ではまず急性胆嚢炎を考える。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "筋性防御・腹壁静脈怒張などの組合せ",
+      "points": "筋性防御は腹膜刺激症状で急性膀胱炎ではない。腹壁静脈怒張は門脈圧亢進の側副血行路で腹部大動脈瘤ではない。正しい組合せはMurphy徴候―急性胆嚢炎。",
+      "sourceIds": [
+        "SRC11",
+        "SRC12"
+      ]
+    },
+    {
+      "topic": "ESWL vs 急性期ドレナージ",
+      "points": "ESWLは急性胆管炎の閉塞・感染を速やかに解除できず、急性期にまず行う治療ではない。まず抗菌薬と胆道ドレナージで減圧する。",
+      "sourceIds": [
+        "SRC5",
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "結腸切除・イレウス管 vs 胆嚢の感染源コントロール",
+      "points": "結腸切除は大腸病変の手術、イレウス管は腸閉塞の減圧処置で、いずれも胆嚢の炎症・感染を制御しない。急性胆嚢炎の処置は胆嚢摘出か胆嚢ドレナージ。",
+      "sourceIds": [
+        "SRC1",
+        "SRC11"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第112回（2018年）はTokyo Guidelines 2018（TG18）と急性胆管炎・胆嚢炎診療ガイドライン2018が刊行された年であり、診断基準（A局所炎症・B全身炎症・C画像）と重症度、早期腹腔鏡下胆嚢摘出と高リスク例でのPTGBDという枠組みが現在の前提になっている。",
+    "第113回（2019年）時点でも、総胆管結石による急性胆管炎では抗菌薬＋内視鏡的胆道ドレナージが中心で、抗血小板薬2剤服用中はESTの出血を避けて切開を伴わないドレナージをまず行う判断は当時も現在も変わらない。ESGEガイドライン（2019年）・ASGEガイドライン（2021年）でも内視鏡的ドレナージ優先と二期的結石除去の考え方が確認されている。",
+    "第116回（2022年）のMurphy徴候と急性胆嚢炎の組合せ、脂肪食後の腹痛・Murphy徴候・炎症反応から急性胆嚢炎を選ぶ出題は、TG18の診断基準に沿った古典的かつ現行の判断である。",
+    "早期胆嚢摘出の時期は、かつての発症72時間以内という目安から、TG18では全身状態と手術リスクで判断して可能な限り早期に行う考え方に整理されている。試験では時間の数値より、手術可能なら摘出、高リスクならドレナージという選択が問われる。",
+    "急性腹症診療ガイドラインは2015年初版から2025年第2版へ改訂されたが、身体診察所見（Murphy徴候、筋性防御など）を血液検査・画像と組み合わせて診断する骨格は期間を通じて共通している。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Tokyo Guidelines 2018: diagnostic criteria and severity grading of acute cholecystitis",
+      "url": "https://doi.org/10.1002/jhbp.515",
+      "publisher": "Journal of Hepato-Biliary-Pancreatic Sciences",
+      "kind": "guideline",
+      "points": "急性胆嚢炎のTG18診断基準（A局所炎症・B全身炎症・C画像、疑診・確診）、重症度Grade I-III、Murphy徴候、早期腹腔鏡下胆嚢摘出と高リスク例での胆嚢ドレナージ（PTGBD）"
+    },
+    {
+      "id": "SRC2",
+      "title": "Tokyo Guidelines 2018: diagnostic criteria and severity grading of acute cholangitis (Kiriyama et al., J Hepatobiliary Pancreat Sci 2018;25:17-30)",
+      "url": "https://doi.org/10.1002/jhbp.512",
+      "publisher": "Wiley / 日本肝胆膵外科学会",
+      "kind": "guideline",
+      "points": "急性胆管炎のTG18診断基準（A全身炎症・B胆汁うっ滞・C画像）と重症度Grade I-III、Charcot三徴の感度の低さ"
+    },
+    {
+      "id": "SRC3",
+      "title": "Tokyo Guidelines 2018: initial management of acute biliary infection and flowchart for acute cholangitis (Miura et al., J Hepatobiliary Pancreat Sci 2018;25:31-40)",
+      "url": "https://www.pure.ed.ac.uk/ws/portalfiles/portal/44602213/Miura_et_al_2017_Journal_of_Hepato_Biliary_Pancreatic_Sciences.pdf",
+      "publisher": "University of Edinburgh Research Explorer（著者原稿PDF）",
+      "kind": "guideline",
+      "points": "急性胆道感染の初期治療（輸液・抗菌薬・呼吸循環管理）と重症度別ドレナージ時期、胆嚢炎・胆管炎のフローチャート"
+    },
+    {
+      "id": "SRC4",
+      "title": "急性胆管炎フローチャート（急性胆道炎診療ガイドライン）",
+      "url": "https://www.jshbps.jp/uploads/files/en/tg18/wm3.pdf",
+      "publisher": "日本肝胆膵外科学会",
+      "kind": "guideline",
+      "points": "急性胆管炎の治療は胆管ドレナージと抗菌薬が二本柱で、中等症・重症では早期・緊急ドレナージを行う"
+    },
+    {
+      "id": "SRC5",
+      "title": "Endoscopic management of common bile duct stones: ESGE guideline (Endoscopy 2019;51:472-491)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov:443/30943551/",
+      "publisher": "PubMed / ESGE",
+      "kind": "guideline",
+      "points": "総胆管結石は除去が原則、TG18重症度別ドレナージ時期、ERCP後2週間以内の胆嚢摘出"
+    },
+    {
+      "id": "SRC6",
+      "title": "ASGE guideline on the management of cholangitis (Gastrointest Endosc 2021;94:207-221)",
+      "url": "https://www.asge.org/home/resources/publications/guidelines/asge-guideline-on-the-management-of-cholangitis",
+      "publisher": "American Society for Gastrointestinal Endoscopy",
+      "kind": "guideline",
+      "points": "経皮的より内視鏡的ドレナージを優先、48時間以内のERCP、可能なら乳頭切開・結石除去の併施、不安定例は減圧のみ"
+    },
+    {
+      "id": "SRC7",
+      "title": "Diagnosis and treatment of common bile duct stones（胆道 2023）",
+      "url": "https://www.jstage.jst.go.jp/article/tando/37/1/37_22/_article/-char/en",
+      "publisher": "J-STAGE / 日本胆道学会",
+      "kind": "review",
+      "points": "総胆管結石は胆管炎・胆石性膵炎を起こしうる、EUSは小結石に感度が高い、ERCP＋ESTが標準治療"
+    },
+    {
+      "id": "SRC8",
+      "title": "Gallbladder adenomyomatosis: Diagnosis and management (J Visc Surg 2017;154:345-353)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28844704/",
+      "publisher": "PubMed",
+      "kind": "review",
+      "points": "胆嚢腺筋腫症はRokitansky-Aschoff洞を伴う良性病変で通常無症状、超音波コメットテール像・MRI真珠の首飾り像、有症状は胆嚢摘出、無症状は診断確実なら手術不要"
+    },
+    {
+      "id": "SRC9",
+      "title": "Safety and effectiveness of endoscopic biliary decompression by plastic stent vs nasobiliary drainage in acute suppurative cholangitis (Gastrointest Endosc 2008;68:1076-1080)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18635173/",
+      "publisher": "PubMed",
+      "kind": "primary",
+      "points": "急性化膿性胆管炎に対するENBDとERBDはいずれも一時的ドレナージとして有効、原因の大半は総胆管結石"
+    },
+    {
+      "id": "SRC10",
+      "title": "The Current Approach to the Diagnosis and Classification of Mirizzi Syndrome (Diagnostics 2021;11:1660)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8465817/",
+      "publisher": "PMC",
+      "kind": "review",
+      "points": "Mirizzi症候群は胆嚢頸部・胆嚢管の嵌頓結石による総肝管外圧迫で閉塞性黄疸・胆管炎を来し、瘻孔形成も起こる"
+    },
+    {
+      "id": "SRC11",
+      "title": "急性腹症診療ガイドライン2025 第2版（前付け・改訂にあたって）",
+      "url": "https://www.jsum.or.jp/uploads_files/guideline/shindankijun/kyuuseihukusyou2025/kyuuseihukusyou2025_maeduke.pdf",
+      "publisher": "日本腹部救急医学会ほか / 日本超音波医学会",
+      "kind": "guideline",
+      "points": "2015年初版から2025年第2版への改訂、急性腹症の診断と初期対応に焦点を当てた日本のガイドラインであること"
+    },
+    {
+      "id": "SRC12",
+      "title": "Abdominal & Digestive Signs — Clinical Signs Guide",
+      "url": "https://www.medicalvideos.com/clinical-signs/system/gi/",
+      "publisher": "MedicalVideos.com",
+      "kind": "review",
+      "points": "Murphy徴候は急性胆嚢炎に関連する徴候であることなど、腹部身体所見と疾患の対応"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

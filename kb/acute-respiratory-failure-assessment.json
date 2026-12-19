@@ -1,0 +1,510 @@
+{
+  "conceptId": "acute-respiratory-failure-assessment",
+  "nameJa": "急性呼吸不全の評価・労作時低酸素",
+  "nameEn": "Assessment of acute respiratory failure and exertional hypoxemia",
+  "questionIds": [
+    "medical-111-G-068",
+    "medical-115-F-039"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "低酸素血症性（I型）呼吸不全は、室内気・海面での動脈血酸素分圧PaO2が60 Torr未満となるガス交換障害であり、PaCO2は正常または低下している。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "高炭酸ガス血症性（II型）呼吸不全は、PaCO2が45 Torrを超える換気不全を特徴とし、室内気では低酸素血症を伴うことが多い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "ARDSはBerlin定義により、既知の誘因または呼吸器症状の新規・悪化から1週間以内の発症、両側陰影、心不全や体液過剰では説明できない呼吸不全、PEEPまたはCPAP 5 cmH2O以上でのPaO2/FiO2 300 mmHg以下をすべて満たすものと定義される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "Berlin定義の重症度はPaO2/FiO2比により、軽症は200 mmHg超300 mmHg以下、中等症は100 mmHg超200 mmHg以下、重症は100 mmHg以下に分類される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "2024年のグローバル定義はBerlin定義を拡張し、流量30 L/分以上の高流量鼻カニュラ酸素療法下の非挿管患者を含め、SpO2が97%以下の場合のSpO2/FiO2 315以下を低酸素血症の基準として認めた。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態生理",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "低酸素血症の機序は、換気血流比不均等、右左シャント、拡散障害、肺胞低換気、吸入気酸素分圧低下の5つに大別される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "換気血流比不均等は低酸素血症の最も一般的な機序であり、肺炎、肺水腫、ARDS、肺塞栓などで生じる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "シャントは換気されない肺胞を血流が通過するため、吸入酸素濃度を上げてもPaO2が上がりにくい酸素不応性の低酸素血症をきたす。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "肺胞が滲出液や浮腫液で満たされて換気肺が減少すると、肺コンプライアンスは低下し、同じ一回換気量でも高い圧が必要になる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "ARDSでは肺血管透過性の亢進による肺水腫と重力依存性の無気肺により機能的肺容量が縮小し、残存する換気肺のみでガス交換が行われる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "労作時には酸素消費量の増加と混合静脈血酸素分圧の低下により、安静時には軽度にとどまるガス交換障害でもPaO2が大きく低下しうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "間質性肺疾患では労作時に換気血流比不均等に加えて拡散制限の寄与が増大し、A-aDO2に占める拡散成分は安静時の約19%から労作時の約40%へ増加する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "酸素-ヘモグロビン解離曲線はS字状で、PaO2 60 Torr付近が肩にあたり、それ以下ではPaO2のわずかな低下でSpO2が急峻に低下する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症状",
+      "statements": [
+        {
+          "id": "C14",
+          "text": "急性低酸素血症では呼吸困難、頻呼吸、頻脈、チアノーゼ、意識障害などがみられ、重症化すると臓器障害へ進展する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "労作時呼吸困難は、安静時には代償されていても労作時の酸素需要増加で顕在化するため、安静時のSpO2だけでは見逃されうる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "6分間歩行試験では歩行距離とともに呼吸困難と下肢疲労をBorgスケールで評価し、運動耐容能の制限因子を把握する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断・評価",
+      "statements": [
+        {
+          "id": "C17",
+          "text": "動脈血ガス分析は呼吸不全の診断の基準となる検査であり、PaO2、PaCO2、pH、HCO3-を同時に評価してI型とII型を区別する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "肺胞気-動脈血酸素分圧較差A-aDO2は、肺胞気式で計算した肺胞気酸素分圧から実測のPaO2を引いた値で、健康成人でも年齢とともに開大する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "A-aDO2が正常な低酸素血症は肺胞低換気や低吸入酸素が原因であり、開大していれば換気血流比不均等、シャント、拡散障害のいずれかを示唆する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "リザーバー付マスク6 L/分酸素投与下でPaO2 63 Torrの症例では、FiO2を0.4と保守的に見積もってもA-aDO2は約180 Torrと著明に開大し、肺内病変による低酸素血症を示唆する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "PaO2/FiO2比は酸素投与量を補正した酸素化の指標であり、ARDSの重症度分類に用いられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "6分間歩行試験は平坦な30 mの直線路を6分間歩行する亜最大運動負荷試験で、歩行距離とSpO2の最低値を記録する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "6分間歩行試験における有意な労作時低酸素は、SpO2が安静時から4%以上低下すること、または最低SpO2が88%以下になることとされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "酸素-ヘモグロビン解離曲線の対応から、SpO2 94%はPaO2約76 Torr、SpO2 88%はPaO2約55 Torrに相当する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C25",
+          "text": "ARDSの人工呼吸管理では、予測体重あたり一回換気量6 mL/kg、プラトー圧30 cmH2O以下を目標とする肺保護換気が標準である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "低一回換気量換気はARMA試験で死亡率を39.8%から31.0%に低下させ、人工呼吸器離脱日数も増加させた。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "急性期の酸素投与は目標SpO2 94〜98%を目安に処方し、高炭酸ガス性呼吸不全のリスクがある患者では88〜92%を目標とする。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "ATSガイドラインは、COPDまたは間質性肺疾患で重度の安静時低酸素血症（PaO2 55 mmHg以下またはSpO2 88%以下）がある場合、15時間/日以上の長期酸素療法を強く推奨する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "間質性肺疾患で重度の労作時低酸素血症がある場合、ATSガイドラインは携帯用酸素の使用を条件付きで推奨する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prognosis",
+      "title": "予後",
+      "statements": [
+        {
+          "id": "C30",
+          "text": "6分間歩行距離の低下と労作時低酸素は、慢性呼吸器疾患における入院および死亡リスクの上昇と関連する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "Berlin定義の導出コホートでは、ARDSの重症度が上がるほど死亡率が高く、軽症27%、中等症32%、重症45%であった。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "I型はPaO2 60 Torr未満でPaCO2は正常または低下し、酸素化の失敗である。II型はPaCO2 45 Torr超の高炭酸ガス血症を伴い、換気ポンプの失敗である。両者が合併することもある。",
+      "sourceIds": [
+        "SRC7",
+        "SRC10"
+      ],
+      "topic": "I型呼吸不全 vs II型呼吸不全"
+    },
+    {
+      "points": "ARDSは透過性亢進による非心原性肺水腫で、Berlin定義では心不全や体液過剰では説明できないことが要件である。心原性肺水腫は静水圧上昇によるもので、心機能評価やBNPなどが鑑別に用いられる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "ARDS vs 心原性肺水腫"
+    },
+    {
+      "points": "肺炎は感染による肺胞の炎症性充満で、発熱・白血球増多・膿性痰を伴い、抗菌薬が治療の中心となる。ARDSは肺傷害に対するびまん性炎症反応で、肺炎がARDSの誘因になることもある。",
+      "sourceIds": [
+        "SRC1",
+        "SRC11"
+      ],
+      "topic": "ARDS vs 細菌性肺炎（院内肺炎）"
+    },
+    {
+      "points": "シャントは換気ゼロの肺胞への血流で、酸素投与でもPaO2が上がりにくい。換気血流比不均等は換気と血流の比のばらつきで、酸素投与でPaO2は改善しやすい。両者ともA-aDO2を開大させる。",
+      "sourceIds": [
+        "SRC7"
+      ],
+      "topic": "シャント vs 換気血流比不均等"
+    },
+    {
+      "points": "拡散障害は肺胞-毛細血管膜の肥厚や面積減少による酸素移動の遅れで、安静時より労作時に顕在化する。シャントは血流が換気肺胞を迂回するもので、安静時から酸素不応性の低酸素血症をきたす。",
+      "sourceIds": [
+        "SRC7",
+        "SRC8"
+      ],
+      "topic": "拡散障害 vs シャント"
+    },
+    {
+      "points": "安静時低酸素は安静時の動脈血ガスまたはSpO2で捉えられる。労作時低酸素は安静時には正常範囲でも運動でSpO2が低下するもので、6分間歩行試験などで評価し、携帯用酸素の適応判断に用いられる。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5"
+      ],
+      "topic": "安静時低酸素 vs 労作時低酸素"
+    },
+    {
+      "points": "SpO2はパルスオキシメータによるヘモグロビン酸素飽和度の推定値で、PaO2は動脈血中の酸素分圧である。両者は解離曲線で結ばれるが非線形であり、SpO2 94%はPaO2約76 Torr、SpO2 88%は約55 Torrに相当する。",
+      "sourceIds": [
+        "SRC10"
+      ],
+      "topic": "SpO2 vs PaO2"
+    },
+    {
+      "points": "A-aDO2が正常な低酸素血症は肺胞低換気または低吸入酸素による。A-aDO2が開大する低酸素血症は換気血流比不均等、シャント、拡散障害による肺内病変を示唆する。",
+      "sourceIds": [
+        "SRC7"
+      ],
+      "topic": "A-aDO2正常 vs A-aDO2開大"
+    },
+    {
+      "points": "Berlin定義は挿管下でPEEP 5 cmH2O以上を前提とする。2024年グローバル定義は高流量鼻カニュラ下の非挿管ARDS、SpO2/FiO2比、超音波による画像基準を追加し、資源制限下ではPEEP要件を不要とした。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "Berlin定義 vs 2024年グローバル定義"
+    },
+    {
+      "points": "6分間歩行試験は日常動作に近い亜最大負荷の野外試験で、歩行距離と労作時低酸素を評価する。CPETは漸増負荷で最大酸素摂取量や換気効率を定量する検査室試験で、労作時呼吸困難の原因鑑別に有用である。",
+      "sourceIds": [
+        "SRC4",
+        "SRC8"
+      ],
+      "topic": "6分間歩行試験 vs 心肺運動負荷試験（CPET）"
+    },
+    {
+      "points": "急性呼吸不全は数時間から数日で発症し、pHが乱れる。慢性呼吸不全は数週間から数か月かけて進行し、腎による代償でHCO3-が上昇しpHは保たれることが多い。",
+      "sourceIds": [
+        "SRC7",
+        "SRC10"
+      ],
+      "topic": "急性呼吸不全 vs 慢性呼吸不全"
+    },
+    {
+      "points": "COPDでは動的過膨張と換気血流比不均等が主因となることが多い。間質性肺疾患では拡散制限と換気血流比不均等が主因で、労作時のSpO2低下が大きく、携帯用酸素の適応となることが多い。",
+      "sourceIds": [
+        "SRC5",
+        "SRC8"
+      ],
+      "topic": "COPDの労作時低酸素 vs 間質性肺疾患の労作時低酸素"
+    },
+    {
+      "points": "多くの急性期患者では目標SpO2 94〜98%が推奨される。高炭酸ガス性呼吸不全のリスクがある患者では過剰酸素によるCO2蓄積を避けるため88〜92%を目標とする。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "酸素目標94〜98% vs 88〜92%"
+    },
+    {
+      "points": "肺コンプライアンス低下は肺の膨らみにくさで、肺胞充満・無気肺・線維化で生じ、プラトー圧上昇をきたす。気道抵抗上昇は気道の狭窄によるもので、喘息やCOPDでみられ、ピーク圧上昇をきたす。",
+      "sourceIds": [
+        "SRC3",
+        "SRC7"
+      ],
+      "topic": "肺コンプライアンス低下 vs 気道抵抗上昇"
+    }
+  ],
+  "eraConsiderations": [
+    "ARDSの定義は1994年のAECC定義から2012年のBerlin定義へ、さらに2024年のグローバル定義へと改訂され、非挿管患者やSpO2/FiO2比が取り込まれた。",
+    "6分間歩行試験の標準手順は2002年のATS声明から2014年のERS/ATS技術標準へ更新され、30 m路・2回実施・最小重要差30 mなどが整理された。",
+    "ARDSの人工呼吸管理は2000年のARMA試験以降、低一回換気量（6 mL/kg予測体重）とプラトー圧30 cmH2O以下が標準となった。",
+    "酸素療法の目標値はBTS 2017ガイドラインで94〜98%と88〜92%に整理され、ATS 2020在宅酸素ガイドラインで長期酸素療法の適応（PaO2 55 mmHg以下またはSpO2 88%以下）が示された。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Acute respiratory distress syndrome: the Berlin definition",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22797452/",
+      "publisher": "JAMA (ARDS Definition Task Force)",
+      "kind": "primary",
+      "points": "Berlin定義の4要件とPaO2/FiO2による重症度分類（軽症・中等症・重症）、重症度別死亡率"
+    },
+    {
+      "id": "SRC2",
+      "title": "A new global definition of acute respiratory distress syndrome",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37487152/",
+      "publisher": "American Journal of Respiratory and Critical Care Medicine",
+      "kind": "guideline",
+      "points": "2024年グローバル定義：高流量鼻カニュラ下の非挿管ARDS、SpO2/FiO2 315以下、超音波による画像基準"
+    },
+    {
+      "id": "SRC3",
+      "title": "Ventilation with lower tidal volumes as compared with traditional tidal volumes for acute lung injury and the acute respiratory distress syndrome",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10793162/",
+      "publisher": "New England Journal of Medicine (ARDSNet ARMA trial)",
+      "kind": "primary",
+      "points": "低一回換気量6 mL/kg予測体重・プラトー圧30 cmH2O以下による死亡率低下（39.8%から31.0%）"
+    },
+    {
+      "id": "SRC4",
+      "title": "An official European Respiratory Society/American Thoracic Society technical standard: field walking tests in chronic respiratory disease",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25359355/",
+      "publisher": "European Respiratory Journal",
+      "kind": "guideline",
+      "points": "6分間歩行試験の標準手順（30 m路、2回実施）、歩行距離と予後の関連、最小重要差30 m"
+    },
+    {
+      "id": "SRC5",
+      "title": "Home oxygen therapy for adults with chronic lung disease. An official American Thoracic Society clinical practice guideline",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7667898/",
+      "publisher": "American Journal of Respiratory and Critical Care Medicine",
+      "kind": "guideline",
+      "points": "重度低酸素血症（PaO2 55 mmHg以下またはSpO2 88%以下）での長期酸素療法、労作時低酸素での携帯用酸素の推奨"
+    },
+    {
+      "id": "SRC6",
+      "title": "British Thoracic Society guideline for oxygen use in adults in healthcare and emergency settings",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5531304/",
+      "publisher": "Thorax / BMJ Open Respiratory Research",
+      "kind": "guideline",
+      "points": "酸素の目標SpO2 94〜98%、高炭酸ガス性呼吸不全リスクのある患者では88〜92%"
+    },
+    {
+      "id": "SRC7",
+      "title": "Mechanisms of hypoxemia",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5234199/",
+      "publisher": "Lung India",
+      "kind": "review",
+      "points": "低酸素血症の5機序、A-aDO2の解釈、V/Qミスマッチ・シャント・拡散障害の区別"
+    },
+    {
+      "id": "SRC8",
+      "title": "Exertional dyspnoea in interstitial lung diseases: the clinical utility of cardiopulmonary exercise testing",
+      "url": "https://publications.ersnet.org/content/errev/26/143/160099",
+      "publisher": "European Respiratory Review",
+      "kind": "review",
+      "points": "間質性肺疾患の労作時ガス交換障害：V/Qミスマッチと拡散制限、労作時の拡散成分の増大（約40%）"
+    },
+    {
+      "id": "SRC9",
+      "title": "Shorter walk test durations to detect ambulatory oxygen desaturation in interstitial lung disease: an observational cohort study",
+      "url": "https://publications.ersnet.org/content/erjor/11/3/00891-2024",
+      "publisher": "European Respiratory Journal Open Research (European Respiratory Society)",
+      "kind": "primary",
+      "points": "労作時低酸素の基準：BTS SpO2 90%未満、ATS SpO2 88%以下、6分間歩行試験での検出"
+    },
+    {
+      "id": "SRC10",
+      "title": "Physiology, oxyhemoglobin dissociation curve",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK499818/",
+      "publisher": "StatPearls (NCBI Bookshelf)",
+      "kind": "review",
+      "points": "酸素-ヘモグロビン解離曲線のS字状の形、P50約27 mmHg、PaO2 60 Torrで飽和度約90%、曲線のシフト因子"
+    },
+    {
+      "id": "SRC11",
+      "title": "Management of adults with hospital-acquired and ventilator-associated pneumonia: 2016 clinical practice guidelines by the Infectious Diseases Society of America and the American Thoracic Society",
+      "url": "https://doi.org/10.1093/cid/ciw353",
+      "publisher": "Clinical Infectious Diseases",
+      "kind": "guideline",
+      "points": "院内肺炎の定義（新規浸潤影＋発熱・白血球増多・酸素化低下）、入院48時間以降の発症、7日間の抗菌薬治療期間"
+    }
+  ],
+  "researchedBy": "Muse survey (wave36)",
+  "researchedAt": "",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

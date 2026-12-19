@@ -1,0 +1,529 @@
+{
+  "conceptId": "atrial-fibrillation-diagnosis",
+  "nameJa": "心房細動の診断・心電図",
+  "nameEn": "Atrial Fibrillation: Diagnosis and Electrocardiogram",
+  "questionIds": [
+    "medical-111-F-010",
+    "medical-111-H-002",
+    "medical-111-I-065",
+    "medical-112-A-059",
+    "medical-116-A-061"
+  ],
+  "sections": [
+    {
+      "type": "definition_ecg",
+      "title": "定義・心電図診断",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "心房細動は心房の無秩序な電気的興奮により有効な心房収縮が失われる上室性不整脈で、診断確定には心電図による記録が必要である。脈の不整やウェアラブル通知だけでは確定しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "心電図の核は、明瞭で反復するP波がなく、房室伝導が保たれている限りRR間隔が不規則（絶対性不整脈、irregularly irregular）であることである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "ESC 2024では12誘導・複数誘導・単誘導いずれかの心電図で臨床的心房細動を確認することが推奨され、単誘導等では30秒以上の記録が従来の目安とされてきた。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "P波の代わりに細動波（f波）がみられることがあるが、振幅は粗大なものからほぼ平坦なものまで幅があり、f波が見えないことだけで心房細動は否定できない。II誘導とV1で比較的見やすい。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "QRSは通常狭い。QRSが広い場合は脚ブロック、変行伝導、副伝導路伝導、心室由来調律などを別に考える必要があり、広いこと自体は心房細動を否定しない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "心室応答は速いことも、正常範囲のことも、遅いこともある。心拍数だけで心房細動かどうかは決まらず、P波の有無とRRの不規則性で判定する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "心房細動中に心室調律が遅く規則的であれば、房室ブロック合併や房室結節遮断薬の影響を疑う。RR不整が消えても心房細動が治ったとは限らない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "発作性心房細動は通常7日以内に自然停止する型で、受診時に洞調律に戻っていれば通常心電図は正常でありうる。疑いが強ければホルター心電図等の長時間記録で発作を捉える。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "physical_exam",
+      "title": "身体所見・脈拍欠損・頸静脈波",
+      "statements": [
+        {
+          "id": "C9",
+          "text": "触診では間隔も強さも不規則な脈（絶対性不整脈）を触れる。短いRR間隔の拍動は心室充満が不十分で1回拍出量が小さく、橈骨動脈まで脈波として届かないことがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "そのため心尖部で聴取・触知する心拍数より末梢の脈拍数が少なくなる脈拍欠損（pulse deficit）が生じ、心拍数と脈拍数が一致しにくい。とくに頻脈時に目立つ。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "心音ではI音の強さが拍ごとに変動し、心房収縮によるIV音は消失する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "頸静脈波のa波は右房収縮による収縮前期の陽性波である。心房細動では有効な心房収縮がないためa波が消失する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "頸静脈波はa波・c波・v波の陽性波とx下降・y下降からなる。a波消失は心房細動、巨大a波は肺高血圧・三尖弁狭窄・右房内腫瘤など右房収縮への抵抗、大砲a波は房室解離で心房が閉じた三尖弁に逆らって収縮するときにみられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "房室解離・完全房室ブロックでは心房と心室が独立して収縮するため、a波は消失せず、タイミングにより大砲a波として間欠的に大きくなる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "differential_ecg",
+      "title": "心電図鑑別",
+      "statements": [
+        {
+          "id": "C15",
+          "text": "心房粗動は右房の大リエントリーによる規則的な鋸歯状F波（心房レート約250〜350/分、典型的には約300/分）を示し、II・III・aVFで目立つ。固定した伝導比では心室調律は規則的になる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "心房粗動で心房レート約300/分なら、2:1伝導で心室約150/分、4:1伝導で約75/分となり、脈拍は規則的で心拍数と一致する。伝導比が変動すると不規則になりうるが、規則的なF波の存在が心房細動との違いである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "心房頻拍は組織化した心房興奮で、洞性とは異なる形の明瞭なP波を伴う。P波が見える点が心房細動と異なる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "心房性期外収縮は早期に現れる異所性P波とそれに続く通常狭いQRSが単発で入り、基礎調律のP波は保たれる。持続する絶対性不整脈ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "I度房室ブロックはPR間隔が200msを超えるが全てのP波がQRSに伝導する1:1伝導で、調律は規則的であり脈拍欠損は生じない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "完全房室ブロックはP波とQRSが完全に解離し、心房レートより遅い規則的な補充調律（接合部40〜60/分、心室20〜40/分程度）になる。心室調律自体は規則的で、脈は遅く規則的である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "完全左脚ブロックはQRS幅120ms以上の広いQRSと左脚ブロック型形態を示す伝導障害であり、それ自体は調律の不規則性やP波消失を意味しない。調律診断とQRS形態診断は分けて読む。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "発作性上室性頻拍は突然発症・突然停止する規則的な頻脈で、通常QRSは狭くP波はQRSに隠れるか逆行性にみえる。脈がバラバラに乱れる点が心房細動と異なる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "心室頻拍は心室由来の幅広いQRSが100/分超で3拍以上続く頻脈で、通常は規則的である。動悸が不規則に乱れる訴えとは合いにくい。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "心室細動は識別可能なP波・QRS・T波のない混沌とした波形で、有効な心拍出がなく無脈性心停止の調律である。会話しながら受診できる状態や、脈拍96/分の不整とは両立しない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC11"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical_context",
+      "title": "臨床像・背景・合併症",
+      "statements": [
+        {
+          "id": "C25",
+          "text": "症状は動悸、息切れ、胸部不快感、めまい、易疲労感など様々で、無症状のことも多い。発作性では突然始まる不規則で速い動悸が数分で自然に治まることがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "入浴・飲酒・睡眠不足・感染・甲状腺機能亢進などは発作の誘因になりうるが、誘因の存在だけで診断は確定せず、心電図記録が要る。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "心房細動では左心耳などに血栓ができやすく、心原性脳塞栓症の主要原因になる。片麻痺と意識障害に不整脈を伴えば、まず心房細動による心原性塞栓を疑う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "心房中隔欠損では右心系の容量負荷と心房リモデリングにより心房細動・粗動を合併しやすく、成人期に閉鎖術を受けた例では術後も新規心房細動が生じうる。とくに40歳以上での外科的閉鎖例でリスクが残る。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "高齢、高血圧、心不全、弁膜症、虚血性心疾患、糖尿病、肥満、睡眠時無呼吸、甲状腺機能亢進などが心房細動の背景・危険因子になる。診断後は心エコーや甲状腺機能等で背景を評価する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "単発の心房性期外収縮は脈が欠ける自覚の原因になりうるが、持続してバラバラに速く乱れる動悸は、期外収縮単独より発作性心房細動を考える。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "脳梗塞後の心電図診断では、意識障害があっても脈拍が触知でき不整であれば心室細動ではなく、P波消失とRR不整を示す心房細動が心原性塞栓の原因として最も合う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "診断の読み方は、まず調律の規則性、次にP波・F波・f波の有無、次にQRS幅と心室レートの順で進めると、心房細動・粗動・房室ブロック・上室頻拍・心室性調律を切り分けやすい。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC7"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "心房細動 vs 心房粗動",
+      "points": "細動はP波なし・f波・RR絶対不整。粗動は規則的鋸歯状F波約300/分で、固定伝導比なら心室調律は規則的（4:1で約75/分）。",
+      "sourceIds": [
+        "SRC3",
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "心房細動 vs 心房頻拍",
+      "points": "頻拍は明瞭な異所性P波を伴う組織化した心房興奮。細動は明瞭なP波がない。",
+      "sourceIds": [
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "心房細動 vs 心房性期外収縮",
+      "points": "期外収縮は早期異所性P波が単発で入るだけ。細動は持続する絶対性不整脈。",
+      "sourceIds": [
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "心房細動 vs I度房室ブロック",
+      "points": "I度はPR>200msでも1:1伝導で規則的、脈拍欠損なし。細動はP波消失とRR不整で脈拍欠損を生じる。",
+      "sourceIds": [
+        "SRC5",
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "心房細動 vs 完全房室ブロック",
+      "points": "完全ブロックはP波とQRS解離、遅く規則的な補充調律、大砲a波。細動はa波消失、RR不整。",
+      "sourceIds": [
+        "SRC6",
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "脈拍欠損の有無",
+      "points": "細動では短RR拍の拍出が弱く末梢脈に届かず心拍数>脈拍数。規則的調律（I度・完全ブロック・4:1粗動・心房頻拍）では一致しやすい。",
+      "sourceIds": [
+        "SRC5",
+        "SRC7",
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "頸静脈a波消失 vs 巨大a波",
+      "points": "消失は心房収縮のない心房細動。巨大a波は肺高血圧・三尖弁狭窄・右房内腫瘤など右房収縮への抵抗。",
+      "sourceIds": [
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "頸静脈a波消失 vs 大砲a波",
+      "points": "大砲a波は房室解離で閉じた三尖弁に逆らう心房収縮。消失は心房細動。左房粘液腫は右房収縮を直接妨げずa波消失の典型原因ではない。",
+      "sourceIds": [
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "発作性心房細動 vs 発作性上室性頻拍",
+      "points": "どちらも突然発症・停止しうるが、細動は脈が不規則に乱れ、PSVTは規則的な頻脈。",
+      "sourceIds": [
+        "SRC3",
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "発作性心房細動 vs 上室性期外収縮",
+      "points": "期外収縮は一瞬脈が欠ける・飛ぶ感覚。数分持続してバラバラに速い動悸は発作性心房細動。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "心房細動 vs 心室頻拍",
+      "points": "VTは幅広QRSの規則的頻脈（100/分超、3拍以上）。細動は通常狭いQRSでRR絶対不整。",
+      "sourceIds": [
+        "SRC4",
+        "SRC10"
+      ]
+    },
+    {
+      "topic": "心房細動 vs 心室細動",
+      "points": "VFはQRS識別不能・無脈性心停止。細動はQRSが識別でき脈も触れる。",
+      "sourceIds": [
+        "SRC4",
+        "SRC11"
+      ]
+    },
+    {
+      "topic": "心房細動 vs 完全左脚ブロック",
+      "points": "左脚ブロックはQRS形態・幅の所見、細動は調律の所見。両者は合併しうるが、P波消失＋RR不整があれば調律は心房細動。",
+      "sourceIds": [
+        "SRC4",
+        "SRC10"
+      ]
+    },
+    {
+      "topic": "心房細動＋規則的徐脈",
+      "points": "心房細動中にRRが規則的で遅ければ房室ブロック合併を疑う。洞調律回復と誤認しない。",
+      "sourceIds": [
+        "SRC3"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第111回（2017年）時点では、日本では心房細動薬物治療ガイドライン2013年改訂版が現行で、ESC心房細動ガイドラインは2016年版であった。P波消失・RR絶対不整・脈拍欠損・頸静脈a波消失という診断の骨格は当時から不変である。",
+    "第112回（2018年）には不整脈非薬物治療ガイドライン2018年改訂版が公表された。発作性心房細動の定義（7日以内に自然停止）と心電図記録による確定という考え方は変わっていない。",
+    "第116回（2022年）時点では2020年改訂版不整脈薬物治療ガイドライン（JCS/JHRS）とESC 2020が現行であった。脳梗塞に不整脈を伴えば心原性塞栓と心房細動を疑う読み方は一貫している。",
+    "2023年にACC/AHA/ACCP/HRS心房細動ガイドライン、2024年にESC心房細動ガイドラインとJCS/JHRS 2024フォーカスアップデート版不整脈治療が出た。ESC 2024では心電図確認（12誘導・複数・単誘導）がClass Iと明示され、単誘導30秒以上という従来目安が整理された。",
+    "ウェアラブルによる不整脈通知が普及したが、通知のみでは診断確定にならず心電図確認が必要という点は2024年版でも維持されている。試験年代を問わず、症状・脈の不整は疑いの根拠、心電図が確定の根拠である。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "2020年改訂版 不整脈薬物治療ガイドライン",
+      "url": "https://www.j-circ.or.jp/cms/wp-content/uploads/2020/01/JCS2020_Ono.pdf",
+      "publisher": "日本循環器学会／日本不整脈心電学会",
+      "kind": "guideline",
+      "points": "心房細動の診断・分類・抗凝固・心拍数/リズムコントロールの国内標準。2013年心房細動薬物治療ガイドラインの後継"
+    },
+    {
+      "id": "SRC2",
+      "title": "2024年 JCS/JHRSガイドライン フォーカスアップデート版 不整脈治療",
+      "url": "https://www.j-circ.or.jp/cms/wp-content/uploads/2024/03/JCS2024_Iwasaki.pdf",
+      "publisher": "日本循環器学会／日本不整脈心電学会",
+      "kind": "guideline",
+      "points": "2018年非薬物・2020年薬物・2021年フォーカスアップデートを踏まえた最新国内指針、心房細動抗凝固の更新"
+    },
+    {
+      "id": "SRC3",
+      "title": "2024 ESC Guidelines for the management of atrial fibrillation (Eur Heart J 2024;45:3314-3414)",
+      "url": "https://doi.org/10.1093/eurheartj/ehae176",
+      "publisher": "European Society of Cardiology",
+      "kind": "guideline",
+      "points": "心電図確認による臨床的心房細動診断（Class I）、P波なし・RR不整、房室ブロック合併時の規則的徐脈、発作性/持続性分類、脳卒中予防"
+    },
+    {
+      "id": "SRC4",
+      "title": "Atrial Fibrillation (StatPearls)",
+      "url": "https://www.statpearls.com/point-of-care/17962",
+      "publisher": "StatPearls Publishing",
+      "kind": "review",
+      "points": "絶対性不整脈、明瞭なP波消失とf波、心室レートは速い/正常/遅いずれもありうる、粗動・心房頻拍・多源性心房頻拍との鑑別、長時間記録"
+    },
+    {
+      "id": "SRC5",
+      "title": "Atrial Fibrillation (Quick Dx & Rx: Cardiology)",
+      "url": "https://accesscardiology.mhmedical.com/content.aspx?sectionid=196382097&bookid=2470",
+      "publisher": "McGraw Hill Medical / AccessCardiology",
+      "kind": "reference",
+      "points": "I音変動・IV音消失、頸静脈a波消失、脈拍欠損（心尖部心拍数と橈骨脈拍数の差）は頻脈時に目立つ、鑑別診断"
+    },
+    {
+      "id": "SRC6",
+      "title": "Jugular Venous Distention (StatPearls, NCBI Bookshelf)",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK553098/",
+      "publisher": "National Center for Biotechnology Information",
+      "kind": "official",
+      "points": "a波は右房収縮、心房細動でa波消失、肺高血圧・三尖弁狭窄・右房腫瘤で巨大a波、完全房室ブロック等で大砲a波"
+    },
+    {
+      "id": "SRC7",
+      "title": "Atrial flutter (BMJ Best Practice)",
+      "url": "https://bestpractice.bmj.com/topics/en-gb/183/pdf/183.pdf",
+      "publisher": "BMJ",
+      "kind": "reference",
+      "points": "典型粗動は鋸歯状F波がII・III・aVF・V1で目立ち心房レート250〜320/分、心房細動と近縁だが組織化した心房興奮"
+    },
+    {
+      "id": "SRC8",
+      "title": "Arrhythmia (Cardiology Explained, NCBI Bookshelf)",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK2219/",
+      "publisher": "National Center for Biotechnology Information",
+      "kind": "official",
+      "points": "I度房室ブロックはPR>200ms、完全房室ブロックはP波とQRS完全解離で補充調律30〜40/分程度"
+    },
+    {
+      "id": "SRC9",
+      "title": "Paroxysmal Supraventricular Tachycardia: Pathophysiology, Diagnosis, and Management",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27484659/",
+      "publisher": "PubMed / Cardiol Clin",
+      "kind": "review",
+      "points": "PSVTは突然発症・突然停止する規則的頻脈、狭いQRS、P波は隠れるか逆行性"
+    },
+    {
+      "id": "SRC10",
+      "title": "Ventricular Tachycardia (StatPearls)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30422549",
+      "publisher": "PubMed / StatPearls",
+      "kind": "review",
+      "points": "心室頻拍は100/分超の幅広QRSが3拍以上続く頻脈、単形性ではQRS形態が一定"
+    },
+    {
+      "id": "SRC11",
+      "title": "Ventricular Fibrillation (Atlas of Emergency Medicine)",
+      "url": "https://accessmedicine.mhmedical.com/content.aspx?bookid=2969&sectionid=250463237",
+      "publisher": "McGraw Hill Medical / AccessMedicine",
+      "kind": "reference",
+      "points": "心室細動はP波・QRS・T波のない混沌波形で有効心拍出がなく無脈性心停止、直ちに除細動"
+    },
+    {
+      "id": "SRC12",
+      "title": "Clinical impact of transcatheter atrial septal defect closure on new onset atrial fibrillation in adult patients: Comparison with surgical closure",
+      "url": "https://www.journal-of-cardiology.com/article/S0914-5087(20)30027-7/fulltext",
+      "publisher": "Journal of Cardiology",
+      "kind": "primary",
+      "points": "40歳以上のASD閉鎖後新規心房細動、外科的閉鎖で発生率が高く大きな欠損が危険因子、成人期閉鎖では心房細動予防効果が限定的"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

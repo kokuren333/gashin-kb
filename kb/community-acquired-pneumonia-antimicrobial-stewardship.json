@@ -1,0 +1,519 @@
+{
+  "conceptId": "community-acquired-pneumonia-antimicrobial-stewardship",
+  "nameJa": "市中肺炎の抗菌薬適正使用",
+  "nameEn": "Community-Acquired Pneumonia: Antimicrobial Stewardship",
+  "questionIds": [
+    "medical-115-B-023"
+  ],
+  "sections": [
+    {
+      "type": "cap_stewardship_principles",
+      "title": "市中肺炎と抗菌薬適正使用の原則",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "市中肺炎は、入院しておらず発症前48時間以内に入院歴のない患者に生じた肺炎である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "市中肺炎の最も多い原因菌は肺炎球菌であり、次いでインフルエンザ菌、モラクセラ・カタラーリス、非定型病原体などが原因となる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "抗菌薬適正使用の原則は、適応のある感染症にのみ、適切な薬剤を適切な用量・期間で使用し、不必要な使用を避けることである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "市中肺炎が臨床的に疑われ画像で確認された成人には、経験的抗菌薬治療を速やかに開始する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "gram_stain_role",
+      "title": "喀痰Gram染色の役割と診断精度",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "喀痰Gram染色は、喀痰中の細菌の形態とグラム染色性から推定原因菌を迅速に示す検査である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "メタ解析では、肺炎球菌に対する喀痰Gram染色のプール感度は0.59、プール特異度は0.87であった。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "良質な喀痰検体に限定すると、肺炎球菌に対するGram染色の感度は0.69、特異度は0.91とさらに良好であった。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "日本の前向き観察研究では、喀痰Gram染色は原因菌診断に対する特異度が高く、病原体を標的とした抗菌薬治療の指針として有用であった。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "喀痰Gram染色の診断率は、抗菌薬投与後に採取した検体や、誤嚥性肺炎が疑われる患者では低下する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "グラム陽性双球菌がみられれば肺炎球菌、グラム陰性小桿菌がみられればインフルエンザ菌など、菌の形態から推定原因菌を絞り込むことができる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "culture_timing_empiric",
+      "title": "培養検査と経験的治療のタイミング",
+      "statements": [
+        {
+          "id": "C11",
+          "text": "外来で管理する市中肺炎の成人では、喀痰Gram染色・培養をルーチンに行うことは推奨されていない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "入院管理の市中肺炎では、重症例、MRSAや緑膿菌に対する経験的治療を受けている例、過去にMRSAや緑膿菌に感染した例、過去90日以内に入院して抗菌薬の静注を受けた例では、治療前に喀痰Gram染色・培養を行うことが推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "抗菌薬を投与する前に適切な培養検査を実施することが望ましく、投与後に採取すると培養検査の感度が低下する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "喀痰培養の最終結果は同定と感受性判定まで数日を要するため、最終結果が出るまで治療開始を待ってはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "培養結果が得られたら48〜72時間後に治療を見直し、原因菌と感受性に合わせて抗菌薬を狭域化するde-escalationを行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "drug_selection_determinants",
+      "title": "抗菌薬選択の決定因子—体温・白血球数が決めないこと",
+      "statements": [
+        {
+          "id": "C16",
+          "text": "抗菌薬の選択は、重症度、定型肺炎か非定型肺炎か、耐性菌リスク、基礎疾患、薬剤アレルギー、最近の抗菌薬使用歴、地域の耐性動向に基づいて行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "体温は感染の存在や重症度を反映する指標であり、原因菌の種類や薬剤感受性を示すものではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "白血球数も感染や炎症の程度を示す指標であり、原因菌の種類や薬剤感受性を示すものではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "血清プロカルシトニン値にかかわらず、臨床的に疑われ画像で確認された市中肺炎には経験的抗菌薬治療を開始すべきであり、プロカルシトニン値で治療開始を控えてはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment_response_crp",
+      "title": "治療効果判定とCRP",
+      "statements": [
+        {
+          "id": "C20",
+          "text": "抗菌薬治療の期間は、臨床的安定性の達成によって決まり、最短でも5日間とする。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "臨床的安定性の基準には、48時間以上の解熱、心拍数100/分以下、呼吸数24/分以下、収縮期血圧90 mmHg以上、酸素飽和度90%以上、意識清明、経口摂取可能が含まれる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "CRPは炎症の程度を反映する検査値であり、症状の改善より遅れて正常化することがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "CRPの正常化だけを治療効果判定や投与終了の指標とすることは適切でない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "胸部画像の陰影は臨床症状の改善より遅れて消失することがあり、画像の改善の遅れだけを理由に抗菌薬を延長すべきではない [?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "duration_review_deescalation",
+      "title": "治療期間・見直し・de-escalation",
+      "statements": [
+        {
+          "id": "C25",
+          "text": "低重症度の市中肺炎では、5日間の単剤治療が標準であり、ルーチンにフルオロキノロンや2剤併用を用いるべきではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "診断が確定したら速やかに抗菌薬を開始し、入院例では診断後4時間以内に治療を開始する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "静注抗菌薬は48時間後に見直し、臨床的に改善していれば内服へのスイッチを検討する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "抗菌薬の見直しでは、継続・狭域化・内服への変更・中止のいずれかを、培養結果と臨床経過に基づいて判断する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "severity_assessment",
+      "title": "重症度評価と治療場所の判断",
+      "statements": [
+        {
+          "id": "C29",
+          "text": "入院か外来かの判断には、肺炎重症度指数やCURB-65などの重症度評価と臨床判断を用いる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "日本の診療では、A-DROPシステムによる重症度評価が用いられ、重症度に応じて治療場所と経験的抗菌薬を選択する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "日本呼吸器学会の成人肺炎診療ガイドライン2024では、ペニシリン系薬を軸とした経験的治療と、抗菌薬適正使用の推進が基本方針とされている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7",
+            "SRC8"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "喀痰Gram染色は採取後すみやかに結果が得られ、菌の形態（グラム陽性双球菌など）から推定原因菌を示す迅速検査である。喀痰培養の最終結果は同定・感受性まで数日を要する。培養の最終結果を待ってから治療を開始すると治療開始が遅れるため、初期治療はGram染色と臨床像に基づいて経験的に開始し、培養結果が出た時点で見直す。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3",
+        "SRC5"
+      ],
+      "topic": "喀痰Gram染色 vs 喀痰培養"
+    },
+    {
+      "points": "経験的治療は、原因菌が確定する前に、重症度・患者背景・地域の耐性動向から最も可能性の高い原因菌をカバーする治療である。標的治療は、Gram染色・培養・感受性結果に基づいて原因菌に絞った治療へ変更するものである。培養結果が出た48〜72時間後の見直しで、経験的治療から標的治療へのde-escalationを行うのが適正使用の原則である。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3",
+        "SRC10"
+      ],
+      "topic": "経験的治療 vs 標的治療"
+    },
+    {
+      "points": "体温や白血球数は感染の存在や重症度を反映する指標であり、原因菌の種類や薬剤感受性を示すものではない。そのため体温や白血球数の値だけで抗菌薬の種類を選択することはできない。抗菌薬の選択は、重症度、定型・非定型肺炎の鑑別、耐性菌リスク、基礎疾患、薬剤アレルギー、最近の抗菌薬使用歴、地域の耐性動向に基づいて行う。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4",
+        "SRC7"
+      ],
+      "topic": "体温・白血球数 vs 病原体・重症度：抗菌薬選択の決定因子"
+    },
+    {
+      "points": "CRPは炎症の程度を反映する検査値で、解熱や症状改善より遅れて正常化することがあり、CRPの正常化だけを治療効果判定や投与終了の指標とすることは適切でない。治療効果の判定は、解熱、呼吸数・心拍数・血圧・酸素飽和度の安定、経口摂取の可否、意識状態などの臨床的安定性の達成で行う。",
+      "sourceIds": [
+        "SRC3",
+        "SRC10"
+      ],
+      "topic": "CRP vs 臨床的安定性：治療効果の判定"
+    },
+    {
+      "points": "プロカルシトニンも、血清プロカルシトニン値によって経験的抗菌薬治療の開始を控えるべきではないとされている。臨床的に市中肺炎が疑われ画像で確認された成人には、プロカルシトニン値にかかわらず経験的抗菌薬治療を開始する。バイオマーカーは開始の可否を決めるものではなく、臨床判断が中心である。",
+      "sourceIds": [
+        "SRC3",
+        "SRC9"
+      ],
+      "topic": "プロカルシトニン vs 臨床判断：治療開始の決定"
+    },
+    {
+      "points": "外来で管理する市中肺炎では、喀痰Gram染色・培養や血液培養をルーチンに行うことは推奨されていない。入院管理では、重症例、MRSAや緑膿菌に対する経験的治療を受けている例、過去にMRSAや緑膿菌に感染した例、過去90日以内に入院して抗菌薬の静注を受けた例では、治療前に喀痰Gram染色・培養を行うことが推奨される。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "外来 vs 入院：Gram染色・培養の適応"
+    },
+    {
+      "points": "定型肺炎は肺炎球菌などの細菌による肺炎で、ペニシリン系薬を軸とした治療が基本となる。非定型肺炎はマイコプラズマやクラミジア・ニューモニエなどによる肺炎で、ペニシリン系薬が無効でありマクロライド系薬やテトラサイクリン系薬などが用いられる。Gram染色では非定型肺炎の原因菌は検出されないため、臨床像と合わせて鑑別することが重要である。",
+      "sourceIds": [
+        "SRC7",
+        "SRC8"
+      ],
+      "topic": "定型肺炎 vs 非定型肺炎"
+    },
+    {
+      "points": "市中肺炎は市中で発症した肺炎で、通常は肺炎球菌などの市中常在菌が原因となる。院内肺炎は入院48時間以降に発症する肺炎で、耐性菌の関与が多く、広域抗菌薬が必要となることが多い。市中肺炎でも、過去90日以内の入院・抗菌薬静注歴やMRSA・緑膿菌の既往がある場合は耐性菌リスクを考慮する。",
+      "sourceIds": [
+        "SRC3",
+        "SRC8"
+      ],
+      "topic": "市中肺炎 vs 院内肺炎"
+    },
+    {
+      "points": "市中肺炎の抗菌薬治療は、臨床的安定性が得られれば最短5日間とすることが推奨される。臨床的安定性の基準には、48時間以上の解熱、心拍数100/分以下、呼吸数24/分以下、収縮期血圧90 mmHg以上、酸素飽和度90%以上、意識清明、経口摂取可能が含まれる。漫然と長期投与を続けることは耐性化や副作用のリスクを高める。",
+      "sourceIds": [
+        "SRC3",
+        "SRC10"
+      ],
+      "topic": "5日間の短期治療 vs 長期投与"
+    },
+    {
+      "points": "静注抗菌薬は重症例や経口摂取不能例で用いられるが、臨床的に改善し経口摂取が可能になれば、48時間後の見直しで内服へのスイッチを積極的に検討する。内服へのスイッチは入院期間の短縮や合併症の減少につながる。培養結果が得られていれば、感受性に合わせた内服薬への変更も行う。",
+      "sourceIds": [
+        "SRC2",
+        "SRC10"
+      ],
+      "topic": "静注治療 vs 内服へのスイッチ"
+    },
+    {
+      "points": "MRSAや緑膿菌のリスクがない市中肺炎では、標準的な市中肺炎レジメン（β-ラクタム系薬＋マクロライド系薬、またはレスピラトリーキノロン単独など）で治療する。MRSAや緑膿菌のリスク因子がある場合に限り、バンコマイシンや抗緑膿菌性β-ラクタム系薬などの広域カバーを追加する。リスクのない例への広域カバーは合併症や死亡率を上昇させうるため行わない。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "MRSA・緑膿菌リスクあり vs なし"
+    },
+    {
+      "points": "ウイルス性肺炎では抗菌薬は無効であり、抗菌薬投与は適応とならない。細菌性肺炎が疑われる場合は抗菌薬が必要である。市中肺炎は細菌性が最多であるが、インフルエンザなどのウイルス感染が契機となることもあり、迅速検査や臨床像で鑑別する。ウイルスが検出されても細菌の重複感染が疑われる場合は抗菌薬を併用することがある。",
+      "sourceIds": [
+        "SRC3",
+        "SRC8"
+      ],
+      "topic": "ウイルス性肺炎 vs 細菌性肺炎"
+    },
+    {
+      "points": "本問の選択肢a・bは、体温や白血球数という炎症指標で抗菌薬の種類を選ぶという誤った考え方であり、選択肢cは培養の最終結果を待つことで治療開始が遅れるため誤りである。選択肢eはCRP正常化を効果判定の指標とする誤りである。選択肢dだけが、迅速に得られる喀痰Gram染色で推定原因菌を確認してから治療を開始するという適正使用の原則に合致し、正答である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3",
+        "SRC5"
+      ],
+      "topic": "本問の解法：正答dと他肢の誤り"
+    },
+    {
+      "points": "日本の診療では喀痰Gram染色が肺炎診療の中心的な迅速検査として重視され、原因菌推定と抗菌薬選択に積極的に活用される。一方、ATS/IDSA 2019ガイドラインは、外来例ではGram染色・培養をルーチンに行わず、重症例や耐性菌リスクのある入院例に限定して治療前に実施することを推奨している。両者は検査の位置づけが異なるが、培養の最終結果を待たずに経験的治療を速やかに開始し、結果で見直すという原則は共通している。",
+      "sourceIds": [
+        "SRC3",
+        "SRC6",
+        "SRC7"
+      ],
+      "topic": "日本のGram染色重視 vs ATS/IDSAの限定推奨"
+    }
+  ],
+  "eraConsiderations": [
+    "第115回医師国家試験（2021年2月）の出題時点では、日本呼吸器学会の成人肺炎診療ガイドライン2017が現行であり、成人肺炎診療ガイドライン2024は2024年4月に公表された。本KBのJRS 2024に関する記述は出題後の改訂内容を含む。",
+    "ATS/IDSA 2019ガイドラインは出題前に公表されており、本問の原則と整合する。",
+    "厚生労働省「抗微生物薬適正使用の手引き 第四版」は2026年1月16日公表で、出題時点では初版（2017年）が現行であった。本KBで引用する第四版の記述は、出題時点の原則と同一の方向性を示す現行版の記載である。",
+    "NICE NG138（2019年）はNICE NG250（2025年改訂）に置き換えられた。成人市中肺炎の5日間治療や診断後4時間以内の治療開始といったNG138の推奨は、NG250の枠組みでも成人については基本的に維持されている [?]。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "抗微生物薬適正使用の手引き 第四版 医科・外来編（2026年1月16日）",
+      "url": "https://www.mhlw.go.jp/content/10900000/001630903.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "抗菌薬を投与する前に適切な培養検査（血液培養、喀痰や尿のグラム染色・培養）を実施することが望ましいこと、抗菌薬使用の適応は抗菌薬投与が標準治療として確立している感染症と診断されている又は強く疑われる病態であること"
+    },
+    {
+      "id": "SRC2",
+      "title": "抗微生物薬適正使用の手引き 第四版 医科・入院編（2026年1月16日）",
+      "url": "https://www.mhlw.go.jp/content/10900000/001630904.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "入院患者における抗菌薬適正使用、培養結果に基づくde-escalation、静注から内服へのスイッチ、抗菌薬適正使用支援チーム（AST）の役割"
+    },
+    {
+      "id": "SRC3",
+      "title": "Diagnosis and Treatment of Adults with Community-acquired Pneumonia (Metlay et al., Am J Respir Crit Care Med 2019;200:e45-e67)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6812437/",
+      "publisher": "American Thoracic Society / Infectious Diseases Society of America",
+      "kind": "guideline",
+      "points": "外来例では喀痰Gram染色・培養をルーチンに行わないこと、重症例・MRSA・緑膿菌リスク例では治療前にGram染色・培養を行うこと、プロカルシトニン値にかかわらず経験的治療を開始すること、重症度・合併症・耐性菌リスクに基づく経験的治療レジメン、最短5日間の治療と臨床的安定性基準、HCAP分類の廃止"
+    },
+    {
+      "id": "SRC4",
+      "title": "Pneumonia: diagnosis and management (NG250)",
+      "url": "https://www.nice.org.uk/guidance/ng250",
+      "publisher": "National Institute for Health and Care Excellence (NICE)",
+      "kind": "guideline",
+      "points": "市中肺炎および院内肺炎の診断・評価・治療をカバーし、抗菌薬の適正使用と耐性菌減少を目的とすること、NG138・NG139・CG191を置き換えた現行ガイドラインであること"
+    },
+    {
+      "id": "SRC5",
+      "title": "Usefulness of sputum gram stain for etiologic diagnosis in community-acquired pneumonia: a systematic review and meta-analysis (2019)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6509769/",
+      "publisher": "BMC Infectious Diseases",
+      "kind": "primary",
+      "points": "市中肺炎における喀痰Gram染色のメタ解析：肺炎球菌に対するプール感度0.59・特異度0.87、インフルエンザ菌に対する感度0.78・特異度0.96、良質検体では感度0.69・特異度0.91、Gram染色は主要な原因菌の同定に感度・特異度ともに有用"
+    },
+    {
+      "id": "SRC6",
+      "title": "Validation of sputum Gram stain for treatment of community-acquired pneumonia and healthcare-associated pneumonia: a prospective observational study (Fukuyama et al., 2014)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4287475/",
+      "publisher": "BMC Infectious Diseases",
+      "kind": "primary",
+      "points": "市中肺炎・医療関連肺炎の入院患者670例の前向き観察研究：Gram染色の特異度は肺炎球菌91.5%・インフルエンザ菌95.1%と高く、病原体標的治療に有用、抗菌薬投与後や誤嚥性肺炎疑い例では診断率が低下"
+    },
+    {
+      "id": "SRC7",
+      "title": "The JRS guideline for the management of pneumonia in adults 2024",
+      "url": "https://u-toyama.elsevierpure.com/ja/publications/the-jrs-guideline-for-the-management-of-pneumonia-in-adults-2024/",
+      "publisher": "Japanese Respiratory Society (Respiratory Investigation)",
+      "kind": "society",
+      "points": "日本呼吸器学会の成人肺炎診療ガイドライン2024が2024年4月に公表されたこと、抗菌薬適正使用と高齢者肺炎対策が主要テーマであること、医療・介護関連肺炎（NHCAP）の分類を維持しつつ抗菌薬使用を厳格に管理すること"
+    },
+    {
+      "id": "SRC8",
+      "title": "Management of the Diagnosis and Treatment of Pneumonia in an Aging Society",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11904445/",
+      "publisher": "PMC (review article)",
+      "kind": "review",
+      "points": "JRS肺炎ガイドライン2024の概要：肺炎の分類（市中・医療介護関連・院内）、重症度と耐性菌リスクに基づく治療場所と経験的抗菌薬の選択、定型・非定型肺炎の鑑別、誤嚥性肺炎の位置づけ"
+    },
+    {
+      "id": "SRC9",
+      "title": "2019 Community-Acquired Pneumonia in Adults Guideline — summary of Metlay et al.",
+      "url": "https://www.clinician.com/articles/145353-community-acquired-pneumonia-in-adults-guideline-not-much-new-under-the-sun",
+      "publisher": "Clinician.com",
+      "kind": "review",
+      "points": "ATS/IDSA 2019ガイドラインの要約：喀痰Gram染色・培養と血液培養の適応、プロカルシトニンは経験的治療の開始判断に用いないこと、治療期間は臨床的安定性の達成で決定し最短5日間であること、外来・入院の経験的治療レジメン"
+    },
+    {
+      "id": "SRC10",
+      "title": "Pneumonia (community-acquired): antimicrobial prescribing — visual summary (NG138, 2019)",
+      "url": "https://clinical-trees-main.s3.eu-west-2.amazonaws.com/pneumonia-antimicrobrial-prescribing.pdf",
+      "publisher": "National Institute for Health and Care Excellence (NICE)",
+      "kind": "guideline",
+      "points": "市中肺炎の抗菌薬処方のビジュアルサマリー：診断後4時間以内の抗菌薬開始、低重症度はアモキシシリン5日間、静注抗菌薬は48時間で見直して内服へのスイッチを検討、5日後に臨床的安定性がなければ継続を検討、重症度評価にCRB65/CURB65を用いること"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

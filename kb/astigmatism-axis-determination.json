@@ -1,0 +1,515 @@
+{
+  "conceptId": "astigmatism-axis-determination",
+  "nameJa": "乱視軸の決定",
+  "nameEn": "Determination of the astigmatism axis",
+  "questionIds": [
+    "medical-113-D-004"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・病態生理",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "乱視は眼の主経線間で屈折力が異なり、角膜や水晶体の曲率の不均一によることが多い。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "乱視眼では光は1点に集まらず、直交する2本の焦線を結ぶシュツルム円錐を生じる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "2本の主経線は互いに直交し、それぞれ異なる屈折度をもつ。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "正乱視では主経線が直交し、眼鏡やトーリックコンタクトレンズで矯正できることが多い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "不正乱視では主経線が直交せず、角膜地形図やハードコンタクトレンズ、手術的管理が必要になることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "乱視は近視や遠視と併存しうる。単純乱視では一方の焦線が網膜上にあり、複合乱視では両焦線が網膜の同側にあり、混合乱視では網膜を挟んで両側にある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "definition",
+      "title": "乱視軸・処方表記",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "乱視軸は0度から180度までの角度で表され、90度が垂直方向、180度が水平方向に対応する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "処方は球面度数、円柱度数、軸の3要素で表され、円柱度数が乱視の強さ、軸が乱視の向きを示す。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "垂直経線が最も強い直乱視ではマイナス円柱の軸は180度付近、水平経線が最も強い倒乱視では90度付近になる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "斜乱視では主経線が斜め方向にあり、軸はその中間の斜めの角度になる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "球面等価度数は2本の主経線の屈折力の平均に相当し、最小錯乱円を網膜上に置く目安になる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "乱視表・クロックダイヤル",
+      "statements": [
+        {
+          "id": "C12",
+          "text": "乱視表は中心から放射状に伸びる黒い線の集まりで、ファン、サンバースト、クロックダイヤルとも呼ばれる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "乱視のない眼では放射状の線はすべて同じ濃さに見え、乱視のある眼ではある方向の線だけが濃く鮮明に見える。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "網膜に最も近い焦線と平行な線は、線に沿った方向にだけぼやけるため、濃く鮮明に見える。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "クロックダイヤルは通常12本の放射線からなり、各時刻の間隔は30度に相当する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "最も濃く見える線の小さい方の時刻の数字に30を掛けると、マイナス円柱の軸が得られる。これが30の法則である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "例えば12時と6時の線が最も濃ければ、6に30を掛けて軸180度になる。3時と9時の線なら軸90度になる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "検査手順・雲霧法",
+      "statements": [
+        {
+          "id": "C18",
+          "text": "乱視表による検査は片眼ずつ行い、まず最良の球面度数で矯正して視力を記録する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "次にプラスレンズで雲霧をかけ、両方の焦線を網膜の前方に置き、調節の影響を抑える。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "雲霧を0.25Dずつ少しずつ減らしながら、最も濃く見える線を患者に答えさせる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "求めた軸にマイナス円柱を0.25Dずつ加え、すべての線が同じ濃さに見えるまで調整する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "雲霧を除去した後、球面度数を最良視力が得られる最もプラスの側に合わせて最終調整する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "乱視表で得た軸は概算であり、精密な決定にはジャクソンクロスシリンダーによる精密化が用いられる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "視力表・視力測定との区別",
+      "statements": [
+        {
+          "id": "C24",
+          "text": "視力表のランドルト環などの視標は、切れ目の向きや文字の判読により視力の大きさを測るもので、経線ごとの見え方の違いを示さない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC6",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "ランドルト環は国際的な標準視標であり、環の切れ目の視角から視力が決まる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC6",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "文字や数字の視標も視力の測定には使えるが、方向による濃さの違いがないため乱視軸は決められない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "視力検査では視力の数値が得られても、乱視の有無や軸、円柱度数はそれだけでは決まらない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "management",
+      "title": "精密決定・限界・注意点",
+      "statements": [
+        {
+          "id": "C28",
+          "text": "ジャクソンクロスシリンダーは等しく逆符号の円柱を直交させたレンズで、軸の精密化では試用円柱軸に対し45度に置いて反転比較する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "軸の精密化を先に行うのは、正しい軸は誤った度数があっても求められるが、誤った軸では正しい度数が求められないためである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "不正乱視や角膜の瘢痕などでは、乱視表やクロスシリンダーで一貫した軸が得られないことがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "調節が十分に抑えられていないと、最も濃く見える線が変わり、軸の推定を誤ることがある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "別冊の視力表の①から④までの各部の正確な視標の種類は、参照した文献からは確認できなかったため未確認である。[?]",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC7"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "乱視表は中心から放射状に伸びる線の集まりで、方向による濃さの違いから乱視軸を推定する。ランドルト環などの視力表は切れ目の向きや文字の判読で視力の大きさを測るもので、経線ごとの見え方の違いを示さないため、乱視軸は決められない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4",
+        "SRC6"
+      ],
+      "topic": "乱視表とランドルト環視力表"
+    },
+    {
+      "points": "乱視表で最も濃く鮮明に見える線が、乱視の向きを示す手がかりになる。最も薄くぼやけて見える線は、その線と直交する方向の情報を示すもので、最も濃い線と取り違えると軸が90度ずれる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "最も濃い線と最も薄い線"
+    },
+    {
+      "points": "クロックダイヤルでは、最も濃い線の小さい方の時刻に30を掛けてマイナス円柱の軸を求める。時計の文字盤の角度をそのまま読む方法もあり、12時と6時の線は垂直方向、3時と9時の線は水平方向に対応する。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5"
+      ],
+      "topic": "30の法則と角度の直接読み"
+    },
+    {
+      "points": "雲霧法はプラスレンズで眼をわざとぼやけさせ、調節を抑えた状態で乱視表の線の濃さの違いを見る方法である。クロスシリンダー法は等しく逆符号の円柱レンズを反転させて比較する方法で、乱視表で得た概算の軸を精密化するのに用いる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC9"
+      ],
+      "topic": "雲霧法とクロスシリンダー法"
+    },
+    {
+      "points": "乱視軸の決定は、円柱レンズをどの向きに置くかを決めることである。円柱度数の決定は、その向きでどれだけ強い円柱が必要かを決めることであり、軸が先に決まらなければ度数も正しく決まらない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC9"
+      ],
+      "topic": "軸の決定と度数の決定"
+    },
+    {
+      "points": "正乱視では2本の主経線が互いに直交し、球面円柱レンズで矯正できることが多い。不正乱視では主経線が直交せず、1枚の球面円柱レンズでは完全には矯正できず、角膜地形図やハードコンタクトレンズなど別の対応が必要になることがある。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "正乱視と不正乱視"
+    },
+    {
+      "points": "直乱視では垂直経線が最も強く、マイナス円柱の軸は180度付近になる。倒乱視では水平経線が最も強く、マイナス円柱の軸は90度付近になる。斜乱視では主経線が斜め方向にあり、軸も斜めの角度になる。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "直乱視と倒乱視"
+    },
+    {
+      "points": "単純乱視では一方の焦線が網膜上にあり、他方が網膜の前または後ろにある。複合乱視では両方の焦線が網膜の同じ側にある。混合乱視では一方の焦線が網膜の前に、他方が網膜の後ろにあり、網膜を挟んでいる。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "単純乱視と複合乱視と混合乱視"
+    },
+    {
+      "points": "球面度数はすべての経線に同じように働く屈折力である。円柱度数は1つの経線方向にだけ働く屈折力で、乱視の強さを示す。処方では球面度数、円柱度数、軸の3つがそろって初めて乱視の矯正が決まる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "球面度数と円柱度数"
+    },
+    {
+      "points": "軸180度は水平方向、軸90度は垂直方向に対応する。軸は0度から180度までの角度で表され、180度と0度は同じ水平方向を指すため、軸の数値は180度を超えない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "軸180度と軸90度"
+    },
+    {
+      "points": "他覚屈折検査はオートレフラクトメーターやレチノスコピーなどで、患者の答えによらず屈折値を測る方法である。自覚屈折検査は乱視表やクロスシリンダーで患者の見え方の答えをもとに軸と度数を決める方法で、最終的な処方の決定に用いられる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC8"
+      ],
+      "topic": "他覚屈折検査と自覚屈折検査"
+    },
+    {
+      "points": "乱視表は患者の見え方の答えから軸を推定する自覚的な方法である。角膜形状測定は角膜の曲率を直接測って乱視の向きと強さを求める他覚的な方法で、乱視表とは測っているものが異なる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "乱視表と角膜形状測定"
+    },
+    {
+      "points": "視力はランドルト環などの視標で測る見え方の鋭さの数値である。乱視軸は乱視の向きを示す角度であり、視力の数値だけからは決まらない。視力が良くても乱視がある場合があり、視力が悪くても乱視が原因とは限らない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC6"
+      ],
+      "topic": "視力と乱視軸"
+    }
+  ],
+  "eraConsiderations": [
+    "乱視軸の表記はTABO式の0度から180度までを用い、StatPearlsの乱視表の解説とAAOの乱視の解説に基づく。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Subjective Refraction Technique: Astigmatic Dial",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36943999/",
+      "publisher": "StatPearls (NCBI Bookshelf)",
+      "kind": "primary",
+      "points": "乱視は主経線間の屈折力の不均一によること、正乱視は主経線が直交し眼鏡やトーリックコンタクトレンズで矯正できること、不正乱視は非直交で角膜地形図やハードコンタクトレンズなどが必要になること、単純・複合・混合乱視の分類、乱視表は放射状の黒い線からなり網膜に最も近い焦線と平行な線が濃く鮮明に見えること、乱視表は12本の放射線からなること、雲霧と調節管理が軸の推定に重要であることを支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Astigmatism Explained: Causes, Diagnosis, Treatment",
+      "url": "https://www.aao.org/eye-health/astigmatism",
+      "publisher": "American Academy of Ophthalmology",
+      "kind": "society",
+      "points": "乱視は角膜や水晶体の形状の違いによること、視力表・フォロプター・オートレフラクトメーター・角膜曲率計による診断、眼鏡やコンタクトレンズによる矯正、処方の球面・円柱・軸の意味、軸は0度から180度で90度が垂直、180度が水平であることを支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Astigmatism: Cylinders, Axis and Sturm's Conoid",
+      "url": "https://www.clinicaloptics.org/astigmatism/",
+      "publisher": "Clinical Optics",
+      "kind": "review",
+      "points": "円柱レンズは軸に平行な焦線を作ること、軸はTABO式で0度から180度までであること、シュツルム円錐と最小錯乱円、直乱視・倒乱視・斜乱視の分類、クロックダイヤルで最も濃い線から30の法則で軸を求めること、雲霧の必要性を支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Astigmatic Fan Chart: How to Use the Clock Dial & Rule of 30",
+      "url": "https://www.testingchart.com/astigmatism-fan/",
+      "publisher": "TestingChart",
+      "kind": "review",
+      "points": "乱視表はファン、クロックダイヤル、サンバーストとも呼ばれ中心から放射状に線が伸びること、乱視のない眼ではすべての線が同じ濃さに見えること、最も濃い線が乱視の向きを示すこと、雲霧法の手順、30の法則とその具体例を支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Astigmatism Clock dial test",
+      "url": "https://optominsight.com/astigmatism-clock-dial-test/",
+      "publisher": "OptomInsight",
+      "kind": "review",
+      "points": "クロックダイヤルは時計の文字盤のように放射線が並び各時刻の間隔が30度であること、片眼ずつの検査で最良の球面度数を先に決めること、雲霧をかけて0.25Dずつ減らしながら最も濃い線を尋ねること、小さい方の時刻に30を掛けて軸を求めること、マイナス円柱を加えてすべての線が同じ濃さになるまで調整することを支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "[New DIN and ISO norms for determination of visual acuity]",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31346702/",
+      "publisher": "PubMed",
+      "kind": "primary",
+      "points": "DIN EN ISO 8596がランドルト環を標準視標と定めていること、ランドルト環が国際的に認められた視力測定の視標であることを支持する。"
+    },
+    {
+      "id": "SRC7",
+      "title": "第113回 医師国家試験 正答値表",
+      "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2019/siken01/dl/seitou.pdf",
+      "publisher": "Ministry of Health, Labour and Welfare",
+      "kind": "official",
+      "points": "第113回医師国家試験の正答値表でD004の正答がeであることを支持する。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Retinoscopy 101",
+      "url": "https://www.AAO.org/young-ophthalmologists/yo-info/article/retinoscopy-101",
+      "publisher": "American Academy of Ophthalmology",
+      "kind": "society",
+      "points": "処方の球面度数、円柱度数、軸の意味、レチノスコピーで経線ごとに反射を評価して乱視を検出すること、フォロプターにジャクソンクロスシリンダーが備わることを支持する。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Subjective Refraction and the Cross Cylinder",
+      "url": "https://www.clinicaloptics.org/clinical-refraction/",
+      "publisher": "Clinical Optics",
+      "kind": "review",
+      "points": "自覚屈折検査では球面、次に円柱の軸、次に円柱の度数の順に決めること、ジャクソンクロスシリンダーは軸の精密化では試用円柱軸に対し45度に置き、度数の精密化では軸に沿わせること、軸は誤った度数があっても求められるが逆はできないことを支持する。"
+    },
+    {
+      "id": "SRC10",
+      "title": "Refractive errors: Epidemiology, Effects and Treatment Options",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5143802/",
+      "publisher": "PMC",
+      "kind": "primary",
+      "points": "ランドルト環は8方向の切れ目をもつ国際的に認められた視力測定の視標であり、切れ目の視角から視力が決まること、視力表の視標は視力の測定に用いられることを支持する。"
+    }
+  ],
+  "researchedBy": "Muse survey (wave54)",
+  "researchedAt": "",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}
