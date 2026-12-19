@@ -1,0 +1,102 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 114,
+    "block": "C",
+    "number": 24,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/114-C-024",
+    "sourcePdf": "tp200421-01c_01.pdf",
+    "sourcePdfSha256": "fbd5befb84a719f24c8bd48f88b3feba9ad1a619c7b381f27632f1f5288856bd",
+    "sourcePdfPages": [
+      16,
+      16
+    ]
+  },
+  "kbConceptId": "maintenance-infusion-calorie-calculation",
+  "kbSha": "c5d661097cdf61ec3a5109e04d486e67b56a938f",
+  "summary": "この設問ではグルコース5.0％を5 g/100 mLと読み、500 mL中25 g×4 kcal/g＝100 kcal。正答はc。",
+  "keyPoints": [
+    "5.0％（w/v）は500 mLで25 g。糖質の換算係数は約4 kcal/g。",
+    "Na＋・K＋・Cl−などの電解質は、この設問の糖質由来エネルギー計算には加算しない。",
+    "個別製剤の表示熱量は製品ごとに異なり得るため、この設問では明示された濃度と換算係数で計算する。"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "incorrect",
+      "reason": "25 kcalは、グルコース量を6.25 g相当と見た場合の値で、5.0％＝5 g/100 mLの換算から外れる。この設問では25 gなので100 kcalとなる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "incorrect",
+      "reason": "50 kcalはグルコース25 gに2 kcal/gを掛けた値に相当する。糖質の換算係数は約4 kcal/gなので合わない。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "label": "c",
+      "verdict": "correct",
+      "reason": "グルコース5.0％（5 g/100 mL）なので500 mL中に25 gを含み、25 g×4 kcal/g＝100 kcalとなる。電解質はエネルギー計算に加えない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC3",
+        "SRC4"
+      ]
+    },
+    {
+      "label": "d",
+      "verdict": "incorrect",
+      "reason": "200 kcalは25 gに8 kcal/gを掛けた値、または500 mL中のグルコースを50 gと誤認した値に相当する。5.0％は5 g/100 mLであり、換算係数も約4 kcal/gである。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "incorrect",
+      "reason": "400 kcalは25 gに16 kcal/gを掛けた値、またはグルコースを100 gと誤認した値に相当し、濃度・換算係数のどちらからも導かれない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    }
+  ],
+  "aiAdvice": "計算問題は「濃度→重さ→エネルギー」の順に一行ずつ書くと、桁のミスが減ります。5％は5 g/100 mLなので500 mLで25 g、これに4 kcal/gを掛けるだけです。電解質の数字は気にせず進めましょう。",
+  "yomimono": "輸液ラベルの「5％」は、100 mLあたり5 gという意味です。500 mLのバッグなら25 g、糖質は1 gあたり約4 kcalなので100 kcal。これが本問の計算でした。点滴は「水と電解質の補給」というイメージが強く、エネルギーは意識されにくいものです。しかし糖を含む維持液は、水分や電解質を補いながら、同時にエネルギーも補っています。ただし実際の製品では、表示熱量が単純計算と一致しないことがあります。たとえば米国の5％デキストロース注射液は、500 mL換算で85 kcalの表示です。試験の計算値と製品の表示値は、分けて考える習慣をつけておきましょう。",
+  "tables": [
+    {
+      "title": "本問の計算値と個別製剤の表示値",
+      "columns": [
+        "項目",
+        "本問の計算",
+        "米国5％デキストロース注射液の表示"
+      ],
+      "rows": [
+        [
+          "グルコース量",
+          "5 g/100 mL → 500 mLで25 g",
+          "100 mL中にデキストロース一水和物5 g"
+        ],
+        [
+          "エネルギー",
+          "25 g×4 kcal/g＝100 kcal",
+          "170 kcal/L → 500 mLで85 kcal"
+        ],
+        [
+          "位置づけ",
+          "この設問で用いる計算値",
+          "個別製品の表示値（計算値と一致しない）"
+        ]
+      ]
+    }
+  ],
+  "eraNote": "",
+  "correctionHistory": []
+}

@@ -1,0 +1,108 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 111,
+    "block": "D",
+    "number": 17,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/111-D-017",
+    "sourcePdf": "tp170425-01d_01.pdf",
+    "sourcePdfSha256": "a3068da19abe05b62cbba4b9f8fbd10b9f290e177d750c0a864811f2d91a34be",
+    "sourcePdfPages": [
+      12,
+      12
+    ]
+  },
+  "kbConceptId": "bcr-abl-positive-leukemia-and-tyrosine-kinase-inhibitors",
+  "kbSha": "3e1991f0281be107d5bccbe8c6de3bdf4c982e52",
+  "summary": "公式正答は a・e。慢性骨髄性白血病と Ph 陽性急性リンパ性白血病には、BCR::ABL1 を標的とする TKI が適応となる。",
+  "keyPoints": [
+    "CML と Ph 陽性 ALL に共通する標的は、t(9;22) 由来の BCR::ABL1 チロシンキナーゼである。",
+    "イマチニブの添付文書上の適応には、CML と Ph 陽性 ALL がともに含まれる。",
+    "ET・CLL・APL は BCR::ABL1 陽性ではなく、それぞれ別の病態と治療体系で扱う。"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "correct",
+      "reason": "CML は Ph 染色体上の BCR::ABL1 融合遺伝子を特徴とし、その産物は恒常的に活性化したチロシンキナーゼである。この酵素を直接阻害する TKI が治療の中心になるため適応である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "incorrect",
+      "reason": "ET は Ph 陰性の骨髄増殖性腫瘍で、JAK2・CALR・MPL 変異が関わり、BCR::ABL1 は病態の本体ではない。治療の主眼は血栓症予防で、リスクに応じて経過観察、低用量アスピリン、細胞減少療法を行う。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "label": "c",
+      "verdict": "incorrect",
+      "reason": "CLL は CD5・CD23 陽性の成熟 B 細胞性腫瘍で、BCR::ABL1 陽性白血病ではない。BTK 阻害薬も広い意味ではチロシンキナーゼ阻害薬で、出題時点ですでに再発・難治性 CLL に国内適応があり、薬効分類を広く取ると設問文に曖昧さが残る。ただし公式正答は a・e であり、CLL は BCR::ABL1 を標的とする TKI の適応疾患ではない。",
+      "sourceIds": [
+        "SRC4"
+      ]
+    },
+    {
+      "label": "d",
+      "verdict": "incorrect",
+      "reason": "APL は典型的には PML::RARA 融合を伴う AML の一病型で、ATRA や亜ヒ酸による分化誘導療法の対象である。BCR::ABL1 を標的とする TKI の適応疾患ではない。",
+      "sourceIds": [
+        "SRC5"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "correct",
+      "reason": "Ph 染色体または BCR::ABL1 を伴う ALL は、リンパ芽球であることを確認したうえで BCR-ABL1 TKI を含む治療の対象になる。イマチニブの添付文書上の適応にも Ph 陽性 ALL が含まれる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC10"
+      ]
+    }
+  ],
+  "aiAdvice": "「チロシンキナーゼ阻害薬」という薬効名だけで選ばず、「どの異常を標的にするか」まで考えましょう。公式正答の2疾患（CMLとPh陽性ALL）に共通する標的がt(9;22)のBCR::ABL1であることを確認してください。CLLのBTK阻害薬も広義のTKIで、出題時点ですでに国内適応がありました。設問文には曖昧さがありますが、公式正答の2疾患に共通する標的で整理すれば迷いません。",
+  "yomimono": "慢性骨髄性白血病は、t(9;22)から生じるPh染色体上のBCR::ABL1融合遺伝子が特徴で、その産物は常に働き続けるチロシンキナーゼです。原因分子がはっきりしているので、そこを狙う薬が治療の中心になりました。同じ融合遺伝子を持つPh陽性急性リンパ性白血病にも、イマチニブは添付文書上の適応があります。日本血液学会2024年版では、CMLのTKI治療中はMMR到達まで3か月ごと、到達後は3～6か月ごとにBCR::ABL1を定量します。慢性期で十分な期間のTKI治療と持続した深い分子学的奏効などの条件を満たす場合は、専門医のもとで中止後の頻回な分子モニタリングと再開基準を定めたうえで、無治療寛解を目指すことがあります。病名ではなく「どの異常を標的にするか」で薬を覚えると、他の分子標的薬にもつながります。",
+  "tables": [
+    {
+      "title": "選択肢の疾患と治療の軸",
+      "columns": [
+        "疾患",
+        "特徴的な異常・分類",
+        "治療の軸"
+      ],
+      "rows": [
+        [
+          "慢性骨髄性白血病(a)",
+          "Ph染色体・BCR::ABL1",
+          "BCR::ABL1 TKI"
+        ],
+        [
+          "Ph陽性ALL(e)",
+          "Ph染色体またはBCR::ABL1を伴うALL",
+          "BCR-ABL1 TKIを含む治療"
+        ],
+        [
+          "本態性血小板血症(b)",
+          "Ph陰性MPN(JAK2・CALR・MPL変異)",
+          "血栓症予防(経過観察・低用量アスピリン・細胞減少療法)"
+        ],
+        [
+          "慢性リンパ性白血病(c)",
+          "CD5・CD23陽性の成熟B細胞性腫瘍",
+          "BTK阻害薬・BCL2阻害薬など"
+        ],
+        [
+          "急性前骨髄球性白血病(d)",
+          "PML::RARA融合を伴うAMLの一病型",
+          "ATRA・亜ヒ酸による分化誘導療法"
+        ]
+      ]
+    }
+  ],
+  "eraNote": "BTK 阻害薬のイブルチニブは、第111回の出題前の2016年に再発・難治性 CLL を対象に国内で承認されていた。そのため、チロシンキナーゼ阻害薬を広い薬効分類として読むと c も該当しうる点で、設問文には曖昧さがある。公式正答は a・e である。",
+  "correctionHistory": []
+}

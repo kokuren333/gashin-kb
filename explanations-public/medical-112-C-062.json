@@ -1,0 +1,106 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 112,
+    "block": "C",
+    "number": 62,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/112-C-062",
+    "sourcePdf": "tp180511-01c_01.pdf",
+    "sourcePdfSha256": "235cae8dfad67c989f830fe6c15cd62978e57af7a3bdfd2bfb8cd117272a17bc",
+    "sourcePdfPages": [
+      40,
+      41
+    ]
+  },
+  "kbConceptId": "pulmonary-tuberculosis",
+  "kbSha": "c5d661097cdf61ec3a5109e04d486e67b56a938f",
+  "summary": "喀痰塗抹・PCR陽性の初回肺結核で、耐性を疑う記載はない。標準治療はINH・RFP・PZA＋EBの4剤を2か月、その後INH・RFPで計6か月で、LVFXは含まれない。",
+  "keyPoints": [
+    "この設問は「使用しないもの」を問う。INH・RFP・PZA・EBは初回標準治療の薬剤で、LVFXだけが外れる。",
+    "LVFXは、INHかRFPが使えない場合や多剤耐性結核で検討する薬剤という位置づけである。",
+    "この症例では、INHとRFPが使えない理由も耐性を示す情報も問題文にない。"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "incorrect",
+      "reason": "INHはこの症例の初期2か月の4剤にも、その後の維持期2剤にも含まれる中核薬である。使用しない薬剤ではない。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "incorrect",
+      "reason": "PZAを使えない事情は問題文になく、初期2か月の4剤の1つとして使用する。使用しない薬剤とはいえない。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "label": "c",
+      "verdict": "incorrect",
+      "reason": "薬剤感受性が判明する前の初期2か月は、INH・RFP・PZAにEB（またはSM）を加える。EBは使用する標準薬である。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "label": "d",
+      "verdict": "incorrect",
+      "reason": "RFPは初期2か月から維持期までの全期間（計6か月）を通じて使うキードラッグで、使用しない薬剤ではない。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "correct",
+      "reason": "LVFXは、INHかRFPが使えない場合や、INH・RFP両剤耐性（多剤耐性結核）で検討する薬剤である。この症例には耐性を疑う情報も、INH・RFPを使えない事情もないため、初回標準治療には使用しない。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    }
+  ],
+  "aiAdvice": "「使用しないもの」を問う問題は、標準の4剤を先に思い浮かべて、残った1剤を選ぶと迷いにくいです。INH・RFP・PZA・EBを「初回標準」とひとまとめに覚え、LVFXは「INHかRFPが使えない場合や多剤耐性結核で検討する薬」と対にして整理しておきましょう。",
+  "yomimono": "接触者検診で受診した15歳。IGRAが陽性というだけなら、わかるのは結核菌への感染までで、発病や排菌の有無は判定できません。しかしこの症例は喀痰塗抹が陽性で、結核菌のPCRも陽性、CTにも粒状影があり、活動性の肺結核として治療を始める段階です。潜在性結核感染症のINH単独治療などと混同しないようにしましょう。治療の骨格は、INH・RFP・PZAにEBまたはSMを加えた4剤を2か月、その後INHとRFPで開始時から計6か月です。レボフロキサシンは身近な抗菌薬ですが、結核ではINHかRFPが使えない場合や多剤耐性結核で検討する位置づけで、初回の標準には入りません。",
+  "tables": [
+    {
+      "title": "薬剤の位置づけの整理（結核医療の基準に基づく）",
+      "columns": [
+        "薬剤",
+        "初回標準治療での位置づけ",
+        "使い方"
+      ],
+      "rows": [
+        [
+          "イソニアジド（INH）",
+          "使用する",
+          "初期2か月の4剤、維持期のINH・RFP2剤"
+        ],
+        [
+          "リファンピシン（RFP）",
+          "使用する",
+          "初期2か月から維持期まで通して計6か月"
+        ],
+        [
+          "ピラジナミド（PZA）",
+          "使用する（使用可能な場合）",
+          "初期2か月の4剤の1つ"
+        ],
+        [
+          "エタンブトール（EB）",
+          "使用する",
+          "初期2か月にINH・RFP・PZAへ併用（SMでも可）"
+        ],
+        [
+          "レボフロキサシン（LVFX）",
+          "使用しない",
+          "INHかRFPが使えない場合や多剤耐性結核で検討"
+        ]
+      ]
+    }
+  ],
+  "eraNote": "",
+  "correctionHistory": []
+}

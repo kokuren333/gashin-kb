@@ -1,0 +1,117 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 113,
+    "block": "E",
+    "number": 8,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/113-E-008",
+    "sourcePdf": "tp190415-01e_01.pdf",
+    "sourcePdfSha256": "fa543147f784469bcf59a0266107c5d3dda32079013c9f2b73b018605ab09278",
+    "sourcePdfPages": [
+      7,
+      7
+    ]
+  },
+  "kbConceptId": "respiratory-auscultation-findings",
+  "kbSha": "c5d661097cdf61ec3a5109e04d486e67b56a938f",
+  "summary": "stridorは吸気時に聴こえる上気道閉塞の音で、肺サルコイドーシスの聴診所見ではないため、aが誤り。",
+  "keyPoints": [
+    "stridorは上気道、wheezeは下気道の狭窄を示す音",
+    "fine cracklesは吸気終末、coarse cracklesは吸気早期から聴取",
+    "サルコイドーシスは肺門リンパ節腫脹が主体で呼吸音の異常は乏しいことも多い"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "correct",
+      "reason": "stridorは気管・喉頭など上気道閉塞の音。肺サルコイドーシスは肺門リンパ節腫脹と肉芽腫性病変が主体で、stridorを主所見とせず、組合せは誤り。",
+      "sourceIds": [
+        "SRC2",
+        "SRC8"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "incorrect",
+      "reason": "wheezeは気道狭窄による呼気性の連続音で、喘息の代表的な症状の一つ。正しい組合せ。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ]
+    },
+    {
+      "label": "c",
+      "verdict": "incorrect",
+      "reason": "炎症を起こした胸膜同士がこすれて生じるfriction rubは、結核性胸膜炎で胸膜痛とともに聴取されうる。正しい組合せ。",
+      "sourceIds": [
+        "SRC7",
+        "SRC9"
+      ]
+    },
+    {
+      "label": "d",
+      "verdict": "incorrect",
+      "reason": "間質性肺炎では両側肺底部の吸気性fine crackles（ベルクロ音）が診断の手がかりになる。正しい組合せ。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "incorrect",
+      "reason": "細菌性肺炎では肺胞への滲出液貯留や分泌物増加により、低音で粗いcoarse cracklesが聴取される。正しい組合せ。",
+      "sourceIds": [
+        "SRC2",
+        "SRC6"
+      ]
+    }
+  ],
+  "aiAdvice": "聴診用語は「呼吸相」と「音の高さ・性状」の二軸で整理すると、疾患との対応を忘れにくくなります。stridorは吸気・上気道、wheezeは呼気・下気道とペアで覚え、サルコイドーシスは聴診より画像の病気と押さえておきましょう。",
+  "yomimono": "聴診器一本で、気道のどこで何が起きているかを推理できます。stridorは吸気時に目立つ音楽的な音で、気管や喉頭など上気道の狭窄を示します。一方wheezeは呼気時に主に聞こえ、下気道の狭窄を反映します。cracklesは短く爆発的な断続音で、吸気終末に聞こえる高調なfineと、吸気早期から聞こえる粗いcoarseに分かれます。音の高さと呼吸相の二点を意識すると、用語が整理しやすくなります。なお聴診用語は国や言語でばらつきがあり、欧州呼吸器学会のタスクフォースが標準化を図ってきました。聴診所見は観察者間でもばらつくため、症状や画像と合わせて判断する姿勢が大切です。",
+  "tables": [
+    {
+      "title": "主な副雑音の比較",
+      "columns": [
+        "所見",
+        "主な呼吸相",
+        "性状",
+        "示唆される病態の例"
+      ],
+      "rows": [
+        [
+          "stridor",
+          "吸気",
+          "単調で音楽性の高い連続音",
+          "上気道閉塞（喉頭浮腫、異物、クループなど）"
+        ],
+        [
+          "wheeze",
+          "呼気",
+          "音楽性の連続音",
+          "気道狭窄（喘息など）"
+        ],
+        [
+          "fine crackles",
+          "吸気終末",
+          "短く高音の断続音",
+          "間質性肺炎"
+        ],
+        [
+          "coarse crackles",
+          "吸気早期から",
+          "低音で粗い断続音",
+          "細菌性肺炎など"
+        ],
+        [
+          "friction rub",
+          "吸気・呼気の両相",
+          "こすれる粗い音",
+          "胸膜炎"
+        ]
+      ]
+    }
+  ],
+  "eraNote": "",
+  "correctionHistory": []
+}

@@ -1,0 +1,75 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 112,
+    "block": "C",
+    "number": 4,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/112-C-004",
+    "sourcePdf": "tp180511-01c_01.pdf",
+    "sourcePdfSha256": "235cae8dfad67c989f830fe6c15cd62978e57af7a3bdfd2bfb8cd117272a17bc",
+    "sourcePdfPages": [
+      8,
+      8
+    ]
+  },
+  "kbConceptId": "peripheral-intravenous-potassium-supplementation",
+  "kbSha": "c5d661097cdf61ec3a5109e04d486e67b56a938f",
+  "summary": "末梢静脈では最終K濃度を40 mEq/L以下にする。基剤に20 mEq/L含まれるため、追加できる最大量は40−20＝20 mEqである。",
+  "keyPoints": [
+    "上限は追加分ではなく最終濃度に適用され、基剤のKも合算して判断する",
+    "40は濃度上限の数字であり、追加量ではない",
+    "上限を超えると静脈炎や血管攣縮の危険が高まる"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "incorrect",
+      "reason": "2 mEq追加では最終22 mEq/Lで上限を大きく下回る。安全ではあるが、問われている最大量ではない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "incorrect",
+      "reason": "4 mEq追加では最終24 mEq/Lで上限未満。安全性の問題はないが、最大量を問う設問には合わない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ]
+    },
+    {
+      "label": "c",
+      "verdict": "correct",
+      "reason": "基剤20 mEq/Lに20 mEqを加えると最終40 mEq/Lとなり、末梢静脈の上限ちょうどに達する。これが追加できる最大量。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ]
+    },
+    {
+      "label": "d",
+      "verdict": "incorrect",
+      "reason": "40 mEq追加では最終60 mEq/Lとなり上限を超える。40は濃度上限の数字で、追加量として選ぶのは誤り。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "incorrect",
+      "reason": "200 mEq追加では最終220 mEq/Lとなり、高カリウム血症による不整脈や心停止の危険がある。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4"
+      ]
+    }
+  ],
+  "aiAdvice": "「追加量」と「最終濃度」を分けて書く癖をつけると、dの40のような数字の罠にはまりません。基剤に何が入っているかを、毎回最初に確認しましょう。",
+  "yomimono": "カリウムは体に欠かせない電解質ですが、静脈内へ急いで入れると心臓に有害な事象を招くことがあります。過量になれば四肢のしびれや弛緩性麻痺、不整脈、心ブロック、心停止に至りえます。また、カリウムを含む液は組織刺激性が強く、血管外へ漏れると局所の壊死や皮膚の剥離を起こしえ、化学的な静脈炎や血管攣縮の報告もあります。末梢静脈の濃度上限が40 mmol/Lとされるのは、こうした全身と局所の両方の危険を避けるためです。実は英国NICEの成人輸液ガイドラインは、輸液バッグにカリウムを添加すること自体を危険だと述べています。計算では追加分だけでなく、すでに入っているカリウムも合算した最終濃度で考える習慣をつけましょう。",
+  "tables": [],
+  "eraNote": "",
+  "correctionHistory": []
+}

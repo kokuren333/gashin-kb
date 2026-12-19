@@ -1,0 +1,90 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 113,
+    "block": "C",
+    "number": 60,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/113-C-060",
+    "sourcePdf": "tp190415-01c_01.pdf",
+    "sourcePdfSha256": "4e027fe0bbb143bc7fe087cef09353fdf9afdeb64be9c11337a067a5215495fc",
+    "sourcePdfPages": [
+      40,
+      40
+    ]
+  },
+  "kbConceptId": "smoking-cessation-support-and-brinkman-index",
+  "kbSha": "c5d661097cdf61ec3a5109e04d486e67b56a938f",
+  "summary": "Brinkman指数は1日の喫煙本数×喫煙年数。本症例は15本/日×30年＝450。",
+  "keyPoints": [
+    "Brinkman指数は「本数×年数」。箱数×年数（pack-years）とは単位が異なる。",
+    "年齢（52）や他の検査値は算定に使わない。問題文の「15本/日」「30年間」だけを掛ける。"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "incorrect",
+      "reason": "52は患者の年齢であり、Brinkman指数の算定要素（1日の本数・喫煙年数）ではない。",
+      "sourceIds": [
+        "SRC2"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "incorrect",
+      "reason": "この症例の算定は15本×30年＝450で、154にはならない。",
+      "sourceIds": [
+        "SRC2"
+      ]
+    },
+    {
+      "label": "c",
+      "verdict": "incorrect",
+      "reason": "この症例の算定は15本×30年＝450で、176にはならない。",
+      "sourceIds": [
+        "SRC2"
+      ]
+    },
+    {
+      "label": "d",
+      "verdict": "incorrect",
+      "reason": "350は15本×30年の積と一致しない。この症例では450である。",
+      "sourceIds": [
+        "SRC2"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "correct",
+      "reason": "喫煙は15本/日を30年間なので、定義（本数×年数）どおり15×30＝450となる。",
+      "sourceIds": [
+        "SRC2"
+      ]
+    }
+  ],
+  "aiAdvice": "計算問題は焦ると、年齢の52や別の数字に目が行きがちです。まず「1日何本×何年か」だけを問題文から拾い、掛け算を一度書き出してください。単位（本数か箱数か）の確認も忘れずに。",
+  "yomimono": "Brinkman指数は、1日の本数×喫煙年数で求める喫煙量の指標です。この症例なら15本×30年で450になります。一方、pack-yearsは1日の箱数（紙巻20本を1箱とする）×年数で、同じ人でも0.75箱×30年＝22.5と、単位がまったく違います。計算問題では、本数で数えるのか箱数で数えるのかを最初に確認する癖をつけておくと安心です。なお禁煙治療の保険適用では、35歳以上の場合にブリンクマン指数200以上という要件があります（標準手順書第7版）。喫煙していた期間ごとに本数×年数を求めて足し合わせる点も、あわせて押さえておきましょう。",
+  "tables": [
+    {
+      "title": "Brinkman指数とpack-yearsの比較（本症例：15本/日×30年）",
+      "columns": [
+        "指標",
+        "算定式",
+        "本症例の値"
+      ],
+      "rows": [
+        [
+          "Brinkman指数",
+          "1日の本数×喫煙年数",
+          "15×30＝450"
+        ],
+        [
+          "pack-years",
+          "1日の箱数（紙巻20本＝1箱）×喫煙年数",
+          "0.75×30＝22.5"
+        ]
+      ]
+    }
+  ],
+  "eraNote": "",
+  "correctionHistory": []
+}
