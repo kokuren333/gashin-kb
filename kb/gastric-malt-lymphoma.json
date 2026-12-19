@@ -3,7 +3,8 @@
   "nameJa": "胃MALTリンパ腫",
   "nameEn": "Gastric MALT lymphoma (gastric extranodal marginal zone lymphoma)",
   "questionIds": [
-    "medical-115-A-065"
+    "medical-115-A-065",
+    "medical-120-D-019"
   ],
   "sections": [
     {
@@ -351,6 +352,30 @@
           ]
         }
       ]
+    },
+    {
+      "type": "gastric_cancer_treatment",
+      "title": "胃癌（腺癌）の治療（MALTリンパ腫との区別）",
+      "statements": [
+        {
+          "id": "C36",
+          "text": "胃癌（腺癌）では、外科的切除が唯一根治の可能性のある治療法であり、切除可能な病変（IB〜III期など）では根治的胃切除が適応となる。標準的胃切除は治癒を目的とする主要な術式である。内視鏡的切除は粘膜に限局した分化型・2cm以下・潰瘍なしなどの条件を満たす早期癌に限られる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC13",
+            "SRC14"
+          ]
+        },
+        {
+          "id": "C37",
+          "text": "胃癌治療ガイドラインが治療法として挙げるのは手術、内視鏡的切除、化学療法であり、H. pylori除菌療法は胃癌そのものの治療として位置づけられていない。除菌療法は胃MALTリンパ腫の治療、および内視鏡切除後の異時性胃癌の予防の文脈で用いられるものである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC13",
+            "SRC14"
+          ]
+        }
+      ]
     }
   ],
   "contrastNotes": [
@@ -568,6 +593,22 @@
       "publisher": "National Cancer Institute (PDQ)",
       "kind": "official",
       "points": "辺縁帯リンパ腫の5亜型（節性・脾性・胃MALT・胃外MALTなど）、緩徐進行性リンパ腫の治療選択肢として、抗菌薬療法・低線量放射線療法・リツキシマブを中心とする治療が挙げられていることを支持する。"
+    },
+    {
+      "id": "SRC13",
+      "title": "Japanese Gastric Cancer Treatment Guidelines 2021 (6th edition)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9813208/",
+      "publisher": "Japanese Gastric Cancer Association (Gastric Cancer)",
+      "kind": "guideline",
+      "points": "標準的胃切除が治癒を目的とする主要な術式であること、cN陽性またはT2〜T4a腫瘍の標準術式は全胃切除または幽門側胃切除であること、胃癌の治療法として手術・内視鏡的切除・化学療法が挙げられ除菌療法は胃癌そのものの治療として位置づけられていないこと（除菌は内視鏡切除後の異時性胃癌予防の文脈でのみ言及される）、内視鏡的切除は早期癌の条件を満たす場合に限られることを支持する。"
+    },
+    {
+      "id": "SRC14",
+      "title": "Gastric cancer: ESMO Clinical Practice Guidelines for diagnosis, treatment and follow-up",
+      "url": "https://www.annalsofoncology.org/article/S0923-7534(19)39612-7/fulltext",
+      "publisher": "European Society for Medical Oncology (Annals of Oncology)",
+      "kind": "guideline",
+      "points": "外科的切除が唯一根治の可能性のある治療法であること、切除可能なIB〜III期には根治的胃切除が適応となること、内視鏡的粘膜切除は粘膜限局・分化型・2cm以下・潰瘍なしの早期癌に限られること、本ガイドラインの推奨はリンパ腫には適用されないこと、H. pyloriはリスク因子としてのみ挙げられ治療法としては挙げられていないことを支持する。"
     }
   ],
   "researchedBy": "Muse survey (wave50)",

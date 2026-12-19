@@ -1,0 +1,133 @@
+{
+  "conceptId": "acute-mesenteric-ischemia",
+  "nameJa": "急性腸間膜虚血",
+  "nameEn": "Acute mesenteric ischemia",
+  "questionIds": [
+    "medical-120-D-047"
+  ],
+  "sections": [
+    {
+      "type": "pathophysiology",
+      "title": "病態生理",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "上腸間膜動脈閉塞症では、腹痛が身体所見に比して不釣り合いに強く、初期には腹壁の所見が目立たない。腸管の虚血は粘膜側から始まって漿膜側へ進む。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "筋性防御など腹膜刺激症状が出てきた時点では、すでに腸管壊死を伴っている可能性が高い。腹膜炎は腸管壊死の後期徴候である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "examinations",
+      "title": "検査",
+      "statements": [
+        {
+          "id": "C3",
+          "text": "急性腸間膜虚血を疑えば、造影CT血管撮影（CTA）を遅滞なく行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C4",
+          "text": "腹膜炎を伴う場合は緊急手術を行い、血行再建、壊死腸管の切除、血流が保たれた腸管の温存を図る。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "management",
+      "title": "広範小腸切除後の短腸症候群",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "広範小腸切除後、残存腸管の吸収能が不足すると短腸症候群を来しうる。吸収不良による下痢・脱水、ビタミン・ミネラル欠乏を来しうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "短腸症候群の合併症として、腎結石・胆石・腸管不全関連肝疾患（特に長期静脈栄養に関連）が挙げられている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "甲状腺機能低下は、参照した短腸症候群の合併症一覧には含まれていない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "短腸症候群の合併症と甲状腺機能低下",
+      "points": "下痢・脱水・肝障害・腎結石は短腸症候群の合併症として典型的に挙げられる。甲状腺機能低下は合併症の一覧に含まれておらず、本問の選択肢の中では典型的な術後合併症として考えにくい。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ]
+    }
+  ],
+  "eraConsiderations": [],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "WSES guidelines for the management of acute mesenteric ischemia (2022 update)",
+      "url": "https://link.springer.com/article/10.1186/s13017-022-00443-x",
+      "publisher": "World Journal of Emergency Surgery",
+      "kind": "guideline",
+      "points": "急性腸間膜虚血は腸管血流の途絶で、未治療の死亡率は50%前後である。腹痛が身体所見に比して不釣り合いに強い。腹膜炎は腸管壊死の後期徴候である。疑えば造影CT血管撮影（CTA）を遅滞なく行う。腹膜炎があれば緊急開腹し、血行再建を壊死腸管の切除より先に行い、セカンドルック開腹を24〜48時間後に行う。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Short Bowel Syndrome",
+      "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/short-bowel-syndrome/all-content",
+      "publisher": "National Institute of Diabetes and Digestive and Kidney Diseases",
+      "kind": "official",
+      "points": "短腸症候群は小腸切除後に吸収能が不足して生じる。合併症は脱水、ビタミン・ミネラル低下、低栄養、乳糖不耐症・下痢、細菌過剰増殖、胆石、腎結石、腸管不全関連肝疾患などである。甲状腺機能低下は合併症の一覧に含まれていない。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Short bowel syndrome",
+      "url": "https://medlineplus.gov/ency/article/000237.htm",
+      "publisher": "U.S. National Library of Medicine",
+      "kind": "official",
+      "points": "合併症に細菌過剰増殖、ビタミンB12欠乏による神経障害、下痢による代謝性アシドーシス、胆石、腎結石、脱水、低栄養、骨軟化症、体重減少、腸管不全関連肝疾患、D-乳酸アシドーシスが挙げられている。甲状腺機能低下は一覧にない。"
+    }
+  ],
+  "researchedBy": "claude-sonnet",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI生成・出典照合済み（2026-12-19に外部出典を開いて確認）"
+}

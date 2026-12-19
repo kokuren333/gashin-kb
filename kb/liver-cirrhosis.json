@@ -1,0 +1,119 @@
+{
+  "conceptId": "liver-cirrhosis",
+  "nameJa": "肝硬変",
+  "nameEn": "Liver cirrhosis",
+  "questionIds": [
+    "medical-120-D-074"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "黄疸・腹水・肝性脳症が認められる肝硬変を非代償性肝硬変と呼ぶ。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断",
+      "statements": [
+        {
+          "id": "C2",
+          "text": "腹水好中球数が診断閾値（国内2020年版は250/mm³以上、英国指針は250/mm³超と表現が異なる）に達し、腹腔内に外科的感染源がなければ特発性細菌性腹膜炎（SBP）と診断し、抗菌薬を遅滞なく開始する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C3",
+          "text": "腹水治療は塩分制限が基本で、中等量以上なら利尿薬を併用する。単剤で始めるならスピロノラクトンを第一選択とし、効果が不十分ならループ利尿薬を併用する。治療中は腎機能の悪化に注意する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "長期間の禁酒はアルコール性肝硬変の予後を改善する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "ラクツロースは顕性肝性脳症の治療薬で、腹水の治療薬ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "SBPと腹水治療",
+      "points": "SBPの診断には腹水好中球数を用いる。腹水中に好中球を認めず、発熱・腹部圧痛・培養陽性の提示がなければ、抗菌薬を開始する根拠はない。腹水そのものの治療は塩分制限と利尿薬が中心である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "ラクツロースと腹水治療",
+      "points": "ラクツロースは顕性肝性脳症の治療に用いる薬剤で、腹水の治療薬ではない。意識清明で顕性肝性脳症を示す所見がなければ、ラクツロースを開始する根拠はない。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "腹水治療に関する記述は、2020年改訂第3版の肝硬変診療ガイドラインに基づく。日本消化器病学会は2026年に改訂第4版を公開しているが、その推奨本文は確認できていない。2020年版との一致や変更の有無は判断できないため、本解説は引用した版の範囲に限って記述している。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "肝硬変診療ガイドライン2020（改訂第3版）",
+      "url": "http://www.jsge.or.jp/committees/guideline/guideline/pdf/kankouhen2020_re.pdf",
+      "publisher": "日本消化器病学会",
+      "kind": "guideline",
+      "points": "特発性細菌性腹膜炎（SBP）は腹水好中球250/mm³以上で診断する（培養陽性・陰性を問わない）。腹水Grade 1は塩分制限5〜7g/日で、場合により利尿薬を併用する。Grade 2〜3は塩分制限5〜7g/日と利尿薬（スピロノラクトン25〜50mg/日を第一選択、フロセミド20〜40mg/日併用）を併用する。長期間の禁酒はアルコール性肝硬変の予後を改善する。ラクツロースは顕性肝性脳症の文脈で言及されている。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Guidelines on the management of ascites in cirrhosis (Gut 2021)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7788190/",
+      "publisher": "British Society of Gastroenterology / British Association for the Study of the Liver",
+      "kind": "guideline",
+      "points": "SBP診断は腹水好中球250/mm³超がゴールドスタンダードで、直ちに経験的抗菌薬を開始する。塩分制限は1日5〜6.5g以下である。初回の中等量腹水にはスピロノラクトン単剤（100mg開始、最大400mgまで）が妥当で、再発・重症例ではスピロノラクトンとフロセミドを併用する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "患者さんとご家族のための肝硬変ガイド2023",
+      "url": "https://www.jsge.or.jp/committees/guideline/disease/pdf/kankouhen_2023.pdf",
+      "publisher": "日本消化器病学会 / 日本肝臓学会",
+      "kind": "guideline",
+      "points": "黄疸・腹水・肝性脳症が認められる肝硬変を非代償性肝硬変と呼ぶ。肝硬変では塩分を控えめにすること、飲酒を控えることが生活上の注意点として挙げられている。便秘は肝性脳症の原因となるため、食物繊維の摂取などが勧められている。"
+    }
+  ],
+  "researchedBy": "claude-sonnet",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI生成・出典照合済み（2026-12-19に外部出典を開いて確認）"
+}

@@ -1,0 +1,570 @@
+{
+  "conceptId": "testicular-germ-cell-tumor",
+  "nameJa": "精巣胚細胞腫瘍",
+  "nameEn": "Testicular Germ Cell Tumor",
+  "questionIds": [
+    "medical-115-A-056"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義と組織分類",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "精巣癌の大部分は胚細胞腫瘍であり、精子をつくる胚細胞に由来する。治療計画上、胚細胞腫瘍はセミノーマと非セミノーマに大別される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "精巣胚細胞腫瘍の組織型は、セミノーマ、胎児性癌、奇形腫、卵黄嚢腫瘍、絨毛癌の5つに分けられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "腫瘍が100%セミノーマである場合のみセミノーマとされ、非セミノーマ成分を少しでも含む腫瘍はすべて非セミノーマとして扱い、非セミノーマとして治療する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "成人の精巣胚細胞腫瘍は胚細胞腫瘍 in situ（GCNIS）を前駆病変として発生する。性索・性腺間質腫瘍（ライディッヒ細胞腫、セルトリ細胞腫など）は胚細胞腫瘍とは別の腫瘍群である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "疫学と危険因子",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "精巣癌は若年男性に最も多い固形癌であり、米国では診断年齢の中央値は33歳で、新規症例の約51%が20〜34歳に診断される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "精巣癌の危険因子は停留精巣（cryptorchidism）、精巣癌の家族歴（特に父または兄弟）、精巣癌の既往である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "精巣癌は治癒率の高い癌であり、5年相対生存率は94.6%である。セミノーマ全体の治癒率は90%を超え、低病期のセミノーマ・非セミノーマでは治癒率はほぼ100%に近い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "腫瘍マーカー（AFP・hCG・LDH）",
+      "statements": [
+        {
+          "id": "C8",
+          "text": "精巣胚細胞腫瘍の血清腫瘍マーカーはα-フェトプロテイン（AFP）、β-ヒト絨毛性ゴナドトロピン（β-hCG）、乳酸脱水素酵素（LDH）の3つであり、精巣摘除術の前後に測定する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "AFPの上昇は非セミノーマの40〜60%にみられるが、セミノーマはAFPを産生しない。病理組織が純粋なセミノーマでも血清AFPが上昇している場合は、非セミノーマ成分を含む混合性胚細胞腫瘍として扱う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "β-hCGの上昇は、病期Iの純粋セミノーマの約14%、転移を有するセミノーマの約半数、非セミノーマの40〜60%にみられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "卵黄嚢腫瘍はAFPを産生し、絨毛癌は著明な高値のhCGを産生する。胎児性癌はAFP、hCGのいずれかまたは両方を上昇させうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "LDHはセミノーマ・非セミノーマのいずれでも上昇しうるが、多くの非癌性病態でも上昇するため特異度が低く、腫瘍量の指標および予後分類に用いる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "腫瘍マーカーの半減期はAFPが約5〜7日、hCGが約1〜3日（日本泌尿器科学会ガイドラインではAFP約7日、hCG約48時間）であり、精巣摘除術後のマーカーの下降を半減期に沿って追うことが重要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "AFPは肝疾患でも著明に上昇しうるため、AFP上昇だけでは精巣胚細胞腫瘍と断定できない。hCGも黄体形成ホルモンとの交差反応などによる偽陽性があり、解釈には注意を要する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "転移様式と症状",
+      "statements": [
+        {
+          "id": "C15",
+          "text": "精巣胚細胞腫瘍はリンパ行性に後腹膜リンパ節へ転移しやすく、後腹膜リンパ節腫大は腰背部痛の原因となる。血行性転移では肺転移が最も多く、咳嗽や呼吸器症状をきたす。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "精巣胚細胞腫瘍の初発症状は通常は無痛性の精巣腫大・腫瘤であるが、転移巣の症状（腰背部痛、咳嗽など）が初発症状となることもある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "転移を有する精巣胚細胞腫瘍でも、適切な化学療法により高率に治癒が期待できる。広範な転移を有する症例でも治癒を目的として治療する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "精巣以外の正中線上（後腹膜、縦隔、脳など）にも胚細胞腫瘍が発生することがあり、性腺外胚細胞腫瘍と呼ばれる。精巣原発か性腺外原発かの鑑別には両側精巣の検索が重要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断と病期診断",
+      "statements": [
+        {
+          "id": "C19",
+          "text": "精巣腫瘤の診断では、両側精巣の超音波検査、頸部・鎖骨上リンパ節を含む身体診察、精巣摘除術前後の血清AFP・β-hCG・LDH測定が必須である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "精巣腫瘍の診断・治療の基本は鼠径部からの高位精巣摘除術であり、経陰嚢的生検や経陰嚢的アプローチは局所播種の危険があるため適切ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "病期診断では後腹膜リンパ節の評価（通常はCT）が重要である。CTでリンパ節転移が陰性でも、セミノーマの約20%、非セミノーマの約30%は微小転移を有する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "精巣癌の病期分類はTNM分類に血清マーカーのS分類を加えたものである。S分類S0はマーカーがすべて正常範囲内、S分類S1はAFP 1,000 ng/mL未満かつhCG 5,000 IU/L未満かつLDH正常上限の1.5倍未満、S分類S2はAFP 1,000〜10,000 ng/mLまたはhCG 5,000〜50,000 IU/LまたはLDH 1.5〜10倍、S分類S3はAFP 10,000 ng/mL超またはhCG 50,000 IU/L超またはLDH 10倍超である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prognosis",
+      "title": "予後分類（IGCCCG）",
+      "statements": [
+        {
+          "id": "C23",
+          "text": "転移を有する胚細胞腫瘍の予後は、原発巣（精巣・後腹膜か縦隔か）、肺以外の臓器転移の有無、血清AFP・hCG・LDHの上昇度で決まるInternational Germ Cell Cancer Collaborative Group（IGCCCG）分類で層別化される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "IGCCCG分類では、非セミノーマの予後良好群は精巣・後腹膜原発で肺以外の臓器転移がなく、マーカーが良好範囲（AFP 1,000未満、hCG 5,000未満、LDH 1.5倍未満）である群で、5年生存率は91%である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "IGCCCG分類では、非セミノーマの予後中間群は精巣・後腹膜原発で肺以外の臓器転移がなく、マーカーが中間範囲の群で5年生存率は79%、予後不良群は縦隔原発・肺以外の臓器転移・高度のマーカー上昇のいずれかを有する群で5年生存率は48%である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "本問の症例では、AFP 200 ng/mL、hCG 40 mIU/mLは良好範囲だが、LDH 410 U/Lは基準上限245 U/Lの約1.7倍で中間範囲（1.5〜10倍）に当たるため、S分類はS2となり、精巣原発で肺以外の臓器転移がなければIGCCCG予後中間群に分類される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C27",
+          "text": "転移を有する胚細胞腫瘍の標準的な導入化学療法はシスプラチンを含むBEP療法であり、予後良好群ではBEP 3コースまたはEP 4コース、予後中間群・不良群ではBEP 4コースが行われる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "病期Iセミノーマでは積極的経過観察（サーベイランス）が第一選択であり、補助療法としてはカルボプラチン単剤投与のみが用いられ、放射線療法は日常的には行われない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "病期I非セミノーマでは脈管侵襲の有無で再発リスクを層別化し、脈管侵襲がなければ経過観察が優先され、脈管侵襲があればBEP 1コースが検討される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "化学療法後の残存腫瘍は、セミノーマでは3 cm超の病変をFDG-PETで評価してから方針を決め、非セミノーマではマーカー正常で1 cm超の残存腫瘍は外科的切除が推奨される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "精巣癌治療の晩期合併症として不妊、二次性白血病、腎機能障害、聴力障害、肺機能障害があり、精巣摘除術以外の治療前に精子保存の機会を提供することが推奨される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "他臓器癌の腫瘍マーカーとの鑑別",
+      "statements": [
+        {
+          "id": "C32",
+          "text": "甲状腺癌の血清マーカーはサイログロブリンであり、AFP・hCGの上昇は甲状腺癌を示唆しない。甲状腺癌は頸部腫瘤として発見されることが多く、肺・後腹膜転移をきたす本症例の像とは合わない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "AFPは肝細胞癌でも上昇するが、診断の感度・特異度は不十分であり、AFP上昇のみで肝細胞癌とは診断できない。肝細胞癌の診断には造影CT・MRIでの動脈相濃染と静脈相washoutなどの画像所見が必要である。本症例では肝機能は正常で、CTで肝腫瘤の記載はない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C34",
+          "text": "膵癌の腫瘍マーカーはCA19-9であり特異度は低い。膵癌は上腹部痛・背部痛・黄疸・体重減少をきたすが、AFP・hCGの上昇をきたすことは通常なく、本症例のCA19-9は正常である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C35",
+          "text": "大腸癌の腫瘍マーカーはCEAであり、術前CEA高値は予後不良因子だが、CEAはスクリーニングには有用ではない。本症例のCEAは正常であり、AFP・hCGの上昇は大腸癌では説明できない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8",
+            "SRC1"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "セミノーマは100%セミノーマ成分のみの腫瘍で、AFPを産生しない。非セミノーマは胎児性癌・卵黄嚢腫瘍・絨毛癌・奇形腫のいずれかを含み、AFPやhCGを上昇させることが多い。AFPが上昇していれば、病理がセミノーマ様でも非セミノーマとして扱う。本問ではAFP 200 ng/mLとhCG 40 mIU/mLの上昇があり、非セミノーマを示唆する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "セミノーマ vs 非セミノーマ"
+    },
+    {
+      "points": "AFPは精巣胚細胞腫瘍（特に卵黄嚢腫瘍を含む非セミノーマ）と肝細胞癌の両方で上昇する。AFPは肝疾患でも上昇し、肝細胞癌の診断にはAFP単独では不十分で画像診断が必要である。本問ではAST・ALTは正常で肝腫瘤の記載がなく、若年男性の両肺多発腫瘤と後腹膜リンパ節腫大を伴う像は精巣胚細胞腫瘍に合致する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC7"
+      ],
+      "topic": "AFP上昇の鑑別：精巣胚細胞腫瘍 vs 肝細胞癌・肝疾患"
+    },
+    {
+      "points": "hCGは胚細胞腫瘍のほか、妊娠、絨毛性疾患でも上昇する。男性では妊娠はなく、絨毛癌を含む胚細胞腫瘍がhCG上昇の主因となる。黄体形成ホルモンとの交差反応による偽陽性もあるが、本問ではAFPも同時に上昇しており偽陽性では説明しにくい。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "hCG上昇の鑑別：胚細胞腫瘍 vs 妊娠・絨毛性疾患・偽陽性"
+    },
+    {
+      "points": "LDHは腫瘍量を反映するが、溶血、心筋梗塞、肝疾患など多くの非癌性病態でも上昇するため、単独では原発巣の推定には使えない。本問ではLDH 410 U/L（基準上限の約1.7倍）であり、予後分類（S分類S2・IGCCCG中間群）の材料となる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "LDH上昇の非特異性"
+    },
+    {
+      "points": "後腹膜リンパ節腫大は悪性リンパ腫でもみられるが、リンパ腫ではAFP・hCGの上昇は通常ない。性腺外胚細胞腫瘍も後腹膜に原発しうるが、その場合もマーカーは同じであり、原発巣の決定には両側精巣の超音波検査が必須である。精巣原発が最も多い。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "後腹膜リンパ節腫大の鑑別：精巣原発 vs 悪性リンパ腫・性腺外胚細胞腫瘍"
+    },
+    {
+      "points": "両肺の多発腫瘤は血行性転移の典型像である。25歳男性の原発性肺癌はまれであり、原発性肺癌ではAFP・hCGの上昇は通常ない。感染症では発熱・炎症反応を伴うことが多いが、本問では体温正常・白血球正常で、後腹膜リンパ節腫大とマーカー上昇を伴うため転移が最も考えやすい。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "肺多発腫瘤の鑑別：転移 vs 原発性肺癌・感染症"
+    },
+    {
+      "points": "甲状腺癌は分化型ではサイログロブリンをマーカーとし、頸部腫瘤として発見される。AFP・hCGの上昇は甲状腺癌では説明できず、本問の後腹膜リンパ節腫大・肺多発腫瘤も甲状腺癌の転移様式として典型的ではない。",
+      "sourceIds": [
+        "SRC10",
+        "SRC1"
+      ],
+      "topic": "甲状腺癌との対比"
+    },
+    {
+      "points": "肝細胞癌はAFPを上昇させるが、通常は慢性肝疾患・肝硬変を背景とし、肝内腫瘤を形成する。本問ではAST 40・ALT 38と肝機能はほぼ正常で、CTで肝腫瘤ではなく後腹膜リンパ節腫大と肺腫瘤が指摘されており、肝癌原発では説明しにくい。hCGの上昇も肝癌では典型的ではない。",
+      "sourceIds": [
+        "SRC7",
+        "SRC1"
+      ],
+      "topic": "肝癌との対比"
+    },
+    {
+      "points": "膵癌のマーカーはCA19-9であり、本問のCA19-9は10 U/mLと正常である。膵癌は上腹部痛・背部痛・黄疸をきたすが、AFP・hCGの上昇や両肺多発腫瘤をきたすことは通常なく、25歳での発症もまれである。",
+      "sourceIds": [
+        "SRC9",
+        "SRC1"
+      ],
+      "topic": "膵癌との対比"
+    },
+    {
+      "points": "大腸癌のマーカーはCEAであり、本問のCEAは3.8 ng/mLと正常である。大腸癌の転移は肝・肺に多いが、AFP・hCGの上昇は大腸癌では説明できず、後腹膜リンパ節の8 cm腫大も大腸癌の初発像として典型的ではない。",
+      "sourceIds": [
+        "SRC8",
+        "SRC1"
+      ],
+      "topic": "大腸癌との対比"
+    },
+    {
+      "points": "若年男性の腰背部痛は整形外科的疾患や尿路結石でもみられるが、本問では数か月にわたる腰背部痛に咳嗽、肺多発腫瘤、後腹膜リンパ節腫大、AFP・hCG上昇が合併しており、後腹膜転移による痛みが最も考えやすい。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "腰背部痛の原因：後腹膜転移 vs 整形外科的疾患・尿路結石"
+    },
+    {
+      "points": "2週間持続する咳嗽と両肺多発腫瘤は、感染症では発熱・炎症反応を伴うことが多く、本問では体温36.5℃・白血球8,300と炎症所見に乏しい。原発性肺癌は25歳ではまれで、AFP・hCG上昇を伴わない。後腹膜リンパ節腫大とマーカー上昇を合わせると胚細胞腫瘍の肺転移が最も整合する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "若年男性の咳嗽・肺腫瘤：胚細胞腫瘍転移 vs 感染症・原発肺癌"
+    },
+    {
+      "points": "ライディッヒ細胞腫・セルトリ細胞腫などの性索間質腫瘍は精巣腫瘍の少数派で、AFP・hCGを産生せず、ホルモン産生による症状（女性化乳房など）をきたすことがある。本問のマーカー上昇と転移様式は胚細胞腫瘍に合致する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "精巣胚細胞腫瘍 vs 性索・性腺間質腫瘍"
+    },
+    {
+      "points": "AFP 200 ng/mL（基準20以下）とhCG 40 mIU/mL（基準0.7以下）の同時上昇は、非セミノーマ胚細胞腫瘍を示唆する。CEA・CA19-9が正常であることは大腸癌・膵癌を否定的に支持する。LDH 410 U/Lは基準上限の約1.7倍で、S分類S2・IGCCCG中間群に相当する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "本症例のマーカー組合せの読み方"
+    }
+  ],
+  "eraConsiderations": [
+    "第115回（2021年）出題時、EAU精巣癌ガイドラインは2020〜2021年版が現行であった。本KBは現行のEAU 2026年版とNCI PDQで裏付けたが、AFP・hCG・LDHの3マーカー、セミノーマはAFPを産生しないこと、IGCCCG分類の枠組みはいずれも出題時から変わっていない。",
+    "日本泌尿器科学会のガイドラインは2009年版（本KBの出典SRC3、全文をライブ確認）の後に2015年版、2024年版（『精巣癌診療ガイドライン 2024年版』、金原出版）が刊行されている。2024年版の本文は無料公開されておらず、その推奨内容は本KBでは未確認[?]である。ただし基本的な診断・治療の枠組みは2009年版とEAU現行版で一致している。",
+    "IGCCCGの予後分類の5年生存率（良好群91%、中間群79%、不良群48%）は1997年の原著論文の数値である。出題時（2021年）にはIGCCCG分類自体は現行の標準であった。",
+    "精巣癌取扱い規約は第115回出題時には第4版（2018年）が現行であり、現在は第5版（2026年）が刊行されている。組織分類の基本枠組みに大きな変更はない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Testicular Cancer Treatment (PDQ®) – Health Professional Version",
+      "url": "https://www.cancer.gov/types/testicular/hp/testicular-treatment-pdq",
+      "publisher": "National Cancer Institute",
+      "kind": "official",
+      "points": "精巣胚細胞腫瘍の定義・組織型、危険因子、AFP・β-hCG・LDHの解釈、セミノーマはAFPを産生しないこと、鼠径部高位精巣摘除術、後腹膜リンパ節評価、IGCCCG分類、晩期合併症と精子保存をbrowser.openでライブ確認済み。"
+    },
+    {
+      "id": "SRC2",
+      "title": "EAU Guidelines on Testicular Cancer",
+      "url": "https://uroweb.org/guidelines/testicular-cancer",
+      "publisher": "European Association of Urology",
+      "kind": "guideline",
+      "points": "EAU精巣癌ガイドライン（2026年版、2024年版の限定改訂）。両側精巣超音波・身体診察・摘除術前後のマーカー測定、TNM＋S分類のカットオフ、IGCCCGによる化学療法強度、BEP療法、病期Iの管理、化学療法後残存腫瘍の対応をbrowser.openおよびガイドライン要約の検索結果で確認済み。"
+    },
+    {
+      "id": "SRC3",
+      "title": "精巣腫瘍診療ガイドライン（2009年版）",
+      "url": "https://www.urol.or.jp/lib/files/other/guideline/11_testicular_tumor_2009.pdf",
+      "publisher": "日本泌尿器科学会",
+      "kind": "guideline",
+      "points": "日本泌尿器科学会の精巣腫瘍診療ガイドライン。組織分類、マーカーの半減期（AFP約7日、hCG約48時間）、IGCCC、性腺外胚細胞腫瘍、晩期合併症と精子保存をbrowser.openで全文PDFをライブ確認済み。"
+    },
+    {
+      "id": "SRC4",
+      "title": "International germ cell consensus classification: a prognostic factor-based staging system for metastatic germ cell cancers",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9053482/",
+      "publisher": "International Germ Cell Cancer Collaborative Group, Journal of Clinical Oncology 1997;15(2):594-603",
+      "kind": "primary",
+      "points": "IGCCCG分類の原著論文。5,202例の非セミノーマと660例のセミノーマの解析。良好群・中間群・不良群の定義と5年生存率（91%、79%、48%）、予後因子（縦隔原発、AFP・hCG・LDH上昇、肺以外の臓器転移）をPubMed抄録でライブ確認済み。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Diagnosis and Treatment of Early-Stage Testicular Cancer: AUA Guideline (2023)",
+      "url": "https://www.auanet.org/guidelines-and-quality/guidelines/testicular-cancer-guideline",
+      "publisher": "American Urological Association",
+      "kind": "guideline",
+      "points": "AUA早期精巣癌ガイドライン（2019年策定、2023年改訂）。精巣癌は若年男性に最も多い固形癌であること、低病期の管理とサーベイランスの位置づけをbrowser.openでライブ確認済み。"
+    },
+    {
+      "id": "SRC6",
+      "title": "SEER Cancer Stat Facts: Testicular Cancer",
+      "url": "https://seer.cancer.gov/statfacts/html/testis.html",
+      "publisher": "National Cancer Institute, Surveillance, Epidemiology, and End Results Program",
+      "kind": "official",
+      "points": "米国SEER統計。診断年齢中央値33歳、20〜34歳が新規症例の51.0%、5年相対生存率94.6%（2016〜2022年）をbrowser.openでライブ確認済み。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Primary Liver Cancer Treatment (PDQ®) – Health Professional Version",
+      "url": "https://www.cancer.gov/types/liver/hp/adult-liver-treatment-pdq",
+      "publisher": "National Cancer Institute",
+      "kind": "official",
+      "points": "AFPは診断の感度・特異度が不十分で、肝細胞癌の診断には画像診断が必要であること、AFPは大腸癌転移などでも上昇しうることをbrowser.openでライブ確認済み。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Colon Cancer Treatment (PDQ®) – Health Professional Version",
+      "url": "https://www.cancer.gov/types/colorectal/hp/colon-treatment-pdq",
+      "publisher": "National Cancer Institute",
+      "kind": "official",
+      "points": "CEAは大腸癌の管理に用いる血清糖蛋白で、スクリーニングには有用ではなく、術前CEA高値は予後不良因子であることをbrowser.openでライブ確認済み。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Pancreatic Cancer Treatment (PDQ®) – Health Professional Version",
+      "url": "https://www.cancer.gov/types/pancreatic/hp/pancreatic-treatment-pdq",
+      "publisher": "National Cancer Institute",
+      "kind": "official",
+      "points": "膵癌に特異的なマーカーはなく、CA19-9は特異度が低く、診断時に多くの患者で上昇するが正常でも再発を否定できないことをbrowser.openでライブ確認済み。"
+    },
+    {
+      "id": "SRC10",
+      "title": "Thyroid Cancer Treatment (PDQ®) – Health Professional Version",
+      "url": "https://www.cancer.gov/types/thyroid/hp/thyroid-treatment-pdq",
+      "publisher": "National Cancer Institute",
+      "kind": "official",
+      "points": "甲状腺癌の4型（乳頭癌・濾胞癌・髄様癌・未分化癌）と、分化型甲状腺癌の再発マーカーとして血清サイログロブリンが用いられることをbrowser.openでライブ確認済み。"
+    }
+  ],
+  "researchedBy": "muse",
+  "researchedAt": "2026-12-19",
+  "verificationState": "unverified"
+}

@@ -1,0 +1,168 @@
+{
+  "conceptId": "polyhydramnios",
+  "nameJa": "羊水過多",
+  "nameEn": "Polyhydramnios",
+  "questionIds": [
+    "medical-120-F-044"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・重症度",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "羊水過多は、最深羊水ポケット8cm以上または羊水指数24cm以上と定義される。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "羊水過多は軽度（AFI 24.0〜29.9cm）、中等度（AFI 30.0〜34.9cm）、重度（AFI 35.0cm以上）に分類される。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "management",
+      "title": "管理",
+      "statements": [
+        {
+          "id": "C3",
+          "text": "羊水除去は、重度の羊水過多における重度の母体不快感・呼吸困難の場合にのみ考慮する。AFI値だけでは羊水除去の適応を決められない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "軽度特発性羊水過多では、満期に自然分娩を待つことが適切である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "羊水過多では原因検索と胎児well-being評価を行う。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "examinations",
+      "title": "検査",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "頸管長測定は早産リスクの層別化に使えるが、陽性のみで管理を決めてはならず、切迫早産の判断には頸管開大・展退や子宮収縮などの臨床所見も併せて評価する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "ベタメタゾンは、妊娠週数と1週以内の早産見込みで適応を決める。24〜34週で7日以内の分娩リスクがある場合に単回コースが推奨される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "子宮収縮抑制薬は、切迫早産を診断し、分娩を遅延させる必要がある場合に検討する。一般に48時間まで有効で、48時間の遅延が新生児に利益をもたらす場合にのみ使用する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "妊娠中の50g経口ブドウ糖負荷試験（非空腹、1時間値）の基準範囲は140mg/dL未満である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "羊水除去と頸管長測定",
+      "points": "AFI 28cmは軽度に当たり、母体症状がなければ羊水除去の適応は決められない。頸管所見が未評価の場合、早産リスクを評価するために子宮頸管長測定を先行する。頸管長は単独で治療開始を決める所見ではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "ベタメタゾンとリトドリン",
+      "points": "ベタメタゾンは妊娠週数と1週以内の早産見込みで判断し、リトドリンは切迫早産の診断と分娩遅延の必要性があって検討する。羊水過多だけでは、いずれの薬剤も直ちに投与する根拠にならない。",
+      "sourceIds": [
+        "SRC3"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "産婦人科診療ガイドライン産科編2023の本文は確認できていない。本KBの記述はSMFM Consult Series #46（2018年、2024年再確認）とACOG Practice Bulletin No.171に基づく。",
+    "羊水過多に対する頸管長測定を明示的に推奨する記載は確認できていない。頸管長測定は、切迫早産のリスク評価の手段として位置づけている。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "SMFM Consult Series #46: Evaluation and management of polyhydramnios (Am J Obstet Gynecol 2018;219:B2-B8)",
+      "url": "https://publications.smfm.org/publications/263-society-for-maternal-fetal-medicine-consult-series-46/",
+      "publisher": "Society for Maternal-Fetal Medicine",
+      "kind": "guideline",
+      "points": "羊水過多は最深羊水ポケット8cm以上または羊水指数24cm以上と定義する。羊水除去は重度の羊水過多における重度の母体不快感・呼吸困難の場合にのみ考慮する。インドメタシンは羊水減少目的のみでは使用しない。軽度特発性羊水過多では定期の胎児サーベイランスは不要で、満期に自然分娩を待つ。他の適応がなければ39週未満の誘発はしない。重度では三次施設で分娩する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Management of Symptomatic Polyhydramnios（SMFM Consult Series #46の解説）",
+      "url": "https://www.exxcellence.org/list-of-pearls/management-of-polyhydramnios/",
+      "publisher": "Society for Academic Specialists in General Obstetrics and Gynecology",
+      "kind": "article",
+      "points": "羊水過多は軽度（AFI 24.0〜29.9cmまたはDVP 8cm以上12cm未満）、中等度（AFI 30.0〜34.9cmまたはDVP 12cm以上16cm未満）、重度（AFI 35.0cm以上またはDVP 16cm以上）に分類される。重度・有症状例では羊水除去を検討する。軽度特発性羊水過多では満期の自然分娩を待つことが適切である。"
+    },
+    {
+      "id": "SRC3",
+      "title": "ACOG Practice Bulletin No.171: Management of Preterm Labor",
+      "url": "https://journals.lww.com/greenjournal/fulltext/10.1097/aog.0000000000001711~practice-bulletin-no-171-management-of-preterm-labor",
+      "publisher": "American College of Obstetricians and Gynecologists",
+      "kind": "guideline",
+      "points": "切迫早産の診断は規則的子宮収縮と頸管開大・展退の変化による。頸管長測定と胎児フィブロネクチンは早産リスクの層別化に使えるが、陽性のみで管理を決めてはならない。子宮収縮抑制薬は一般に48時間まで有効で、48時間の遅延が新生児に利益をもたらす場合にのみ使用する。ベタメタゾンは24〜34週で7日以内の分娩リスクがある場合に単回コースを推奨する（ベタメタゾン12mg筋注2回、24時間間隔）。"
+    },
+    {
+      "id": "SRC4",
+      "title": "GTT 1 Hour, Non-Fasting（50 gram dose for pregnancy）",
+      "url": "https://www.healthcare.uiowa.edu/path_handbook/handbook/test3567.html",
+      "publisher": "University of Iowa Hospitals & Clinics",
+      "kind": "official",
+      "points": "妊娠中の50g経口ブドウ糖負荷試験（非空腹、1時間値）の基準範囲は140mg/dL未満である。ACOG Practice Bulletin No.190（妊娠糖尿病）に基づく。"
+    }
+  ],
+  "researchedBy": "claude-sonnet",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI生成・出典照合済み（2026-12-19に外部出典を開いて確認）"
+}

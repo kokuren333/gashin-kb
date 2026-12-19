@@ -1,0 +1,204 @@
+{
+  "conceptId": "gerd",
+  "nameJa": "胃食道逆流症",
+  "nameEn": "Gastroesophageal reflux disease",
+  "questionIds": [
+    "medical-120-A-012"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "GERDは、胃食道逆流により食道粘膜傷害、わずらわしい症状、またはその両方が生じる状態である。逆流性食道炎と非びらん性胃食道逆流症（NERD）に分けられる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "GERDの定型症状は胸やけと呑酸である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症状",
+      "statements": [
+        {
+          "id": "C3",
+          "text": "慢性咳嗽は、食道・喉頭への逆流により生じうるGERDの食道外症状である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "慢性咳嗽の機序には、咽頭・気道への直接刺激（微量誤嚥を含む）と、食道への逆流を介した迷走神経反射の二つが考えられている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "気管支喘息や喉頭炎もGERDの食道外症状として挙げられるが、食道外症状をGERDに帰する前に、GERD以外の原因を評価する必要がある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "動悸や呼吸困難は、参照したガイドラインの症状一覧にGERDの症状として挙げられていない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "食道外症状のみで定型症状がない場合、PPI治療の前に逆流検査による評価を行うことが推奨される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "慢性咳嗽をGERDと判断する際は、呼吸器疾患など他の原因も考慮する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C9",
+          "text": "原因不明の慢性咳嗽に対するPPI単独の効果は限定的であり、PPI単独治療を一律に行うべきではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "過食はGERDの症状ではなく、逆流の誘発因子として挙げられる。胃の伸展は一過性下部食道括約筋弛緩を介して逆流を促す。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "生活習慣の改善（就寝前2〜3時間以内の食事の回避、誘因となる食品の回避、肥満例での減量）は、GERD症状の改善に有用である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "慢性咳嗽",
+      "points": "慢性咳嗽はGERDの食道外症状の一つだが、原因は呼吸器疾患をはじめ多彩で、咳があるからGERDと決めつけることはできない。定型症状を伴わない慢性咳嗽では、PPIを先行させるのではなく逆流検査による評価が推奨される。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "喘息と喘鳴",
+      "points": "気管支喘息はGERDの食道外症状として挙げられるが、喘鳴そのものがGERDの症状として直接記載されているわけではない。GERDによる喘息と診断するには、逆流の客観的確認と他原因の除外が必要である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "過食",
+      "points": "過食は症状ではなく、逆流の誘発因子である。症状と誘発因子を区別する。",
+      "sourceIds": [
+        "SRC5"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "本KBは、日本消化器病学会『胃食道逆流症（GERD）診療ガイドライン2021（改訂第3版）』を根拠の中心とする。",
+    "GERD診療ガイドライン2026（改訂第4版）が2026年10月に刊行されたが、本文は確認できておらず、食道外症状の記載が2021年版から変わったかどうかは分からない。このKBの内容は2021年版の範囲に限られる。",
+    "PPIの効果に関する記述は、原因不明の慢性咳嗽に対するPPI単独治療に限られる。定型症状を伴うGERDに対するPPI治療の位置づけとは別である。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Evidence-based clinical practice guidelines for gastroesophageal reflux disease 2021",
+      "url": "https://link.springer.com/article/10.1007/s00535-022-01861-z",
+      "publisher": "日本消化器病学会（Journal of Gastroenterology）",
+      "kind": "guideline",
+      "points": "GERDの定義（逆流により食道粘膜傷害、わずらわしい症状、またはその両方が生じる状態。逆流性食道炎とNERDに分類）、定型症状（胸やけ・呑酸）、食道外症状（慢性咳嗽、気管支喘息、喉頭炎、睡眠障害、歯の酸蝕症）、酸性GERの機序（一過性下部食道括約筋弛緩、腹圧上昇、LES圧低下）を支持する英語要約版。"
+    },
+    {
+      "id": "SRC2",
+      "title": "ACG Clinical Guideline: Guidelines for the Diagnosis and Management of Gastroesophageal Reflux Disease",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8754510/",
+      "publisher": "American College of Gastroenterology",
+      "kind": "guideline",
+      "points": "定型症状は胸やけと呑酸。食道外症状をGERDに帰する前にGERD以外の原因を評価すること、定型症状のない食道外症状ではPPI治療の前に逆流検査を行うこと、内視鏡はGERD関連の喘息・慢性咳嗽の診断方法としないこと、就寝前2〜3時間以内の食事の回避・誘因食品の回避・肥満例での減量を支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Investigation of extraesophageal gastroesophageal reflux disease",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3959476/",
+      "publisher": "Journal of Neurogastroenterology and Motility",
+      "kind": "review",
+      "points": "食道外症状の二つの機序（咽頭・気道への直接刺激・微量誤嚥と、迷走神経を介した食道-気管-気管支反射）、GERDが慢性咳嗽の主な原因の一つであることを支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Chronic Cough Due to Gastroesophageal Reflux in Adults: CHEST Guideline and Expert Panel Report",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27614002/?dopt=Abstract",
+      "publisher": "American College of Chest Physicians",
+      "kind": "guideline",
+      "points": "逆流性咳嗽に対するPPI単独治療は単独では有効性を示さなかったこと、生活習慣の改善・減量が有効な場合があること、慢性咳嗽では咳の一般的な原因に対する診断・治療アルゴリズムを用いることを支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "胃食道逆流症（GERD）診療ガイドライン2021（改訂第3版）",
+      "url": "https://www.nankodo.co.jp/g/g9784524227419/",
+      "publisher": "日本消化器病学会（南江堂）",
+      "kind": "guideline",
+      "points": "2021年4月刊行の改訂第3版（178頁）。非定型的症状・食道外症状を扱う章があり、慢性咳嗽・喘息が食道外症状として取り上げられている。過食は逆流の誘発因子として挙げられている。書籍本文は有料版のため、慢性咳嗽に対するPPIの効果限定の記載は英語要約版およびCHESTガイドラインとあわせて確認している。"
+    }
+  ],
+  "researchedBy": "kokuren-clone-b1",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI生成・出典照合済み（日本語版ガイドライン書籍の本文は有料のため、食道外症状の章の原文全文の再読は未実施。英語要約版・ACG・CHESTガイドラインで裏づけを確認）"
+}
