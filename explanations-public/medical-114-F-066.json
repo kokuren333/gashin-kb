@@ -1,0 +1,71 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 114,
+    "block": "F",
+    "number": 66,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/114-F-066",
+    "sourcePdf": "tp200421-01f_01.pdf",
+    "sourcePdfSha256": "d9a8943f8a2fb2744caa41565971b6f48ad2864b3a564598f3009444169ca40d",
+    "sourcePdfPages": [
+      44,
+      45
+    ]
+  },
+  "kbConceptId": "pneumocystis-pneumonia",
+  "kbSha": "c5d661097cdf61ec3a5109e04d486e67b56a938f",
+  "summary": "CD4 35/μLのHIV感染例で両側びまん性の肺胞病変があり、呼吸障害の主病態は肺胞レベルのガス交換障害（拡散能障害）である。",
+  "keyPoints": [
+    "PaCO2 30 Torrと低値で、換気不全ではなく低酸素に伴う過換気の状態である。",
+    "胸部CTはびまん性のすりガラス影に嚢胞様の透亮像を伴い、肺実質病変の所見である。",
+    "CD4 35/μL、舌病変、帯状疱疹の反復から、HIV感染に伴う免疫不全を背景としたニューモシスチス肺炎が考えられる。"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "incorrect",
+      "reason": "換気血流比不均衡も低酸素血症の機序の一つだが、この症例で主体と考えるのは、びまん性肺胞障害に由来する肺胞レベルのガス交換障害である。",
+      "sourceIds": [
+        "SRC5"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "incorrect",
+      "reason": "呼吸筋疲労が主病態であれば換気不全からPaCO2は上昇するはずだが、本例のPaCO2は30 Torrと低値である。",
+      "sourceIds": [
+        "SRC5"
+      ]
+    },
+    {
+      "label": "c",
+      "verdict": "incorrect",
+      "reason": "本例の病変は上気道ではなく、両側びまん性の肺実質（肺胞・間質）病変である。",
+      "sourceIds": [
+        "SRC5"
+      ]
+    },
+    {
+      "label": "d",
+      "verdict": "correct",
+      "reason": "両側びまん性のすりガラス影と肺胞障害を背景に、低酸素血症（PaO2 68 Torr、SpO2 92%）と呼吸性アルカローシス（PaCO2 30 Torr）を示す。これは肺胞でのガス交換障害（拡散能障害）に矛盾しない。",
+      "sourceIds": [
+        "SRC5",
+        "SRC3"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "incorrect",
+      "reason": "肺胞低換気ならPaCO2は上昇する。本例はPaCO2 30 Torrで、CO2の貯留はなくむしろ過換気である。",
+      "sourceIds": [
+        "SRC5"
+      ]
+    }
+  ],
+  "aiAdvice": "低酸素血症の問題では、まずPaCO2を見ましょう。上がっていれば換気の問題、下がっていれば肺胞のガス交換の問題という流れで選択肢を絞れます。本例のようにHIVを示す所見が並ぶ症例でも、慌てずに血液ガスと画像から病態を言語化する癖をつけておくと、後半の設問にも対応しやすくなります。",
+  "yomimono": "血液ガスは「酸素だけでなく二酸化炭素も見る」のが入口です。本例はPaO2 68 Torrと低酸素なのにPaCO2は30 Torrと低く、肺が換気できていないのではなく、酸素不足を補おうとして過換気になっている状態です。ニューモシスチス肺炎は重症になると好中球性の肺胞内炎症でびまん性肺胞障害を起こし、ガス交換が障害されます。HRCTでは典型的にびまん性のすりガラス影を示し、経過中に嚢胞性変化や気胸を伴うこともあります。HIV感染者ではCD4が200/μL未満でST合剤による予防を行い、発症時の抗HIV治療は2週以内の開始とされています。本例のCD4は35/μLでした。",
+  "tables": [],
+  "eraNote": "",
+  "correctionHistory": []
+}

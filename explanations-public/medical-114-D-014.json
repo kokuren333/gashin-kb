@@ -1,0 +1,116 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 114,
+    "block": "D",
+    "number": 14,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/114-D-014",
+    "sourcePdf": "tp200421-01d_01.pdf",
+    "sourcePdfSha256": "dbbd41901b75a0385fcf8b83cf7fbdd5d1e16ec43bc891712a73d1915f024abc",
+    "sourcePdfPages": [
+      11,
+      11
+    ]
+  },
+  "kbConceptId": "acute-pancreatitis",
+  "kbSha": "3e1991f0281be107d5bccbe8c6de3bdf4c982e52",
+  "summary": "急性膵炎の重症度判定の予後因子（各1点・9項目）に含まれるのはCRP（≧15 mg/dL）とBUN（≧40 mg/dL）。PaCO2・リパーゼ・トリプシンは含まれない。",
+  "keyPoints": [
+    "予後因子の「呼吸」項目はPaO2≦60 mmHgで、PaCO2はSIRS項目（PaCO2<32 Torr）の一部としてのみ登場する。",
+    "リパーゼは診断に使う膵酵素で、予後因子に入る酵素はLDH（基準値上限の2倍以上）である。",
+    "予後因子3点以上、または造影CT Grade 2以上のどちらか一方で重症と判定する。"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "correct",
+      "reason": "CRP≧15 mg/dLが予後因子の1項目（1点）に含まれるため正解。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "incorrect",
+      "reason": "予後因子の呼吸項目はPaO2≦60 mmHg（または人工呼吸管理を要する呼吸不全）で、PaCO2そのものは予後因子ではない。PaCO2<32 TorrはSIRS項目の一部として使われるだけである。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "label": "c",
+      "verdict": "correct",
+      "reason": "BUN≧40 mg/dL（またはCr≧2 mg/dL）、もしくは乏尿が予後因子の1項目（1点）に含まれるため正解。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "label": "d",
+      "verdict": "incorrect",
+      "reason": "リパーゼは診断で用いる膵酵素であり、重症度の予後因子には含まれない。予後因子に入る酵素はLDHである。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "incorrect",
+      "reason": "トリプシンは予後因子9項目に含まれない。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    }
+  ],
+  "aiAdvice": "予後因子は9項目を丸暗記するより、「リパーゼ・トリプシンは診断用、LDHやCRPは重症度用」と役割で分けると迷いにくいです。PaCO2とPaO2、BUNとCrのように紛らわしい組合せが出やすいので、表で基準値を一度声に出して確認しておくと安心です。",
+  "yomimono": "急性膵炎では、入院時に軽症に見えても後から重症化することがあります。予後因子は発症48時間以内に、診断時、24時間以内、24〜48時間以内と繰り返し評価します。予後因子3点以上を重症とした場合の死亡予測は、感度0.62、特異度0.90と報告されています。感度はそれほど高くないので、点数が低くても安心はできません。重症判定は造影CT Gradeでも行い、予後因子3点以上かCT Grade 2以上のどちらか一方を満たせば重症です。2016年の全国調査では、致命率は予後因子のみ重症で9.0%、造影CT Gradeのみ重症で2.1%、両方重症で19.1%でした。二つの物差しは違う側面を見ていて、両方そろうと危険度が大きく上がることが分かります。",
+  "tables": [
+    {
+      "title": "急性膵炎の予後因子（各1点・9項目）",
+      "columns": [
+        "項目",
+        "基準"
+      ],
+      "rows": [
+        [
+          "Base excess／ショック",
+          "BE≦−3 mEq/L または 収縮期血圧≦80 mmHg"
+        ],
+        [
+          "呼吸",
+          "PaO2≦60 mmHg（room air）または人工呼吸管理を要する呼吸不全"
+        ],
+        [
+          "腎",
+          "BUN≧40 mg/dL（またはCr≧2 mg/dL）または乏尿（輸液後も1日尿量400 mL以下）"
+        ],
+        [
+          "LDH",
+          "基準値上限の2倍以上"
+        ],
+        [
+          "血小板数",
+          "≦10万/mm3"
+        ],
+        [
+          "総Ca",
+          "≦7.5 mg/dL"
+        ],
+        [
+          "CRP",
+          "≧15 mg/dL"
+        ],
+        [
+          "SIRS診断基準",
+          "陽性項目数≧3（呼吸数>20/分またはPaCO2<32 Torrを含む）"
+        ],
+        [
+          "年齢",
+          "≧70歳"
+        ]
+      ]
+    }
+  ],
+  "eraNote": "",
+  "correctionHistory": []
+}

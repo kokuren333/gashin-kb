@@ -1,0 +1,101 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 115,
+    "block": "F",
+    "number": 66,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/115-F-066",
+    "sourcePdf": "tp210416-01f_01.pdf",
+    "sourcePdfSha256": "6c3731e98de073ceb41fe6579c9e09512e5c0939df7edc080cf467aec9cfdb36",
+    "sourcePdfPages": [
+      40,
+      41
+    ]
+  },
+  "kbConceptId": "pneumocystis-pneumonia",
+  "kbSha": "c5d661097cdf61ec3a5109e04d486e67b56a938f",
+  "summary": "PaCO2 は 35 Torr で正常。PaO2 58 Torr との差から A-aDO2 は約 48 Torr と開大しており、換気障害ではなくガス交換障害による低酸素血症である。",
+  "keyPoints": [
+    "A-aDO2 = 0.21×(760−47) − PaCO2/0.8 − PaO2 ≒ 150 − 44 − 58 ≒ 48 Torr（室内気、呼吸商 0.8 と仮定）。",
+    "低酸素血症で PaCO2 が正常〜低値なら、肺胞低換気や CO2 貯留は否定的である。",
+    "HIV 感染・CD4 126/mm3・両側びまん性陰影・fine crackles から PCP を考える。"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "correct",
+      "reason": "室内気で PaO2 58、PaCO2 35 のため、A-aDO2 は約 48 Torr と計算できる。PCP の重症度分類では A-a 較差 45 以上、または PaO2 60 未満が重症に当たり、この症例は両方を満たす。",
+      "sourceIds": [
+        "SRC3"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "incorrect",
+      "reason": "CO2 ナルコーシスには CO2 貯留が必要だが、PaCO2 は 35 Torr で正常、pH も 7.43 で呼吸性アシドーシスはない。意識も清明である。",
+      "sourceIds": [
+        "SRC5"
+      ]
+    },
+    {
+      "label": "c",
+      "verdict": "incorrect",
+      "reason": "意識は清明で PaCO2 も正常であり、換気不全を示す所見はない。「直ちに」挿管と決めつける根拠はなく、この症例で優先するのは PCP としての抗 PCP 治療である。",
+      "sourceIds": [
+        "SRC5"
+      ]
+    },
+    {
+      "label": "d",
+      "verdict": "incorrect",
+      "reason": "肺胞低換気なら PaCO2 は上昇し、A-aDO2 は正常になる。この症例は PaCO2 正常で A-aDO2 が開大しており、原因は肺胞レベルのガス交換障害である。図の CT でも両側肺にびまん性のすりガラス影・網状影があり、嚢胞様の変化も見られる。",
+      "sourceIds": [
+        "SRC5"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "incorrect",
+      "reason": "ベンゾジアゼピン過量なら低換気による PaCO2 上昇と意識障害が出るが、この症例は意識清明で PaCO2 正常である。内服は「時折」にとどまり、発熱・fine crackles・びまん性陰影も薬剤では説明できない。",
+      "sourceIds": [
+        "SRC5"
+      ]
+    }
+  ],
+  "aiAdvice": "低酸素血症の問題では、まず PaCO2 を見て、次に A-aDO2 を計算する順番を身につけておくと迷いません。この症例は PaCO2 が 35 Torr と正常で、A-aDO2 は約 48 Torr と開大しています。CO2 ナルコーシスや薬剤性の低換気といった選択肢は、この 2 点で切れます。",
+  "yomimono": "低酸素血症を見たら、まず PaCO2 を確認する癖をつけましょう。PaCO2 が高ければ換気の問題、正常〜低値なら肺胞でのガス交換の問題、と大きく二手に分かれます。本症例は PaCO2 35 Torr で、A-aDO2 は約 48 Torr と開大していました。ニューモシスチス肺炎は、好中球性の肺胞内炎症でびまん性肺胞障害を起こし、ガス交換障害に至る病態です。画像では両側のびまん性すりガラス影に加えて嚢胞様の変化が見えることがあり、経過中に気胸を伴うこともあります。HIV 感染者では CD4 数 200/μL 未満が ST 合剤による予防の目安で、本症例の CD4 126/mm3 はこの範囲に入ります。診断の基本は呼吸器検体での病原体の証明で、血清 β-D-グルカンはあくまで補助的な位置づけです。",
+  "tables": [
+    {
+      "title": "PCP の低酸素血症の重症度分類",
+      "columns": [
+        "重症度",
+        "A-a 較差",
+        "PaO2"
+      ],
+      "rows": [
+        [
+          "軽症",
+          "35 Torr 未満",
+          "70 Torr 以上（かつ/または）"
+        ],
+        [
+          "中等症",
+          "35 以上 45 未満",
+          "60 以上 70 未満（いずれかを満たす）"
+        ],
+        [
+          "重症",
+          "45 以上",
+          "60 未満（いずれかを満たす）"
+        ],
+        [
+          "本症例",
+          "約 48 Torr",
+          "58 Torr（重症に該当）"
+        ]
+      ]
+    }
+  ],
+  "eraNote": "",
+  "correctionHistory": []
+}

@@ -1,0 +1,98 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 115,
+    "block": "C",
+    "number": 62,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/115-C-062",
+    "sourcePdf": "tp210416-01c_01.pdf",
+    "sourcePdfSha256": "816dfe361e6cd131a3a007deb16a3eb2a93a7d5eeecf37585da2fcb6a6cf4cb1",
+    "sourcePdfPages": [
+      36,
+      37
+    ]
+  },
+  "kbConceptId": "catheter-related-bloodstream-infection",
+  "kbSha": "3e1991f0281be107d5bccbe8c6de3bdf4c982e52",
+  "summary": "CVC留置中の敗血症で、血液培養のGram染色はブドウ状のグラム陽性球菌。感受性判明までMRSAを想定し、バンコマイシンで開始する。",
+  "keyPoints": [
+    "別冊の図は、赤血球の間に濃紫色の球菌が房状（ブドウ状）に集まる像で、ブドウ球菌（S. aureus、CNSなど）を示す。",
+    "本症例は血液培養2セットとも陽性で、ブドウ球菌の可能性が高い。S. aureusが1ボトルでも検出されれば真の菌血症として扱う。",
+    "ブドウ球菌菌血症では、MRSAか否かが判明するまでMRSAをカバーする抗菌薬を選ぶ。"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "incorrect",
+      "reason": "クラリスロマイシンは経口マクロライド系薬である。ブドウ球菌菌血症で意識障害・低血圧を伴う本症例の初期治療に使う静注薬ではなく、S. aureusの標的治療薬にも含まれない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC1"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "correct",
+      "reason": "Gram染色で房状のグラム陽性球菌が見え、CVC留置中の敗血症である。感受性判明までは、MRSAを念頭に抗MRSA薬のバンコマイシンで開始する。国内の入院患者由来S. aureusではMRSAが約48%を占める。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4",
+        "SRC1"
+      ]
+    },
+    {
+      "label": "c",
+      "verdict": "incorrect",
+      "reason": "ペニシリンGが使えるのは、ペニシリナーゼ非産生が確認されたMSSA（PCG:S）に限られる。感受性が未判明の本症例では、MRSAの可能性がある段階で選ぶ薬ではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ]
+    },
+    {
+      "label": "d",
+      "verdict": "incorrect",
+      "reason": "メロペネムは、J-SSCG 2024のS. aureus標的治療表でMRSA行の薬剤に含まれない。MRSAはmecA遺伝子・PBP2'で判定される耐性菌であり、本症例でMRSAをカバーする目的には合わない。",
+      "sourceIds": [
+        "SRC4",
+        "SRC1"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "incorrect",
+      "reason": "レボフロキサシンは静注キノロン系薬だが、J-SSCG 2024のS. aureus標的治療表のMRSA行に含まれない。MRSAを想定した初期治療としては選ばない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    }
+  ],
+  "aiAdvice": "Gram染色が「房状のグラム陽性球菌」と読めた時点で、次に考えるのは「MRSAかどうか」です。感受性結果が出る前は、MRSAに効く薬を選びます。選択肢では抗MRSA薬が1つだけなので、薬名を暗記するより「ブドウ球菌ならまずMRSAをカバー」という流れで覚えておくと迷いません。",
+  "yomimono": "血液培養ボトルのGram染色は、同定や感受性より先に得られる「菌の顔」です。本問のように紫色の球菌がブドウの房状に集まっていれば、ブドウ球菌（黄色ブドウ球菌やCNSなど）を想定します。ここから結果が出るまでの勝負は「MRSAを外さない」ことです。国内の入院患者由来の黄色ブドウ球菌のうちMRSAは、2016年以降約48%前後で推移しています。しかも黄色ブドウ球菌は、血液培養1ボトルでも原則として真の菌血症として扱い、コンタミネーションの確率は1〜1.5%程度とされます。一方、CVC刺入部の発赤は約3%にとどまります。局所所見がなくても、発熱や意識障害があればCRBSIを疑う。この臨床の勘どころも、本症例が教えてくれます。",
+  "tables": [
+    {
+      "title": "黄色ブドウ球菌の標的治療薬（J-SSCG 2024の原因菌別表）",
+      "columns": [
+        "菌・感受性",
+        "標的治療薬"
+      ],
+      "rows": [
+        [
+          "MSSA（ペニシリナーゼ非産生、PCG:S）",
+          "ペニシリンG"
+        ],
+        [
+          "MSSA（CEZ:S）",
+          "セファゾリン"
+        ],
+        [
+          "MRSA",
+          "バンコマイシン、ダプトマイシン、テイコプラニン、リネゾリド"
+        ]
+      ]
+    }
+  ],
+  "eraNote": "",
+  "correctionHistory": []
+}

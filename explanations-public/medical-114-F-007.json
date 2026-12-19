@@ -1,0 +1,110 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 114,
+    "block": "F",
+    "number": 7,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/114-F-007",
+    "sourcePdf": "tp200421-01f_01.pdf",
+    "sourcePdfSha256": "d9a8943f8a2fb2744caa41565971b6f48ad2864b3a564598f3009444169ca40d",
+    "sourcePdfPages": [
+      9,
+      9
+    ]
+  },
+  "kbConceptId": "anca-associated-vasculitis",
+  "kbSha": "3e1991f0281be107d5bccbe8c6de3bdf4c982e52",
+  "summary": "全身性強皮症に関連する自己抗体は抗RNAポリメラーゼⅢ抗体である。他の組合せは疾患と抗体が入れ替わっている。",
+  "keyPoints": [
+    "全身性強皮症の疾患特異的自己抗体は抗Scl-70・抗セントロメア・抗RNAポリメラーゼⅢ抗体（2013 ACR/EULAR分類基準）。",
+    "筋炎は抗ARS抗体（代表は抗Jo-1）、SLEは抗Sm・抗dsDNA抗体、MPAはMPO-ANCAが代表。",
+    "Sjögren症候群の代表は抗SSA/Ro・抗SSB/La抗体で、MPO-ANCAは疾患特異的自己抗体ではない。"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "incorrect",
+      "reason": "抗Sm抗体はSLEの代表抗体である。多発性筋炎では抗ARS抗体（代表は抗Jo-1抗体）が対応し、疾患と抗体が入れ替わっている。",
+      "sourceIds": [
+        "SRC7"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "correct",
+      "reason": "抗RNAポリメラーゼⅢ抗体は全身性強皮症の疾患関連自己抗体で、2013 ACR/EULAR分類基準の疾患特異的自己抗体項目にも含まれる。",
+      "sourceIds": [
+        "SRC7",
+        "SRC10"
+      ]
+    },
+    {
+      "label": "c",
+      "verdict": "incorrect",
+      "reason": "MPO-ANCAは主にMPAなどANCA関連血管炎に関わる抗体で、Sjögren症候群の疾患特異的自己抗体ではない。Sjögren症候群では抗SSA/Ro・抗SSB/La抗体が代表的である。",
+      "sourceIds": [
+        "SRC7",
+        "SRC11"
+      ]
+    },
+    {
+      "label": "d",
+      "verdict": "incorrect",
+      "reason": "MPAで代表的なのはMPO-ANCAであり、抗RNP抗体は代表的自己抗体ではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4",
+        "SRC7"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "incorrect",
+      "reason": "SLEの代表抗体は抗Sm抗体・抗dsDNA抗体で、抗ARS抗体はSLEの代表的特異抗体ではない。抗ARS抗体は筋炎（抗ARS症候群）に対応する。",
+      "sourceIds": [
+        "SRC7"
+      ]
+    }
+  ],
+  "aiAdvice": "この手の問題は「疾患→抗体」を一語ずつ即答できれば数秒で解けます。選択肢の抗体は実在の重要抗体ばかりで、疾患だけが入れ替わっています。まず下の対応表を声に出して覚え、次に過去問で「入れ替わりの型」に慣れておくと安心です。",
+  "yomimono": "自己抗体の問題は、疾患名と抗体名の「入れ替わり」を見抜く作業です。本問の選択肢も、抗Smや抗ARS抗体といった実在の重要抗体が、別の疾患の席に座らされています。整理のコツは、疾患側から抗体を覚えること。強皮症なら抗Scl-70・抗セントロメア・抗RNAポリメラーゼⅢ、筋炎なら抗ARS（代表は抗Jo-1）、SLEなら抗Sm・抗dsDNA、Sjögren症候群なら抗SSA/SSB、MPAならMPO-ANCA。ANCAは血管炎の抗体なので、膠原病の抗核抗体とは別の棚に置くと混乱しません。なおMPO-ANCAはMPAに多いものの、疾患と抗体は完全な一対一ではなく、ANCA陰性の例もあります。",
+  "tables": [
+    {
+      "title": "疾患と代表的な自己抗体の対応",
+      "columns": [
+        "疾患",
+        "代表的な自己抗体",
+        "本問での選択肢"
+      ],
+      "rows": [
+        [
+          "全身性強皮症",
+          "抗Scl-70、抗セントロメア、抗RNAポリメラーゼⅢ抗体",
+          "b（正しい）"
+        ],
+        [
+          "多発性筋炎・皮膚筋炎",
+          "抗ARS抗体（代表は抗Jo-1抗体）",
+          "a・eで入れ替わり"
+        ],
+        [
+          "SLE",
+          "抗Sm抗体、抗dsDNA抗体",
+          "a・eで入れ替わり"
+        ],
+        [
+          "Sjögren症候群",
+          "抗SSA/Ro抗体、抗SSB/La抗体",
+          "cはMPO-ANCAで誤り"
+        ],
+        [
+          "顕微鏡的多発血管炎（MPA）",
+          "MPO-ANCA",
+          "dの抗RNP抗体は代表的でない"
+        ]
+      ]
+    }
+  ],
+  "eraNote": "",
+  "correctionHistory": []
+}

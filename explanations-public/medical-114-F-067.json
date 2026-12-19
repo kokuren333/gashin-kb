@@ -1,0 +1,97 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 114,
+    "block": "F",
+    "number": 67,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/114-F-067",
+    "sourcePdf": "tp200421-01f_01.pdf",
+    "sourcePdfSha256": "d9a8943f8a2fb2744caa41565971b6f48ad2864b3a564598f3009444169ca40d",
+    "sourcePdfPages": [
+      44,
+      45
+    ]
+  },
+  "kbConceptId": "pneumocystis-pneumonia",
+  "kbSha": "c5d661097cdf61ec3a5109e04d486e67b56a938f",
+  "summary": "HIV感染（CD4 35/μL）のPCP疑い。BAL検体でシストを証明するにはGrocott（メテナミン銀）染色が最も有用。",
+  "keyPoints": [
+    "CD4 35/μLのHIV、低酸素血症、LD高値、両側びまん性すりガラス様陰影、抗酸菌・クリプトコックス陰性。",
+    "培養困難。診断は顕微鏡・PCR・蛍光抗体法での直接証明。",
+    "シスト：Grocott・toluidine blue O・calcofluor white。栄養型：Wright-Giemsa・Diff-Quik。"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "incorrect",
+      "reason": "Gram染色はニューモシスチスのシスト染色として挙げられておらず、P. jiroveciiの証明に適さない。",
+      "sourceIds": [
+        "SRC5"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "correct",
+      "reason": "BAL検体中のシストはGrocott-Gomori methenamine-silver染色で検出するのが基本で、確定診断につながる。",
+      "sourceIds": [
+        "SRC5",
+        "SRC3"
+      ]
+    },
+    {
+      "label": "c",
+      "verdict": "incorrect",
+      "reason": "H-E染色はPCPのシスト染色として挙げられておらず、シスト証明が目的の本症例では最も有用とは言えない。",
+      "sourceIds": [
+        "SRC5"
+      ]
+    },
+    {
+      "label": "d",
+      "verdict": "incorrect",
+      "reason": "Papanicolaou染色はPCPのシスト染色として挙げられておらず、本症例では選ばない。",
+      "sourceIds": [
+        "SRC5"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "incorrect",
+      "reason": "墨汁染色はPCPのシスト染色として挙げられておらず、クリプトコックス抗原も陰性で、PCPの証明に向かない。",
+      "sourceIds": [
+        "SRC5"
+      ]
+    }
+  ],
+  "aiAdvice": "「PCPのシスト証明＝Grocott染色」と結びつけて覚えましょう。Gramや墨汁は馴染み深く見えて流されがちなので、「PCPのシストを証明する染色はどれか」と問いを言い換えてから選ぶと迷いにくくなります。",
+  "yomimono": "ニューモシスチスは真菌ですが標準的な培養が難しく、診断は呼吸器検体での病原体の直接証明が中心です。方法は顕微鏡、PCR、直接蛍光抗体法で、検体はBALのほか誘発喀痰や気管吸引物でも構いません。シストにはGrocott、toluidine blue O、calcofluor white、栄養型にはWright-GiemsaやDiff-Quikを使い分けます。血清β-D-グルカンは補助的な指標で、他の真菌感染症でも陽性になりうるため、これだけでは確定できません。臨床像も画像も典型的に見えるときこそ、最後は病原体を見つけて確定する姿勢が大切です。",
+  "tables": [
+    {
+      "title": "PCPの病原体証明に挙げられる染色・検出法",
+      "columns": [
+        "対象・方法",
+        "染色／検出法"
+      ],
+      "rows": [
+        [
+          "シスト",
+          "Grocott-Gomori methenamine-silver、toluidine blue O、calcofluor white"
+        ],
+        [
+          "栄養型",
+          "Wright-Giemsa、Diff-Quik"
+        ],
+        [
+          "核酸・抗原",
+          "PCR（高感度）、直接蛍光抗体法"
+        ],
+        [
+          "補助的指標（確定には不十分）",
+          "血清β-D-グルカン、血清LDH"
+        ]
+      ]
+    }
+  ],
+  "eraNote": "",
+  "correctionHistory": []
+}
