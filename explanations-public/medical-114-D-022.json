@@ -1,0 +1,72 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 114,
+    "block": "D",
+    "number": 22,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/114-D-022",
+    "sourcePdf": "tp200421-01d_01.pdf",
+    "sourcePdfSha256": "dbbd41901b75a0385fcf8b83cf7fbdd5d1e16ec43bc891712a73d1915f024abc",
+    "sourcePdfPages": [
+      18,
+      18
+    ]
+  },
+  "kbConceptId": "philadelphia-positive-acute-lymphoblastic-leukemia",
+  "kbSha": "681cd0199c5f6f113bf78ed63567cbf26cfa31f0",
+  "summary": "Ph染色体陽性のB細胞性ALLなので、BCR::ABL1を標的とするイマチニブを多剤併用化学療法と併用する。",
+  "keyPoints": [
+    "ペルオキシダーゼ陰性、CD10・CD19陽性、CD33陰性、Ph陽性からPh陽性前駆B細胞性ALLと判断する。",
+    "本症例はCD20陰性で、リツキシマブの標的がない。"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "correct",
+      "reason": "本症例はPh陽性ALLで、BCR::ABL1チロシンキナーゼの阻害薬であるイマチニブを化学療法と併用する。併用で完全寛解率は90%を超える。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4",
+        "SRC8"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "incorrect",
+      "reason": "ゲフィチニブは、Ph陽性ALLに用いるチロシンキナーゼ阻害薬として挙げられるイマチニブ・ダサチニブ・ニロチニブ・ポナチニブ・ボスチニブに含まれない。本症例の治療薬ではない。",
+      "sourceIds": [
+        "SRC4"
+      ]
+    },
+    {
+      "label": "c",
+      "verdict": "incorrect",
+      "reason": "リツキシマブは抗CD20抗体だが、本症例の芽球はCD20陰性で標的がない。Ph陽性ALLの中心はチロシンキナーゼ阻害薬である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ]
+    },
+    {
+      "label": "d",
+      "verdict": "incorrect",
+      "reason": "ブレオマイシンはPh陽性ALLの治療薬として示されておらず、BCR::ABL1チロシンキナーゼ阻害薬の代わりにもならない。本症例の治療薬ではない。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "incorrect",
+      "reason": "全トランス型レチノイン酸による分化誘導療法は、Ph陽性ALLの治療として示されていない。本症例はペルオキシダーゼ陰性のリンパ芽球性で適応がない。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    }
+  ],
+  "aiAdvice": "白血病の問題は「染色体・遺伝子異常→標的薬」の対応をセットで覚えると強いです。Ph陽性はイマチニブ、PML::RARAは全トランス型レチノイン酸のように、選択肢の薬が何を狙うかを一言で言えるようにしておきましょう。",
+  "yomimono": "この問題の骨髄像では、核が大きく細胞質の乏しい芽球が密に並んでいます。ペルオキシダーゼ陰性でCD10・CD19陽性なら前駆B細胞性ALLで、Ph染色体が加わるとBCR::ABL1陽性の一型になります。かつてPh陽性ALLは化学療法のみではほとんど治癒せず、予後不良でした。チロシンキナーゼ阻害薬の導入で状況は変わり、イマチニブを標準的な寛解導入療法に加えると完全寛解率は90%を超えると報告されています。原因となる異常を見つけ、その異常に効く薬を選ぶという流れは、現代の血液診療の骨格です。B細胞性ALLでRT-PCRやFISHによるBCR::ABL1の検索が必須とされ、結果が治療方針を大きく変えるのも、そのためです。",
+  "tables": [],
+  "eraNote": "",
+  "correctionHistory": []
+}

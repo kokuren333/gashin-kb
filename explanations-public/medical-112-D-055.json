@@ -1,0 +1,99 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 112,
+    "block": "D",
+    "number": 55,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/112-D-055",
+    "sourcePdf": "tp180511-01d_01.pdf",
+    "sourcePdfSha256": "fefbd2149de227a0187ee4239fac72b1cf4e168c157bc226821297ff58224fee",
+    "sourcePdfPages": [
+      41,
+      41
+    ]
+  },
+  "kbConceptId": "prader-willi-and-imprinting-disorders",
+  "kbSha": "681cd0199c5f6f113bf78ed63567cbf26cfa31f0",
+  "summary": "新生児期の筋緊張低下・哺乳障害に、色白、矮小陰茎、停留精巣、15q微細欠失が揃えばPrader-Willi症候群。",
+  "keyPoints": [
+    "15q11-q13の欠失は、父方由来ならPrader-Willi症候群、母方由来ならAngelman症候群になる。",
+    "FISHが検出できるのは欠失型（全体の約65〜75%）だけで、母方UPDやインプリンティング異常は見逃す。このため、診断の第一選択はメチル化解析である。",
+    "乳児期の哺乳障害から幼児期の過食・肥満へと、病像が逆転する。"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "incorrect",
+      "reason": "Werdnig-Hoffmann症候群もfloppy infantと哺乳・呼吸障害を呈するが、原因はSMN1変異による前角細胞変性で、15番染色体の微細欠失や性器低形成、色白な皮膚は説明できない。",
+      "sourceIds": [
+        "SRC6"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "correct",
+      "reason": "筋緊張低下、哺乳障害、色白な皮膚、矮小陰茎と停留精巣という性腺機能低下に、15q微細欠失が加わる。父方15q11-q13欠失によるこの疾患の像に合致する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "label": "c",
+      "verdict": "incorrect",
+      "reason": "Klinefelter症候群は47,XXYの性染色体異常で、新生児期の著明な筋緊張低下や哺乳障害は特徴でない。本例の15番染色体長腕の欠失とも合わない。",
+      "sourceIds": [
+        "SRC10",
+        "SRC11"
+      ]
+    },
+    {
+      "label": "d",
+      "verdict": "incorrect",
+      "reason": "Angelman症候群は同じ15q11-q13領域でも母方由来の異常で生じ、出生時は通常目立たない。新生児期から筋緊張低下と哺乳障害が前面に出る本例とは異なる。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "incorrect",
+      "reason": "DiGeorge症候群は22q11.2微細欠失で、心奇形・胸腺低形成・低カルシウム血症が特徴。15番染色体欠失を示す本例とは染色体が異なる。",
+      "sourceIds": [
+        "SRC11"
+      ]
+    }
+  ],
+  "aiAdvice": "「floppy infant＋15番染色体」と見たらPrader-Willi症候群、と反射的に結べるようにしておきましょう。Angelman症候群とは親の由来の違いで対にして覚えると、取り違えにくくなります。",
+  "yomimono": "Prader-Willi症候群は、新生児期と幼児期以降で病像が大きく変わる疾患です。生まれた直後は筋緊張が低く、吸う力が弱くて哺乳に苦労し、体重も増えにくい一方、通常2〜4歳頃から食欲が亢進し、食事を管理しなければ急速に肥満へ進みます。同じ15番染色体長腕15q11-q13領域の異常でも、父方由来の欠失や母方片親性ダイソミーならPrader-Willi症候群、母方由来の欠失ならAngelman症候群と、親の由来で別の疾患になります。検査では、FISHで欠失が見つかれば診断に近づきますが、FISHで検出できるのは欠失型だけで、母方片親性ダイソミーやインプリンティング異常は見逃します。また核型分析では、欠失のおよそ6割しか見つかりません。FISHや核型が正常でも診断は除外できないため、現在はDNAメチル化解析が第一選択とされています。",
+  "tables": [
+    {
+      "title": "15q11-q13異常：親の由来と疾患",
+      "columns": [
+        "由来・機序",
+        "疾患"
+      ],
+      "rows": [
+        [
+          "父方欠失",
+          "Prader-Willi症候群"
+        ],
+        [
+          "母方片親性ダイソミー（母方UPD15）",
+          "Prader-Willi症候群"
+        ],
+        [
+          "母方欠失・母方UBE3A機能喪失",
+          "Angelman症候群"
+        ],
+        [
+          "父方片親性ダイソミー（父方UPD15）",
+          "Angelman症候群"
+        ]
+      ]
+    }
+  ],
+  "eraNote": "",
+  "correctionHistory": []
+}

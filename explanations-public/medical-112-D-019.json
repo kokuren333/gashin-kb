@@ -1,0 +1,75 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 112,
+    "block": "D",
+    "number": 19,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/112-D-019",
+    "sourcePdf": "tp180511-01d_01.pdf",
+    "sourcePdfSha256": "fefbd2149de227a0187ee4239fac72b1cf4e168c157bc226821297ff58224fee",
+    "sourcePdfPages": [
+      14,
+      14
+    ]
+  },
+  "kbConceptId": "prosthetic-valve-management",
+  "kbSha": "681cd0199c5f6f113bf78ed63567cbf26cfa31f0",
+  "summary": "この症例は大動脈弁の機械弁で、PT-INR 2.3は治療域内にある。心房細動が新たに出ても現在のワルファリンを継続する。",
+  "keyPoints": [
+    "機械弁の抗凝固は心房細動の有無にかかわらず生涯ワルファリンで行う。",
+    "機械弁にDOACは禁忌で、ガイドラインでは推奨クラスIII（有害）とされる。"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "incorrect",
+      "reason": "出血所見も貧血もなく、PT-INR 2.3は大動脈弁機械弁の治療域内にあるため、止血薬を使う適応はない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "incorrect",
+      "reason": "PT-INRが治療域内に保たれているので、抗凝固は足りている。ヘパリンを皮下注で足しても出血リスクが増えるだけである。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ]
+    },
+    {
+      "label": "c",
+      "verdict": "correct",
+      "reason": "日本のガイドラインでは塞栓リスクのある大動脈弁位の目標は2.0〜3.0で、2.3は範囲内にある。心房細動の出現だけでは治療変更の理由にならない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC6"
+      ]
+    },
+    {
+      "label": "d",
+      "verdict": "incorrect",
+      "reason": "ビタミンKはワルファリンを中和して弁血栓症のリスクを上げる。本例は出血もINRの過延長もないので、投与する理由がない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "incorrect",
+      "reason": "機械弁にDOACは禁忌で、ワルファリンへの上乗せも認められない。RE-ALIGN試験ではダビガトランで血栓塞栓症と出血が増えた。",
+      "sourceIds": [
+        "SRC1",
+        "SRC7"
+      ]
+    }
+  ],
+  "aiAdvice": "人工弁の問題では、まず弁の種類（機械弁か生体弁か）とPT-INRが治療域内かを確認しましょう。機械弁でINRが治療域なら、新しい不整脈が出ても『足さない・戻さない・替えない』が基本です。DOACを選ぶ誘惑に負けないよう、禁忌の理由も一緒に覚えておくと安心です。",
+  "yomimono": "機械弁を入れた人は、生涯ワルファリンと付き合います。熱分解炭素製の二葉弁はほぼ生涯もつ反面、血栓ができやすいからです。この問題のように心房細動が新たに出ても、INRが治療域なら、足す・戻す・替えるのいずれも不要で、いまの治療を続けます。では新しい経口抗凝固薬に替えられないのか。RE-ALIGN試験では252例をダビガトランとワルファリンに割り付けたところ、ダビガトラン群の脳卒中が5%とワルファリン群の0%を上回り、弁血栓や大出血も多く、試験は早期中止になりました。以来、機械弁にDOACは禁忌です。生体弁の術後3か月以降なら使える場合があり、同じ心房細動でも弁の種類で答えが逆になります。",
+  "tables": [],
+  "eraNote": "",
+  "correctionHistory": []
+}

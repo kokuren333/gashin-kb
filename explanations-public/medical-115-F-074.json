@@ -1,0 +1,106 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 115,
+    "block": "F",
+    "number": 74,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/115-F-074",
+    "sourcePdf": "tp210416-01f_01.pdf",
+    "sourcePdfSha256": "6c3731e98de073ceb41fe6579c9e09512e5c0939df7edc080cf467aec9cfdb36",
+    "sourcePdfPages": [
+      44,
+      45
+    ]
+  },
+  "kbConceptId": "obesity-and-metabolic-syndrome",
+  "kbSha": "681cd0199c5f6f113bf78ed63567cbf26cfa31f0",
+  "summary": "TC 264、TG 212、HDL-C 34。LDL-Cは約188mg/dLで高値、TG高値はVLDL増加を示し、HDLは低下しているので、増加しているのはLDLとVLDL。",
+  "keyPoints": [
+    "空腹時採血を前提にすると、LDL-C＝TC−HDL-C−TG/5＝264−34−212/5≒188mg/dLで、140mg/dL以上にあたる。",
+    "TG 212mg/dLは高TG血症（空腹時150mg/dL以上）の水準で、TGに富む分画（VLDLなど）の増加を反映する。",
+    "HDL-C 34mg/dLは40mg/dL未満の低値で、HDLは増加していない。"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "incorrect",
+      "reason": "LDLは増加している（LDL-C約188mg/dL）が、TG 212mg/dLからVLDLも増加している。「LDLのみ」では不十分である。",
+      "sourceIds": [
+        "SRC9",
+        "SRC2"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "incorrect",
+      "reason": "この症例のHDL-Cは34mg/dLで、40mg/dL未満の低値である。HDLは増加ではなく低下している。",
+      "sourceIds": [
+        "SRC9"
+      ]
+    },
+    {
+      "label": "c",
+      "verdict": "incorrect",
+      "reason": "TG高値からVLDLの増加は言えるが、総コレステロール264mg/dLの内訳を計算するとLDL-Cも約188mg/dLと高値である。VLDLだけの増加とは言えない。",
+      "sourceIds": [
+        "SRC9"
+      ]
+    },
+    {
+      "label": "d",
+      "verdict": "incorrect",
+      "reason": "LDLの増加は合っているが、HDL-Cは34mg/dLと低値で、HDLは増加していない。TGの高値（VLDL増加）も見落としている。",
+      "sourceIds": [
+        "SRC9"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "correct",
+      "reason": "LDL-Cは約188mg/dLでコレステロールに富むLDLが増加している。TG 212mg/dLはTGに富む分画（VLDLなど）の増加を示す。HDLは低下している。",
+      "sourceIds": [
+        "SRC9",
+        "SRC2"
+      ]
+    }
+  ],
+  "aiAdvice": "この問題は「数字を見て、どの粒子が増えたか」に翻訳できるかが勝負です。TG、LDL-C、HDL-Cの基準値（150・140・40）を口に出して覚えておくと、同じ型の問題で迷いません。HDLは「低いのが問題」と覚えておくと、b・dのひっかけも避けられます。",
+  "yomimono": "血液中の脂質は水に溶けにくく、リポ蛋白という粒子に乗って運ばれます。コレステロールを多く運ぶのはLDLとHDL、トリグリセライド(TG)を多く運ぶのはカイロミクロン・VLDL・IDLです。この症例ではTG 212mg/dLからTGに富む粒子の増加が示唆され、空腹時採血を前提にするとLDL-Cも約188mg/dLと高値です。一方HDL-Cは34mg/dLと低く、増えてはいません。なお日本のメタボリックシンドローム基準では、TG高値とHDL-C低値は合わせて脂質の1項目として数えます。検査値を「どの粒子が増減したか」に翻訳して読むと、選択肢が整理しやすくなります。",
+  "tables": [
+    {
+      "title": "この症例の脂質所見とリポ蛋白の対応",
+      "columns": [
+        "項目",
+        "本症例の値",
+        "基準（空腹時）",
+        "判定",
+        "対応する分画"
+      ],
+      "rows": [
+        [
+          "LDL-C（計算値）",
+          "約188mg/dL",
+          "140mg/dL以上で高LDL-C血症",
+          "増加",
+          "LDL（コレステロールに富む）"
+        ],
+        [
+          "TG",
+          "212mg/dL",
+          "150mg/dL以上で高TG血症",
+          "増加",
+          "VLDLなど（TGに富む）"
+        ],
+        [
+          "HDL-C",
+          "34mg/dL",
+          "40mg/dL未満で低HDL-C血症",
+          "低下",
+          "HDL（コレステロールに富む）"
+        ]
+      ]
+    }
+  ],
+  "eraNote": "",
+  "correctionHistory": []
+}

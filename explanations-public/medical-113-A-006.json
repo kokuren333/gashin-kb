@@ -1,0 +1,106 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 113,
+    "block": "A",
+    "number": 6,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/113-A-006",
+    "sourcePdf": "tp190415-01a_01.pdf",
+    "sourcePdfSha256": "a928d2e84d217be7ffabf737ebfa4520af2c417b8b3b7bcc4e0b6d15ef735476",
+    "sourcePdfPages": [
+      8,
+      8
+    ]
+  },
+  "kbConceptId": "prader-willi-and-imprinting-disorders",
+  "kbSha": "681cd0199c5f6f113bf78ed63567cbf26cfa31f0",
+  "summary": "精神発達遅滞をきたさないのはMarfan症候群。他の4疾患はいずれも知的障害を伴う。",
+  "keyPoints": [
+    "Marfan症候群はFBN1変異の結合組織疾患で知的障害を伴わない",
+    "Prader-Williは通常軽度、Angelmanは重度の知的障害",
+    "13トリソミー・Down症候群はともに知的障害を伴う染色体異常"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "incorrect",
+      "reason": "13トリソミーは重度の知的障害を伴い、正中線異常など重篤な奇形を合併する。「発達遅滞をきたさない」には当たらない。",
+      "sourceIds": [
+        "SRC12"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "incorrect",
+      "reason": "Down症候群（21トリソミー）は乳児期の筋緊張低下に加え、軽度〜中等度の知的障害を伴う。発達遅滞をきたす疾患である。",
+      "sourceIds": [
+        "SRC10"
+      ]
+    },
+    {
+      "label": "c",
+      "verdict": "correct",
+      "reason": "FBN1変異による常染色体優性の結合組織疾患で、高身長・クモ状指・水晶体脱臼・大動脈瘤を呈するが、知的障害はきたさない。",
+      "sourceIds": [
+        "SRC9"
+      ]
+    },
+    {
+      "label": "d",
+      "verdict": "incorrect",
+      "reason": "Angelman症候群は母方UBE3Aの機能喪失で、重度の知的障害と発語の欠如、歩行失調、頻繁な笑いを呈する。",
+      "sourceIds": [
+        "SRC3"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "incorrect",
+      "reason": "Prader-Willi症候群は全例に何らかの認知機能障害があり、通常は軽度である。過食・肥満や性腺機能低下が目立つが知的障害は伴う。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    }
+  ],
+  "aiAdvice": "この問題は「知的障害の有無」だけを問うています。染色体異常と、15番染色体のインプリンティング疾患は知的障害を伴うと整理し、残る単一遺伝子の結合組織疾患を選べば迷いません。Marfan症候群は身体所見（高身長・クモ状指・大動脈病変）とセットで覚えましょう。",
+  "yomimono": "染色体や遺伝子の病気と聞くと、つい「知的な遅れもあるだろう」と連想しがちです。この問題はその連想を逆手にとっています。13トリソミーやDown症候群は染色体の数の異常、Prader-WilliとAngelmanは同じ15番染色体長腕の領域に生じる異常で、どれも発達や認知に影響が及びます。面白いのは後者の2つで、同じ15q11-q13領域の異常でも、父方由来のものが働かないとPrader-Willi、母方由来のものが働かないとAngelmanになります。前者は通常軽度の認知障害と過食・肥満、後者は重度の知的障害と頻繁な笑いが特徴です。一方、Marfan症候群はFBN1遺伝子の変異による結合組織の病気で、高身長や長い指、水晶体の脱臼、大動脈瘤や解離が問題になりますが、知的障害は伴いません。遺伝病を「全身がまとめて障害される」と一括りにせず、病気の主な舞台が脳なのか結合組織なのかを意識すると、鑑別がぐっと楽になります。",
+  "tables": [
+    {
+      "title": "各疾患と知的障害の有無",
+      "columns": [
+        "疾患",
+        "原因",
+        "知的障害"
+      ],
+      "rows": [
+        [
+          "13トリソミー",
+          "13番染色体の過剰",
+          "重度"
+        ],
+        [
+          "Down症候群",
+          "21トリソミー",
+          "軽度〜中等度"
+        ],
+        [
+          "Marfan症候群",
+          "FBN1変異",
+          "伴わない"
+        ],
+        [
+          "Angelman症候群",
+          "母方15q11-q13の機能喪失（UBE3A）",
+          "重度"
+        ],
+        [
+          "Prader-Willi症候群",
+          "父方15q11-q13の発現喪失",
+          "通常軽度"
+        ]
+      ]
+    }
+  ],
+  "eraNote": "",
+  "correctionHistory": []
+}
