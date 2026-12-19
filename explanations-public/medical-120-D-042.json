@@ -1,0 +1,73 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 120,
+    "block": "D",
+    "number": 42,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/120-D-042",
+    "sourcePdf": "tp260424-01d_01.pdf",
+    "sourcePdfSha256": "e4610c0fcbccc3b235ef32e9a11d78749c2e4416c984ab7045dd335614d19575",
+    "sourcePdfPages": [
+      35,
+      35
+    ]
+  },
+  "kbConceptId": "glomerulonephritis",
+  "kbSha": "833cd8411a7c18345c83d5067a59fdc2f040ba15",
+  "summary": "G2(eGFR 70.8)でも尿蛋白/Cr比0.90 g/gCr(0.50以上)に血尿・赤血球円柱を伴うため、腎臓専門医へ紹介する。",
+  "keyPoints": [
+    "日本腎臓学会2024年紹介基準：G1・G2で蛋白尿0.50 g/gCr以上なら血尿の有無にかかわらず紹介対象",
+    "赤血球円柱を伴う血尿・蛋白尿は尿路由来より糸球体性腎炎を疑う所見",
+    "eGFRが保たれていても、紹介の判断は蛋白尿量と血尿で行う"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "incorrect",
+      "reason": "この症例は赤血球円柱を伴う血尿・蛋白尿で主病変は糸球体と考えられ、尿細胞診は優先されない。尿路悪性腫瘍を示唆する所見(肉眼的血尿や排尿症状など)も問題文にはない。",
+      "sourceIds": [
+        "glomerulonephritis:S3",
+        "glomerulonephritis:S10"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "correct",
+      "reason": "eGFR 70.8はG2で、尿蛋白/Cr比0.90 g/gCrは0.50以上の紹介区分に当たる。血尿と赤血球円柱もあり、原因精査のため腎臓専門医への紹介が適切である。",
+      "sourceIds": [
+        "glomerulonephritis:S2"
+      ]
+    },
+    {
+      "label": "c",
+      "verdict": "incorrect",
+      "reason": "本例は尿蛋白/Cr比0.90 g/gCrで血尿と赤血球円柱を伴い、今回の所見で腎臓専門医への紹介基準を満たす。早朝尿での再検査が必要なら紹介と並行して行い、その結果を待って紹介を判断する必要はない。",
+      "sourceIds": [
+        "glomerulonephritis:S1",
+        "glomerulonephritis:S2"
+      ]
+    },
+    {
+      "label": "d",
+      "verdict": "incorrect",
+      "reason": "蛋白尿0.90 g/gCrに血尿・赤血球円柱を伴う本例は紹介対象であり、職場健診での経過観察は適切でない。",
+      "sourceIds": [
+        "glomerulonephritis:S2"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "incorrect",
+      "reason": "3か月の持続はCKDとしての評価に関する要件であり、紹介までさらに3か月待つ条件ではない。本例は今回の所見だけで紹介基準を満たす。",
+      "sourceIds": [
+        "glomerulonephritis:S1",
+        "glomerulonephritis:S2"
+      ]
+    }
+  ],
+  "aiAdvice": "eGFR 70.8だと「腎機能は保たれているから様子見」と流れたくなりますが、この問題の決め手は蛋白尿量と血尿です。尿蛋白/Cr比0.90 g/gCrは、G2(eGFR 60以上90未満)の区分で0.50 g/gCr以上に当たります。腎機能の数字より先に尿の数字を見る、と覚えておくと本番で迷いにくいです。",
+  "yomimono": "職場健診で「尿に異常あり」と言われても、症状がなければ受診を後回しにしてしまう人は少なくないでしょう。この問題の患者さんも、昨年の指摘を見送って今年また指摘されています。問題文からは、昨年どの項目が異常だったのかまでは分かりません。ですから、同じ異常が1年続いたと決めつけず、今回の検査結果だけで判断するのが筋です。今回の所見は、尿蛋白/Cr比0.90 g/gCr、血尿、沈渣の赤血球円柱でした。持続する血尿と蛋白尿に赤血球円柱が加わる場合は、尿路由来の出血よりも糸球体性腎炎を疑います。一方で、eGFRは70.8とG2で、血清クレアチニンも0.9 mg/dLでした。数字だけ見れば落ち着いて見えます。しかし日本腎臓学会の2024年紹介基準では、G1またはG2で蛋白尿が0.50 g/gCr以上なら、血尿の有無にかかわらず腎臓専門医への紹介対象です。この症例では、様子を見る前にまず原因を調べる必要があると判断できます。",
+  "tables": [],
+  "eraNote": "",
+  "correctionHistory": []
+}

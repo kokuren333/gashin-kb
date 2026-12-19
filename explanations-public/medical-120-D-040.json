@@ -1,0 +1,74 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 120,
+    "block": "D",
+    "number": 40,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/120-D-040",
+    "sourcePdf": "tp260424-01d_01.pdf",
+    "sourcePdfSha256": "e4610c0fcbccc3b235ef32e9a11d78749c2e4416c984ab7045dd335614d19575",
+    "sourcePdfPages": [
+      33,
+      33
+    ]
+  },
+  "kbConceptId": "chronic-kidney-disease-and-aging-renal-change",
+  "kbSha": "3e1991f0281be107d5bccbe8c6de3bdf4c982e52",
+  "summary": "筋肉量が多い人ではクレアチニン由来eGFRが低く出る。この症例はシスタチンC由来eGFRが正常で尿・画像にも異常がなく、腎機能異常なしと説明する。",
+  "keyPoints": [
+    "筋肉量が多いと血清クレアチニンが高くなり、eGFRcrが実際より低く推算されることがある",
+    "eGFRcrの正確性に懸念があるときは、筋肉量の影響を受けにくいシスタチンC由来eGFRcysを参考にする",
+    "CKDは、腎障害所見または妥当に評価したGFRが60 mL/分/1.73 m²未満の状態のいずれかが、3か月を超えて持続すると診断する"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "incorrect",
+      "reason": "この症例は尿蛋白/Cr比0.03 g/gCr、潜血陰性、沈渣異常なしで、蛋白尿・血尿の併存はない。腎生検で原因を調べる目安にあたる所見がない。",
+      "sourceIds": [
+        "chronic-kidney-disease-and-aging-renal-change:S1",
+        "chronic-kidney-disease-and-aging-renal-change:S4"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "incorrect",
+      "reason": "尿所見・画像・シスタチンC由来eGFRのいずれも異常がなく、CKDと判断できる所見がない。蛋白制限食を始める根拠がない。",
+      "sourceIds": [
+        "chronic-kidney-disease-and-aging-renal-change:S1",
+        "chronic-kidney-disease-and-aging-renal-change:S4"
+      ]
+    },
+    {
+      "label": "c",
+      "verdict": "incorrect",
+      "reason": "腹部超音波で腎に異常はなく、設問には単純CTで追加評価すべき構造異常を疑う所見が示されていないため、cは選ばない。",
+      "sourceIds": [
+        "chronic-kidney-disease-and-aging-renal-change:S4"
+      ]
+    },
+    {
+      "label": "d",
+      "verdict": "correct",
+      "reason": "週5回の筋力トレーニングで筋肉量が多く、筋肉量が多いと血清クレアチニンが高くなり、その値から算出したeGFRcrは実際のGFRより低く推算されることがある。シスタチンC由来eGFRは105.6、シスタチンCは前年からほぼ不変で、尿異常・画像異常もない。クレアチニン値だけでCKDや腎機能悪化と判断せず、異常なしと説明する。",
+      "sourceIds": [
+        "chronic-kidney-disease-and-aging-renal-change:S1",
+        "chronic-kidney-disease-and-aging-renal-change:S4",
+        "chronic-kidney-disease-and-aging-renal-change:S5"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "incorrect",
+      "reason": "この症例はCKDと診断されておらず、CKD患者に対する定期評価の原則をそのまま当てはめて数か月ごとの検査を続ける根拠はない。",
+      "sourceIds": [
+        "chronic-kidney-disease-and-aging-renal-change:S1"
+      ]
+    }
+  ],
+  "aiAdvice": "クレアチニン1.2、eGFR 55.9という数字に目が行くと「腎生検?CT?」と動きたくなりますが、この症例は尿蛋白/Cr比0.03、潜血陰性、沈渣異常なし、超音波も正常です。そこで「筋トレで筋肉量が多い」という一文を拾い、シスタチンC由来eGFRが105.6であることを確認すれば、dに落ち着けます。本番では、クレアチニンだけで判断せず、他の所見と食い違っていないかを見る癖をつけておくと安心です。",
+  "yomimono": "血清クレアチニンは筋肉に由来する物質で、筋肉量が多い人では高めに出やすい検査です。この症例のように週5回の筋力トレーニングを続けて全身の筋肉量が多い人では、クレアチニンから計算するeGFRcrが実際の腎機能より低く推算されることがあります。そんなときに頼りになるのが、筋肉量の影響を受けにくいシスタチンCです。この症例ではシスタチンCは0.79 mg/dLで、昨年の0.78 mg/dLからほぼ変わらず、そこから算出したeGFRは105.6 mL/分/1.73 m²でした。一方でシスタチンCも、甲状腺機能異常、喫煙、炎症、脂肪量、ステロイドなどの影響を受けます。だから「シスタチンCなら絶対」ではなく、両者が食い違ったときは交絡因子を確認し、診断や治療が左右される場合は実測GFRなどの追加評価を検討する、というのが総合的な考え方です。数字を単独で信じず、尿所見や画像と突き合わせて読む姿勢を、この問題は教えてくれます。",
+  "tables": [],
+  "eraNote": "",
+  "correctionHistory": []
+}

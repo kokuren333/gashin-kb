@@ -1,0 +1,100 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 120,
+    "block": "E",
+    "number": 3,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/120-E-003",
+    "sourcePdf": "tp260424-01e_01.pdf",
+    "sourcePdfSha256": "82a70a3353b0c9fd0b897708d291e4e1147248e372461c7fa3cd5bfa2d6b9e0e",
+    "sourcePdfPages": [
+      5,
+      5
+    ]
+  },
+  "kbConceptId": "irritable-bowel-syndrome",
+  "kbSha": "5c8b86a9e8901181f9b74b36677ac7b019d9ea2c",
+  "summary": "本問の前提であるRome IV基準では、IBS診断に必須なのは腹痛である。Rome IVは、腹痛が排便・排便頻度の変化・便形状の変化のうち2項目以上に関連することを要件とし、下痢・便秘は病型により異なる。なおRome Vでは「腹痛または腹部不快感」と表現される。",
+  "keyPoints": [
+    "Rome IV：直近3か月で平均週1日以上の腹痛が、排便・排便頻度の変化・便形状の変化のうち2項目以上に関連し、症状は診断の6か月以上前から始まっている",
+    "病型は便秘型・下痢型・混合型・分類不能型で、下痢や便秘は全例には必須でない",
+    "発熱・血便・体重減少・貧血などの警告症状があれば、器質的疾患の評価へ進む"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "incorrect",
+      "reason": "下痢は下痢型の主症状になり得るが、便秘型でも診断は成立するため必須ではない。",
+      "sourceIds": [
+        "irritable-bowel-syndrome:S1",
+        "irritable-bowel-syndrome:S3"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "correct",
+      "reason": "Rome IV基準（本問の前提）では腹痛が診断の必須要件で、これを欠けばIBSとは診断できない。なおRome Vでは「腹痛または腹部不快感」と表現が変わる。",
+      "sourceIds": [
+        "irritable-bowel-syndrome:S1",
+        "irritable-bowel-syndrome:S3",
+        "irritable-bowel-syndrome:S4"
+      ]
+    },
+    {
+      "label": "c",
+      "verdict": "incorrect",
+      "reason": "便秘は便秘型の主症状になり得るが、下痢型でも診断は成立するため必須ではない。Rome IV基準の必須要件は腹痛であり、便秘が主体でも腹痛を伴わなければIBSの診断要件を満たさない。",
+      "sourceIds": [
+        "irritable-bowel-syndrome:S1",
+        "irritable-bowel-syndrome:S3"
+      ]
+    },
+    {
+      "label": "d",
+      "verdict": "incorrect",
+      "reason": "食欲不振はRome IV基準の診断項目に含まれない。",
+      "sourceIds": [
+        "irritable-bowel-syndrome:S1"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "incorrect",
+      "reason": "腹部膨満感はIBSに伴うことがあるが、Rome IV基準の必須項目ではない。",
+      "sourceIds": [
+        "irritable-bowel-syndrome:S1"
+      ]
+    }
+  ],
+  "aiAdvice": "「IBS＝下痢か便秘」と思い込むと a・c に引っ張られますが、病型は便秘型・下痢型など複数あり、下痢も便秘も全例に必須ではありません。本問が前提とするRome IVでは、病型を問わず共通する軸は「再発する腹痛があるか」です。これを診断の中心に据えると迷いません。",
+  "yomimono": "IBSは、通常の評価では症状を説明する器質的疾患が見つからないことが特徴の病気ですが、それは「何も起きていない」という意味ではありません。患者さんは実際に痛みや便通の乱れに悩まされています。診療ガイドラインでは、脳と腸が互いに影響し合う脳腸相関の乱れや、腸の痛みに対する感じやすさ（内臓知覚過敏）などが病態に関わると整理されています。だからこそ診察では、まず病態と治療の目標をていねいに説明し、食事や生活習慣の見直しから始めることが重視されます。一方で、血便、体重減少、貧血などの警告症状があれば「いつものIBS」と決めつけず、器質的疾患の評価に進むことが大切です。診断基準も世代交代しており、Rome IVの「腹痛」はRome Vで「腹痛または腹部不快感」と表現されました。基準は固定された真理ではなく、診療の共通言語として更新されていくものだと知っておくと、国試後も役立ちます。",
+  "tables": [
+    {
+      "title": "Rome IVとRome Vの腹痛要件",
+      "columns": [
+        "項目",
+        "Rome IV",
+        "Rome V"
+      ],
+      "rows": [
+        [
+          "症状",
+          "腹痛",
+          "再発性（持続性ではない）腹痛または腹部不快感"
+        ],
+        [
+          "頻度",
+          "直近3か月で平均週1日以上",
+          "直近3か月で平均月3日以上"
+        ],
+        [
+          "関連項目",
+          "排便・排便頻度の変化・便形状の変化のうち2項目以上",
+          "排便・便回数の変化・便形状の変化のうち2項目以上"
+        ]
+      ]
+    }
+  ],
+  "eraNote": "第120回の公式正答はb（腹痛）で、解説は日本消化器病学会ガイドライン2020および2023年患者向けガイドのRome IV基準に基づく。Rome Vでは「腹痛または腹部不快感」と表現され、世代による差がある。Rome IVとの他の違いや日本の診療での採用状況までは、ここでは断定しない。",
+  "correctionHistory": []
+}

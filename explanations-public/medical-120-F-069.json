@@ -1,0 +1,75 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 120,
+    "block": "F",
+    "number": 69,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/120-F-069",
+    "sourcePdf": "tp260424-01f_01.pdf",
+    "sourcePdfSha256": "dd8bc56975518b7eaa9c44da1005eb6a1550a8b2f9fb41d17d78154e02f89fa7",
+    "sourcePdfPages": [
+      41,
+      41
+    ]
+  },
+  "kbConceptId": "end-stage-kidney-disease-and-renal-replacement-therapy",
+  "kbSha": "833cd8411a7c18345c83d5067a59fdc2f040ba15",
+  "summary": "生体腎移植の術前には、感染症とともに悪性腫瘍の評価を行う。レシピエントの両腎摘出や数日前のドナー腎摘出、ABO同一の要件、ドナーの腎機能フォロー不要はいずれも誤り。",
+  "keyPoints": [
+    "両腎摘出は通常不要で、自己腎摘出は感染・腫瘍・腎腫大などで個別に検討する",
+    "ABOは同一でなくても、適合や前処置を行った不適合でも移植を検討できる",
+    "ドナーは提供後も少なくとも年1回の腎機能・血圧などの評価が必要"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "incorrect",
+      "reason": "この症例は腹膜透析中だが、自己腎は通常、移植前に摘出しない。摘出は感染・腫瘍・腎腫大などの個別事情がある場合に検討する。",
+      "sourceIds": [
+        "end-stage-kidney-disease-and-renal-replacement-therapy:S7",
+        "end-stage-kidney-disease-and-renal-replacement-therapy:S12"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "incorrect",
+      "reason": "生体腎移植はドナーの腎摘出とレシピエントへの移植を連携して行う。ドナー腎摘出を数日前に単独で行うことは原則ではない。",
+      "sourceIds": [
+        "end-stage-kidney-disease-and-renal-replacement-therapy:S7"
+      ]
+    },
+    {
+      "label": "c",
+      "verdict": "incorrect",
+      "reason": "血液型は同一である必要はなく、異なっても適合となる組合せがある。不適合でも抗体価などを評価し、血漿交換や免疫抑制などの前処置で実施を検討できる。",
+      "sourceIds": [
+        "end-stage-kidney-disease-and-renal-replacement-therapy:S8",
+        "end-stage-kidney-disease-and-renal-replacement-therapy:S13"
+      ]
+    },
+    {
+      "label": "d",
+      "verdict": "incorrect",
+      "reason": "夫は腎提供後も残存腎機能や血圧などを定期的に評価する必要がある。KDIGO 2017では少なくとも年1回の評価を示している。",
+      "sourceIds": [
+        "end-stage-kidney-disease-and-renal-replacement-therapy:S2",
+        "end-stage-kidney-disease-and-renal-replacement-therapy:S9",
+        "end-stage-kidney-disease-and-renal-replacement-therapy:S13"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "correct",
+      "reason": "免疫抑制療法で悪化し得る悪性腫瘍や感染症の有無を、移植前に評価する。スクリーニングは年齢・性別・既往歴などの個別リスクに応じて行う。",
+      "sourceIds": [
+        "end-stage-kidney-disease-and-renal-replacement-therapy:S10",
+        "end-stage-kidney-disease-and-renal-replacement-therapy:S12"
+      ]
+    }
+  ],
+  "aiAdvice": "「移植=手術の話」と身構えがちですが、この問題で問われているのは移植前の全身評価です。免疫抑制療法が入る前に、感染症と悪性腫瘍の有無を確認しておく、と覚えておくと、eが正解だと落ち着いて選べます。a〜dは「必要」「数日前」など断定が強い言い回しなので、一言ずつ疑ってみてください。",
+  "yomimono": "腎移植と聞くと、手術の技術や拒絶反応に目が向きがちです。でも移植は、手術の前にどれだけ丁寧に全身を見られるかで安全性が変わる治療でもあります。移植後は免疫抑制療法が加わるため、移植前に感染症や悪性腫瘍があるかどうかを確認しておくことが大切です。活動性悪性腫瘍がある間は原則として移植を見合わせます。ただし、進行が緩徐で低悪性度の腫瘍の一部や、最大径1 cm以下の偶発腎腫瘍などは例外となり得ます。移植の可否と時期は腫瘍専門医と移植チームで個別に判断します。スクリーニングも一律の検査セットではなく、年齢、性別、既往歴、家族歴などの個別リスクに応じて組み立てます。一方、ドナーである夫にも、提供して終わりではなく長い付き合いが続きます。KDIGO 2017では、個別のフォローアップ計画を事前に作り、少なくとも年1回、血圧、BMI、血清クレアチニン/eGFR、アルブミン尿などを評価するとされています。移植はレシピエントとドナーの二人を、手術の前後を通して見守る医療だと言えます。",
+  "tables": [],
+  "eraNote": "ABO血液型が同一であることは生体腎移植の要件ではない。ABO血液型不適合でも、抗体除去や免疫学的前処置などの適切な対策のもとで実施を検討できる。選択肢cの「同一である必要がある」は現在の標準と合わない。",
+  "correctionHistory": []
+}

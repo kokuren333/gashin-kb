@@ -1,0 +1,96 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 118,
+    "block": "F",
+    "number": 60,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/118-F-060",
+    "sourcePdf": "tp240424-01f_01.pdf",
+    "sourcePdfSha256": "c91543c987e805a49694d0bf4f148a2ce66e39411d4edce6be55fba42da23b1b",
+    "sourcePdfPages": [
+      35,
+      35
+    ]
+  },
+  "kbConceptId": "comprehensive-geriatric-assessment",
+  "kbSha": "3e1991f0281be107d5bccbe8c6de3bdf4c982e52",
+  "summary": "基本的ADLは食事・着替え・入浴・排泄・移動などの身の回り動作で、掃除や食事の準備はIADL。したがって b・c・e が基本的ADLの質問である。",
+  "keyPoints": [
+    "基本的ADLは「自分の身体を動かす基本動作」（食事・着替え・排泄など）、IADLは「地域生活を営むための複雑な活動」（掃除・調理・買い物・外出など）として分ける。",
+    "この症例で娘の訪問や伝い歩きの情報があっても、設問は質問文の分類だけを問う。"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "incorrect",
+      "reason": "掃除は家事に当たる複雑な活動で、手段的ADL（IADL）の評価である。基本的ADLを問う質問ではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "correct",
+      "reason": "着替えは身辺の基本動作で、基本的ADLの評価項目である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ]
+    },
+    {
+      "label": "c",
+      "verdict": "correct",
+      "reason": "手助けなしに食事を摂れるかは、食事動作という基本的ADLの評価である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ]
+    },
+    {
+      "label": "d",
+      "verdict": "incorrect",
+      "reason": "食事の「用意」は調理・準備にあたり、IADLに分類される。c の「食事をする」動作とは区別する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "correct",
+      "reason": "トイレの使用（排泄）は基本的ADLの評価項目で、CGA7でも入浴とともに基本的ADLとして問われる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC4"
+      ]
+    }
+  ],
+  "aiAdvice": "症例文の娘の訪問や伝い歩きに引っ張られがちですが、この問題が見ているのは質問文の分類だけです。「食事をする」と「食事を用意する」のように、動作の動詞を一つずつ見分ける練習をしておくと、同じ型の問題で迷いません。",
+  "yomimono": "同じ「食事」でも、食べる動作と、用意する活動では分類が変わります。食事・着替え・入浴・排泄・移動といった身ひとつの動作が基本的ADL、掃除・食事の準備・買い物・金銭管理・服薬管理・公共交通機関の利用など、地域で暮らしを回すための複雑な活動が手段的ADL（IADL）です。日本老年医学会のCGA7は、意欲・認知・情緒に加え、交通手段を使った外出（IADL）と入浴・排泄（基本的ADL）を数問で確認する短いスクリーニングです。問題が見つかれば、Barthel IndexやIADL評価などの詳しい検査に進みます。質問文の動詞が「する」のか「用意する」のかを見る習慣が、この分類問題の決め手になります。",
+  "tables": [
+    {
+      "title": "基本的ADLとIADLの区別",
+      "columns": [
+        "区分",
+        "内容",
+        "本問の選択肢"
+      ],
+      "rows": [
+        [
+          "基本的ADL",
+          "食事、着替え、入浴、排泄、移動など身の回りの基本動作",
+          "b 着替え／c 食事をする／e トイレの使用"
+        ],
+        [
+          "手段的ADL（IADL）",
+          "食事の準備、掃除、買い物、金銭管理、服薬管理、公共交通機関の利用など",
+          "a 掃除／d 食事の用意"
+        ]
+      ]
+    }
+  ],
+  "eraNote": "",
+  "correctionHistory": []
+}

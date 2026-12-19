@@ -1,0 +1,107 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 119,
+    "block": "F",
+    "number": 72,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/119-F-072",
+    "sourcePdf": "tp250428-01f_01.pdf",
+    "sourcePdfSha256": "971fe48b3124a22bc558954e931fb9a9e3f3d95e99078a43cc12bab912a570f7",
+    "sourcePdfPages": [
+      44,
+      45
+    ]
+  },
+  "kbConceptId": "pneumocystis-pneumonia",
+  "kbSha": "c5d661097cdf61ec3a5109e04d486e67b56a938f",
+  "summary": "BAL検体でニューモシスチスのシストを証明する染色はGrocott（Gomori methenamine silver）染色である。確定診断は病原体の直接証明による。",
+  "keyPoints": [
+    "本症例はPSL 25mg/日内服中で、発熱・乾性咳嗽・低酸素血症、LD・β-D-グルカン高値、両側びまん性陰影からPCPが疑われる。",
+    "β-D-グルカンは補助指標で、他の真菌でも上昇しうる。確定にはBALなどの呼吸器検体で病原体を証明する。",
+    "PCPの検体診断は顕微鏡検査・PCR・直接蛍光抗体法で行い、培養は困難である。"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "incorrect",
+      "reason": "Gram染色は一般細菌の染色で、PCPのシスト染色には含まれない。本症例の疑い病原体はP. jiroveciiなので確定診断には使えない。",
+      "sourceIds": [
+        "SRC5"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "correct",
+      "reason": "ステロイド内服中の間質性肺炎患者に、低酸素血症、LD高値、β-D-グルカン高値、両側びまん性の陰影を認め、PCPが疑われる。BAL液中のシストはGrocott染色で同定でき、これが確定診断になる。",
+      "sourceIds": [
+        "SRC5",
+        "SRC3"
+      ]
+    },
+    {
+      "label": "c",
+      "verdict": "incorrect",
+      "reason": "Congo-Red染色はアミロイドの染色で、PCPのシスト染色には挙がらない。本症例の確定診断には用いない。",
+      "sourceIds": [
+        "SRC5"
+      ]
+    },
+    {
+      "label": "d",
+      "verdict": "incorrect",
+      "reason": "Papanicolaou染色はPCPのシスト染色として挙げられる手法ではない。本症例で病原体を確実に証明する染色はGrocott染色である。",
+      "sourceIds": [
+        "SRC5"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "incorrect",
+      "reason": "Ziehl-Neelsen染色は抗酸菌の染色で、PCPのシスト染色には含まれない。本症例の疑いは真菌であるPCPで、抗酸菌ではない。",
+      "sourceIds": [
+        "SRC5"
+      ]
+    }
+  ],
+  "aiAdvice": "染色名の問題は、「この病原体を見つける染色はどれか」を病原体ごとに1対1で覚えておくと迷いません。PCPなら、シストはGrocott（メテナミン銀）染色と覚えておきましょう。β-D-グルカンが高くてもそれだけでは確定せず、最後は検体で病原体を示す、という流れで整理しておくと安心です。",
+  "yomimono": "染色名の選択肢が並ぶ問題は、病原体の「見え方」を思い浮かべられるかが勝負です。ニューモシスチスは真菌に分類されますが、標準化された培養が難しく、診断は気管支肺胞洗浄液などの呼吸器検体で病原体を直接見つけることが基本になります。シストの染色にはGrocott（メテナミン銀）染色のほか、トルイジンブルーOやカルコフルオール・ホワイトが用いられ、栄養型にはWright-GiemsaやDiff-Quikが使われます。一方、血清β-D-グルカンは多くの真菌の細胞壁成分に反応するため、補助的な指標にとどまります。本症例のようにLDHやβ-D-グルカンが高く疑いが濃厚でも、最後は顕微鏡やPCRなどで病原体を示す。この流れで整理しておくと、他の真菌症の問題にも応用できます。",
+  "tables": [
+    {
+      "title": "PCPの検体診断：染色・検査と対象",
+      "columns": [
+        "検査・染色",
+        "検出対象",
+        "位置づけ"
+      ],
+      "rows": [
+        [
+          "Grocott-Gomori methenamine-silver",
+          "シスト",
+          "呼吸器検体の顕微鏡検査（本問の正答）"
+        ],
+        [
+          "toluidine blue O／calcofluor white",
+          "シスト",
+          "呼吸器検体の顕微鏡検査"
+        ],
+        [
+          "Wright-Giemsa／Diff-Quik",
+          "栄養型",
+          "呼吸器検体の顕微鏡検査"
+        ],
+        [
+          "PCR・直接蛍光抗体法",
+          "病原体・DNA",
+          "呼吸器検体で病原体を証明する"
+        ],
+        [
+          "血清β-D-グルカン",
+          "多くの真菌の細胞壁成分",
+          "補助的診断で非特異的。単独では確定できない"
+        ]
+      ]
+    }
+  ],
+  "eraNote": "",
+  "correctionHistory": []
+}

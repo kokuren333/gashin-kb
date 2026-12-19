@@ -1,0 +1,110 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 120,
+    "block": "C",
+    "number": 60,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/120-C-060",
+    "sourcePdf": "tp260424-01c_01.pdf",
+    "sourcePdfSha256": "74c9532c30535a06b520cc0b5256c69c60625ceef27c3ee385a07cba905b206a",
+    "sourcePdfPages": [
+      33,
+      33
+    ]
+  },
+  "kbConceptId": "obstetric-hemorrhage-uterine-rupture-and-abruption",
+  "kbSha": "c5d661097cdf61ec3a5109e04d486e67b56a938f",
+  "summary": "分娩後の頻脈・低血圧で子宮内出血が少なく腹腔内に大量の液体貯留があれば子宮破裂による内出血を疑う。輸血と緊急開腹止血を行う。",
+  "keyPoints": [
+    "外出血量だけで重症度を判断せず、ショックインデックス（心拍数÷収縮期血圧）で評価する",
+    "子宮内に血液貯留がなく腹腔内に液体貯留がある場合は、子宮弛緩より腹腔内出血を優先して考える",
+    "子宮筋腫核出術の既往は子宮破裂を疑う手掛かりであり、手術記録で切開の深さと子宮腔到達の有無を確認する"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "correct",
+      "reason": "心拍数140/分・血圧68/36 mmHgでショックインデックスは約2.06と、SI 1.5以上に当たり産科危機的出血の宣言基準を満たす。出血源の処置と並行して直ちに輸血を開始する。",
+      "sourceIds": [
+        "obstetric-hemorrhage-uterine-rupture-and-abruption:S2"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "correct",
+      "reason": "子宮内に胎盤遺残や血液貯留がなく、図のA・B・Cに相当する腹腔内に大量の液体貯留があるため、子宮破裂による腹腔内出血が疑われる。循環動態が不安定なので緊急開腹で止血と損傷評価を行う。",
+      "sourceIds": [
+        "obstetric-hemorrhage-uterine-rupture-and-abruption:S2",
+        "obstetric-hemorrhage-uterine-rupture-and-abruption:S4"
+      ]
+    },
+    {
+      "label": "c",
+      "verdict": "incorrect",
+      "reason": "双手子宮圧迫は子宮弛緩による子宮内出血への初期対応である。この症例の出血は子宮内ではなく腹腔内にあり、止血手段にならない。",
+      "sourceIds": [
+        "who-recommendation-33",
+        "obstetric-hemorrhage-uterine-rupture-and-abruption:S4"
+      ]
+    },
+    {
+      "label": "d",
+      "verdict": "incorrect",
+      "reason": "子宮動脈塞栓術は産科危機的出血で用いるIVRの選択肢の一つだが、子宮破裂による急速な腹腔内出血でショックを呈するこの症例では、緊急開腹を優先する。",
+      "sourceIds": [
+        "obstetric-hemorrhage-uterine-rupture-and-abruption:S2",
+        "obstetric-hemorrhage-uterine-rupture-and-abruption:S4"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "incorrect",
+      "reason": "子宮腔内バルーンタンポナーデは主に子宮弛緩による子宮腔内出血に用いる。この症例は腹腔内出血なので止血効果が期待できない。",
+      "sourceIds": [
+        "obstetric-hemorrhage-uterine-rupture-and-abruption:S2",
+        "obstetric-hemorrhage-uterine-rupture-and-abruption:S4"
+      ]
+    }
+  ],
+  "aiAdvice": "外出血900mLという数字や「産後出血＝子宮弛緩」という型にひっぱられやすい問題です。まず心拍140÷収縮期血圧68でSI約2と計算し、次に「子宮内に血液貯留がないのに腹腔内に液体がある」という出血場所のずれに気づきましょう。出血が子宮の外にあるなら、双手圧迫やバルーンは届かない、と考えれば選択肢が絞れます。",
+  "yomimono": "分娩後の出血というと、腟から流れ出る血液を思い浮かべがちです。でも、この症例のように腟鏡診で子宮内からの出血が少なく、血圧が68/36 mmHgまで下がっているなら、血液は別の場所に出ているかもしれません。外出血量からは内出血の程度を判断できません。心拍数や血圧、不穏などから循環不全を捉え、超音波所見を合わせて出血部位を推定します。そこで頼りになるのが心拍数÷収縮期血圧で出すショックインデックスです。この症例では約2.06で、SI 1.5以上という産科危機的出血の宣言基準に当たります。図のA・Bは左右の上腹部、Cは下腹部で、子宮の中ではなく腹腔内に広がる液体貯留を表しています。子宮の外に出る血液は、子宮の中から押さえる処置では止まりません。しかも、この症例には腹腔鏡下子宮筋腫核出術の既往があります。ただし、切開の深さや子宮腔に達したかどうかは問題文からは分かりません。既往は、子宮破裂を疑う手掛かりとして使うものです。輸血で循環を支えながら、緊急開腹で出血源を直接確認して止める、という流れで考えてください。",
+  "tables": [
+    {
+      "title": "この症例で出血の場所と処置を整理する",
+      "columns": [
+        "選択肢",
+        "想定される出血の場所",
+        "この症例での位置づけ"
+      ],
+      "rows": [
+        [
+          "a 輸血療法",
+          "出血の場所を問わず循環を支える",
+          "SI約2.06で危機的出血の基準に合致。直ちに開始する"
+        ],
+        [
+          "b 開腹止血術",
+          "腹腔内",
+          "腹腔内に大量の液体貯留があり循環動態も不安定。止血と損傷評価を行う"
+        ],
+        [
+          "c 双手子宮圧迫",
+          "子宮内（子宮弛緩）",
+          "この症例の出血は腹腔内で、止血手段にならない"
+        ],
+        [
+          "d 子宮動脈塞栓術",
+          "子宮動脈が関与する出血（塞栓標的は子宮動脈）",
+          "急速な腹腔内出血でショックのこの症例では、緊急開腹を優先する"
+        ],
+        [
+          "e 子宮腔内バルーンタンポナーデ",
+          "子宮腔内",
+          "腹腔内出血には止血効果が期待できない"
+        ]
+      ]
+    }
+  ],
+  "eraNote": "",
+  "correctionHistory": []
+}

@@ -1,0 +1,100 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 120,
+    "block": "A",
+    "number": 8,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/120-A-008",
+    "sourcePdf": "tp260424-01a_01.pdf",
+    "sourcePdfSha256": "1e2acfa55a903318d602991817104442706474508fa630501f8d483536f70b34",
+    "sourcePdfPages": [
+      9,
+      9
+    ]
+  },
+  "kbConceptId": "chronic-kidney-disease-and-aging-renal-change",
+  "kbSha": "3e1991f0281be107d5bccbe8c6de3bdf4c982e52",
+  "summary": "CKDの重症度は、GFR（eGFR）区分と蛋白尿（アルブミン尿）区分を組み合わせて評価する。",
+  "keyPoints": [
+    "重症度分類は原因疾患・GFR区分・蛋白尿/アルブミン尿区分の組み合わせで評価する",
+    "体重・クレアチニン単独・食塩摂取量は重症度分類の軸ではない"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "incorrect",
+      "reason": "eGFRは正しいが、体重は重症度分類の軸に含まれない。もう一方の軸は蛋白尿（アルブミン尿）である。",
+      "sourceIds": [
+        "chronic-kidney-disease-and-aging-renal-change:S1",
+        "chronic-kidney-disease-and-aging-renal-change:S2"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "incorrect",
+      "reason": "蛋白尿（アルブミン尿）は正しいが、体重はGFR区分の代わりにはならない。GFR区分（eGFR）が必要である。",
+      "sourceIds": [
+        "chronic-kidney-disease-and-aging-renal-change:S1",
+        "chronic-kidney-disease-and-aging-renal-change:S2"
+      ]
+    },
+    {
+      "label": "c",
+      "verdict": "incorrect",
+      "reason": "血清クレアチニン単独や1日食塩摂取量は重症度区分に用いない。腎機能はGFR、尿所見は蛋白尿・アルブミン尿で評価する。",
+      "sourceIds": [
+        "chronic-kidney-disease-and-aging-renal-change:S1",
+        "chronic-kidney-disease-and-aging-renal-change:S2"
+      ]
+    },
+    {
+      "label": "d",
+      "verdict": "incorrect",
+      "reason": "クレアチニンは筋肉量の影響を受け、GFRの代わりにならない（eGFRの算出には使う）。蛋白尿・アルブミン尿の軸が欠けている。",
+      "sourceIds": [
+        "chronic-kidney-disease-and-aging-renal-change:S1",
+        "chronic-kidney-disease-and-aging-renal-change:S2"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "correct",
+      "reason": "重症度はGFR区分（G1〜G5）と蛋白尿・アルブミン尿区分（A1〜A3）を組み合わせて評価し、原因疾患も加味する。",
+      "sourceIds": [
+        "chronic-kidney-disease-and-aging-renal-change:S1",
+        "chronic-kidney-disease-and-aging-renal-change:S2"
+      ]
+    }
+  ],
+  "aiAdvice": "この問題は「重症度を決める2軸は何か」を問うているだけなので、腎機能の軸（GFR）と尿所見の軸（蛋白尿・アルブミン尿）の2本立てと覚えておけば、体重や食塩摂取量が入った選択肢はすぐ切れます。クレアチニンは名前が出てきて紛らわしいですが、重症度の軸はeGFR（クレアチニンから算出する値）であって、クレアチニン単独ではない点だけ押さえましょう。",
+  "yomimono": "「CKD」と聞くと腎臓が悪い人の病名に思えますが、この問題が問うているのは、重症度をどんな物差しで測るかです。重症度は原因疾患、GFR区分、蛋白尿またはアルブミン尿区分を組み合わせて評価します。GFR区分はG1（90以上）からG5（15未満）まで、蛋白尿区分はA1〜A3まで、というように、縦軸と横軸のマス目で位置を示すイメージです。\n\nここで面白いのは、血清クレアチニンを測っているのに、重症度の軸はクレアチニン単独ではなくeGFRだという点です。クレアチニンは筋肉量の影響を受け、筋肉量が多い人では実際の腎機能より低く推算されることがあります。クレアチニンは入口の材料で、評価の軸はGFRという整理です。\n\nもう一つ、蛋白尿が陽性でなくてもCKDと診断され得る点も、あわせて覚えておくと別の問題で役立ちます。腎機能と尿所見の2軸という見方が身につけば、似た形式の問題にも落ち着いて対応できます。",
+  "tables": [
+    {
+      "title": "CKD重症度分類の区分",
+      "columns": [
+        "軸",
+        "区分",
+        "基準"
+      ],
+      "rows": [
+        [
+          "GFR区分（mL/分/1.73 m²）",
+          "G1 / G2 / G3a / G3b / G4 / G5",
+          "90以上 / 60～89 / 45～59 / 30～44 / 15～29 / 15未満"
+        ],
+        [
+          "蛋白尿区分（非糖尿病関連腎疾患などで尿蛋白/Cr比を用いる場合）",
+          "A1 / A2 / A3",
+          "0.15 g/gCr未満 / 0.15～0.49 g/gCr / 0.50 g/gCr以上"
+        ],
+        [
+          "アルブミン尿区分（糖尿病性腎臓病で尿アルブミン/Cr比を用いる場合）",
+          "A1 / A2 / A3",
+          "30 mg/gCr未満 / 30～299 mg/gCr / 300 mg/gCr以上"
+        ]
+      ]
+    }
+  ],
+  "eraNote": "",
+  "correctionHistory": []
+}

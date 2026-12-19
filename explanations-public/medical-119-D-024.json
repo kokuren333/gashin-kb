@@ -1,0 +1,92 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 119,
+    "block": "D",
+    "number": 24,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/119-D-024",
+    "sourcePdf": "tp250428-01d_01.pdf",
+    "sourcePdfSha256": "e02c2bcf6933971e0ee4273aab1520bca824f37efc52d48c4d44baa603444f8f",
+    "sourcePdfPages": [
+      17,
+      17
+    ]
+  },
+  "kbConceptId": "necrotizing-fasciitis",
+  "kbSha": "c5d661097cdf61ec3a5109e04d486e67b56a938f",
+  "summary": "ショックを伴い数時間で上肢へ拡大した壊死性軟部組織感染症で、血液培養のGram染色は連鎖状のグラム陽性球菌。原因はStreptococcus pyogenes（A群溶血性レンサ球菌、劇症型）。",
+  "keyPoints": [
+    "この症例では、皮膚所見に見合わない激痛、数時間での拡大、低血圧、CK上昇、造影CTの筋肉内造影不良域から壊死性筋膜炎（劇症型）と判断する。",
+    "Gram染色は菌種同定の決め手になる。この症例の標本は連鎖状に並ぶグラム陽性球菌で、A群レンサ球菌と合致する。",
+    "ガス像がなくても壊死性感染症は否定できない。疑った時点で試験切開、デブリードマン、広域抗菌薬にクリンダマイシンを併用する。"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "incorrect",
+      "reason": "Clostridium perfringensはガス壊疽（Type III）の原因菌だが、本症例のCTにはガス像がなく、Gram染色像も連鎖状の球菌である。",
+      "sourceIds": [
+        "SRC8"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "incorrect",
+      "reason": "Pseudomonas aeruginosaはグラム陰性桿菌である。この症例の血液培養のGram染色は連鎖状のグラム陽性球菌で、形態が合わない。",
+      "sourceIds": []
+    },
+    {
+      "label": "c",
+      "verdict": "incorrect",
+      "reason": "Staphylococcus aureusは房状（ブドウ状）に配列する球菌である。この症例の標本は連鎖状に並ぶ球菌なので合わない。",
+      "sourceIds": []
+    },
+    {
+      "label": "d",
+      "verdict": "correct",
+      "reason": "この症例では、健常に近い68歳女性が指の腫れから短時間で上腕まで拡大し、ショック、腎機能障害、肝逸脱酵素上昇、筋肉内の造影不良域を呈している。血液培養は連鎖状のグラム陽性球菌で、単一菌によるType IIのA群レンサ球菌による劇症型溶血性レンサ球菌感染症（STSS）に合致する。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4",
+        "SRC8"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "incorrect",
+      "reason": "Vibrio vulnificusはグラム陰性桿菌で、この症例のGram染色像（連鎖状のグラム陽性球菌）と合わない。",
+      "sourceIds": []
+    }
+  ],
+  "aiAdvice": "ショック、激痛、CK上昇、CTの筋肉内造影不良域がそろったら、まず壊死性軟部組織感染症を疑います。そのうえでGram染色の「連なる球菌」を見れば、A群レンサ球菌に絞れます。図は暗紫〜黒色の皮膚変化と連鎖状の陽性球菌を確認しておくと、選択肢の消去が早くなります。ガス像がないからといってClostridiumに引っ張られないよう、ここは落ち着いて判断してください。",
+  "yomimono": "A群溶血性レンサ球菌は、咽頭炎や膿痂疹などありふれた感染の原因菌です。ごくまれに劇症型溶血性レンサ球菌感染症（STSS）として全身を巻き込みます。STSSは感染症法の5類全数把握疾患で、診断後7日以内の届出が必要です。壊死性軟部組織感染症では、皮膚所見に不釣り合いな激痛が皮膚の変化に12〜24時間先行することがあります。そのため、画像や検査値の結果待ちで切開を遅らせてはいけません。外科的感染源コントロールは、来院後12時間以内を目安に行います。GASやSTSSが疑われるときは、毒素産生を抑える目的でクリンダマイシンを併用します。Gram染色で連なる球菌が見えたとき、それは診断の裏づけです。同時に、手術室への連絡を急ぐ合図でもあります。",
+  "tables": [
+    {
+      "title": "壊死性軟部組織感染症のType分類",
+      "columns": [
+        "Type",
+        "菌",
+        "特徴"
+      ],
+      "rows": [
+        [
+          "Type I",
+          "好気性菌と嫌気性菌の複数菌",
+          "高齢者や糖尿病等の基礎疾患例に多く、組織内ガスを伴いやすい"
+        ],
+        [
+          "Type II",
+          "A群溶血性レンサ球菌（GAS）やMRSA等の単一菌",
+          "健常者にも生じうる。本症例が該当"
+        ],
+        [
+          "Type III",
+          "Clostridium属",
+          "ガス壊疽"
+        ]
+      ]
+    }
+  ],
+  "eraNote": "",
+  "correctionHistory": []
+}

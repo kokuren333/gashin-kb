@@ -1,0 +1,111 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 117,
+    "block": "F",
+    "number": 13,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/117-F-013",
+    "sourcePdf": "tp220502-01f_01.pdf",
+    "sourcePdfSha256": "4fbfcc52f6fd44cef7211dca3830f0d5de6817fc8fa1bd438c28470372f6cf36",
+    "sourcePdfPages": [
+      11,
+      11
+    ]
+  },
+  "kbConceptId": "cushing-syndrome",
+  "kbSha": "3e1991f0281be107d5bccbe8c6de3bdf4c982e52",
+  "summary": "副腎腺腫ではACTHが抑制されるため、ACTH由来の色素沈着は起こらない。満月様顔貌・浮腫・骨粗鬆症・皮膚線条は認められる。",
+  "keyPoints": [
+    "色素沈着はACTH（POMC由来ペプチド）過剰で生じる。ACTH依存性（Cushing病・異所性ACTH症候群）では起こり得るが、ACTH非依存性の副腎腺腫では機序が働かない。",
+    "副腎性Cushing症候群でも満月様顔貌は86.5%に認められ、最も頻度の高い所見である（研究班の副腎性104例）。"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "incorrect",
+      "reason": "満月様顔貌（円形顔貌）は、副腎性Cushing症候群104例の研究班データで86.5%に認められた。特異的所見の一つで、副腎腺腫でも認める。",
+      "sourceIds": [
+        "SRC2",
+        "SRC9",
+        "SRC1"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "incorrect",
+      "reason": "浮腫は副腎性Cushing症候群の症候一覧に含まれ、副腎腺腫でも認めうる。浮腫は特異度の低い非特異的所見だが、副腎腺腫で「認めない」所見ではない。眼瞼に限定した記載は根拠に乏しい。",
+      "sourceIds": [
+        "SRC2",
+        "SRC1",
+        "SRC9"
+      ]
+    },
+    {
+      "label": "c",
+      "verdict": "incorrect",
+      "reason": "骨粗鬆症（胸腰椎の圧迫骨折を含む）は副腎性Cushing症候群の症候に含まれる。コルチゾール過剰による所見なので、副腎腺腫でも認める。",
+      "sourceIds": [
+        "SRC2",
+        "SRC1",
+        "SRC9"
+      ]
+    },
+    {
+      "label": "d",
+      "verdict": "correct",
+      "reason": "色素沈着はACTHとαMSHの過剰で生じ、Cushing病や異所性ACTH症候群などACTH依存性で起こり得る。副腎腺腫ではコルチゾールの自律分泌によりACTHが抑制され、この機序が働かない。副腎性の症候一覧（改定案）にも含まれない。よって副腎腺腫で認めないのはこれである。",
+      "sourceIds": [
+        "SRC5",
+        "SRC4",
+        "SRC2",
+        "SRC9"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "incorrect",
+      "reason": "幅1cm以上の赤紫色の皮膚線条はCushing症候群の特異的所見である。副腎性でも20.2%に認められ、副腎腺腫でも認める。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC9"
+      ]
+    }
+  ],
+  "aiAdvice": "「Cushing症候群の症状＝コルチゾール過剰」と覚えると、色素沈着で迷います。この問題では副腎腺腫でACTHが抑制されている点に注目してください。ACTHが高いか低いかを先に考える癖をつけると、似た問題でも迷いにくくなります。",
+  "yomimono": "Cushing症候群の症状の大半は、コルチゾールが多いことで説明できます。色素沈着だけは、ACTHの側の話です。ACTHは前駆体POMCから切り出されます。同じPOMC由来のαMSHとともに過剰になると、皮膚に色素沈着が出ます。下垂体腺腫（Cushing病）や異所性ACTH症候群はACTH依存性なので、色素沈着が起こり得ます。一方、副腎腺腫はコルチゾールを自律的に分泌します。そのため下垂体のACTH分泌が抑えられ、血中ACTHは低値になります。ACTHが高いか低いかを考えると、症状の出方まで一本の線でつながります。コルチゾール過剰を確認した後、まず血漿ACTHを測って病因を分けるのも、この違いがあるからです。",
+  "tables": [
+    {
+      "title": "ACTH依存性と副腎腺腫（ACTH非依存性）の比較",
+      "columns": [
+        "項目",
+        "Cushing病・異所性ACTH症候群",
+        "副腎腺腫"
+      ],
+      "rows": [
+        [
+          "分類",
+          "ACTH依存性",
+          "ACTH非依存性"
+        ],
+        [
+          "血中ACTH",
+          "上昇（異所性では極めて高値のこともある）",
+          "抑制（低値）"
+        ],
+        [
+          "色素沈着",
+          "POMC由来ペプチド過剰により起こり得る",
+          "ACTHが抑制されるため、この機序は働かない"
+        ],
+        [
+          "満月様顔貌・皮膚線条など",
+          "認める",
+          "認める"
+        ]
+      ]
+    }
+  ],
+  "eraNote": "",
+  "correctionHistory": []
+}
