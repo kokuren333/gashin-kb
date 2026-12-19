@@ -1,0 +1,205 @@
+{
+  "conceptId": "renal-tubular-sites-of-drug-action",
+  "nameJa": "薬剤の尿細管作用部位",
+  "nameEn": "Renal Tubular Sites of Drug Action",
+  "questionIds": [
+    "medical-119-A-010"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "薬剤とネフロン作用部位",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "尿細管作用薬は、主に各尿細管分節のナトリウム輸送体またはホルモン受容体を阻害・遮断し、ナトリウム、水、電解質の再吸収を変化させる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "SGLT2は腎近位尿細管でのブドウ糖再吸収を担う主要輸送体であり、SGLT2阻害薬は近位尿細管でナトリウム・ブドウ糖再吸収を阻害する。したがって、SGLT2阻害薬―近位尿細管は正しい組合せである。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "利尿薬の尿細管作用部位",
+      "statements": [
+        {
+          "id": "C3",
+          "text": "ループ利尿薬はHenle係蹄の太い上行脚の管腔側Na+-K+-2Cl−共輸送体（NKCC2）を阻害する。下行脚は主な作用部位ではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "サイアザイド系利尿薬は遠位曲尿細管のNa+-Cl−共輸送体（NCC）を阻害する。集合管が主作用部位ではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "抗アルドステロン薬はアルドステロンの鉱質コルチコイド受容体への結合を遮断し、主に遠位ネフロン、とくに後期遠位尿細管から集合管にかけてのナトリウム再吸収を抑制する。Henle係蹄上行脚が主作用部位ではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "バソプレシンV2受容体拮抗薬は集合管のV2受容体を遮断し、バソプレシン依存性の水再吸収を抑制する。遠位曲尿細管が主作用部位ではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "選択肢判定に必要な対比",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "第119回問題の正答はaであり、SGLT2阻害薬の作用部位は近位尿細管である。b〜eは、薬剤の主作用部位をそれぞれ遠位ネフロン、遠位曲尿細管、集合管、太い上行脚へ置き換えると正しい対応になるが、提示された組合せでは誤りである。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3",
+            "SRC4",
+            "SRC5",
+            "SRC6",
+            "SRC7"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "抗アルドステロン薬―Henleの上行脚",
+      "points": "誤り。抗アルドステロン薬はアルドステロンの鉱質コルチコイド受容体を遮断し、主に後期遠位尿細管・集合管のナトリウム再吸収を抑制する。Henle係蹄太い上行脚のNKCC2を阻害するのはループ利尿薬である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "サイアザイド系利尿薬―集合管",
+      "points": "誤り。サイアザイド系利尿薬の主作用部位は遠位曲尿細管のNCCである。集合管では鉱質コルチコイド受容体拮抗薬やENaC阻害薬などが作用する。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "バソプレシンV2受容体拮抗薬―遠位尿細管",
+      "points": "誤り。V2受容体拮抗薬は集合管のV2受容体を遮断し、アクアポリン2を介する水再吸収を抑制する。遠位曲尿細管のNCCを阻害するのはサイアザイド系利尿薬である。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3",
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "ループ利尿薬―Henleの下行脚",
+      "points": "誤り。ループ利尿薬はHenle係蹄太い上行脚のNKCC2を阻害する。下行脚は主作用部位ではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "SGLT2阻害薬―近位尿細管",
+      "points": "正しい。SGLT2は近位尿細管の主要なブドウ糖再吸収輸送体であり、SGLT2阻害薬は近位尿細管で作用する。",
+      "sourceIds": [
+        "SRC5",
+        "SRC6"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第111〜120回（2017〜2026年頃）を通じて、各薬剤の基本的な尿細管作用部位（SGLT2阻害薬＝近位尿細管、ループ利尿薬＝太い上行脚、サイアザイド系＝遠位曲尿細管、抗アルドステロン薬＝後期遠位尿細管・集合管、V2受容体拮抗薬＝集合管）は大きく変更されていない。",
+    "SGLT2阻害薬は糖尿病治療薬としての位置付けから、心不全・慢性腎臓病を含む適応が拡大してきたが、本問の作用部位判定には影響しない。適応・用量・腎機能閾値は薬剤および各時点の添付文書・ガイドラインに依存するため、ここでは扱わない。",
+    "本調査では、作用部位の確認に査読レビュー、PubMed収載レビュー、米国DailyMedの現行ラベルを用いた。日本の最新添付文書・診療ガイドラインの全改訂履歴は本調査で網羅的に確認していないため、治療適応や安全性に関する時代差は記載していない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Loop Diuretics in Clinical Practice",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4520883/",
+      "publisher": "Electrolyte & Blood Pressure",
+      "kind": "review",
+      "points": "ループ利尿薬がHenle係蹄太い上行脚のNa+-K+-2Cl−共輸送体を阻害すること、ループ利尿薬の作用部位に関する記載。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Diuretics and salt transport along the nephron",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22099504/",
+      "publisher": "Seminars in Nephrology / PubMed",
+      "kind": "review",
+      "points": "ネフロン各部位のナトリウム再吸収、ループ利尿薬の太い上行脚、サイアザイド感受性NCCの遠位曲尿細管、遠位部・集合管の輸送に関する総説。"
+    },
+    {
+      "id": "SRC3",
+      "title": "TOLVAPTAN TABLET: Prescribing Information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dd71ee70-9435-4715-bee5-edbb5a8d7d7b",
+      "publisher": "DailyMed, U.S. National Library of Medicine",
+      "kind": "official",
+      "points": "トルバプタンが選択的バソプレシンV2受容体拮抗薬であり、バソプレシン作用を遮断して自由水排泄を増加させること。"
+    },
+    {
+      "id": "SRC4",
+      "title": "EPLERENONE TABLETS: Prescribing Information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3a3047f2-0155-4a07-955f-839a312cf879",
+      "publisher": "DailyMed, U.S. National Library of Medicine",
+      "kind": "official",
+      "points": "エプレレノンがアルドステロンの鉱質コルチコイド受容体への結合を遮断し、腎上皮組織でのナトリウム再吸収に関与すること。"
+    },
+    {
+      "id": "SRC5",
+      "title": "DAPAGLIFLOZIN TABLET: Prescribing Information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=54c8009a-b3a6-44a1-b408-797625ef33f2",
+      "publisher": "DailyMed, U.S. National Library of Medicine",
+      "kind": "official",
+      "points": "ダパグリフロジンがSGLT2阻害薬であり、尿中ブドウ糖排泄を増加させること。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Sodium-Glucose Cotransporter-2 (SGLT2) Inhibitors",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31643612/",
+      "publisher": "LiverTox, National Institute of Diabetes and Digestive and Kidney Diseases / PubMed",
+      "kind": "review",
+      "points": "SGLT2阻害薬が近位腎尿細管でのブドウ糖再吸収を阻害すること。"
+    },
+    {
+      "id": "SRC7",
+      "title": "A Minireview on Vasopressin-regulated Aquaporin-2 in Kidney Collecting Duct Cells",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26240594/",
+      "publisher": "International Journal of Molecular Sciences / PubMed",
+      "kind": "review",
+      "points": "腎集合管細胞におけるバソプレシン調節性アクアポリン2とV2受容体経路に関する総説。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-10",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

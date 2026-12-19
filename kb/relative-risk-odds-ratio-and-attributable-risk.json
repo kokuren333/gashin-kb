@@ -1,0 +1,428 @@
+{
+  "conceptId": "relative-risk-odds-ratio-and-attributable-risk",
+  "nameJa": "相対危険度・オッズ比・寄与危険度",
+  "nameEn": "Relative Risk, Odds Ratio and Attributable Risk",
+  "questionIds": [
+    "medical-111-G-069",
+    "medical-113-F-084",
+    "medical-114-F-049",
+    "medical-115-F-075",
+    "medical-116-F-074",
+    "medical-117-C-016",
+    "medical-120-B-017"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "相対危険度（リスク比）",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "相対危険度（リスク比, RR）は、曝露群の罹患リスク（Ie）を非曝露群の罹患リスク（Iue）で割った比である（RR = Ie / Iue）。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "相対危険度は累積罹患割合（incidence proportion）の比であり、率比（rate ratio）は人年あたり罹患率の比である。両者は区別され、いずれも曝露群と非曝露群の罹患を観察できるコホート研究などで算出できる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "相対危険度から1を引いた値は過剰相対危険度（excess relative risk）と呼ばれ、要因によりリスクが何倍増えたかを示す。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "definition",
+      "title": "寄与危険度（寄与リスク）",
+      "statements": [
+        {
+          "id": "C4",
+          "text": "寄与危険度（寄与リスク, attributable risk）は、曝露群の罹患リスクから非曝露群の罹患リスクを引いた差である（AR = Ie − Iue）。出題基準（令和6年版）でも寄与危険度はリスク差と表記される。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC3",
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "寄与危険度は、曝露群の罹患リスクが非曝露群と比べて増えた分（1人あたりの増加分）を表す差の指標である。環境省資料は寄与リスクを「集団の罹患率や死亡率がどのくらい増えるか」として説明するが、式は曝露群と非曝露群の罹患リスクの差である。集団全体の罹患率の増加分は人口寄与危険度（It − Iu）として区別する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC8",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "寄与割合（曝露群の寄与割合, attributable proportion）は、曝露群の罹患リスクのうち曝露に起因する割合であり、（Ie − Iue）/ Ie で求める。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "寄与割合の式は、非曝露群の罹患を基準（ベースライン）の危険とみなし、単一の危険因子が疾患の原因であることを前提とする。複数の要因が交互作用する場合、この指標は適さないとされる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "寄与危険度は相対危険度と異なり比ではなく差の指標であるため、相対危険度と同一の数値尺度では表せない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "definition",
+      "title": "人口寄与危険度割合（PAF）",
+      "statements": [
+        {
+          "id": "C9",
+          "text": "人口寄与危険度割合（population attributable fraction, PAF）は、集団全体の罹患のうち曝露に起因する割合であり、集団全体の罹患率 It と非曝露群の罹患率 Iu を用いて (It − Iu) / It で表される。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "曝露割合 p（集団中の曝露者の割合）と相対危険度 RR を用いると、PAF は Levin の式 p(RR−1) / {1 + p(RR−1)} と等しい（It = p·Ie + (1−p)·Iu, Ie = RR·Iu から代数的に導かれる）。Levin は1953年にこの式を示し、曝露群の症例のうち期待値を超える分を曝露に起因する症例とみなした。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "人口寄与危険度割合は集団全体の罹患を分母とし、曝露群の寄与割合は曝露群の罹患を分母とするため、両者は別の指標であり、同じ式で混同してはならない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC9",
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "definition",
+      "title": "オッズ比",
+      "statements": [
+        {
+          "id": "C12",
+          "text": "オッズ比（OR）は2×2表の4つのセルから、OR = (a × d) / (b × c) で求める。a は曝露ありかつ疾患あり、b は曝露ありかつ疾患なし、c は曝露なしかつ疾患あり、d は曝露なしかつ疾患なしの人数である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "オッズ比は症例対照研究で用いる指標であり、疾患の有無で群を集めて曝露を比べる単純な症例対照研究のデータからは、相対危険度も率比も算出できない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "疾患の罹患がまれ（uncommon）な場合、オッズ比は相対危険度の良い近似となる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "研究デザインと指標の対応",
+      "statements": [
+        {
+          "id": "C15",
+          "text": "コホート研究では、両群の罹患率が観察されるため相対危険度と寄与危険度の両方を算出できる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "コホート研究は、研究者が参加者の曝露の有無を記録して追跡し、その後に曝露群と非曝露群の罹患率を比較するデザインである（研究者が曝露を割り付けるのではなく観察する）。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "症例対照研究は、疾患のある者（症例）と疾患のない者（対照）を集め、過去の曝露を比較するデザインである。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "観察研究で得られた関連の強さから因果関係を判断する際は、ヒルの基準（関連の強固性・一貫性・特異性・時間性・量反応関係・生物学的妥当性・整合性・実験的証拠・類似性など）を用いるが、これは機械的なチェックリストとして用いるべきものではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC12",
+            "SRC11",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "感度・特異度（診断指標）",
+      "statements": [
+        {
+          "id": "C19",
+          "text": "感度は、疾患（がん）を有する者を正しく要精検などの陽性と判定しているかを示す指標である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "特異度は感度とトレードオフの関係にあり、同一の検査でカットオフ値を変えた場合、特異度の低下は不必要な精密検査などの不利益として現れる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "信頼区間",
+      "statements": [
+        {
+          "id": "C21",
+          "text": "95%信頼区間は、同じ方法で標本抽出と区間推定を繰り返したとき、そのうち約95%の区間が母数を含むことを意味する。1回の区間が95%の確率で母数を含むという解釈は正しくない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "相対危険度やオッズ比の信頼区間が1をまたぐ場合、その関連は統計学的に有意とはみなされない（1は関連なしを表す値）。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "相対危険度 と 寄与危険度",
+      "points": "相対危険度は比（Ie/Iue）、寄与危険度は差（Ie−Iue、出題基準ではリスク差）。相対危険度は要因の強さ、寄与危険度は曝露群の罹患リスクの増加分を表す。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC3",
+        "SRC12"
+      ]
+    },
+    {
+      "topic": "寄与危険度・人口寄与危険度割合・曝露群の寄与割合",
+      "points": "寄与危険度（Ie−Iu）は差、人口寄与危険度割合は (It−Iu)/It（集団全体を分母）、曝露群の寄与割合は (Ie−Iu)/Ie（曝露群を分母）。問111のデータ（It=50/3,000、Iu=10/1,500、Ie=40/1,500）では、PAF=0.60、曝露群の寄与割合=0.75 となり、両者は一致しない。",
+      "sourceIds": [
+        "SRC9",
+        "SRC10"
+      ]
+    },
+    {
+      "topic": "寄与危険度 と 寄与割合",
+      "points": "寄与危険度は絶対差、寄与割合はその差が曝露群の罹患のうちどの割合に当たるかを示す。",
+      "sourceIds": [
+        "SRC2",
+        "SRC10"
+      ]
+    },
+    {
+      "topic": "PAFの数値例（問114相当）",
+      "points": "曝露割合 p=0.2、RR=4 のとき PAF=0.6/1.6=0.375。総罹患数800では過剰罹患数は300（800×0.375）。曝露群の罹患数は800×0.8/1.6=400で、その過剰分は400×(RR−1)/RR=300。",
+      "sourceIds": [
+        "SRC9",
+        "SRC10"
+      ]
+    },
+    {
+      "topic": "相対危険度 と オッズ比",
+      "points": "相対危険度はコホート（リスクを推定できる）研究の指標。オッズ比は症例対照研究の指標で、まれな疾患では相対危険度の近似となる。症例対照デザインでは相対危険度・率比は算出できない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "症例対照研究 と コホート研究（指標の算出可否）",
+      "points": "症例対照研究：オッズ比のみ算出可。コホート研究：相対危険度・寄与危険度・率比（人年あたり罹患率の比）を算出可。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "率比 と 率差（問117の表）",
+      "points": "喫煙歴あり群 1.20、なし群 0.10（/1,000人年）の表では、率比は 1.20/0.10 = 12、率差は 1.10/1,000人年。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "感度 と 特異度",
+      "points": "感度は疾患ありの人を正しく陽性と判定する割合、特異度は疾患なしの人を正しく陰性と判定する割合。両者はカットオフ値によりトレードオフ関係にある。",
+      "sourceIds": [
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "信頼区間 と 相対危険度・寄与危険度",
+      "points": "信頼区間は推定値の精度を示す区間であり、リスク比・寄与危険度そのものを表す指標ではない。",
+      "sourceIds": [
+        "SRC5"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "相対危険度（Ie/Iue）、オッズ比（ad/bc）、寄与危険度（差）の基本定義は、出題対象の第111〜120回（2017〜2026年頃）を通じて同じ基本概念として扱う。令和6年版医師国家試験出題基準（SRC12）は「相対危険度（リスク比）」「寄与危険度（リスク差）」「オッズ比」「感度・特異度」「ヒルの基準」「95%信頼区間」を収載するが、PDF本文に「人口寄与」の語は見当たらなかった。第111〜117回の出題で参照された版（平成30年版など）の収載内容は未確認。令和6年版の適用開始回は検索要約で第118回からと案内されているが、本文での確認は未了。",
+    "CDCのLesson 1（SRC7）・Lesson 3（SRC1, SRC10）はarchive.cdc.govのアーカイブ版を使用した。cdc.gov本体の同ページは取得時に403で、現行版の本文は未確認。アーカイブ版の版数・改訂年は本文から確認できていない。",
+    "厚生労働省e-ヘルスネット、国立がん研究センターの疫学解説ページは今回取得できなかったため、日本の最新ガイドライン・公式解説の版差は確認できていない。",
+    "感度・特異度の算出ルールについては厚労科研報告書（SRC4）が精度管理上の解釈を示すが、2×2表による算出式は本文で確認できておらず、統一された算出式の版差の有無は未確認。",
+    "Hill 1965原典（PMC1898525）は取得できず、ASU Embryo Project（SRC11）の解説で観点の名称と定義を確認した。原典の文言との一致は未確認。Levin 1953の原典も未取得で、SRC9（PMC掲載論文）による引用で式を確認した。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Lesson 3: Measures of Risk（Principles of Epidemiology in Public Health Practice, 3rd ed. のアーカイブ版 Section 5）",
+      "url": "https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson3/section5.html",
+      "publisher": "U.S. Centers for Disease Control and Prevention（archive.cdc.gov）",
+      "kind": "official",
+      "points": "リスク比（累積罹患割合の比）と率比（人年あたり罹患率の比）の定義、オッズ比（ad/bc）の定義、症例対照研究でオッズ比が測度であること、症例対照データからはリスク比・率比は算出できないこと、罹患がまれな場合にオッズ比がリスク比の近似となること。"
+    },
+    {
+      "id": "SRC2",
+      "title": "相対リスクと寄与リスク（化学物質のリスク評価 基礎資料）",
+      "url": "https://www.env.go.jp/content/900411930.pdf",
+      "publisher": "環境省",
+      "kind": "official",
+      "points": "相対リスク（要因ばく露群と非ばく露群の罹患リスクの比）、過剰相対リスク（相対リスク−1）、寄与リスク（ばく露群の罹患リスク−非ばく露群の罹患リスク）の式。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Risks: Relative Risks and Attributable Risks（英語版 基礎資料）",
+      "url": "https://www.env.go.jp/en/chemi/rhm/basic-info/2018/pdf/basic-1st-03-04-02.pdf",
+      "publisher": "環境省",
+      "kind": "official",
+      "points": "Relative risk と Attributable risk の式（寄与リスク = 曝露群 − 非曝露群）、相対危険度からの過剰相対リスク、相対危険度とリスク増加分の違いの説明。"
+    },
+    {
+      "id": "SRC4",
+      "title": "感度・特異度の信頼性に関する評価指標とその解釈について（厚生労働科学研究費補助金 研究報告書, 課題番号 202208029A）",
+      "url": "https://mhlw-grants.niph.go.jp/system/files/report_pdf/202208029A-buntan3.pdf",
+      "publisher": "厚生労働省 厚生労働科学研究（国立保健医療科学院 研究班報告書掲載）",
+      "kind": "official",
+      "points": "感度＝がん有病者を正しく要精検と判定する指標、特異度は不必要な精密検査という不利益に対応し感度とトレードオフ関係にあること。2×2表による算出式は本文で未確認。"
+    },
+    {
+      "id": "SRC5",
+      "title": "区間推定（統計学講義資料, 95%信頼区間の意味）",
+      "url": "https://www.shinshu-u.ac.jp/faculty/engineering/appl/NOW/kenkyu/kawabe/kakuritu3.pdf",
+      "publisher": "信州大学 工学部（講義資料）",
+      "kind": "review",
+      "points": "95%信頼区間の意味（同じ方法で100回区間を作ると約95個が母平均を含む）、区間の解釈。比の指標の null 値に関する記述は未確認。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Aetiological Epidemiology（CDS 講義スライド, 2019）",
+      "url": "https://www.mrc-epid.cam.ac.uk/wp-content/uploads/2019/07/CDS-Aetiological-Epid-KO-2019.pdf",
+      "publisher": "MRC Epidemiology Unit, University of Cambridge",
+      "kind": "review",
+      "points": "Relative risk = Ie/Iue、オッズ比が相対危険度の近似となる条件、Hill の因果判断基準（機械的チェックリストではない）。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Lesson 1: Introduction to Epidemiology, Section 7: Analytic Epidemiology（Principles of Epidemiology アーカイブ版）",
+      "url": "https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson1/section7.html",
+      "publisher": "U.S. Centers for Disease Control and Prevention（archive.cdc.gov）",
+      "kind": "official",
+      "points": "コホート研究（曝露の有無を記録して追跡し、曝露群と非曝露群の罹患率を比較、研究者は曝露を割り付けず観察する）、症例対照研究（症例と対照を集め、過去の曝露を比較する）。"
+    },
+    {
+      "id": "SRC8",
+      "title": "放射線による健康影響等に関する統一的な基礎資料（令和７年度版）第3章 放射線による健康影響（抜粋, 相対リスクと寄与リスク）",
+      "url": "https://www.env.go.jp/chemi/rhm/current/attach/202603mat1-03-17.pdf",
+      "publisher": "環境省",
+      "kind": "official",
+      "points": "相対リスクは個人のリスクが何倍高まるかの観点、寄与リスクは原因により集団の罹患率や死亡率がどのくらい増えるかを表すという説明。例として患者数2人→3人（相対リスク1.5倍）と100万人中1人増加（寄与リスク）の対比。"
+    },
+    {
+      "id": "SRC9",
+      "title": "An illustration of and programs estimating attributable fractions in large scale surveys considering multiple risk factors（PubMed Central 掲載論文, PMC2636839）",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2636839/",
+      "publisher": "PubMed Central（NCBI）掲載の学術論文",
+      "kind": "primary",
+      "points": "Levin の式 AF = p(RR−1) / {1 + p(RR−1)}（p: 危険因子の有病割合、RR: 相対危険度）、Levin が1953年に寄与割合（attributable risk）を導入したこと、期待症例数を超える曝露群の症例を曝露に起因する症例とみなす考え方、横断研究では RR が OR で近似されることがある旨。"
+    },
+    {
+      "id": "SRC10",
+      "title": "Lesson 3: Measures of Risk, Section 6: Measures of Public Health Impact（Principles of Epidemiology アーカイブ版）",
+      "url": "https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson3/section6.html",
+      "publisher": "U.S. Centers for Disease Control and Prevention（archive.cdc.gov）",
+      "kind": "official",
+      "points": "attributable proportion（曝露群）= (曝露群のリスク − 非曝露群のリスク) / 曝露群のリスク、非曝露群の罹患を基準とする前提、単一の危険因子を前提とし交互作用がある場合は不適切とされること。"
+    },
+    {
+      "id": "SRC11",
+      "title": "\"The Environment and Disease: Association or Causation?\" (1965), by Austin Bradford Hill（Embryo Project Encyclopedia）",
+      "url": "https://embryo.asu.edu/pages/environment-and-disease-association-or-causation-1965-austin-bradford-hill",
+      "publisher": "Arizona State University, Embryo Project Encyclopedia（大学運営の解説ページ）",
+      "kind": "review",
+      "points": "Hill が挙げた9観点の名称と定義（一貫性、特異性、時間性、biological gradient＝量反応曲線、整合性、experiment＝実験的証拠、類似性など）。原典（1965）そのものではなく解説。"
+    },
+    {
+      "id": "SRC12",
+      "title": "令和6年版医師国家試験出題基準（厚生労働省）",
+      "url": "https://www.mhlw.go.jp/content/10803000/001759317.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "医学総論 3 疫学とその応用：Ｂ疫学指標 ②関連を表す指標（相対危険度＜リスク比＞、寄与危険度＜リスク差＞、オッズ比）、臨床疫学的指標 ⑤、⑦感度・特異度、Ａ疫学の概念 ⑤疫学的因果関係（ヒルの基準：関連強固性、時間性、一貫性、整合性、量反応関係、生物学的妥当性など）。"
+    }
+  ],
+  "researchedBy": "haiku (claude -p, ai-server; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

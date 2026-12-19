@@ -1,0 +1,212 @@
+{
+  "conceptId": "laboratory-specimen-handling",
+  "nameJa": "血液検体の保存と前処理",
+  "nameEn": "Laboratory Specimen Handling",
+  "questionIds": [
+    "medical-111-G-013"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "血液検体の前処理",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "血液を採取した後、血球と血清・血漿を分離せずに放置すると、血球との接触、細胞代謝、溶血などにより測定値が変動するため、検体処理の遅延は前分析誤差となる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "血清または血漿は、全血採取後できるだけ早期に遠心分離して血球から分離することが望ましい。SRC1でいう「採血後2時間以内に遠心分離」は、血清・血漿の複数項目について遅延分離を比較するための研究上の基準（対照）条件であり、検体種別・測定項目を問わず適用される一律の実務期限を意味しない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "WHOの2010年採血ガイドラインは、安全な採血手順と血液の採取・収集・検査室への搬送に関する一般原則を示すが、血清・血漿の各生化学項目について遅延分離の許容時間を一律に定める資料ではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "遠心分離遅延によるカリウム上昇",
+      "statements": [
+        {
+          "id": "C4",
+          "text": "血液検体を遠心分離せず長時間放置すると、血球との接触継続や溶血によって血球内成分が血清・血漿へ移行し、血清・血漿カリウム値が本来より高値を示しやすい。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "採血後の遅延分離を検討した研究では、室温で48時間分離を遅延させると血清カリウムは約1.4倍に上昇し、カリウムは遅延分離を示す指標となった。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "SRC2は静脈血を対象に、10例（健常成人および集中治療室患者）の血清・血漿について、迅速分離または遅延分離後のT0、2、4、6、8、12、24時間を比較し、Oddozeらの総変化限界を基準に安定性を判定した研究である。公開抄録で確認できる範囲では、遅延分離12時間までにその基準を超えて不安定であった主な項目はカリウム、Cペプチド、オステオカルシン、副甲状腺ホルモン、重炭酸、LDHであり、これはこの研究条件の結果であって、全検体・全測定法への一般的期限ではない。研究題名はリチウムヘパリン由来のカリウム安定性に焦点を置くが、公開抄録だけでは採血管の詳細、保存温度、各項目の個別測定条件を確定できない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "第111回問題の判定",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "第111回問題は放置時間・温度・検体種別を指定していないため、研究結果だけからKを唯一の上昇項目と断定したりPを除外したりはできない。公式正答cはKであり、SRC1の4〜24時間条件およびSRC2の12時間までの研究結果に照らして、Kを代表的な選択肢と解するのが妥当だが、SRC1の室温48時間条件ではPも上昇しており、出題者がその極端な条件を想定したことまでは確認できない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "採血後の放置によるカリウム高値は、患者の真の高カリウム血症とは限らず、溶血を含む検体由来の偽性高カリウム血症を考慮する必要がある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "遠心分離遅延の影響は検体種別、温度、放置時間、溶血の有無などに依存するため、「長時間」の具体的時間を定めずに全項目の変化を一律に断定することはできない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "リンおよび他の選択肢に関する注意",
+      "statements": [
+        {
+          "id": "C10",
+          "text": "無機リンも血液分離遅延の影響を受けうる。研究では室温で48時間遠心分離を遅延させた場合、血漿・血清無機リンは少なくとも1.5倍に上昇した。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "したがって、室温48時間というSRC1の極端な研究条件ではP高値も起こりうる。第111回問題は条件を明示していないため、Kを単一正答とする根拠は、SRC1の短い遅延条件およびSRC2の研究条件におけるKの代表性と公式解答に限定され、Pを全ての遅延条件で除外できるという意味ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "SRC1が実測した臨床生化学項目はALT、AST、無機リン、K、LDH（および遊離ヘモグロビン）であり、Ca・Cl・Naはこの研究では測定対象に含まれていない。SRC2の公開抄録は32項目の全リストやCa・Cl・Naの個別結果を示していないため、これら3項目がKと同じ条件で不変だった、または特定方向に変化したとは判定できない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "Ca（カルシウム）",
+      "points": "SRC1ではCaを測定していないため、Caの遅延分離後の方向や程度はこの研究から判定できない。SRC2の公開抄録にもCaの個別結果はないので、CaがKと同じ条件で不変、または高値にならないとは言えない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "Cl（塩化物）",
+      "points": "SRC1ではClを測定しておらず、SRC2の公開抄録もClの個別結果を示していないため、ClがKと同じ条件で不変か、どの方向に変化するかは今回の資料から判定できない。したがって、Clを代表的な正答とする根拠は確認できないが、絶対的不変性も主張しない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "K（カリウム）",
+      "points": "正解。血球との接触継続や溶血により血清・血漿Kが上昇しやすく、遅延分離の代表的な影響項目である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "Na（ナトリウム）",
+      "points": "SRC1ではNaを測定しておらず、SRC2の公開抄録もNaの個別結果を示していないため、NaがKと同じ条件で不変か、どの方向に変化するかは今回の資料から判定できない。Naを代表的な正答とする根拠は確認できないが、絶対的不変性も主張しない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "P（リン）",
+      "points": "PはSRC1で測定され、4℃または室温の4、6、24時間遅延ではK・Pを含む複数項目の変化を比較し、室温48時間では無機リンが血漿・血清ともベースラインの1.5倍以上に上昇した。したがってPは条件次第で上昇するが、SRC1の結果だけでは第111回問題の不特定な「長時間」でKを唯一とすることはできない。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第111回は2017年実施で、出題前のSRC1（2015年オンライン公表）には、2時間以内分離を対照とした全血分離遅延によるK上昇が既に報告されていた。ただし、SRC1は5項目等を対象にした研究であり、当時の全検査室に共通する標準手順や一律の処理期限を示す資料ではない。",
+    "SRC2は2018年刊行で、静脈血10例・血清/血漿・2〜24時間の研究条件において、総変化限界を超える不安定項目としてK等を示した。出題時点（2017年）にはこのSRC2の結果は未公表であり、出題根拠としては使用できない。",
+    "現在の公開一次情報として確認できたWHOの2010年『WHO guidelines on drawing blood: best practices in phlebotomy』は、採血・血液の収集・検査室への搬送に関する一般原則を示すが、本設問のCa・Cl・Na・K・Pを同一条件で比較する現行基準ではない。最新の日本の検体前処理基準本文で本設問の各電解質を直接比較した資料は確認できなかったため、項目別の対比はSRC1/SRC2の研究条件内に限定する。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Inorganic Phosphorus and Potassium Are Putative Indicators of Delayed Separation of Whole Blood",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4850501/",
+      "publisher": "Korea National Institute of Health／Osong Public Health and Research Perspectives",
+      "kind": "primary",
+      "points": "全血分離を4、6、24、48時間遅延させた研究。室温48時間で無機リンとカリウムが上昇し、血球との接触や溶血が測定値に影響しうることを支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Stability of routine biochemical analytes in whole blood and plasma/serum: focus on potassium stability from lithium heparin",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28888086/",
+      "publisher": "Clinical Chemistry and Laboratory Medicine",
+      "kind": "primary",
+      "points": "公開抄録で確認できる研究条件は、静脈血、10例（健常成人および集中治療室患者）、血清・血漿、T0/2/4/6/8/12/24時間、迅速または遅延遠心分離であり、安定性はOddozeらの総変化限界で評価された。遅延分離12時間までにK、Cペプチド、オステオカルシン、PTH、重炭酸、LDHが不安定で、迅速遠心分離後は多くの項目の安定性が向上した。抄録だけでは採血管の詳細、保存温度、32項目の全リストは確認できない。"
+    },
+    {
+      "id": "SRC3",
+      "title": "WHO guidelines on drawing blood: best practices in phlebotomy",
+      "url": "https://www.who.int/publications/i/item/9789241599221",
+      "publisher": "World Health Organization",
+      "kind": "guideline",
+      "points": "WHOの2010年公開ガイドライン。安全な採血の推奨手順と、血液の採取・収集・検査室／血液銀行への搬送に関する一般原則を示すが、本設問の各生化学項目の遅延分離を比較する基準ではない。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-10",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

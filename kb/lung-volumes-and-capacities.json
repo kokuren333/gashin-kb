@@ -1,0 +1,252 @@
+{
+  "conceptId": "lung-volumes-and-capacities",
+  "nameJa": "肺気量分画",
+  "nameEn": "Lung Volumes and Capacities",
+  "questionIds": [
+    "medical-118-C-023"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "肺気量分画の定義と図の読み方",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "肺気量の基本4分画は、1回換気量（VT）、吸気予備量（IRV）、呼気予備量（ERV）、残気量（RV）であり、肺活量（VC）、吸気容量（IC）、機能的残気量（FRC）、全肺気量（TLC）はこれらを組み合わせた肺容量である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "残気量（RV）は最大呼気後にも肺内に残る気体量であり、FRCからERVを引いた量（RV＝FRC−ERV）でもある。絶対肺気量のゼロを基線として最大呼気位までの残気量を描く積み上げ図では最下層がRVになるが、基線が任意のスパイログラムやRVを省略した図では、最下層だけからRVとは同定できない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "FRCは安静換気の呼気終末に肺内に残る気体量で、ERV＋RVに相当する。ICは安静呼気終末から最大吸気までの量で、VT＋IRV（またはTLC−FRC）に相当する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "TLCは最大吸気後の肺内気体量で、RV＋ERV＋VT＋IRV、またはFRC＋ICである。VCは最大吸気位（TLC）と最大呼気位（RV）の差で、IRV＋VT＋ERVに相当する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "対象図では、①は健常者のTLC、②は健常者のFRC、③はRV、④はCOPD側のIRV、⑤はCOPD側のICを示す。問われたRVは最大呼気後に残る最下層なので③である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC6",
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "COPDにおける肺過膨張と各分画の変化",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "COPDでは末梢気道病変による気流閉塞と、肺気腫での肺弾性収縮力低下により呼気時の肺の空虚化が制限され、ガス捕捉（air trapping）と肺過膨張が生じる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "COPDのガス捕捉ではRVが増加し、気流制限が進むと静的肺過膨張としてTLCも増加し得る。日本呼吸器学会の解説でも、COPDではFRC・RVおよびRV/TLCの増加が肺過膨張を示すとされている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "COPDのFRCは、静的肺過膨張による安静時の平衡位上昇、または呼気流量制限により運動時などの実際の呼気終末肺気量（EELV）が安静時の平衡位を上回る動的肺過膨張によって増加し得る。ICの変化をEELVの変化の指標として解釈するには、比較間でTLCがほぼ一定で、各測定で最大吸気位（TLC）に達していることが前提となる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC6",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "肺過膨張でFRCが増加すると、TLCが一定または十分に増えない状況ではIC（TLC−FRC）は低下する。ICは安静時・運動時の終末呼気肺気量増加を間接的に示す指標である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "肺過膨張はCOPDの軽症段階でも安静時にみられ得て、呼吸困難や運動耐容能低下に関与するが、設問の判定には治療適応や特定の数値閾値を必要としない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "測定法と解釈上の注意",
+      "statements": [
+        {
+          "id": "C11",
+          "text": "RV・FRC・TLCなどの絶対肺気量は単純スパイロメトリーだけでは直接求められない。挙げた方法で主に測定するのはFRCであり、ERV・ICなどの連結スパイロメトリー値と組み合わせてRVやTLCを算出する。FRCは体plethysmography、ヘリウム希釈、窒素洗い出しなどで測定する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "気流閉塞、特に重症閉塞や肺気腫では、ガス希釈・洗い出し法は非交通性ガスを測定しにくくFRCを過小評価し得る。一方、体プレチスモグラフィーも、重症閉塞で速すぎるpantingや手技条件によりFRCを過大評価し得るため、測定法と手技条件を明記して解釈する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "RV/TLCはTLCに占めるRVの割合（残気率）であり、比の上昇だけでは絶対RVの増加は確定しない。TLCの低下でも上昇し得るため、RVとTLCそれぞれの測定値および基準範囲、測定法を併せて解釈する。COPDでRVおよびRV/TLCが増加する場合は、呼気時のガス捕捉・肺過膨張を示唆する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC5",
+            "SRC6"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "③（RV）と②（FRC）",
+      "points": "RVは最大呼気後に残る最下層だけであり、FRCは安静呼気終末に残る量でERV＋RV。したがって図の0から安静呼気終末までを示す②はFRC、最大呼気後の底部だけを示す③がRVである。",
+      "sourceIds": [
+        "SRC3",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "①（TLC）と⑤（IC）",
+      "points": "TLCはゼロ基線から最大吸気位までの全量で、RVを含む（RVから最大吸気位までの量はTLCの構成を示す表現であり、VCの定義ではない）。一方、ICは安静呼気終末から最大吸気位まで。したがって図の①の全高と、安静呼気終末より上の範囲を示す⑤は別の容量である。",
+      "sourceIds": [
+        "SRC3",
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "④（IRV）と⑤（IC）",
+      "points": "IRVは安静一回換気の吸気終末（通常の最大吸気位ではなく、通常呼吸の吸気終末）から最大吸気位までの予備量で、図の④に相当する。ICは安静呼気終末から最大吸気までで、VT＋IRVを含む。したがって⑤の起点は安静呼気終末であり、④との差はVTに相当する。",
+      "sourceIds": [
+        "SRC3",
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "図の基線と最下層",
+      "points": "図の最下層をRVと読めるのは、絶対肺気量のゼロを基線として最大呼気位までを描き、RVが省略されていない場合に限る。任意の基線からのスパイログラムやRVを省略した模式図では、この読み方は適用できない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "RVとVC",
+      "points": "RVは最大呼気後にも残って呼出できない量であり、VCはTLCからRVまでの呼出可能な量。したがって、RVをVCや「最大吸気から最大呼気までの全差」と取り違えない。",
+      "sourceIds": [
+        "SRC3"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第118回（2024年）の判定に必要な肺気量の定義とCOPDのair trapping・肺過膨張の関係は、2023年のERS/ATS技術声明およびGOLD 2025でも従来の定義と整合しており、現行標準との実質的な差はない。",
+    "日本呼吸器学会のCOPDガイドラインは2018年第5版、2022年第6版を経て、2026年第7版が公開ページ上で案内されている。2022年第6版の学会公式ページでは呼吸機能検査・肺気量分画を含む診断評価の構成が確認できる。2026年第7版の全文ダウンロードは会員限定のため、肺気量分画本文の直接確認はできず、版の存在・目次（肺気量分画、気流閉塞と動的肺過膨張）のみ学会公式ページで確認した。",
+    "2014年の日本呼吸器学会誌解説（第4版の時代）はCOPDでFRC・RV・RV/TLCが増加し肺過膨張を示すと記載し、2022年第6版でも肺気量分画を含む呼吸機能評価の位置づけが確認できる。2026年第7版本文は未確認だが、公開目次上の位置づけは維持されている。2017〜2026年頃の出題判定に必要な肺気量の定義と第118回の正答③を左右する定義変更は確認されない。",
+    "RV・FRC・TLCの測定法は2023年ERS/ATS技術声明が2005年標準を更新している。設問は数値閾値や治療適応ではなく模式図の分画同定なので、測定基準の更新は正誤判定に影響しない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "第118回医師国家試験問題 C問題別冊（別冊No. 2）および正答値表",
+      "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-01c_02.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official_exam",
+      "points": "第118回C問題別冊No.2の対象図と、厚生労働省の正答値表（C023＝C）を支持する。図の①〜⑤の位置関係は別冊図そのもの、公式正答は正答値表で確認した。正答値表URL：https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp240424-01seitou.pdf"
+    },
+    {
+      "id": "SRC2",
+      "title": "COPD（慢性閉塞性肺疾患）診断と治療のためのガイドライン2022〔第6版〕",
+      "url": "https://www.jrs.or.jp/publication/jrs_guidelines/20220512084311.html",
+      "publisher": "一般社団法人日本呼吸器学会 COPDガイドライン第6版作成委員会",
+      "kind": "guideline",
+      "points": "日本呼吸器学会公式ページで第6版（2022年）の書誌情報と診断・呼吸機能評価の構成を確認した。本文の個別定義はSRC3を優先し、版の変遷・位置づけの根拠として用いる。"
+    },
+    {
+      "id": "SRC3",
+      "title": "European Respiratory Society/American Thoracic Society technical statement: standardisation of the measurement of lung volumes, 2023 update",
+      "url": "https://publications.ersnet.org/content/erj/62/4/2201519",
+      "publisher": "European Respiratory Society / American Thoracic Society",
+      "kind": "guideline",
+      "points": "RV、ERV、VT、IRVの4分画、TLC・IC・FRC・VCの定義と構成、RV・FRC・TLCの測定法、COPDでの測定上の注意を支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Outcomes for COPD pharmacological trials: from lung function to biomarkers",
+      "url": "https://publications.ersnet.org/content/erj/31/2/416",
+      "publisher": "European Respiratory Society / European Respiratory Journal",
+      "kind": "review",
+      "points": "FRC・IC・RVの定義、COPDでの静的・動的肺過膨張、RV増加とairway closure・flow limitationの関係を支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "COPDの最新情報：COPD診断・治療ガイドライン第4版を中心に（補助検査）",
+      "url": "https://is.jrs.or.jp/quicklink/journal/nopass_pdf/ajrs/003030337j.pdf",
+      "publisher": "日本呼吸器学会誌（日本呼吸器学会）",
+      "kind": "society",
+      "points": "COPDで気流制限・肺弾性収縮力低下によりFRC、RV、RV/TLCが増加し、肺過膨張を示すことを支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "2025 GOLD Report: Global Strategy for the Prevention, Diagnosis and Management of COPD",
+      "url": "https://goldcopd.org/wp-content/uploads/2024/11/GOLD-2025-Report-v1.0-15Nov2024_WMV.pdf",
+      "publisher": "Global Initiative for Chronic Obstructive Lung Disease (GOLD)",
+      "kind": "guideline",
+      "points": "COPDの小気道病変・肺気腫による呼気流制限、gas trapping、静的・動的肺過膨張、肺気量測定の位置づけを支持する。"
+    },
+    {
+      "id": "SRC7",
+      "title": "COPD診断と治療のためのガイドライン2026〔第7版〕",
+      "url": "https://www.jrs.or.jp/publication/jrs_guidelines/20260209000000.html",
+      "publisher": "一般社団法人日本呼吸器学会",
+      "kind": "guideline",
+      "points": "2026年第7版の公開、肺気量分画を含む呼吸機能検査、気流閉塞と動的肺過膨張の目次上の位置づけを支持する。本文は会員限定で、個別の定義の根拠には用いていない。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-10",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

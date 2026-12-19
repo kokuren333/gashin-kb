@@ -1,0 +1,564 @@
+{
+  "conceptId": "post-cardiac-arrest-care",
+  "nameJa": "心肺蘇生後の初期管理",
+  "nameEn": "Post-Cardiac Arrest Care",
+  "questionIds": [
+    "medical-120-F-023"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・自己心拍再開",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "自己心拍再開とは、心停止後に心臓が自発的な機械的活動を再開し、触知可能な脈が戻った状態を指す。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "自己心拍再開は蘇生の終了ではなく心停止後管理の開始点であり、脳・心筋・全身の虚血再灌流障害への対応が直ちに始まる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "心停止後症候群は、脳障害、心筋機能障害、全身性虚血再灌流反応、持続する原因病態の4要素からなる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態生理",
+      "statements": [
+        {
+          "id": "C4",
+          "text": "心停止中の全身虚血に続く再灌流は、酸化ストレスやカルシウム過負荷、炎症反応を引き起こし、自己心拍再開後も数時間から数日にわたり臓器障害が進行する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "自己心拍再開後の心筋機能障害は可逆性の全般性心機能低下であり、通常は再開後数時間で明らかになり、24〜72時間で回復する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "全身性虚血再灌流反応は敗血症に似た全身性炎症と血管拡張を伴い、自己心拍再開後の低血圧と臓器灌流低下の一因となる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical-features",
+      "title": "ROSC直後の初期評価",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "自己心拍再開直後は気道・呼吸・循環を再評価し、血圧・酸素飽和度・呼気終末二酸化炭素・心電図を継続的に監視する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "自己心拍再開直後の血圧は不安定になりやすく、再心停止に備えながら循環動態を繰り返し評価する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "意識と自発呼吸が戻っている患者では、まず血圧を確認し、低血圧があれば直ちに是正する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "自己心拍再開後はできるだけ早く12誘導心電図を記録し、急性冠症候群や致死性不整脈の有無を評価する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "循環管理・血圧",
+      "statements": [
+        {
+          "id": "C11",
+          "text": "自己心拍再開後の低血圧は避けるべきで、収縮期血圧90 mmHg以上または平均動脈圧65 mmHg以上を維持することが推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "平均動脈圧の目標は、尿量が0.5 mL/kg/時を超え、血中乳酸が正常化または低下する水準に、患者の平常血圧や心筋機能障害の程度を考慮して個別化する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "血圧モニタリングには動脈ラインによる連続測定が推奨され、血行動態が不安定な患者では心拍出量のモニタリングも考慮する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "自己心拍再開後の低血圧は二次性脳障害を悪化させ、病院到着時の収縮期血圧90 mmHg未満は退院生存率の低下と関連する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "低血圧の治療は、輸液反応性に応じて輸液を行い、血管拡張性低血圧にはノルアドレナリン、低心拍出にはドブタミンなどの強心薬を用いる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "呼吸・酸素化・換気",
+      "statements": [
+        {
+          "id": "C16",
+          "text": "自己心拍再開後は低酸素症を避け、信頼できる酸素飽和度が得られたら酸素を漸減してSpO2 92〜98%を目標とする。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "換気量はPaCO2が35〜45 mmHgの生理的正常範囲に収まるよう調節し、過換気と低換気の双方を避ける。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "過剰な酸素投与による高酸素症も再灌流障害を悪化させうるため、100%酸素は測定が確実になるまでの暫定的な対応にとどめる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "体温管理",
+      "statements": [
+        {
+          "id": "C19",
+          "text": "昏睡状態の自己心拍再開後患者では体温管理が検討され、2021年のガイドラインでは32〜36℃の一定温度を少なくとも24時間維持することが推奨されていた。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "TTM2試験では、院外心停止後の昏睡患者において33℃の低体温管理は常温管理と比べ6か月死亡率を下げなかった。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "2022年の改訂ガイドラインでは、昏睡患者において発熱を少なくとも72時間積極的に予防し、中心体温を継続的に監視することが推奨され、32〜36℃の体温管理については推奨・非推奨のいずれも十分なエビデンスがないとされた。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "自己心拍再開後に軽度低体温となっている昏睡患者を、常温まで積極的に復温すべきではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "原因検索・冠動脈再灌流",
+      "statements": [
+        {
+          "id": "C23",
+          "text": "ST上昇を伴う心筋虚血が疑われる自己心拍再開後患者では、緊急冠動脈造影と、適応があれば経皮的冠動脈インターベンションを行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "冠動脈造影で原因が特定できない場合は、頭部CTやCT肺動脈造影により神経学的・呼吸器的原因を検索する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "意識と自発呼吸が戻っている患者は体温管理療法の対象ではなく、体温測定は行うものの、自己心拍再開直後の最優先確認項目は血圧である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prognosis",
+      "title": "神経学的評価・予後判定",
+      "statements": [
+        {
+          "id": "C26",
+          "text": "神経学的予後判定は自己心拍再開後72時間より前に行うべきではなく、鎮静・筋弛緩・低体温などの交絡因子が解消してから評価する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "72時間以降の両側瞳孔対光反射の消失は、不良な神経学的転帰を予測するうえで最も特異度の高い臨床所見である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "角膜反射の両側消失も不良転帰と関連するが、瞳孔対光反射より特異度はやや低く、筋弛緩薬の影響を受ける。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "自己心拍再開直後の瞳孔対光反射の消失は、約3分の1の患者で不良転帰を誤って予測するため、直後の単独評価では予後を断定できない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pitfalls",
+      "title": "鑑別・誤りやすい点",
+      "statements": [
+        {
+          "id": "C30",
+          "text": "睫毛反射は脳幹反射の一つとして神経学的評価に用いられるが、自己心拍再開直後の最優先確認項目ではない[?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "Babinski徴候は皮質脊髄路の障害を示す病的反射であり、自己心拍再開直後の循環評価より優先度は低く、急性期の管理方針を決める指標にはならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "心停止後症候群は即時相、早期相、中期相、回復相、リハビリテーション相の5つの相に分けられ、管理の重点は時間経過とともに変わる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC12"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "ROSC直後にまず確認すべきなのは血圧であり、低血圧を避けて循環を安定させることが最優先である。体温の管理は昏睡患者における発熱予防として72時間にわたる継続的な対応であり、ROSC直後の一時点の確認項目ではない。意識と自発呼吸が戻っている患者では体温管理療法の適応もない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3",
+        "SRC7"
+      ],
+      "topic": "血圧 vs 体温（ROSC直後の優先順位）"
+    },
+    {
+      "points": "血圧はROSC直後に確認し、低血圧があれば直ちに是正する循環管理の指標である。一方、瞳孔径と対光反射は神経学的予後判定で用いる所見であり、ROSC直後の評価は信頼性が低く、正式な予後判定は72時間以降に行う。両者の目的と評価のタイミングは異なる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5",
+        "SRC6"
+      ],
+      "topic": "血圧 vs 瞳孔径"
+    },
+    {
+      "points": "血圧はROSC直後の循環動態を直接反映し、再心停止の予防と脳灌流の維持に直結する。睫毛反射は脳幹反射の一つとして神経学的評価に用いられるが、ROSC直後の最優先確認項目ではなく、予後判定の文脈では72時間以降の多面的評価の一部である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ],
+      "topic": "血圧 vs 睫毛反射"
+    },
+    {
+      "points": "血圧はROSC直後に確認すべき循環管理の中心指標である。Babinski徴候は皮質脊髄路の障害を示す病的反射で、神経学的診察の一部ではあるが、ROSC直後の循環管理より優先度は低く、急性期の方針決定には用いない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC11"
+      ],
+      "topic": "血圧 vs Babinski徴候"
+    },
+    {
+      "points": "72時間以降の両側瞳孔対光反射の消失は、不良な神経学的転帰を予測するうえで最も特異度の高い臨床所見である。角膜反射の両側消失も不良転帰と関連するが、瞳孔対光反射より特異度はやや低く、筋弛緩薬の影響を受ける点で異なる。",
+      "sourceIds": [
+        "SRC5",
+        "SRC6"
+      ],
+      "topic": "瞳孔対光反射 vs 角膜反射"
+    },
+    {
+      "points": "ROSC直後の瞳孔対光反射の消失は、約3分の1の患者で不良転帰を誤って予測するため、直後の単独評価では予後を断定できない。72時間以降の評価では特異度が最大となり、鎮静や筋弛緩などの交絡因子が解消したうえで多面的評価の一部として用いる。",
+      "sourceIds": [
+        "SRC5"
+      ],
+      "topic": "ROSC直後の瞳孔評価 vs 72時間以降の予後判定"
+    },
+    {
+      "points": "2021年のガイドラインでは昏睡患者に32〜36℃の体温管理を少なくとも24時間維持することが推奨されていたが、TTM2試験で33℃と常温管理の6か月死亡率に差がなかったことを受け、2022年の改訂では32〜36℃の推奨・非推奨のいずれも十分なエビデンスがないとされ、発熱予防が中心となった。",
+      "sourceIds": [
+        "SRC1",
+        "SRC7",
+        "SRC8"
+      ],
+      "topic": "32〜36℃の体温管理 vs 発熱予防のみ"
+    },
+    {
+      "points": "ROSC後の低血圧は二次性脳障害を悪化させ、病院到着時の収縮期血圧90 mmHg未満は退院生存率の低下と関連する。低血圧の深さと持続時間が長いほど転帰は悪く、早期の血圧安定化が重要である。一方、平均動脈圧65 mmHgを超える高い目標が転帰をさらに改善するという一貫した証拠はない。",
+      "sourceIds": [
+        "SRC9",
+        "SRC10"
+      ],
+      "topic": "低血圧 vs 正常血圧の転帰"
+    },
+    {
+      "points": "心筋スタニングはROSC後の可逆性の全般性心機能低下で、通常24〜72時間で回復する。急性冠症候群による心機能低下は冠動脈の閉塞や狭窄が原因で、緊急の冠動脈造影や血行再建が必要になる点で異なり、両者を区別するためにROSC後の12誘導心電図と心エコーが重要である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "心筋スタニング vs 急性冠症候群による心機能低下"
+    },
+    {
+      "points": "ROSC後は信頼できる酸素飽和度が得られたら酸素を漸減し、SpO2 92〜98%を目標とする。低酸素症だけでなく高酸素症も再灌流障害を悪化させうるため、100%酸素の継続は避け、測定が確実になるまでの暫定的な対応にとどめる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "SpO2 92〜98% vs 100%酸素の継続"
+    },
+    {
+      "points": "換気量はPaCO2が35〜45 mmHgの生理的正常範囲に収まるよう調節する。過換気は脳血管を収縮させて脳血流を低下させ、低換気は高二酸化炭素血症による脳血流増加と頭蓋内圧上昇を招くため、双方を避ける。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "PaCO2正常域 vs 過換気・低換気"
+    },
+    {
+      "points": "ROSC後の12誘導心電図は、ST上昇型心筋梗塞など急性冠症候群の有無を評価し、緊急冠動脈造影やPCIの要否を決めるためにできるだけ早く記録する。頭部CTやCT肺動脈造影は、冠動脈造影で原因が特定できない場合や、神経学的・呼吸器的原因が疑われる場合に行う。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "12誘導心電図 vs 頭部CT・肺CT"
+    },
+    {
+      "points": "神経学的予後判定は単一の指標では行わず、臨床所見、電気生理学的検査、血清バイオマーカー、画像検査を組み合わせた多面的評価とする。いずれの指標も単独では不良転帰を確実に予測できず、72時間以降に交絡因子を除外して評価することが前提である。",
+      "sourceIds": [
+        "SRC5",
+        "SRC6"
+      ],
+      "topic": "単一指標による予後判定 vs 多面的評価"
+    },
+    {
+      "points": "意識と自発呼吸が戻っているROSC後患者は体温管理療法の対象ではなく、体温測定は行うもののROSC直後の最優先項目は血圧である。昏睡状態の患者では体温管理が検討され、中心体温の継続監視と少なくとも72時間の発熱予防が推奨される。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3",
+        "SRC7"
+      ],
+      "topic": "意識のある患者 vs 昏睡患者の体温管理"
+    },
+    {
+      "points": "ROSC後の低血圧治療は、まず輸液反応性に応じて輸液を行い、血管拡張性低血圧にはノルアドレナリン、低心拍出にはドブタミンなどの強心薬を追加する。輸液は過剰投与を避けて反応性に基づいて行い、血管収縮薬や強心薬は低血圧の機序に応じて使い分ける。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "輸液 vs 血管収縮薬・強心薬（低血圧治療の段階）"
+    }
+  ],
+  "eraConsiderations": [
+    "第120回出題時、JRC蘇生ガイドライン2020とERC-ESICM 2021ガイドラインがROSC後管理の基盤であり、血圧をまず確認するという正答の根拠は現在も変わらない。",
+    "体温管理についてはTTM2試験（2021年）と2022年のERC-ESICM改訂により、32〜36℃の積極的冷却から発熱予防中心へと推奨が変わったが、意識のある患者では体温管理療法の適応がなく、血圧を先に確認するという本問の正答は変わらない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "European Resuscitation Council and European Society of Intensive Care Medicine Guidelines 2021: Post-resuscitation care",
+      "url": "https://pure.rug.nl/ws/portalfiles/portal/177787869/1_s2.0_S0300957221000654_main.pdf",
+      "publisher": "European Resuscitation Council / European Society of Intensive Care Medicine",
+      "kind": "guideline",
+      "points": "ERC-ESICM 2021「European Resuscitation Council and European Society of Intensive Care Medicine Guidelines 2021: Post-resuscitation care」（Resuscitation 161:220-269、doi:10.1016/j.resuscitation.2021.02.012）。心停止後管理は持続するROSC直後に開始、動脈ラインによる連続血圧測定、MAPは尿量0.5 mL/kg/h超と乳酸の正常化・低下が得られる水準に個別化、低血圧回避、輸液・ノルアドレナリン・ドブタミンによる循環管理、SpO2 92〜98%・PaCO2正常域、12誘導ECGと緊急冠動脈造影、TTM 32〜36℃を24時間以上、発熱予防、血糖10 mmol/L以下、けいれん治療、予後判定は72時間以降の多面的評価"
+    },
+    {
+      "id": "SRC2",
+      "title": "Part 3: Adult Basic and Advanced Life Support: 2020 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33081529/",
+      "publisher": "American Heart Association",
+      "kind": "guideline",
+      "points": "AHA 2020「Part 3: Adult Basic and Advanced Life Support: 2020 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care」（Circulation 142:S366-S468、doi:10.1161/CIR.0000000000000916）。ROSC後はできるだけ早く12誘導ECGを取得、低血圧を避けてSBP 90 mmHg以上またはMAP 65 mmHg以上を維持、低酸素症の回避とSpO2 92〜98%への漸減、PaCO2 35〜45 mmHgの維持、昏睡患者へのTTM 32〜36℃を24時間以上、予後判定は体温管理終了後72時間以降"
+    },
+    {
+      "id": "SRC3",
+      "title": "JRC蘇生ガイドライン2020 成人の二次救命処置（ALS）",
+      "url": "https://www.jrc-cpr.org/wp-content/uploads/2022/07/JRC_0047-0150_ALS.pdf",
+      "publisher": "日本蘇生協議会（Japan Resuscitation Council）",
+      "kind": "guideline",
+      "points": "JRC蘇生ガイドライン2020 成人の二次救命処置（ALS）章「ROSC後のモニタリングと管理」。低酸素症・高酸素症の双方を回避し100%酸素は測定が確実になるまで、PaCO2を生理的正常範囲に維持、循環管理目標（平均血圧・収縮期血圧）を設定、ROSC後にできるだけ早く12誘導ECGを記録、院外VF心停止後の昏睡成人に体温管理療法（24時間以上、32〜36℃）、体温管理療法終了後の発熱予防・治療"
+    },
+    {
+      "id": "SRC4",
+      "title": "Post-cardiac arrest syndrome: epidemiology, pathophysiology, treatment, and prognostication",
+      "url": "https://www.ahajournals.org/doi/10.1161/CIRCULATIONAHA.108.190652",
+      "publisher": "Circulation (American Heart Association / ILCOR consensus statement)",
+      "kind": "primary",
+      "points": "Neumar RW et al.「Post-cardiac arrest syndrome: epidemiology, pathophysiology, treatment, and prognostication」（Circulation 2008;118:2452-83、doi:10.1161/CIRCULATIONAHA.108.190652）。心停止後症候群の4要素（脳障害、心筋機能障害、全身性虚血再灌流反応、持続する原因病態）、全身虚血再灌流による酸化ストレス・カルシウム過負荷・炎症、心筋スタニングは可逆性で通常24〜72時間で回復、敗血症様の全身反応"
+    },
+    {
+      "id": "SRC5",
+      "title": "Neurological prognostication after cardiac arrest",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4955580/",
+      "publisher": "Current Opinion in Critical Care (PMC)",
+      "kind": "review",
+      "points": "Sandroni C, Geocadin RG「Neurological prognostication after cardiac arrest」（Curr Opin Crit Care 2015;21:209-214、PMC4955580）。予後判定はROSC後72時間以降に交絡因子を除外して開始、72時間以降の両側瞳孔対光反射消失が最も特異度が高い（偽陽性率0%）、角膜反射消失はやや特異度が低く筋弛緩薬の影響を受ける（偽陽性率最大5%）、ROSC直後の瞳孔反射消失は約3分の1で不良転帰を誤予測、単一指標では不確実で多面的評価が推奨される"
+    },
+    {
+      "id": "SRC6",
+      "title": "Clinical examination for prognostication: Consensus on Science with Treatment Recommendations",
+      "url": "https://costr.ilcor.org/document/clinical-examination-for-prognostication-tf-systematic-review",
+      "publisher": "International Liaison Committee on Resuscitation (ILCOR)",
+      "kind": "guideline",
+      "points": "ILCOR 2020 Consensus on Science with Treatment Recommendations「Clinical examination for prognostication」（ALS Task Force systematic review）。瞳孔対光反射はROSC後72時間以降の予後判定に用いることが推奨される、角膜反射・ミオクローヌス・運動反応も72時間以降の評価対象、臨床所見単独ではなく多面的な予後判定が前提"
+    },
+    {
+      "id": "SRC7",
+      "title": "ERC-ESICM guidelines on temperature control after cardiac arrest in adults",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35089409/",
+      "publisher": "European Resuscitation Council / European Society of Intensive Care Medicine",
+      "kind": "guideline",
+      "points": "Sandroni C et al.「ERC-ESICM guidelines on temperature control after cardiac arrest in adults」（Intensive Care Med 2022;48:261-269、doi:10.1007/s00134-022-06620-5）。昏睡患者で中心体温の継続監視と発熱（37.7℃超）の少なくとも72時間の積極的予防を推奨、32〜36℃の体温管理については推奨・非推奨のいずれも十分なエビデンスなし、軽度低体温の昏睡患者を常温まで積極的に復温しない、院外での大量冷輸液による冷却は行わない"
+    },
+    {
+      "id": "SRC8",
+      "title": "Hypothermia versus Normothermia after Out-of-Hospital Cardiac Arrest",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34133859/",
+      "publisher": "New England Journal of Medicine",
+      "kind": "primary",
+      "points": "Dankiewicz J et al.「Hypothermia versus Normothermia after Out-of-Hospital Cardiac Arrest」（TTM2試験、N Engl J Med 2021;384:2283-2294、doi:10.1056/NEJMoa2100591）。院外心停止後の昏睡成人1,900例を33℃の低体温管理と常温管理に無作為化、6か月死亡率は低体温群50% vs 常温群48%（RR 1.04、95%CI 0.94-1.14、P=0.37）で差なし、機能的転帰も差なし、血行動態を伴う不整脈は低体温群で多い（24% vs 17%）"
+    },
+    {
+      "id": "SRC9",
+      "title": "Blood pressure targets and management during post-cardiac arrest care",
+      "url": "https://www.resuscitationjournal.com/article/S0300-9572(23)00199-5/fulltext",
+      "publisher": "Resuscitation (Elsevier)",
+      "kind": "review",
+      "points": "「Blood pressure targets and management during post-cardiac arrest care」（Resuscitation 2023）。ガイドラインはMAP 65〜70 mmHg以上を目標とし輸液と血管収縮薬を用いる、ROSC後の低血圧は約半数の患者でみられ、低血圧と有害転帰の関連は確立している、病院到着時にSBP 90 mmHg未満は約15%、高いMAP目標の一貫した便益は無作為化試験で示されていない"
+    },
+    {
+      "id": "SRC10",
+      "title": "Association of prehospital hypotension depth and dose with survival following out-of-hospital cardiac arrest",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36191809/",
+      "publisher": "Resuscitation (Elsevier)",
+      "kind": "primary",
+      "points": "「Association of prehospital hypotension depth and dose with survival following out-of-hospital cardiac arrest」（Resuscitation 2022;180:99-107）。院外心停止17,280例のうち37.8%がROSC後にSBP 90 mmHg未満を記録、平均SBP・最低SBP・低血圧量はいずれも自宅退院生存と独立に関連、低血圧の深さと持続時間が長いほど転帰が悪い"
+    },
+    {
+      "id": "SRC11",
+      "title": "Babinski Reflex",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK519009/",
+      "publisher": "StatPearls Publishing (NCBI Bookshelf)",
+      "kind": "reference",
+      "points": "StatPearls「Babinski Reflex」（NCBI Bookshelf NBK519009）。Babinski徴候は足底外側の刺激による母趾の伸展で、皮質脊髄路の機能を評価する反射であり、陽性は上位運動ニューロン病変を示唆する、協力が得られない患者でも実施できる神経学的診察の一部"
+    },
+    {
+      "id": "SRC12",
+      "title": "Management of post-cardiac arrest syndrome",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6849015/",
+      "publisher": "PubMed Central (PMC)",
+      "kind": "review",
+      "points": "「Management of post-cardiac arrest syndrome」（PMC6849015）。心停止後症候群の4要素と5つの相（即時相：ROSC後20分まで、早期相：20分〜6〜12時間、中期相：6〜12〜72時間、回復相：3日以降、リハビリテーション相）、心筋機能障害はROSC後約7時間で明らかになり48〜72時間で回復、全身性虚血再灌流反応の敗血症様の病態"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

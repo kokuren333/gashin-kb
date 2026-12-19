@@ -1,0 +1,262 @@
+{
+  "conceptId": "t-cell-dependent-b-cell-activation",
+  "nameJa": "ヘルパーT細胞によるB細胞活性化",
+  "nameEn": "T-Cell-Dependent B-Cell Activation",
+  "questionIds": [
+    "medical-119-F-016"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "T細胞依存性B細胞活性化とは、抗原を認識したB細胞が抗原由来ペプチドをMHCクラスII上に提示し、抗原特異的なCD4陽性ヘルパーT細胞、特に濾胞性ヘルパーT細胞（Tfh）からの補助を受けて増殖・分化する反応である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "医師国家試験の選択肢では、B細胞のT細胞依存性活性化に直接関与する細胞としてヘルパーT細胞を選ぶ。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "分子機序と反応の帰結",
+      "statements": [
+        {
+          "id": "C3",
+          "text": "B細胞受容体（BCR）が抗原を認識すると、B細胞はその抗原または物理的に連結した成分を取り込み、処理して生じたペプチドをMHCクラスIIで提示し、そのペプチドを認識するCD4陽性T細胞との認識連関を形成する。BCRとT細胞受容体（TCR）が抗原上の同一エピトープを認識する必要はない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC3",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "Tfh細胞はCD40リガンド（CD154）を発現し、B細胞上のCD40を刺激する。さらにIL-21、IL-4などのサイトカインを介してB細胞の増殖、胚中心反応、抗体産生細胞・記憶B細胞への分化を促進する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "T細胞依存性抗原に対する反応のうち典型的な胚中心反応では、体細胞超突然変異と選択による抗体親和性成熟、免疫グロブリンのクラススイッチ、長寿命形質細胞および記憶B細胞の形成が起こる。一方、T細胞依存性応答には胚中心外の早期形質芽細胞・形質細胞応答もあり、クラススイッチは胚中心外でも起こり得るため、胚中心がT細胞依存性B細胞活性化または全てのクラススイッチに必須という意味ではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC3",
+            "SRC8",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "CD40-CD40L相互作用はT細胞依存性B細胞応答の主要な協刺激経路であり、Tfh細胞によるB細胞ヘルプの中心的機構である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "T細胞非依存性抗原では、B細胞がT細胞の補助を受けずに活性化されることがあるが、典型的なT細胞依存性応答の設問ではCD4陽性ヘルパーT細胞が該当する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "選択肢判定に必要な細胞機能",
+      "statements": [
+        {
+          "id": "C8",
+          "text": "NK細胞は自然免疫系の細胞で、ウイルス感染細胞や腫瘍細胞の認識・傷害を担う。Tfh細胞のように抗原特異的なCD4陽性ヘルパーとしてB細胞にCD40Lとサイトカインを提供する細胞ではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "マクロファージは自然免疫系の貪食細胞であり、貪食、炎症性サイトカイン産生、抗原提示などを担う。抗原提示細胞としてT細胞応答を補助することはあるが、T細胞依存性B細胞活性化における直接のヘルパー細胞はCD4陽性ヘルパーT細胞である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "制御性T細胞（Treg）は免疫応答を調節・抑制するCD4陽性T細胞群であり、B細胞活性化を主目的とする古典的なヘルパーT細胞とは異なる。ただし、濾胞性制御性T細胞（Tfr）はTfh細胞や胚中心反応を調節し、抗体応答の質を制御するため、Treg全体を単純に『B細胞応答を常に抑制する細胞』とみなしてはならない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "細胞傷害性T細胞（CTL）は主にCD8陽性T細胞で、MHCクラスI上の抗原ペプチドをT細胞受容体で認識し、感染細胞や腫瘍細胞を傷害する。MHCクラスIIを介してB細胞を補助するCD4陽性ヘルパーT細胞とは役割が異なる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC11"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "NK細胞",
+      "points": "自然免疫系の細胞で、主機能は感染細胞・腫瘍細胞の細胞傷害である。T依存性B細胞活性化を担う抗原特異的CD4陽性ヘルパー機能やCD40Lを介するB細胞ヘルプが選択肢の要件であり、NK細胞は該当しない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "マクロファージ",
+      "points": "貪食、自然免疫、炎症性サイトカイン産生、抗原提示を担う。B細胞活性化の場で補助的に関与し得るが、T細胞依存性応答でB細胞へ直接的なCD40-CD40L刺激とTfhサイトカインを与える細胞はヘルパーT細胞である。",
+      "sourceIds": [
+        "SRC2",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "制御性T細胞（Treg）",
+      "points": "免疫応答を調節する細胞であり、古典的なB細胞ヘルパー細胞ではない。一方、Tfrという濾胞内Tregサブセットは胚中心B細胞応答を調節し、抗体応答の適正化に関与するため、Treg関連細胞がB細胞応答に全く関与しないという理解は不正確である。",
+      "sourceIds": [
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "細胞傷害性T細胞（CTL）",
+      "points": "主にCD8陽性T細胞で、MHCクラスI提示抗原を認識し、感染細胞や腫瘍細胞を傷害する。B細胞をMHCクラスII・CD40L・サイトカインで補助するCD4陽性ヘルパーT細胞とは機能が異なる。",
+      "sourceIds": [
+        "SRC11"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第111〜120回（2017〜2026年頃）を通じて、T依存性B細胞活性化の基本事項（CD4陽性ヘルパーT細胞／Tfh、MHCクラスII、CD40-CD40L、サイトカイン、胚中心反応）は標準的教科書事項として大きな変更はない（SRC1〜SRC3）。",
+    "従来の『ヘルパーT細胞』とTfh細胞の機能的区別はSRC1〜SRC3で説明されるが、これらは機能を示すレビューであり、第111〜120回の出題時点と現在で説明傾向が変化したことを直接比較する資料ではない。そのため、『近年は細分化して説明する傾向が強い』という時代差は断定せず、出題判定にはCD4陽性ヘルパーT細胞／Tfh、MHCクラスII、CD40-CD40Lという共通の基本事項を適用する。",
+    "胚中心反応はT細胞依存性液性免疫の典型的経路だが、胚中心外の形質芽細胞応答および胚中心外クラススイッチも報告されているため、出題時点・現在ともに『T細胞依存性応答は全て胚中心で起こる』とは限定しない（SRC8〜SRC9）。",
+    "Tregについては、Tfrという濾胞性サブセットが胚中心B細胞応答を調節することが明確になり、Tregを一律にB細胞応答抑制細胞と説明するのは不十分である（SRC4）。",
+    "本概念について、対象問題の判定に直接適用される日本の診療ガイドライン版の変遷は確認できず、免疫学の査読レビューを中心に整理した。疾患の診断基準・治療推奨・用量などの高リスク情報は扱っていない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Memory T follicular helper CD4 T cells",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25699040/",
+      "publisher": "Frontiers in Immunology",
+      "kind": "review",
+      "points": "Tfh細胞がCD4陽性ヘルパーT細胞のサブセットであり、胚中心反応と長期液性免疫に必要で、CD40L、IL-21、IL-4などを介してB細胞を補助すること。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Activation of B cells by a dendritic cell-targeted oral vaccine",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24372255/",
+      "publisher": "Current Pharmaceutical Biotechnology",
+      "kind": "review",
+      "points": "T細胞依存性抗原に対するT-B細胞の認識連関、胚中心におけるTfh細胞のB細胞補助、記憶B細胞・形質細胞形成、T細胞依存性と非依存性の対比。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Regulation of B Cell to Plasma Cell Transition within the Follicular B Cell Response",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26118840/",
+      "publisher": "Scandinavian Journal of Immunology",
+      "kind": "review",
+      "points": "抗原刺激を受けた濾胞性B細胞とTfh細胞による胚中心反応、親和性成熟、形質細胞・記憶B細胞への分化。"
+    },
+    {
+      "id": "SRC4",
+      "title": "CD4+ follicular regulatory T cells optimize the influenza virus-specific B cell response",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33326020/",
+      "publisher": "The Journal of Experimental Medicine",
+      "kind": "primary",
+      "points": "Tfr細胞がTfh細胞、胚中心反応、長寿命形質細胞、抗体応答および免疫記憶を調節すること。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Iron improves the antiviral activity of NK cells",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39877355/",
+      "publisher": "Frontiers in Immunology",
+      "kind": "review",
+      "points": "NK細胞が自然免疫系の細胞であり、ウイルス感染細胞の排除など細胞傷害性を担うこと。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Insight into the role of macrophages in periodontitis restoration and development",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39535076/",
+      "publisher": "Virulence",
+      "kind": "review",
+      "points": "マクロファージが自然免疫、貪食、抗原提示、炎症制御に関与すること。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Teleost cytotoxic T cells",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31669897/",
+      "publisher": "Fish & Shellfish Immunology",
+      "kind": "review",
+      "points": "CTLがMHCクラスI提示抗原をT細胞受容体で認識し、感染細胞などを傷害すること。NK細胞とCTLの細胞傷害機能の対比。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Extrafollicular antibody responses",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12846803/",
+      "publisher": "Nature Reviews Immunology",
+      "kind": "review",
+      "points": "抗体応答には胚中心を形成する濾胞内経路と、形質芽細胞として増殖する胚中心外経路があり、胚中心外応答は免疫グロブリンのクラススイッチを伴い得るが、体細胞超突然変異は低レベルにとどまること。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Extrafollicular activities: perspectives on HIV infection, germinal center-independent maturation pathways, and KSHV-mediated lymphoproliferation",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28779693/",
+      "publisher": "Current Opinion in Virology",
+      "kind": "review",
+      "points": "胚中心外の抗体分泌細胞成熟経路がT細胞依存性胚中心経路と別に存在し、クラススイッチや体細胞超突然変異も胚中心外で示されていること。"
+    },
+    {
+      "id": "SRC10",
+      "title": "Activation of antigen-enriched B cells. II. Role of linked recognition in B cell proliferation to thymus-dependent antigens",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6600245/",
+      "publisher": "Journal of Experimental Medicine",
+      "kind": "primary",
+      "points": "T依存性抗原に対するB細胞増殖では、B細胞が結合する抗原決定基とT細胞が認識するキャリア由来成分の物理的連結によるlinked recognitionが重要であること。"
+    },
+    {
+      "id": "SRC11",
+      "title": "A guide to antigen processing and presentation",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35418563/",
+      "publisher": "Nature Reviews Immunology",
+      "kind": "review",
+      "points": "MHCクラスIとクラスIIがそれぞれCD8陽性T細胞とCD4陽性T細胞にペプチドを提示し、細胞傷害性CD8陽性T細胞がペプチド-MHC複合体認識により感染細胞排除に関与すること。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-10",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

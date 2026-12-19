@@ -1,0 +1,494 @@
+{
+  "conceptId": "multiple-myeloma",
+  "nameJa": "多発性骨髄腫",
+  "nameEn": "Multiple myeloma",
+  "questionIds": [
+    "medical-111-A-060",
+    "medical-112-D-064",
+    "medical-113-F-062",
+    "medical-114-D-066",
+    "medical-115-A-060",
+    "medical-116-F-058",
+    "medical-119-C-015",
+    "medical-120-D-049"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "疾患概念",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "多発性骨髄腫は、単クローン性形質細胞が骨髄で増殖し、単クローン性免疫グロブリンまたは遊離軽鎖を産生する形質細胞腫瘍である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "臨床像はCRAB、すなわち高カルシウム血症、腎障害、貧血、骨病変で代表され、骨痛、病的骨折、易感染性、全身倦怠感を呈しうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態生理",
+      "statements": [
+        {
+          "id": "C3",
+          "text": "骨髄腫細胞は破骨細胞性骨吸収を促進し、溶骨性病変、骨痛、病的骨折、高カルシウム血症を生じうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "骨髄内の腫瘍性形質細胞増殖は正常造血を抑制し、正球性貧血、白血球減少、血小板減少をきたしうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "単クローン性免疫グロブリンの増加に伴い、正常免疫グロブリンが抑制される免疫不全（immunoparesis）が生じ、感染症への罹患リスクが高まる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "腎障害は、単クローン性遊離軽鎖による円柱腎症、高カルシウム血症、脱水などが関与して生じうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "疫学・病型",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "多発性骨髄腫は高齢者に多く、治療方針は年齢のみでなく、生物学的年齢、臓器機能、全身状態、移植適応を総合して決定する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "IgG型およびIgA型が主要な分泌型であり、非分泌型または軽鎖型では血清蛋白電気泳動で明瞭なM蛋白を認めない場合がある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症状・検査所見",
+      "statements": [
+        {
+          "id": "C9",
+          "text": "腰背部痛、肋骨痛、股関節痛などの骨痛は典型的であり、椎体圧迫骨折や長管骨の病的骨折を伴うことがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "血清総蛋白高値、アルブミン低値、免疫グロブリン増加、他の免疫グロブリン低下は、単クローン性免疫グロブリン産生と免疫抑制を示唆する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC6",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "血清β2-マイクログロブリンは腫瘍量と腎機能の影響を受け、骨髄腫の病期・予後評価に用いられるため、骨髄腫や腎障害で高値となりうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断",
+      "statements": [
+        {
+          "id": "C12",
+          "text": "活動性多発性骨髄腫の診断は、骨髄中クローナル形質細胞10%以上または骨性・髄外形質細胞腫に加え、骨髄腫に起因するCRAB所見または骨髄腫診断バイオマーカーを1つ以上認めることに基づく。骨髄形質細胞が10%未満で形質細胞腫を根拠とする場合は、骨病変が2カ所以上必要である（JSHEM 2024年版の記載）。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "CRABの基準は、補正血清Caが基準上限より1 mg/dL超または11 mg/dL超、骨髄腫に起因する腎障害（血清Cr＞2.0 mg/dLまたはクレアチニンクリアランス＜40 mL/分）、ヘモグロビン10 g/dL未満または正常下限より2 g/dL超低値、または1個以上の溶骨性病変である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "骨髄腫診断バイオマーカー（SLiM）は、骨髄クローナル形質細胞60%以上、involved/uninvolved遊離軽鎖比100以上かつinvolved遊離軽鎖100 mg/L以上、またはMRIで5 mm超の局所病変2個以上である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "診断確定には骨髄穿刺または骨髄生検による形質細胞比率・形態・クローナリティの評価と、血清蛋白電気泳動、血清免疫固定電気泳動、血清遊離軽鎖検査などによる単クローン性蛋白の同定を組み合わせる。NICEでは血清蛋白電気泳動が異常な場合に血清免疫固定で同定を確認するとしている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "血清蛋白電気泳動では、M蛋白は通常γ分画に鋭い単クローン性ピークとして出現するが、IgAなどではβ分画に移動することもある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "骨髄穿刺標本では、核が偏在し車軸状クロマチンを示す形質細胞の増加がみられ、骨髄置換の程度やクローナル形質細胞を評価する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療・支持療法",
+      "statements": [
+        {
+          "id": "C18",
+          "text": "症候性多発性骨髄腫では全身抗骨髄腫療法を行い、デキサメタゾン、プロテアソーム阻害薬、免疫調節薬、抗CD38抗体などを病期・移植適応・既治療歴に応じて組み合わせる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "移植適応患者（一般に65歳未満で重要臓器機能が保持された患者）では、導入療法後に自家造血幹細胞移植を併用した大量メルファラン療法が推奨される。65歳は目安であり、生物学的年齢と臓器機能を考慮して治療方針を決定する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "骨病変を有する未治療多発性骨髄腫では、化学療法開始時からデノスマブまたはゾレドロン酸を投与し、骨関連事象を抑制する（JSHEM 2024年版CQ1、カテゴリー1）。両者の骨関連事象抑制効果は同等であり、腎機能悪化が懸念される場合はデノスマブが優先される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "ビスホスホネートは、クレアチニンクリアランス30 mL/分未満では避けるべきであり、慢性透析で腎機能回復の見込みがない場合を除く（IMWG 2023、Grade A）。デノスマブは腎障害時にも使用できるが、低カルシウム血症に注意し、カルシウム・ビタミンDの補充と血清Ca・リンの監視が必要である（JSHEM 2024年版CQ1ではデノスマブ投与後の低カルシウム血症を予防的補充の対象としている）。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC10",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "静注ビスホスホネートまたはデノスマブの投与前には歯科医師による口腔内病巣の確認と必要な歯科処置を行い、投与開始後は口腔ケアを行うとともに侵襲的歯科処置を避けることで、骨吸収抑制薬関連顎骨壊死の発症を抑制できる（JSHEM 2024年版CQ2、カテゴリー2A）。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "高カルシウム血症を伴う骨髄腫関連腎障害では、まず補液（IMWG 2023では少なくとも1日3 L、Grade B）を行い、ビスホスホネートまたはデノスマブで高カルシウム血症を治療し、抗骨髄腫療法を速やかに開始する。高用量ステロイドとカルシトニンは安全に併用でき、フロセミドは円柱形成を促すため勧められない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "透析は、利尿薬に反応しない溢水、治療抵抗性の高カリウム血症、尿毒症症状（心膜炎、原因不明の意識障害など）、重度代謝性アシドーシスがある場合に緊急適応となる（日本腎臓学会AKI診療ガイドライン2016、緊急RRTの適応）。骨髄腫関連腎障害では、重度の容量負荷または電解質異常がある場合に透析を開始する（IMWG 2023）。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC11",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "限局性の溶骨病変、病的骨折部の除痛、脊髄または神経根圧迫が懸念される椎体病変では局所放射線照射が有効だが、多発する溶骨性病変全体への一律照射は標準的治療ではない。非脊椎骨の骨折や骨折リスクがある病変では、手術が不適当な場合に放射線照射を考慮する（NICE NG35）。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "腎障害を悪化させうるNSAIDs、造影剤、アミノグリコシド系薬などは避ける。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "高度の骨痛・骨折・高カルシウム血症では、鎮痛薬としてオピオイドを含む症状緩和を考慮するが、病態に応じた抗骨髄腫治療と骨関連治療が必要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "重度血小板減少に対する血小板輸血、化学療法後の重度好中球減少に対するG-CSF、原因除外後の骨髄腫関連貧血に対する赤血球輸血またはESAは、病状と治療状況に応じて行う支持療法であり、全例に一律に行う治療ではない。ESAは、他の治療可能な貧血原因を除外した後に症状性貧血の疲労改善目的で考慮し、ヘモグロビン110〜120 g/Lを目標とする（NICE NG35）。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prognosis",
+      "title": "予後・前癌病態",
+      "statements": [
+        {
+          "id": "C29",
+          "text": "MGUSやくすぶり型骨髄腫は、骨髄腫に起因する臓器障害がなければ原則として経過観察するが、骨髄腫診断バイオマーカーを満たす場合は多発性骨髄腫として扱う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "現行ガイドラインでは多発性骨髄腫は一般に治癒を期待しにくいが、深い奏効や微小残存病変陰性化により長期生存が可能となっている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "寒冷凝集反応・直接Coombs試験",
+      "points": "寒冷凝集素症はIgMによる補体介在性自己免疫性溶血性貧血で、寒冷凝集反応陽性およびC3主体の直接抗グロブリン試験陽性が特徴である。多発性骨髄腫の典型的診断所見ではなく、提示例では黄疸・LDH上昇などの溶血所見も乏しい。",
+      "sourceIds": [
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "高血糖・低カルシウム血症・活性型ビタミンD",
+      "points": "多発性骨髄腫では溶骨性病変により高カルシウム血症をきたしうる。高血糖や低カルシウム血症は典型的な骨髄腫関連CRAB所見ではなく、高カルシウム血症時の活性型ビタミンD投与は病態に反する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "ビタミンB12欠乏性貧血",
+      "points": "ビタミンB12欠乏性貧血は通常、大球性貧血や無効造血を示す。多発性骨髄腫では骨髄浸潤、腎障害、慢性疾患などによる正球性貧血が典型的である。",
+      "sourceIds": [
+        "SRC3",
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "アルブミン製剤",
+      "points": "低アルブミン血症は骨髄腫の腫瘍量・予後評価に関係しうるが、単に低アルブミンという理由でアルブミン製剤を投与するものではない。脱水・高カルシウム血症・腎障害の初期対応では生理食塩水による補液が優先される。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "血液透析・尿酸降下薬",
+      "points": "骨髄腫関連腎障害ではまず脱水、高カルシウム血症、遊離軽鎖関連円柱腎症などへの迅速な対応と補液・抗骨髄腫療法を行う。血液透析は緊急適応（利尿薬に反応しない溢水、治療抵抗性の高カリウム血症、尿毒症症状、重度代謝性アシドーシス）がある場合に行い、軽度から中等度の腎障害に一律に行わない。尿酸高値だけでは腎障害の主因とは限らない。",
+      "sourceIds": [
+        "SRC5",
+        "SRC11"
+      ]
+    },
+    {
+      "topic": "自家末梢血幹細胞移植",
+      "points": "自家移植は移植適応患者の導入療法後に行う治療選択肢であり、73歳、PS4、重度貧血・血小板減少、未寛解で全身状態不良の患者に、現時点の緊急対応として直ちに行う治療ではない。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "プロテアソーム阻害薬・デキサメタゾン",
+      "points": "プロテアソーム阻害薬とデキサメタゾンは、多発性骨髄腫の全身抗腫瘍療法に含まれる。一方、ビスホスホネートは骨関連事象を抑制する支持療法であり、両者は役割が異なる。ただし、ビスホスホネートは高カルシウム血症の治療にも用いられる（IMWG 2023）。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "放射線照射",
+      "points": "放射線照射は、限局性病変の疼痛、病的骨折、脊髄・神経根圧迫などの局所制御に用いる。多発溶骨病変全体に対する一律の照射は、骨髄抑制や正常組織障害の観点から適切な標準治療ではない。症状のある限局病変や骨折リスクのある病変では、局所照射が適応となる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "G-CSF・エリスロポエチン",
+      "points": "G-CSFは主として化学療法関連の重度好中球減少に、ESAは原因を除外した骨髄腫関連貧血など特定の状況に用いる。骨髄腫診断時の貧血や白血球減少に対して一律に投与する薬剤ではない。",
+      "sourceIds": [
+        "SRC4"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第111〜116回の出題時期（2017〜2022年頃）は、2014年IMWG診断基準のSLiM基準がすでに導入されていたが、国試問題では従来からのCRAB所見、M蛋白、骨髄形質細胞増加、溶骨性病変を中心に問う構成である。",
+    "日本血液学会の造血器腫瘍診療ガイドラインは、2018年版補訂版（2020年）、2023年版、2024年版第3.1版へ改訂され、移植適応、プロテアソーム阻害薬・抗CD38抗体・CAR-T細胞療法などの治療選択肢が拡大した。2024年版第3.1版の骨髄腫本文（総論・治療CQ・骨関連事象CQ）は取得して確認した。",
+    "2026年10月10日発行の造血器腫瘍診療ガイドライン第4版（2026年版）が公式サイトに掲載されているが、多発性骨髄腫の本文は取得できていない。そのため治療アルゴリズムの記載は2024年版第3.1版までの内容に限られる。",
+    "IMWGの腎障害勧告（Lancet Oncology 2023;24(7):e293-e311）は2023年に発表された。ビスホスホネートの腎機能（クレアチニンクリアランス30 mL/分未満）による制限や、デノスマブの低カルシウム血症への注意は、第111〜116回の出題時期には標準として明確化されていなかった。",
+    "免疫固定法は現在のM蛋白同定の主流である。NICE NG35（2016年）は、血清蛋白電気泳動で異常があれば血清免疫固定で同定を確認するとしている。免疫電気泳動は旧来の同定法であり、国試の表現と現在の検査体系が異なる場合がある。",
+    "現在は高齢者・frail患者、再発難治例、CAR-T細胞療法や二重特異性抗体などを含む個別化治療が進展しているが、国試の基本事項であるM蛋白、γ分画、CRAB、骨髄穿刺、溶骨性病変、ビスホスホネート、補液の整理は現在も有効である。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "造血器腫瘍診療ガイドライン 第3.1版（2024年版） 多発性骨髄腫総論",
+      "url": "https://www.jshem.or.jp/gui-hemali/3_1_1.html",
+      "publisher": "一般社団法人 日本血液学会",
+      "kind": "guideline",
+      "points": "多発性骨髄腫の定義、CRAB・SLiM、腎不全・高Ca基準、移植適応、支持療法、MGUS・くすぶり型骨髄腫"
+    },
+    {
+      "id": "SRC2",
+      "title": "造血器腫瘍診療ガイドライン",
+      "url": "https://www.jshem.or.jp/medical/clinical-guideline/",
+      "publisher": "一般社団法人 日本血液学会",
+      "kind": "guideline",
+      "points": "2024年版第3.1版、2026年版第4版（2026年10月10日発行）の発行情報"
+    },
+    {
+      "id": "SRC3",
+      "title": "International Myeloma Working Group updated criteria for the diagnosis of multiple myeloma",
+      "url": "https://doi.org/10.1016/S1470-2045(14)70442-5",
+      "publisher": "International Myeloma Working Group / Lancet Oncology",
+      "kind": "primary",
+      "points": "骨髄腫の診断定義、CRAB基準、SLiMバイオマーカー、骨髄形質細胞・単クローン性蛋白の要件（PubMed 25439696に対応）"
+    },
+    {
+      "id": "SRC4",
+      "title": "Myeloma: diagnosis and management (NG35) recommendations",
+      "url": "https://www.nice.org.uk/guidance/ng35/chapter/recommendations",
+      "publisher": "National Institute for Health and Care Excellence",
+      "kind": "guideline",
+      "points": "血清蛋白電気泳動の後の血清免疫固定、非脊椎骨病変への放射線照射・ビスホスホネート、ESA（Hb 110〜120 g/L）"
+    },
+    {
+      "id": "SRC5",
+      "title": "Management of multiple myeloma-related renal impairment: recommendations from the International Myeloma Working Group",
+      "url": "https://doi.org/10.1016/S1470-2045(23)00223-1",
+      "publisher": "International Myeloma Working Group / The Lancet Oncology（Dimopoulos MA ほか, 2023;24(7):e293-e311）",
+      "kind": "guideline",
+      "points": "腎障害の定義（Cr>2 mg/dLまたはCrCl<40 mL/分）、補液3 L/日、ビスホスホネートのCrCl<30 mL/分での制限、デノスマブの低Ca注意、腎毒性薬回避、透析の開始時期。本文は学術誌版ではなくIMWG提供の要約ページで確認"
+    },
+    {
+      "id": "SRC6",
+      "title": "How to Screen for Monoclonal Gammopathy in Patients With a Suspected Amyloidosis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8543087/",
+      "publisher": "Journal of the American Heart Association / PMC",
+      "kind": "review",
+      "points": "書誌のみ確認（PMC本文はアクセス制限で未取得）。血清蛋白電気泳動・免疫固定に関するレビュー"
+    },
+    {
+      "id": "SRC7",
+      "title": "Clinical Considerations for Immunoparesis in Multiple Myeloma",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9104750/",
+      "publisher": "Journal of Blood Medicine / PMC",
+      "kind": "review",
+      "points": "正常免疫グロブリン抑制、感染リスク、骨髄腫に伴う貧血・腎機能障害"
+    },
+    {
+      "id": "SRC8",
+      "title": "多発性骨髄腫",
+      "url": "https://ganjoho.jp/public/cancer/MM/index.html",
+      "publisher": "国立がん研究センター がん情報サービス",
+      "kind": "official",
+      "points": "骨髄腫の症状、CRAB関連臓器障害、骨髄検査、治療が必要となる症候性病態"
+    },
+    {
+      "id": "SRC9",
+      "title": "Cold Agglutinin Disease",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8432332/",
+      "publisher": "Hematology/PMC",
+      "kind": "review",
+      "points": "書誌のみ確認（PMC本文はアクセス制限で未取得）。寒冷凝集素症のIgM、補体、寒冷凝集反応、直接抗グロブリン試験の特徴"
+    },
+    {
+      "id": "SRC10",
+      "title": "造血器腫瘍診療ガイドライン 第3.1版（2024年版） 多発性骨髄腫 溶骨病変・合併症の治療（CQ1・CQ2）",
+      "url": "https://www.jshem.or.jp/gui-hemali/3_1_7.html",
+      "publisher": "一般社団法人 日本血液学会",
+      "kind": "guideline",
+      "points": "骨病変を有する未治療骨髄腫のデノスマブ/ゾレドロン酸（カテゴリー1）、腎障害時のデノスマブ優先、低カルシウム血症の補充、骨吸収抑制薬関連顎骨壊死の予防（口腔内処置・侵襲的歯科処置の回避）"
+    },
+    {
+      "id": "SRC11",
+      "title": "AKI（急性腎障害）診療ガイドライン2016",
+      "url": "https://cdn.jsn.or.jp/guideline/pdf/419-533.pdf",
+      "publisher": "日本腎臓学会ほか（東京医学社）",
+      "kind": "guideline",
+      "points": "緊急RRTの適応（利尿薬に反応しない溢水、高カリウム血症、尿毒症症状、重度代謝性アシドーシス）（p.54、CQ7）"
+    }
+  ],
+  "researchedBy": "claude-haiku-5-5 (Claude Code)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）。一次確認範囲: JSHEM 2024年版第3.1版（総論・骨関連CQ）、IMWG 2023腎障害勧告（IMWG提供の要約ページで確認。学術誌本文は未取得）、IMWG 2014（PubMed/DOIの書誌のみ確認、MRIの5 mm以上か超かの原典文言は未確認）、NICE NG35（推奨本文）、JSN AKI 2016（緊急RRT表）。SRC6・S10はPMC本文がアクセス制限で未取得のため書誌確認のみ。国試問題の選択肢本文は未取得のため、optionCoverageは作成していない。Payne式による補正Caの式は、出典で数式を確定できなかったため記載していない。JSHEM 2026年版第4版の本文は未取得。G-CSFに関する記載はNICE NG35で未確認のため、出典の裏付けが不十分。"
+}

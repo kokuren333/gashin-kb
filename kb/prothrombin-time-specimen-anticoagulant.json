@@ -1,0 +1,265 @@
+{
+  "conceptId": "prothrombin-time-specimen-anticoagulant",
+  "nameJa": "プロトロンビン時間測定の検体抗凝固剤",
+  "nameEn": "Specimen Anticoagulant for Prothrombin Time Testing",
+  "questionIds": [
+    "medical-117-E-017"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "正しい検体抗凝固剤",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "プロトロンビン時間（PT）の標準的な血漿検査では、クエン酸ナトリウム加全血を採取し、遠心分離して得たクエン酸ナトリウム加血漿を測定に用いる。全血を直接測定できるかは、装置・測定法の適用範囲に依存する。したがって、設問の正答はクエン酸ナトリウム（e）である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC5",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "標準的には3.13〜3.2％（約0.105〜0.109 mol/L）のクエン酸ナトリウムを用い、血液：クエン酸ナトリウム液を9：1で採取する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "クエン酸ナトリウムは血漿中のカルシウムイオンを可逆的に結合して凝固を一時的に抑制する。測定時にはカルシウムを含む試薬を加えて凝固反応を再開させ、凝固時間を測定する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "ヘマトクリットが55％を超える検体では、血漿量に対してクエン酸が相対的に過剰となり、PTが見かけ上延長し得る。この条件では通常の9：1採血をそのまま適用せず、CLSI H21第6版の高ヘマトクリット用ノモグラムまたは検査室が妥当性確認した計算法に基づき、クエン酸量を補正する。補正の要否と影響は試薬・測定系にも依存するため、施設手順を優先する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8",
+            "SRC9",
+            "SRC11"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "検体採取上の要点",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "クエン酸ナトリウム採血管は規定量まで採血する必要があり、採血量が不足すると抗凝固剤過剰となってPTが見かけ上延長し得る。少なくとも標準的なクエン酸採血管では、採血管の種類、クエン酸濃度、試薬・測定系により許容充填量が異なるため、施設の受入基準を明示する必要がある。3.2％クエン酸では、研究報告上、治療域のPTは試薬感度により容量の80〜90％以上が必要とされ、90％未満を一律に許容・不許容とすることはできない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC8",
+            "SRC10",
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "採血後は血液とクエン酸ナトリウムを泡立てないよう穏やかに転倒混和し、遠心分離して血漿を調製する。検体の搬送・保存・測定までの時間は採血管、試薬、測定系および施設手順に従う必要があり、例えばSRC2の試薬添付文書では18〜25℃保存、採血後4時間以内の測定を指定している。採血管の種類違い、採血量不適、検体凝固は正確なPT測定を損なう。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC5",
+            "SRC8",
+            "SRC9"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "選択肢の機序上の対比",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "EDTAはカルシウムイオンを強くキレートし、血算などに用いられる抗凝固剤である。凝固検査では測定系のカルシウム再添加を前提とした標準条件を保てないため、PT検体には適さない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "ヘパリンはアンチトロンビンを介してトロンビンおよびXaなどの作用を抑制する抗凝固薬であり、血液ガスや一部の細胞検査などに用いられる。凝固時間測定に持ち込むと凝固反応へ影響するため、PTの標準検体抗凝固剤ではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "ワルファリンは採血管に添加する抗凝固剤ではなく、患者に投与する経口抗凝固薬である。ビタミンK依存性凝固因子の産生を抑制し、投与効果の評価にPT/INRを用いる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC6",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "フッ化ナトリウムは主として解糖を阻止して採血後の血糖低下を抑える目的で用いられ、血糖測定用採血管に使用される。PT測定用の標準抗凝固剤ではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "EDTA",
+      "points": "EDTAはカルシウムを強くキレートし、血算用採血管に用いる。PTではクエン酸ナトリウム加血漿を用い、測定時にカルシウムを再添加する標準化された条件を必要とするため、EDTAは不適切である。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "ヘパリン",
+      "points": "ヘパリンはアンチトロンビンを介してトロンビン・Xaを阻害し、血液ガスや細胞検査などに使用される。凝固反応そのものに影響するため、PT用検体には用いない。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "ワルファリン",
+      "points": "ワルファリンは患者に投与する経口抗凝固薬であり、採血管内の抗凝固剤ではない。ワルファリン治療の効果をPT/INRで評価することが、選択肢として混同しやすい点である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6",
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "フッ化ナトリウム",
+      "points": "フッ化ナトリウムは解糖阻止剤として血糖測定に用いる。標準的な血漿PTではクエン酸ナトリウム採血管を用いるため、フッ化ナトリウムはPT検体には適さない。ただし、他の凝固・線溶検査の検体条件は各測定法・試薬の指示に従い、凝固・線溶検査全般へ一律に一般化しない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4",
+        "SRC8"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第117回（2023年）を含む第111〜120回（2017〜2026年頃）の標準的な医師国家試験知識では、PTの標準的な血漿検査にクエン酸ナトリウムを用いる原則に実質的な変更はない。第117回の出題時点ではCLSI H21-A5（2008年版）が参照される状況だったが、現在はCLSI H21第6版（2024年4月22日刊行）がH21-A5を置き換えている。出題時点の国内試験問題が採用した施設・試薬固有の受入基準までは特定できない。［SRC8］",
+    "国内の大学病院検査案内およびPMDA掲載のPT体外診断用医薬品添付文書では、現在も約3.2％クエン酸ナトリウム、血液：抗凝固剤9：1が標準として示されている。保存温度・測定期限は試薬添付文書ごとに異なるため、SRC2の18〜25℃・4時間以内という条件を全PT測定へ一般化しない。［SRC1］［SRC2］",
+    "高ヘマトクリット検体のクエン酸補正は、CLSI H21-A5から現行のH21第6版でも扱われる前分析上の論点である。現在の資料では55％超を補正検討の閾値とする一方、実際の影響は試薬・装置に依存するため、施設の妥当性確認が必要である。［SRC8］［SRC9］［SRC11］"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "0261_プロトロンビン時間（PT）",
+      "url": "https://clinical-lab.kuhp.kyoto-u.ac.jp/reference/item/0261.html",
+      "publisher": "京都大学医学部附属病院検査部",
+      "kind": "society",
+      "points": "PT検体として3.2％クエン酸ナトリウムを使用し、血液9容：抗凝固剤1容で採取すること、採血量不足でPT延長の可能性があること、ワルファリン療法の管理指標であること。"
+    },
+    {
+      "id": "SRC2",
+      "title": "プロトロンビン時間測定試薬 添付文書",
+      "url": "https://www.pmda.go.jp/PmdaSearch/ivdDetail/ResultDataSetPDF/730056_23000EZX00046000_A_02_02",
+      "publisher": "独立行政法人医薬品医療機器総合機構（PMDA）",
+      "kind": "official",
+      "points": "PT測定には0.105〜0.109 M（3.13〜3.2％）クエン酸ナトリウムを用い、血液と抗凝固剤を9：1で採取する。採血後は泡立てないよう転倒混和して速やかに遠心し、当該添付文書では検体を18〜25℃で保存し4時間以内に測定する。これらの処理・保存条件は当該試薬の条件であり、全測定系へ一般化しない。"
+    },
+    {
+      "id": "SRC3",
+      "title": "採血で何本も採るのはなぜ？",
+      "url": "https://www.lab.toho-u.ac.jp/med/omori/kensa/column2/2026/column_137.html",
+      "publisher": "東邦大学医療センター大森病院臨床検査部",
+      "kind": "society",
+      "points": "クエン酸ナトリウムとEDTAはいずれもカルシウムイオンを阻害するが、クエン酸ナトリウムは作用が比較的弱く、カルシウム添加を行う凝固検査に適すること。"
+    },
+    {
+      "id": "SRC4",
+      "title": "検査部・細胞療法部ガイドブック第6版",
+      "url": "https://www.mh.nagasaki-u.ac.jp/research/chiken/clients/data/institution/guidebook_6th_20200701.pdf",
+      "publisher": "長崎大学病院",
+      "kind": "society",
+      "points": "参照PDFの正式な版は第6版。ヘパリンの抗トロンビン・抗Xa作用、フッ化ナトリウムの解糖阻止作用、EDTAの血算用途、クエン酸ナトリウムの凝固・線溶検査用途、フッ化ナトリウムの血糖用途。旧記載の「第5版」はURLおよびPDFと不一致のため訂正した。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Collection, Transport, and Processing of Blood Specimens for Testing Plasma-Based Coagulation Assays, H21 Sixth Edition",
+      "url": "https://clsi.org/shop/standards/h21/",
+      "publisher": "Clinical and Laboratory Standards Institute",
+      "kind": "guideline",
+      "points": "血漿凝固検査の検体採取、搬送、処理および前分析要因に関する国際標準。H21は血漿ベース検査を対象とし、全血凝固検査やポイントオブケア検査は対象外。"
+    },
+    {
+      "id": "SRC6",
+      "title": "ワルファリンカリウム錠 添付文書",
+      "url": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/480235_3332001F1083_1_22",
+      "publisher": "独立行政法人医薬品医療機器総合機構（PMDA）",
+      "kind": "official",
+      "points": "ワルファリンがビタミンK依存性凝固因子の産生を抑制する経口抗凝固薬であり、PTなどの凝固能検査に基づいて投与量を調整すること。"
+    },
+    {
+      "id": "SRC7",
+      "title": "ワルファリンK錠1mg「F」医療用医薬品情報",
+      "url": "https://www.pmda.go.jp/PmdaSearch/rdDetail/iyaku/3332001F1091_1?user=1",
+      "publisher": "独立行政法人医薬品医療機器総合機構（PMDA）",
+      "kind": "official",
+      "points": "ワルファリンの添付文書・医薬品情報の一次ページ。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Collection, Transport, and Processing of Blood Specimens for Testing Plasma-Based Coagulation Assays, 6th Edition, CLSI H21",
+      "url": "https://clsi.org/shop/standards/h21/",
+      "publisher": "Clinical and Laboratory Standards Institute",
+      "kind": "guideline",
+      "points": "2024年4月22日刊行の第6版。H21-A5（2008年版）を置換し、血漿凝固検査の採取・混和・搬送・処理・保存安定性・受入基準を更新。高ヘマトクリット患者のクエン酸補正ノモグラムをAppendix Bに収載している。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Effect of anticoagulant adjustment on prothrombin time test using two different PT reagents in patients with elevated hematocrit",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7585133/",
+      "publisher": "Pract Lab Med",
+      "kind": "primary",
+      "points": "2020年の査読論文。ヘマトクリット55％超ではクエン酸補正を検討し、補正の影響はPT試薬に依存することを示した。研究では1500×g、15分の遠心で血小板除去血漿を調製したが、これは研究条件であり全施設の標準条件ではない。"
+    },
+    {
+      "id": "SRC10",
+      "title": "Prolonged prothrombin time and activated partial thromboplastin time due to under-filled specimen tubes with 109 mmol/L (3.2%) citrate anticoagulant",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9620035/",
+      "publisher": "Am J Clin Pathol",
+      "kind": "primary",
+      "points": "3.2％クエン酸採血管の充填不足を検討した査読論文。治療域PTでは試薬感度により80〜90％以上の充填が必要で、90％以上を推奨したが、許容範囲は試薬・対象に依存する。"
+    },
+    {
+      "id": "SRC11",
+      "title": "Effect on routine and special coagulation testing values of citrate anticoagulant adjustment in patients with high hematocrit values",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16880137/",
+      "publisher": "Am J Clin Pathol",
+      "kind": "primary",
+      "points": "ヘマトクリット55〜72％の検体で、未補正クエン酸によりPT・aPTTなどが影響され得ることを示した査読論文。高ヘマトクリットでは正確な結果のためクエン酸濃度補正を要すると結論した。"
+    },
+    {
+      "id": "SRC12",
+      "title": "Minimum specimen volume requirements for routine coagulation testing: dependence on citrate concentration",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9576579/",
+      "publisher": "Am J Clin Pathol",
+      "kind": "primary",
+      "points": "クエン酸濃度と充填量を検討した査読論文。3.2％クエン酸では3.8％より充填不足の影響が小さいが、PT・aPTTへの影響は検査項目、濃度、測定系に依存することを示した。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（公開情報源をシェルで取得・確認済み。人間による最終検証は未実施）"
+}

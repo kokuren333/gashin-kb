@@ -1,0 +1,496 @@
+{
+  "conceptId": "postrenal-acute-kidney-injury",
+  "nameJa": "腎後性急性腎障害",
+  "nameEn": "Postrenal Acute Kidney Injury",
+  "questionIds": [
+    "medical-113-E-042"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・診断基準",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "急性腎障害は、血清クレアチニンの上昇または尿量の減少により定義される、腎機能の急速な低下である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "KDIGO基準では、48時間以内の血清クレアチニン0.3 mg/dL以上の上昇、7日以内のベースラインの1.5倍以上の上昇、または6時間以上の0.5 mL/kg/時未満の尿量のいずれかが急性腎障害の診断基準となる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "急性腎障害の重症度は血清クレアチニンと尿量で3段階に分類され、ステージ3には血清クレアチニン4.0 mg/dL以上への上昇、ベースラインの3倍以上の上昇、腎代替療法の開始、24時間以上の0.3 mL/kg/時未満の尿量、または12時間以上の無尿が含まれる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "腎後性急性腎障害は、腎臓から尿道までの尿路のいずれかの部位における尿流の閉塞によって生じる急性腎障害である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態生理",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "尿路が閉塞すると尿が逆流し、腎内圧と尿細管内圧が上昇して糸球体濾過が低下する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "急性閉塞の初期には腎血流を保とうとする血管拡張が起こるが、数時間後には求心性細動脈の収縮により腎血流が低下し、24時間後には正常の50〜60%程度まで減少しうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "急性腎障害を起こすには、両側の尿管の閉塞、膀胱より下流の閉塞、または単腎における一側の閉塞が必要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "etiology",
+      "title": "原因・疫学",
+      "statements": [
+        {
+          "id": "C8",
+          "text": "閉塞性尿路障害は全急性腎障害の5〜10%を占め、60歳を超える患者では急性腎障害の最大55%を占めることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "閉塞の原因は部位により異なり、上部尿路では尿路結石と後腹膜疾患が、下部尿路では前立腺肥大症と膀胱機能障害が多い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "悪性腫瘍は閉塞性尿路障害の重要な原因であり、子宮頸癌の骨盤内進展は両側尿管の圧排や浸潤により水腎症と腎機能低下をきたす。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical-features",
+      "title": "臨床像",
+      "statements": [
+        {
+          "id": "C11",
+          "text": "急性の尿路閉塞では側腹部痛や下腹部痛、排尿困難、尿閉がみられることがあるが、緩徐に進行する閉塞では無症状のまま血清クレアチニンの上昇だけが初発所見となることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "進行した子宮頸癌による両側尿管閉塞では、倦怠感、食欲不振、悪心などの非特異的な全身症状が前面に出ることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "閉塞による急性腎障害では、乏尿や無尿、体液過剰、高カリウム血症、低ナトリウム血症がみられることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断・画像検査",
+      "statements": [
+        {
+          "id": "C14",
+          "text": "急性腎障害では原因を速やかに特定することが求められ、特に可逆的な原因への注意が必要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "腎臓と膀胱の超音波検査は、閉塞が疑われる患者の最初の画像検査として適しており、水腎症と膀胱内尿貯留を確認できる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "超音波検査で水腎症がみられないことは閉塞の可能性を下げるが、発症早期、高度の脱水、後腹膜線維症や悪性腫瘍による被包では拡張が乏しいまま重度の閉塞が存在することがあるため、完全に否定はできない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断・造影検査の注意点",
+      "statements": [
+        {
+          "id": "C17",
+          "text": "急性腎障害の患者ではヨード造影剤の使用を避けるか、代替の画像検査を検討し、やむを得ず使用する場合は造影剤腎症の予防策を講じることが推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "排泄性尿路造影は造影剤を要し、高度の腎機能低下では描出が不良となりやすいため、急性腎障害の初期評価の第一選択にはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "膀胱鏡検査は膀胱内の病変の観察に用いられるが、両側尿管閉塞の有無を調べる最初の検査ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療・閉塞解除",
+      "statements": [
+        {
+          "id": "C20",
+          "text": "腎後性急性腎障害の根本治療は閉塞の解除であり、早期の解除が腎機能の回復に重要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "膀胱出口部の閉塞では尿道カテーテル留置が診断と治療を兼ねるが、両側尿管閉塞では尿管ステント留置や経皮的腎瘻造設による尿路の減圧が必要になる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "腎後性急性腎障害では、閉塞の解除と並行して電解質異常や体液量の管理、腎毒性薬剤の中止などの支持療法を行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "合併症・電解質管理",
+      "statements": [
+        {
+          "id": "C23",
+          "text": "急性高カリウム血症の治療は、心膜の安定化、カリウムの細胞内への移動、体内からのカリウム除去の順に進める。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "カリウム吸着剤は体内のカリウムを除去する治療であり、効果発現は緩徐であるため、重症高カリウム血症の緊急対応に代わるものではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "閉塞解除後には利尿が起こることがあり、尿量と血清電解質を経時的に監視し、脱水や低カリウム血症、低ナトリウム血症に注意する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prognosis",
+      "title": "閉塞解除後の経過・予後",
+      "statements": [
+        {
+          "id": "C26",
+          "text": "閉塞解除後利尿は、閉塞中に貯留した水分・塩分・尿素の排出による生理的な反応であることが多い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "閉塞解除後利尿が病的となると、大量の水分と電解質の喪失により脱水や電解質異常をきたすことがあり、尿量に応じた補液と電解質の補充が必要になる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "子宮頸癌による水腎症または無機能腎は、腫瘍が骨盤壁に達した進行期に相当する病期分類の所見である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pitfalls",
+      "title": "鑑別・誤りやすい点",
+      "statements": [
+        {
+          "id": "C29",
+          "text": "一側尿管のみの閉塞では通常は急性腎障害を起こさないため、両側性の閉塞を疑う所見がある場合は両腎の評価が必要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "急速大量輸液は腎前性急性腎障害の治療であり、尿路閉塞の解除にはならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "腎後性急性腎障害は尿路の閉塞が原因であり、閉塞を解除することが根本治療である。腎前性急性腎障害は腎灌流の低下が原因であり、循環血液量の回復や灌流圧の改善が中心となる。両者は原因も治療の第一手も異なるため、まずどちらかを鑑別する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "腎後性 vs 腎前性急性腎障害"
+    },
+    {
+      "points": "腎後性急性腎障害は尿細管・糸球体の直接障害ではなく、尿の逆流と腎内圧上昇による濾過低下が主因である。腎性急性腎障害は急性尿細管壊死や糸球体疾患など腎実質そのものの障害であり、閉塞を解除しても速やかには回復しないことが多い。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "腎後性 vs 腎性急性腎障害"
+    },
+    {
+      "points": "両側尿管閉塞または膀胱より下流の閉塞は、両腎の尿排出を妨げるため急性腎障害を起こす。一側尿管のみの閉塞では、対側腎が代償するため通常は腎機能は保たれる。単腎の場合は一側の閉塞でも両側閉塞と同様に扱う。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "両側閉塞 vs 一側尿管閉塞"
+    },
+    {
+      "points": "急性の完全閉塞は乏尿・無尿や疼痛をきたしやすい。緩徐に進行する部分閉塞や悪性腫瘍による閉塞は無症状のままクレアチニン上昇だけが初発所見となることがあり、疼痛がないことは閉塞の否定にはならない。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "急性完全閉塞 vs 緩徐な部分閉塞"
+    },
+    {
+      "points": "腹部超音波検査は非侵襲的で造影剤を要せず、水腎症や膀胱内尿貯留を確認できるため、閉塞疑い例の最初の画像検査として適している。排泄性尿路造影は造影剤を要し、腎機能低下例では造影剤腎症の危険と描出不良があり、急性腎障害の初期評価の第一選択にはならない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3",
+        "SRC4"
+      ],
+      "topic": "腹部超音波検査 vs 排泄性尿路造影"
+    },
+    {
+      "points": "腹部超音波検査は水腎症の有無をみる検査であり、閉塞の部位や原因そのものを常に特定できるわけではない。閉塞部位の同定には造影CTや逆行性尿路造影などの追加検査が必要になることがある。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "超音波検査の役割 vs 閉塞部位の同定"
+    },
+    {
+      "points": "水腎症がみられれば閉塞の有力な証拠となるが、水腎症がないことは閉塞を完全に否定しない。発症早期、高度の脱水、後腹膜線維症や悪性腫瘍による尿管の被包では、拡張が乏しいまま重度の閉塞が存在することがある。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "水腎症あり vs 水腎症なしの閉塞"
+    },
+    {
+      "points": "膀胱鏡検査は膀胱内の病変や膀胱出口部の観察に有用であるが、両側尿管の閉塞の有無を調べる最初の検査ではない。閉塞のスクリーニングは超音波検査が先であり、膀胱鏡は膀胱病変が疑われる場合や尿管口の確認が必要な場合に検討する。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "膀胱鏡検査 vs 腹部超音波検査"
+    },
+    {
+      "points": "急速大量輸液は循環血液量低下による腎前性急性腎障害には有効であるが、閉塞による腎後性急性腎障害の根本治療にはならない。閉塞が残ったまま大量輸液を行えば体液過剰を招くおそれがあり、本例のように浮腫がある場合は特に注意を要する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "急速大量輸液 vs 閉塞解除"
+    },
+    {
+      "points": "カリウム吸着剤は体内のカリウムを除去する治療であり、効果発現は緩徐である。高カリウム血症の緊急対応は心膜の安定化と細胞内へのカリウム移動が先であり、吸着剤はそれに代わるものではない。カリウム値が軽度上昇で心電図異常がない本例では、吸着剤の注腸が最優先の処置にはならない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ],
+      "topic": "カリウム吸着剤 vs 高カリウム血症の緊急対応"
+    },
+    {
+      "points": "尿道カテーテル留置は膀胱出口部閉塞や膀胱内尿貯留に対して診断と治療を兼ねる処置である。両側尿管閉塞や尿管の腫瘍性圧排では、膀胱カテーテルだけでは閉塞は解除されず、尿管ステントや経皮的腎瘻造設が必要になる。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "尿道カテーテル vs 尿管ステント・腎瘻"
+    },
+    {
+      "points": "閉塞解除後の利尿は、貯留した塩分・水分・尿素の排出という生理的な反応であることが多い。一方、尿細管の濃縮能障害による病的利尿では大量の水分と電解質が失われ、脱水や低カリウム血症、低ナトリウム血症をきたす。両者の区別には尿量と電解質の経時的監視が必要である。",
+      "sourceIds": [
+        "SRC3",
+        "SRC7"
+      ],
+      "topic": "生理的閉塞解除後利尿 vs 病的利尿"
+    },
+    {
+      "points": "子宮頸癌の再発・進行による両側尿管閉塞は、骨盤内での腫瘍の浸潤や圧排によるもので、尿路結石による急性閉塞とは発症様式が異なる。結石では側腹部痛などの急性症状が目立つことが多いが、腫瘍性閉塞は緩徐に進行し、倦怠感や食欲不振などの非特異的症状が前面に出ることがある。",
+      "sourceIds": [
+        "SRC3",
+        "SRC6"
+      ],
+      "topic": "腫瘍性尿管閉塞 vs 尿路結石による閉塞"
+    },
+    {
+      "points": "子宮頸癌による水腎症や無機能腎は、腫瘍が骨盤壁に達したことを示し、病期分類上は進行期に相当する。単なる腎機能低下は、脱水や薬剤など他の原因でも起こりうるため、水腎症を伴うかどうかが腫瘍性閉塞の評価では重要である。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "腫瘍性水腎症 vs 他原因による腎機能低下"
+    }
+  ],
+  "eraConsiderations": [
+    "第113回出題時、KDIGO 2012の急性腎障害ガイドラインと日本腎臓学会のAKI診療ガイドライン2016が診断と管理の基盤であり、閉塞を疑えば超音波検査を先に行うという本問の正答の根拠は現在も変わらない。",
+    "KDIGOの急性腎障害ガイドラインは2026年版への改訂が公開レビューを経て準備中であるが、閉塞の早期発見と解除という基本方針は変わっていない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "KDIGO Clinical Practice Guideline for Acute Kidney Injury",
+      "url": "https://kdigo.org/wp-content/uploads/2019/01/KDIGO-2012-AKI-Guideline-English.pdf",
+      "publisher": "Kidney Disease: Improving Global Outcomes (KDIGO)",
+      "kind": "guideline",
+      "points": "KDIGO Clinical Practice Guideline for Acute Kidney Injury（Kidney Int Suppl 2012;2:1-138）。AKIの定義と重症度分類、原因の特定と可逆的原因への注意、ヨード造影剤の回避と代替検査、腎代替療法の適応。browser.openでライブ確認済み。"
+    },
+    {
+      "id": "SRC2",
+      "title": "The Japanese Clinical Practice Guideline for acute kidney injury 2016",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6088399/",
+      "publisher": "日本腎臓学会ほか（Japanese Clinical Practice Guideline for Acute Kidney Injury 2016 Committee）",
+      "kind": "guideline",
+      "points": "The Japanese Clinical Practice Guideline for acute kidney injury 2016（J Intensive Care 2018;6:48、PMID 30123509）。KDIGO基準の採用、AKIは原因の鑑別と可逆的因子の除去が常に必要。browser.openでライブ確認済み。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Obstructive Uropathy",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK558921/",
+      "publisher": "StatPearls Publishing (NCBI Bookshelf)",
+      "kind": "reference",
+      "points": "StatPearls「Obstructive Uropathy」（NCBI Bookshelf NBK558921）。閉塞性尿路障害の定義、両側閉塞の要否、病態生理、超音波による水腎症の確認、カテーテル・ステント・腎瘻による解除、閉塞解除後利尿、悪性腫瘍と放射線治療後の瘢痕による閉塞。browser.openでライブ確認済み。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Acute kidney injury: prevention, detection and management",
+      "url": "https://www.nice.org.uk/guidance/ng148",
+      "publisher": "National Institute for Health and Care Excellence (NICE)",
+      "kind": "guideline",
+      "points": "NICE Guideline NG148「Acute kidney injury: prevention, detection and management」。急性腎障害の原因の同定、評価と管理、専門医への紹介。browser.openでライブ確認済み。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Hyperkalemia treatment standard",
+      "url": "https://academic.oup.com/ndt/article/39/7/1097/7616929",
+      "publisher": "Oxford University Press (Nephrology Dialysis Transplantation)",
+      "kind": "review",
+      "points": "「Hyperkalemia treatment standard」（Nephrol Dial Transplant 2024;39:1097）。急性高カリウム血症の治療は心膜安定化、細胞内移動、体内除去の順序で進める。検索結果で確認。browser.openは429のためライブ未確認。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Updated FIGO 2018 cervical cancer staging",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8406919/table/CD014684-tbl-0001/",
+      "publisher": "PubMed Central (FIGO 2018 cervical cancer staging table)",
+      "kind": "primary",
+      "points": "FIGO 2018子宮頸癌病期分類の表（PMC）。IIIBは骨盤壁への進展または水腎症・無機能腎と定義される。検索結果で確認。browser.openは429のためライブ未確認。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Post-Obstructive Diuresis: Physiopathology, Diagnosis and Management after Urological Treatment of Obstructive Renal Failure",
+      "url": "https://www.researchgate.net/publication/327422961_Post-Obstructive_Diuresis_Physiopathology_Diagnosis_and_Management_after_Urological_Treatment_of_Obstructive_Renal_Failure",
+      "publisher": "Open Journal of Urology",
+      "kind": "primary",
+      "points": "「Post-Obstructive Diuresis: Physiopathology, Diagnosis and Management after Urological Treatment of Obstructive Renal Failure」（Open Journal of Urology 2018;8:267-274）。閉塞解除後利尿の定義、生理的利尿と病的利尿、尿量と電解質の監視、補液による管理。検索結果で確認。browser.openは429のためライブ未確認。"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

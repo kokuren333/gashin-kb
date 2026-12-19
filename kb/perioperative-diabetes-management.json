@@ -1,0 +1,423 @@
+{
+  "conceptId": "perioperative-diabetes-management",
+  "nameJa": "糖尿病患者の周術期血糖管理",
+  "nameEn": "Perioperative Diabetes Management",
+  "questionIds": [
+    "medical-119-F-046",
+    "medical-120-F-065"
+  ],
+  "sections": [
+    {
+      "type": "definition_purpose",
+      "title": "定義・目的",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "周術期血糖管理は、手術侵襲・麻酔・絶食によるストレス下で高血糖と低血糖の両方を避け、術後合併症を減らすための数日〜数週間の短期管理である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "非心臓手術（結腸切除など）で周術期血糖管理の最も直接的な目的を問う場合、出典が主要な目的として示すのは手術部位感染（SSI）予防である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "周術期の強化血糖管理については、SSIなど感染・創合併症の低下が示される一方、死亡・心筋梗塞・脳卒中を有意に減らすことは示されていない（JDS 2024の非重症患者メタ解析、WHO 2016の死亡・脳卒中に差がないとの記載）。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "心臓手術では、周術期の高血糖が心房細動・心不全・心筋梗塞などと関連するとの観察研究がある。よって心血管転帰との関連は否定されないが、非心臓手術の周術期血糖管理の主目的は感染予防と位置づけられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "WHO 2016のSSI予防ガイドラインは、糖尿病の有無にかかわらず周術期の強化血糖管理プロトコルの使用を条件付きで推奨し（エビデンスの質は低い）、最適な目標値は定めていない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "CDCのSSI予防ガイドライン（2017）の公式抄録は、手術中の血糖管理について目標を200mg/dL未満とすると記す。抄録では糖尿病の有無による区別は明示されていない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態生理",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "手術ストレスではカテコラミン・コルチゾール・グルカゴンなどの抗インスリン作用ホルモンが増え、インスリン抵抗性が生じて、非糖尿病者でも高血糖を来しうる。インスリン抵抗性は術後1日目に最も強く、9〜21日持続しうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "高血糖は好中球機能を障害し、活性酸素・炎症性メディエーターの産生を増やすことで感染リスクを高める。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "周術期高血糖と術後合併症の関連は多数の観察研究で示されているが、周術期の強化血糖管理に関するRCTの結果は一様ではない。外科症例のRCTでは強化群で感染リスクの有意な低下が報告されている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "preoperative_assessment",
+      "title": "術前評価・目標",
+      "statements": [
+        {
+          "id": "C10",
+          "text": "待機的手術が予定された糖尿病患者では、少なくとも術前3か月以内にHbA1cを測定して血糖コントロールを評価する。HbA1c 8%以上は術前の血糖コントロールが不十分と判断する指標とされ、ADA Standards of Care 2025でも待機的手術ではHbA1c 8.0%未満が推奨されている（JDS 2024が引用）。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "術前HbA1cと術後アウトカムとの関係は、RCTに基づくエビデンスがなく、観察研究でも一定のコンセンサスは得られていない。ただし術前HbA1cは周術期血糖の予測と術前評価に重要とされる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "HbA1c 7.1%は、JDS 2024が術前の血糖コントロール不十分の指標とする8%以上に該当しない。ただし周術期血糖値は別途管理が必要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "drug_management",
+      "title": "薬剤管理（絶食・術後）",
+      "statements": [
+        {
+          "id": "C13",
+          "text": "周術期の血糖目標は、重症・非重症を問わず多くの入院患者で140〜180mg/dLとすることが推奨される。より厳格な目標（110〜140mg/dLまたは100〜180mg/dL）は、低血糖（70mg/dL未満）を回避できる場合に限り適切となりうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "重症患者では持続静脈内インスリン投与が血糖を安全かつ確実に目標へ導く最も有効な方法である。非重症患者では、持効型と超速効型を組み合わせたbasal-bolus療法が望ましい。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "一般外科術後の2型糖尿病患者のRCTでは、basal-bolus群に比べてスライディングスケール（SSI法）群で創部感染などの複合術後合併症が3.4倍多かった。入院患者の高血糖に対してSSI法を漫然と続けることは避けるべきである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "非重症の入院患者では食前血糖140mg/dL未満・随時血糖180mg/dL未満を、安全に達成できる範囲で目指す。血糖値が70〜100mg/dLとなればインスリン量を減量する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "ICUなど重症患者で血糖を80〜110mg/dLへ厳格化すると低血糖リスクが上がり、NICE-SUGAR試験（JDS 2024が引用）では強化群で90日死亡率が高かった（OR 1.14）。ただし肝胆膵外科の人工膵臓RCTでは、80〜110mg/dLの強化群で術後SSIが少なく入院期間が短かったとの報告もあり、低血糖回避と施設条件が前提となる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "周術期のDPP-4阻害薬は、非糖尿病者でも術後高血糖に対する有効性が示されておらず推奨されない（JDS 2024）。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "SGLT2阻害薬は、周術期の正常血糖ケトアシドーシスなどのリスクから術前3日前から中止すべきとされる（JDS 2024）。ビグアナイド薬は、腎機能低下や手術でヨード造影剤を使う場合に前後2日の休薬を勧めるガイドラインもある（JDS 2024）。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "日本の添付文書では、メトホルミン・シタグリプチン・グリメピリド・ボグリボースはいずれも「重症感染症、手術前後、重篤な外傷のある患者」が禁忌とされ、インスリン注射による血糖管理が望まれると記載される（確認したのは各1製品の添付文書で、同一クラスの他製品は未確認）。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC6",
+            "SRC7",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "スルホニル尿素薬は、絶食中の低血糖を避けるため手術当日は中止することが推奨される（SAMBAコンセンサスを引用した総説）。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "monitoring_complications",
+      "title": "モニタリング・合併症",
+      "statements": [
+        {
+          "id": "C22",
+          "text": "周術期に皮下の速効型インスリンを使う場合、血糖測定は少なくとも2時間ごとに行い、速効型インスリンの重ね打ち（insulin stacking）を避けるため追加投与の間隔を空ける。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "手術室内の血糖目標として、内分泌学会とSAMBAは180mg/dL未満を推奨する。この値はCDC抄録の200mg/dL未満と異なるため、出典によって数値が違うことを区別して記す必要がある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "空腹時血糖100mg/dL未満は24時間以内に生じうる低血糖の予測因子とされ、推奨されない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "皮下グルコースセンサー（CGM）は、血糖と実測の乖離、薬剤や循環・酸素状態の影響、画像検査時の装着困難などから、周術期の患者での使用は現時点で推奨されない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "創感染予防 vs 脳血管障害・心血管イベント予防",
+      "points": "周術期の強化血糖管理で有意に示されるのは感染・創合併症の低下であり、死亡・心筋梗塞・脳卒中の有意な減少は示されていない。心臓手術では高血糖と心血管合併症の観察研究上の関連はあるが、非心臓手術の周術期血糖管理の主目的とは区別する。",
+      "riskLevel": "medium",
+      "sourceIds": [
+        "SRC1",
+        "SRC3",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "創感染予防 vs 糖尿病性神経障害予防",
+      "points": "JDS 2024トピックス7が扱う周術期血糖管理の評価対象は感染・死亡・低血糖など数日〜数週間の転帰で、神経障害のような年単位の細小血管合併症の予防は対象ではない。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "血糖管理 vs 深部静脈血栓症予防",
+      "points": "周術期血糖管理の指針が扱うのは感染・高血糖是正・低血糖回避であり、血栓予防策（早期離床・機械的予防・薬物予防）は対象外である。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "HbA1c vs 周術期血糖値",
+      "points": "HbA1cは過去約2〜3か月の平均血糖で、術前評価と層別化に用いる。周術期血糖値は当日の感染リスクと低血糖回避のための即時指標で、目標は140〜180mg/dLが基本。",
+      "riskLevel": "high",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "ストレス高血糖 vs 既存糖尿病の悪化",
+      "points": "手術ストレスによるインスリン抵抗性は非糖尿病者でも生じうる。ただし既存糖尿病があれば基礎の血糖が高く、術前HbA1cの評価が必要になる。どちらも周術期の治療（インスリン）は共通する。",
+      "sourceIds": [
+        "SRC4",
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "絶食時のインスリン vs DPP-4阻害薬（日本の周術期禁忌）",
+      "points": "日本の添付文書とJDS 2024では、DPP-4阻害薬は手術前後が禁忌または推奨されず、インスリンが選択される。海外総説（Duggan 2017）は手術当日の継続を許容する記載があるが、本ファイルでは国内の添付文書とJDS 2024を優先する。",
+      "riskLevel": "high",
+      "sourceIds": [
+        "SRC6",
+        "SRC1",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "スルホニル尿素薬 vs インスリン（絶食下の低血糖）",
+      "points": "スルホニル尿素薬はインスリン分泌を促すため、絶食下で遷延性低血糖を起こしうる。添付文書は手術前後を禁忌とし、インスリン管理を望むと記す。",
+      "riskLevel": "high",
+      "sourceIds": [
+        "SRC7",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "ビグアナイド薬（メトホルミン） vs αグルコシダーゼ阻害薬",
+      "points": "メトホルミンは乳酸アシドーシスを起こしやすく、手術前後が禁忌。αグルコシダーゼ阻害薬は食後過血糖を改善する薬で毎食直前に服用し、効能は食後血糖上昇の抑制である。両者とも手術前後は添付文書上禁忌とされる。",
+      "riskLevel": "high",
+      "sourceIds": [
+        "SRC5",
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "基礎＋補正インスリン vs 補正のみ（スライディングスケール単独）",
+      "points": "非重症の入院患者では基礎を含む計画（basal-bolus）がSSI法より優れ、SSI法の長期使用は推奨されない。",
+      "riskLevel": "high",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "静脈内インスリン vs 皮下インスリン",
+      "points": "重症患者や持続的な変動がある場合は持続静脈内インスリンが最も有効。短時間の手術など安定した症例では皮下の速効型インスリンが用いられる。",
+      "riskLevel": "high",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "中等度目標 vs 厳格な正常化（80〜110mg/dL）",
+      "points": "重症患者での厳格管理は死亡率と低血糖リスクの上昇と関連し、低血糖を避けられる場合に限られる。一方で肝胆膵外科の人工膵臓RCTでは強化群でSSIが少なかったとの報告があり、一律に否定されるものではない。",
+      "riskLevel": "high",
+      "sourceIds": [
+        "SRC1"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "出題期間（第111〜120回、2017〜2026年）の国内の標準として、本ファイルで本文を確認できたのは日本糖尿病学会『糖尿病診療ガイドライン2024』トピックス7（周術期血糖コントロール、2025年刊、SRC1）のみである。2019年版の周術期記述は本文を確認していない。",
+    "2017年のCDC抄録（SRC2）は手術中の血糖目標を200mg/dL未満とし、2016年のWHO（SRC3）は目標値を定めず強化プロトコルを条件付きで推奨する。出題年の出典が異なれば数値も異なるため、数値を問う選択肢は版と推奨元を区別する。",
+    "Duggan 2017総説（SRC4）は内分泌学会とSAMBAの手術中目標を180mg/dL未満とし、CDC抄録の200mg/dL未満と一致しない。",
+    "ADA Standards of Care 2025の本文（SRC1の引用元）は、本ファイル作成時にアクセスできなかった。ADA固有の数値（周術期100〜180mg/dL、SGLT2阻害薬の3〜4日前中止など）は採用せず、JDS 2024の記述で代替した。",
+    "Duggan 2017総説（SRC4）は手術当日のDPP-4阻害薬の継続を許容する記載があり、日本の添付文書（手術前後禁忌）およびJDS 2024（推奨されない）と異なる。",
+    "添付文書の改訂日は、メトホルミン2023年11月改訂（SRC5）、グリメピリド2023年9月改訂（SRC7）、ボグリボース2024年10月改訂（SRC8）。シタグリプチンは掲載版の改訂日を確認していない（SRC6）。他製品・他剤の添付文書は未確認。",
+    "SGLT2阻害薬の術前中止期間は、JDS 2024では術前3日前（SRC1）。海外ガイドラインの記載（3〜4日）とは完全には一致しないため、国内の記載を優先する。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "糖尿病診療ガイドライン2024 トピックス7：周術期血糖コントロール（PDF、pp.519-521）",
+      "url": "https://www.jds.or.jp/uploads/files/publications/gl2024/22.pdf",
+      "publisher": "日本糖尿病学会（南江堂刊）",
+      "kind": "guideline",
+      "points": "周術期目標140〜180mg/dL、術前HbA1c 3か月以内・8%未満の目安、非重症のbasal-bolus優位、重症の持続静注、経口薬（DPP-4・SGLT2・ビグアナイド）の周術期扱い、NICE-SUGARのOR、人工膵臓RCT、CGM非推奨"
+    },
+    {
+      "id": "SRC2",
+      "title": "Centers for Disease Control and Prevention Guideline for the Prevention of Surgical Site Infection, 2017（公式抄録のみ確認）",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28467526/",
+      "publisher": "JAMA Surgery / PubMed（PMID 28467526）",
+      "kind": "guideline",
+      "points": "抄録：手術中は血糖目標200mg/dL未満で血糖管理すべき。本文は未取得"
+    },
+    {
+      "id": "SRC3",
+      "title": "Global guidelines for the prevention of surgical site infection",
+      "url": "https://iris.who.int/handle/10665/250680",
+      "publisher": "World Health Organization（2016）",
+      "kind": "guideline",
+      "points": "4.14：糖尿病の有無を問わず周術期の強化血糖管理プロトコルを条件付きで推奨（低エビデンス）、最適目標は定めない。死亡・脳卒中に差なし"
+    },
+    {
+      "id": "SRC4",
+      "title": "Duggan EW et al. Perioperative Hyperglycemia Management: An Update. Anesthesiology 2017;126:547-560",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5309204/",
+      "publisher": "Anesthesiology / PMC（PMC5309204）",
+      "kind": "review",
+      "points": "好中球機能障害、インスリン抵抗性（術後1日目最大・9〜21日）、手術中目標<180（内分泌学会・SAMBA）、SU薬の手術当日中止、SC速効型の血糖測定間隔、DPP-4の当日継続記載"
+    },
+    {
+      "id": "SRC5",
+      "title": "メトホルミン塩酸塩 添付文書（医療用医薬品。2023年11月改訂）",
+      "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00068524",
+      "publisher": "KEGG MEDICUS（JAPIC添付文書掲載）",
+      "kind": "official",
+      "points": "禁忌：重症感染症・手術前後・重篤な外傷（インスリン管理が望まれる。乳酸アシドーシスを起こしやすい）"
+    },
+    {
+      "id": "SRC6",
+      "title": "シタグリプチン 添付文書（医療用医薬品）",
+      "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00072162",
+      "publisher": "KEGG MEDICUS（JAPIC添付文書掲載）",
+      "kind": "official",
+      "points": "禁忌：重症感染症・手術前後・重篤な外傷（インスリン注射による血糖管理が望まれる）"
+    },
+    {
+      "id": "SRC7",
+      "title": "グリメピリド錠 添付文書（2023年9月改訂）",
+      "url": "https://www.info.pmda.go.jp/go/pdf/180095_3961008F1160_2_13",
+      "publisher": "PMDA（独立行政法人医薬品医療機器総合機構）",
+      "kind": "official",
+      "points": "禁忌：重症感染症・手術前後・重篤な外傷（インスリン管理が望まれる）"
+    },
+    {
+      "id": "SRC8",
+      "title": "ボグリボース 添付文書（医療用医薬品。2024年10月改訂）",
+      "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00071119",
+      "publisher": "KEGG MEDICUS（JAPIC添付文書掲載）",
+      "kind": "official",
+      "points": "効能：食後過血糖の改善。禁忌：重症感染症・手術前後・重篤な外傷（インスリン管理が望まれる）"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11); audit-gap supplement by haiku kbfix",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査。一次本文の確認はJDS 2024トピックス7・WHO 2016・Duggan 2017総説・添付文書4品目に限定。CDC 2017本文・ADA 2025本文・ASCRS 2023・国内SSIガイドライン・JCS 2017は本文未取得のため、これらに依拠する記述は含めていない。人間による検証は未実施。"
+}

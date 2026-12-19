@@ -1,0 +1,195 @@
+{
+  "conceptId": "thoracentesis-technique",
+  "nameJa": "胸腔穿刺の手技",
+  "nameEn": "Thoracentesis Technique",
+  "questionIds": [
+    "medical-120-E-007"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "胸腔穿刺の目的",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "胸腔穿刺は、胸水を採取して感染、悪性腫瘍などの原因を調べる診断的手技であり、症状軽減のための治療的排液にも用いられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "穿刺部位の選択",
+      "statements": [
+        {
+          "id": "C2",
+          "text": "胸水穿刺では、胸部超音波で胸水の位置、深さ、隔壁の有無を確認して安全な穿刺部位を選ぶ。固定的に第9肋間を選ぶのではなく、画像所見と胸水の分布に基づいて決定する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "予定された胸水穿刺では、実際の手技と同じ体位で直前に胸部超音波を行い、穿刺に十分な胸水の深さ、呼吸に伴う肺・横隔膜の移動、周囲臓器を確認して安全な経路を選ぶ。超音波で安全な穿刺部位を確保できない少量または後方に限局した胸水では、穿刺を見送るか再評価する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "穿刺は原則として肋骨の直上から行い、肋間神経血管束の損傷を避ける。穿刺部位は横隔膜に近すぎる位置を避ける。後方では肋間血管が肋骨に覆われないことがあるため、肋骨の直上という条件だけで安全とは判断せず、後方アプローチを避けて安全三角内の側方を優先する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "基本手技",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "無菌操作で皮膚を消毒し、局所麻酔を行う。診断的胸水穿刺では、超音波で測定した深さを目安に局所麻酔針で胸水が引けた深さを実測して胸腔到達を確認してから、胸水吸引用のカニューレを挿入する。共通手順として空気または液体を吸引するという表現は、空気が引けた場合にも診断的胸水穿刺を予定どおり進めてよいという意味ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "皮膚から壁側胸膜までの距離は患者ごとに異なるため、超音波で距離を測定して適切な針の長さを選び、針を深く進めすぎない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "胸水吸引中に胸部圧迫感、疼痛、持続する咳嗽、呼吸困難の悪化などが生じた場合は、手技を中止して再評価する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "診断的胸水採取では小口径針が用いられる。60 mLを超える治療的胸水吸引など、より大きな量の排液では、針単独よりも針に装着したカテーテルを用いる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "第9肋間を穿刺する",
+      "points": "第9肋間という固定部位を選ぶのは誤り。実際の手技と同じ体位で直前に胸部超音波を行い、胸水の深さ、肺・横隔膜の動き、周囲臓器を確認して部位を決定する。安全な部位を確保できない少量・後方限局胸水では見送るか再評価し、横隔膜に近すぎる部位を避ける。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "手技中に咳が生じても急いで進める",
+      "points": "単発の咳嗽だけで一律に中止するという意味ではないが、持続する咳嗽、胸痛、胸部圧迫感、呼吸困難の悪化などがあれば手技を急がず中止して再評価する。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "肋骨下縁に沿って穿刺する",
+      "points": "肋骨下縁には肋間神経血管束が走行するため、損傷を避ける目的で肋骨の直上から穿刺する。ただし後方では血管が肋骨に覆われないことがあり、後方アプローチを避けて安全三角内の側方を優先する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "局所麻酔をしながら胸腔までの距離を確認する",
+      "points": "診断的胸水穿刺では、事前の超音波測定と、局所麻酔針で実際に胸水が引けた深さの確認を区別する。空気が引けた場合は胸水採取の到達確認とはならず、予定どおりカニューレ挿入に進めない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "胸水が吸引されたら穿刺針をさらに5 cm進める",
+      "points": "胸水が吸引された後に一定距離を追加して進める標準手順はない。超音波で測定した深さを基準に針の進み過ぎを避け、診断的穿刺では小口径針、60 mLを超える治療的排液ではカテーテルを用いる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "安全な穿刺部位が確保できない場合や相対的禁忌を無視して穿刺する",
+      "points": "超音波で安全な経路を確保できない少量・後方限局胸水では穿刺を見送るか再評価する。穿刺部位の皮膚感染、患者の協力が得られない状態、凝固異常または抗凝固療法中などは、リスクと必要性を評価して相対的禁忌として扱う。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第111〜120回（2017〜2026年頃）の出題に適用する場合、BTS 2010年版（2010;65 Suppl 2:ii61-76、SRC5）は画像（CXR・超音波・CT）による部位選択、側方の安全三角、肋骨直上、横隔膜近傍の回避、局所麻酔針での胸腔内容確認を既に記載していた。したがって、これらを2017年以降に新しく成立した原則とは扱わない。",
+    "BTS 2023年Clinical Statement（SRC1）では、予定された胸水手技で直前に実施体位で超音波を用い、安全な深さ・肺／横隔膜の動き・周囲臓器を確認することを明確に必須化している。2023年版の『必須』という表現と、2010年版の推奨・手技記載は区別して解釈する。",
+    "今回確認できた日本の公開一次資料は、日本呼吸器学会の患者向けQ&Aであり、胸水部位を超音波で確認して穿刺することを支持する。詳細な安全手技の根拠はBTS 2023年Clinical Statementおよび公式付録に依拠しており、日本の最新正式手技ガイドライン全文の版比較までは確認できていない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "British Thoracic Society Clinical Statement on pleural procedures",
+      "url": "https://thorax.bmj.com/content/78/Suppl_3/s43",
+      "publisher": "British Thoracic Society / Thorax",
+      "kind": "guideline",
+      "points": "胸部超音波の使用、実施体位での安全な穿刺経路確認、胸膜腔までの距離測定、肋骨上縁からの穿刺、後方アプローチを避けた側方の安全三角、持続する咳嗽などでの中止、皮膚感染・協力不能・凝固異常または抗凝固療法中のリスク評価、60 mLを超える治療的吸引でのカテーテル使用を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Pleural Procedures Clinical Statement",
+      "url": "https://www.brit-thoracic.org.uk/clinical-resources/clinical-statements/pleural-procedures/",
+      "publisher": "British Thoracic Society",
+      "kind": "guideline",
+      "points": "2023年版BTS胸膜手技Clinical Statementの公式掲載ページである。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Online Appendix 3: Pleural Aspiration",
+      "url": "https://www.brit-thoracic.org.uk/document-library/clinical-statements/pleural-procedures/online-appendix-3-pleural-procedures-pleural-aspiration/",
+      "publisher": "British Thoracic Society",
+      "kind": "guideline",
+      "points": "胸部画像・超音波による穿刺部位選択、肋骨直上からの穿刺、横隔膜近傍の回避、局所麻酔針による胸腔内容の吸引確認、診断的穿刺での小口径針、治療的排液でのカテーテル使用を支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Q25. 胸部エックス線画像で異常があり、胸水がたまっていると言われました。",
+      "url": "https://www.jrs.or.jp/citizen/faq/q25.html",
+      "publisher": "一般社団法人日本呼吸器学会",
+      "kind": "society",
+      "points": "胸水貯留部位を超音波で確認し、その部位に針を刺して胸水を採取する診断手順を支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Pleural procedures and thoracic ultrasound: British Thoracic Society pleural disease guideline 2010",
+      "url": "https://thorax.bmj.com/content/65/Suppl_2/i61.long",
+      "publisher": "British Thoracic Society / Thorax",
+      "kind": "guideline",
+      "points": "画像（胸部X線、超音波、CT）による穿刺部位選択、側方の安全三角と肋骨直上の優先、横隔膜近傍の回避、局所麻酔針での空気または液体の吸引確認を支持する。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-10",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

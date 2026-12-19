@@ -1,0 +1,519 @@
+{
+  "conceptId": "respiratory-auscultation-findings",
+  "nameJa": "呼吸器聴診所見と疾患の対応",
+  "nameEn": "Respiratory Auscultation Findings",
+  "questionIds": [
+    "medical-113-E-008"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・分類",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "副雑音は、正常呼吸音に加えて聴取される異常な呼吸音であり、連続性副雑音と断続性副雑音に大別される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "連続性副雑音は持続時間が100ミリ秒を超える音楽的な音で、wheezeとstridorが代表である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "断続性副雑音は短く爆発的な音で、cracklesが代表であり、fine cracklesとcoarse cracklesに分けられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "friction rubは吸気と呼気の両相で聴取されるこすれるような粗い音で、炎症を起こした胸膜同士の摩擦で生じる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "正常呼吸音は気管支呼吸音と肺胞呼吸音に分けられ、肺胞呼吸音は吸気時に主に聴取される柔らかい音である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "聴診所見の用語は国や言語でばらつきがあり、欧州呼吸器学会のタスクフォースが用語の標準化を図っている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "stridor",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "stridorは吸気時に主に聴取される単調な音楽性の高い音で、上気道の閉塞を示唆する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "stridorは気管や喉頭の狭窄、腫瘍、喉頭浮腫、異物、クループなどの上気道病変で生じる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "サルコイドーシスの主な病変は両側肺門リンパ節腫脹と肺実質の非乾酪性肉芽腫性炎症であり、典型的な聴診所見はstridorではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "成人のstridorは肺だけを聴診すると見逃されやすく、気管や喉頭の上で聴取すると明瞭になることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "wheeze",
+      "statements": [
+        {
+          "id": "C11",
+          "text": "wheezeは呼気時に主に聴取される音楽性の連続音で、気道の狭窄による気流の乱れで生じる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "喘息は慢性の気道炎症と変動する呼吸器症状を特徴とし、wheezeは喘息の代表的な症状の一つである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "wheezeは喘息以外にも慢性閉塞性肺疾患や心不全、気管支狭窄などでも聴取されるため、喘息に特異的ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "重症の気道閉塞では気流が乏しくなりwheezeが消失して呼吸音が減弱する無音肺となることがあり、wheezeの消失が改善を意味するとは限らない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "friction rub",
+      "statements": [
+        {
+          "id": "C15",
+          "text": "friction rubは吸気と呼気の両相で聴取されるこすれるような粗い音で、炎症を起こした胸膜同士の摩擦で生じる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "結核性胸膜炎では胸膜の炎症により胸膜痛とfriction rubを認めることがあり、胸水貯留とともに聴取されることがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "結核性胸膜炎の胸水は通常リンパ球優位の滲出液であり、診断には胸水検査と組織採取が用いられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "friction rubは胸膜炎の経過により聴取される時期が限られ、胸水が貯留すると聴取されにくくなることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC9"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "fine crackles",
+      "statements": [
+        {
+          "id": "C19",
+          "text": "fine cracklesは吸気終末に聴取される短く高音の断続音で、肺胞や細気道の開放に伴い生じるとされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "特発性肺線維症を含む間質性肺炎では、両側肺底部に吸気性のfine cracklesが聴取されることが診断の手がかりとなる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "両側性のベルクロ様cracklesは線維化性間質性肺疾患を予測し、148例の検討で通常型間質性肺炎パターンとの関連が最も強かった。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "fine cracklesはベルクロを引き剥がす音に似ることからベルクロcracklesとも呼ばれ、間質性肺炎の代表的な聴診所見である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "ベルクロ様cracklesがあっても線維化がない場合があり、聴診所見だけで間質性肺炎を確定することはできない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "coarse crackles",
+      "statements": [
+        {
+          "id": "C24",
+          "text": "coarse cracklesは吸気の早期から聴取される低音で粗い断続音で、気道内の分泌物や液体の存在を反映する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "細菌性肺炎では肺胞への滲出液の貯留と気道分泌物の増加によりcoarse cracklesが聴取される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "coarse cracklesは肺炎のほか気管支拡張症や肺水腫でも聴取され、疾患に特異的ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "細菌性肺炎の診断は聴診所見だけで行わず、症状と身体所見に加えて画像検査で確認する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "cracklesは咳嗽や体位変換で変化することがあり、聴診のタイミングや部位により聴取され方が異なる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pitfalls",
+      "title": "鑑別・注意点",
+      "statements": [
+        {
+          "id": "C29",
+          "text": "気管性のwheezeは上気道閉塞による音が肺野で聴取されるもので、喘息のwheezeと誤認されやすいため、頸部での聴診が鑑別に役立つ。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "サルコイドーシスでは肺門リンパ節腫脹が主体で呼吸音の異常が乏しいことも多く、stridorを主所見とする疾患ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "fine cracklesとcoarse cracklesの区別は音の高さと聴取される呼吸相でつけ、間質性肺炎と細菌性肺炎の鑑別の一助となる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "聴診所見は観察者間でばらつきがあり、診断は聴診所見単独ではなく症状、画像検査、検査所見を総合して行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "stridorは吸気時に主に聴取される単調な音楽性の高い音で、上気道の狭窄を示唆する。wheezeは呼気時に主に聴取される音楽性の音で、下気道の狭窄を示唆する。聴取される呼吸相と音の高さが異なり、発生部位も異なる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "stridorとwheeze"
+    },
+    {
+      "points": "fine cracklesは吸気終末に聴取される短く高音の断続音で、肺胞や細気道の開放に伴う音である。coarse cracklesは吸気早期から聴取される低音で粗い断続音で、気道内の分泌物や液体を反映する。音の高さ、粗さ、聴取される呼吸相が異なる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "fine cracklesとcoarse crackles"
+    },
+    {
+      "points": "cracklesは短く爆発的な断続音であり、wheezesは持続する音楽性の連続音である。cracklesは肺胞や気道内の液体や開放現象を、wheezesは気道狭窄による気流の乱れを反映する。聴診上の性状が全く異なる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "cracklesとwheezes"
+    },
+    {
+      "points": "friction rubは吸気と呼気の両相で聴取されるこすれるような粗い音で、炎症を起こした胸膜同士の摩擦で生じる。cracklesは吸気時に主に聴取される断続音で、肺胞や気道内の現象を反映する。発生部位が胸膜か肺実質・気道かで異なる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC9"
+      ],
+      "topic": "friction rubとcrackles"
+    },
+    {
+      "points": "間質性肺炎では両側肺底部のfine cracklesが吸気終末に聴取され、ベルクロ様の音として知られる。細菌性肺炎では肺胞への滲出液貯留によりcoarse cracklesが聴取される。cracklesの性状の違いが両疾患の鑑別の一助となる。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5",
+        "SRC6"
+      ],
+      "topic": "間質性肺炎のfine cracklesと細菌性肺炎のcoarse crackles"
+    },
+    {
+      "points": "喘息のwheezeは下気道の狭窄による呼気性の音楽音である。stridorは上気道閉塞による吸気性の音で、肺野で聴取されると喘息のwheezeと誤認されやすい。頸部や気管上で聴診するとstridorは明瞭になり、鑑別に役立つ。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "喘息のwheezeと上気道閉塞のstridorの誤認"
+    },
+    {
+      "points": "喘息のwheezeは変動する気道炎症と呼気気流制限に伴い、夜間や早朝に悪化しやすい。慢性閉塞性肺疾患のwheezeは持続的な気流制限に伴い、喫煙歴や進行性の呼吸困難を伴うことが多い。wheezeだけでは両者を区別できず、病歴と呼吸機能検査で鑑別する。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "喘息のwheezeと慢性閉塞性肺疾患のwheeze"
+    },
+    {
+      "points": "胸膜のfriction rubは呼吸に伴い胸膜同士がこすれて生じる音で、胸膜炎で聴取される。心膜のfriction rubは心拍に伴い心膜同士がこすれて生じる音で、心膜炎で聴取される。呼吸相に同期するか心拍に同期するかで区別する。",
+      "sourceIds": [
+        "SRC2",
+        "SRC9"
+      ],
+      "topic": "胸膜friction rubと心膜friction rub"
+    },
+    {
+      "points": "気管支呼吸音は吸気と呼気の振幅がほぼ等しい管状の呼吸音で、肺の含気低下や肺実質の凝固で聴取される。cracklesはそれに重なる断続性の副雑音である。気管支呼吸音は呼吸音そのものの性状の変化であり、cracklesは呼吸音に付加される音である。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "気管支呼吸音とcrackles"
+    },
+    {
+      "points": "小児のクループでは喉頭の浮腫により吸気性stridorが明瞭に聴取される。成人のstridorは気管や喉頭の狭窄や腫瘍によることが多く、肺だけの聴診では見逃されやすい。いずれも上気道閉塞の徴候であり、下気道疾患のwheezeとは異なる。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "クループのstridorと成人のstridor"
+    },
+    {
+      "points": "間質性肺炎のfine cracklesは両側肺底部に吸気終末に聴取され、乾性咳嗽と労作時呼吸困難を伴う。心不全のcracklesは肺うっ血によるもので、両側肺底部に聴取されるが、起坐呼吸や下腿浮腫などの心不全徴候を伴う。聴診所見だけでは区別できず、病歴と画像検査で鑑別する。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "間質性肺炎のfine cracklesと心不全のcrackles"
+    },
+    {
+      "points": "細菌性肺炎のcoarse cracklesは肺胞への滲出液貯留により生じ、発熱や膿性痰を伴う。肺水腫のcracklesは肺胞への漏出液貯留により生じ、起坐呼吸や泡沫状痰を伴う。cracklesの性状は似ることがあり、病歴と画像検査で鑑別する。",
+      "sourceIds": [
+        "SRC2",
+        "SRC6"
+      ],
+      "topic": "細菌性肺炎のcoarse cracklesと肺水腫のcrackles"
+    },
+    {
+      "points": "サルコイドーシスは両側肺門リンパ節腫脹と肺実質の肉芽腫性病変が主体で、呼吸音の異常が乏しいことも多い。間質性肺炎では両側肺底部のfine cracklesが特徴的である。両者はともに間質性陰影を呈しうるが、聴診所見の現れ方が異なる。",
+      "sourceIds": [
+        "SRC4",
+        "SRC8"
+      ],
+      "topic": "サルコイドーシスと間質性肺炎の聴診所見"
+    },
+    {
+      "points": "無音肺は重症の気道閉塞で気流が乏しくなり、wheezeが消失して呼吸音が減弱した状態である。wheezeが聴取される状態よりも重症であり、wheezeの消失が改善を意味するとは限らない。呼吸音の減弱と呼吸困難の程度を合わせて評価する。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "無音肺とwheeze"
+    }
+  ],
+  "eraConsiderations": [
+    "第113回医師国家試験（2019年2月）出題時、聴診所見と呼吸器疾患の対応は本KBの内容のとおりであり、出題時点から変わっていない。",
+    "欧州呼吸器学会の肺音命名法の標準化報告は2016年、喘息の国際戦略報告は2025年、特発性肺線維症の診療ガイドラインは2022年のものであるが、いずれも本問の正答に影響しない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Towards the standardisation of lung sound nomenclature",
+      "url": "https://publications.ersnet.org/content/erj/47/3/724",
+      "publisher": "European Respiratory Society / European Respiratory Journal",
+      "kind": "guideline",
+      "points": "Pasterkampら、Eur Respir J 2016;47(3):724-732、doi:10.1183/13993003.01132-2015。欧州呼吸器学会タスクフォースによる肺音命名法の標準化報告。副雑音を連続性（wheeze、stridorなど）と断続性（crackles）に分け、cracklesをfineとcoarseに分類する用語体系を示す。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Fundamentals of Lung Auscultation",
+      "url": "https://www.nejm.org/doi/full/10.1056/NEJMra1302901",
+      "publisher": "New England Journal of Medicine",
+      "kind": "review",
+      "points": "Bohadanaら、N Engl J Med 2014;370:744-751、doi:10.1056/NEJMra1302901。肺聴診の基礎の総説。stridorは上気道閉塞による音楽性の音、wheezeは下気道狭窄による呼気性の音楽音、cracklesはfineとcoarseに分かれること、気管性wheezeと喘息のwheezeの誤認、重症閉塞での無音肺を扱う。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Global Initiative for Asthma Strategy 2025: executive summary",
+      "url": "https://doi.org/10.1016/S2213-2600(25)00242-5",
+      "publisher": "Global Initiative for Asthma / The Lancet Respiratory Medicine",
+      "kind": "guideline",
+      "points": "Reddelら、Global Initiative for Asthma Strategy 2025: executive summary、Lancet Respir Med 2025、doi:10.1016/S2213-2600(25)00242-5。GINA 2025戦略報告の要約。喘息は慢性の気道炎症を特徴とし、wheeze、息切れ、胸部圧迫感、咳嗽などの変動する呼吸器症状と変動する呼気気流制限で定義される。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Idiopathic Pulmonary Fibrosis (an Update) and Progressive Pulmonary Fibrosis in Adults: An Official ATS/ERS/JRS/ALAT Clinical Practice Guideline",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9851481/",
+      "publisher": "American Thoracic Society / American Journal of Respiratory and Critical Care Medicine",
+      "kind": "guideline",
+      "points": "Raghuら、Am J Respir Crit Care Med 2022;205(9):e18-e47、doi:10.1164/rccm.202202-0399ST。ATS/ERS/JRS/ALATによる特発性肺線維症の診療ガイドライン。特発性肺線維症が臨床的に疑われる定義に、両側肺底吸気性crackles、60歳超、両側性の肺線維化パターンを含む。"
+    },
+    {
+      "id": "SRC5",
+      "title": "\"Velcro-type\" crackles predict specific radiologic features of fibrotic interstitial lung disease",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6006991/",
+      "publisher": "BMC Pulmonary Medicine",
+      "kind": "primary",
+      "points": "Sgallaら、BMC Pulm Med 2018;18:103、doi:10.1186/s12890-018-0670-0、PMID 29914454。148例の検討。両側性ベルクロ様cracklesは高分解能CT上の線維化性間質性肺疾患を予測し（OR 13.46、95% CI 5.85-30.96）、通常型間質性肺炎パターンとの関連が最も強かった（OR 19.8、95% CI 5.28-74.25）。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Diagnosis and Treatment of Adults with Community-acquired Pneumonia. An Official Clinical Practice Guideline of the American Thoracic Society and Infectious Diseases Society of America",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6812437/",
+      "publisher": "American Thoracic Society / Infectious Diseases Society of America",
+      "kind": "guideline",
+      "points": "Metlayら、Am J Respir Crit Care Med 2019;200(7):e45-e67、doi:10.1164/rccm.201908-1581ST、PMID 31573350。ATS/IDSAによる成人の市中肺炎の診断と治療の公式診療ガイドライン。臨床所見と画像所見による市中肺炎の診断、重症度評価、経験的抗菌薬治療の推奨を扱う。"
+    },
+    {
+      "id": "SRC7",
+      "title": "British Thoracic Society Guideline for pleural disease",
+      "url": "https://thorax.bmj.com/content/thoraxjnl/78/11/1143.full.pdf",
+      "publisher": "British Thoracic Society / Thorax",
+      "kind": "guideline",
+      "points": "Robertsら、Thorax 2023;78:1143-1156、doi:10.1136/thorax-2023-220304。英国胸部学会による胸膜疾患ガイドライン。原因不明の片側胸水、胸膜感染症、胸膜悪性腫瘍の診断と管理を扱い、結核性胸膜滲出液の診断に胸水アデノシンデアミナーゼ検査や組織採取を用いることを推奨する。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Diagnosis and Detection of Sarcoidosis. An Official American Thoracic Society Clinical Practice Guideline",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7159433/",
+      "publisher": "American Thoracic Society / American Journal of Respiratory and Critical Care Medicine",
+      "kind": "guideline",
+      "points": "Crouserら、Am J Respir Crit Care Med 2020;201(8):e26-e51、doi:10.1164/rccm.202002-0251ST、PMID 32293205。米国胸部学会によるサルコイドーシスの診断と検出の公式診療ガイドライン。診断は適合する臨床像、非乾酪性肉芽腫性炎症の確認、他の肉芽腫性疾患の除外の3基準に基づき、肺病変は両側肺門リンパ節腫脹と肺実質病変が主体である。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Pleural Tuberculosis",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0011502906001040",
+      "publisher": "Clinics in Chest Medicine / Elsevier",
+      "kind": "review",
+      "points": "Pleural Tuberculosis、Clinics in Chest Medicine。結核性胸膜炎の総説。臨床像として咳嗽、胸膜痛、呼吸困難、全身症状を挙げ、身体所見としてpleural friction rub、打診上の濁音、呼吸音の減弱を認めることがあると記載する。胸水は通常リンパ球優位の滲出液である。"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

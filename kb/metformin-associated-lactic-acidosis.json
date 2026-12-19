@@ -1,0 +1,566 @@
+{
+  "conceptId": "metformin-associated-lactic-acidosis",
+  "nameJa": "メトホルミン関連乳酸アシドーシス",
+  "nameEn": "Metformin-Associated Lactic Acidosis",
+  "questionIds": [
+    "medical-112-A-057",
+    "medical-117-D-019"
+  ],
+  "sections": [
+    {
+      "type": "definition_epidemiology",
+      "title": "定義・疫学",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "メトホルミン関連乳酸アシドーシス（MALA）は、メトホルミン服用中に乳酸高値と代謝性アシドーシスを来すまれだが致死的な病態である。FDA添付文書は、乳酸＞5 mmol/L、ケトン尿・ケトン血症を欠くアニオンギャップ開大性アシドーシス、メトホルミン血中濃度が概ね5 mcg/mL超を特徴として記載し、死亡・低体温・低血圧・難治性徐脈が報告されていると記す。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "通常用量の長期服用中に腎機能悪化・脱水・低酸素・肝障害・過度の飲酒などの誘因が重なって蓄積する型と、大量服薬（過量服薬）そのものが主因となる型とに分けて論じられる。境界は曖昧である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "日本の症例検討では、乳酸アシドーシスの報告例の多くが添付文書の禁忌・慎重投与事項に違反していた一方、投与量や投与期間に一定の傾向はなく、低用量の症例や投与開始直後・数年後に発現した症例も報告されている。用量や期間だけで否定しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "初期症状は倦怠感・筋肉痛・呼吸困難感・傾眠・腹痛など非特異的で、進行すると低血圧・難治性徐脈・意識障害・死亡に至りうる。低体温も報告されている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "precipitants_pathophysiology",
+      "title": "誘因・病態",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "メトホルミンは腎から未変化体のまま排泄されるため、腎機能障害（急性腎障害を含む）では血中濃度が上がり、乳酸アシドーシスのリスクが高まる。急な悪化（例：Cr 1.2→2.0 mg/dL）は、慢性の数値そのものより危険信号となる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "機序は単一でなく、ミトコンドリア呼吸鎖複合体Iの阻害による嫌気的代謝の亢進、肝での糖新生（乳酸→ピルビン酸→グルコース）の抑制による乳酸クリアランス低下、腸管での乳酸産生増加などが関与すると考えられている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "過度のアルコール摂取は肝での乳酸代謝能を低下させ、脱水も来しうるため、メトホルミン服用中の重要な誘因である。添付文書では過度のアルコール摂取の患者は禁忌で、併用禁忌にも挙げられている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "その他の誘因・リスク因子は、腎機能障害、肝機能障害、心不全・心筋梗塞・肺塞栓など低酸素を伴いやすい状態、重症感染症、手術前後や重篤な外傷、脱水（下痢・嘔吐・経口摂取困難、利尿薬やSGLT2阻害薬併用を含む）、75歳以上を含む高齢、ヨード造影剤検査である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "ショック・敗血症・心不全・肝硬変などの組織低灌流や乳酸産生を増やす背景が重なると乳酸アシドーシスが起こりやすく、実際の症例ではビグアナイド薬とこれらの背景因子が併存することが多い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical_features",
+      "title": "臨床像",
+      "statements": [
+        {
+          "id": "C10",
+          "text": "典型的には、ビグアナイド薬服用中に飲酒・脱水・腎機能悪化を背景として意識障害で搬入される。頻呼吸や呼吸困難感は初期の非特異的症状として挙げられており、頻呼吸があるからといって呼吸性の一次病態とは読まない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "血圧は初期には保たれることもあるが、進行すると低血圧・ショックを来す。低体温を伴うこともある。バイタルが一見保たれていることで否定できない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "脱水と腎機能悪化は誘因の同定に重要で、eGFR・電解質・尿素窒素を合わせて評価する。飲酒歴は誘因の裏づけにはなるが、診断の決め手ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "MALAはケトン尿・ケトン血症を欠くアニオンギャップ開大性代謝性アシドーシスとして特徴づけられるため、血糖が正常・軽度高値であることは病態を否定しない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "laboratory",
+      "title": "検査所見",
+      "statements": [
+        {
+          "id": "C14",
+          "text": "確認すべき第一の検査は血中乳酸（血液ガスと併せてpH・HCO3-）である。乳酸＞5 mmol/L、pH＜7.35、アニオンギャップ開大、乳酸/ピルビン酸比上昇がMALAの特徴とされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "アニオンギャップは、乳酸などの代謝性陰イオンが増えると開大し、重炭酸が消費される。Na 138・Cl 94のようにNa－Cl差が開いている所見はその手がかりに過ぎず、HCO3-の測定で確定する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "ケトン体は通常陰性で、ケトン尿・ケトン血症を欠くアニオンギャップアシドーシスがFDA添付文書の特徴である。尿ケトン陰性はDKAやアルコール性ケトアシドーシスとの鑑別材料になるが、アルコール性ケトアシドーシスでは主要ケトン体がβ-ヒドロキシ酪酸であるため、尿ケトン体の結果だけで除外しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "腎機能（eGFR）、電解質、血糖、肝機能を同時に評価し、誘因（急性腎障害・脱水・肝障害）と重症度を把握する。メトホルミン血中濃度の測定可能時期は施設により異なるため、診断の前提にしない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "メトホルミンは単独では低血糖を起こしにくく、DPP-4阻害薬も血糖依存的にインスリン分泌を促すため固有の低血糖リスクは低い。ただしSU薬・インスリンと併用すると低血糖リスクは増す。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC2",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "呼気のアセトン臭はケトン体増加を示す所見で、MALAはケトン尿・ケトン血症を欠くため、この所見を前提にしない。アセトン臭が前面にあればDKAやアルコール性ケトアシドーシスを考える。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis_differential",
+      "title": "診断・鑑別",
+      "statements": [
+        {
+          "id": "C20",
+          "text": "診断は、ビグアナイド薬服用歴＋誘因（飲酒・脱水・腎機能悪化等）＋意識障害・頻呼吸＋乳酸高値とアニオンギャップ開大性代謝性アシドーシスの組み合わせによる臨床診断である。乳酸アシドーシスの疑いが大きい場合は、乳酸の測定結果を待たずに適切な処置を行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "糖尿病性ケトアシドーシス（DKA）はインスリン欠乏による高血糖・ケトン体陽性が中心で、治療はインスリンと輸液である。MALAはケトン体陰性で乳酸が主役であり、血糖が高値とは限らない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "アルコール性ケトアシドーシスは大量飲酒と栄養不良・嘔吐の後に、β-ヒドロキシ酪酸主体のケトン体増加によるアニオンギャップ開大アシドーシスを来す。飲酒歴が共通するため、鑑別の鍵はケトン体と乳酸のどちらが主かであり、両者が併存することもある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "血中アルコール濃度は飲酒歴の裏づけにはなっても、乳酸アシドーシスの有無を判定しない。飲酒が誘因となった乳酸アシドーシスの有無を、乳酸と血液ガスで確認する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "血清浸透圧・浸透圧ギャップはメタノールやエチレングリコールなど中毒性アルコールで有用で、アニオンギャップと浸透圧ギャップの両方が手がかりになるが、採血時期により片方が欠けることがある。ビグアナイド薬と飲酒の文脈ではまず乳酸を確認する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "SU薬を併用する患者では、飲酒によって肝糖新生が抑えられ低血糖が遷延しうる。SU薬併用の有無と血糖測定を先に行い、意識障害の原因として低血糖を除外する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC11",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "FDA添付文書がMALAの検査異常として挙げる項目（乳酸・アニオンギャップ・乳酸/ピルビン酸比・メトホルミン濃度）にインスリンは含まれない。低血糖の有無は血糖測定で判定し、インスリン値は本症の診断項目として扱わない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment_prevention",
+      "title": "治療・予防",
+      "statements": [
+        {
+          "id": "C27",
+          "text": "疑ったら直ちにメトホルミンを中止し、入院のうえで呼吸・循環の支持療法、輸液による灌流と腎機能の回復、誘因（感染・脱水・低酸素等）の治療を行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "EXTRIPの推奨では、乳酸＞20 mmol/L、pH≦7.0、ショック、標準治療（支持療法・炭酸水素ナトリウム等）の不成功、意識障害の低下が体外治療の適応とされる。乳酸15〜20 mmol/L・pH 7.0〜7.1では体外治療が提案され、腎機能障害・ショック・意識障害・肝不全があると閾値は下がる（PMC版の表で確認）。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "体外治療は乳酸＜3 mmol/LかつpH＞7.35になるまで継続し、その後も再上昇がないか密に監視する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "体外治療の方法としては血液透析とCVVHが用いられており、どちらを選ぶかは施設の体制による。炭酸水素ナトリウムは標準治療の一つだが、体外治療の適応がある重症例では代替にならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "予防として、eGFR＜30では禁忌で、eGFR 30〜45では開始は推奨されず、継続は治療上の有益性が危険性を上回る場合にのみ行う。用量も腎機能に応じて調整し、1日最高投与量の目安はeGFR 45〜60で1500 mg、30〜45で750 mgとされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "シックデイ（発熱・下痢・嘔吐・食事摂取不良で脱水が懸念される時）は服薬をいったん中止して主治医に相談するよう指導し、ヨード造影剤検査ではeGFR 30〜60の患者で検査前後に中止して48時間後に腎機能を再評価して再開する。過度の飲酒を避ける指導も必須である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "メトホルミン使用中にeGFRが45未満へ低下した場合は治療継続の利益と危険性を評価し、30未満では禁忌として中止する。定期的なeGFR確認は少なくとも年1回で、高齢者などではより頻回に行う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC12"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "MALAは通常用量の服用中に腎機能悪化・脱水・飲酒などの誘因が重なって蓄積する型、MILAは大量服薬が主因となる型。どちらも乳酸＞5 mmol/L・pH低下を示しうるが、誘因の検索と除去は前者で特に重要。",
+      "sourceIds": [
+        "SRC6",
+        "SRC1"
+      ],
+      "topic": "MALA vs MILA（大量服薬）"
+    },
+    {
+      "points": "DKAは高血糖＋ケトン体陽性＋アニオンギャップ開大で、治療はインスリンと輸液が柱。MALAはケトン尿・ケトン血症を欠くアニオンギャップ開大アシドーシスで、乳酸が主役。薬剤中止と支持療法が柱。",
+      "sourceIds": [
+        "SRC3",
+        "SRC7"
+      ],
+      "topic": "MALA vs 糖尿病性ケトアシドーシス（DKA）"
+    },
+    {
+      "points": "どちらも飲酒が関与しアニオンギャップが開大しうるが、アルコール性ケトアシドーシスはβ-ヒドロキシ酪酸主体のケトン体増加、MALAは乳酸主体でケトン体は陰性（SRC3）。両者が併存することもあるため、乳酸とケトン体の両方を測る。",
+      "sourceIds": [
+        "SRC7",
+        "SRC3"
+      ],
+      "topic": "MALA vs アルコール性ケトアシドーシス"
+    },
+    {
+      "points": "ショック・敗血症・心不全・肝硬変など、組織低灌流や乳酸産生を増やす背景がある場合は、それ自体を乳酸アシドーシスの原因として検索する。ビグアナイド薬があっても感染やショックの検索を省略しない。",
+      "sourceIds": [
+        "SRC6",
+        "SRC2"
+      ],
+      "topic": "低灌流・感染など背景因子の併存"
+    },
+    {
+      "points": "AGを伴う代謝性アシドーシスは乳酸蓄積によるMALAの本態。頻呼吸・呼吸困難感は症状として挙がるが、PaCO2上昇が一次変化の呼吸性アシドーシスとは一次変化が異なる。判定はpH・PaCO2・HCO3-とAGを合わせて行う。",
+      "sourceIds": [
+        "SRC3",
+        "SRC2"
+      ],
+      "topic": "代謝性アシドーシス vs 呼吸性アシドーシス"
+    },
+    {
+      "points": "MALAは乳酸蓄積でHCO3-が消費されるアシドーシス側。Cl低値だけを見てアルカローシスと決めず、pH・HCO3-・アニオンギャップで判定する。",
+      "sourceIds": [
+        "SRC3",
+        "SRC9"
+      ],
+      "topic": "代謝性アシドーシス vs 代謝性アルカローシス"
+    },
+    {
+      "points": "乳酸・ケトン体・中毒性アルコールの代謝物が蓄積するとアニオンギャップが開大する。Na－Cl差の開きはその手がかりに過ぎず、HCO3-（血液ガス）と合わせて判定する。",
+      "sourceIds": [
+        "SRC9",
+        "SRC3"
+      ],
+      "topic": "アニオンギャップ開大 vs 非開大"
+    },
+    {
+      "points": "ビグアナイド薬＋飲酒・腎機能悪化の文脈では乳酸が第一。ケトン体はDKA・アルコール性ケトアシドーシスの鑑別に重要だが、乳酸を測らずにケトン体だけで病態を掴まない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC7"
+      ],
+      "topic": "乳酸 vs ケトン体の優先順位"
+    },
+    {
+      "points": "血中アルコール濃度は飲酒歴の裏づけにはなるが、乳酸アシドーシスの有無を判定しない。飲酒は誘因として読み、乳酸と血液ガスで二次的病態を確認する。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "血中アルコール vs 乳酸"
+    },
+    {
+      "points": "メタノール・エチレングリコールなど中毒性アルコールでは、浸透圧ギャップとアニオンギャップの両方が手がかりになるが、採血時期によりどちらかが欠けることがある。MALAでまず見るのは乳酸とアニオンギャップ。",
+      "sourceIds": [
+        "SRC9"
+      ],
+      "topic": "浸透圧ギャップ vs アニオンギャップ"
+    },
+    {
+      "points": "SU薬・インスリンは低血糖が主作用の延長。メトホルミンとDPP-4阻害薬は単独では低血糖を起こしにくいが、SU薬・インスリンと併用すると低血糖が増える。SU薬併用の患者が飲酒すると、糖新生抑制により低血糖が遷延しうる。",
+      "sourceIds": [
+        "SRC3",
+        "SRC2",
+        "SRC8",
+        "SRC11"
+      ],
+      "topic": "低血糖を起こす薬 vs 起こしにくい薬（併用・飲酒の例外）"
+    },
+    {
+      "points": "eGFR＜30は禁忌で中止。30〜45は新規開始を推奨せず、継続は治療上の有益性が危険性を上回る場合に限る。30〜60では造影剤検査前後に中止し、48時間後に腎機能を再評価して再開する。『45未満は全て禁忌』でも『30以上なら安全』でもない。",
+      "riskLevel": "high",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC12"
+      ],
+      "topic": "eGFRの閾値：開始・継続・禁忌"
+    },
+    {
+      "points": "透析はメトホルミンと乳酸を除去しうる（メトホルミンは中等度に透析可能）。炭酸水素ナトリウムはpHを一時的に上げるだけで、EXTRIP適応を満たす重症例で透析の代替にしない。",
+      "riskLevel": "high",
+      "sourceIds": [
+        "SRC4",
+        "SRC5"
+      ],
+      "topic": "血液透析 vs 炭酸水素ナトリウム"
+    },
+    {
+      "points": "体外治療の方法としてはHDとCVVHが用いられている。EXTRIPは体外治療の適応と終了基準（乳酸＜3 mmol/LかつpH＞7.35）を示す。どの方法を選ぶかは施設の体制に応じて決める。",
+      "riskLevel": "high",
+      "sourceIds": [
+        "SRC4",
+        "SRC5"
+      ],
+      "topic": "間欠的血液透析 vs 持続的腎代替療法"
+    }
+  ],
+  "eraConsiderations": [
+    "第112回（2018年）・第117回（2023年）の時点で、EXTRIP（2015年、SRC4）の体外治療推奨は既に公表されていた。ただしEXTRIPの推奨は症例報告中心でエビデンスの質は非常に低いと明記されている（SRC4抄録）。",
+    "腎機能評価は、2016年4月のFDAによる安全性通知を受けてクレアチニンからeGFRへ移行した（SRC12）。国内では2016年5月12日改訂（添付文書と日本糖尿病学会Recommendation）、2019年8月5日改訂と経過した（SRC1の改訂履歴）。第112回時点は移行期にあたる。2016年改訂版Recommendationの本文は未取得で、2016年時点の添付文書の版も取得していない。",
+    "2019年の国内添付文書改訂で、eGFR＜30の禁忌とeGFR 30〜45での開始非推奨が明確化された（SRC12）。現行の添付文書（SRC2、2023年11月版）はこの枠組みを維持している。",
+    "2020年3月18日付のRecommendation改訂版が存在する（公式PDFのURLは到達可能、本文は未取得）。75歳以上の高齢者に対する慎重な判断が強調されたとする二次情報があるが、本文で未確認。",
+    "（出典未確認）SGLT2阻害薬による正常血糖ケトアシドーシスは111〜120回の期間に鑑別へ加わったが、本2題の文脈（ビグアナイド薬・飲酒・腎機能悪化・ケトン体陰性）では乳酸アシドーシスが主眼であり、答えは変わらない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "メトホルミンの適正使用に関するRecommendation（2019年8月5日改訂）",
+      "url": "https://www.nittokyo.or.jp/uploads/files/recommendation_metformin_190805.pdf",
+      "publisher": "日本糖尿病学会（ビグアナイド薬の適正使用に関する委員会）",
+      "kind": "society",
+      "points": "eGFR＜30禁忌、30〜45は有益性が危険性を上回る場合のみ投与、脱水・シックデイ・過度の飲酒は禁忌、造影剤検査後48時間の再評価、低用量・投与開始直後・数年後の発現報告、2012〜2019の改訂履歴"
+    },
+    {
+      "id": "SRC2",
+      "title": "メトグルコ錠250mg・500mg 添付文書（2023年11月改訂）",
+      "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00061908",
+      "publisher": "KEGG（JAPIC添付文書掲載、住友ファーマ）",
+      "kind": "official",
+      "points": "重篤な乳酸アシドーシスの警告、eGFR＜30・過度のアルコール摂取者・脱水・低酸素状態が禁忌、アルコールで肝の乳酸代謝能低下、SU薬併用で低血糖リスク増加、乳酸アシドーシス疑いは乳酸測定を待たず処置、1日最高投与量の目安"
+    },
+    {
+      "id": "SRC3",
+      "title": "Metformin hydrochloride tablets Prescribing Information (Boxed Warning: Lactic Acidosis)",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fb296500-55cb-45ce-be0c-59aa2e3d4624",
+      "publisher": "DailyMed / FDA",
+      "kind": "official",
+      "points": "乳酸＞5 mmol/L・ケトン尿/ケトン血症を欠くアニオンギャップ開大、乳酸/ピルビン酸比、メトホルミン濃度＞5 mcg/mL、非特異的初期症状・低体温・低血圧・徐脈、危険因子、SU薬・インスリン併用での低血糖、即時中止と透析"
+    },
+    {
+      "id": "SRC4",
+      "title": "Calello DP et al. Extracorporeal Treatment for Metformin Poisoning: Systematic Review and Recommendations From the Extracorporeal Treatments in Poisoning Workgroup. Crit Care Med 2015",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25860205/",
+      "publisher": "PubMed（Critical Care Medicine 2015;43:1716-1730）",
+      "kind": "guideline",
+      "points": "EXTRIP推奨の抄録：乳酸＞20 mmol/L・pH≦7.0・ショック・標準治療不成功で体外治療を推奨、意識障害低下（2D）、終了は乳酸＜3 mmol/LかつpH＞7.35、メトホルミンは中等度に透析可能、根拠は症例報告中心で質が非常に低い"
+    },
+    {
+      "id": "SRC5",
+      "title": "van Berlo-van de Laar IRF et al. Extracorporeal treatment of metformin-associated lactic acidosis in clinical practice: a retrospective cohort study",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7239820/",
+      "publisher": "PMC（Neth J Crit Care 2020）",
+      "kind": "primary",
+      "points": "MALAの定義（pH＜7.35かつ乳酸＞5 mmol/L）、EXTRIP基準表（乳酸＞20・pH≦7.0で推奨、乳酸15〜20・pH 7.0〜7.1で提案、閾値を下げる因子：腎機能障害・ショック・意識障害・肝不全）、体外治療にCVVH・HD両方が用いられた"
+    },
+    {
+      "id": "SRC6",
+      "title": "Metformin-associated lactic acidosis: reinforcing learning points. BMJ Case Rep 2020;13:e235608",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7470503/",
+      "publisher": "BMJ Case Reports / PMC",
+      "kind": "review",
+      "points": "複合体I阻害・肝糖新生抑制・腸管での乳酸産生、大量服薬例（MALAと過量服薬の区別）、低灌流・敗血症・心不全・肝硬変などの背景"
+    },
+    {
+      "id": "SRC7",
+      "title": "Nurulamin MN et al. Alcoholic ketoacidosis: a case report and review of the literature. Oxf Med Case Reports 2016",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4776050/",
+      "publisher": "Oxford University Press / PMC",
+      "kind": "review",
+      "points": "アルコール性ケトアシドーシスでβ-ヒドロキシ酪酸が主要ケトン体、高AGはAKAを示唆、DKAとの鑑別、DKA治療に伴う低血糖事例"
+    },
+    {
+      "id": "SRC8",
+      "title": "Clinical Use of DPP-4 Inhibitors. Front Endocrinol 2019;10:389",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6593043/",
+      "publisher": "Frontiers in Endocrinology / PMC",
+      "kind": "review",
+      "points": "DPP-4阻害薬は血糖依存的にGLP-1を介してインスリン分泌を促し、固有の低血糖リスクがない"
+    },
+    {
+      "id": "SRC9",
+      "title": "Kraut JA et al. Toxic alcohol ingestions: clinical features, diagnosis, and management. Clin J Am Soc Nephrol 2008",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18045860/",
+      "publisher": "PubMed（Clin J Am Soc Nephrol 2008;3:208-225）",
+      "kind": "review",
+      "points": "中毒性アルコールとアルコール性ケトアシドーシスでAGと浸透圧ギャップの両方が生じうる、代謝物蓄積でAG上昇・重炭酸低下、どちらかが欠けることがある"
+    },
+    {
+      "id": "SRC10",
+      "title": "eGFR推算式（クレアチニンとeGFRの関係）を示す厚生労働省審議会資料（PDF）",
+      "url": "https://www.mhlw.go.jp/stf/shingi/2r98520000023zzr-att/2r98520000024047.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "日本人向けeGFR推算式：eGFR＝194×Cr^-1.094×年齢^-0.287（女性は×0.739）"
+    },
+    {
+      "id": "SRC11",
+      "title": "Kalaria et al. Literature review: drug and alcohol-induced hypoglycaemia. J Lab Precis Med 2021",
+      "url": "https://jlpm.amegroups.org/article/view/6405/html",
+      "publisher": "Journal of Laboratory and Precision Medicine（AME Publishing）",
+      "kind": "review",
+      "points": "アルコールは糖新生を抑制し、グリコーゲン分解の後に働く糖新生の防御が遅れることで低血糖が遷延しうる。SU薬は低血糖の最多副作用で長時間作用型で多い"
+    },
+    {
+      "id": "SRC12",
+      "title": "メトホルミン製剤の乳酸アシドーシスに係る添付文書改訂に関する調査結果報告書（令和元年5月21日）",
+      "url": "https://www.pmda.go.jp/files/000229959.pdf",
+      "publisher": "PMDA（独立行政法人医薬品医療機器総合機構）",
+      "kind": "official",
+      "points": "FDA 2016年変更を受けたクレアチニンからeGFRへの評価変更、eGFR＜30禁忌、eGFR 30〜45は開始を推奨しない、45未満に低下した時の利益・危険性評価、年1回以上のeGFR確認"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11); audit-gap supplement by haiku kbfix",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（公開情報源を実際に取得して本文を確認。人間による十分な検証は未実施。ADA 2025・EXTRIP全文・2016年Recommendation原文・2016〜2018年添付文書原本は未取得）"
+}

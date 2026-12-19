@@ -1,0 +1,329 @@
+{
+  "conceptId": "t-cell-mediated-immunity",
+  "nameJa": "T細胞性免疫",
+  "nameEn": "T-Cell-Mediated Immunity",
+  "questionIds": [
+    "medical-111-G-011",
+    "medical-111-G-021",
+    "medical-114-F-027"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "T細胞の基本分類と機能",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "典型的なT細胞は抗原受容体TCRを介して抗原を認識する適応免疫系のリンパ球であり、細胞性免疫の中心を担う。ただし、MAIT細胞、iNKT細胞、一部のγδT細胞など、迅速な自然免疫様応答を示すinnate-like T細胞集団もあるため、全T細胞の機能を一律に自然免疫から切り離して理解しない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "T細胞は形質細胞へ分化しない。形質細胞はB細胞が抗体産生細胞へ終末分化した細胞である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "健康成人の末梢血リンパ球を対象とする基礎医学上の概算ではT細胞が大部分を占め、約60〜80％とされることがあるため、約20％という記載は不適切である。ただし、この数値は特定の健康成人参照集団に基づく概算で、測定法、年齢、疾患、検査室の基準で変動し、すべての集団に固定的には適用できない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "細胞傷害性T細胞は典型的にはCD8陽性T細胞であり、MHCクラスI上の抗原を認識して感染細胞や腫瘍細胞を傷害する。CD4陽性T細胞は主にヘルパーT細胞として免疫応答を調節するが、ウイルス感染などで細胞傷害能を獲得するCD4陽性細胞傷害性T細胞も存在する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC8",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "未治療または進行したHIV感染（AIDSを含む）では、HIVが主にCD4陽性T細胞を障害するため、CD4細胞数が低下し、CD4/CD8比も低下しやすい。ただし、比は感染期間・病期・CD4 nadir・抗レトロウイルス療法とウイルス抑制の程度で変動し、治療後に正常化する人もいる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC12"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "ツベルクリン反応と細胞性免疫",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "ツベルクリン反応は、既に感作されたT細胞が抗原を認識して起こす遅延型過敏反応であり、細胞性免疫の指標である。反応の時間経過は主に抗原投与後24〜72時間であるが、臨床的な皮内反応の判読時点は通常48〜72時間（公的手順ではこの範囲で来院させて硬結を測定）と区別して扱う。記憶T細胞、サイトカイン、単球・マクロファージの浸潤が関与する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC9",
+            "SRC13"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "ツベルクリン反応の中心的な免疫細胞はT細胞であり、B細胞、好中球、好酸球、NK細胞ではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "結核に対する防御では細胞性免疫が重要であり、液性免疫の役割は相対的に小さい。細胞性免疫不全では結核の発症・播種リスクが高くなる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC9"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "免疫抑制シグナルと治療標的",
+      "statements": [
+        {
+          "id": "C9",
+          "text": "PD-1はT細胞上の抑制性免疫チェックポイント受容体であり、PD-L1などとの結合によりT細胞の活性化・細胞傷害機能を抑制する。PD-1経路は免疫チェックポイント阻害療法の治療標的である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "CTLA-4はT細胞活性化初期の抑制性共刺激受容体であり、CD28と同じB7分子群との結合を介してT細胞応答を抑制する。CTLA-4は免疫チェックポイント阻害療法の治療標的である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "CD28はCD80/CD86と結合してT細胞活性化を促進する代表的な共刺激分子であり、抑制シグナル分子ではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "CD8は主に細胞傷害性T細胞の補助受容体・表面マーカーであり、PD-1やCTLA-4のような抑制性免疫チェックポイント分子ではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "TLR4は主に自然免疫系のパターン認識受容体で、グラム陰性菌由来リポ多糖を認識する。リンパ球の代表的な抑制シグナル分子ではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "形質細胞",
+      "points": "形質細胞はB細胞の終末分化細胞で抗体を産生する。T細胞が形質細胞に分化するという記載は誤り。",
+      "sourceIds": [
+        "SRC1",
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "自然免疫と適応免疫",
+      "points": "典型的なT細胞はTCRを介して抗原特異的に応答する適応免疫系に分類されるが、MAIT細胞、iNKT細胞、一部のγδT細胞は自然免疫様の迅速な応答を示すinnate-like T細胞である。NK細胞、好中球、好酸球、TLR4を介する応答は主に自然免疫系に属する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5",
+        "SRC10"
+      ]
+    },
+    {
+      "topic": "末梢血リンパ球の割合",
+      "points": "T細胞は末梢血リンパ球の大部分を占め、約20％ではない。正確な割合は検査法や対象集団により変動するため、固定値として扱わない。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "CD4陽性とCD8陽性",
+      "points": "CD4陽性T細胞は主にヘルパーT細胞、CD8陽性T細胞は主に細胞傷害性T細胞であるため、設問の典型分類では細胞傷害性T細胞がCD4陽性という選択肢は誤り。ただし、ウイルス感染などで細胞傷害能を示すCD4陽性細胞傷害性T細胞も存在し、この例外を否定する結論ではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC8",
+        "SRC11"
+      ]
+    },
+    {
+      "topic": "AIDSのCD4/CD8比",
+      "points": "未治療・進行HIV感染やAIDSではCD4陽性T細胞が選択的に減少し、CD4/CD8比は低下しやすい。これはT細胞性免疫不全を反映するが、感染病期や抗レトロウイルス療法により比は変動し、ウイルス抑制後に正常化する場合もあるため、HIV感染全般に一律に同じ比を想定しない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC12"
+      ]
+    },
+    {
+      "topic": "ツベルクリン反応",
+      "points": "ツベルクリン反応は抗体やB細胞主体の反応ではなく、記憶T細胞を中心とした遅延型細胞性免疫反応である。24〜72時間という反応の時間経過と、皮内投与後通常48〜72時間に判読する臨床手順は別の記述である。好中球・好酸球・NK細胞が中心という記載も不適切。",
+      "sourceIds": [
+        "SRC2",
+        "SRC9",
+        "SRC13"
+      ]
+    },
+    {
+      "topic": "免疫チェックポイント分子",
+      "points": "PD-1とCTLA-4はT細胞応答を抑制する免疫チェックポイント分子で、治療標的となる。CD28は共刺激分子、CD8は補助受容体・表面マーカー、TLR4は自然免疫系のパターン認識受容体である。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5",
+        "SRC6"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第111回（2017年）および第114回（2020年）の出題時点で、T細胞の適応免疫への分類、CD4/CD8の機能分担、AIDSでのCD4/CD8比低下、ツベルクリン反応のT細胞依存性は標準的知識であった。",
+    "PD-1およびCTLA-4を標的とする免疫チェックポイント阻害療法は、第114回（2020年）時点ですでに臨床使用されていた。米国FDA承認の時系列として、ipilimumab（CTLA-4）が2011年、nivolumab（PD-1）が2014年と記載されているため、出題時点で両標的の阻害療法が利用可能だったという時代差を確認できる（SRC14）。現在の承認薬・適応は国、疾患、薬剤、版により変わるため、この記述は承認日と標的化の事実に限定する。",
+    "本ファイルは基礎免疫学的な正誤判定に限定し、薬剤名、用量、禁忌、疾患別の治療適応や診療アルゴリズムは扱っていない。したがって、診療ガイドラインの版変更による治療推奨の差は評価対象外である。",
+    "日本語の最新版診療ガイドライン本文は本調査で十分に取得できなかったため、治療推奨の主張は行わず、公開された公的機関資料および査読レビューで確認できる分子機能の範囲に限定した。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "The Immune System",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK279395/",
+      "publisher": "National Library of Medicine, NCBI Bookshelf",
+      "kind": "official",
+      "points": "T細胞の適応免疫への分類、T細胞・B細胞の基本機能、CD4/CD8の基本的役割、末梢血リンパ球におけるT細胞の概算割合を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Delayed type hypersensitivity: current theories with an historic perspective",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21717066/",
+      "publisher": "PubMed/National Library of Medicine",
+      "kind": "review",
+      "points": "ツベルクリン反応を含む遅延型過敏反応が細胞性免疫・記憶T細胞に依存すること、CD4/CD8 T細胞の関与を支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Acute HIV infection",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8782015/",
+      "publisher": "PubMed/National Library of Medicine",
+      "kind": "review",
+      "points": "HIV感染でCD4/CD8比が低下することを支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Molecular mechanisms of T cell co-stimulation and co-inhibition",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23470321/",
+      "publisher": "Nature Reviews Immunology",
+      "kind": "review",
+      "points": "CD28を代表的共刺激受容体、CTLA-4とPD-1を代表的共抑制受容体として位置づける。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Lipopolysaccharide endotoxins",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12045108/",
+      "publisher": "Current Opinion in Microbiology",
+      "kind": "review",
+      "points": "TLR4がグラム陰性菌リポ多糖の受容体であり、自然免疫系の受容体であることを支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Immune Checkpoint Inhibitors",
+      "url": "https://www.cancer.gov/about-cancer/treatment/types/immunotherapy/checkpoint-inhibitors",
+      "publisher": "National Cancer Institute, National Institutes of Health",
+      "kind": "official",
+      "points": "PD-1およびCTLA-4などの免疫チェックポイント分子がT細胞応答を抑制し、阻害薬の治療標的となることを支持する。"
+    },
+    {
+      "id": "SRC7",
+      "title": "The generation of antibody-secreting plasma cells",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25698678/",
+      "publisher": "Annual Review of Immunology",
+      "kind": "review",
+      "points": "形質芽細胞・形質細胞がB細胞前駆細胞から生じ、抗体産生を担うことを支持する。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Cytotoxic T lymphocytes in autoimmune and degenerative CNS diseases",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12086750/",
+      "publisher": "PubMed/National Library of Medicine",
+      "kind": "review",
+      "points": "細胞傷害性T細胞が主にCD8陽性表現型を示し、MHCクラスI発現細胞を傷害し得ることを支持する。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Immunology of tuberculosis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/50915/",
+      "publisher": "PubMed/National Library of Medicine",
+      "kind": "review",
+      "points": "結核防御で細胞性免疫が重要であり、細胞性免疫不全で結核の播種リスクが高まることを支持する。"
+    },
+    {
+      "id": "SRC10",
+      "title": "Target tumor microenvironment by innate T cells",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36275727/",
+      "publisher": "Frontiers in Immunology / PubMed Central",
+      "kind": "review",
+      "points": "iNKT細胞、MAIT細胞、γδT細胞をinnate-like T細胞サブセットとして扱い、自然免疫様の迅速な機能を示すことを支持する。"
+    },
+    {
+      "id": "SRC11",
+      "title": "CD4(+) Cytotoxic T cells - Phenotype, Function and Transcriptional Networks Controlling Their Differentiation Pathways",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35568324/",
+      "publisher": "Immunology Letters / PubMed",
+      "kind": "review",
+      "points": "典型的なCD4ヘルパー/CD8細胞傷害性という分類に加え、ウイルス感染などで細胞傷害能を示すCD4陽性T細胞集団が存在することを支持する。"
+    },
+    {
+      "id": "SRC12",
+      "title": "CD4+:CD8+ T Cell Ratio Normalization and the Development of AIDS Events in People with HIV Starting Antiretroviral Therapy",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32664736/",
+      "publisher": "AIDS Research and Human Retroviruses / PubMed",
+      "kind": "clinical-study",
+      "points": "抗レトロウイルス療法開始後のHIV感染者でCD4/CD8比の正常化を評価しており、比が病期・治療・ウイルス抑制に依存して変動し得ること、正常化する人がいることを支持する。"
+    },
+    {
+      "id": "SRC13",
+      "title": "Tuberculin Skin Testing",
+      "url": "https://www.cdc.gov/tb/publications/factsheets/testing/skintesting.htm",
+      "publisher": "Centers for Disease Control and Prevention",
+      "kind": "official",
+      "points": "ツベルクリン皮内反応は投与後48〜72時間に判読する公的手順を支持する。24〜72時間という遅延型反応の時間経過とは区別して用いる。"
+    },
+    {
+      "id": "SRC14",
+      "title": "Immunotherapy for Melanoma: Past, Present, and Future",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30231333/",
+      "publisher": "ASCO Educational Book / PubMed",
+      "kind": "review",
+      "points": "進行 melanoma に対する免疫チェックポイント阻害薬の承認時期として、ipilimumab（2011年）とnivolumab（2014年）を記載し、第114回（2020年）出題時点で両標的薬が臨床使用されていたことを裏付ける。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

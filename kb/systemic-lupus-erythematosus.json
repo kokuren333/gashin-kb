@@ -1,0 +1,646 @@
+{
+  "conceptId": "systemic-lupus-erythematosus",
+  "nameJa": "全身性エリテマトーデス",
+  "nameEn": "Systemic lupus erythematosus",
+  "questionIds": [
+    "medical-114-A-020",
+    "medical-116-C-040",
+    "medical-117-C-050",
+    "medical-118-F-034",
+    "medical-118-F-055",
+    "medical-119-D-006",
+    "medical-119-D-017",
+    "medical-119-D-022",
+    "medical-120-A-059"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "疾患概念・疫学",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "全身性エリテマトーデス（SLE）は、自己抗体と免疫複合体形成を背景に、皮膚、関節、腎臓、血液、中枢神経、心肺など多臓器を障害する慢性の全身性自己免疫疾患である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "SLEは若年から中年の女性に多く、男女比はおおむね1：9で、好発年齢は20～40歳代である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "紫外線曝露は皮膚病変や全身性増悪の誘因となり得るため、海水浴後に皮疹や全身症状が出現する病歴はSLEを示唆する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態・免疫学",
+      "statements": [
+        {
+          "id": "C4",
+          "text": "SLEでは核抗原に対する自己抗体が産生され、免疫複合体の組織沈着、補体活性化および炎症反応により臓器障害が生じる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "抗核抗体はSLEで高頻度に陽性となるが、抗核抗体陽性だけではSLEの確定診断にならず、臨床所見および他の免疫学的所見との総合判断が必要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "抗dsDNA抗体はSLEに比較的特異性が高く、抗体価は疾患活動性、特にループス腎炎の活動性と並行して変動することがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "抗Sm抗体は感度は高くないがSLEに特異性が高い自己抗体であり、抗dsDNA抗体とともにSLEを支持する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "活動性SLEでは免疫複合体による補体消費のため、C3、C4およびCH50が低下しやすい。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "SLEの活動性炎症では、感染症などを伴わない限りCRP上昇が目立たないことがあり、発熱、関節炎、低補体血症および高抗dsDNA抗体価とCRP値が乖離し得る。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC11"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "臨床症状・臓器病変",
+      "statements": [
+        {
+          "id": "C10",
+          "text": "代表的な皮膚症状は頰部紅斑、光線過敏、脱毛、亜急性または慢性皮膚ループス、凍瘡様皮疹である。頰部紅斑は鼻唇溝を避けることが多い。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "口腔内潰瘍は硬口蓋などに生じ、無痛性であることがSLEを支持する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "SLEの関節炎は通常、手指関節、手関節、膝などに生じる非びらん性の炎症性多関節炎で、関節痛、腫脹および圧痛を呈する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "血液病変として自己免疫性溶血性貧血、白血球減少、リンパ球減少および血小板減少を来し得る。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "自己免疫性溶血性貧血では、直接クームス試験陽性、網赤血球増加、間接ビリルビン上昇、LDH上昇およびハプトグロビン低下が予想される。網赤血球は原則として増加するが、骨髄抑制、鉄欠乏などを合併すると増加しないことがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "腎病変では蛋白尿、血尿、赤血球円柱、変形赤血球、低アルブミン血症および腎機能障害を認め得る。尿潜血陽性で尿沈渣に赤血球を認めない場合は血色素尿など溶血性病態を示唆し得る一方、蛋白尿と変形赤血球は糸球体病変を支持する。血清クレアチニンが正常でも早期または活動性ループス腎炎を除外できないため、尿所見、尿蛋白量、腎機能の推移、抗dsDNA抗体、補体を総合し、必要時は腎生検で病型を確認する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "神経精神ループスでは、せん妄、見当識障害、精神病、けいれん、認知機能障害、脳血管障害などを来し得る。髄液の細胞数・蛋白の軽度上昇は非特異的で、MRIが正常でも否定できない。感染性髄膜脳炎、薬剤性、代謝性、血栓性病態（抗リン脂質抗体関連を含む）などを鑑別した上で、SLEに起因する重症の炎症性中枢神経病変と判断した場合に免疫抑制治療を検討する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5",
+            "SRC18"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "SLEでは心膜炎、心筋炎、間質性肺病変および肺動脈性肺高血圧症を合併し得る。119-D-017の添付心電図ではI誘導でS波優位、III・aVF誘導でR波優位の右軸偏位と概ね1対1のP波-QRS対応を認め、胸部X線では左第2弓突出があり、明らかなびまん性間質影は目立たない。肺動脈性II音亢進と合わせ肺高血圧を支持するが、臨床では心エコーで確率を評価した後、右心カテーテル検査で血行動態を確認し、左心疾患、肺疾患、慢性血栓塞栓性肺高血圧症などを鑑別して病型を決める。広範なST上昇・PR低下が明瞭でないため、心外膜炎の典型心電図とは異なる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC9",
+            "SRC14"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "SLE患者の大腿骨頭壊死症は、疾患活動性や抗リン脂質抗体などの病態要因も報告されるが、独立した寄与を確立した根拠は限定的で、特に全身性グルココルチコイドの投与量・期間・累積曝露との関連が強い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断・分類",
+      "statements": [
+        {
+          "id": "C19",
+          "text": "日本のSLE診療ガイドライン2019は、SLEの診断をACR分類基準またはSLICC分類基準を参考にしつつ、臨床症候と検査所見を総合して行うことを推奨している。分類基準は診断基準そのものではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "2019 EULAR/ACR分類基準は、まず抗核抗体陽性（少なくとも1回、HEp-2細胞または同等法で1：80以上）を必須の入口基準とし、その後、各項目を加点して合計10点以上、かつ臨床項目を少なくとも1つ満たす場合にSLE分類を考慮する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "2019 EULAR/ACR分類基準では、同一ドメイン内の複数項目は最高点の項目だけを加算し、SLE以外のより妥当な説明がある項目は加点しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "抗リン脂質抗体陽性はSLEそのものの診断を決める所見ではなく、血栓症または妊娠合併症を伴えば抗リン脂質抗体症候群の併存を考える。APSの分類では、ループス抗凝固因子、抗カルジオリピン抗体または抗β2グリコプロテインI抗体の陽性を単回測定だけで確定せず、改訂Sapporo基準では原則として12週以上あけた再検で持続陽性を確認する。APTT延長単独でもループス抗凝固因子やAPSは確定できず、抗体検査と臨床基準を組み合わせる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5",
+            "SRC17"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "SLEを疑う患者では、血算、尿検査、尿蛋白量、腎機能、抗dsDNA抗体、抗Sm抗体、C3・C4・CH50、抗リン脂質抗体、抗SSA/Ro抗体および抗SSB/La抗体を病態に応じて評価する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5",
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C24",
+          "text": "2025 ACR SLE治療ガイドラインおよび2023 EULAR推奨では、禁忌や不耐容がない限り、ヒドロキシクロロキンをSLE患者に原則として継続使用することが推奨されている。国内電子添文では、成分過敏症に加え、SLE網膜症を除く網膜症または黄斑症、またはその既往歴、ならびに低出生体重児・新生児・乳児・6歳未満の幼児は禁忌である。投与開始時および投与中は眼科医と連携して眼科検査を行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC6",
+            "SRC13"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "皮膚・関節など臓器障害のないまたは軽度の活動性SLEでは、ヒドロキシクロロキンを基本とし、病変の種類、重症度、初期治療への反応に応じて短期のグルココルチコイド、メトトレキサート、ミコフェノール酸モフェチル、ベリムマブなどを追加する。急速に進行する溶血や重度の血小板減少は一律に軽症とは扱わず、臓器障害・重症度に応じた治療を選ぶ。メトトレキサートとミコフェノール酸モフェチルは妊娠中の選択肢ではなく、妊娠希望時は薬剤変更を計画する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "生命または不可逆的臓器障害の危険がある重症SLEでは、グルココルチコイドに加えて、臓器病変に応じた免疫抑制薬を早期に導入する。重症の神経精神ループスで、感染性・薬剤性・代謝性・血栓性病態を鑑別した上で炎症性SLE病変と判断した場合には、シクロフォスファミドなどの強力な免疫抑制療法が選択肢となる。抗リン脂質抗体関連の血栓性病変はこの適応と同一ではなく、抗血栓療法を含め別に判断する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5",
+            "SRC6",
+            "SRC18"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "ループス腎炎の治療は、腎生検で確認した病型（活動性増殖性III・IV型、III・IV型にV型を併存する場合、純粋V型など）、蛋白尿、尿沈渣、腎機能および病変の活動性・慢性度に基づいて選択する。活動性増殖性腎炎ではグルココルチコイドにミコフェノール酸モフェチル、シクロフォスファミド、カルシニューリン阻害薬などを組み合わせる選択肢があるが、純粋V型を含め病型により選択が異なり、各薬剤を単純に互換とは扱わない。既存治療抵抗性のループス腎炎に対するリツキシマブは国内学会声明の対象であり、初期治療薬との一律互換ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC6",
+            "SRC15"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "ベリムマブ、アニフロルマブ、リツキシマブなどの生物学的製剤は、すべての初発軽症SLEに一律に使用する薬剤ではなく、標準治療への反応、臓器病変、再燃、ステロイド依存性および承認条件を踏まえて検討する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "グルココルチコイドは活動性を抑えるために用いるが、長期曝露を減らすことが治療目標であり、骨粗鬆症、感染症、心血管リスクおよび大腿骨頭壊死症などの薬剤関連障害に注意する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC6",
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prognosis",
+      "title": "妊娠・予後",
+      "statements": [
+        {
+          "id": "C30",
+          "text": "SLEの妊娠は、少なくとも病勢が安定している期間を確保し、腎機能が安定し重篤な臓器障害がない時期に計画する。妊娠前に疾患活動性、尿所見、腎機能、補体、抗dsDNA抗体、抗リン脂質抗体、抗SSA/Ro・抗SSB/La抗体を確認し、妊娠適合薬へ調整する。抗SSA/Ro・抗SSB/La抗体陽性例では、母体病勢に加え、既往児の先天性心ブロックまたは新生児ループス歴を確認し、胎児心拍を含む産科・リウマチ科連携で評価する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "抗SSA/Ro抗体または抗SSB/La抗体は胎盤を通過し、新生児ループス、環状皮疹、血球減少、肝障害および先天性心ブロックに関連する。SLE患者で妊娠時に胎児への影響を特に問題にする代表的自己抗体は抗SSA/Ro抗体である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "抗Sm抗体、抗RNP抗体、抗dsDNA抗体およびリウマトイド因子は、抗SSA/Ro抗体のように胎児の先天性心ブロックを代表的に予測する抗体ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "SLEの長期予後は改善しているが、腎障害、神経精神病変、心血管病変、感染症、血栓症および治療関連障害が主要な予後規定因子となる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC5",
+            "SRC6"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "自己免疫性溶血性貧血と他の貧血",
+      "points": "SLEに伴う自己免疫性溶血性貧血では直接クームス試験陽性、ハプトグロビン低下、間接ビリルビン・LDH上昇、通常は網赤血球増加を示す。網赤血球低下は典型的所見ではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC11"
+      ]
+    },
+    {
+      "topic": "低補体血症",
+      "points": "SLEでは免疫複合体による補体消費によりC3、C4、CH50が低下する。肝不全では補体蛋白の産生低下により低補体血症を来し得る。一方、胃癌、Behçet病、非結核性抗酸菌症ではSLEほど典型的な低補体血症の原因ではない。",
+      "sourceIds": [
+        "SRC4",
+        "SRC11"
+      ]
+    },
+    {
+      "topic": "C1インヒビター欠損症",
+      "points": "C1インヒビター低下は遺伝性または後天性血管性浮腫を示唆し、SLEの免疫複合体性低補体血症とは病態が異なる。主症状は蕁麻疹を伴わない反復性浮腫である。",
+      "sourceIds": [
+        "SRC20"
+      ]
+    },
+    {
+      "topic": "ADAMTS13活性低下",
+      "points": "著明なADAMTS13活性低下は血栓性血小板減少性紫斑病を支持し、血小板減少、溶血性貧血、腎障害、神経症状および発熱を呈し得る。SLEにも血小板減少や神経症状はあるが、ADAMTS13低下はSLEの代表的検査所見ではない。",
+      "sourceIds": [
+        "SRC19"
+      ]
+    },
+    {
+      "topic": "関節リウマチ・抗CCP抗体・メトトレキサート",
+      "points": "関節リウマチは持続性の炎症性多関節炎を主体とし、抗CCP抗体が診断を支持する。SLE関節炎は通常非びらん性であり、抗CCP抗体陰性でもSLEを否定しない。メトトレキサートはSLEの関節・皮膚病変で選択肢となることはあるが、重症神経精神ループスの第一選択ではない。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "皮膚筋炎・抗Jo-1抗体・抗Mi-2抗体",
+      "points": "皮膚筋炎では近位筋力低下、CK上昇、Gottron徴候、ヘリオトロープ疹などが中心となる。抗Jo-1抗体は抗合成酵素症候群、抗Mi-2抗体は皮膚筋炎を支持する。SLEではCKが正常でも関節炎、血球減少、腎炎および抗dsDNA抗体陽性を示し得る。",
+      "sourceIds": [
+        "SRC4",
+        "SRC11"
+      ]
+    },
+    {
+      "topic": "Behçet病",
+      "points": "Behçet病では反復性口腔アフタ、外陰部潰瘍、ぶどう膜炎、皮膚病変などが中心であり、SLEの無痛性口腔潰瘍、抗dsDNA抗体陽性、低補体血症および腎炎とは異なる。",
+      "sourceIds": [
+        "SRC4",
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "Sjögren症候群・抗SSA抗体",
+      "points": "Sjögren症候群では乾燥性角結膜炎・口腔乾燥を主体とし、抗SSA/Ro抗体が陽性となり得る。抗SSA抗体はSLEでも陽性となるため、抗体単独では両疾患を区別できない。妊娠時にはSjögren症候群またはSLEを問わず抗SSA/Ro抗体による胎児心ブロックに注意する。",
+      "sourceIds": [
+        "SRC7",
+        "SRC11"
+      ]
+    },
+    {
+      "topic": "全身性強皮症・抗Scl-70抗体",
+      "points": "抗Scl-70抗体は全身性強皮症、とくにびまん皮膚硬化型や間質性肺疾患との関連が強い。SLEで典型的な自己抗体は抗dsDNA抗体、抗Sm抗体および抗核抗体である。",
+      "sourceIds": [
+        "SRC11"
+      ]
+    },
+    {
+      "topic": "心肺病変の鑑別",
+      "points": "SLE患者の労作時息切れで、肺動脈性II音亢進、低血圧、BNP上昇、心電図の右心負荷所見、胸部X線で肺実質病変が乏しい場合は肺動脈性肺高血圧症を考える。間質性肺炎では胸部画像・必要時HRCTで肺実質病変を評価し、KL-6は補助的な血清マーカーとして解釈する。正常KL-6や単純X線だけでは間質性肺疾患を除外できない。心筋梗塞・心筋炎ではトロポニンを採血時点と経時変化を含めて解釈し、単回陰性だけで除外しない。完全房室ブロックなら房室伝導障害を認める。",
+      "sourceIds": [
+        "SRC5",
+        "SRC9",
+        "SRC14"
+      ]
+    },
+    {
+      "topic": "重症神経精神ループスの治療",
+      "points": "せん妄、見当識障害などの中枢神経症状を伴う活動性SLEでは、感染症や薬剤性などを除外しつつ、グルココルチコイドにシクロフォスファミドなどの免疫抑制薬を併用する治療が選択肢となる。コルヒチン、抗TNF-α抗体、メトトレキサート、抗IL-6受容体抗体はこの重症病態の標準的第一選択ではない。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5",
+        "SRC6",
+        "SRC18"
+      ]
+    },
+    {
+      "topic": "軽症SLEの初期治療",
+      "points": "皮疹、関節炎、血球減少などを認めるが腎炎や重篤な臓器障害がない症例では、ヒドロキシクロロキンを基本薬として開始する。リツキシマブ、シクロフォスファミド、ミコフェノール酸モフェチル、ベリムマブは病勢や臓器病変に応じて追加を検討する薬剤であり、全例の最初の薬剤ではない。",
+      "sourceIds": [
+        "SRC5",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "低補体血症とTTP・血管性浮腫の鑑別",
+      "points": "低補体血症はSLEの免疫複合体性補体消費、肝不全などでも生じ得る。C1インヒビター異常は血管性浮腫の評価で確認する所見であり、著明なADAMTS13活性低下は血小板減少・微小血管症性溶血性貧血を伴うTTPを支持するが、これらをSLEの低補体血症だけから推定・確定してはならない。TTPを疑う場合は血液塗抹、溶血所見、血小板、腎・神経所見とADAMTS13検査を組み合わせる。",
+      "sourceIds": [
+        "SRC18",
+        "SRC19"
+      ]
+    },
+    {
+      "topic": "肺高血圧症と心肺鑑別検査",
+      "points": "KL-6は血清マーカーであり肺実質画像そのものではないため、正常値や単純X線だけで間質性肺疾患を除外できない。トロポニン単回陰性も測定法、採血時点、心筋炎・虚血の経過を踏まえて解釈し、単独で心筋病変を除外しない。肺高血圧症は症状・心電図・胸部X線だけで確定せず、心エコー、必要時の右心カテーテル検査、左心疾患・肺疾患・慢性血栓塞栓性病変の評価で病型を決める。",
+      "sourceIds": [
+        "SRC9",
+        "SRC14"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第111～120回の出題時期のうち、第111回（2017年頃）から第114回（2020年頃）前半までは『全身性エリテマトーデス診療ガイドライン2019』刊行前であり、同ガイドラインを当時の出題根拠として遡及して扱わない。第114回後半以降は国内2019年版を現行国内根拠として参照し、ループス腎炎に対するリツキシマブ使用ステートメントは2022年発行として別に扱う。日本リウマチ学会の公式ガイドライン一覧（確認日2026-12-11）にはSLE 2019版、2022年腎炎声明および2015年HCQ簡易ガイドラインが掲載されている。",
+    "国際的には、EULAR 2019推奨がEULAR 2023 updateに更新され、ヒドロキシクロロキンの原則的使用、グルココルチコイド曝露の最小化、ベリムマブ・アニフロルマブ等の位置づけが整理された。",
+    "2025年にはACRのSLE治療ガイドラインが公表され、成人・小児を対象に、ヒドロキシクロロキンの原則的使用、グルココルチコイド最小化、従来型または生物学的免疫抑制薬の早期導入を強調している。日本での薬剤承認・保険適用や実装は国内ガイドライン、添付文書および各薬剤の承認条件を併せて確認する必要がある。",
+    "2019 EULAR/ACR分類基準は、従来のACR 1997分類基準やSLICC 2012分類基準よりも入口基準として抗核抗体を必須化し、重み付け加点方式を採用した。ただし、いずれも臨床診療上の確定診断基準ではなく、個々の患者では感染症、薬剤性ループス、他の膠原病および血管炎などを除外して判断する。",
+    "最新のACR 2025ガイドライン本文は公開されているが、日本の診療ガイドラインとしての全面改訂版は確認できず、ここでは日本の診療ガイドライン2019を国内標準、EULAR 2023およびACR 2025を国際的な更新情報として位置づけた。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "全身性エリテマトーデス診療ガイドライン2019",
+      "url": "https://www.ryumachi-jp.com/guide/sle/",
+      "publisher": "日本リウマチ学会・厚生労働科学研究班",
+      "kind": "guideline",
+      "points": "SLEの疾患概念、臨床症状、診断方針、治療原則、臓器病変および免疫学的所見。"
+    },
+    {
+      "id": "SRC2",
+      "title": "指定難病制度・指定難病一覧",
+      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000084783.html",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "SLEが指定難病に位置づけられていること。"
+    },
+    {
+      "id": "SRC3",
+      "title": "全身性エリテマトーデス（SLE）",
+      "url": "https://www.nanbyou.or.jp/entry/53",
+      "publisher": "難病情報センター",
+      "kind": "official",
+      "points": "SLEの疾患概念、症状、臓器障害および一般的な診断・治療情報。"
+    },
+    {
+      "id": "SRC4",
+      "title": "全身性エリテマトーデス診療ガイドライン2019の概要",
+      "url": "https://www.jstage.jst.go.jp/article/naika/112/4/112_674/_pdf",
+      "publisher": "日本内科学会",
+      "kind": "society",
+      "points": "日本のSLE診療ガイドライン2019の診断方針、疫学、抗体、補体、臓器病変および治療原則。"
+    },
+    {
+      "id": "SRC5",
+      "title": "EULAR recommendations for the management of systemic lupus erythematosus: 2023 update",
+      "url": "https://ard.bmj.com/content/early/2023/10/11/ard-2023-224762.long",
+      "publisher": "European Alliance of Associations for Rheumatology",
+      "kind": "guideline",
+      "points": "ヒドロキシクロロキン、グルココルチコイド最小化、重症臓器病変、神経精神ループス、腎炎、生物学的製剤、妊娠および疾患活動性管理。"
+    },
+    {
+      "id": "SRC6",
+      "title": "2025 American College of Rheumatology Guideline for the Treatment of Systemic Lupus Erythematosus",
+      "url": "https://rheumatology.org/lupus-guideline",
+      "publisher": "American College of Rheumatology",
+      "kind": "guideline",
+      "points": "成人・小児SLEにおけるヒドロキシクロロキンの原則的使用、グルココルチコイド最小化、免疫抑制薬・生物学的製剤の早期導入。"
+    },
+    {
+      "id": "SRC7",
+      "title": "2020 American College of Rheumatology Guideline for the Management of Reproductive Health in Rheumatic and Musculoskeletal Diseases",
+      "url": "https://acrjournals.onlinelibrary.wiley.com/doi/full/10.1002/art.41191",
+      "publisher": "American College of Rheumatology",
+      "kind": "guideline",
+      "points": "SLE妊娠、抗SSA/Ro・抗SSB/La抗体、胎児・新生児ループスおよび先天性心ブロック。"
+    },
+    {
+      "id": "SRC8",
+      "title": "2019 EULAR/ACR Classification Criteria for Systemic Lupus Erythematosus",
+      "url": "https://ard.bmj.com/content/78/9/1151",
+      "publisher": "European Alliance of Associations for Rheumatology・American College of Rheumatology",
+      "kind": "primary",
+      "points": "抗核抗体入口基準、重み付け分類項目、10点以上の分類閾値および分類基準の適用条件。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Lupus and the Lungs: The Assessment and Management of Pulmonary Manifestations of Systemic Lupus Erythematosus",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7847931/",
+      "publisher": "査読付き総説・PMC",
+      "kind": "review",
+      "points": "SLEに伴う肺動脈性肺高血圧症、間質性肺病変、症状、身体所見および鑑別。"
+    },
+    {
+      "id": "SRC10",
+      "title": "Analysis of incidence and clinical characteristics of incidence of osteonecrosis of femoral head in patients with systemic lupus erythematosus treated with glucocorticoid",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10196977/",
+      "publisher": "査読付き原著・PMC",
+      "kind": "primary",
+      "points": "SLE患者におけるグルココルチコイド関連大腿骨頭壊死症。"
+    },
+    {
+      "id": "SRC11",
+      "title": "Systemic Lupus Erythematosus",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK535405/",
+      "publisher": "NCBI Bookshelf、StatPearls",
+      "kind": "review",
+      "points": "抗dsDNA抗体、抗Sm抗体、補体、自己免疫性溶血性貧血およびSLEの鑑別に関する総説情報。"
+    },
+    {
+      "id": "SRC12",
+      "title": "Thrombotic Thrombocytopenic Purpura and Hereditary Angioedema",
+      "url": "https://www.ncbi.nlm.nih.gov/books/",
+      "publisher": "NCBI Bookshelf、StatPearls",
+      "kind": "review",
+      "points": "ADAMTS13活性低下を伴う血栓性血小板減少性紫斑病、C1インヒビター低下を伴う血管性浮腫および低補体血症の鑑別。"
+    },
+    {
+      "id": "SRC13",
+      "title": "プラケニル錠200mg 電子添文",
+      "url": "https://www.pmda.go.jp/PmdaSearch/rdDetail/iyaku/3999038F1029_1?user=1",
+      "publisher": "独立行政法人医薬品医療機器総合機構（PMDA）",
+      "kind": "official",
+      "points": "網膜症（SLE網膜症を除く）・黄斑症またはその既往歴、6歳未満等の禁忌、投与開始時および投与中の眼科検査、国内の効能・用法上の注意。"
+    },
+    {
+      "id": "SRC14",
+      "title": "2022 ESC/ERS Guidelines for the diagnosis and treatment of pulmonary hypertension",
+      "url": "https://academic.oup.com/eurheartj/article/43/38/3618/6673929",
+      "publisher": "European Society of Cardiology・European Respiratory Society",
+      "kind": "guideline",
+      "points": "肺高血圧症の疑診、心エコーによる確率評価、右心カテーテル検査による血行動態確認、左心疾患・肺疾患・慢性血栓塞栓性肺高血圧症の鑑別。"
+    },
+    {
+      "id": "SRC15",
+      "title": "ループス腎炎に対するリツキシマブ使用に関するステートメント",
+      "url": "https://www.ryumachi-jp.com/pdf/RTX_20220218.pdf",
+      "publisher": "日本リウマチ学会・日本腎臓学会・日本小児リウマチ学会・日本小児腎臓病学会",
+      "kind": "society",
+      "points": "既存治療抵抗性ループス腎炎に対するリツキシマブの国内使用実態と位置づけ。初期治療薬との一律互換ではないこと。"
+    },
+    {
+      "id": "SRC16",
+      "title": "2023 ACR/EULAR antiphospholipid syndrome classification criteria",
+      "url": "https://ard.bmj.com/content/83/1/26",
+      "publisher": "American College of Rheumatology・European Alliance of Associations for Rheumatology",
+      "kind": "primary",
+      "points": "APS分類の更新版。臨床・検査ドメインを組み合わせる分類基準であり、診断そのものと同一ではない。"
+    },
+    {
+      "id": "SRC17",
+      "title": "International consensus statement on an update of the classification criteria for definite antiphospholipid syndrome (APS)",
+      "url": "https://doi.org/10.1111/j.1538-7836.2006.01753.x",
+      "publisher": "査読付き原著・International consensus statement",
+      "kind": "primary",
+      "points": "改訂Sapporo APS分類基準。抗リン脂質抗体の持続陽性を12週以上あけて確認する要件。"
+    },
+    {
+      "id": "SRC18",
+      "title": "EULAR recommendations for the management of systemic lupus erythematosus: 2023 update",
+      "url": "https://ard.bmj.com/content/early/2023/10/11/ard-2023-224762.long",
+      "publisher": "European Alliance of Associations for Rheumatology",
+      "kind": "guideline",
+      "points": "神経精神SLEを含む重症臓器病変での免疫抑制治療の位置づけ、感染症などの鑑別、臓器病型に応じた治療選択。SRC5と同一文献の直接参照ID。"
+    },
+    {
+      "id": "SRC19",
+      "title": "ISTH guidelines for the diagnosis of thrombotic thrombocytopenic purpura",
+      "url": "https://doi.org/10.1111/jth.15006",
+      "publisher": "International Society on Thrombosis and Haemostasis",
+      "kind": "guideline",
+      "points": "TTP診断でのADAMTS13活性測定の位置づけと、臨床所見・検査所見を組み合わせた評価。"
+    },
+    {
+      "id": "SRC20",
+      "title": "Hereditary Angioedema",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK482266/",
+      "publisher": "NCBI Bookshelf、StatPearls",
+      "kind": "review",
+      "points": "C1インヒビター量・機能異常と、蕁麻疹を伴わない反復性血管性浮腫の評価。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

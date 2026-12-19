@@ -1,0 +1,508 @@
+{
+  "conceptId": "pediatric-vital-sign-red-flags",
+  "nameJa": "小児の緊急性の高いバイタルサイン",
+  "nameEn": "Pediatric Vital Sign Red Flags",
+  "questionIds": [
+    "medical-119-B-023"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・分類",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "PALSでは乳児とはおおむね1歳未満を指し、1歳から思春期までを小児として扱う。年齢区分により正常範囲も対応も変わる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "バイタルサインとは体温・脈拍・血圧・呼吸数・酸素飽和度などの客観的指標であり、小児では年齢ごとに正常範囲が大きく異なるため、成人と同じ基準では判断できない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "緊急性の高いバイタルサインとは、直ちに気道・呼吸・循環の評価と処置を要する異常値を指し、単一の数値だけでなく全身状態と合わせて判断する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "physiology",
+      "title": "正常範囲・年齢による変化",
+      "statements": [
+        {
+          "id": "C4",
+          "text": "乳児の心拍数は出生時中央値127/分、生後約1か月で145/分前後にピークを迎え、2歳までに113/分前後まで低下する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "乳児の呼吸数は出生時中央値44/分から2歳で26/分前後まで低下し、特に2歳未満で急速に減少する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "乳児は心拍出量を心拍数で調節する割合が大きいため、徐脈が循環不全に直結しやすいとされる [?]。そのため乳児の徐脈は年長児や成人よりも切迫した徴候である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "小児のバイタルサインの基準値は出典によりばらつきが大きく、既存の基準範囲の上限・下限が百分位チャートの1〜99百分位を外れることもあるため、単一の基準値への過信は禁物である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical-features",
+      "title": "徐脈・心拍数",
+      "statements": [
+        {
+          "id": "C8",
+          "text": "小児で心拍数60/分未満の徐脈は、脈が触れていても緊急の評価を要する。乳児の脈拍52/分はこの基準に該当する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "徐脈に循環不全（灌流不良）を伴い、酸素化と換気を最適化しても改善しない場合は、直ちに心肺蘇生を開始する。無脈性心停止に至ってから開始するより転帰が良好である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "小児の徐脈は原発性心疾患よりも、進行性の呼吸不全やショックの末期像として生じることが多く、心停止に先行する徴候となる。徐脈の出現自体が病態の進行を示す。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "徐脈の是正可能な原因として、低酸素血症、低血圧、低血糖、低体温、アシドーシス、薬物中毒などを同時に探索し治療する。原因への対応と蘇生処置は並行して行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical-features",
+      "title": "体温・発熱",
+      "statements": [
+        {
+          "id": "C12",
+          "text": "体温38.0℃は小児の発熱の目安となる値である [?]。発熱は評価と精査の契機となるが、それ自体が直ちに蘇生処置を要する徴候ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "生後3か月未満の乳児の発熱は重症細菌感染症のリスク評価のため速やかな精査の対象となるが [?]、発熱そのものが直ちに蘇生処置を要する徴候ではない。精査の緊急性と蘇生の緊急性は別である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "発熱は頻脈や呼吸数増加を伴うことが多く、体温のみで重症度を判断せず、意識・灌流・呼吸状態と合わせて評価する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "血圧・ショック",
+      "statements": [
+        {
+          "id": "C15",
+          "text": "小児のショックは代償期から非代償期（低血圧）へ進行し、代償期には頻脈や血管収縮で血圧が維持されるため、血圧低下はショックの遅い徴候である。血圧が正常でもショックは存在しうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "灌流不良の徴候として、意識レベルの低下、尿量減少、乳酸アシドーシス、中心脈の減弱などが挙げられる。これらは血圧よりも早期に現れる循環不全の指標である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "乳児の収縮期血圧76mmHgは正常範囲内と考えられ [?]、単独では緊急処置の適応とはならない。低血圧の目安は収縮期70mmHg未満とされる [?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "心停止後6〜12時間の収縮期低血圧（年齢・性別で5百分位未満）は生存退院率の低下と関連する。低血圧は予後にも関わる重要な指標である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical-features",
+      "title": "呼吸数・呼吸",
+      "statements": [
+        {
+          "id": "C19",
+          "text": "乳児の安静時呼吸数はおおむね30〜60/分とされ [?]、36/分は正常範囲内である。呼吸数36/分は頻呼吸ではなく、緊急処置の適応にならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "頻呼吸は肺炎や代謝性アシドーシス、心不全など多様な病態の徴候となりうるが、呼吸数単独では重症度を決められず、呼吸仕事量や酸素化と合わせて評価する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "心肺蘇生中に高度気道が確保されている場合や、脈があり救命呼吸を受けている小児では、呼吸数20〜30/分が推奨される。過剰な換気は避ける。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "SpO2・酸素化",
+      "statements": [
+        {
+          "id": "C22",
+          "text": "室内気でSpO2 96%は、急性疾患における目標飽和度94〜98%の範囲内であり、正常と判断できる。酸素投与を要する値ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "SpO2 90%未満は低酸素血症として酸素投与などの対応を要する目安とされる [?]。96%と90%未満では対応が大きく異なる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "酸素飽和度は呼吸数や呼吸仕事量、意識状態と合わせて評価し、単独の数値だけで呼吸状態を判断しない。目標飽和度に合わせた酸素投与の調節が推奨される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "評価・アプローチ",
+      "statements": [
+        {
+          "id": "C25",
+          "text": "小児の一次評価は気道・呼吸・循環・意識・体温の順に系統的に行い、バイタルサインの異常はその一要素として位置づける。異常値があれば直ちに対応に移る。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "敗血症が疑われる小児では、発熱・頻脈・頻呼吸・灌流不良などの複合所見からリスクを層別化し、早期の評価と治療開始が求められる。単一項目だけでは重症度を判断しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "小児早期警告スコアなど、複数のバイタルサインを組み合わせた評価法が悪化の早期発見に用いられる [?]。数値の組み合わせで単独では見逃す悪化を捉える。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "対応・緊急処置",
+      "statements": [
+        {
+          "id": "C28",
+          "text": "徐脈による心停止前の小児に心肺蘇生を開始することは、無脈性心停止に至ってから開始するよりも転帰が良好である。徐脈の段階での介入が重要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "徐脈への初期対応は、気道の確保、換気と酸素化の支援を同時に行いながら原因を評価することである。酸素化と換気の最適化が最優先の処置となる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "敗血症性ショックの小児では、輸液蘇生は反応をみながら頻回に再評価し、輸液抵抗性の場合にはエピネフリンまたはノルエピネフリンの持続投与を用いる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pitfalls",
+      "title": "鑑別・誤りやすい点",
+      "statements": [
+        {
+          "id": "C31",
+          "text": "泣きや発熱、疼痛による一過性の頻脈と、ショックによる持続性の頻脈は、経過と随伴所見で区別する。一過性の頻脈は原因が除かれれば速やかに改善する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "乳児の徐脈には一過性の迷走神経性のものもあるが、灌流不良を伴えば病的であり緊急対応を要する [?]。灌流状態の有無が対応を分ける。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "単一のバイタルサイン異常だけで緊急度を決めず、年齢別の正常範囲、測定時の状態（泣き・睡眠・発熱）、他のバイタルサインと全身状態を総合する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "乳児の頻脈は発熱・疼痛・代償性ショックなどでみられる代償反応であるのに対し、徐脈は代償不全・心停止の前兆であり、心拍数60/分未満では緊急の評価を要する。頻脈は原因への対応を急ぐ徴候だが、徐脈は心停止が迫っている徴候としてより切迫している。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "徐脈 vs 頻脈"
+    },
+    {
+      "points": "体温38.0℃は発熱の目安となり精査の契機となるが、それ自体は直ちに蘇生処置を要する徴候ではない。これに対し低体温は徐脈の是正可能な原因の一つであり、保温と原因検索を要する。発熱と低体温では緊急性の意味が異なる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "体温38.0℃の発熱 vs 低体温"
+    },
+    {
+      "points": "乳児で収縮期血圧70mmHg未満が低血圧の目安とされる [?]のに対し、76mmHgは正常範囲内と考えられる。ただし血圧が正常でも代償性ショックは存在しうるため、血圧の数値だけで循環状態を判断することはできない。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "血圧76/52mmHg vs 低血圧"
+    },
+    {
+      "points": "乳児の頻呼吸は60/分以上を目安とすることが多く [?]、呼吸数36/分は正常範囲内である。世界保健機関の小児肺炎の管理では頻呼吸が重症度の指標となるが、36/分はその基準を満たさない。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "呼吸数36/分 vs 頻呼吸"
+    },
+    {
+      "points": "室内気でSpO2 96%は急性疾患の目標飽和度94〜98%の範囲内であり正常であるのに対し、SpO2 90%未満は低酸素血症として酸素投与などの対応を要する目安とされる [?]。96%と90%未満では対応が大きく異なる。",
+      "sourceIds": [
+        "SRC5",
+        "SRC6"
+      ],
+      "topic": "SpO2 96% vs SpO2 90%未満"
+    },
+    {
+      "points": "灌流不良を伴う徐脈では、酸素化と換気を最適化しても改善しなければ心肺蘇生を直ちに開始する。これに対し灌流が良好な徐脈では、原因検索と経過観察が中心となり、直ちに胸骨圧迫を行う適応とはならない。同じ徐脈でも灌流状態で対応が変わる。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "徐脈＋灌流不良 vs 灌流良好な徐脈"
+    },
+    {
+      "points": "乳児の心拍数中央値は生後約1か月で145/分と最も高く、年齢とともに低下する。そのため同じ52/分でも、乳児では年長児や成人よりも基準値からの乖離が大きく、より重い徐脈と解釈される。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "乳児 vs 年長児の心拍数基準"
+    },
+    {
+      "points": "成人の心拍数60/分未満は無症状であれば経過観察もありうるが [?]、小児では60/分未満は緊急評価の対象であり、心肺蘇生の開始基準にもつながる。同じ数値でも小児と成人で意味が大きく異なる。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "小児の徐脈基準 vs 成人の徐脈基準"
+    },
+    {
+      "points": "代償性ショックでは頻脈と血管収縮により血圧が保たれるため、血圧は正常に見える。非代償性ショックでは血圧が低下するが、この時点ではすでに病態が進行しており、血圧低下はショックの遅い徴候である。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "代償性ショック vs 非代償性ショック"
+    },
+    {
+      "points": "生後3か月未満の乳児の発熱は重症細菌感染症の精査を要するが [?]、これは検査と観察の緊急性であり、直ちに気道・呼吸・循環の蘇生処置を要する状態とは別である。精査の緊急性と蘇生処置の緊急性は区別する。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "発熱の精査の緊急性 vs 蘇生処置の緊急性"
+    },
+    {
+      "points": "急性疾患における目標飽和度は94〜98%であり、100%を目指す過剰な酸素投与は高酸素血症による害が懸念される。酸素は目標飽和度に合わせて調節することが推奨され、多ければよいわけではない。",
+      "sourceIds": [
+        "SRC5"
+      ],
+      "topic": "SpO2目標94〜98% vs 100%志向の酸素投与"
+    },
+    {
+      "points": "呼吸数が正常範囲内でも、陥没呼吸や鼻翼呼吸、呻吟があれば呼吸困難は重症であり、数値だけでなく呼吸仕事量の所見を評価する。呼吸数と呼吸仕事量は別々に評価すべき指標である。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "呼吸数 vs 呼吸仕事量"
+    },
+    {
+      "points": "単一のバイタルサイン異常だけでは緊急度を誤りやすく、複数の指標を組み合わせた小児早期警告スコアや敗血症のリスク層別化により悪化の検出感度が上がる [?]。本問も5項目を比較し、最も緊急を要する1項目を選ぶ形式である。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "単一バイタルサイン vs 複合評価"
+    },
+    {
+      "points": "乳児は心拍出量を心拍数で調節する割合が大きいため、徐脈が循環不全に直結しやすいとされる [?]。成人では1回拍出量の調節で補える範囲が広いため、同じ程度の徐脈でも許容幅が異なる。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "心拍数依存の循環（乳児）vs 1回拍出量の調節（成人）"
+    }
+  ],
+  "eraConsiderations": [
+    "第119回（2025年）出題時、AHA 2020年PALSガイドラインの心拍数60/分未満の徐脈に対する緊急評価・心肺蘇生の基準は現在も変わらず、本問の正答は変わらない。",
+    "NICEの発熱ガイドラインNG143や敗血症ガイドラインNG254の改訂があっても、乳児の徐脈が最も緊急を要するバイタルサインである点は変わらない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Part 4: Pediatric Basic and Advanced Life Support: 2020 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care",
+      "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000000901",
+      "publisher": "American Heart Association",
+      "kind": "guideline",
+      "points": "AHA「Part 4: Pediatric Basic and Advanced Life Support: 2020 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care」（Circulation 2020;142:S469-S523）。乳児はおおむね1歳未満、1歳から思春期までを小児とする。心拍数60/分未満の徐脈は脈が触れていても緊急評価を要し、循環不全を伴い酸素化・換気を最適化しても改善しなければ直ちに心肺蘇生を開始する。徐脈による心停止前に心肺蘇生を開始する方が無脈性心停止後より転帰が良好。徐脈の是正可能な原因は低酸素血症・低血圧・低血糖・低体温・アシドーシス・薬物中毒。小児の徐脈は呼吸不全やショックの末期像として生じ心停止に先行する。ショックは代償期から非代償期（低血圧）へ進行し、代償期には頻脈と血管収縮で血圧が維持される。灌流不良の徴候は意識低下・尿量減少・乳酸アシドーシス・中心脈の減弱。心停止後6〜12時間の収縮期低血圧（年齢・性別で5百分位未満）は生存退院率低下と関連。心肺蘇生中の呼吸数は20〜30/分が推奨。敗血症性ショックでは輸液抵抗性の場合にエピネフリンまたはノルエピネフリン infusion を用いる"
+    },
+    {
+      "id": "SRC2",
+      "title": "Normal ranges of heart rate and respiratory rate in children from birth to 18 years of age: a systematic review of observational studies",
+      "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(10)62226-X/fulltext",
+      "publisher": "The Lancet",
+      "kind": "primary",
+      "points": "Fleming S ら「Normal ranges of heart rate and respiratory rate in children from birth to 18 years of age: a systematic review of observational studies」（Lancet 2011;377:1011-1018）。69研究、143,346例の心拍数データと3,881例の呼吸数データによる百分位チャート。心拍数中央値は出生時127/分、生後約1か月で145/分にピーク、2歳で113/分。呼吸数中央値は出生時44/分から2歳で26/分。既存の基準範囲と百分位チャートの不一致が著しい"
+    },
+    {
+      "id": "SRC3",
+      "title": "Fever in under 5s: assessment and initial management",
+      "url": "https://www.nice.org.uk/guidance/ng143",
+      "publisher": "National Institute for Health and Care Excellence（NICE）",
+      "kind": "guideline",
+      "points": "NICE NG143「Fever in under 5s: assessment and initial management」（2019年、2025年4月30日レビュー済み）。5歳未満の発熱の評価と初期管理を対象とし、体温計による発熱の検出、臨床評価、遠隔評価、非小児科医による管理、小児科専門医による管理、解熱薬、家庭でのケアの助言を扱う。CG160を置き換えた現行ガイドライン"
+    },
+    {
+      "id": "SRC4",
+      "title": "Suspected sepsis in under 16s: recognition, diagnosis and early management",
+      "url": "https://www.nice.org.uk/guidance/ng254",
+      "publisher": "National Institute for Health and Care Excellence（NICE）",
+      "kind": "guideline",
+      "points": "NICE NG254「Suspected sepsis in under 16s: recognition, diagnosis and early management」。16歳未満の敗血症疑いの認識・診断・早期管理を対象とし、リスク評価、初期治療、抗菌薬・輸液・酸素、感染源の特定と制御、早期モニタリングを扱う。NG51を部分的に置き換えた現行ガイドラインで、全国小児早期警告スコア（PEWS）をめぐる更新が進行中"
+    },
+    {
+      "id": "SRC5",
+      "title": "BTS Guideline for oxygen use in healthcare and emergency settings",
+      "url": "https://www.brit-thoracic.org.uk/quality-improvement/guidelines/emergency-oxygen/",
+      "publisher": "British Thoracic Society",
+      "kind": "guideline",
+      "points": "British Thoracic Society「BTS Guideline for oxygen use in healthcare and emergency settings」（Thorax 2017;72 Suppl 1:ii1-ii90、2019年12月更新）。高炭酸ガス性呼吸不全のリスクがない急性疾患患者の目標飽和度は94〜98%、慢性閉塞性肺疾患など高炭酸ガス性呼吸不全のリスクがある患者では88〜92%。目標飽和度に合わせた調節された酸素投与が重要"
+    },
+    {
+      "id": "SRC6",
+      "title": "Pocket book of hospital care for children: guidelines for the management of common childhood illnesses",
+      "url": "https://www.who.int/publications/i/item/9789241548373",
+      "publisher": "World Health Organization（WHO）",
+      "kind": "official",
+      "points": "世界保健機関（WHO）「Pocket book of hospital care for children: guidelines for the management of common childhood illnesses」第2版（2013年、ISBN 978-92-4-154837-3、全438頁）。低資源国の一次紹介レベル病院における小児の一般的な疾患の管理ガイドライン。重症小児の入院管理、発熱（マラリア・髄膜炎・敗血症）、肺炎などのトリアージと緊急対応を含む"
+    },
+    {
+      "id": "SRC7",
+      "title": "Surviving Sepsis Campaign International Guidelines for the Management of Septic Shock and Sepsis-Associated Organ Dysfunction in Children",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32032273/",
+      "publisher": "Pediatric Critical Care Medicine / Surviving Sepsis Campaign",
+      "kind": "guideline",
+      "points": "Weiss SL ら「Surviving Sepsis Campaign International Guidelines for the Management of Septic Shock and Sepsis-Associated Organ Dysfunction in Children」（Pediatr Crit Care Med 2020;21:e52-e106）。49名の国際専門家パネルによる77の提言。敗血症性ショックおよび敗血症関連臓器障害を有する小児（乳児・学童・青年を含む）の認識と管理、血行動態と蘇生、換気、内分泌・代謝療法を扱う"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

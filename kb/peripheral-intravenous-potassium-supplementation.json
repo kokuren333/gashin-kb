@@ -1,0 +1,517 @@
+{
+  "conceptId": "peripheral-intravenous-potassium-supplementation",
+  "nameJa": "末梢静脈輸液へのカリウム補充",
+  "nameEn": "Peripheral Intravenous Potassium Supplementation",
+  "questionIds": [
+    "medical-112-C-004"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・基本概念",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "カリウムイオンは一価の陽イオンであり、mEq表示とmmol表示の数値は等しくなる（1 mEq/L＝1 mmol/L）。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "塩化カリウム注射液は低カリウム血症の治療・予防に用いられる電解質補充薬であり、濃縮液は希釈してから投与しなければならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "維持輸液製剤は1日の水分・電解質の維持需要を補うための輸液であり、本問の製剤はNa 35 mEq/L、K 20 mEq/L、Cl 35 mEq/Lの組成である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "maintenance",
+      "title": "維持輸液とカリウム需要",
+      "statements": [
+        {
+          "id": "C4",
+          "text": "成人の維持輸液では、NICEガイドラインは水分25〜30 mL/kg/日と、カリウム・ナトリウム・クロール各約1 mmol/kg/日を初期処方の目安としている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "NICEは維持輸液の具体例として、初日に27 mmol/Lのカリウムを含む0.18%食塩水・4%ブドウ糖液を挙げている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "体重から算出したカリウム処方は市販の製剤の規格に合わせて丸めることが推奨され、67 kgの例では24時間で20 mmolと40 mmolのカリウムを含む輸液が例示されている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "維持輸液の処方では、経口・経腸摂取や薬剤・血液製剤など他のすべてのカリウム摂取源も考慮に入れる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "core-rule",
+      "title": "末梢静脈の濃度上限",
+      "statements": [
+        {
+          "id": "C8",
+          "text": "末梢静脈から投与するカリウム製剤の濃度は、40 mmol/L（40 mEq/L）を超えてはならないとされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "本問では基剤に既にK 20 mEq/Lが含まれているため、追加できる最大量は40から20を引いた20 mEqであり、正答は20 mEq（選択肢c）となる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "濃度上限は製剤全体の最終濃度に適用されるため、追加量だけでなく基剤中のカリウムも合算して判断しなければならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "40 mEq/Lを超える濃度では血管刺激性が強まり、静脈炎や血管攣縮の危険が高まる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "administration",
+      "title": "投与速度と投与経路",
+      "statements": [
+        {
+          "id": "C12",
+          "text": "末梢静脈ではカリウム投与速度は10 mEq/時以下とされることが多い[?]。この数値は今回の調査で一次資料によるライブ確認ができていないため未確認とする。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "中心静脈路では末梢より高濃度・高速の投与が可能とされることが多いが[?]、具体的な上限値は今回の調査で一次資料によるライブ確認ができていないため未確認とする。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "カリウムの静脈内投与は緩徐に行う必要があり、急速投与は心臓への有害事象を招くことがある。経口補充が可能な場合は経口がまず検討される[?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "safety",
+      "title": "高カリウム血症の危険性・モニタリング",
+      "statements": [
+        {
+          "id": "C15",
+          "text": "カリウム中毒の症状には、四肢のしびれ、弛緩性麻痺、倦怠感、錯乱、下肢の脱力感、低血圧、不整脈、心ブロック、心停止がある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "高カリウム血症では心電図上、P波の消失、QRS複合の拡大・不明瞭化、二相性波形の出現などがみられうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "NICEは、輸液管理上の重大事例として血清カリウム5.5 mmol/L超の高カリウム血症と、3.0 mmol/L未満の低カリウム血症を挙げている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "カリウムを含む輸液の投与中は、血清電解質・腎機能（尿素・クレアチニン）・体液バランスを少なくとも毎日再評価する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "adverse-effects",
+      "title": "血管外漏出・静脈炎",
+      "statements": [
+        {
+          "id": "C19",
+          "text": "カリウム含有液は組織刺激性が強く、血管外漏出が起きると局所の組織壊死や皮膚の剥離を来しうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "化学的静脈炎や静脈攣縮も報告されており、漏出が起きた場合は直ちにその部位での投与を中止する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "漏出時の対応として、プロカイン塩酸塩1%の局所浸潤（ヒアルロニダーゼの追加も可）や局所の加温が挙げられている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "indications",
+      "title": "低カリウム血症の補充の原則",
+      "statements": [
+        {
+          "id": "C22",
+          "text": "低カリウム血症の原因として、嘔吐・下痢・特定の薬剤などが挙げられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "腎機能障害のある患者ではカリウム投与により高カリウム血症を来しやすいため、より慎重な投与とモニタリングが必要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "高カリウム血症がみられない限り、妊娠中・授乳中のカリウム投与は児に安全と考えられている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "カリウムの静脈内補充は、経口補充ができない場合や重度の欠乏・症状がある場合に選択される[?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "monitoring",
+      "title": "検査・モニタリング",
+      "statements": [
+        {
+          "id": "C26",
+          "text": "輸液療法中は、バイタルサイン・体液バランス表・体重とともに、血清電解質（尿素・クレアチニン・電解質）の推移を追う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "塩化物濃度が120 mmol/Lを超える輸液を用いる場合は、血清塩化物濃度を毎日モニタリングし、高塩素血症や酸血症が出現したら処方を見直す。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "輸液管理計画は当初は毎日専門家がレビューし、安定した長期輸液では頻度を減らしてよい。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "special-populations",
+      "title": "小児・特殊病態",
+      "statements": [
+        {
+          "id": "C29",
+          "text": "小児・若年者の輸液療法はNICE NG29が別に定めており、成人用のCG174の対象外である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "高齢者・虚弱者、腎障害・心不全のある患者、リフィーディング症候群のリスクがある患者では、維持輸液量を少なめ（20〜25 mL/kg/日など）にすることが検討される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pitfalls",
+      "title": "鑑別・誤りやすい点",
+      "statements": [
+        {
+          "id": "C31",
+          "text": "「追加できる最大量」は基剤のカリウムを含まない追加分だけを問うており、最終濃度40 mEq/Lから基剤の20 mEq/Lを差し引く計算が要点である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "選択肢dの40 mEqを追加すると最終濃度は60 mEq/Lとなり上限を超えるため、40 mEqという数字自体が上限値であることと混同してはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "選択肢eの200 mEqを追加すると最終濃度は220 mEq/Lとなり、致死的な高カリウム血症・心停止の危険がある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C34",
+          "text": "NICEは「カリウムを輸液バッグに追加することは危険である」と述べており、臨床現場では原則としてカリウム添加済みの規格製剤を用いる。ただし本問は試験問題として追加可能量の上限を問うている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C35",
+          "text": "維持輸液のカリウム需要（約1 mmol/kg/日）と、欠乏の補充に必要な量は別物であり、維持需要だけでは既存の低カリウム血症は補正できない[?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "末梢静脈路ではカリウム濃度の上限は40 mmol/L（40 mEq/L）とされ、これを超える製剤は静脈炎や血管外漏出の危険から末梢には適さない。一方、中心静脈路では末梢より高濃度の投与が可能とされることが多いが[?]、具体的な上限値は今回の調査で一次資料によるライブ確認ができていないため、中心静脈路での上限を断定しない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "末梢静脈 vs 中心静脈"
+    },
+    {
+      "points": "NICEの維持輸液の具体例ではカリウム濃度27 mmol/Lの製剤が挙げられており、これは維持需要を満たすための濃度である。これに対し40 mEq/Lは末梢投与における安全性の上限であり、維持需要の目安と上限値を混同してはならない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "維持輸液のカリウム濃度 vs 補充の上限濃度"
+    },
+    {
+      "points": "基剤にK 20 mEq/Lを含む製剤へ2 mEqを追加すると最終濃度は22 mEq/Lとなり、上限40 mEq/Lを大きく下回るため安全ではあるが、問われている「最大量」ではない。最大量は基剤分と合わせて上限に達する20 mEqである。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "追加2 mEq vs 追加20 mEq"
+    },
+    {
+      "points": "基剤へ4 mEqを追加すると最終濃度は24 mEq/Lとなり、上限を下回るため安全ではあるが、やはり最大量ではない。2 mEq追加と同様、少量の追加は安全性の問題ではなく「最大量を問う設問への適合性」の問題である。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "追加4 mEq vs 追加20 mEq"
+    },
+    {
+      "points": "基剤へ40 mEqを追加すると最終濃度は60 mEq/Lとなり、末梢静脈の上限40 mEq/Lを超過する。「40」という数字は上限値そのものであるため、追加量として40 mEqを選ぶと上限を上回ってしまう点に注意が必要である。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "追加40 mEq vs 上限40 mEq/L"
+    },
+    {
+      "points": "基剤へ200 mEqを追加すると最終濃度は220 mEq/Lとなり、致死的な高カリウム血症・心停止の危険がある。治療域をはるかに超える量であり、選択肢として論外である。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4"
+      ],
+      "topic": "追加200 mEq vs 治療域"
+    },
+    {
+      "points": "NICEは「カリウムを輸液バッグに添加することは危険である」と述べており、臨床現場では原則としてカリウム添加済みの規格製剤を用いる。一方、本問は試験問題として製剤への追加可能量の上限を問うており、臨床の原則と試験の設問前提は区別して理解する必要がある。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "NICEの「バッグへのカリウム添加は危険」 vs 試験の出題前提"
+    },
+    {
+      "points": "高カリウム血症では四肢のしびれ・弛緩性麻痺・不整脈・心ブロック・心停止や、P波消失・QRS拡大などの心電図変化がみられうる。低カリウム血症はNICEでは血清カリウム3.0 mmol/L未満が重大事例とされ、両者は正反対の病態であり、カリウム補充では過不足の両方に注意する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "高カリウム血症 vs 低カリウム血症"
+    },
+    {
+      "points": "静脈炎・血管攣縮・血管外漏出による組織壊死は、投与部位の局所障害である。一方、高カリウム血症は全身性の電解質異常であり、心停止に至りうる。濃度上限は局所障害の予防と全身性毒性の予防の両方の意味を持つ。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "静脈炎・血管外漏出（局所障害） vs 高カリウム血症（全身性）"
+    },
+    {
+      "points": "成人の輸液療法はNICE CG174が対象とし、維持輸液の目安やモニタリングを定めている。小児・若年者（16歳未満）の輸液療法はNICE NG29が別に定めており、成人用の基準をそのまま小児に適用してはならない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ],
+      "topic": "成人の維持輸液 vs 小児・若年者の輸液療法"
+    },
+    {
+      "points": "維持輸液は1日の水分・電解質の維持需要を補うものであるのに対し、補充・置換輸液は既存の欠乏や異常な喪失、分布異常に対応して維持需要に加減するものである。NICEの5つのR（Resuscitation、Routine maintenance、Replacement、Redistribution、Reassessment）で区別される。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "維持輸液 vs 補充・置換輸液"
+    },
+    {
+      "points": "血清カリウム値の測定は投与量の判断の中心であるが、高カリウム血症の症状（しびれ・脱力・不整脈）や心電図変化も並行して観察する。数値だけでなく臨床症状と心電図を組み合わせて評価する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "血清カリウム値のモニタリング vs 臨床症状・心電図"
+    },
+    {
+      "points": "腎機能が正常な患者ではカリウムは尿中に排泄されるため、維持量の投与は比較的安全である。一方、腎機能障害のある患者ではカリウム投与により高カリウム血症を来しやすいため、より慎重な投与とモニタリングが求められる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "腎機能正常 vs 腎機能障害"
+    },
+    {
+      "points": "カリウム補充は経口投与が可能な場合は経口がまず検討され[?]、静脈内投与は経口摂取不能や重度の欠乏・症状がある場合に選択される[?]。経口と静脈内では安全性と投与速度の管理が大きく異なり、静脈内投与では濃度上限と投与速度の両方を守る必要がある。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "経口補充 vs 静脈内補充"
+    }
+  ],
+  "eraConsiderations": [
+    "第112回（2018年）出題時、末梢静脈のカリウム濃度上限40 mmol/Lという原則はWHOモデルフォーミュラリー2008およびBNFに既に記載されており、現在も変わらず、本問の正答は変わらない。",
+    "NICE CG174（成人輸液療法）は2013年策定で、2020年6月のサーベイランスでも推奨に影響する新エビデンスは認められていないため、維持輸液の目安（水分25〜30 mL/kg/日、カリウム約1 mmol/kg/日）も出題当時から変わらない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Intravenous fluid therapy in adults in hospital (CG174) — Recommendations",
+      "url": "https://www.nice.org.uk/guidance/cg174/chapter/1-Recommendations",
+      "publisher": "National Institute for Health and Care Excellence（NICE）",
+      "kind": "guideline",
+      "points": "NICE CG174「Intravenous fluid therapy in adults in hospital」推奨章。維持輸液は水分25〜30 mL/kg/日とK・Na・Cl各約1 mmol/kg/日が初期処方の目安、具体例は0.18%食塩水・4%ブドウ糖液にK 27 mmol/L（初日）、体重別カリウム処方は規格に合わせて丸める（67 kg例：24時間で20 mmolと40 mmol）、「Potassium should not be added to IV fluid bags as this is dangerous」、処方時は他のすべてのK摂取源を考慮、電解質・腎機能・体液バランスを少なくとも毎日再評価、Cl 120 mmol/L超の輸液では血清Clを毎日モニタリング、重大事例として高K血症（K 5.5 mmol/L超）と低K血症（K 3.0 mmol/L未満）、高齢者・腎障害・心不全・リフィーディングリスクでは20〜25 mL/kg/日を検討、5つのR（Resuscitation、Routine maintenance、Replacement、Redistribution、Reassessment）、2020年6月サーベイランスで推奨に影響する新エビデンスなし"
+    },
+    {
+      "id": "SRC2",
+      "title": "WHO model formulary 2008",
+      "url": "https://iris.who.int/handle/10665/44053",
+      "publisher": "World Health Organization（WHO）",
+      "kind": "official",
+      "points": "WHO Model Formulary 2008（Stuart, Kouimtzi, Hill編、WHO、2009年刊、634頁）。塩化カリウム（医療用）の項目で静脈内製剤の濃度上限40 mmol/Lが記載されており、Wikipediaの塩化カリウム（医療用）記事がp.491を引用している。IRISページで書誌情報の存在をライブ確認済み。本文の該当箇所そのものは今回の調査では直接閲覧できていないため、40 mmol/Lの数値はSRC4と併せて裏付けている。"
+    },
+    {
+      "id": "SRC3",
+      "title": "POTASSIUM CHLORIDE IN DEXTROSE injection, solution — FDA label via DailyMed",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=potassium+chloride+injection",
+      "publisher": "U.S. National Library of Medicine（DailyMed、FDA承認ラベル）",
+      "kind": "official",
+      "points": "DailyMed（米国国立医学図書館）掲載の塩化カリウム・ブドウ糖注射液のFDA承認ラベル。カリウム含有液は組織刺激性が強く血管外漏出で局所組織壊死・皮膚剥離を来しうる、化学的静脈炎・静脈攣縮の報告、漏出時は直ちに投与中止しプロカイン塩酸塩1%局所浸潤（ヒアルロニダーゼ追加可）や局所加温、カリウム中毒症状（四肢しびれ、弛緩性麻痺、倦怠感、錯乱、下肢脱力、低血圧、不整脈、心ブロック、心電図変化としてP波消失・QRS拡大と不明瞭化・二相性波形、心停止）、悪心・嘔吐・腹痛・下痢"
+    },
+    {
+      "id": "SRC4",
+      "title": "Potassium chloride (medical use)",
+      "url": "https://en.wikipedia.org/wiki/Potassium_chloride_(medical_use)",
+      "publisher": "Wikipedia",
+      "kind": "reference",
+      "points": "Wikipedia「Potassium chloride (medical use)」。静脈内投与用の製剤濃度は40 mmol/Lを超えてはならない（出典としてBNF 69およびWHO Model Formulary 2008 p.491を引用）、濃縮液は希釈してから投与する、急速な静脈内投与は心臓の問題を来しうる、低カリウム血症は嘔吐・下痢・特定の薬剤で起こりうる、腎機能障害のある患者ではより慎重な投与が必要、経口投与では腹痛・消化性潰瘍・消化管出血がありうる、過量投与は高カリウム血症となりしびれ・伝導ブロック・不整脈などを来す、WHO必須医薬品リスト収載"
+    },
+    {
+      "id": "SRC5",
+      "title": "Intravenous fluid therapy in children and young people in hospital (NG29) — Overview",
+      "url": "https://www.nice.org.uk/guidance/ng29",
+      "publisher": "National Institute for Health and Care Excellence（NICE）",
+      "kind": "guideline",
+      "points": "NICE NG29「Intravenous fluid therapy in children and young people in hospital」概要。16歳未満の小児・若年者を対象とする輸液療法ガイドラインであり、成人のCG174とは対象が異なる。評価・モニタリング、蘇生、維持、置換・再分布、ナトリウム異常の管理、教育訓練を扱う。"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

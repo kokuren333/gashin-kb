@@ -1,0 +1,357 @@
+{
+  "conceptId": "pneumocystis-pneumonia",
+  "nameJa": "ニューモシスチス肺炎",
+  "nameEn": "Pneumocystis pneumonia",
+  "questionIds": [
+    "medical-111-D-032",
+    "medical-111-I-018",
+    "medical-114-F-066",
+    "medical-114-F-067",
+    "medical-115-A-037",
+    "medical-116-D-032",
+    "medical-119-F-072",
+    "medical-119-F-073"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・宿主要因",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "ニューモシスチス肺炎（PCP）は Pneumocystis jirovecii による真菌感染症で、免疫不全者に発症する。危険因子として、HIV 感染、原発性免疫不全、早産、悪性腫瘍、移植後の免疫抑制薬使用、長期の高用量ステロイド使用が挙げられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "P. jirovecii は真菌に分類されるが、標準化された系での培養は困難であり、診断は呼吸器検体からの病原体の直接検出に依る。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態",
+      "statements": [
+        {
+          "id": "C3",
+          "text": "重症 PCP では好中球性の肺胞内炎症によりびまん性肺胞障害を生じ、ガス交換障害と呼吸不全に至る。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "PCP はほぼ全例で、安静時または労作時に低酸素血症を伴う。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "感染局所では栄養型が嚢子型より優位に多く（約 10:1 と報告）、栄養型は肺胞 I 型上皮細胞に付着して増殖する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "AIDS 関連 PCP では、血清 KL-6 が非 HIV の PCP 患者より高値であったと報告されている（Nakamura らの検討を SRC5 が引用）。KL-6 は間質性肺炎一般で上昇する指標であり、PCP に特異的な指標ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "PCP の確定診断は、気管支肺胞洗浄液・誘発喀痰・気管吸引物などの呼吸器検体で、病原体を PCR・直接蛍光抗体法・顕微鏡検査により証明することが基本である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "シストの染色には Grocott-Gomori methenamine-silver、toluidine blue O、calcofluor white を用いる。栄養型は Wright-Giemsa や Diff-Quik 染色で検出する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "血清 β-D-グルカンは PCP の補助的診断法である。(1→3)-β-D-グルカンは多くの真菌の細胞壁成分であり、PCP 以外の真菌感染症でも陽性となりうるため特異度は高くない。呼吸器検体が得られない場合は、血清 LDH とあわせて支持所見として用いられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "血清 β-D-グルカンの偽陽性は、血液透析のセルロース膜、免疫グロブリン製剤・アルブミン製剤（セルロース系深層フィルターを通した製剤）、グルカン含有ガーゼへの曝露、一部の抗菌薬（再構成バイアル濃度）で報告されている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "呼吸器検体の PCR 法は高感度であり、Pneumocystis DNA を検出できる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "胸部 X 線は正常のこともあり、HRCT では典型的にびまん性のすりガラス影を示す。経過中に嚢胞性変化や気胸を伴うことがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "PCP の低酸素血症は、安静時の室内気 SpO2 92% 未満、PaO2 70 mmHg 未満、または肺胞動脈酸素分圧較差（A-a 較差）35 mmHg 以上で定義される。重症度は、軽症（A-a 較差 35 未満かつ/または PaO2 70 以上）、中等症（A-a 較差 35 以上 45 未満、または PaO2 60 以上 70 未満）、重症（A-a 較差 45 以上、または PaO2 60 未満）に分類される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C14",
+          "text": "PCP の第一選択治療は ST 合剤（トリメトプリム・スルファメトキサゾール）である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "代替薬として、ペンタミジン（静注・吸入）、アトバコン、クリンダマイシン・プリマキン、トリメトプリム・ダプソンが挙げられる。ST 合剤はアトバコンより有効な可能性があるが、有害事象は多い。クリンダマイシン・プリマキン、トリメトプリム・ダプソン、静注ペンタミジンは ST 合剤と同程度の有効性とされる（SRC4 の系統的レビュー、HIV 感染者を対象とする）。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "中等症以上の低酸素血症（PaO2 70 mmHg 未満、または A-a 較差 35 mmHg 以上）を伴う HIV 関連 PCP では、抗 PCP 治療開始後 72 時間以内の早期の副腎皮質ステロイド併用が 1 か月死亡率を低下させる。軽度の低酸素血症では死亡率低下は示されていない（米国の NIH・CDC・IDSA の推奨を引用する二次要約）。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "非 HIV の PCP に対するステロイド併用は一律には推奨されない。低酸素血症や呼吸不全を伴う例では死亡率低下の報告があるが、軽〜中等症の混合集団ではメタ解析で死亡率上昇が報告されており、根拠は限られる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "予防・HIV 関連の時期",
+      "statements": [
+        {
+          "id": "C18",
+          "text": "HIV 感染者では CD4 数 200/μL 未満で PCP 予防（ST 合剤）を行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "HIV 感染者で CD4 数 50/μL 未満かつ抗 HIV 治療を速やかに開始できない場合は、非結核性抗酸菌症（MAC）の予防を行う。これは PCP 予防とは別の対象である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "HIV 感染が疑われる児には生後 4〜6 週から ST 合剤による PCP 予防を開始し、1 歳までは CD4 数にかかわらず継続する。授乳していない児では、生後 14〜21 日目および 1 か月以降の 2 回以上の検査が陰性であれば、PCP 予防を行わなくてよいとされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "PCP 発症時の抗 HIV 治療開始は 2 週以内とされる（推奨レベル AI）。呼吸不全例のデータは不足している。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "培養 と 病原体の直接検出",
+      "points": "PCP は標準化された培養が困難で、診断は呼吸器検体の顕微鏡検査、PCR、直接蛍光抗体法で行う。培養同定は PCP の診断手段として挙げられていない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "シスト染色 と 他の染色（Gram・H-E・Papanicolaou・墨汁・Congo-red・Ziehl-Neelsen）",
+      "points": "SRC5 が PCP の染色として挙げるのは Grocott-Gomori methenamine-silver、toluidine blue O、calcofluor white（シスト）と Wright-Giemsa、Diff-Quik（栄養型）である。Gram、H-E、Papanicolaou、墨汁、Congo-red、Ziehl-Neelsen は SRC5 の PCP 染色に挙がらない。各染色の対象そのものは本出典では扱っていない。",
+      "sourceIds": [
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "ST 合剤 と 代替薬・他系統抗菌薬・抗真菌薬",
+      "points": "PCP の治療薬として挙がるのは ST 合剤、ペンタミジン、アトバコン、クリンダマイシン・プリマキン、トリメトプリム・ダプソンである。メロペネム、レボフロキサシン、アモキシシリン・クラブラン酸、ボリコナゾールは SRC4 の PCP 治療薬リストに挙がらない。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "PCP 予防（ST 合剤）と MAC 予防",
+      "points": "CD4 200/μL 未満は PCP 予防、CD4 50/μL 未満で ART を速やかに開始できない場合は MAC 予防と、対象が分けて記載されている。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "PCP の危険因子 と 本症例の候補因子（性別・年齢・耐糖能異常・ワクチン接種・プレドニゾロン内服）",
+      "points": "危険因子として挙がるのは HIV 感染、原発性免疫不全、早産、悪性腫瘍、移植後免疫抑制薬、長期高用量ステロイドである。性別、年齢、耐糖能異常、ワクチン接種は挙がらない。長期高用量ステロイドの量と期間の基準は本出典に記載がない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "KL-6 と PCP",
+      "points": "AIDS 関連 PCP では、非 HIV の PCP 患者より血清 KL-6 が高値と報告されている。KL-6 は間質性肺炎一般で上昇するため、PCP に特異的ではない。非 HIV の PCP における KL-6 の報告は本出典にない。",
+      "sourceIds": [
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "β-D-グルカン 真陽性 と 偽陽性",
+      "points": "β-D-グルカンは PCP の補助指標だが非特異的である。PCP 以外の真菌感染症でも上昇し、免疫グロブリン・アルブミン製剤、セルロース膜透析、グルカン含有ガーゼ、一部の抗菌薬でも偽陽性となりうる。陽性のみで PCP を確定する根拠にはならず、病原体の証明が基準となる。",
+      "sourceIds": [
+        "SRC5",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "ガス交換障害 と 換気障害（肺胞低換気・呼吸筋疲労・上気道閉塞）",
+      "points": "PCP の病態の主体は肺胞レベルのガス交換障害と低酸素血症である。呼吸筋疲労、上気道閉塞、肺胞低換気を主病態とする記載は本出典にない。",
+      "sourceIds": [
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "HIV 関連 PCP と 非 HIV PCP のステロイド併用",
+      "points": "HIV 関連の中等症以上の低酸素血症例では、72 時間以内の早期ステロイド併用が死亡率を下げる。非 HIV 例では一律の併用は推奨されず、根拠は限られる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "出題年（第 111〜120 回、2017〜2026 年）と現在の標準の比較について、本ファイルで取得できた一次資料は限定的である。取得できたのは、2026 年 3 月版の抗 HIV 治療ガイドライン（SRC1、和歌山県掲載 PDF）、2013 年の AAFP 要約（SRC2）、2024 年の CCJM 解説（SRC3）、2008 年の Clinical Evidence（SRC4）、2015 年の総説（SRC5）、2006 年の β-D-グルカン試験（SRC6）である。",
+    "日本の日和見感染症ガイドライン（PCP の治療・ステロイド基準）の本文は未取得である。haart-support.jp の /pdf/guideline.pdf は 404 で、同サイトの PDF は 2021 年版の抗 HIV 治療ガイドラインのみだった。日本の PCP 診療の一次資料は本ファイルに含まれない。",
+    "米国の NIH・CDC の日和見感染症ガイドラインは clinicalinfo.hiv.gov、cdc.gov が HTTP 403 で本文を取得できなかった。治療用量、治療期間、ステロイドの量（PSL 換算）、ST 合剤の禁忌・注意は本ファイルに記載していない。",
+    "PCP 発症時の ART 開始 2 週以内（AI）と、CD4 200/μL 未満の PCP 予防は、SRC1 の 2026 年版で確認した。2017〜2025 年版との差は未確認である。",
+    "ステロイド併用の基準（PaO2 70 mmHg 未満、A-a 較差 35 mmHg 以上、72 時間以内）は SRC2 と SRC3 の二次要約に基づく。現行ガイドライン本文での確認は未実施である。",
+    "SRC4（Clinical Evidence 2008）は版が古く、HIV 感染者を対象とする。代替薬と危険因子の記載は現行の総説（SRC5）と整合するが、非 HIV 例への適用は限定的である。",
+    "SRC5 は Tasaka S. ほか、Clinical Medicine Insights: Circulatory, Respiratory and Pulmonary Medicine 2015;9(Suppl 1):19–28 の総説である。HIV 感染者を主対象とするため、非 HIV 例（115・116・119 の症例）に用いる際は範囲を限定している。",
+    "β-D-グルカンの偽陽性報告（SRC6、2006 年）は製剤の製造工程の変更により頻度が変わっている可能性がある。現行製剤での頻度は未確認である。",
+    "116-D-032 は HIV 感染の情報がなく、非 HIV の PCP に対する ST 合剤第一選択の根拠は、HIV を主対象とする総説（SRC4、SRC5）に限られる。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "抗HIV治療ガイドライン（2026年3月版）",
+      "url": "https://www.pref.wakayama.lg.jp/prefg/041200/h_kansen/aids/harisashi_d/fil/guideline2026.pdf",
+      "publisher": "厚生労働科学研究班（和歌山県ホームページ掲載 PDF）",
+      "kind": "guideline",
+      "points": "PCP 予防は CD4 200/μL 未満。MAC 予防は CD4 50/μL 未満で ART を速やかに開始できない場合。HIV 感染が疑われる児は生後 4〜6 週から ST 合剤を開始し 1 歳まで継続し、授乳していない児は 14〜21 日目と 1 か月以降の 2 回以上の陰性で予防を省略可能。PCP 発症時の ART 開始は 2 週以内（AI、呼吸不全例のデータ不足）。本文は抗 HIV 治療ガイドラインであり、日和見感染症ガイドラインではない。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Corticosteroids for Presumed Pneumocystis Pneumonia in Patients with HIV Infection",
+      "url": "https://www.aafp.org/afp/2013/0715/od1.pdf",
+      "publisher": "American Academy of Family Physicians（American Family Physician, 2013年7月15日号）",
+      "kind": "society",
+      "points": "中等症以上の低酸素血症を伴う HIV 関連 PCP で、抗 PCP 治療開始後 72 時間以内の早期ステロイド併用が 1 か月死亡率を低下させる。軽度の低酸素血症では効果を示せず。推奨の出典は NIH・CDC・IDSA のガイドラインであり、本 AAFP はその要約。"
+    },
+    {
+      "id": "SRC3",
+      "title": "When should I give corticosteroids to my patient with Pneumocystis pneumonia?",
+      "url": "https://www.ccjm.org/content/91/4/217",
+      "publisher": "Cleveland Clinic Journal of Medicine, 2024; 91(4):217-219（Gupta S, Bebell LM）",
+      "kind": "review",
+      "points": "低酸素血症の定義（室内気 SpO2 92% 未満、PaO2 70 mmHg 未満、A-a 較差 35 mmHg 以上）と重症度分類。PCP 診断は呼吸器検体の PCR または直接蛍光抗体法、補助として β-D-グルカンと LDH。非 HIV 例のステロイドは根拠が限られ、定期的な併用は推奨されない。"
+    },
+    {
+      "id": "SRC4",
+      "title": "HIV: treating Pneumocystis pneumonia (PCP)（Clinical Evidence）",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2907978",
+      "publisher": "BMJ Publishing Group（BMJ Clin Evid. 2008;2008:2501）、PMC 掲載",
+      "kind": "review",
+      "points": "PCP の危険因子（HIV 感染、原発性免疫不全、早産、悪性腫瘍、移植後免疫抑制薬、長期高用量ステロイド）。TMP-SMX が第一選択。アトバコンより有効な可能性があるが有害事象が多い。クリンダマイシン・プリマキン、トリメトプリム・ダプソン、静注ペンタミジンは同程度の有効性。HIV 感染者を対象とし、2008 年版。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Pneumocystis Pneumonia in Human Immunodeficiency Virus–infected Adults and Adolescents: Current Concepts and Future Directions",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4536784",
+      "publisher": "Tasaka S. ほか, Clinical Medicine Insights: Circulatory, Respiratory and Pulmonary Medicine. 2015;9(Suppl 1):19–28（PMC 掲載）",
+      "kind": "review",
+      "points": "診断：呼吸器検体の顕微鏡検査が基準で、培養は困難。シストは Grocott-Gomori、toluidine blue O、calcofluor white、栄養型は Wright-Giemsa、Diff-Quik。PCR は高感度。β-D-グルカンは補助。CXR は正常のこともあり、CT は両側性のびまん性すりガラス影、嚢胞や気胸を伴うことがある。病態：重症例は好中球性炎症によるびまん性肺胞障害と gas exchange 障害。血清 KL-6 は AIDS 関連 PCP で非 HIV の PCP より高値と報告。HIV 感染者が主対象。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Reactivity of (1→3)-β-D-Glucan Assay with Commonly Used Intravenous Antimicrobials",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1610103",
+      "publisher": "Antimicrobial Agents and Chemotherapy. 2006（PMID 17005829）、PMC 掲載",
+      "kind": "paper",
+      "points": "β-D-グルカン偽陽性の原因：血液透析のセルロース膜、免疫グロブリン・アルブミン等の血液製剤（セルロース系深層フィルター由来）、グルカン含有ガーゼへの曝露。抗菌薬では一部（コリスチン、セフェピム等）が再構成バイアル濃度で陽性となったが、通常の最大血中濃度では陽性とならなかった。"
+    }
+  ],
+  "researchedBy": "haiku (claude -p, ai-server; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

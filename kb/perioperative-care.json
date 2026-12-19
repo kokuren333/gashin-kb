@@ -1,0 +1,491 @@
+{
+  "conceptId": "perioperative-care",
+  "nameJa": "周術期管理",
+  "nameEn": "Perioperative Care",
+  "questionIds": [
+    "medical-116-A-038"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・ERASの概念",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "ERASは、手術侵襲に対するストレス反応と恒常性の喪失を抑え、術後の回復を早めることを目的とした、術前から術後までを通じた多職種による周術期ケアの枠組みである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "ERASは単独の手技ではなく、術前説明、絶飲食の短縮、体温管理、鎮痛、早期経口摂取、早期離床など多数の要素を組み合わせた統合的なプロトコルである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "ERASのエビデンスが最も強いのは結腸切除であり、開腹手術と腹腔鏡手術の双方に適用される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "preoperative-care",
+      "title": "術前説明・最適化",
+      "statements": [
+        {
+          "id": "C4",
+          "text": "術前に手術・麻酔や回復過程について十分な説明とカウンセリングを行うと、不安や疼痛が軽減し、在院日数や転帰の改善につながりうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "喫煙者は呼吸器合併症や創傷治癒遅延のリスクが高いため、術前少なくとも4週間前からの禁煙が推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "術前の栄養スクリーニングで栄養不良が見つかった場合、経口栄養補充を中心とした栄養療法を術前7〜10日以上行うことが推奨される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "preoperative-care",
+      "title": "術前絶飲食・糖質負荷",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "選択的結腸手術では、固形物は麻酔導入の6時間前まで、清澄液は2時間前まで摂取してよい。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "術前夜からの長時間の絶食は避け、麻酔導入2時間前まで清澄液や糖質飲料の摂取を認める。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "術前夜800 mLと麻酔導入2〜3時間前400 mLの糖質飲料は、術後のインスリン抵抗性を軽減し、術前の不快感を和らげる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "胃排出遅延がある患者や緊急手術では、清澄液や糖質飲料の2時間前までの摂取は安全とはいえず、絶食を継続する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "preoperative-care",
+      "title": "腸管前処置",
+      "statements": [
+        {
+          "id": "C11",
+          "text": "結腸手術では、全身性抗菌薬予防投与を行う前提で、機械的腸管前処置単独には臨床的な利点がなく、脱水や不快感を招くためルーチンには行わない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "直腸手術では転流ストーマを造設することが多く、その場合は腸管前処置や浣腸が検討されることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "preoperative-care",
+      "title": "感染予防・静脈血栓塞栓症予防",
+      "statements": [
+        {
+          "id": "C13",
+          "text": "手術部位感染予防のため、抗菌薬は皮膚切開前に単回投与し、薬剤の半減期や手術時間に応じて追加投与を検討する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "皮膚消毒にはクロルヘキシジン-アルコールによる擦式消毒が推奨される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "大腸手術では弾性ストッキングの着用と低分子ヘパリンによる薬物的予防を併用し、大腸癌など血栓リスクが高い患者では28日間の延長予防を検討する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "術中輸液・体温管理",
+      "statements": [
+        {
+          "id": "C16",
+          "text": "周術期の輸液は体液の過剰を避け、ほぼゼロバランスに近い管理を目指し、体重増加が2.5 kgを超えるような過剰輸液を避ける。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "全身麻酔や神経軸麻酔では体温調節が障害され低体温になりやすいため、体温を36℃以上に維持することが重要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "軽度の術中低体温でも出血量や輸血率が増加し、感染や心合併症のリスクが高まるため、送風加温や加温輸液などで積極的に加温し、手術室の室温も21℃以上に保つ。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "鎮痛・硬膜外麻酔",
+      "statements": [
+        {
+          "id": "C19",
+          "text": "術後鎮痛はオピオイドをできるだけ避け、硬膜外鎮痛や末梢神経ブロックを含む多様式鎮痛を基本とする。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "開腹による結腸・直腸手術では、胸部硬膜外鎮痛が全身性オピオイドより優れた鎮痛をもたらす標準的な鎮痛法である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "持続硬膜外鎮痛は局所麻酔薬と脂溶性オピオイドの併用が単剤より優れ、手術前から開始し、術中・術後48〜72時間継続する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "腹腔鏡下結腸手術では硬膜外鎮痛の利点は示されておらず、在院日数を延長する可能性もあるため、開腹手術と区別して考える。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "postoperative-care",
+      "title": "術後栄養・早期経口摂取",
+      "statements": [
+        {
+          "id": "C23",
+          "text": "吻合を伴う結腸手術でも、術後4時間からの早期経口摂取は安全であることが示されている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "ほとんどの患者には手術当日から食事と経口栄養補助食品を提供すべきであり、経口摂取の遅れは感染合併症の増加や回復遅延と関連する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "早期経口摂取は従来の経口摂取と比べて在院日数と術後合併症を減らし、吻合部漏出や肺炎、創感染の増加は認められなかった。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "postoperative-care",
+      "title": "チューブ・ドレーン・カテーテル",
+      "statements": [
+        {
+          "id": "C26",
+          "text": "術後の胃管はルーチンには留置せず、必要な場合にのみ選択的に用いる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "尿道カテーテルは術後1日目の抜去を原則とし、男性や硬膜外鎮痛使用、骨盤手術など尿閉リスクが高い場合には留置期間を個別に調整する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "postoperative-care",
+      "title": "早期離床",
+      "statements": [
+        {
+          "id": "C28",
+          "text": "長期のベッド上安静は肺合併症、骨格筋力の低下、血栓塞栓症、インスリン抵抗性のリスクを高めるため、術後早期からの離床が推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "術後1〜3日目の離床がERASの成功と関連し、離床の遅れは肺合併症の発生を最大で約3倍に高めるとの報告がある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "早期離床は患者への説明と励ましを通じて行い、疼痛管理の不十分さや点滴・カテーテルの長期留置が離床の妨げになる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "postoperative-care",
+      "title": "イレウス・PONV対策",
+      "statements": [
+        {
+          "id": "C31",
+          "text": "術後イレウスに対しては、硬膜外鎮痛によるオピオイド回避、早期経口摂取、ガム咀嚼や下剤を含む多様式アプローチが腸管機能の回復を促す。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "術後悪心・嘔吐の予防は、リスク因子が2つ以上ある患者では多様式の予防投与を標準とし、発症時にも多様式で治療する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "固形物は麻酔導入の6時間前まで、清澄液は2時間前まで摂取できる。固形物と清澄液では許容される絶食時間が異なり、手術の2時間前まで固形物を許可することは誤りである。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "固形物と清澄液の術前絶食時間"
+    },
+    {
+      "points": "術前の糖質飲料はインスリン抵抗性を軽減し、術前の不快感を和らげる。一方、術前夜からの長時間の絶食は異化反応を助長し、術後のインスリン抵抗性や蛋白分解を悪化させる。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "術前糖質負荷 vs 長時間絶食"
+    },
+    {
+      "points": "結腸手術では機械的腸管前処置単独に臨床的な利点がなく、脱水や不快感を招くためルーチンには行わない。これに対し直腸手術では転流ストーマを造設することが多く、腸管前処置や浣腸が検討されることがある。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "結腸手術 vs 直腸手術における機械的腸管前処置"
+    },
+    {
+      "points": "開腹結腸・直腸手術では、胸部硬膜外鎮痛は全身性オピオイドより優れた鎮痛をもたらし、手術ストレス反応やインスリン抵抗性を抑え、腸管機能の回復を早める。全身性オピオイドは鎮痛が劣り、腸管運動抑制や悪心・嘔吐の原因となりやすい。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "硬膜外鎮痛 vs 全身性オピオイド鎮痛"
+    },
+    {
+      "points": "開腹結腸手術の標準は胸部硬膜外鎮痛であり、切開部を覆う知覚ブロックと交感神経ブロックが得られる。腰部硬膜外は上腹部の知覚ブロックが不十分で、下肢の運動ブロックや尿閉のリスクがあるため推奨されない。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "胸部硬膜外鎮痛 vs 腰部硬膜外鎮痛"
+    },
+    {
+      "points": "開腹手術では胸部硬膜外鎮痛が標準的な鎮痛法であるのに対し、腹腔鏡下結腸手術では硬膜外鎮痛の利点は示されておらず、在院日数を延長する可能性もある。術式によって鎮痛法の位置づけが異なる。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "開腹手術 vs 腹腔鏡手術における硬膜外鎮痛"
+    },
+    {
+      "points": "術中の体温を36℃以上に維持するには、送風加温や加温輸液などの積極的な加温が必要であり、手術室の室温も21℃以上に保つ。室温のみに頼る管理では全身麻酔による体温調節障害で低体温となり、出血量や感染のリスクが高まる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "積極的加温 vs 室温のみの体温管理"
+    },
+    {
+      "points": "術後の経口摂取は手術当日、早ければ術後4時間から開始でき、吻合部漏出や肺炎、創感染の増加は認められない。従来のように排ガスや排便を待ってから1週間遅らせる方法は、感染合併症の増加や回復遅延と関連する。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "早期経口摂取 vs 従来の遅延経口摂取"
+    },
+    {
+      "points": "長期のベッド上安静は肺合併症、骨格筋力の低下、血栓塞栓症、インスリン抵抗性のリスクを高める。術後早期からの離床はこれらの有害事象を減らし、回復を早めるため、安静を続けるのではなく積極的に離床を促す。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "早期離床 vs 長期ベッド上安静"
+    },
+    {
+      "points": "術後の胃管はルーチンに留置すると経口栄養の開始を遅らせるだけで利点がなく、早期経口摂取を妨げる。胃管を留置しない管理では在院日数と術後合併症が減少し、胃管の再挿入率や嘔吐、死亡率に差は認められなかった。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "術後胃管ルーチン留置 vs 胃管なし"
+    },
+    {
+      "points": "尿道カテーテルは低リスク例では術後1日目に抜去するのが原則であり、長期留置は尿路感染や尿閉のリスクを高める。男性や硬膜外鎮痛使用、骨盤手術など尿閉リスクが高い場合には、留置期間を個別に調整する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "尿道カテーテル早期抜去 vs 長期留置"
+    },
+    {
+      "points": "周術期の輸液はほぼゼロバランスに近い管理を目指し、過剰輸液による体重増加を避ける。過剰な輸液は腸管浮腫や合併症を招くため、循環血液量の維持と過剰投与の回避の両立が求められる。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "制限輸液 vs 過剰輸液"
+    },
+    {
+      "points": "大腸手術の静脈血栓塞栓症予防は、弾性ストッキングなどの機械的予防に加え、低分子ヘパリンによる薬物的予防を併用する。大腸癌など血栓リスクが高い患者では28日間の延長予防を検討する。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "薬物的VTE予防 vs 機械的予防のみ"
+    },
+    {
+      "points": "術前に手術・麻酔や回復過程について十分な説明とカウンセリングを行うと、不安や疼痛が軽減し、在院日数や転帰の改善につながりうる。説明がないまま手術に臨むと、不安の増大や疼痛の増強、回復の遅れを招きやすい。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "術前カウンセリングあり vs なし"
+    }
+  ],
+  "eraConsiderations": [
+    "第116回（2022年）出題時、ERAS Societyの2018年大腸手術ガイドラインが現行の推奨であり、本問の正答である持続硬膜外麻酔による鎮痛は、同ガイドラインの開腹手術における標準的鎮痛法と一致する。",
+    "ERAS Societyのガイドライン一覧には2025年の選択的結腸手術における術前ケアの更新版が掲載されているが、全文のライブ確認はできていないため、本KBは2018年版を主拠とする。絶飲食・早期離床・早期経口摂取・体温管理・硬膜外鎮痛の基本方針は2018年版の枠組みで説明できる。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Guidelines for Perioperative Care in Elective Colorectal Surgery: Enhanced Recovery After Surgery (ERAS) Society Recommendations: 2018",
+      "url": "https://link.springer.com/article/10.1007/s00268-018-4844-y",
+      "publisher": "ERAS Society（World Journal of Surgery）",
+      "kind": "guideline",
+      "points": "ERAS Society「Guidelines for Perioperative Care in Elective Colorectal Surgery: Enhanced Recovery After Surgery (ERAS) Society Recommendations: 2018」（World J Surg 2019）。術前カウンセリング、禁煙4週間以上、栄養スクリーニングと術前7〜10日以上の栄養療法、機械的腸管前処置は結腸手術でルーチン回避、固形物6時間・清澄液2時間前までの絶飲食、糖質飲料は前夜800 mL＋導入2〜3時間前400 mL、ゼロバランスに近い輸液管理、体温36℃以上維持と積極的加温（送風加温・加温輸液、室温21℃以上）、オピオイド回避の多様式鎮痛、胸部硬膜外鎮痛は開腹手術の金標準で手術前から開始し48〜72時間継続、腹腔鏡手術では硬膜外の利点なし、早期経口摂取は術後4時間から安全で手術当日から食事を提供、術後胃管ルーチン回避、尿道カテーテルは低リスク例で術後1日目抜去、長期臥床の有害性と術後1〜3日目の離床、イレウス対策"
+    },
+    {
+      "id": "SRC2",
+      "title": "Guidelines for perioperative care in elective rectal/pelvic surgery: Enhanced Recovery After Surgery (ERAS) Society recommendations",
+      "url": "https://www.clinicalnutritionjournal.com/article/S0261-5614(12)00179-3/fulltext",
+      "publisher": "ERAS Society / ESPEN / IASMEN（Clinical Nutrition）",
+      "kind": "guideline",
+      "points": "ERAS Society / ESPEN / IASMEN「Guidelines for perioperative care in elective rectal/pelvic surgery: Enhanced Recovery After Surgery (ERAS) Society recommendations」（Clinical Nutrition 2013）。絶飲食は清澄液2時間・固形物6時間前まで、糖質負荷、禁煙・節酒4週間、機械的腸管前処置は原則回避（転流ストーマ造設時は検討）、弾性ストッキング＋低分子ヘパリンによるVTE予防と大腸癌での28日延長、抗菌薬は皮膚切開前に単回投与、クロルヘキシジン-アルコール皮膚消毒、PONV多様式予防、胃管ルーチン回避、低体温回避、骨盤ドレーン非ルーチン、尿道カテーテルは低リスク例で術後1日目抜去、ガム咀嚼・下剤によるイレウス対策、胸部硬膜外鎮痛は開腹直腸手術で48〜72時間、早期離床・早期経口摂取"
+    },
+    {
+      "id": "SRC3",
+      "title": "Enhanced recovery after surgery: a consensus review of clinical care for patients undergoing colonic resection",
+      "url": "https://www.clinicalnutritionjournal.com/article/S0261-5614(05)00023-3/fulltext",
+      "publisher": "Clinical Nutrition",
+      "kind": "review",
+      "points": "Fearonら「Enhanced recovery after surgery: a consensus review of clinical care for patients undergoing colonic resection」（Clinical Nutrition 2005）。結腸切除におけるERASプロトコルのコンセンサスレビュー。ERASは術前から術後までの多要素を統合した周術期ケアであり、単独の手技ではなく多様式アプローチで回復を高めること、結腸切除でのエビデンスが最も強いことを示す"
+    },
+    {
+      "id": "SRC4",
+      "title": "Consensus Review of Optimal Perioperative Care in Colorectal Surgery: Enhanced Recovery After Surgery (ERAS) Group Recommendations",
+      "url": "https://jamanetwork.com/journals/jamasurgery/fullarticle/405417",
+      "publisher": "ERAS Group（JAMA Network）",
+      "kind": "guideline",
+      "points": "Lassenら「Consensus Review of Optimal Perioperative Care in Colorectal Surgery: Enhanced Recovery After Surgery (ERAS) Group Recommendations」（Archives of Surgery / JAMA Surgery 2009）。ERAS Societyのガイドラインライブラリに収載された、結腸直腸手術における最適な周術期ケアのコンセンサスレビュー。全文はJAMA側のボットチェックによりライブでは読めなかったため、本KBではSRC1・SRC2と併記する形でのみ引用する"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}
