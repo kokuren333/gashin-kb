@@ -1,0 +1,542 @@
+{
+  "conceptId": "tetanus",
+  "nameJa": "破傷風",
+  "nameEn": "Tetanus",
+  "questionIds": [
+    "medical-117-D-047"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・病原体",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "破傷風は破傷風菌Clostridium tetaniの芽胞が創傷から侵入し、嫌気条件下で発芽・増殖して産生する神経毒テタノスパスミンによる急性疾患である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "破傷風菌の芽胞は土壌など環境中に広く存在し、熱や乾燥に強く、土中で数年間生存できる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "破傷風はヒトからヒトへは感染しない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態生理",
+      "statements": [
+        {
+          "id": "C4",
+          "text": "テタノスパスミンは運動神経終末から取り込まれて逆行性に中枢へ運ばれ、脊髄や脳幹の抑制性介在ニューロンからの神経伝達物質の放出を阻害する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "抑制回路の遮断により運動ニューロンが脱抑制され、持続性筋強直と、音や光などの刺激で誘発される有痛性痙攣が生じる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "抗毒素は未結合の遊離毒素を中和できるが、神経終末に既に結合した毒素には作用しないため、発症した症状を直接解除することはできない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "破傷風菌は偏性嫌気性菌であり、挫創・深い刺創・壊死組織など酸素の乏しい創傷環境で増殖しやすい。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "疫学・潜伏期",
+      "statements": [
+        {
+          "id": "C8",
+          "text": "潜伏期は通常3〜21日で、大部分の症例は受傷後14日以内に発症する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "日本では破傷風は感染症法に基づく届出対象疾患であり、診断した医師は7日以内に最寄りの保健所へ届け出る。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "1999〜2001年に日本で報告された228例のうち95%は35歳以上であり、定期接種を受けていない世代に多い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "土壌中の芽胞が創傷から侵入するため、災害後の土砂片付けなど土に触れる作業は破傷風菌への曝露機会となる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症状",
+      "statements": [
+        {
+          "id": "C12",
+          "text": "初期症状として開口障害（牙関緊縮）、嚥下困難、構音障害、頸部や咬筋のこわばりがみられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "顔面筋の持続性痙攣による破傷風顔貌（risus sardonicus）が特徴的である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "全身性の筋強直と、音や光などの刺激で誘発される有痛性痙攣発作を呈する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "重症例では後弓反張（opisthotonus）や呼吸筋痙攣による呼吸困難をきたす。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "自律神経障害として頻脈・血圧変動・発汗・発熱がみられることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断",
+      "statements": [
+        {
+          "id": "C17",
+          "text": "破傷風の診断は臨床所見に基づいて行い、検査による確定は必須ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "創傷歴と、開口障害・筋強直・痙攣という特徴的な症状の組み合わせが診断の鍵である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "創部からの原因菌の分離による病因診断はしばしば困難であり、菌が分離されなくても破傷風を否定できない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C20",
+          "text": "破傷風は医療緊急事態であり、入院のうえ集中治療室での管理が基本である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "抗破傷風ヒト免疫グロブリン（TIG）は遊離のテタノスパスミンを中和するため、直ちに投与する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "専門家の推奨するTIGの治療用量は単回500国際単位（IU）であり、3,000〜6,000 IUの高用量と同等の効果で、投与時の不快感が少ないとされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "治療の柱の一つは創傷の洗浄、壊死組織のデブリードマン、異物の除去である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "抗菌薬は破傷風菌の数を減らし、さらなる毒素産生を抑える目的で投与する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "メトロニダゾールは破傷風治療の抗菌薬の第一選択である。173例の前向き非無作為化試験で、メトロニダゾール群はプロカインペニシリン群より死亡率が低く、入院期間が短く、治療反応が良好であった。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "ペニシリンはGABA-A受容体を阻害して破傷風毒素の作用を増強しうることが、メトロニダゾールを代替薬とする根拠とされる。一方、3剤を比較した無作為化比較試験では、ベンザチンペニシリン・メトロニダゾール・ベンジルペニシリンの院内死亡率に有意差はなかった。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "筋痙攣の制御には鎮静薬や筋弛緩薬を用い、気道確保のため気管挿管・気管切開や人工呼吸が必要になることがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "アマンタジン塩酸塩はインフルエンザAウイルス感染症の予防・治療と、パーキンソン病および薬剤性錐体外路症状の治療に用いる薬であり、破傷風の治療薬ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "アムホテリシンBは進行性で生命を脅かす全身性真菌感染症の治療薬であり、破傷風菌には用いない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "アンジオテンシン変換酵素（ACE）阻害薬は高血圧、収縮性心不全、急性心筋梗塞後の死亡率低減に用いる薬であり、破傷風の治療薬ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prognosis",
+      "title": "予後・予防",
+      "statements": [
+        {
+          "id": "C31",
+          "text": "破傷風からの完全な回復には数か月を要することがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "破傷風に罹患しても自然免疫は獲得されず再感染しうるため、回復後に破傷風トキソイド含有ワクチンの接種が必要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "破傷風は破傷風トキソイド含有ワクチンで予防でき、WHOは生涯で計6回（初回3回＋追加3回）の接種を推奨している。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C34",
+          "text": "追加接種の効果は約10年持続するとされ、成人は10〜15年ごとの追加接種が推奨される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "TIGは受動免疫で遊離毒素を即時に中和する治療薬であり、トキソイドワクチンは能動免疫で抗体産生に時間を要する予防薬である。発症例ではTIGによる治療と、回復後のトキソイド接種による長期予防の両方が必要になる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "TIG vs 破傷風トキソイドワクチン"
+    },
+    {
+      "points": "メトロニダゾールが破傷風の第一選択抗菌薬である。ペニシリンはかつての第一選択薬だったが、GABA-A受容体阻害により毒素作用を増強しうるため現在は第一選択とされない。ただし無作為化比較試験では両者の死亡率に有意差はなかった。",
+      "sourceIds": [
+        "SRC5",
+        "SRC6"
+      ],
+      "topic": "メトロニダゾール vs ペニシリンG"
+    },
+    {
+      "points": "破傷風は毒素による神経疾患であり、創部の発赤や膿などの局所感染所見は乏しいことがある。創が軽微でも開口障害や全身性筋強直があれば破傷風を疑う。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "破傷風 vs 創部感染症（蜂窩織炎・敗血症）"
+    },
+    {
+      "points": "どちらも創傷を契機とし、嚥下困難や痙攣をきたしうる。狂犬病は恐水症や脳炎症状を呈するウイルス性疾患で[?]、破傷風は細菌毒素による筋強直・痙攣が中心である。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "破傷風 vs 狂犬病"
+    },
+    {
+      "points": "顎関節症や歯性感染症・扁桃周囲膿瘍などの局所性疾患でも開口障害は起こるが[?]、全身性の筋強直や痙攣、創傷歴を伴えば破傷風を優先して考える。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "開口障害の鑑別：破傷風 vs 局所性疾患"
+    },
+    {
+      "points": "アマンタジンはインフルエンザAウイルス感染症とパーキンソン病の薬であり、抗菌作用や抗毒素作用はない。破傷風の原因は細菌毒素であり、抗ウイルス薬は治療にならない。",
+      "sourceIds": [
+        "SRC7",
+        "SRC2"
+      ],
+      "topic": "アマンタジン vs 破傷風治療薬"
+    },
+    {
+      "points": "アムホテリシンBは真菌の細胞膜エルゴステロールに作用する抗真菌薬であり、細菌である破傷風菌には適応がない。破傷風の抗菌薬はメトロニダゾールやペニシリンなど抗嫌気性菌薬である。",
+      "sourceIds": [
+        "SRC8",
+        "SRC5"
+      ],
+      "topic": "アムホテリシンB vs 破傷風治療薬"
+    },
+    {
+      "points": "ACE阻害薬はレニン・アンジオテンシン・アルドステロン系を抑制する降圧薬で、高血圧・心不全・心筋梗塞後の適応しかない。破傷風の筋強直や毒素に対する作用はない。",
+      "sourceIds": [
+        "SRC9",
+        "SRC2"
+      ],
+      "topic": "ACE阻害薬 vs 破傷風治療薬"
+    },
+    {
+      "points": "どちらもクロストリジウム属の神経毒による疾患だが、作用は対照的である。ボツリヌス毒素は神経筋接合部でのアセチルコリン放出を阻害して弛緩性麻痺をきたし[?]、破傷風毒素は抑制性介在ニューロンを阻害して痙性強直・痙攣をきたす。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4"
+      ],
+      "topic": "破傷風 vs ボツリヌス中毒"
+    },
+    {
+      "points": "ストリキニーネ中毒も全身性痙攣と後弓反張をきたし破傷風に似るが[?]、創傷歴がなく、摂取歴や急激な発症が手がかりになる。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "破傷風 vs ストリキニーネ中毒"
+    },
+    {
+      "points": "全身性破傷風は開口障害から全身の筋強直・痙攣へ進展する典型像である。局所性破傷風は受傷部位周囲の筋強直にとどまる病型とされるが[?]、本問の症例は全身性の症状を呈している。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "全身性破傷風 vs 局所性破傷風"
+    },
+    {
+      "points": "メトクロプラミドやフェノチアジン系薬剤による急性ジストニアも頸部・顔面の筋緊張異常をきたしうるが[?]、薬剤投与歴があり、創傷歴や全身性痙攣を伴わない点が異なる。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "破傷風 vs 薬剤性ジストニア"
+    },
+    {
+      "points": "CDCは単回500 IUを推奨し、高用量（3,000〜6,000 IU）と同等の効果で投与時の不快感が少ないとしている。量が多いほど毒素中和が強まるわけではない。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "TIG 500 IU vs 従来の高用量3,000〜6,000 IU"
+    },
+    {
+      "points": "受傷後の対応はワクチン接種歴と創傷の汚染度で変わり、接種歴が不十分な場合や汚染創ではTIGとトキソイドの併用が考慮される[?]。発症後の治療ではTIG・抗菌薬・創傷処置・痙攣管理が柱である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "受傷後の破傷風予防：トキソイド単独 vs TIG併用"
+    },
+    {
+      "points": "新生児破傷風は生後3〜28日に哺乳不能・啼泣不能に続いて筋強直・痙攣を呈する。成人例では創傷歴の後の開口障害・嚥下困難・全身性痙攣が中心である。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "成人破傷風 vs 新生児破傷風"
+    }
+  ],
+  "eraConsiderations": [
+    "第117回（2023年）出題時と現在で、破傷風治療の基本（TIG・メトロニダゾール・創傷処置・痙攣管理）は変わっていない。CDCの臨床ケア指針は2026年9月8日更新版、WHOファクトシートは2026年7月15日版で確認した。",
+    "日本では1968年のDPT定期接種開始以前に生まれた世代は定期接種を受けておらず、2002年時点の国立感染症研究所資料でも患者の95%が35歳以上であった。第117回の52歳男性もこの未接種世代に当たる。",
+    "メトロニダゾール静注製剤は日本で2014年9月に発売されたとされる[?]。それ以前の日本ではペニシリンGが破傷風治療に広く用いられていたが、国際的にはメトロニダゾールが第一選択である。",
+    "TIGの推奨用量は国や時代で幅があり、CDCは単回500 IUを推奨する一方、従来は3,000〜6,000 IUが用いられていた。日本の国内添付文書の用量は今回未確認であり、用量の記述はCDC基準に限定している。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Clinical Care of Tetanus",
+      "url": "https://www.cdc.gov/tetanus/hcp/clinical-care/index.html",
+      "publisher": "Centers for Disease Control and Prevention (CDC)",
+      "kind": "official",
+      "points": "破傷風は入院を要する医療緊急事態。TIG単回500 IU（高用量と同等）、筋肉内投与、痙攣管理、気道確保、創傷処置、抗菌薬、回復期のワクチン接種"
+    },
+    {
+      "id": "SRC2",
+      "title": "Tetanus (Fact sheet)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/tetanus",
+      "publisher": "World Health Organization (WHO)",
+      "kind": "official",
+      "points": "Clostridium tetaniの芽胞、潜伏期3〜21日（多くは14日以内）、開口障害・嚥下困難・痙攣・自律神経症状、臨床診断、TIG・創傷処置・抗菌薬・ワクチンによる治療、生涯6回接種、罹患後も免疫なし"
+    },
+    {
+      "id": "SRC3",
+      "title": "Tetanus (IASR Vol. 23, No. 5)",
+      "url": "https://idsc.niid.go.jp/iasr/23/263/tpc263.html",
+      "publisher": "National Institute of Infectious Diseases (NIID), Japan",
+      "kind": "official",
+      "points": "偏性嫌気性菌、芽胞の土壌常在、テタノスパスミンによる抑制回路遮断、開口障害・破傷風顔貌・後弓反張、7日以内の届出、1999〜2001年報告の95%が35歳以上、追加接種は10〜15年ごと"
+    },
+    {
+      "id": "SRC4",
+      "title": "Tetanus",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1737078/",
+      "publisher": "Journal of Neurology, Neurosurgery & Psychiatry 2000;69:292-301 (Farrar JJ, Yen LM, Cook T, et al.)",
+      "kind": "review",
+      "points": "破傷風の総説。テタノスパスミンの作用機序、臨床像、治療原則。全文PDFは未読で、抄録・引用文献リストのみ確認"
+    },
+    {
+      "id": "SRC5",
+      "title": "Treatment of tetanus: an open study to compare the efficacy of procaine penicillin and metronidazole",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1417474/",
+      "publisher": "British Medical Journal (Clinical Research Ed) 1985;291:648-650 (Ahmadsyah I, Salim A)",
+      "kind": "primary",
+      "points": "中等症破傷風173例の前向き非無作為化試験。メトロニダゾール群はプロカインペニシリン群より死亡率が低く、入院期間が短く、治療反応が良好"
+    },
+    {
+      "id": "SRC6",
+      "title": "Benzathine penicillin, metronidazole and benzyl penicillin in the treatment of tetanus: a randomized, controlled trial",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15000732/",
+      "publisher": "Annals of Tropical Medicine & Parasitology 2004;98:59-63 (Ganesh Kumar AV, Kothari VM, Krishnan A, Karnad DR)",
+      "kind": "primary",
+      "points": "3剤無作為化比較試験。ペニシリンのGABA-A受容体阻害による毒素増強の懸念、3群間で死亡率・気管切開・人工呼吸に有意差なし"
+    },
+    {
+      "id": "SRC7",
+      "title": "Amantadine Hydrochloride Oral Solution USP — FDA Label (DailyMed)",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5989098d-2855-4b5f-9a06-64a83656c078&version=9",
+      "publisher": "U.S. National Library of Medicine (DailyMed)",
+      "kind": "official",
+      "points": "アマンタジンの適応はインフルエンザAウイルス感染症の予防・治療、パーキンソン病、薬剤性錐体外路症状。破傷風の適応なし"
+    },
+    {
+      "id": "SRC8",
+      "title": "Amphotericin B for Injection USP — FDA Label (DailyMed)",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a0a54943-9ce4-4f3e-b681-a1a9144c16ce",
+      "publisher": "U.S. National Library of Medicine (DailyMed)",
+      "kind": "official",
+      "points": "アムホテリシンBの適応は進行性・生命を脅かす全身性真菌感染症（アスペルギルス症、クリプトコックス症、全身性カンジダ症など）。破傷風菌への適応なし"
+    },
+    {
+      "id": "SRC9",
+      "title": "Lisinopril — FDA Label (DailyMed)",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=855911f3-ce9e-4cdf-ad7e-a1a5109f5ad7",
+      "publisher": "U.S. National Library of Medicine (DailyMed)",
+      "kind": "official",
+      "points": "ACE阻害薬リシノプリルの適応は高血圧、収縮性心不全、急性心筋梗塞後の死亡率低減。破傷風の適応なし"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

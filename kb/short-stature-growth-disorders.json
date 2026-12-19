@@ -1,0 +1,503 @@
+{
+  "conceptId": "short-stature-growth-disorders",
+  "nameJa": "低身長・成長障害",
+  "nameEn": "Short stature and growth disorders",
+  "questionIds": [
+    "medical-113-F-047",
+    "medical-114-A-028"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "低身長は、年齢・性別・集団における平均身長より2標準偏差（SD）以上低い身長と定義される。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "低身長はそれ自体が診断名ではなく身長の測定値の記述であり、原因を評価する必要がある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "成長障害は、身長が目標身長より2SD以上低い場合や、身長速度が低下して成長曲線のパーセンタイルを下向きに横切る場合に疑われる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "身長速度は、一定期間をおいた複数回の正確な身長測定から算出し、単回測定だけでは判断しない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態生理",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "成長ホルモンは下垂体から分泌され、肝臓などでのIGF-1産生を介して骨端成長板での骨成長を促進する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "成長ホルモン分泌不全では血清IGF-1値やIGFBP-3値が低値となり、骨年齢の遅れを伴うことが多い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "甲状腺ホルモンは骨成長と発達に必須であり、不足すると成長速度の低下と骨年齢の遅れを来す。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "過剰なコルチゾールは骨成長を抑制し、成長速度を低下させる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "疫学・分類",
+      "statements": [
+        {
+          "id": "C9",
+          "text": "低身長の多くは生理的なもので、家族性低身長と体質性成長・思春期遅延が代表的である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "家族性低身長では出生時身長は正常で、身長速度は正常に保たれ、骨年齢も正常であることが多い。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "体質性成長・思春期遅延では、思春期前の成長速度低下と骨年齢の遅れがあり、思春期の成長スパートが遅れて現れた後に身長が追いつく。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "SGAで生まれた児の少なくとも約90%は、多くは生後2年以内に正常身長範囲へキャッチアップする。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "SGAで生まれた児の約10%はキャッチアップせず、低身長のまま成長する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症状・身体所見",
+      "statements": [
+        {
+          "id": "C14",
+          "text": "成長ホルモン分泌不全性低身長の患児は、通常身体のつりあいがとれており、肥満を伴わないことが多い。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "先天性甲状腺機能低下症では、遷延性黄疸、便秘、哺乳不良、嗜眠、大きな舌、臍ヘルニア、大きな後泉門などがみられることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "小児のCushing症候群では、身長パーセンタイルの低下を伴う体重増加が特徴的であり、体重が増えながら身長の伸びが鈍る。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "Prader-Willi症候群では、乳児期の著明な筋緊張低下と哺乳困難の後、幼児期から過食と肥満が進行し、発達遅滞と性腺機能低下を伴う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "低身長に体重増加不良・肥満・奇形・発達遅滞・思春期異常などの随伴所見がある場合は、病的低身長の可能性が高まる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断",
+      "statements": [
+        {
+          "id": "C19",
+          "text": "低身長の評価では、出生時身長・体重、在胎週数、成長曲線の推移、両親の身長、発達、身体所見を確認する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "男児の目標身長は（父の身長＋母の身長＋13）÷2 cm、女児は（父の身長＋母の身長−13）÷2 cmで算出する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "日本の診断の手引きでは、成長ホルモン分泌不全性低身長症の主症候として、身長が−2.0SD以下、または身長が正常範囲でも成長速度が2年以上にわたり標準値の−1.5SD以下であることを挙げる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "成長ホルモン分泌刺激試験（インスリン負荷、アルギニン負荷、L-DOPA負荷、クロニジン負荷、グルカゴン負荷、GHRP-2負荷）のうち、原則として2種類以上の試験で基準値以下であることが診断に必要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "刺激試験における成長ホルモン頂値の基準は、インスリン負荷などでは6 ng/mL以下、GHRP-2負荷試験では16 ng/mL以下とされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "成長ホルモン分泌刺激試験の結果だけで診断を確定せず、成長経過や臨床所見、他の検査と合わせて判断する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "SGAは、出生体重または出生身長が在胎週数相当で−2SD未満と定義される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C26",
+          "text": "成長ホルモン分泌不全性低身長症と診断された小児には、遺伝子組換え成長ホルモンによる治療が強く推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "成長ホルモン治療は小児内分泌専門医の管理下で行うことが推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "SGAで生まれ3〜4歳時点で低身長が持続する児には、成長ホルモン治療（0.033〜0.067 mg/kg/日）が推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "家族性低身長や体質性成長・思春期遅延では、成長ホルモン治療は通常適応とならず、経過観察と成長のモニタリングが基本である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "先天性甲状腺機能低下症の治療はレボチロキシン10〜15 mcg/kg/日で開始し、TSHと遊離T4をモニタリングする。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prognosis",
+      "title": "予後・経過",
+      "statements": [
+        {
+          "id": "C31",
+          "text": "成長速度の低下に気づいたら速やかに専門的評価を行うことが重要であり、診断の遅れは治療開始の遅れにつながる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "SGAで生まれた児は成人期の代謝・心血管リスクに注意が必要であり、過剰な体重増加を避けることが推奨される。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "先天性甲状腺機能低下症は、新生児期に早期治療を開始すれば神経認知発達は概ね正常に保たれる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC7"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "家族性低身長では両親も低身長で、出生時身長は正常、身長速度は正常に保たれ、骨年齢も正常であることが多い。最終身長は低いが、病的な成長障害ではない点で成長ホルモン分泌不全と異なる。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "家族性低身長"
+    },
+    {
+      "points": "体質性成長・思春期遅延では、思春期前の成長速度低下と骨年齢の遅れがあり、思春期の成長スパートが遅れて現れた後に身長が追いつく。成長ホルモン分泌不全との鑑別には、思春期の経過と刺激試験の慎重な解釈が重要である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "体質性成長・思春期遅延"
+    },
+    {
+      "points": "SGA性低身長は出生時から在胎週数に対して小さい（出生体重または出生身長が−2SD未満）ことが特徴で、約90%は2歳までにキャッチアップする。成長ホルモン分泌不全では出生時サイズは正常なことが多い点で区別する。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "SGA性低身長"
+    },
+    {
+      "points": "クレチン症（先天性甲状腺機能低下症）では発達遅滞、便秘、遷延性黄疸、大きな舌、臍ヘルニアなどを伴うことがあり、新生児マススクリーニングで早期に発見される。甲状腺機能検査で成長ホルモン分泌不全と鑑別する。",
+      "sourceIds": [
+        "SRC7"
+      ],
+      "topic": "クレチン症（先天性甲状腺機能低下症）"
+    },
+    {
+      "points": "Cushing症候群では体重増加を伴う成長障害（身長SDの低下とBMI SDの上昇）が特徴的である。成長ホルモン分泌不全は肥満を伴わないことが多い点で異なる。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "Cushing症候群"
+    },
+    {
+      "points": "Prader-Willi症候群では乳児期の著明な筋緊張低下と哺乳困難の後、幼児期から過食と肥満が進行し、発達遅滞と性腺機能低下（外性器低形成）を伴う。成長ホルモン分泌不全単独ではこれらの特徴を伴わない。",
+      "sourceIds": [
+        "SRC5"
+      ],
+      "topic": "Prader-Willi症候群"
+    },
+    {
+      "points": "Turner症候群は女児における低身長の原因の一つで、染色体検査で診断される。身体のつりあいや随伴する身体所見が手がかりになり、成長ホルモン分泌不全とは原因が異なる。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "Turner症候群"
+    },
+    {
+      "points": "栄養不良や慢性疾患による成長障害では、体重の伸び悩みが身長の伸び悩みに先行することが多く、原疾患の治療と栄養改善により成長が改善する。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "栄養不良・慢性疾患による成長障害"
+    },
+    {
+      "points": "骨系統疾患（軟骨無形成症など）では四肢短縮など身体のつりあいがとれない低身長を来す。成長ホルモン分泌不全は通常つりあいのとれた低身長である点で異なる。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "骨系統疾患"
+    },
+    {
+      "points": "原発性IGF-1不応症では成長ホルモン分泌は正常から高値であるにもかかわらずIGF-1が低値で、成長ホルモン治療への反応が乏しい。成長ホルモン分泌不全とはIGF-1と成長ホルモンの組み合わせで区別する。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "原発性IGF-1不応症"
+    },
+    {
+      "points": "甲状腺機能低下症と成長ホルモン分泌不全は、どちらも骨年齢の遅延と成長速度の低下を来す。甲状腺機能検査（TSH・遊離T4）で区別する。",
+      "sourceIds": [
+        "SRC7",
+        "SRC3"
+      ],
+      "topic": "甲状腺機能低下症と成長ホルモン分泌不全"
+    },
+    {
+      "points": "早産・低出生体重とSGAは異なる概念である。早産児でも在胎週数相当の大きさであればSGAではなく、SGAは在胎週数に対する相対的な小ささで決まる。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "早産・低出生体重とSGA"
+    },
+    {
+      "points": "成長曲線では、低いパーセンタイルを維持しながら伸びる場合は体質性のことが多く、パーセンタイルを下向きに横切る場合は病的評価が必要になる。単回の身長値だけでなく曲線の推移が重要である。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "成長曲線のパターン"
+    },
+    {
+      "points": "思春期遅発と成長ホルモン分泌不全はどちらも骨年齢の遅延を伴うが、思春期遅発では思春期が遅れて始まり最終身長は保たれる傾向がある。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "思春期遅発と成長ホルモン分泌不全"
+    },
+    {
+      "points": "肥満を伴う低身長ではCushing症候群、甲状腺機能低下症、Prader-Willi症候群などを、肥満を伴わない低身長では成長ホルモン分泌不全や家族性低身長をまず考える。体重のパターンが鑑別の手がかりになる。",
+      "sourceIds": [
+        "SRC6",
+        "SRC5",
+        "SRC1"
+      ],
+      "topic": "肥満を伴う低身長と伴わない低身長"
+    }
+  ],
+  "eraConsiderations": [
+    "2023年のSGA国際コンセンサスは2007年のコンセンサスを更新し、SGAの定義（出生体重または出生身長が−2SD未満）を維持しつつ、成長ホルモン治療量やGnRHa併用の位置づけを示した。",
+    "2016年のPediatric Endocrine Societyガイドラインは2003年版を更新し、成長ホルモン・IGF-1治療の適応をGRADEで整理した。",
+    "2023年のAAP先天性甲状腺機能低下症ガイダンスは2006年の声明を更新し、新生児スクリーニングと早期レボチロキシン治療の枠組みを示した。",
+    "日本の成長ホルモン分泌不全性低身長症の診断の手引きは平成24年度改訂版が小児慢性特定疾病情報センターに掲載されている。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Short Stature",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK556031/",
+      "publisher": "StatPearls, NCBI Bookshelf",
+      "kind": "review",
+      "points": "低身長の定義（−2SD）、成長障害の概念、生理的低身長（家族性低身長・体質性成長遅延）、成長ホルモン・IGF-1の作用、目標身長、随伴所見による病的低身長の示唆を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Guidelines for Growth Hormone and Insulin-Like Growth Factor-I Treatment in Children and Adolescents: Growth Hormone Deficiency, Idiopathic Short Stature, and Primary Insulin-Like Growth Factor-I Deficiency",
+      "url": "https://pedsendo.net/wp-content/uploads/2018/04/GH-clinical-practice-guidelines-2016.pdf",
+      "publisher": "Pediatric Endocrine Society",
+      "kind": "guideline",
+      "points": "成長ホルモン分泌不全に対する遺伝子組換え成長ホルモン治療の強い推奨、小児内分泌専門医による管理、刺激試験のみに依存しない診断、原発性IGF-1不応症の概念を支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "成長ホルモン（GH）分泌不全性低身長症（脳の器質的原因によるものを除く。）診断の手引き",
+      "url": "https://www.shouman.jp/disease/instructions/05_04_006/",
+      "publisher": "日本小児内分泌学会（小児慢性特定疾病情報センター）",
+      "kind": "guideline",
+      "points": "成長ホルモン分泌不全性低身長症の主症候（身長−2.0SD以下または成長速度−1.5SD以下が2年以上）、刺激試験の種類と頂値の基準（6 ng/mL以下、GHRP-2では16 ng/mL以下）、2種類以上の試験による診断、IGF-1・IGFBP-3低値と骨年齢遅延の参考所見を支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "International Consensus Guideline on Small for Gestational Age: Etiology and Management From Infancy to Early Adulthood",
+      "url": "https://academic.oup.com/edrv/article/44/3/539/6986592",
+      "publisher": "Endocrine Reviews, Oxford Academic",
+      "kind": "guideline",
+      "points": "SGAの定義（出生体重または出生身長が−2SD未満）、約90%のキャッチアップと約10%の非キャッチアップ、2〜4歳での低身長持続時の紹介と成長ホルモン治療（0.033〜0.067 mg/kg/日）、成人期の代謝リスクと過剰な体重増加の回避を支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Prader-Willi Syndrome",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK1330/pdf/Bookshelf_NBK1330.pdf",
+      "publisher": "GeneReviews, University of Washington",
+      "kind": "review",
+      "points": "Prader-Willi症候群の乳児期の著明な筋緊張低下と哺乳困難、幼児期からの過食と肥満、発達遅滞、性腺機能低下、低身長を支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Diagnosis of Cushing's Syndrome: An Endocrine Society Clinical Practice Guideline",
+      "url": "https://academic.oup.com/jcem/article/93/5/1526/2598096",
+      "publisher": "The Endocrine Society",
+      "kind": "guideline",
+      "points": "小児のCushing症候群における身長パーセンタイル低下を伴う体重増加という特徴的パターンと、過剰コルチゾールによる成長抑制を支持する。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Congenital Hypothyroidism: Screening and Management",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36827521/",
+      "publisher": "American Academy of Pediatrics",
+      "kind": "guideline",
+      "points": "先天性甲状腺機能低下症の症状（遷延性黄疸、便秘、大きな舌、臍ヘルニア、大きな後泉門など）、新生児スクリーニングによる早期発見、レボチロキシン10〜15 mcg/kg/日による初期治療と早期治療による神経認知発達の保全を支持する。"
+    }
+  ],
+  "researchedBy": "Muse survey (wave48)",
+  "researchedAt": "",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

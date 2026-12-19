@@ -1,0 +1,517 @@
+{
+  "conceptId": "ventilator-circuit-disconnection",
+  "nameJa": "人工呼吸回路の接続はずれ",
+  "nameEn": "Ventilator circuit disconnection",
+  "questionIds": [
+    "medical-118-F-048"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・原則",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "人工呼吸回路は人工呼吸器と気管チューブをつなぐ呼吸回路で、その接続はずれは換気が患者に届かなくなる事態である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "全身麻酔中の機械換気では、呼吸回路の接続はずれを検出できる装置を継続的に使用し、可聴アラームを作動させることがASA基準で求められる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "全身麻酔では酸素化・換気・循環・体温を継続的に評価し、換気の適正は呼気終末二酸化炭素の継続的モニタリングで評価する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "気管チューブまたは声門上器具の位置は、臨床評価と呼気ガス中の二酸化炭素の同定によって確認する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "カプノグラフィは呼吸ガス中の二酸化炭素濃度を連続的に分析・記録するモニタで、波形と数値の両方を示す。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "physiology",
+      "title": "カプノグラフィの基礎",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "ETCO2は呼気の終わりの二酸化炭素分圧で、正常値は35〜45 mmHg程度である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "ETCO2は換気だけでなく肺血流（心拍出量）にも依存し、心拍出量が低下するとETCO2は低下する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "カプノグラムは基線（吸気相でほぼ0）、急速な上昇相、肺胞プラトー、吸気による急速な下降からなる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "持続する波形カプノグラフィは、臨床評価に加えて気管チューブの正しい位置を確認し監視する方法として推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "ETCO2は動脈血二酸化炭素分圧の代用にはならず、PaCO2との差は死腔の増加や換気血流比の不均衡で広がる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "回路接続はずれの徴候",
+      "statements": [
+        {
+          "id": "C11",
+          "text": "回路の接続はずれでは呼気ガスがセンサに届かなくなり、ETCO2は突然0 mmHg近くまで低下し、カプノグラムは平坦になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "回路の接続はずれでは気道内圧が急に低下し、低気道内圧アラームや低呼気一回換気量アラームが作動する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "接続はずれの診断基準として、最高気道内圧5 cmH2O未満または15 cmH2Oの低下、ETCO2が0 mmHg・40%低下・20秒間10 mmHg未満、吸気呼気量差300 mLが提唱されている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "接続はずれ直後は前酸素化された患者ではSpO2がしばらく正常に保たれることがあり、SpO2の低下は遅れて現れる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "カプノグラフィは換気の変化をパルスオキシメトリより早く捉え、重度の換気障害でもSpO2が変化する前に知らせることができる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "接続はずれの部位は患者側から人工呼吸器側へ回路全体を点検し、カテーテルマウント、フィルタ、サンプリングライン、カフも確認する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "management",
+      "title": "対応・再接続と安全確認",
+      "statements": [
+        {
+          "id": "C17",
+          "text": "回路の接続はずれが疑われたら、まず患者を観察し、100%酸素で用手換気に切り替えて換気を確保しながら原因を調べる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "用手換気が容易であれば人工呼吸器・回路側の問題、困難であれば気道・肺側の問題が疑われる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "接続はずれを再接続した後は、ETCO2波形の回復、胸郭の動き、気道内圧を確認する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "気管チューブの位置は持続する波形カプノグラフィで監視し、体位変換やベッド移動の後には接続とチューブ位置を再確認する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "アラームは評価のきっかけであり診断そのものではないため、アラームが鳴ったときは患者とモニタ波形を直接確認する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "differential",
+      "title": "鑑別：心停止・ショック",
+      "statements": [
+        {
+          "id": "C22",
+          "text": "心停止では心拍出量がなくなり肺への二酸化炭素運搬が途絶えるため、ETCO2は急激に低下して10 mmHg未満になることがあるが、心電図も血圧も同時に異常となる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "心肺蘇生中のETCO2が10 mmHg未満の場合は胸骨圧迫の質の改善を試み、ETCO2の急激で持続的な上昇は自己心拍再開の敏感な指標である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "ショックや重度の低血圧では肺血流の低下によりETCO2は段階的に低下するが、換気が続いている限り突然0 mmHgにはならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "ショックでは血圧の低下と心拍数の変化が主徴であり、血圧が保たれ心電図が変化しないままETCO2だけが突然消失する所見とは合わない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "differential",
+      "title": "鑑別：自発呼吸・心電図リードはずれ",
+      "statements": [
+        {
+          "id": "C26",
+          "text": "自発呼吸の発現では筋弛緩中の吸気努力がカプノグラムに切れ込みとして現れることがあり、換気は続くためETCO2は突然0 mmHgにはならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "自発呼吸が出現しても気管チューブと回路がつながっていれば呼気ガスはセンサに届き、ETCO2波形は消失しない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "心電図のリードはずれでは心電図波形だけが平坦化し、血圧・SpO2・ETCO2など他のモニタ値は変化しない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "リードはずれによる平坦な心電図は真の無収縮と見分けにくく、脈拍やSpO2波形など他の信号で患者を確認する必要がある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "人工呼吸回路の接続はずれでは心電図と血圧は当初保たれるため、心電図・血圧が変化しないことは接続はずれを否定しない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "case-application",
+      "title": "本症例の判断",
+      "statements": [
+        {
+          "id": "C31",
+          "text": "本症例では全身麻酔・人工呼吸管理下の手術中にモニタ画面が突然変化しており、ETCO2の突然の消失が最も考えられる変化であるが、別冊No. 6のモニタ画像は入力に含まれておらず画面Bの正確な数値は未確認である[?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "本症例で心電図と血圧が保たれたままETCO2だけが突然消失する変化は、人工呼吸回路の接続はずれに最も合致する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "本症例では心停止なら心電図の消失と血圧測定不能が、ショックなら血圧低下が同時にみられるはずであり、それらがないことは心停止・ショックを否定する方向の所見である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C34",
+          "text": "本症例では自発呼吸の発現や心電図リードのはずれだけではETCO2の突然の消失を説明できない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC8"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "食道挿管でもETCO2は検出されずカプノグラムは得られないが、食道挿管は挿管直後の問題であり、挿管後に持続するETCO2波形が確認されていた患者で波形が突然消失する場合は、接続はずれ・チューブの変位・閉塞・心停止を考える。持続する波形カプノグラフィが気管内留置の確認と監視の方法として推奨される。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "回路の接続はずれ vs 食道挿管"
+    },
+    {
+      "points": "心停止では心拍出量がなくなり肺への二酸化炭素運搬が途絶えるためETCO2は急激に低下するが、心電図の消失と血圧測定不能が同時に起こる。接続はずれでは心電図と血圧は当初保たれるため、心電図・血圧の変化の有無が両者の鑑別点になる。",
+      "sourceIds": [
+        "SRC3",
+        "SRC6"
+      ],
+      "topic": "回路の接続はずれ vs 心停止"
+    },
+    {
+      "points": "ショックや重度の低血圧では肺血流の低下によりETCO2は段階的に低下するが、換気が続いている限り突然0 mmHgにはならない。ショックでは血圧低下が主徴であり、血圧が保たれたままETCO2だけが突然消失する所見とは合わない。",
+      "sourceIds": [
+        "SRC6",
+        "SRC7"
+      ],
+      "topic": "回路の接続はずれ vs ショック・重度低血圧"
+    },
+    {
+      "points": "肺塞栓でも肺血流の低下によりETCO2は突然低下しうるが、換気自体は続いているためETCO2が完全に0 mmHgになることは少なく、血圧低下や低酸素血症を伴うことが多い。接続はずれでは呼気ガスがセンサに届かないためETCO2は0 mmHg近くまで低下し、気道内圧も低下する。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "回路の接続はずれ vs 肺塞栓"
+    },
+    {
+      "points": "サンプリングラインの外れや閉塞でもETCO2波形は消失・歪曲するが、気道内圧や呼気一回換気量は保たれる。接続はずれでは低気道内圧アラームや低呼気一回換気量アラームも同時に作動し、回路全体の点検で部位が同定できる。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "回路の接続はずれ vs サンプリングラインの外れ・閉塞"
+    },
+    {
+      "points": "気管チューブの閉塞・屈曲や気管支痙攣では気道内圧が上昇し、カプノグラムはサメのヒレ状（shark-fin）になる。接続はずれでは逆に気道内圧が低下し、カプノグラムは平坦になるため、圧の変化の方向が鑑別点になる。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "回路の接続はずれ vs 気管チューブの閉塞・屈曲"
+    },
+    {
+      "points": "カフのリークでは呼気ガスの一部が漏れてETCO2は低値となり波形は小さくなるが、換気は部分的に続くためETCO2が完全に消失することは少ない。接続はずれでは呼気ガスがセンサに全く届かずETCO2は0 mmHg近くまで低下する。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "回路の接続はずれ vs カフのリーク"
+    },
+    {
+      "points": "自発呼吸の発現では筋弛緩中の吸気努力がカプノグラムに切れ込み（curare cleft）として現れることがあるが、気管チューブと回路がつながっていれば呼気ガスはセンサに届き、ETCO2波形は消失しない。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "回路の接続はずれ vs 自発呼吸の発現"
+    },
+    {
+      "points": "心電図のリードはずれでは心電図波形だけが平坦化し、血圧・SpO2・ETCO2など他のモニタ値は変化しない。接続はずれではETCO2と気道内圧が変化し、心電図は保たれるため、変化するパラメータが異なる。",
+      "sourceIds": [
+        "SRC6",
+        "SRC8"
+      ],
+      "topic": "回路の接続はずれ vs 心電図リードのはずれ"
+    },
+    {
+      "points": "ETCO2の突然の消失は接続はずれ・チューブ変位・完全閉塞・心停止を示唆し、直ちに対応を要する。ETCO2の漸進的な低下は心拍出量の低下・肺塞栓・過換気・リークの増悪を示唆し、経過と血圧・脈拍と合わせて評価する。",
+      "sourceIds": [
+        "SRC6",
+        "SRC7"
+      ],
+      "topic": "ETCO2の突然の消失 vs 漸進的な低下"
+    },
+    {
+      "points": "カプノグラフィは換気の変化を呼吸ごとに捉え、換気障害をパルスオキシメトリより早く検出する。SpO2は酸素化の指標で、前酸素化された患者では換気が停止しても数分間正常に保たれることがあり、換気障害の早期発見には向かない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC6"
+      ],
+      "topic": "カプノグラフィ vs パルスオキシメトリ"
+    },
+    {
+      "points": "低気道内圧アラームは接続はずれやリークを示唆し、まず患者から人工呼吸器まで回路の接続を確認する。高気道内圧アラームは閉塞やコンプライアンス低下を示唆し、チューブの屈曲・閉塞・気管支痙攣・気胸を確認する。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "低気道内圧アラーム vs 高気道内圧アラーム"
+    },
+    {
+      "points": "偶発的抜管（気管チューブ自体が気管から抜けること）でもETCO2は消失するが、チューブの深さのマーキングの変化や胸郭の動きの消失を伴う。接続はずれではチューブは気管内に留まっており、回路の接続部を再接続すれば換気が回復する。",
+      "sourceIds": [
+        "SRC3",
+        "SRC6"
+      ],
+      "topic": "回路の接続はずれ vs 偶発的抜管"
+    },
+    {
+      "points": "用手換気（バッグ換気）は患者・肺側の問題と人工呼吸器・回路側の問題を切り分ける手段で、容易に換気できれば回路側、困難であれば気道・肺側の問題が疑われる。人工呼吸器での換気を続けたままでは原因の切り分けができない。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "用手換気 vs 人工呼吸器での換気（トラブルシューティング）"
+    }
+  ],
+  "eraConsiderations": [
+    "第118回（2024年）出題時と現在で、ASA基準の接続はずれ検出装置の要求やカプノグラフィの位置づけという基本は変わっていない。ASA基準は2025年10月15日に最終改定されたが、換気モニタリングと接続はずれ検出の要求は維持されている。",
+    "AARCのカプノグラフィ指針は2011年版が参照される版であり、日本麻酔科学会の気道管理ガイドラインは2014年版が標準である。JSAガイドラインの改訂版の有無は直接確認できていない[?]。",
+    "別冊No. 6のモニタ画像は入力ファイルに含まれておらず、画面Bの各パラメータの正確な数値は未確認である[?]。本KBの症例判断は、問題文・選択肢・正答（e）の組み合わせと、接続はずれの典型的なモニタ変化からの推論に基づく。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Standards for Basic Anesthetic Monitoring（最終改定2025年10月15日）",
+      "url": "https://www.asahq.org/standards-and-practice-parameters/standards-for-basic-anesthetic-monitoring",
+      "publisher": "American Society of Anesthesiologists",
+      "kind": "guideline",
+      "points": "全身麻酔中の酸素化・換気・循環・体温の継続的評価、呼気終末二酸化炭素の継続的分析（カプノグラフィ等の定量的手法）、気管チューブ・声門上器具の位置確認、機械換気中の呼吸回路の接続はずれを検出できる装置の継続的使用と可聴アラームの要求"
+    },
+    {
+      "id": "SRC2",
+      "title": "JSA airway management guideline 2014: to improve the safety of induction of anesthesia（J Anesth 2014;28:482-93、PMID 24989448）",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24989448/",
+      "publisher": "Japanese Society of Anesthesiologists",
+      "kind": "guideline",
+      "points": "日本の気道管理ガイドライン。書誌情報をPubMedでライブ確認（抄録なし）。気道管理の具体的な記載内容は本文を直接確認できていない[?]"
+    },
+    {
+      "id": "SRC3",
+      "title": "Capnography/Capnometry During Mechanical Ventilation: 2011（Respir Care 2011;56:503-509）",
+      "url": "https://www.aarc.org/wp-content/uploads/2014/08/04.11.0503.pdf",
+      "publisher": "American Association for Respiratory Care (Walsh BK et al., 2011)",
+      "kind": "guideline",
+      "points": "持続波形カプノグラフィによる気管チューブ位置の確認・監視の推奨、人工呼吸回路の完全性の継続的監視、ETCO2による換気変化の早期検出（パルスオキシメトリより早い）、CPR中のETCO2 10 mmHg未満での圧迫改善とROSC時の急激な持続的上昇、curare cleft、ETCO2とPaCO2の差"
+    },
+    {
+      "id": "SRC4",
+      "title": "Recommendations for standards of monitoring during anaesthesia and recovery 2021（Anaesthesia 2021、doi:10.1111/anae.15501）",
+      "url": "https://anaesthetists.org/Portals/0/PDFs/Guidelines%20PDFs/Recommendations%20for%20standards%20of%20monitoring%20during%20anaesthesia%20and%20recovery%202021.pdf?ver=2021-05-26-141701-007&ref=anaestheasier.com",
+      "publisher": "Association of Anaesthetists (Klein AA et al., 2021)",
+      "kind": "guideline",
+      "points": "全身麻酔の最小モニタはECG・SpO2・NIBP・カプノグラフィ、人工呼吸器使用時は気道内圧・一回換気量・呼吸数を監視する。公式PDFのライブ確認は未実施（ライブ未確認）"
+    },
+    {
+      "id": "SRC5",
+      "title": "Defining rules for the identification of critical ventilatory events",
+      "url": "https://www.researchgate.net/publication/23300495_Defining_rules_for_the_identification_of_critical_ventilatory_events",
+      "publisher": "Consensus study on critical ventilatory events（掲載誌の詳細は未確認[?]）",
+      "kind": "primary",
+      "points": "接続はずれ・大リークの診断基準：最高気道内圧5 cmH2O未満または15 cmH2Oの低下、ETCO2が0 mmHg・40%低下・20秒間10 mmHg未満、吸気呼気量差300 mL。掲載誌の詳細は未確認[?]。ライブ未確認"
+    },
+    {
+      "id": "SRC6",
+      "title": "Recognising ventilator problems",
+      "url": "https://anaesthesia.education/new-starter-posts/recognising-ventilator-problems/",
+      "publisher": "Anaesthesia Education（New Starter）",
+      "kind": "reference",
+      "points": "ETCO2の突然の低下が示唆するもの（接続はずれ・大リーク・回路問題・重度低血圧・肺塞栓）、低気道内圧・低呼気一回換気量アラームは接続はずれを示唆、SpO2の遅れ、用手換気への切り替えとトラブルシューティング手順、カプノグラムのパターン認識"
+    },
+    {
+      "id": "SRC7",
+      "title": "Understanding capnography",
+      "url": "https://anaesthesia.education/new-starter-posts/understanding-capnography/",
+      "publisher": "Anaesthesia Education（New Starter）",
+      "kind": "reference",
+      "points": "カプノグラムの4相（基線・上昇相・肺胞プラトー・下降相）、正常ETCO2 35〜45 mmHg、ETCO2の突然の消失と漸進的な低下の鑑別、SpO2より早い換気異常の検出。ライブ未確認"
+    },
+    {
+      "id": "SRC8",
+      "title": "Continuous ECG Monitoring Troubleshooting Guide（CS-G-0560、2026年11月4日）",
+      "url": "https://www.saskhealthauthority.ca/system/files/2026-10/gl-ipcno-0560-cardiac-monitoring-troubleshooting.pdf",
+      "publisher": "Saskatchewan Health Authority",
+      "kind": "official",
+      "points": "心電図リードはずれでは該当リードの波形が平坦化し他のモニタ値は変化しないこと、患者を先に確認し他の信号で真の不整脈かアーチファクトかを判断すること。ライブ未確認"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

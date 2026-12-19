@@ -1,0 +1,560 @@
+{
+  "conceptId": "traumatic-brain-injury",
+  "nameJa": "頭部外傷・脳挫傷",
+  "nameEn": "Traumatic Brain Injury and Cerebral Contusion",
+  "questionIds": [
+    "medical-111-E-053",
+    "medical-116-D-059",
+    "medical-119-F-055",
+    "medical-118-A-065"
+  ],
+  "sections": [
+    {
+      "type": "tbi_classification_and_contusion",
+      "title": "外傷性脳損傷の分類と脳挫傷",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "外傷性脳損傷の重症度は慣習的にグラスゴー・コーマ・スケール（GCS）で分類され、13〜15点が軽症、9〜12点が中等症、3〜8点が重症とされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "日本の外傷初期診療ガイドライン（JATEC）では軽症をGCS 14〜15点とする国内基準があり、国際的な13〜15点とは異なる。GCS 13点を軽症とするか中等症とするかは以前から議論がある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "脳挫傷は脳実質の器質的な損傷で、点状出血や組織の破壊・壊死を伴い、CTで描出される。脳振盪のような可逆的・機能的な障害とは異なり、肉眼的・画像的な構造破壊を伴う点が特徴である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "脳挫傷は外力が直接加わった部位の直下に生じる直撃挫傷と、その反対側に生じる反衝挫傷に分けられ、前頭葉と側頭葉に好発する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "脳挫傷は最初の受傷から数時間ないし数日かけて拡大し、脳浮腫や頭蓋内圧亢進をきたして神経機能の悪化を招くことがある。大きな挫傷では手術が必要になることもある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "脳振盪は外傷後にみられる一過性かつ可逆性の精神状態の変化で、軽度外傷性脳損傷の一種に分類される。肉眼的な器質的脳病変や重篤な神経学的後遺症は脳振盪に含まれない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC6",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "びまん性軸索損傷は回転方向の減速による剪断力で軸索が広範囲に破壊されて生じる。CTでは描出されにくく、微小出血の検出にはMRIの方が感度が高いことがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pupillary_reflex_and_rapd",
+      "title": "対光反射と相対性求心性瞳孔障害（RAPD）の局在診断",
+      "statements": [
+        {
+          "id": "C8",
+          "text": "対光反射は、網膜から視神経・視交叉・視索を経て中脳の視蓋前域に至る求心路と、Edinger-Westphal核から動眼神経・毛様体神経節を経て瞳孔括約筋に至る遠心路から成る。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "片眼に光を当てると、その眼の瞳孔が縮む直接対光反射と、反対眼の瞳孔が同時に縮む間接対光反射がともに生じる。視蓋前域からの投射は両側のEdinger-Westphal核に及ぶためである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "交互点滅対光反射試験（swinging flashlight test）では、光を左右の眼に交互に当てる。健側眼への刺激では両眼とも正常に縮瞳するが、患側眼に光を移すと両眼の縮瞳が乏しくなり、むしろ散瞳するようにみえる所見を相対性求心性瞳孔障害（RAPD、Marcus Gunn瞳孔）という。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "RAPDは一側の求心路の機能低下を示す臨床徴候で、最も多い原因は視神経の障害である。ほかに重度の網膜疾患、対側の視索病変、対側の中脳視蓋前域病変でも生じうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "RAPDでは遠心路は保たれているため、健側眼への光刺激では両眼とも正常に縮瞳する。障害があるのは光の入力側であり、瞳孔括約筋そのものの麻痺ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "動眼神経は瞳孔括約筋へ向かう副交感神経線維を含む遠心路である。その障害では患側瞳孔の対光反射が障害され、安静時から瞳孔不同を伴いうる。瞳孔不同は第3神経の障害やHorner症候群など病的な原因の鑑別を要する所見である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "視交叉の障害では鼻側網膜由来の交叉線維だけが障害される。RAPDの原因として挙げられるのは網膜・視神経・視索・中脳視蓋前域の障害であり、視交叉の単独障害は典型的なRAPDの原因ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "対光反射の線維は視索の段階で視覚路から分かれて中脳へ向かうため、外側膝状体・視放線・後頭葉の障害では同名半盲をきたしても対光反射は保たれる。両眼が同程度に障害されると左右差がないためRAPDは検出されにくい。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC9"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "head_ct_indications",
+      "title": "軽症頭部外傷における頭部CTの適応",
+      "statements": [
+        {
+          "id": "C16",
+          "text": "軽症頭部外傷の診療では、GCSによる意識レベルの評価、意識消失および外傷性健忘の有無の確認、危険因子の評価を行い、CTの適応を判断することが基本である。二次評価では頭部CTが中心となる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "Canadian CT Head Ruleは、軽症頭部外傷（GCS 13〜15）に対する臨床判断ルールで、5つの高リスク因子（受傷2時間後にGCSが15に回復しない、開放性または陥没骨折の疑い、頭蓋底骨折の徴候、2回以上の嘔吐、65歳以上）と2つの中等度リスク因子（受傷前の健忘が30分以上、危険な受傷機転）から成り、いずれか1つでもあれば頭部CTを行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "NICEガイドラインNG232では、16歳以上の頭部外傷で、初回評価時GCS 12以下、受傷2時間後のGCS 15未満、開放性または陥没骨折の疑い、頭蓋底骨折の徴候、外傷後けいれん、局所神経脱落症状、2回を超える嘔吐のいずれかがあれば、1時間以内に頭部CTを行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "NICEガイドラインNG232では、意識消失または健忘があった16歳以上の患者で、65歳以上、出血・凝固障害、危険な受傷機転、受傷直前の30分を超える逆行性健忘のいずれかがあれば、受傷後8時間以内に頭部CTを行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "日本の頭部外傷治療・管理のガイドラインでは、外傷性健忘は頭部CT撮影基準の危険因子である。健忘症状は持続時間で重みが変わり、2〜4時間は小項目、4時間以上は大項目として扱われる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "軽度の頭痛のみ、打撲部位の圧痛のみ、37℃台の微熱のみは、それだけでは上記のCT適応の危険因子に該当しない。CT適応の判断は、意識レベル・健忘・嘔吐・骨折徴候・年齢・受傷機転などの危険因子の有無で行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "急性期の頭部CTは頭蓋内出血だけでなく頭蓋骨骨折の評価も可能なため第一選択となる。頭部単純X線写真は脳の評価に役立たず、診断価値の高い画像検査を遅らせるため通常は行わない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "抗血栓療法中の高齢者は頭蓋内血腫の発生頻度や遅発性血腫拡大のリスクが高いため、軽症頭部外傷でもCTによる血腫の除外が必須である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sports_concussion_return_to_play",
+      "title": "スポーツ脳振盪と段階的競技復帰",
+      "statements": [
+        {
+          "id": "C24",
+          "text": "スポーツ関連脳振盪は生体力学的な力によって誘発される外傷性脳損傷で、急性期の臨床徴候は器質的な損傷よりも機能的な障害を反映し、通常の構造画像検査では異常を認めない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "脳振盪を疑う急性期の徴候には意識消失、頭痛、めまい、平衡感覚障害、嘔気、健忘・見当識障害・反応時間の遅延などの認知機能障害がある。意識消失は診断に必須ではなく、意識消失を伴わない脳振盪の方が多い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC5",
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "脳振盪が疑われた選手は直ちに競技から離脱させ、当日の競技復帰は認められない。受傷直後の脳は機能的に回復しておらず、症状が遅れて現れたり悪化したりすることもある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC5",
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "脳振盪の受傷後は24〜48時間の身体的・認知的安静をとり、その後、症状を悪化させない範囲で段階的競技復帰を開始する。数時間や半日の経過観察だけで当日に試合へ復帰させることは認められない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "段階的競技復帰プログラムは6段階（症状を誘発しない日常生活、軽い有酸素運動、競技特有の運動、非接触練習、接触練習、試合復帰）で構成され、各段階には少なくとも24時間の間隔を設け、症状が再燃すれば一段階戻る。接触練習の再開前には医師のメディカルチェックを受ける。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "脳振盪を繰り返すと慢性外傷性脳症などの長期的な影響のリスクが高まる可能性があり、復帰判断は慎重に行う。セカンドインパクト症候群は、脳振盪から完全に回復する前に2度目の外傷を負うことで生じるまれだが重篤な病態で、脳血流の自己調節能の破綻による急速な脳腫脹が想定されている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC10",
+            "SRC12"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "rehabilitation_after_brain_contusion",
+      "title": "脳挫傷後の回復期リハビリテーション",
+      "statements": [
+        {
+          "id": "C30",
+          "text": "脳損傷後のリハビリテーションは、24〜48時間以内に病態に合わせた計画を立て、安全性に配慮した上で早期から開始することが勧められる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "急性期リハビリテーションの進め方では、十分なリスク管理のもと、早期座位・立位、装具を用いた早期歩行訓練、摂食・嚥下訓練、セルフケア訓練などを含んだ積極的なリハビリテーションを、発症後できるだけ早期から行うことが勧められる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "リハビリテーションプログラムは、病態・個別の機能障害・ADLの障害・社会生活上の制限などの評価およびその予後予測に基づいて計画することが勧められる。麻痺の評価にはBrunnstrom Recovery Stage、ADLの評価にはFunctional Independence Measureなどが用いられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "ADLを向上させるために、姿勢保持能力や下肢運動機能の改善を目的とした訓練を行うことが勧められる。片麻痺や失語症などの機能障害の改善がADL向上につながることもあれば、他の機能が代償することでADLが向上することもある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C34",
+          "text": "リハビリテーションは座位保持から立位保持、歩行へと段階的に進め、各段階の到達を確認しながら次へ進む。上肢機能訓練は麻痺の程度に応じて選び、軽度から中等度の上肢麻痺では特定の動作の反復を含む機能訓練を行うことが勧められる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC11"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "求心路障害では健側眼への刺激で両眼とも正常に縮瞳し、患側眼への刺激で両眼の縮瞳が乏しくなる。遠心路障害では患側瞳孔はどちらの眼への刺激でも縮瞳しにくく、安静時から瞳孔不同を伴いうる。安静時の瞳孔不同の有無と、健側眼刺激での両眼の縮瞳が鑑別の鍵である。",
+      "sourceIds": [
+        "SRC7",
+        "SRC8",
+        "SRC9"
+      ],
+      "topic": "RAPD（求心路障害） vs 動眼神経麻痺（遠心路障害）"
+    },
+    {
+      "points": "一側の視神経障害ではその眼への光刺激で直接・間接反射がともに減弱しRAPDを生じる。視交叉の障害では鼻側網膜由来の交叉線維だけが障害され、非交叉線維が残るため対光反射は保たれやすく、RAPDの典型的な原因ではない。",
+      "sourceIds": [
+        "SRC7",
+        "SRC9"
+      ],
+      "topic": "視神経 vs 視交叉"
+    },
+    {
+      "points": "外側膝状体・視放線・後頭葉の障害では同名半盲をきたしても、対光反射の線維は視索の段階で分かれて中脳へ向かうため対光反射は保たれる。視神経障害では視野障害に加えてRAPDを生じる。",
+      "sourceIds": [
+        "SRC7",
+        "SRC9"
+      ],
+      "topic": "外側膝状体・後頭葉 vs 視神経"
+    },
+    {
+      "points": "脳振盪は一過性・可逆性の機能障害で、通常の構造画像に異常を認めない。脳挫傷は脳実質の器質的損傷で点状出血や組織破壊を伴いCTで描出され、受傷後数時間から数日で拡大しうる。",
+      "sourceIds": [
+        "SRC5",
+        "SRC6",
+        "SRC10"
+      ],
+      "topic": "脳振盪 vs 脳挫傷"
+    },
+    {
+      "points": "脳振盪が疑われた選手の同日復帰は認められない。24〜48時間の安静の後、6段階のプログラムで少なくとも24時間ずつ間隔をあけて段階的に復帰させる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC5",
+        "SRC6",
+        "SRC12"
+      ],
+      "topic": "同日復帰 vs 段階的復帰"
+    },
+    {
+      "points": "数時間や半日の経過観察で当日に試合へ復帰させる方針は誤りである。一定時間の経過だけを条件にいきなり試合へ復帰させるのではなく、症状の消失を確認しながら段階的に負荷を上げる。",
+      "sourceIds": [
+        "SRC6",
+        "SRC12"
+      ],
+      "topic": "3時間・12時間の観察 vs 24〜48時間の安静＋段階的復帰"
+    },
+    {
+      "points": "軽度の頭痛だけでは頭部CTの適応とならない。一方、外傷性健忘はCT撮影基準の危険因子であり、受傷時から現在までの記憶がないことはCTを行うべき所見である。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3",
+        "SRC4"
+      ],
+      "topic": "頭痛のみ vs 健忘"
+    },
+    {
+      "points": "Canadian CT Head RuleとNICE NG232では、受傷前の健忘が30分を超えることがCT適応の基準となる。30分という閾値を境にCT適応の判断が分かれる。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4"
+      ],
+      "topic": "逆行性健忘30分以上 vs それ未満"
+    },
+    {
+      "points": "高リスク因子（受傷2時間後のGCS 15未満、骨折の疑い、頭蓋底骨折徴候、2回以上の嘔吐、65歳以上）は神経外科的介入を要する損傷を拾い、中等度リスク因子（30分以上の逆行性健忘、危険な受傷機転）はCT上の脳損傷全般の感度を上げる。いずれか1つでもCT適応となる。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "Canadian CT Head Ruleの高リスク因子 vs 中等度リスク因子"
+    },
+    {
+      "points": "GCS 12以下や局所神経脱落症状などの高リスク因子があれば1時間以内、意識消失・健忘に加えて65歳以上や30分超の逆行性健忘などの因子があれば8時間以内のCTとなる。緊急性の層が異なる。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "NICE NG232の1時間以内CT vs 8時間以内CT"
+    },
+    {
+      "points": "端座位がほぼ自立している段階では座位訓練はすでに到達済みの機能であり、当面の訓練目標にはならない。次の段階である立ち上がり・立位保持の訓練が現時点で行うべき訓練である。",
+      "sourceIds": [
+        "SRC11"
+      ],
+      "topic": "座位訓練 vs 立位訓練"
+    },
+    {
+      "points": "立ち上がり・立位保持に中等度の介助を要する段階では、立位保持が未自立のため歩行訓練は時期尚早である。まず立位保持を獲得してから歩行訓練へ進む。",
+      "sourceIds": [
+        "SRC11"
+      ],
+      "topic": "歩行訓練 vs 立位訓練"
+    },
+    {
+      "points": "書字訓練は麻痺側上肢の随意的な手指運動を前提とする。手指伸展がほとんどない段階では書字訓練は時期尚早であり、ADLの基盤となる立ち上がり・立位保持の訓練が優先される。",
+      "sourceIds": [
+        "SRC11"
+      ],
+      "topic": "書字訓練 vs 立位訓練"
+    },
+    {
+      "points": "階段昇降は立位保持・歩行が自立してから行う応用的な訓練である。立位保持に介助を要する段階で階段昇降訓練を行うことは段階を飛ばすことになる。",
+      "sourceIds": [
+        "SRC11"
+      ],
+      "topic": "階段昇降訓練 vs 立位訓練"
+    }
+  ],
+  "eraConsiderations": [
+    "頭部外傷治療・管理のガイドライン第4版は2019年10月に改訂された。軽症の定義（GCS 13〜15点）とCT撮影基準は第3版から変更はない。第111回（2017年）時点では第3版が現行だったが、RAPDや視神経障害の局在診断の原則は変わらない。",
+    "第116回（2022年）時点のスポーツ脳振盪の根拠はベルリン声明2016（BJSM 2017）である。2022年のアムステルダム声明でSCAT6など評価ツールは更新されたが、段階的競技復帰の6段階構造は維持されている。",
+    "NICEガイドラインNG232は2023年5月にCG176（2014年）を更新した。第119回（2025年）の頭部CT適応はNG232に沿う。Canadian CT Head Rule（2001年）は原著以来の基準が使われ続けている。",
+    "JATECでは軽症をGCS 14〜15点とする国内基準があり、国際的な13〜15点と異なる。GCS 13点を軽症とするか中等症とするかは以前から議論があり、試験の年代によって前提が変わるわけではないが、分類の揺れとして知っておく必要がある。",
+    "脳卒中治療ガイドライン2021（改訂2023あり）は、リハビリテーションを座位・立位・歩行へと段階的に進める方針を示す。回復期における集中的リハビリテーションという枠組みは第118回（2024年）時点でも同じである。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "成人軽症頭部外傷の診断と治療―頭部外傷の治療と管理のガイドライン第4版での改定点を中心に―",
+      "url": "https://www.jstage.jst.go.jp/article/jcns/30/10/30_706/_pdf/-char/ja",
+      "publisher": "日本脳神経外科学会（脳神経外科ジャーナル）",
+      "kind": "guideline",
+      "points": "GCS 13〜15点を軽症とする定義、脳振盪と軽症頭部外傷の区別、CT撮影基準は第3版から変更なし、抗血栓薬内服中の高齢者はCT必須、セカンドインパクト症候群と慢性外傷性脳症"
+    },
+    {
+      "id": "SRC2",
+      "title": "軽症頭部外傷診療のポイント",
+      "url": "https://www.hokkaido.med.or.jp/cmsdesigner/dlfile.php?entryname=medical_report&entryid=00029&fileid=00000695&/1286-07.pdf&disp=inline",
+      "publisher": "北海道医師会（北海道医報）",
+      "kind": "review",
+      "points": "GCS 13〜15点（JATECでは14〜15点）、日本のガイドラインのCT撮影基準と健忘の重みづけ、脳振盪の徴候と同日復帰の禁止、段階的競技復帰プログラム（各段階24時間以上）、抗血栓療法中の高齢者のCT必須"
+    },
+    {
+      "id": "SRC3",
+      "title": "Head injury: assessment and early management (NG232) — Head injury algorithms",
+      "url": "https://test.nice.org.uk/guidance/ng232/resources/imaging-algorithm-pdf-13061125549",
+      "publisher": "NICE（英国国立医療技術評価機構）",
+      "kind": "guideline",
+      "points": "16歳以上の1時間以内CT基準（GCS 12以下、受傷2時間後GCS 15未満、骨折、頭蓋底骨折徴候、けいれん、局所神経脱落、2回超の嘔吐）、意識消失・健忘＋危険因子での8時間以内CT（65歳以上、凝固障害、危険な受傷機転、30分超の逆行性健忘）"
+    },
+    {
+      "id": "SRC4",
+      "title": "The Canadian CT Head Rule for patients with minor head injury",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11356436/",
+      "publisher": "The Lancet",
+      "kind": "original",
+      "points": "Stiellら2001年、3,121例の前向きコホート。5つの高リスク因子と2つの中等度リスク因子（30分以上の逆行性健忘、危険な受傷機転）。高リスク因子は神経外科的介入の要否に感度100%"
+    },
+    {
+      "id": "SRC5",
+      "title": "Consensus statement on concussion in sport — the 5th international conference on concussion in sport held in Berlin, October 2016",
+      "url": "https://sma.org.au/wp-content/uploads/2023/03/Consensus-Statement.pdf",
+      "publisher": "BMJ（British Journal of Sports Medicine）",
+      "kind": "guideline",
+      "points": "McCroryら2017年。スポーツ関連脳振盪の定義（機能障害主体、通常の構造画像に異常なし）、11のRによる管理、段階的競技復帰（graduated return-to-sport）の枠組み"
+    },
+    {
+      "id": "SRC6",
+      "title": "Optimizing Performance in Return to Play After Sport-Related Concussion in Elite Ice Hockey Players",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8805104/",
+      "publisher": "International Journal of Sports Physical Therapy（PMC）",
+      "kind": "review",
+      "points": "Bizzini 2022年。CISGの6段階の段階的競技復帰表、受傷後24〜48時間の安静、各段階24時間以上、症状悪化時は一段階戻る、接触練習前の医師の許可"
+    },
+    {
+      "id": "SRC7",
+      "title": "Cranial Nerve Testing",
+      "url": "https://www.statpearls.com/point-of-care/143433",
+      "publisher": "StatPearls",
+      "kind": "reference",
+      "points": "対光反射の求心路（視神経・視交叉・視索）と遠心路（動眼神経）、swinging flashlight testの方法、視神経前交叉部の障害でRAPD（Marcus Gunn瞳孔）を生じること"
+    },
+    {
+      "id": "SRC8",
+      "title": "Pupillary Responses",
+      "url": "https://stanfordmedicine25.stanford.edu/the25/pupillary.html",
+      "publisher": "Stanford Medicine（Stanford Medicine 25）",
+      "kind": "reference",
+      "points": "RAPDは視神経障害または重度網膜疾患による直接反応の障害、swinging flashlight testでの逆説的散瞳、瞳孔不同は第3神経障害などの病的過程を示唆しうること"
+    },
+    {
+      "id": "SRC9",
+      "title": "Relative afferent pupillary defect",
+      "url": "https://radiopaedia.org/articles/relativeafferent-pupillary-defect?lang=gb",
+      "publisher": "Radiopaedia.org",
+      "kind": "reference",
+      "points": "RAPD（Marcus Gunn瞳孔）は一側の網膜視蓋路の機能障害、最も多いのは視神経障害。原因として同側の視神経症、対側の視索病変、対側の中脳視蓋前域病変。両眼同程度の障害ではRAPDは出にくい"
+    },
+    {
+      "id": "SRC10",
+      "title": "外傷性脳損傷（TBI）",
+      "url": "https://www.msdmanuals.com/ja-jp/professional/22-外傷と中毒/外傷性脳損傷-tbi/外傷性脳損傷-tbi",
+      "publisher": "MSDマニュアル プロフェッショナル版",
+      "kind": "reference",
+      "points": "GCSによる重症度分類（軽症13〜15、中等症9〜12、重症3〜8）、脳挫傷の定義と数時間〜数日での拡大、脳振盪の定義、びまん性軸索損傷、セカンドインパクト症候群、CTが第一選択の画像検査"
+    },
+    {
+      "id": "SRC11",
+      "title": "脳卒中急性期のリハビリテーション―脳卒中治療ガイドラインを中心に―",
+      "url": "https://www.jstage.jst.go.jp/article/senmonreha/21/1/21_15/_pdf/-char/ja",
+      "publisher": "専門リハビリ（J-STAGE）",
+      "kind": "review",
+      "points": "脳卒中治療ガイドライン2021。24〜48時間以内のリハビリ計画、早期座位・立位・早期歩行訓練、Brunnstrom Recovery StageとFIMによる評価、ADL向上のための姿勢保持・下肢運動機能訓練、上肢機能訓練の程度別推奨"
+    },
+    {
+      "id": "SRC12",
+      "title": "脳振盪に対する適切な対応",
+      "url": "https://www.kanagawabk.or.jp/news/docs/71c97f196d1454c98634e959008346fb3f65e55b.pdf",
+      "publisher": "神奈川県バスケットボール協会 医科学委員会",
+      "kind": "reference",
+      "points": "脳振盪の定義と徴候（意識消失は必須でない）、疑ったらプレーさせない、同日復帰の禁止、6段階の段階的復帰（症状再発で一段階戻る）、繰り返す脳振盪の長期的影響、復帰判断は脳神経外科医による評価"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-19)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

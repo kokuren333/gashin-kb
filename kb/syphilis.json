@@ -1,0 +1,563 @@
+{
+  "conceptId": "syphilis",
+  "nameJa": "梅毒",
+  "nameEn": "Syphilis",
+  "questionIds": [
+    "medical-111-E-066",
+    "medical-111-E-067",
+    "medical-111-E-068",
+    "medical-112-A-058",
+    "medical-113-A-031",
+    "medical-113-E-048",
+    "medical-113-E-049",
+    "medical-115-B-040",
+    "medical-115-D-059",
+    "medical-118-A-010",
+    "medical-118-B-037",
+    "medical-119-F-068",
+    "medical-120-A-052",
+    "medical-120-A-068"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・届出",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "梅毒は Treponema pallidum（梅毒トレポネーマ）による性感染症で、感染症法上は五類感染症（全数把握疾患）である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "活動性梅毒（要治療）と診断し、届出基準に合致する場合、医師は7日以内に最寄りの保健所へ発生届を提出する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "陳旧性梅毒は治癒状態の梅毒で治療不要とされる。無症状病原体保有者の届出基準は、陳旧性梅毒と見なされる者を除く。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "T. pallidum は中枢神経系に感染でき、神経梅毒は感染のどの時期にも起こりうる。神経梅毒は精神神経症状があり、梅毒抗体検査などから活動性と判断されるもので、髄液や画像に所見があっても精神神経症状を伴わない場合もある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態・臨床経過",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "梅毒トレポネーマは粘膜や皮膚の微細な傷から侵入し、血行性・リンパ行性に全身へ散布されて、あらゆる臓器に炎症を起こす。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "Ⅰ期梅毒は感染後3～6週間の潜伏期の後に、感染局所の初期硬結や硬性下疳、無痛性の鼠径部リンパ節腫脹がみられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "一次病変（初期硬結・硬性下疳）は痛みがないことが多い。RPR は感染初期（おおむね1か月以内）は陰性のことがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "Ⅱ期梅毒は感染後3か月を経過すると、梅毒性バラ疹、丘疹性梅毒疹、扁平コンジローマなどの皮膚・粘膜病変がみられ、手掌・足底の紅斑丘疹やリンパ節腫脹を伴うこともある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症状・病型（晩期・先天）",
+      "statements": [
+        {
+          "id": "C9",
+          "text": "晩期顕症梅毒（感染後3年以上）ではゴム腫、梅毒によると考えられる心血管症状、神経症状、眼症状がみられることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "先天梅毒は、胎内感染を示す検査所見、早期先天梅毒の症状（Ⅱ期疹、骨軟骨炎など）、晩期先天梅毒の症状（Hutchinson 3徴候など）で診断される。妊婦の梅毒は先天梅毒のみならず流産・死産のリスクとなる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断・検査",
+      "statements": [
+        {
+          "id": "C11",
+          "text": "活動性梅毒の血清診断では、非トレポネーマ脂質抗体（RPR）が活動性と治療効果判定の指標となり、梅毒トレポネーマ抗体（TPHA、TPPA、TPLA、TP抗体、FTA-ABS の総称）と併用する。日本では RPR 法が事実上唯一の非トレポネーマ検査である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "届出基準では、症状・所見から梅毒が疑われ、カルジオリピン抗原検査と T. pallidum 抗原検査の両方の血清抗体が陽性であれば梅毒患者と診断する。病変の染色法またはPCRで病原体を検出した場合も基準を満たす。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "梅毒トレポネーマ抗体が陰性なら基本的に梅毒は否定できるが、梅毒を疑う病変・症状がある場合や活動性梅毒患者の性的接触者では、感染機会からおおむね4週後に再検査する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "病変滲出液の梅毒トレポネーマ PCR は、2023年時点で保険適用がなく、国立感染症研究所や一部の地方衛生研究所でのみ実施されている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "梅毒トレポネーマ抗体は治療歴がある人では生涯陽性となることが多い。既治療でRPR陰性かつ再暴露がなければ、追加の治療は不要とされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "非トレポネーマ検査の偽陽性は、HIV感染、自己免疫疾患、妊娠、高齢など梅毒以外の状態でも起こりうるため、陽性時はトレポネーマ検査で確認する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "神経症状（認知機能低下や意識変化を含む）がある場合は髄液検査を行う。CSF-VDRL 陽性は神経梅毒の診断として重視され、CSF-VDRL陰性でも神経梅毒が疑われる場合は髄液の FTA-ABS または TP-PA を追加する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "活動性梅毒と診断したら、HIV 抗原・抗体同時測定検査を可能な限り行う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "妊娠初期の妊婦健診では、RPR と梅毒トレポネーマ抗体の同時検査を全例で行う。発見される活動性梅毒のうち約9割は潜伏梅毒である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C20",
+          "text": "活動性梅毒の第一選択は、経口アモキシシリン 1回500mg 1日3回 28日間、またはベンジルペニシリンベンザチン 240万単位 筋注（早期梅毒では単回、後期梅毒では週1回で計3回）である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "第二選択はミノサイクリン 1回100mg 1日2回 28日間で、アレルギーなどでペニシリンが使えない場合に限る。第三選択はスピラマイシンで、わが国の異性間性的接触の流行株はマクロライド耐性と考えられるため慎重に選択する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "神経梅毒の治療はベンジルペニシリンカリウム 点滴静注 1回300～400万単位 1日6回 10～14日間が示される。セフトリアキソンは、わが国では梅毒に保険適用がなく、神経梅毒での有効性も十分な結論が得られていない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "テトラサイクリン系は胎児に一過性の骨発育不全や歯牙の着色を起こすことがあり、妊婦には一般に使用しない。妊娠期梅毒の治療は、テトラサイクリン系を除き非妊娠時と同じである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "BPB 筋注製剤は2022年1月末から使用可能となり、妊娠期梅毒でも選択可能となった（それ以前は国内で筋注製剤が使えず、経口ペニシリンが中心）。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "性的接触者の検診を可能な限り行う。梅毒は性的接触により感染し、接触者の検診が対応の柱となる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "治療後の効果判定では、RPR と梅毒トレポネーマ抗体を約4週ごとに同時測定し（自動化法が望ましい）、RPR が治療前より有意に低下（自動化法でおおむね1/2）していれば治癒と判定する。判定後も可能な限り1年間フォローする。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "梅毒トレポネーマ抗体価は治療反応を予測せず、治療効果判定には用いない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "疫学・報告数",
+      "statements": [
+        {
+          "id": "C28",
+          "text": "2024年の梅毒報告数（暫定値）は14,663人で、届出開始以降最多の2023年をやや下回る。2014年の約1,700件から2018年には約7,000件、2022年には1万件を超えた。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "先天梅毒の報告は2023年37例、2024年30例（いずれも暫定値）。妊婦が無治療の場合、40%の児が死亡する可能性があるとされる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prognosis",
+      "title": "予後・後期",
+      "statements": [
+        {
+          "id": "C30",
+          "text": "第3期梅毒（感染後年余）では心血管症状、ゴム腫、進行麻痺、脊髄癆などがみられるが、わが国では稀とされる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "軟性下疳（Haemophilus ducreyi）",
+      "points": "痛みの強い壊疽性潰瘍と鼠径リンパ節の化膿性炎症が特徴。梅毒の硬性下疳は痛みがなく、底に硬い浸潤を触れ、鼠径リンパ節は硬く腫大するが化膿しない。",
+      "sourceIds": [
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "性器ヘルペス",
+      "points": "潰瘍は浅く、痛みも軽い（2008年版の記載で、軟性下疳との相対比較の表現）。硬結を伴う無痛性潰瘍との鑑別が必要。",
+      "sourceIds": [
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "淋菌感染症",
+      "points": "男性は排尿時の激しい痛み、尿道からの膿、精巣の腫れ、発熱がみられる。",
+      "sourceIds": [
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "性器クラミジア感染症",
+      "points": "症状が少ないことが多い。男性では排尿時の軽い痛み、尿道からの膿、かゆみ、精巣の腫れ、発熱がみられることがある。",
+      "sourceIds": [
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "尖圭コンジローマ",
+      "points": "HPV感染が原因で、性器や肛門のまわりにイボ状の腫瘍ができる。潰瘍ではない。",
+      "sourceIds": [
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "梅毒の治療効果判定指標",
+      "points": "RPR（と梅毒トレポネーマ抗体）で判定する。CRP・赤沈・白血球数は治療効果判定の指標としてガイドラインに挙げられていない。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "TPHA と活動性",
+      "points": "RPR が活動性と治療効果の指標。TPHA（トレポネーマ抗体）は治療後も陽性となりうるため、活動性の指標にならない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "生物学的偽陽性",
+      "points": "非トレポネーマ検査（RPR）は HIV、自己免疫疾患、妊娠、高齢などで偽陽性となりうる。RPR陽性にトレポネーマ抗体（TPHA）が高値で陽性なら、梅毒の可能性が高い。",
+      "sourceIds": [
+        "SRC4",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "セフトリアキソン",
+      "points": "わが国では梅毒に保険適用がなく、神経梅毒の治療として十分な結論は得られていない。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "ドキシサイクリン",
+      "points": "米国CDCは梅毒に推奨するが、わが国では梅毒への使用は保険適用外。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "マクロライド系（スピラマイシン、クラリスロマイシン）",
+      "points": "わが国の異性間性的接触の流行株はほとんどがマクロライド耐性と考えられる。スピラマイシンは第三選択で慎重に選択する。クラリスロマイシンは梅毒の治療選択肢に挙がらない。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "キノロン系、カルバペネム系、クリンダマイシン、抗真菌薬、抗ウイルス薬",
+      "points": "梅毒の第一〜第三選択に含まれない。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "髄液 CSF-VDRL と CSF treponemal 検査",
+      "points": "CSF-VDRL 陽性は神経梅毒の診断として重視される。CSF-VDRL 陰性で神経梅毒が疑われる場合、髄液の FTA-ABS または TP-PA を追加する。",
+      "sourceIds": [
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "髄液オリゴクローナルバンド",
+      "points": "CDCの神経梅毒の髄液評価（細胞数、蛋白、CSF-VDRL、CSF FTA-ABS/TP-PA）には含まれない。",
+      "sourceIds": [
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "髄液リン酸化タウ（pT181）",
+      "points": "アルツハイマー病の病理所見と相関するバイオマーカーで、アルツハイマー型認知症の評価に用いる。梅毒の評価には用いない。",
+      "sourceIds": [
+        "SRC11"
+      ]
+    },
+    {
+      "topic": "髄液 JC ウイルス",
+      "points": "進行性多巣性白質脳症（PML）の診断には髄液 JCV PCR などを用いる。JCV 抗体は成人の約80%が保有し、単独では診断根拠にならない。",
+      "sourceIds": [
+        "SRC10"
+      ]
+    },
+    {
+      "topic": "β-D-グルカン",
+      "points": "真菌細胞壁成分で、深在性真菌症の診断と治療効果判定に用いる。梅毒の検査ではない。",
+      "sourceIds": [
+        "SRC12"
+      ]
+    },
+    {
+      "topic": "コレラ菌（Vibrio cholerae）",
+      "points": "三類感染症で、コレラ毒素産生性の O1 または O139 による急性感染性腸炎。梅毒の病原体ではない。",
+      "sourceIds": [
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "黄色ブドウ球菌・B群溶血性レンサ球菌",
+      "points": "梅毒の病原体は T. pallidum と記載されており、これらは梅毒の病原体ではない。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "梅毒の感染経路",
+      "points": "梅毒は主に性的接触で感染する。日常の接触（トイレの共用など）による感染はガイドラインに記載がない。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第111〜120回（2017〜2026年）の出題時点との差：本文を取得した学会ガイドラインは2023年4月15日の改訂原稿（案）であり、正式版ではない。2026年版（性感染症診断・治療ガイドライン2026）の存在は確認したが、本文は有料のため未取得。2026年版の推奨は本ファイルに反映していない。",
+    "妊娠期梅毒で BPB 筋注が選択可能となったのは2022年1月末から。第111回（2017年）前後の標準は経口ペニシリン（主にアモキシシリン）が中心で、現行と異なる。",
+    "厚生労働省の届出基準（16 梅毒）は取得時点の現行版の本文を確認したが、改定日は確認していない。",
+    "厚労省発生動向の報告数は2024年分の暫定値。2019年1月に発生届へ性風俗従事歴の欄が追加された。",
+    "軟性下疳の学会資料は2008年の性感染症診断・治療ガイドラインのもので、現行版の本文は未取得。",
+    "CDC STI Treatment Guidelines 2021 は米国の基準で、わが国の保険適用・届出基準とは異なる。出題時点より新しい版は取得していない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "性感染症診断・治療ガイドライン 梅毒（改訂原稿（案）、2023年4月15日）",
+      "url": "https://jssti.jp/pdf/baidoku_guideline_230415.pdf",
+      "publisher": "日本性感染症学会",
+      "kind": "society",
+      "points": "梅毒の定義、病期分類、活動性梅毒の診断基準、治療薬（第一〜第三選択、神経梅毒、妊娠期）、治療効果判定、HIV検査、妊娠期スクリーニング、届出の概要"
+    },
+    {
+      "id": "SRC2",
+      "title": "感染症法に基づく医師の届出について 16 梅毒（届出基準）",
+      "url": "https://www.mhlw.go.jp/bunya/kenkou/kekkaku-kansenshou11/pdf/01-05-11-1.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "梅毒の定義、Ⅰ期・Ⅱ期・晩期顕症・先天梅毒の臨床的特徴、確定例の届出基準（血清2抗体または病原体検出、7日以内）、無症状病原体保有者の基準（陳旧性梅毒を除く）"
+    },
+    {
+      "id": "SRC3",
+      "title": "日本の性感染症の発生動向（第97回厚生科学審議会感染症部会 参考資料2）",
+      "url": "https://www.mhlw.go.jp/content/10906000/001534151.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "梅毒報告数の推移（2014年約1,700件、2018年約7,000件、2024年14,663件・暫定値）、先天梅毒報告数（2023年37例、2024年30例・暫定値）、妊婦無治療の場合40%の児が死亡しうること"
+    },
+    {
+      "id": "SRC4",
+      "title": "Sexually Transmitted Infections Treatment Guidelines, 2021（MMWR Recomm Rep 2021;70(4)）",
+      "url": "https://www.cdc.gov/std/treatment-guidelines/STI-Guidelines-2021.pdf",
+      "publisher": "US Centers for Disease Control and Prevention",
+      "kind": "guideline",
+      "points": "T. pallidum の中枢神経感染は感染のどの時期にも起こりうる、神経梅毒の髄液評価（CSF-VDRL、CSF FTA-ABS/TP-PA）、トレポネーマ抗体は治療反応を予測しない、既治療者の対応、非トレポネーマ検査の偽陽性の原因"
+    },
+    {
+      "id": "SRC5",
+      "title": "軟性下疳（性感染症診断・治療ガイドライン 2008 第2章12）",
+      "url": "https://jssti.jp/pdf/guideline2008/02-12.pdf",
+      "publisher": "日本性感染症学会",
+      "kind": "society",
+      "points": "軟性下疳菌（Haemophilus ducreyi）による痛みの強い潰瘍と化膿性鼠径リンパ節腫脹、梅毒の硬性下疳との鑑別（無痛・硬い浸潤）、性器ヘルペスの潰瘍は浅く痛みが軽いこと"
+    },
+    {
+      "id": "SRC6",
+      "title": "尖圭コンジローマ",
+      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/condyloma-acuminatum.html",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "HPV感染が原因で性器・肛門まわりにイボができる、主な症状の部位と色"
+    },
+    {
+      "id": "SRC7",
+      "title": "淋菌感染症",
+      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/gonorrhoea.html",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "男性の排尿時の激しい痛み、尿道からの膿、精巣の腫れ、発熱などの主な症状"
+    },
+    {
+      "id": "SRC8",
+      "title": "性器クラミジア感染症",
+      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/chlamydia-std.html",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "症状が少ないことが多いこと、男性の排尿時の軽い痛み・尿道からの膿などの症状"
+    },
+    {
+      "id": "SRC9",
+      "title": "第4 三類感染症 コレラ（感染症法関連資料）",
+      "url": "https://www.city.kawasaki.jp/350/cmsfiles/contents/0000047/47197/3-1.pdf",
+      "publisher": "川崎市",
+      "kind": "official",
+      "points": "コレラの定義（コレラ毒素産生性 Vibrio cholerae O1 または O139 による急性感染性腸炎）、三類感染症に分類される点"
+    },
+    {
+      "id": "SRC10",
+      "title": "進行性多巣性白質脳症（PML）関連資料",
+      "url": "https://www.mhlw.go.jp/content/10905000/001173462.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "PML の診断における髄液 JCV PCR、成人の JC ウイルス抗体保有率約80%"
+    },
+    {
+      "id": "SRC11",
+      "title": "認知症に関する脳脊髄液・血液バイオマーカーの適正使用ガイドライン 第3版",
+      "url": "https://www.mhlw.go.jp/content/bm_guideline.v.3.2025.pdf",
+      "publisher": "厚生労働省",
+      "kind": "guideline",
+      "points": "脳脊髄液リン酸化タウ（pT181）がアルツハイマー病の病理所見と相関すること、総タウは神経変性の程度を反映すること"
+    },
+    {
+      "id": "SRC12",
+      "title": "β-D-グルカン測定に関する資料",
+      "url": "https://www.med.osaka-u.ac.jp/pub/hp-lab/rinkenhome/subfile/DCMI/glucan_pdf.pdf",
+      "publisher": "大阪大学",
+      "kind": "review",
+      "points": "β-D-グルカンは真菌細胞壁由来の多糖で、深在性真菌症の診断と治療効果判定に用いられること"
+    }
+  ],
+  "researchedBy": "haiku (claude -p, ai-server; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）。出典は12件以内に収めた。監査指摘のうち、HBVの積極的な判別事実、梅毒のウィンドウ期（トレポネーマ検査の偽陰性）、用手法と自動化法の効果判定閾値の区別、Jarisch-Herxheimer反応・妊婦の治療リスク、妊婦・ペニシリンアレルギーの例外、髄液所見と神経梅毒の症例像、性的接触者と同居家族の区別は、本再試行では新たな検索・URL取得を行っておらず未解決。"
+}

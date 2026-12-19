@@ -1,0 +1,500 @@
+{
+  "conceptId": "upper-gastrointestinal-bleeding-management",
+  "nameJa": "上部消化管出血の管理",
+  "nameEn": "Upper gastrointestinal bleeding management",
+  "questionIds": [
+    "medical-111-B-011",
+    "medical-111-F-011",
+    "medical-113-C-055"
+  ],
+  "sections": [
+    {
+      "type": "definition_and_causes",
+      "title": "上部消化管出血の定義と原因",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "上部消化管出血は、食道・胃・十二指腸、すなわちTreitz靱帯より口側を出血源とする消化管出血である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "上部消化管出血の年間発症率は人口10万人あたり約80〜150人で、死亡率は2〜10%とされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "最も多い原因は消化性潰瘍で、全体の約3〜5割を占め、次いで食道炎、胃炎・十二指腸炎、静脈瘤が続く。その他、Mallory-Weiss裂創、血管拡張症、腫瘍、Dieulafoy病変などがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "消化性潰瘍の2大原因はヘリコバクター・ピロリ感染と非ステロイド性抗炎症薬の使用である。ピロリ菌は粘膜炎症を起こし、NSAIDsはシクロオキシゲナーゼ1を阻害して粘膜防御に必要なプロスタグランジン合成を抑制する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical_presentation_diagnosis",
+      "title": "臨床像と診断の手がかり",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "上部消化管出血の代表的な症状は吐血、コーヒー残渣様嘔吐、黒色便であり、大量出血では血便を呈することもある。全身症状として失神、疲労、動悸、労作時呼吸困難、脱力を伴うことがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "出血量が多いと起立性低血圧や失神を生じ、頻脈・血圧低下・意識レベルの変化を伴うことがある。座位でのふらつきや視野の暗転は循環血液量減少による起立性低血圧を示唆する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "黒色便は血液が消化管内を通過する間に変化した黒色・粘稠・特有の臭気のある便である。鉄剤、ビスマス製剤、甘草などでも黒色便を呈するため、薬歴の確認が鑑別に重要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "尿素窒素/クレアチニン比の上昇（30超）は上部消化管出血を示唆する所見で、腸管内で吸収された血液中の蛋白から尿素が増加することによる。ただし腎機能障害があると判別能は低下する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "severity_assessment",
+      "title": "重症度評価：リスク層別化スコア",
+      "statements": [
+        {
+          "id": "C9",
+          "text": "Glasgow-Blatchfordスコアは内視鏡を要さず、尿素窒素、ヘモグロビン、収縮期血圧、脈拍、黒色便、失神、肝疾患、心不全から算出され、輸血・内視鏡治療・手術などの介入や死亡の必要性を予測する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "Glasgow-Blatchfordスコア0〜1点は極低リスクで、外来での経過観察が検討できる。国際多施設前向き研究では、0〜1点を閾値とした場合の介入なし生存の感度は98.6%であった。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "Rockallスコアは年齢、ショック、併存疾患に内視鏡所見（診断と出血徴候）を加えたもので、再出血と死亡を予測する。完全スコア2点以下は低リスク、6点以上では再出血率約15%、死亡率約39%とされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "AIMS65スコアはアルブミン、INR、意識変化、収縮期血圧、65歳以上からなり、院内死亡、入院期間、医療費を予測する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "initial_resuscitation",
+      "title": "初期対応：蘇生・輸液・輸血",
+      "statements": [
+        {
+          "id": "C13",
+          "text": "初期対応では気道確保と循環の安定化が最優先で、太い静脈路を2本以上確保し、晶質液による輸液蘇生を行う。気道を防御できない場合や持続する大量吐血がある場合は気管挿管を検討する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "乳酸リンゲル液はナトリウム130、カリウム4、クロール109、乳酸28 mmol/Lを含むバランス晶質液で、浸透圧は約273 mOsm/Lであり、出血・ショック時の容量蘇生に広く用いられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "大量吐血でショックを呈する患者では、維持輸液やブドウ糖液のみでは循環血液量の回復が不十分であり、等張のバランス晶質液による初期輸液が適切である。5%ブドウ糖液はブドウ糖が速やかに代謝されて実質的に低張液となり、血管内容量を維持できない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "赤血球輸血はヘモグロビン7 g/dL未満を目安とする制限的輸血が推奨される。Villanuevaらの無作為化試験（921例）では、制限的輸血群の45日死亡率は5%で、自由輸血群の9%より低く、再出血も10%対16%と少なかった。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "既存の心血管疾患がある患者ではヘモグロビン8 g/dL未満での輸血が考慮され、大量出血で血行動態が不安定な場合はヘモグロビン値にかかわらず早期の輸血が合理的である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "endoscopic_management",
+      "title": "内視鏡診断と内視鏡的止血",
+      "statements": [
+        {
+          "id": "C18",
+          "text": "上部消化管内視鏡検査は出血源の同定と止血治療を同時に行えるため、上部消化管出血の診断・治療の中心的検査である。CTアンギオグラフィは内視鏡で出血源が同定できない場合などに限って用いられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "ガイドラインでは、入院した上部消化管出血患者は来院後24時間以内に内視鏡検査を受けることが推奨されている。緊急内視鏡（6時間未満）は蘇生が不十分な場合に有害となりうるため、蘇生を優先する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "Forrest分類は潰瘍の内視鏡所見を分類するもので、噴出性出血（Ia）や滲出性出血（Ib）、非出血性露出血管（IIa）は再出血リスクが高く、内視鏡的止血の適応となる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "内視鏡的止血法として、バイポーラ電気凝固、ヒータープローブ、無水エタノール局注が推奨され、クリップ、アルゴンプラズマ凝固、軟性単極電気凝固も支持されている。エピネフリン局注の単独使用は推奨されない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "扁平な色素斑（IIc）や清浄な潰瘍底（III）は再出血リスクが低く、内視鏡的止血は通常不要で、薬物療法のみで管理される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pharmacologic_therapy",
+      "title": "薬物療法と再出血予防",
+      "statements": [
+        {
+          "id": "C23",
+          "text": "内視鏡的止血に成功した高リスク潰瘍では、高用量プロトンポンプ阻害薬を3日間投与し、その後2週間は1日2回の経口投与を続けることが推奨されている。投与法は持続静注でも間欠投与でもよい。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "内視鏡前のエリスロマイシン投与は胃内の血液を除去して視野を改善し、再内視鏡の必要性や入院期間の短縮につながることが示唆されている。投与量は250 mgを内視鏡の20〜90分前に静注する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "静脈瘤出血が疑われる場合は、内視鏡による確認を待たずに血管作動薬と抗菌薬を開始し、12時間以内の内視鏡で食道静脈瘤に対しては結紮術を行う。胃静脈瘤には組織接着剤が用いられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "潰瘍出血の再発予防にはピロリ菌の検査と除菌が重要で、アスピリンやNSAIDsを長期に継続する場合はプロトンポンプ阻害薬の併用が推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "ivr_and_surgery",
+      "title": "IVR止血と手術",
+      "statements": [
+        {
+          "id": "C27",
+          "text": "内視鏡的止血が不成功または再出血した場合は再内視鏡が検討され、それでも止血できない場合は経カテーテル動脈塞栓術が推奨される。塞栓術も不成功の場合や利用できない場合は手術が検討される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "十二指腸潰瘍出血の塞栓術では、胃十二指腸動脈をコイルで塞栓する方法（サンドイッチ法）が用いられる。Loffroyらの60例では、サンドイッチコイル塞栓が34例、超選択的塞栓が23例に行われ、57例で止血に成功した。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "コイル塞栓は出血動脈を血管内から閉塞して止血する方法で、手術回避が可能な高リスク患者に特に有用である。塞栓物質としてはコイルのほか、グルー、ゼラチン粒子、マイクロスフェアが用いられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "上部消化管出血はTreitz靱帯より口側（食道・胃・十二指腸）を出血源とし、吐血や黒色便を呈する。下部消化管出血はTreitz靱帯より肛門側を出血源とし、血便を呈することが多い。ただし大量の上部消化管出血では血便を呈することもあり、便の性状だけでは断定できない。尿素窒素/クレアチニン比の上昇は上部出血を示唆する。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "上部消化管出血 vs 下部消化管出血"
+    },
+    {
+      "points": "吐血は消化管からの嘔吐血であり、喀血は気道からの喀出血である。吐血は胃内容物と混じり、黒色便を伴うことが多く、喀血は泡沫状で呼吸器症状を伴うことが多い。両者の区別は出血源の同定と気道管理の方針を決める。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "吐血 vs 喀血"
+    },
+    {
+      "points": "黒色便は血液が消化管内を通過する間に変化した黒色・粘稠・特有の臭気のある便で、上部消化管出血を示唆する。鉄剤、ビスマス製剤、甘草などの摂取でも黒色便を呈するが、これは出血ではなく、便潜血反応や臨床経過で区別する。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "黒色便 vs 薬剤・食品による黒色便"
+    },
+    {
+      "points": "消化性潰瘍出血はヘリコバクター・ピロリ感染やNSAIDsが原因で、治療は内視鏡的止血と高用量プロトンポンプ阻害薬、ピロリ菌除菌が中心である。静脈瘤出血は門脈圧亢進が原因で、血管作動薬と抗菌薬の早期開始、内視鏡的結紮術が中心となり、治療体系が大きく異なる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC8"
+      ],
+      "topic": "消化性潰瘍出血 vs 静脈瘤出血"
+    },
+    {
+      "points": "Mallory-Weiss裂創は嘔吐に伴う食道胃接合部の粘膜裂創で、多くは自然止血し、内視鏡的止血を要しないことも多い。消化性潰瘍出血は潰瘍底の血管からの出血で、Forrest分類で高リスクのものは積極的な内視鏡的止血が必要である。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "Mallory-Weiss裂創 vs 消化性潰瘍出血"
+    },
+    {
+      "points": "Dieulafoy病変は正常粘膜下を走行する太い動脈が小さな粘膜欠損から露出して大量出血を起こすもので、潰瘍を伴わない点が消化性潰瘍と異なる。内視鏡では小さな粘膜欠損から噴出性出血がみられ、クリップや結紮による止血が行われる。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "Dieulafoy病変 vs 消化性潰瘍"
+    },
+    {
+      "points": "びらん性胃炎・十二指腸炎は粘膜の表在性びらんからの滲出性出血が中心で、多くは保存的に止血する。消化性潰瘍は粘膜筋板を超える深い欠損で、動脈性出血を起こしやすく、内視鏡的止血や動脈塞栓術を要することがある。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "びらん性胃炎・十二指腸炎 vs 消化性潰瘍"
+    },
+    {
+      "points": "Forrest Ia（噴出性出血）、Ib（滲出性出血）、IIa（非出血性露出血管）は再出血リスクが高く、内視鏡的止血の適応となる。IIc（扁平色素斑）やIII（清浄潰瘍底）は再出血リスクが低く、内視鏡的止血は通常不要で、薬物療法のみで管理される。",
+      "sourceIds": [
+        "SRC1",
+        "SRC7"
+      ],
+      "topic": "Forrest Ia・Ib・IIa vs IIc・III"
+    },
+    {
+      "points": "Glasgow-Blatchfordスコアは内視鏡前に算出でき、介入や死亡の必要性を予測して外来管理の可否を判断する。Rockallスコアは内視鏡所見を加えた完全スコアで、再出血と死亡の予測に用いる。両者は目的と算出時期が異なる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "Glasgow-Blatchfordスコア vs Rockallスコア"
+    },
+    {
+      "points": "制限的輸血はヘモグロビン7 g/dL未満で輸血を開始する戦略で、Villanuevaらの無作為化試験では自由輸血（9 g/dL未満）より45日死亡率と再出血率が低かった。自由輸血は門脈圧の上昇を介して再出血を増やす可能性があり、上部消化管出血では制限的戦略が推奨される。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "制限的輸血 vs 自由輸血"
+    },
+    {
+      "points": "乳酸リンゲル液はナトリウム130、カリウム4、クロール109、乳酸28 mmol/Lを含むバランス晶質液で、血漿に近い組成をもち、大量輸液時の高クロール性代謝性アシドーシスを起こしにくい。生理食塩液はナトリウム・クロールとも154 mmol/Lで、大量投与では高クロール血症と腎血流低下を招きうる。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "乳酸リンゲル液 vs 生理食塩液"
+    },
+    {
+      "points": "乳酸リンゲル液などの等張晶質液は出血性ショックの蘇生輸液として用いる。ソリタT1号・T3号・T4号などの低張維持液は電解質濃度が低くブドウ糖を含むため、血管内容量の回復には不適切で、ショック時の初期輸液には用いない。",
+      "sourceIds": [
+        "SRC6",
+        "SRC9",
+        "SRC10"
+      ],
+      "topic": "蘇生輸液（乳酸リンゲル液） vs 維持輸液（ソリタT1・T3・T4号）"
+    },
+    {
+      "points": "内視鏡的止血が第一選択で、失敗または再出血した場合は再内視鏡を検討し、それでも止血できない場合は経カテーテル動脈塞栓術、さらに手術へと段階的にエスカレーションする。塞栓術は手術より侵襲が小さく、高リスク患者で手術回避が可能な場合が多い。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ],
+      "topic": "内視鏡的止血 vs IVR塞栓術 vs 手術"
+    },
+    {
+      "points": "無水エタノール局注は内視鏡下で潰瘍周囲に注入する止血法で、ACGガイドラインでも推奨される内視鏡的治療である。コイル塞栓は血管内にカテーテルを進めて出血動脈を閉塞するIVRの手技で、同じ「止血」でも到達経路と対象血管が異なる。エタノールはIVRの塞栓物質ではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ],
+      "topic": "エタノール局注（内視鏡） vs コイル塞栓（IVR）"
+    },
+    {
+      "points": "食道静脈瘤出血の内視鏡治療は結紮術が標準で、胃静脈瘤には組織接着剤が用いられる。潰瘍出血の内視鏡治療はクリップ、電気凝固、局注療法が中心である。病変の種類により内視鏡治療の手技が異なり、互いに代用できない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "静脈瘤の内視鏡治療（結紮術） vs 潰瘍の内視鏡治療（クリップ・凝固・局注）"
+    }
+  ],
+  "eraConsiderations": [
+    "ACG 2021ガイドラインで、Glasgow-Blatchford 0〜1点の外来管理、制限的輸血（ヘモグロビン7 g/dL）、24時間以内内視鏡、高用量プロトンポンプ阻害薬3日間、内視鏡止血失敗時の塞栓術が整理された。第111回（2017年）・第113回（2019年）の出題時点でもこれらの原則はすでに確立していた。",
+    "制限的輸血の根拠となったVillanuevaらの無作為化試験は2013年の報告で、第111回・第113回の時点では確立したエビデンスであった。",
+    "静脈瘤出血の管理は2022年のBaveno VIIで更新され、血管作動薬・抗菌薬の早期開始と12時間以内の結紮術、予防的TIPSの適応が整理された。第113回（2019年）時点ではBaveno VIが現行であったが、急性期の基本方針は変わっていない。",
+    "ESGEの消化性潰瘍出血ガイドラインは2026年に更新され、蘇生後のリスク層別化を最初のステップとすることや、Forrest Ia・Ib・IIaへの内視鏡的止血が維持された。",
+    "乳酸リンゲル液の組成表示は製剤によりナトリウム130〜131、クロール109〜111などわずかな幅があり、問題文の数値は代表的な組成と一致する。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "ACG Clinical Guideline: Upper Gastrointestinal and Ulcer Bleeding",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33929377/",
+      "publisher": "American College of Gastroenterology (Am J Gastroenterol 2021;116:899-917)",
+      "kind": "guideline",
+      "points": "ACG 2021上部消化管・潰瘍出血ガイドライン。Glasgow-Blatchford 0-1の外来管理、制限的輸血Hb 7 g/dL（心血管疾患では8 g/dL）、内視鏡前エリスロマイシン、24時間以内内視鏡、Forrest高リスク病変への内視鏡治療（バイポーラ凝固・ヒータープローブ・無水エタノール局注を推奨、クリップ・APCも支持）、高用量PPI 3日間＋2週間1日2回、再出血時は再内視鏡→経カテーテル塞栓術。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Upper Gastrointestinal Bleeding",
+      "url": "https://www.statpearls.com/articlelibrary/viewarticle/30795/",
+      "publisher": "StatPearls (NCBI Bookshelf)",
+      "kind": "review",
+      "points": "上部消化管出血の総説。定義はTreitz靱帯より口側、年間発症率80〜150/10万人、死亡率2〜10%。原因は消化性潰瘍が最多（近年の研究で32〜36%）、食道炎24%、胃炎18〜22%、静脈瘤11%、Mallory-Weiss裂創5〜15%。症状は吐血・コーヒー残渣様嘔吐・黒色便・血便、起立性低血圧・失神。BUN/クレアチニン比30超が上部出血を示唆。Rockall・AIMS65・GBSの解説。2本以上の太い静脈路、制限的輸血、24時間以内内視鏡、静脈瘤疑いでは12時間以内内視鏡と血管作動薬・抗菌薬の早期開始。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Transfusion strategies for acute upper gastrointestinal bleeding",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23281973/",
+      "publisher": "New England Journal of Medicine (2013;368:11-21)",
+      "kind": "journal",
+      "points": "VillanuevaらNEJM 2013の無作為化試験（921例）。制限的輸血（Hb 7 g/dL未満で輸血、目標7〜9 g/dL）と自由輸血（Hb 9 g/dL未満で輸血、目標9〜11 g/dL）を比較。45日死亡率は制限的群5% vs 自由群9%（ハザード比0.55）、再出血は10% vs 16%、有害事象は40% vs 48%。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Comparison of risk scoring systems for patients presenting with upper gastrointestinal bleeding",
+      "url": "https://www.bmj.com/content/356/bmj.i6432",
+      "publisher": "The BMJ (2017;356:i6432)",
+      "kind": "journal",
+      "points": "StanleyらBMJ 2017の国際多施設前向き研究（3012例）。5つのスコアを比較し、Glasgow-Blatchfordスコアが介入・死亡の予測で最良（AUROC 0.86）。0〜1点が外来管理の最適閾値（感度98.6%）。7点以上が内視鏡治療の最適閾値。PNEDとAIMS65が死亡予測で最良。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Short- and long-term results of transcatheter embolization for massive arterial hemorrhage from gastroduodenal ulcers not controlled by endoscopic hemostasis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2694591/",
+      "publisher": "Canadian Journal of Gastroenterology (2009;23:115-120)",
+      "kind": "journal",
+      "points": "Loffroyら2009年の60例の後向き研究。内視鏡止血不成功後の大量胃十二指腸潰瘍出血に対する経カテーテル塞栓術。サンドイッチコイル塞栓34例、超選択的塞栓（グルー・コイル・ゼラチン粒子）23例。57例で止血成功。早期再出血16例。塞栓関連の重大合併症なし。緊急手術の回避が可能な場合が多い。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Crystalloid Solutions in Intravenous Fluid Therapy",
+      "url": "https://www.statpearls.com/point-of-care/28607",
+      "publisher": "StatPearls (NCBI Bookshelf)",
+      "kind": "review",
+      "points": "晶質液の総説。乳酸リンゲル液はNa 130、Cl 109、K 4.0、Ca 1.5、乳酸28 mmol/L、浸透圧273 mOsm/Lの等張バランス晶質液で、失血・敗血症・脱水の容量蘇生に広く用いられる。生理食塩液はNa・Clとも154 mmol/Lで浸透圧308 mOsm/L。5%ブドウ糖液はブドウ糖5 g/100 mLで、代謝されて体内では低張液として働く。"
+    },
+    {
+      "id": "SRC7",
+      "title": "A Conceptual Bi-Dimensional Risk Assessment Framework in Bleeding Peptic Ulcers",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13257769/",
+      "publisher": "Journal of Clinical Medicine (2026;15:4231)",
+      "kind": "journal",
+      "points": "出血性消化性潰瘍のリスク評価枠組みの総説。Forrest分類の再出血リスク：Ia 90〜100%、Ib 約80%、IIa 40〜60%、IIb 20〜25%、IIc 13%未満、III 5%未満。ESGEガイドラインではIa・Ib・IIaに内視鏡的止血を強く推奨し、IIc・IIIには内視鏡的止血は不要とされる。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Managing acute upper GI bleeding, preventing recurrences",
+      "url": "https://www.ccjm.org/content/ccjom/77/2/131.full.pdf",
+      "publisher": "Cleveland Clinic Journal of Medicine (2010;77:131-136)",
+      "kind": "journal",
+      "points": "急性上部消化管出血の総説。消化性潰瘍は重症例の約60%を占め、ピロリ菌とNSAIDsが2大原因。潰瘍患者はピロリ菌の検査・治療を受けるべきで、アスピリンやNSAIDsの長期投与にはプロトンポンプ阻害薬を併用する。止血後の高用量PPIは80 mgボーラス＋8 mg/時間で72時間。静脈瘤出血の死亡率は高く、積極的治療を要する。"
+    },
+    {
+      "id": "SRC9",
+      "title": "ソリタT1号輸液・T2号輸液・T3号輸液・T3号G輸液・T4号輸液 医薬品インタビューフォーム",
+      "url": "https://www.info.pmda.go.jp/go/interview/2/830001_3319524A3020_2_001_1F.pdf",
+      "publisher": "PMDA 医薬品インタビューフォーム（ソリタT1〜T4号輸液）",
+      "kind": "official",
+      "points": "ソリタT1〜T4号輸液の医薬品インタビューフォーム（PMDA）。T1号は開始液（脱水症及び病態不明時の水分・電解質の初期補給、総電解質濃度は正常血清の約2/3）、T2号は脱水補給液、T3号は維持液（総電解質濃度は正常血清の約1/3）、T4号は術後回復液。"
+    },
+    {
+      "id": "SRC10",
+      "title": "輸液製剤の種類：主な輸液製剤と組成",
+      "url": "https://chugaiigaku.jp/np/browse/9784498043527_1.pdf",
+      "publisher": "中外医学社（輸液製剤の種類 表4）",
+      "kind": "reference",
+      "points": "主な輸液製剤と組成の表。乳酸リンゲル液（ラクテックD）：Na 130、K 4、Ca 3、Cl 109、乳酸28、ブドウ糖50 g/L。ソリタT1号：Na 90、K 0、Cl 70、乳酸20、ブドウ糖26 g/L。ソリタT2号：Na 84、K 20、Cl 66、乳酸20、ブドウ糖32 g/L。ソリタT3号：Na 35、K 20、Cl 35、乳酸20、ブドウ糖43 g/L。ソリタT4号：Na 30、K 0、Cl 20、乳酸10、ブドウ糖43 g/L。"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; 2026-12-19)",
+  "researchedAt": "2026-12-19T03:11:00+09:00",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

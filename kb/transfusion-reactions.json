@@ -1,0 +1,417 @@
+{
+  "conceptId": "transfusion-reactions",
+  "nameJa": "輸血副反応",
+  "nameEn": "Transfusion reactions",
+  "questionIds": [
+    "medical-119-C-058"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・分類",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "輸血副反応は、輸血製剤自体による副作用と、不適正使用による事故を含む有害事象の総称であり、溶血性反応、非溶血性反応、感染症などに分類される。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "輸血関連急性肺障害（TRALI）は、輸血中または輸血終了後6時間以内に発症する急性肺障害で、基本的には非心原性肺水腫である。診断には、急性発症、低酸素血症（室内気SpO2 90％未満またはPaO2/FiO2 300以下）、画像上の両側肺水腫、左房圧上昇がないか存在しても低酸素血症の主因でないことを評価し、ARDS危険因子との時間的関係も確認する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態",
+      "statements": [
+        {
+          "id": "C3",
+          "text": "TRALIでは、輸血製剤中または患者血中の抗HLA抗体・抗好中球抗体などが関与し、肺毛細血管透過性が亢進して非心原性肺水腫を生じる。抗体によらず保存中の活性脂質などが関与する機序も提唱されている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "輸血によるアナフィラキシー反応は即時型反応であり、血漿蛋白に対する抗体が関与することがある。IgA欠損またはハプトグロビン欠損そのものが常に原因となるのではなく、欠損患者の一部で対応する抗体が形成されている場合などに原因となり得る。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "急性溶血性輸血反応の多くはABO不適合輸血によるが、患者の再検査で血液型、不規則抗体、交差適合試験に異常がない場合でも、非免疫性溶血は除外できない。溶血を疑う所見があれば、適合性検査とは別に血漿・血清の溶血、ヘモグロビン尿などを評価し、TRALIやアナフィラキシーなどの非溶血性反応も鑑別する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC12"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症状・発症時期",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "TRALIは輸血中または輸血後6時間以内、多くは輸血後1〜2時間以内に、呼吸困難、低酸素血症、両側肺水腫を呈し、発熱や血圧低下を伴うことがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "アナフィラキシー反応では、蕁麻疹・そう痒感に加えて全身紅斑、顔面または喉頭浮腫、呼吸困難を呈し得る。典型的な皮膚・粘膜症状がなくても、既知または可能性の高いアレルゲンへの曝露後に急性の低血圧、気管支攣縮または上気道閉塞が生じればアナフィラキシーを考える。成人の低血圧の目安は収縮期血圧90 mmHg未満または本人の基準値から30％超の低下であり、血圧低下だけで循環不全性ショックと断定しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "アレルギー性反応やアナフィラキシー反応は多くの場合、輸血開始後30〜60分以内に発症するが、やや遅れて発症することもある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "輸血後GVHDは輸血後7〜14日頃に、発熱、紅斑、下痢、肝機能障害、汎血球減少症を呈する遅発性反応である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断・鑑別",
+      "statements": [
+        {
+          "id": "C10",
+          "text": "輸血中または輸血終了後6時間以内の急性呼吸困難と低酸素血症では、TRALIを考え、胸部画像で両側肺水腫を確認し、左房圧上昇が低酸素血症の主因でないことを評価する。室内気SpO2 90％はTRALIの低酸素血症閾値未満には該当せず、PaO2/FiO2、画像、心エコー等の追加情報なしに確定できない。心原性肺水腫を来す輸血関連循環過負荷（TACO）と鑑別する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "TACOは輸血終了後12時間以内を対象とする監視定義では、急性または悪化した呼吸不全・肺水腫に加え、心血管系変化、体液過剰、BNPまたはNT-proBNP上昇などの所見を組み合わせて評価する循環過負荷である。血圧上昇は必須所見ではなく、輸液収支、体重、心エコー等による左房圧上昇の評価を含めてTRALIと鑑別する。両者の併存または判別不能例もあり得る。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "急性溶血性輸血反応では、血漿または血清の溶血、ヘモグロビン尿などを認め得るため、血液型再検査、不規則抗体検査、直接クームス試験などを行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "輸血後GVHDの発症時期は数日から数週間後であり、輸血開始2時間後に呼吸困難と低酸素血症を呈する本症例の経過とは合わない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "初期対応・治療",
+      "statements": [
+        {
+          "id": "C14",
+          "text": "輸血中に呼吸困難、血圧低下などの重篤な副反応を疑った場合は、気道・呼吸・循環を直ちに評価して応援を要請し、輸血を中止する。静脈路維持のため生理食塩液等へ切り替え（循環不全に対する補液は循環動態に応じて別途判断）、患者と製剤を再照合し、輸血部門へ連絡して残存製剤と輸血セットを原因検索用に確保する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC11",
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "TRALIには確立した特異的薬物療法はなく、酸素療法、必要に応じた挿管・人工呼吸管理など、早期の全身管理を行う。低用量ステロイドを考慮する見解はあるが、TRALIに対する根拠は限定的であり、ARDS全体のエビデンスをそのまま適用できるかは不確実である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "輸血によるアナフィラキシーまたはアナフィラキシーショックでは、日本輸血・細胞治療学会『科学的根拠に基づいた輸血有害事象対応ガイドライン 第2版』（2025年）が、迅速なアドレナリン筋肉注射を推奨度1Aで推奨している。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "TRALIではTACOとの鑑別が重要であり、循環過負荷を支持する所見がない患者への利尿薬を鑑別前に漫然と投与しない。TACOの症状が輸血中止のみで改善しない場合は、重症度と循環動態を評価した上で、診断的・治療的な利尿薬投与を考慮するが、循環動態が不安定な患者では過量投与に注意する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "輸血後GVHDは致死的となり得るが、生存リンパ球を含み得る細胞性血液製剤への放射線照射により予防する。新鮮凍結血漿など生存リンパ球を含まない製剤は通常、照射を要せず、白血球除去のみは照射の代替にならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prognosis",
+      "title": "予後",
+      "statements": [
+        {
+          "id": "C19",
+          "text": "TRALIは重篤で死亡例もあるが、早期に酸素療法や人工呼吸管理を含む適切な全身管理を行えば、多くは後遺症なく回復するとされる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "輸血後GVHDは致死的となり得るため、治療よりも放射線照射血液製剤による予防が重要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "慢性合併症・関連疾患",
+      "statements": [
+        {
+          "id": "C21",
+          "text": "輸血後鉄過剰症は、慢性的に赤血球輸血を受ける患者で鉄が蓄積し、肝臓、心臓、内分泌臓器などを障害する遅発性合併症であり、輸血開始2時間後の急性呼吸困難の原因ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "ヘモクロマトーシスは鉄代謝・吸収異常による鉄過剰症であり、輸血後に急性発症する副反応ではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "間質性肺疾患・間質性肺炎は多様な肺実質疾患群で、慢性・亜急性だけでなく急性間質性肺炎や既存の間質性肺疾患の急性増悪も含み得る。輸血後2時間以内に発症した本症例では、間質性肺炎を直接支持する画像所見や経過が提示されていないため選択肢bを支持しない。ただし、ARDS危険因子または軽症ARDSがある患者で、輸血前12時間の呼吸状態が安定し輸血後に悪化した場合はTRALI type IIを分類候補とし、輸血前から悪化しその悪化がARDS危険因子に帰せられる場合はARDSに分類する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4",
+            "SRC7"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "アナフィラキシー",
+      "points": "正しい。輸血後の即時型反応で、呼吸困難と血圧低下を来し得る。典型的な皮膚・粘膜症状がなくても、既知または可能性の高いアレルゲンへの曝露後に急性の低血圧、気管支攣縮または上気道閉塞があれば候補となる。血液型、不規則抗体、交差適合試験が正常でも否定できず、血圧98 mmHgだけではWAO成人低血圧基準（90 mmHg未満または基準値から30％超の低下）を単独では満たさない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6",
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "間質性肺炎",
+      "points": "誤り。間質性肺炎は慢性・亜急性に限らず急性間質性肺炎や既存疾患の急性増悪もあり得るが、本症例ではそれを支持する画像所見や経過が提示されていない。輸血後2時間以内の低酸素血症・呼吸困難では、非心原性肺水腫を来すTRALIを考える。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4",
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "ヘモクロマトーシス",
+      "points": "誤り。ヘモクロマトーシスは鉄代謝異常による慢性鉄過剰症であり、輸血開始2時間後の急性呼吸困難の原因ではない。輸血に関連する鉄過剰症も慢性輸血後合併症である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "輸血関連急性肺障害（TRALI）",
+      "points": "正しい。輸血中または輸血終了後6時間以内に、低酸素血症、画像上の両側肺水腫、左房圧上昇が主因でない呼吸不全を来し得る。発熱や血圧低下を伴うことがあり、本症例の輸血後2時間という時間経過は候補と整合するが、提示されたSpO2 90％だけでは低酸素血症閾値を満たさず、画像等が必要である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "輸血後GVHD",
+      "points": "誤り。通常は輸血後7〜14日頃に発熱、紅斑、下痢、肝障害、汎血球減少を来す遅発性反応であり、輸血開始2時間後の呼吸困難とは合わない。予防対象は生存リンパ球を含み得る細胞性製剤であり、白血球除去のみは照射の代替にならない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC10"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第111〜118回（2017〜2024年頃）は、厚生労働省の2012年改訂版『輸血療法の実施に関する指針』が主要な公的参照資料であった。第119回は2025年2月実施であり、2020年3月31日一部改正後の同指針、2019年公表のTRALI国際コンセンサス、2019年版『科学的根拠に基づいた輸血有害事象対応ガイドライン』が当時の参照範囲となる。",
+    "2019年TRALI国際コンセンサスのType I・II分類は第119回以前から存在し、ARDS危険因子がある場合でも輸血前12時間の呼吸状態が安定していればType II、輸血前から悪化しその悪化がARDS危険因子に帰せられればARDSとする。したがって本問の候補a・dの基本判定は2026年資料への移行に依存しない。",
+    "2025年6月公表の日本輸血・細胞治療学会『輸血療法実践ガイド』は、2026年3月24日付の厚生労働省通知で従来の『血液製剤の使用指針』『輸血療法の実施に関する指針』『血液製剤保管管理マニュアル』が廃止された後の現行参照資料である。2026年版の全文は公開PDFで確認した。",
+    "本ファイルでは、出題時点の判定には2019年TRALIコンセンサスと2020年改正指針を、現行の対応・治療には2025年学会ガイドライン第2版と2026年の実践ガイドを用いた。個別の薬剤用量、輸血速度、製剤選択は本問題の判定に不要なため、用量情報は記載していない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "輸血療法実践ガイド",
+      "url": "https://yuketsu.jstmct.or.jp/wp-content/uploads/2026/02/c94fb40adf823eac4fe9feb13f6d6c60.pdf",
+      "publisher": "日本輸血・細胞治療学会・厚生労働省",
+      "kind": "guideline",
+      "points": "輸血副反応の分類、アナフィラキシー、TRALI、TACO、輸血後GVHD、輸血後鉄過剰症、予防と対応。"
+    },
+    {
+      "id": "SRC2",
+      "title": "輸血療法の実施に関する指針（改定版）",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tb8113&dataType=1&pageNo=1",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "TRALIの発症時期・症状・鑑別、急性副反応時の輸血中止、溶血反応の検査、輸血後GVHDの発症時期と放射線照射による予防。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Symptoms & Causes of Hemochromatosis",
+      "url": "https://www.niddk.nih.gov/health-information/liver-disease/hemochromatosis/symptoms-causes",
+      "publisher": "National Institute of Diabetes and Digestive and Kidney Diseases",
+      "kind": "official",
+      "points": "ヘモクロマトーシスが遺伝子変異による鉄過剰症であり、慢性に臓器障害を来すこと。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Interstitial Lung Disease",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK541084/",
+      "publisher": "NCBI Bookshelf",
+      "kind": "review",
+      "points": "間質性肺疾患が多様な肺実質疾患群であること。"
+    },
+    {
+      "id": "SRC5",
+      "title": "「血液製剤の使用指針」、「輸血療法の実施に関する指針」及び「血液製剤保管管理マニュアル」の廃止等について",
+      "url": "https://www.mhlw.go.jp/content/11120000/001680857.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "2026年3月24日付通知による従来指針等の廃止と『輸血療法実践ガイド』の周知。"
+    },
+    {
+      "id": "SRC6",
+      "title": "World allergy organization anaphylaxis guidance 2020",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7607509/",
+      "publisher": "World Allergy Organization",
+      "kind": "guideline",
+      "points": "皮膚所見がなくても起こり得るアナフィラキシー、既知または可能性の高いアレルゲン曝露後の呼吸・循環症状、成人低血圧の定義、筋注アドレナリン。"
+    },
+    {
+      "id": "SRC7",
+      "title": "A consensus redefinition of transfusion-related acute lung injury",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6850655/",
+      "publisher": "International expert panel, Transfusion",
+      "kind": "consensus",
+      "points": "TRALI Type I/IIの国際コンセンサス再定義、低酸素血症・両側肺水腫・左房圧・6時間基準、Type IIの輸血前12時間安定条件、ARDS/TACOとの判別不能。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Transfusion-associated circulatory overload (TACO) Definition (2018)",
+      "url": "https://isbtweb.org/static/19fed2c2-e257-42f5-9b2c2b51df1f87d4/TACO2018definitionMarch2019.pdf",
+      "publisher": "ISBT Working Party on Haemovigilance in collaboration with IHN and AABB",
+      "kind": "surveillance_definition",
+      "points": "輸血終了後12時間以内、呼吸不全・肺水腫に加えた3項目以上、体液過剰、心血管変化、BNP/NT-proBNP、利尿薬反応、併存・判別不能の評価。"
+    },
+    {
+      "id": "SRC9",
+      "title": "科学的根拠に基づいた輸血有害事象対応ガイドライン 第2版",
+      "url": "https://www.jstage.jst.go.jp/article/jjtc/71/3/71_512/_pdf/-char/ja",
+      "publisher": "日本輸血・細胞治療学会",
+      "kind": "guideline",
+      "points": "2025年版。輸血アナフィラキシーへの迅速なアドレナリン筋注（推奨度1A）、TACOでの利尿薬の条件と循環動態への注意。"
+    },
+    {
+      "id": "SRC10",
+      "title": "Guidelines on the use of irradiated blood components",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32808674/",
+      "publisher": "British Society for Haematology",
+      "kind": "guideline",
+      "points": "輸血後GVHD予防の対象となる細胞性製剤、放射線照射、白血球除去が照射の代替にならないこと。"
+    },
+    {
+      "id": "SRC11",
+      "title": "輸血用血液製剤の取扱いに関する資料",
+      "url": "https://www.jrc.or.jp/mr/relate/info/pdf/handlingposter_2508.pdf",
+      "publisher": "日本赤十字社",
+      "kind": "official",
+      "points": "輸血中および輸血終了後の観察と重篤な輸血副反応の早期発見。"
+    },
+    {
+      "id": "SRC12",
+      "title": "「輸血療法の実施に関する指針」の一部改正について（令和2年3月31日）",
+      "url": "https://www.mhlw.go.jp/stf/newpage_10704.html",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "2020年改正の公的指針。急性副反応、溶血評価、輸血後GVHD予防等の当時の参照資料。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-10",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

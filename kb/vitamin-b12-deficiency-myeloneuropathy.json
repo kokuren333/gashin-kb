@@ -1,0 +1,519 @@
+{
+  "conceptId": "vitamin-b12-deficiency-myeloneuropathy",
+  "nameJa": "ビタミンB12欠乏による脊髄・末梢神経障害（亜急性連合性脊髄変性症）",
+  "nameEn": "Vitamin B12 Deficiency Myeloneuropathy (Subacute Combined Degeneration of the Spinal Cord)",
+  "questionIds": [
+    "medical-112-A-019",
+    "medical-114-B-037",
+    "medical-115-E-042",
+    "medical-117-D-022"
+  ],
+  "sections": [
+    {
+      "type": "absorption_and_causes",
+      "title": "ビタミンB12の吸収と欠乏の原因：内因子・胃全摘・貯蔵",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "食物中のビタミンB12は胃酸で遊離したのち、胃の壁細胞が分泌する内因子と結合し、回腸末端で吸収される。内因子との結合が吸収の必須の段階である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "胃全摘術後は内因子を分泌する壁細胞が失われるため、ビタミンB12が回腸末端から吸収できなくなる。胃部分切除や肥満外科手術でも同様の吸収障害が起こりうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "肝臓には数年分（3〜5年分）のビタミンB12が貯蔵されているため、吸収が止まっても欠乏症状が現れるのは術後数年以降になる。胃全摘後の発症が遅れるのはこの貯蔵のためである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "ビタミンB12欠乏の最も多い原因は悪性貧血であり、自己免疫性萎縮性胃炎による壁細胞の破壊で内因子が欠乏する。抗内因子抗体や抗壁細胞抗体がみられることがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "回腸の吸収部位が炎症性腸疾患や外科的切除で失われた場合もビタミンB12吸収が不十分になる。長期のプロトンポンプ阻害薬やメトホルミンの使用も吸収を妨げる原因になる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "笑気（亜酸化窒素）はビタミンB12を不活化し、メチオニン合成酵素を阻害することで機能的なビタミンB12欠乏と脊髄症を起こす。もともとビタミンB12が欠乏している人では曝露後に急性の重篤な神経症状を来すことがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "厳格な菜食主義では食事からのビタミンB12摂取が不足し、欠乏の原因になりうる。吸収障害が原因の場合と異なり、摂取不足では貯蔵が尽きるまで数年かかる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "subacute_combined_degeneration",
+      "title": "亜急性連合性脊髄変性症：後索・側索の障害と症状",
+      "statements": [
+        {
+          "id": "C8",
+          "text": "亜急性連合性脊髄変性症はビタミンB12欠乏による脊髄の脱髄性変性で、後索と側索がともに障害される。「連合性」とはこの二つの索の合併障害を指す。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "脱髄病変はまず上部胸髄の後索中心に現れ、次に側索の皮質脊髄路へ、さらに頸髄や延髄へと広がる。病変の好発部位は頸髄から上部胸髄である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "後索障害では振動覚と位置覚（深部感覚）が低下し、早期から四肢遠位の対称性のしびれや異常感覚が現れる。症状は足から始まり上行することが多い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "深部感覚の低下により感覚性失調が生じる。視覚で代償できている間は立てるが、暗い場所や閉眼ではふらつきが著しく増す。これがRomberg徴候陽性の機序である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "側索の皮質脊髄路障害では下肢の筋力低下、痙性、腱反射亢進、Babinski徴候などの上位運動ニューロン徴候が現れる。進行すれば対麻痺や四肢麻痺に至ることもある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "末梢神経障害を合併すると、同じ下肢で膝蓋腱反射の亢進とアキレス腱反射の低下が混在する。遠位の反射弓ほど末梢神経障害の影響を受けやすく、アキレス腱反射は通常消失する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "脊髄視床路が伝える温痛覚や触覚は通常保たれる。温度覚の障害が主訴になることは少なく、温痛覚が保たれていることは後索優位の障害を示唆する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "進行例では膀胱直腸障害（失禁）が起こりうるが、早期の特徴的症状ではない。排尿障害の有無だけで本症を疑ったり否定したりはできない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "MRIでは頸髄・胸髄の後索、または後索と側索に限局した左右対称のT2高信号が最も一貫した所見で、横断像では後索に沿って逆V字型に見えることがある。ただしMRIが正常でも本症は否定できない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC11"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "hematology_and_diagnosis",
+      "title": "血液所見と診断検査：巨赤芽球性貧血・MMA・ホモシステイン",
+      "statements": [
+        {
+          "id": "C17",
+          "text": "ビタミンB12欠乏ではDNA合成障害により巨赤芽球性貧血を来す。MCVが100 fLを超える大球性貧血、大楕円赤血球、5葉以上の過分葉好中球が特徴である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "無効造血によりLDや間接ビリルビンが上昇し、白血球や血小板も低下して汎血球減少を呈することがある。AST・ALTは正常なことが多く、肝障害による上昇ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "血清ビタミンB12濃度が200 pg/mL未満であれば欠乏が示唆される。200〜350 pg/mLは境界域で、この範囲だけでは診断は確定しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "境界域のビタミンB12値では血清メチルマロン酸（MMA）の上昇が欠乏を裏付ける。MMAは葉酸欠乏では正常のままであるため、両者の鑑別に有用である。ただし腎不全でもMMAは上昇する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "ホモシステインはビタミンB12欠乏でも葉酸欠乏でも上昇する。MMAとホモシステインの両方が上昇すればビタミンB12欠乏、ホモシステインのみ上昇しMMAが正常なら葉酸欠乏を示唆する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "神経症状は血液学的異常とは無関係に現れることがあり、貧血や大球性変化に先行したり、貧血を伴わずに単独で現れたりする。貧血がないことはビタミンB12欠乏や亜急性連合性脊髄変性症の否定にはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "舌乳頭の萎縮による舌炎（Hunter舌炎）や味覚異常、いらだちや軽度の抑うつ、進行例では認知機能低下やせん妄などの精神神経症状を伴うことがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment_and_differential",
+      "title": "治療・予後と鑑別：補充療法・葉酸の罠・銅欠乏",
+      "statements": [
+        {
+          "id": "C24",
+          "text": "治療はビタミンB12の補充である。神経症状がある場合は非経口投与（筋注）を速やかに開始し、欠乏が是正されるまで積極的に投与する。治療開始の遅れは神経症状の不可逆化につながる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "胃全摘や悪性貧血など原因が不可逆の場合、ビタミンB12補充は生涯続ける必要がある。大量経口投与でも内因子に依存しない受動拡散で一部は吸収されるが、神経症状がある場合の初期治療は非経口が原則である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "補充により網赤血球数は1週間以内に改善し、血液学的異常は通常6週間以内に是正される。一方で神経症状の消失にははるかに長い時間がかかり、数か月から数年持続する神経症状は不可逆になることがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "葉酸だけを投与すると巨赤芽球性貧血は改善するが、ビタミンB12欠乏による神経症状は進行し、加速することさえある。大球性貧血に葉酸を投与する前にビタミンB12を測定する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "葉酸欠乏はビタミンB12欠乏と同じ巨赤芽球性貧血を来すが、神経症状を来さない。葉酸欠乏で神経症状がある場合はビタミンB12欠乏の合併を疑う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "銅欠乏性脊髄症は臨床像もMRI所見も亜急性連合性脊髄変性症に酷似し、汎血球減少を伴うこともある。血清銅とセルロプラスミンの低値で診断し、亜鉛製剤の長期使用などが原因になる。B12が充足しているのに後索障害像がある場合は銅欠乏を疑う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "亜急性連合性脊髄変性症の鑑別には、銅欠乏性脊髄症のほか、脊髄癆、多発性硬化症、感染性・感染後脊髄炎が挙げられる。MRIの分布だけでは区別できず、病歴と血液検査を合わせる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "感覚性失調は開眼では比較的安定し、閉眼・暗所で著しくふらつく（Romberg徴候陽性）。小脳性失調は開眼時からふらつきが強く、眼振や測定障害、構音障害を伴い、閉眼による変化は小さい。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "感覚性失調 vs 小脳性失調"
+    },
+    {
+      "points": "後索障害では位置覚・振動覚が低下し、暗所でのふらつきとRomberg徴候陽性が特徴。脊髄視床路障害では温痛覚が障害される。ビタミンB12欠乏では温痛覚は通常保たれる。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "後索障害 vs 脊髄視床路障害"
+    },
+    {
+      "points": "両者とも巨赤芽球性貧血と過分葉好中球を来すが、神経症状を来すのはビタミンB12欠乏のみ。MMAはビタミンB12欠乏で上昇し葉酸欠乏では正常、ホモシステインは両者で上昇する。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "ビタミンB12欠乏 vs 葉酸欠乏"
+    },
+    {
+      "points": "銅欠乏性脊髄症は後索の対称性T2高信号を含め臨床像・MRIとも酷似し、汎血球減少も伴う。血清B12が充足しているのに亜急性連合性脊髄変性症の病像がある場合、血清銅とセルロプラスミンを測定する。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5"
+      ],
+      "topic": "ビタミンB12欠乏 vs 銅欠乏"
+    },
+    {
+      "points": "同じ下肢での反射の亢進と低下の混在が本症の特徴。膝蓋腱反射の亢進は側索の錐体路障害、アキレス腱反射の低下は合併する末梢神経障害による。遠位の反射弓ほど末梢神経障害の影響を受けやすい。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "膝蓋腱反射の亢進 vs アキレス腱反射の低下"
+    },
+    {
+      "points": "歩き始めの一歩が出にくいすくみ足はパーキンソン病の歩行開始障害で、基底核の障害による。後索障害のふらつきは深部感覚の低下によるもので、暗所・閉眼で悪化し、視覚で代償される点が異なる。",
+      "sourceIds": [
+        "SRC7",
+        "SRC6"
+      ],
+      "topic": "すくみ足 vs 感覚性失調のふらつき"
+    },
+    {
+      "points": "静止時振戦はパーキンソン病の四大徴候の一つで、安静時に出現し随意運動で軽減する。Romberg徴候陽性は深部感覚障害による感覚性失調の所見で、両者は異なる神経系の障害を示す。",
+      "sourceIds": [
+        "SRC12",
+        "SRC6"
+      ],
+      "topic": "静止時振戦 vs Romberg徴候"
+    },
+    {
+      "points": "Romberg徴候陽性は後索・末梢感覚経路の障害を示し、小脳の検査ではない。眼振は小脳や前庭の障害を示唆する所見で、眼振がないことは小脳・前庭障害を考えにくい根拠になる。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "Romberg徴候陽性 vs 眼振"
+    },
+    {
+      "points": "Horner徴候は眼瞼下垂・縮瞳・無汗の三主徴で、頸部交感神経経路の障害を示す。ビタミンB12欠乏による後索・側索障害ではみられない。",
+      "sourceIds": [
+        "SRC8"
+      ],
+      "topic": "Horner徴候 vs ビタミンB12欠乏の所見"
+    },
+    {
+      "points": "Chvostek徴候は顔面神経を叩打すると顔面筋が収縮する低カルシウム血症の徴候で、神経筋の易興奮性を示す。ビタミンB12欠乏の神経障害とは無関係である。",
+      "sourceIds": [
+        "SRC8"
+      ],
+      "topic": "Chvostek徴候 vs ビタミンB12欠乏の所見"
+    },
+    {
+      "points": "側方注視時の複視は内側縦束障害による核間眼筋麻痺の所見で、脳幹の脱髄（多発性硬化症など）を示唆する。脊髄後索の障害では眼球運動障害は起こらない。",
+      "sourceIds": [
+        "SRC10"
+      ],
+      "topic": "側方注視時の複視 vs 後索障害"
+    },
+    {
+      "points": "鼻指鼻試験での測定障害は小脳性協調運動障害の所見である。感覚性失調では閉眼でふらつくが、測定障害そのものは小脳障害を示す。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "鼻指鼻試験の測定障害 vs 感覚性失調"
+    },
+    {
+      "points": "上肢Barré徴候は錐体路の軽度筋力低下を検出する検査で、陽性なら対側の錐体路障害を示唆する。本症の主徴は下肢優位の痙性対麻痺と感覚性失調であり、上肢の軽度筋力低下が前面に出ることはない。",
+      "sourceIds": [
+        "SRC9",
+        "SRC4"
+      ],
+      "topic": "上肢Barré徴候 vs 後索障害の主徴"
+    },
+    {
+      "points": "錐体路障害だけなら腱反射は亢進するが、本症では末梢神経障害の合併でアキレス腱反射は低下する。アキレス腱反射の亢進を本症の所見とすることは誤りである。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "アキレス腱反射の亢進 vs 低下"
+    },
+    {
+      "points": "神経症状は貧血に先行することも、貧血を伴わずに現れることもある。MCVやHbが正常でも、胃全摘の既往と感覚性失調があればビタミンB12欠乏を疑う。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "貧血あり vs 貧血なしでも疑う"
+    }
+  ],
+  "eraConsiderations": [
+    "第112回（2018年）から第117回（2023年）にかけて、胃全摘後の晩期合併症としてのビタミンB12欠乏は繰り返し出題されており、後索障害による暗所でのふらつきとRomberg徴候陽性が一貫した問われ方である。",
+    "シリング試験はかつて悪性貧血の診断に用いられたが、現在はほとんど行われず、血清B12・MMA・ホモシステインと抗内因子抗体による診断が中心である。MSDマニュアルでも高齢者では通常不要とされている。",
+    "ビタミンB12補充は従来は筋注が原則とされたが、大量経口投与でも内因子に依存しない受動拡散で吸収されることが認識されている。ただし神経症状がある場合の初期治療は非経口が原則である点は変わらない。",
+    "後索の対称性T2高信号（横断像での逆V字）は2013年のBrianiらの総説で整理され、以後も診断の手がかりとして用いられている。MRIが正常でも否定できないことは当時から知られている。",
+    "銅欠乏性脊髄症がビタミンB12欠乏に酷似することは、2006年のKumarのレビュー以降に広く認識されるようになり、2018年の日本内科学会雑誌の症例報告でも診断遅延の教訓として取り上げられている。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Subacute Combined Degeneration of the Spinal Cord",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK559316/",
+      "publisher": "StatPearls / NCBI Bookshelf",
+      "kind": "textbook",
+      "points": "後索・側索の脱髄、胃全摘・悪性貧血・薬剤・笑気による欠乏原因、感覚性失調・痙性・反射の混在・膀胱直腸障害、非経口補充と生涯投与、神経症状の貧血への先行"
+    },
+    {
+      "id": "SRC2",
+      "title": "ビタミンB12欠乏症",
+      "url": "https://www.msdmanuals.com/ja-jp/professional/09-%E6%A0%84%E9%A4%8A%E9%9A%9C%E5%AE%B3/%E3%83%93%E3%82%BF%E3%83%9F%E3%83%B3%E6%AC%A0%E4%B9%8F%E7%97%87-%E4%BE%9D%E5%AD%98%E7%97%87-%E3%81%8A%E3%82%88%E3%81%B3%E4%B8%AD%E6%AF%92/%E3%83%93%E3%82%BF%E3%83%9F%E3%83%B3b12%E6%AC%A0%E4%B9%8F%E7%97%87",
+      "publisher": "MSDマニュアル プロフェッショナル版",
+      "kind": "textbook",
+      "points": "内因子と回腸末端吸収、肝貯蔵3〜5年、血清B12 200 pg/mL未満・境界域200〜350、MMAとホモシステイン、葉酸単独投与の危険、温痛覚は通常保たれる、補充と不可逆化"
+    },
+    {
+      "id": "SRC3",
+      "title": "巨赤芽球性貧血",
+      "url": "https://www.msdmanuals.com/ja-jp/professional/11-血液学および腫瘍学/赤血球産生低下による貧血/巨赤芽球性貧血",
+      "publisher": "MSDマニュアル プロフェッショナル版",
+      "kind": "textbook",
+      "points": "MCV 100 fL超の大球性貧血、大楕円赤血球、過分葉好中球、無効造血によるLD・間接ビリルビン上昇、B12欠乏ではMMAとホモシステイン両上昇・葉酸欠乏ではホモシステインのみ上昇"
+    },
+    {
+      "id": "SRC4",
+      "title": "Cobalamin Deficiency: Clinical Picture and Radiological Findings (Briani et al., 2013)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3847746/",
+      "publisher": "Nutrients / PMC",
+      "kind": "review",
+      "points": "亜急性連合性脊髄変性症の臨床像とMRI（後索・後索＋側索の対称性T2高信号）、神経症状の血液所見への先行、葉酸欠乏では神経症状なし、銅欠乏・多発性硬化症・脊髄炎との鑑別、非経口補充の早期開始"
+    },
+    {
+      "id": "SRC5",
+      "title": "不可逆的な脊髄変性を残した銅欠乏症の1例（渡邉崇, 2018）",
+      "url": "https://www.jstage.jst.go.jp/article/naika/107/11/107_2310/_pdf/-char/en",
+      "publisher": "日本内科学会雑誌",
+      "kind": "journal",
+      "points": "銅欠乏症が亜急性連合性脊髄変性症に酷似（後索T2高信号・Romberg徴候・汎血球減少）、ポラプレジンクによる医原性亜鉛過剰、血清銅・セルロプラスミン測定、神経障害は不可逆に残存"
+    },
+    {
+      "id": "SRC6",
+      "title": "Romberg test",
+      "url": "https://durgical.com/en/clinical-exam/romberg-test/",
+      "publisher": "Durgical",
+      "kind": "educational",
+      "points": "Romberg徴候は小脳の検査ではなく深部感覚（後索）の検査、開眼で安定・閉眼で転倒が陽性、感覚性失調と小脳性失調・両側前庭障害の区別、原因としてB12欠乏・脊髄癆・多発神経障害"
+    },
+    {
+      "id": "SRC7",
+      "title": "Freezing of Gait in Parkinson Disease",
+      "url": "https://parkinsonfoundation.org/blog/dr-howard-weiss-discusses-freezing-gait-parkinson-disease",
+      "publisher": "Parkinson's Foundation",
+      "kind": "educational",
+      "points": "すくみ足は足が床に張り付いたように動かなくなる現象、歩行開始時の躊躇（gait initiation failure）が最初期症状、パーキンソン病の歩行回路の障害による"
+    },
+    {
+      "id": "SRC8",
+      "title": "臨床でよくみる自律神経症状とその解釈",
+      "url": "https://www.jstage.jst.go.jp/article/jsnt/35/4/35_432/_article/-char/en",
+      "publisher": "日本神経治療学会誌（J-STAGE）",
+      "kind": "journal",
+      "points": "Horner症候群の三主徴（縮瞳・眼瞼下垂・無汗）は上部胸髄から眼への交感神経路の障害による、Chvostek徴候は低カルシウム血症でみられる顔面筋の易興奮性"
+    },
+    {
+      "id": "SRC9",
+      "title": "Neuro Exam Pearls: Upper limb",
+      "url": "https://resus.com.au/neuro-exam-pearls-upper-limb/",
+      "publisher": "resus.com.au",
+      "kind": "educational",
+      "points": "Barré徴候（上肢の回内ドリフト）は錐体路障害による軽度筋力低下の検査、閉眼で増強、後索障害では上向きのドリフトになる"
+    },
+    {
+      "id": "SRC10",
+      "title": "Internuclear ophthalmoplegia (INO)",
+      "url": "https://www.neuroophthalmology.ca/textbook/disorders-of-eye-movements/v-prenuclear-disorders-brainstem/ii-internuclear-ophthalmoplegia-ino",
+      "publisher": "Canadian Neuro-ophthalmology Group",
+      "kind": "educational",
+      "points": "核間眼筋麻痺は内側縦束の障害によるもので、側方注視時の複視と内転障害・外転眼の眼振が特徴、多発性硬化症に多い"
+    },
+    {
+      "id": "SRC11",
+      "title": "脊髄伝導路の解剖｜錐体路・脊髄視床路・後索の位置と交差、障害されたときの症状とMRI所見の見方",
+      "url": "https://xn--o1qq22cjlllou16giuj.jp/archives/67881",
+      "publisher": "脊髄伝導路の解剖（医療解説サイト）",
+      "kind": "educational",
+      "points": "亜急性連合性脊髄変性症のMRIは頸髄・胸髄の後索に左右対称のT2高信号で逆V字、確定例36例中T2異常は19例（感度52.8%）でMRI正常でも否定できない、銅欠乏との鑑別"
+    },
+    {
+      "id": "SRC12",
+      "title": "Parkinson's Disease: A Focus on Balance and Gait",
+      "url": "https://www.ebsco.com/sites/g/files/nabnos191/files/acquiadam-assets/Rehabilitation-Reference-Center-Clinical-Review-Parkinsons-Disease-Balance-Gait.pdf",
+      "publisher": "CINAHL / EBSCO Rehabilitation Reference Center",
+      "kind": "review",
+      "points": "パーキンソン病の四大徴候（固縮・無動・振戦・姿勢不安定）、静止時振戦は4〜7 Hzで安静時に出現し随意運動で改善、歩行開始困難とすくみ足"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-19)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

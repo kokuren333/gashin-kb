@@ -1,0 +1,251 @@
+{
+  "conceptId": "soap-medical-documentation",
+  "nameJa": "SOAP記載法",
+  "nameEn": "SOAP Medical Documentation",
+  "questionIds": [
+    "medical-113-B-003",
+    "medical-117-B-005"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "SOAPの基本構造",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "SOAPは、Subjective（主観的情報）、Objective（客観的情報）、Assessment（評価・判断）、Plan（計画・方針）の頭文字を用いた診療経過記録の形式である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "SOAPは問題志向型診療記録（POMR）における経過記録の形式であり、個々の問題ごとにS・Oの情報を基にAを行い、Aに基づいてPを立案する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "各項目の記載内容",
+      "statements": [
+        {
+          "id": "C3",
+          "text": "S（Subjective）には、患者が訴えた症状、体調、感じ方、希望など、患者または家族から得られた主観的情報を記載する。患者の発言である「今日はとても体調が良い」「週末まで入院したい」はSに該当する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "O（Objective）には、診察・観察所見、バイタルサイン、身体所見、血液検査・培養検査・画像検査などの客観的情報を記載する。体温、血圧、脈拍、呼吸数、呼吸音、心音、白血球数、好中球比率、肝腎機能検査値、喀痰培養結果はいずれもOに該当する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "A（Assessment）には、SとOを統合して行う病状・問題点・治療効果の評価、診断、病態の解釈を記載する。「細菌性肺炎で、自覚症状と検査所見が改善し、抗菌薬の効果がある」はSとOに基づく評価でありAに該当する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "Aには、確定診断だけでなく、臨床所見から考える鑑別診断を含めることができる。鑑別診断は、可能性のある診断を臨床的な根拠とともに列挙し、通常は可能性や重要性を考慮して整理する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "P（Plan）には、Aに基づく今後の検査、治療、処方、処置、経過観察、相談・紹介、患者教育などの計画を記載する。第113回問題の下線外にある「抗菌薬の投与を継続していく」「胸部エックス線写真と血液検査の予定を確認して決める」は、行動計画としてPに該当する。ただし、治療開始3日目という情報だけから、抗菌薬継続の適応や検査実施時期そのものを一般化して判断することはできない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "第113回問題の下線部⑤「本人は週末まで入院を希望している」は、患者の希望を述べた一文だけであり、主観的情報としてSに該当する。後続の抗菌薬継続や検査予定は下線部⑤に含まれず、行動計画としてPに分類される。したがって、⑤の誤りは患者の希望をP欄に置いた点であり、⑤自体が患者希望と治療計画を混在させた一文であるという意味ではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "現病歴は患者から聴取した症状の経過・主訴などを中心とするため、SOAPの経過記録では通常Sに相当する。ただし、診療録全体では現病歴をSOAPとは別の初期記録として整理する場合もあり、記録様式上の配置は施設・目的により異なる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "第113回医師国家試験B問題第3問では、公式正答は⑤に相当するEであり、第117回医師国家試験B問題第5問では、公式正答は鑑別診断に相当するBである。第113回の出題時点（2019年）および第117回の出題時点（2023年）の判定は、現在確認できるSOAPの基本分類でも同じ結論となる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4",
+            "SRC5",
+            "SRC6",
+            "SRC7"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "患者の自覚症状・希望（S）と客観的所見（O）",
+      "points": "患者が「体調が良い」「入院したい」と述べた内容はSであり、体温・血圧・脈拍・呼吸数、診察所見、検査結果など医療者が測定・観察・確認した情報はOである。主観的な訴えをOに、測定値や培養結果をSに分類しない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "第113回B3の下線部別分類",
+      "points": "第113回問題では、①「今日はとても体調が良い」はS、②体温・血圧などのバイタルサインはO、③喀痰培養結果はO、④「細菌性肺炎で改善傾向、抗菌薬の効果あり」はAである。下線部⑤「本人は週末まで入院を希望している」だけは患者の希望でありSで、⑤の後に続く下線外の抗菌薬継続・胸部エックス線・血液検査の予定はPである。公式正答は⑤（E）である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC4",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "検査結果・身体所見（O）と評価・診断（A）",
+      "points": "白血球数の低下、好中球比率、喀痰培養結果、呼吸音、心音などの事実はOである。それらを統合して「細菌性肺炎が改善している」「抗菌薬が有効」と判断する部分はAである。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "第117回B5の選択肢別分類",
+      "points": "第117回問題では、現病歴は患者から得る経過情報としてS、鑑別診断はS・Oを統合したA、検査結果と身体所見はO、治療計画はPに該当する。したがって、Aに該当する公式正答は「鑑別診断」（B）であり、検査結果・身体所見・治療計画をAとしない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC6",
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "鑑別診断（A）と治療計画（P）",
+      "points": "鑑別診断はS・Oから導く臨床的評価・診断仮説でありAに記載する。鑑別診断を確定するための追加検査、治療、紹介などの具体的対応計画はPに記載する。したがって、第117回問題では「鑑別診断」がAに該当し、「検査結果」はO、「治療計画」はPである。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "現病歴（S）と鑑別診断（A）",
+      "points": "現病歴は患者の主訴・症状経過などの情報収集であり、通常はSに相当する。一方、鑑別診断は収集したS・Oを分析・解釈した評価でありAに相当する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "患者希望を含む記載とP",
+      "points": "「本人は週末まで入院を希望している」は患者の意向を記録するSであり、「抗菌薬を継続する」「検査予定を確認する」は医療者の計画であるPである。患者希望がPの判断材料になることはあっても、希望そのものがPになるわけではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC4"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第113回医師国家試験は2019年、第117回医師国家試験は2023年に実施された。両問の公式問題・正答資料を確認すると、第113回B3の正答はE（⑤）、第117回B5の正答はB（鑑別診断）である。",
+    "2019年および2023年の出題時点と2026年現在で、SOAPの基本的なS・O・A・Pの分類に結論を変えるような変更は確認できない。第113回では、患者希望を記載した⑤と、下線外の抗菌薬継続・検査予定を区別して判定する必要がある。",
+    "確認した藤沢市民病院の診療記録記載基準は令和2年、令和4年、令和5年の改正履歴を示し、SOAPについてSを自覚症状、Oを診察・観察所見および検査データ、AをS・Oに対する判断、Pを検査・処方などの計画として整理している。",
+    "2026年時点の日本全国で統一されたSOAP記載の最新版ガイドラインは調査で確認できなかったため、各項目の定義は確認できた医療機関の診療記録基準、公益社団法人日本薬剤師会資料、NCBI Bookshelfのレビューに基づく一般的な記載原則として限定する。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "藤沢市民病院 診療記録記載基準",
+      "url": "https://fujisawacity-hosp.jp/data/media/fujisawa-hospital/data/Medical_Information_Division/R07sinryouroku/sinryoukirokukisaikijyun.pdf",
+      "publisher": "藤沢市民病院",
+      "kind": "official",
+      "points": "POMRとSOAPの関係、S・O・A・Pの定義、検査データ・診察所見のOへの分類、評価・診断・鑑別診断と計画の区別を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "SOAP Notes",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK482263/",
+      "publisher": "StatPearls Publishing / NCBI Bookshelf",
+      "kind": "review",
+      "points": "SOAPの4構成要素、Sの患者報告情報、Oのバイタル・身体所見・検査結果、Aの診断・鑑別診断、Pの検査・治療・紹介・教育計画を支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "薬剤師実務実習指導者用資料（Part 3）",
+      "url": "https://www.pharm.or.jp/kyoiku/pdf/shidosha_shishin_part3.pdf",
+      "publisher": "公益社団法人日本薬剤師会",
+      "kind": "society",
+      "points": "Sを主観的情報・自覚症状、Oを客観的情報・検査データ、AをSとOからの評価、Pを指導・モニタリングなどの計画として整理している。"
+    },
+    {
+      "id": "SRC4",
+      "title": "第113回医師国家試験問題および正答について",
+      "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp190415-01.html",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "B問題第3問の設問本文を確認できる。⑤は「本人は週末まで入院を希望している」と記載され、その後の抗菌薬継続・検査予定は下線外である。"
+    },
+    {
+      "id": "SRC5",
+      "title": "第113回 医師国家試験 正答値表",
+      "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-01seitou.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "B003の公式正答がEであることを確認できる。"
+    },
+    {
+      "id": "SRC6",
+      "title": "第117回医師国家試験問題および正答について",
+      "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp230502-01.html",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "B問題第5問の設問本文を確認できる。選択肢は現病歴、鑑別診断、検査結果、身体所見、治療計画である。"
+    },
+    {
+      "id": "SRC7",
+      "title": "第117回 医師国家試験 正答値表",
+      "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp220502-01seitou.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "B005の公式正答がBであることを確認できる。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

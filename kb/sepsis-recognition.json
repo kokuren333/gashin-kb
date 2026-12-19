@@ -1,0 +1,479 @@
+{
+  "conceptId": "sepsis-recognition",
+  "nameJa": "敗血症の初期評価",
+  "nameEn": "Early recognition of sepsis",
+  "questionIds": [
+    "medical-113-B-011"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・Sepsis-3の概念",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "敗血症は、感染症に対する制御不能な生体反応に起因する、生命を脅かす臓器障害と定義される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "臨床的には、SOFAスコアがベースラインから2点以上急上昇することで臓器障害を表し、その場合の院内死亡率は10%を超える。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "従来の「重症敗血症（severe sepsis）」という用語は冗長であるとして廃止された。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "敗血症性ショックは、敗血症の中でも循環・細胞・代謝の異常が特に著しく、死亡リスクがより高い一群である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "敗血症の定義は炎症反応そのものではなく、臓器障害の有無を中心に置いている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "qSOFAの構成と閾値",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "qSOFAは、呼吸数22回/分以上、意識変容、収縮期血圧100 mmHg以下の3項目からなり、各1点で0〜3点で評価する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "感染が疑われる成人患者でqSOFAが2点以上の場合、予後不良のリスクが高いものとして敗血症を疑う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "qSOFAにおける意識変容は、Glasgow Coma Scale 15点未満に相当する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "qSOFAは検査値を必要とせず、ベッドサイドで即座に評価できる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "qSOFAは、救急外来や一般病棟などICU以外の場面で、感染が疑われる患者を迅速に拾い上げるために提唱された。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "qSOFA 2点以上の患者は、2点未満の患者と比べて、ベースラインの死亡リスク層ごとに院内死亡率が3〜14倍高かった。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "SOFAスコアと確定診断",
+      "statements": [
+        {
+          "id": "C12",
+          "text": "敗血症の確定診断にはSOFAスコアを用い、合計2点以上の急上昇をもって診断する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "SOFAスコアは、呼吸、凝固、肝臓、循環、中枢神経、腎臓の6つの臓器系をそれぞれ0〜4点で評価する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "SOFAスコアのベースラインは、感染発症前に既知の臓器障害がなければ0点とみなす。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "敗血症性ショックは、血管作動薬で平均血圧65 mmHg以上を維持する必要があり、かつ血清乳酸値が2 mmol/Lを超える場合に臨床的に同定され、院内死亡率は40%を超える。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "qSOFAで敗血症を疑った場合でも、確定診断にはSOFAスコアによる評価が必要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "differential",
+      "title": "SIRS基準との関係",
+      "statements": [
+        {
+          "id": "C17",
+          "text": "SIRS基準は、体温38℃超または36℃未満、心拍数90回/分超、呼吸数20回/分超またはPaCO2 32 Torr未満、白血球数12,000/μL超または4,000/μL未満または桿状核球10%超のうち、2項目以上を満たすものとされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "Sepsis-3では、SIRS基準は感度と特異度が不十分とされ、敗血症の定義から外された。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "死亡予測のメタ解析では、qSOFAの統合感度は60.8%、特異度は72.0%であり、SIRS基準の感度88.1%、特異度25.8%と対照的であった。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "SIRS基準は感度が高い反面、感染のない入院患者でも満たすことが多く、特異度が低い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "qSOFAの性能と限界",
+      "statements": [
+        {
+          "id": "C21",
+          "text": "ICU外の患者では、qSOFAの院内死亡予測能はSOFAやSIRSを上回り、AUROCはqSOFA 0.81、SOFA 0.79、SIRS 0.76であった。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "ICU内の患者では、SOFAの院内死亡予測能がqSOFAやSIRSより高かった。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "ICU外ではqSOFAの死亡予測の統合感度は51.2%にとどまり、qSOFAが2点未満であることで敗血症を除外することはできない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "Surviving Sepsis Campaign 2021は、qSOFAをSIRS、NEWS、MEWSと比較して単独のスクリーニングツールとして用いることに反対している。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "management",
+      "title": "初期評価の後の対応",
+      "statements": [
+        {
+          "id": "C25",
+          "text": "敗血症および敗血症性ショックは医学的緊急事態であり、治療と蘇生は直ちに開始する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "敗血症が疑われる成人では、血中乳酸値の測定が提案されている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "敗血症による低灌流または敗血症性ショックでは、蘇生開始から3時間以内に少なくとも30 mL/kgの晶質液を静脈内に投与することが提案されている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "敗血症性ショックでは平均血圧65 mmHgを目標とし、ノルアドレナリンを第一選択の血管作動薬とする。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "その他のスクリーニングツール",
+      "statements": [
+        {
+          "id": "C29",
+          "text": "NEWSは、呼吸数、SpO2、酸素投与の有無、収縮期血圧、脈拍、意識、体温を点数化する早期警告スコアであり、日本版ガイドラインでもqSOFAやSIRSと並ぶスクリーニング法として整理されている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "qSOFA、SIRS、NEWSはいずれも単独での使用には限界があり、スクリーニング結果は臨床所見や乳酸値などと合わせて判断する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "qSOFAは検査値を必要としないベッドサイドのスクリーニングであり、呼吸数、意識、収縮期血圧の3項目で敗血症を疑うきっかけを作る。SOFAスコアは血液検査や血液ガスを含む6臓器系の評価であり、合計2点以上の急上昇をもって敗血症を確定診断する。qSOFA陽性は診断ではなく、SOFAによる評価へ進む合図である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4",
+        "SRC6"
+      ],
+      "topic": "qSOFA vs SOFAスコア（スクリーニングと確定診断）"
+    },
+    {
+      "points": "qSOFAは死亡予測の特異度が比較的高く、感度が低い。SIRS基準は感度が高く、特異度が低い。メタ解析ではqSOFAの統合感度60.8%、特異度72.0%に対し、SIRS基準は感度88.1%、特異度25.8%であった。感度を重視するスクリーニングにはSIRS基準が、特異度を重視する絞り込みにはqSOFAが向く。",
+      "sourceIds": [
+        "SRC2",
+        "SRC7"
+      ],
+      "topic": "qSOFA vs SIRS基準（感度と特異度の対比）"
+    },
+    {
+      "points": "体温と脈拍はSIRS基準の項目であり、全身性炎症反応を反映する。血圧と呼吸数は、意識レベルとともにqSOFAの3項目を構成する。敗血症を疑う評価としては、炎症反応の項目ではなく臓器障害に直結するqSOFAの項目が用いられる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ],
+      "topic": "体温・脈拍 vs 血圧・呼吸数（SIRS項目とqSOFA項目）"
+    },
+    {
+      "points": "敗血症は感染症に伴う臓器障害そのものであり、SOFAスコア2点以上の急上昇で診断される。敗血症性ショックはその中でも血管作動薬で平均血圧65 mmHg以上を維持する必要があり、かつ血清乳酸値が2 mmol/Lを超える場合に同定され、院内死亡率は40%を超える。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "敗血症 vs 敗血症性ショック（診断基準と重症度）"
+    },
+    {
+      "points": "NEWSは呼吸数、SpO2、酸素投与の有無、収縮期血圧、脈拍、意識、体温の7項目を点数化する早期警告スコアであり、急性疾患全般の悪化検出を目的とする。qSOFAは感染が疑われる患者における敗血症のスクリーニングに特化した3項目のスコアである。Surviving Sepsis Campaign 2021は、qSOFA単独よりもNEWSやSIRSなどを用いることを推奨している。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4"
+      ],
+      "topic": "qSOFA vs NEWS（項目数と目的の違い）"
+    },
+    {
+      "points": "qSOFAの意識変容は、Glasgow Coma Scale 15点未満という二値の判定である。SOFAスコアの中枢神経項目は、GCSを15、13〜14、10〜12、6〜9、6未満の5段階で評価し、障害の程度を段階づける。qSOFAは迅速な拾い上げ、SOFAは障害の定量化という役割の違いがある。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4",
+        "SRC6"
+      ],
+      "topic": "意識変容（qSOFA） vs GCSのSOFA評価（二値と段階評価）"
+    },
+    {
+      "points": "qSOFAの血圧項目は収縮期血圧100 mmHg以下というスクリーニングの閾値である。敗血症性ショックの管理目標は平均血圧65 mmHg以上であり、血管作動薬の使用量で評価される。100 mmHgは疑うための閾値、65 mmHgは治療の目標値であり、意味が異なる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "収縮期血圧100 mmHg vs 平均血圧65 mmHg（疑う閾値と治療目標）"
+    },
+    {
+      "points": "qSOFAの呼吸数閾値は22回/分以上であり、SIRS基準の呼吸数閾値は20回/分超またはPaCO2 32 Torr未満である。両者は似ているが、qSOFAの方が高い閾値を用い、特異度を高める方向に設定されている。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ],
+      "topic": "呼吸数22回/分 vs 呼吸数20回/分（qSOFAとSIRSの閾値）"
+    },
+    {
+      "points": "血中乳酸値は敗血症性ショックの診断基準に含まれる検査値であり、組織低灌流の指標として測定が提案されている。qSOFAは乳酸値を含まず、バイタルサインと意識のみで構成される。乳酸値はqSOFAの代わりではなく、qSOFAと併せて評価する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "乳酸値 vs qSOFA（検査値とベッドサイド所見）"
+    },
+    {
+      "points": "感染症は微生物の侵入による病態そのものを指し、臓器障害を伴うとは限らない。敗血症は感染症に伴い臓器障害が生じた状態であり、SOFAスコアの急上昇で区別される。発熱や頻脈だけでは敗血症とは診断できない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ],
+      "topic": "感染症 vs 敗血症（臓器障害の有無）"
+    },
+    {
+      "points": "qSOFAが2点以上であれば敗血症を疑い、SOFAによる確定診断へ進む。qSOFAが2点未満でも敗血症は否定できず、ICU外では死亡予測の感度は51.2%にとどまる。陰性であることを理由に評価を打ち切ってはならない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC7"
+      ],
+      "topic": "qSOFA 2点以上 vs 2点未満（陽性と陰性の意味）"
+    },
+    {
+      "points": "体温異常や頻脈は全身性炎症反応の表れであり、感染のない患者でもみられることがある。敗血症の定義は炎症反応ではなく、臓器障害の有無を中心に置いている。Sepsis-3でSIRS基準が定義から外されたのはこのためである。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ],
+      "topic": "体温異常・頻脈 vs 臓器障害（炎症反応と臓器障害）"
+    },
+    {
+      "points": "ICU外の救急外来や一般病棟では、qSOFAの院内死亡予測能はSOFAやSIRSを上回った。ICU内ではSOFAの予測能がqSOFAやSIRSより高かった。qSOFAの有用性は場面によって異なり、ICUではSOFAによる評価が優先される。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "救急外来・病棟 vs ICU（qSOFAの有用な場面）"
+    },
+    {
+      "points": "本問の公式正答はe（血圧と呼吸数）であり、意識レベルと合わせるとqSOFAの3項目がそろうことと一致する。ただし本問の公式解説は確認できていないため、出題者がqSOFAを意図したかどうかは公式資料では裏付けられていない。[?]",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "本問の出題意図と公式解説（未確認）"
+    }
+  ],
+  "eraConsiderations": [
+    "第113回出題時（2019年2月）、Sepsis-3（2016年）と日本版敗血症診療ガイドライン2016が現行であり、qSOFAはベッドサイドのスクリーニングとして用いられる立場にあった。",
+    "Surviving Sepsis Campaign 2021でqSOFA単独スクリーニングへの反対が示され、日本版敗血症診療ガイドライン2024でもqSOFAの感度の低さと単独使用への注意が整理されたが、本問の正答の根拠となるqSOFAの3項目自体は変わっていない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "The Third International Consensus Definitions for Sepsis and Septic Shock (Sepsis-3)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26903338/",
+      "publisher": "JAMA (American Medical Association)",
+      "kind": "primary",
+      "points": "Sepsis-3コンセンサス（Singerら、JAMA 2016;315:801-810）。敗血症の定義、SOFA 2点以上の急上昇、敗血症性ショックの臨床的同定基準、qSOFAの3項目と閾値（呼吸数22回/分以上、意識変容、収縮期血圧100 mmHg以下）、qSOFA 2点以上の意義をライブ確認済み。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Assessment of Clinical Criteria for Sepsis: For the Third International Consensus Definitions for Sepsis and Septic Shock (Sepsis-3)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26903335/",
+      "publisher": "JAMA (American Medical Association)",
+      "kind": "primary",
+      "points": "Sepsis-3の臨床基準の検証研究（Seymourら、JAMA 2016;315:762-774）。qSOFAの導出と検証、ICU外でのAUROC 0.81（SOFA 0.79、SIRS 0.76）、ICU内でのSOFAの優位性、qSOFA 2点以上での院内死亡率3〜14倍の増加をライブ確認済み。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34605781/",
+      "publisher": "Society of Critical Care Medicine / European Society of Intensive Care Medicine",
+      "kind": "guideline",
+      "points": "Surviving Sepsis Campaign 2021国際ガイドライン（Evansら、Crit Care Med 2021;49:e1063-e1143）。qSOFA単独スクリーニングへの反対、敗血症スクリーニングを含む性能改善プログラム、乳酸測定、30 mL/kg晶質液3時間以内、平均血圧65 mmHg目標、ノルアドレナリン第一選択を検索結果の要約で確認し、文献自体の存在をPubMedでライブ確認済み。"
+    },
+    {
+      "id": "SRC4",
+      "title": "日本版敗血症診療ガイドライン2024（J-SSCG 2024）",
+      "url": "https://jsicm.org/pdf/cq/J-SSCG2024/J-SSCG2024_Main.pdf",
+      "publisher": "日本集中治療医学会・日本救急医学会",
+      "kind": "guideline",
+      "points": "日本版敗血症診療ガイドライン2024（J-SSCG 2024、日本集中治療医学会・日本救急医学会）。qSOFAは意識・収縮期血圧・呼吸数の3項目で2項目以上で敗血症を疑うこと、確定診断はSOFAで行うこと、qSOFAの感度の低さと単独使用への注意、NEWSの表が掲載されていることを検索結果の要約で確認。PDF本文の直接openはレート制限のため未実施。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Definitions for sepsis and organ failure and guidelines for the use of innovative therapies in sepsis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1303622/",
+      "publisher": "American College of Chest Physicians / Society of Critical Care Medicine",
+      "kind": "guideline",
+      "points": "ACCP/SCCMコンセンサス（Boneら、Chest 1992;101:1644-1655）。敗血症とSIRSの定義、SIRSの4項目の生理学的基準をライブ確認済み。SIRS各項目の数値閾値は同コンセンサスの標準的記載による。"
+    },
+    {
+      "id": "SRC6",
+      "title": "The SOFA (Sepsis-related Organ Failure Assessment) score to describe organ dysfunction/failure",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8844239/",
+      "publisher": "Intensive Care Medicine (Springer)",
+      "kind": "primary",
+      "points": "SOFAスコアの原著（Vincentら、Intensive Care Med 1996;22:707-710）。6臓器系を0〜4点で評価するSOFAスコアの提唱をライブ確認済み。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Prognostic Accuracy of the Quick Sequential Organ Failure Assessment for Mortality in Patients With Suspected Infection: A Systematic Review and Meta-analysis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29404582/",
+      "publisher": "Annals of Internal Medicine (American College of Physicians)",
+      "kind": "primary",
+      "points": "qSOFAとSIRS基準の予後予測精度のメタ解析（Fernandoら、Ann Intern Med 2018;168:266-275）。38研究385,333例で、qSOFAの統合感度60.8%、特異度72.0%、SIRS基準の感度88.1%、特異度25.8%、ICU外のqSOFA感度51.2%をライブ確認済み。"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

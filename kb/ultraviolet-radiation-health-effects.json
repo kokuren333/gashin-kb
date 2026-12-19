@@ -1,0 +1,420 @@
+{
+  "conceptId": "ultraviolet-radiation-health-effects",
+  "nameJa": "紫外線による健康障害",
+  "nameEn": "Health effects of ultraviolet radiation",
+  "questionIds": [
+    "medical-111-G-003",
+    "medical-111-G-006",
+    "medical-113-C-035"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "紫外線の分類と主な曝露源",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "紫外線はUVA、UVB、UVCに分類され、太陽光ではUVCの大部分が大気中の酸素・オゾンに吸収される。UVBは一部が地表に到達し、皮膚や眼への障害に関与する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "紫外線の曝露源には太陽光のほか、アーク溶接、殺菌灯、人工日焼け装置などがある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC5",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "紫外線による組織障害",
+      "statements": [
+        {
+          "id": "C3",
+          "text": "オゾンは太陽紫外線の一部を吸収するため、成層圏オゾンが減少すると地表に到達する紫外線量、とくにUVBが増加する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "過剰な紫外線は皮膚細胞のDNA損傷、日焼け、光老化、免疫抑制を生じ、長期的には皮膚癌の原因となる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "強い紫外線の急性曝露では角膜上皮および結膜が障害され、紫外線角膜炎・光結膜炎を生じる。アーク溶接によるものは電気性眼炎またはwelder's flashと呼ばれる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "反復・慢性的な紫外線曝露は白内障や翼状片などの眼障害と関連する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "オゾン層破壊と健康影響",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "大気中のフロンなどのオゾン層破壊物質は成層圏オゾンを減少させ、地表に到達するUVBを増加させるため、皮膚癌や白内障などの紫外線関連健康障害の増加につながり得る。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "紫外線曝露による皮膚癌には、悪性黒色腫、基底細胞癌、扁平上皮癌が含まれる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "電気性眼炎の臨床像",
+      "statements": [
+        {
+          "id": "C9",
+          "text": "電気性眼炎は、溶接アークなどの強い紫外線曝露後に生じる急性の角膜・結膜障害で、眼痛、異物感、流涙、羞明、結膜充血、視力のかすみなどを呈する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "電気性眼炎では曝露直後に症状がないことがあり、典型的には曝露後数時間で症状が出現する。『半日程度』は典型的な目安であって除外の閾値ではないため、曝露3時間後に軽度結膜充血のみであっても発症を否定できない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5",
+            "SRC6",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "溶接による紫外線眼障害は、保護面を外してアーク光を見た作業者だけでなく、周囲で溶接光を見た作業者にも起こり得る。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断と初期対応",
+      "statements": [
+        {
+          "id": "C12",
+          "text": "電気性眼炎の診断では、溶接光などへの曝露歴と曝露から症状出現までの時間が重要であり、眼科では細隙灯顕微鏡検査やフルオレセイン染色で角膜上皮障害を評価する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "溶接アークを裸眼で見たなど眼への無防備な紫外線曝露が明らかまたは疑われ、曝露後数時間以内で症状が軽いまたはまだ出ていない場合でも、遅発性の角膜障害に備えて眼科医への紹介受診を勧める（無症状の曝露全般に一律に紹介するという意味ではない）。視力低下、強い眼痛、羞明、流涙またはかすみがあれば、より早急な眼科診察が必要である。第113回の意識清明・視野良好・曝露約3時間後の軽度結膜充血例では、厚生労働省の公式正答も眼科医への紹介受診である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6",
+            "SRC8",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "電気性眼炎は眼局所の紫外線障害であり、意識障害、呼吸障害、循環不全などの全身重症所見がなければ、紫外線曝露だけを理由に救急車要請や呼吸機能検査を行う病態ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "電気性眼炎は典型的には両眼性の紫外線角膜障害である。片眼に限局する症状、飛来物による受傷機転、角結膜異物、化学物質の飛入、熱傷または穿通性眼外傷が疑われる場合は、電気性眼炎の通常の経過として扱わず、異物除去や化学損傷の洗浄を含む別の眼外傷評価を優先する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療・予防",
+      "statements": [
+        {
+          "id": "C16",
+          "text": "電気性眼炎では、眼科を受診するまでの補助として暗所または明るい光を避けて安静を保つ。これは眼科評価の代替ではなく、溶接アークへの眼曝露が明らかまたは疑われる早期例では症状が乏しくても紹介受診を検討し、症状が強い場合や角膜障害が疑われる場合は速やかに眼科で評価・治療する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "溶接作業では、アーク溶接作業者は用途に適合した遮光フィルター付きの溶接用保護面を着用し、作業場所の周囲には遮光カーテンまたは遮光板を設けて周囲の者への漏光を防ぐ。周囲で作業する者にもサイドシールド等の適切な紫外線防護眼鏡が必要であり、作業者が保護眼鏡だけで溶接用保護面を代用できるという意味ではない。アーク光を裸眼で見ないことが予防の基本である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "水分・塩分補給は高温多湿環境による熱中症の予防・初期対応であり、紫外線による電気性眼炎そのものの治療ではない。熱中症が疑われる場合でも、経口補給は意識が清明で自力で安全に水分を飲める場合に限り、自力で水が飲めないまたは意識がない場合は経口摂取を強いず、直ちに救急車を要請する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7",
+            "SRC1",
+            "SRC9"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "白血病",
+      "points": "紫外線の代表的な健康障害は皮膚癌、日焼け、光老化、紫外線角膜炎、白内障、翼状片などであり、白血病はこの設問で問われる紫外線障害ではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "熱中症",
+      "points": "熱中症は高温多湿環境で体内の水分・塩分バランスや体温調節が破綻する病態であり、紫外線曝露による電気性眼炎とは機序も対応も異なる。熱中症では水分・塩分補給が重要となるが、電気性眼炎では眼科評価が優先される。",
+      "sourceIds": [
+        "SRC7",
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "消化管出血",
+      "points": "消化管出血は紫外線の代表的な急性または慢性健康障害ではない。紫外線曝露後の眼痛・結膜充血は、消化管出血ではなく角膜・結膜障害として評価する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "アレルギー性結膜炎",
+      "points": "アレルギー性結膜炎は花粉やハウスダストなどのアレルゲンによる結膜炎で、掻痒を伴うことが多い。一方、紫外線による電気性眼炎は曝露歴、遅発する眼痛・流涙・羞明、角膜上皮障害が中心である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "緑内障",
+      "points": "紫外線の慢性眼障害として公的資料が挙げるのは白内障や翼状片であり、緑内障の増加をフロン増加の代表的帰結とする根拠はない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "肺気腫・呼吸器障害",
+      "points": "溶接作業では紫外線とは別に溶接ヒュームやガスによる呼吸器障害が問題となるが、アーク光への急性曝露による主病変は眼の角膜・結膜である。呼吸器症状がない眼局所曝露に対して呼吸機能検査を勧める根拠はない。",
+      "sourceIds": [
+        "SRC5",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "コレラの分布域拡大",
+      "points": "フロン増加と直接関連して試験で問われる健康影響は、オゾン層破壊に伴うUVB増加による皮膚癌や白内障などであり、コレラ分布域拡大ではない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "低体温症",
+      "points": "低体温症は寒冷曝露による体温低下の病態であり、オゾン層破壊や紫外線曝露による代表的健康障害ではない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "救急車要請",
+      "points": "電気性眼炎は強い眼痛のため救急受診となることはあるが、提示症例のように意識清明で視野良好、全身症状がない場合、設問上の適切な対応は救急車要請ではなく、遅発症状を見越した眼科紹介である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "角結膜異物・化学損傷・穿通性眼外傷",
+      "points": "電気性眼炎は典型的には両眼性の光角膜炎だが、片眼性、飛来物の受傷機転、化学物質の飛入、熱傷または穿通性外傷があれば別の眼外傷として評価する。化学損傷では直ちに大量洗浄を行うなど、電気性眼炎の暗所安静だけの対応を適用しない。",
+      "sourceIds": [
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "熱中症時の経口補給の条件",
+      "points": "熱中症の経口水分・塩分補給は、意識が清明で安全に自力摂取できる場合に限る。自力で水が飲めない、または意識がない場合は経口摂取を強いず、救急車を要請する。これは紫外線眼障害の治療とは別の初期対応である。",
+      "sourceIds": [
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "溶接作業者と周囲の者の防護具",
+      "points": "発生源の周囲を遮光カーテンまたは遮光板で囲うことは周囲の者への漏光防止であり、アーク溶接作業者自身には遮光フィルター付きの溶接用保護面が必要である。周囲の作業者には横方向からの光も遮る適切な防護眼鏡を用いる。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第111回は2017年、第113回は2019年の出題であり、当時から現在まで、紫外線による皮膚癌、溶接アークによる電気性眼炎、オゾン層減少によるUVB増加という基本知識に大きな変更はない。",
+    "環境省『紫外線 環境保健マニュアル2020』は2020年改訂版で、溶接光曝露後に症状が数時間遅れて出現すること、強い症状では眼科受診が望ましいことを記載している。",
+    "日本眼科医会『はたらく人の目を守る 眼科検診ハンドブック』は2025年公開資料で、電気性眼炎について現病歴、細隙灯顕微鏡検査、フルオレセイン染色、速やかな眼科受診を記載している。これは出題当時より新しい資料だが、出題の基本判断を変更するものではない。",
+    "第113回（2019年）の厚生労働省公開問題本文は、保護具を外してアーク光に曝露し、約3時間後に軽度結膜充血があるが視野良好・全身所見なしという症例を提示し、公式正答は眼科医への紹介受診（e）である。したがって、2019年時点の出題判断と、2025年の日本眼科医会資料にある症状を呈した者への受診記載は区別し、後者を無症状曝露全般の一律基準へ拡張しない。",
+    "環境省は2003年版、2004年更新版に続き、2006年に新たな知見を踏まえた『紫外線保健指導マニュアル』改訂版を公開し、その後2020年版でも溶接アーク曝露後の数時間の潜伏と職業上の防護を整理している。出題当時以前から電気性眼炎と職業防護の基本は公的資料に記載されており、現在もこの基本判断に大きな変更は確認できない。",
+    "WHOの2022年ファクトシートおよび2024年Q&Aは、紫外線による皮膚癌、急性の光角膜炎・光結膜炎、慢性の白内障などを現在の標準的整理として示している。",
+    "電気性眼炎の具体的な薬剤選択や点眼回数は、今回確認した公的資料・学会資料の範囲では本設問の正誤判定に必要な範囲を超えるため記載していない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "紫外線 環境保健マニュアル2020",
+      "url": "https://www.env.go.jp/chemi/matsigaisen2020/matsigaisen2020.pdf",
+      "publisher": "環境省",
+      "kind": "official",
+      "points": "UV-A・UV-B・UV-Cの性質、皮膚癌、白内障、翼状片、溶接による電気性眼炎、遅発症状、眼科受診"
+    },
+    {
+      "id": "SRC2",
+      "title": "回答集 オゾン層に関するQ&A",
+      "url": "https://www.env.go.jp/earth/ozone/qa/01_answer.html",
+      "publisher": "環境省",
+      "kind": "official",
+      "points": "オゾン層と地表紫外線量の関係、紫外線による皮膚・眼・免疫への影響"
+    },
+    {
+      "id": "SRC3",
+      "title": "Ultraviolet radiation",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/ultraviolet-radiation",
+      "publisher": "World Health Organization",
+      "kind": "official",
+      "points": "紫外線の健康影響、皮膚癌、光角膜炎・光結膜炎、白内障、曝露源と予防"
+    },
+    {
+      "id": "SRC4",
+      "title": "Radiation: The known health effects of ultraviolet radiation",
+      "url": "https://www.who.int/news-room/questions-and-answers/item/radiation-the-known-health-effects-of-ultraviolet-radiation",
+      "publisher": "World Health Organization",
+      "kind": "official",
+      "points": "UVA・UVBの作用、皮膚癌、累積曝露、白内障などの慢性影響"
+    },
+    {
+      "id": "SRC5",
+      "title": "Health risks from welding",
+      "url": "https://www.hse.gov.uk/Welding/health-risks-welding.htm",
+      "publisher": "Health and Safety Executive, United Kingdom",
+      "kind": "official",
+      "points": "溶接アークによるarc-eye、数時間後の眼痛・充血、溶接ヒュームによる呼吸器リスクとの区別"
+    },
+    {
+      "id": "SRC6",
+      "title": "はたらく人の目を守る 眼科検診ハンドブック",
+      "url": "https://w.gankaikai.or.jp/info/20250701_handbook.pdf",
+      "publisher": "日本眼科医会",
+      "kind": "society",
+      "points": "電気性眼炎の曝露歴、症状、診断、フルオレセイン染色、速やかな眼科受診"
+    },
+    {
+      "id": "SRC7",
+      "title": "熱中症予防のために",
+      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000170795.html",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "熱中症の原因、高温多湿環境、水分・塩分補給、救急車要請の目安"
+    },
+    {
+      "id": "SRC8",
+      "title": "Chemical, Thermal and Laser Eye Injuries",
+      "url": "https://cms.cgo.mod.uk/clinical-guidelines-for-operations/treatment-guidelines/ophthalmology/chemical-thermal-and-laser-eye-injuries/",
+      "publisher": "UK Defence Medical Command",
+      "kind": "guideline",
+      "points": "紫外線角膜炎の典型的両眼性、症状、フルオレセインによる点状角膜染色、初期管理、化学損傷・異物・穿通性眼外傷との切り分け"
+    },
+    {
+      "id": "SRC9",
+      "title": "熱中症が疑われるときの応急処置",
+      "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/kenkou/nettyuu/nettyuu_taisaku/happen.html",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "経口補水は自力摂取できる場合に行い、自力で水が飲めないまたは意識がない場合は直ちに救急車を要請するという条件"
+    },
+    {
+      "id": "SRC10",
+      "title": "第113回医師国家試験 C問題・別冊",
+      "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp190415-01c_01.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "medical-113-C-035の症例本文と、無防備なアーク光曝露約3時間後の軽度結膜充血・視野良好例の選択肢e（眼科医への紹介受診）"
+    },
+    {
+      "id": "SRC11",
+      "title": "『紫外線保健指導マニュアル』の改訂について",
+      "url": "https://www.env.go.jp/press/7194.html",
+      "publisher": "環境省",
+      "kind": "official",
+      "points": "2003年版、2004年更新版に続く2006年版の改訂・公開時期と、出題当時以前からの公的な紫外線健康情報の継続性"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（公開情報源をシェルで取得・内容確認済み。人間による最終検証は未実施）"
+}

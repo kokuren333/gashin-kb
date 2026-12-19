@@ -1,0 +1,547 @@
+{
+  "conceptId": "sputum-smear-for-airborne-isolation",
+  "nameJa": "空気感染予防策判断のための喀痰抗酸菌塗抹検査",
+  "nameEn": "Sputum smear for airborne isolation decision",
+  "questionIds": [
+    "medical-118-B-029"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・空気感染の仕組み",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "結核は、結核菌を排菌する患者の咳などで飛散した、空中に浮遊する結核菌を含んだ感染性飛沫核を別の人が吸入することにより感染する空気感染である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "結核の感染源となるのは、通常は喀痰塗抹検査陽性の肺結核および喉頭結核、気管・気管支結核の患者である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "咳が激しい喀痰塗抹検査陽性の患者は特に感染の危険が高い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "有効な化学療法を開始すれば、痰の中の結核菌は急速に減少し、咳の回数と激しさも緩和されるため、患者の感染性は急速に小さくなる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "肺結核が疑われる患者は、診断が確定する前から空気感染予防策の対象とし、陰圧個室への収容と入室時のN95レスピレーターの着用が求められる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "喀痰抗酸菌塗抹検査の方法と性能",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "喀痰抗酸菌染色は、喀痰塗抹標本を抗酸菌染色し顕微鏡で抗酸菌を検出する検査であり、迅速に結果が得られるため、排菌の有無の即時の判断に用いる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "塗抹検査で陽性となるには、喀痰1 mLあたり約5,000〜10,000個の抗酸菌が必要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "ある前向き研究では、喀痰塗抹検査の感度は53.1%、特異度は99.8%であった。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "肺結核が疑われる患者では3検体の塗抹検査が標準的な実施方法であり、検体数を増やすことで感度が向上する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "喀痰は少なくとも3 mLを採取することが求められ、至適な採取量は5〜10 mLである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "塗抹検査では、陰性結果であっても肺結核を除外できず、陽性結果であってもそれだけで肺結核を確定できない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "喀痰塗抹陽性は喀痰中に多数の抗酸菌が存在することを示し、患者の感染性が高いことの指標となる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "空気感染予防策の判断と中止基準",
+      "statements": [
+        {
+          "id": "C13",
+          "text": "肺結核が疑われる患者で空気感染予防策の必要性を判断する検査は、喀痰抗酸菌染色である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "肺結核疑い例では、感染性結核の可能性が無視できる程度と判断され、かつ他の診断で臨床像が説明できるか、3回連続の喀痰AFB塗抹陰性が得られた場合に空気感染予防策を中止できる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "空気感染予防策の中止の判断に用いる3検体は、8〜24時間間隔で採取し、少なくとも1検体は早朝痰とすることが求められる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "確定肺結核では、有効な治療を受け、臨床的に改善し、別々の日に採取した3回連続の喀痰AFB塗抹が陰性である場合にのみ空気感染予防策を中止できる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "咳や痰が2週間以上続く場合には、結核菌検査を確実に実施することが重要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "菌陽性の検査結果は検査室から直ちに主治医へ報告し、治療や対応を迅速に開始する体制が必要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "喀痰抗酸菌培養",
+      "statements": [
+        {
+          "id": "C19",
+          "text": "抗酸菌培養は結核診断のゴールドスタンダードであり、塗抹検査より感度が高く、菌種の同定と薬剤感受性試験が可能である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "結核が疑われる患者のすべての検体について、液体培養と固体培養の両方を行うことが提案されている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "培養は結果までに数週間を要し、ある検討では液体培地での平均検出時間は約15日、固体培地では約24日であったため、空気感染予防策の即時の判断には適さない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "ある前向き研究では、喀痰培養の感度は81.5%、特異度は98.4%であった。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "ツベルクリン反応",
+      "statements": [
+        {
+          "id": "C23",
+          "text": "ツベルクリン反応は、精製ツベルクリン蛋白を皮内注射し、48〜72時間後に皮膚の硬結の横径を測定する検査である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "ツベルクリン反応は結核菌への細胞性免疫の有無を示す間接的な検査であり、活動性結核と潜在性結核感染を区別できない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "BCG接種歴や非結核性抗酸菌への曝露により、ツベルクリン反応は偽陽性となりうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "免疫抑制状態や活動性結核そのものによるアネルギーにより、ツベルクリン反応は偽陰性となりうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "ツベルクリン反応の結果は判定まで48〜72時間を要するため、空気感染予防策の即時の判断には適さない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "結核菌特異的全血インターフェロンガンマ遊離測定法",
+      "statements": [
+        {
+          "id": "C28",
+          "text": "結核菌特異的全血インターフェロンガンマ遊離測定法は、血液中のT細胞が結核菌特異抗原に反応して放出するインターフェロンγを測定する体外検査である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "結核菌特異的全血インターフェロンガンマ遊離測定法はBCG接種の影響を受けにくく、ツベルクリン反応より特異度が高い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "結核菌特異的全血インターフェロンガンマ遊離測定法もツベルクリン反応と同様に、活動性結核と潜在性結核感染を区別できない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "結核菌特異的全血インターフェロンガンマ遊離測定法は免疫抑制患者では感度が低下し、判定不能となることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "結核菌特異的全血インターフェロンガンマ遊離測定法は感染の有無を示す免疫学的検査であり、喀痰中の菌の排菌状況を示さないため、空気感染予防策の必要性の判断の直接の根拠とはならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "気管支肺胞洗浄",
+      "statements": [
+        {
+          "id": "C33",
+          "text": "気管支肺胞洗浄は、喀痰塗抹陰性の肺結核疑い例で診断的価値がある侵襲的検査であり、ある検討では洗浄液の塗抹陽性率は38%であった。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C34",
+          "text": "気管支肺胞洗浄の培養は結果までに数週間を要するため、空気感染予防策の即時の判断には適さない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C35",
+          "text": "喀痰を出せない、または喀痰塗抹陰性の成人では、気管支鏡検査より先に喀痰誘発を試みることが提案されている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "喀痰抗酸菌染色は数時間で結果が得られる迅速な検査であり、排菌の有無を直接示すため空気感染予防策の即時の判断に用いる。一方、喀痰抗酸菌培養は結核診断のゴールドスタンダードで感度も高いが、結果までに数週間を要するため、予防策の即時の判断には適さない。迅速性と確定診断性は別の役割である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC7"
+      ],
+      "topic": "喀痰塗抹 vs 喀痰培養（迅速性と確定診断性）"
+    },
+    {
+      "points": "塗抹陽性は喀痰中に多数の抗酸菌が存在することを示し、感染性が高いことの指標となる。一方、塗抹陰性であっても肺結核を除外できず、塗抹陽性であってもそれだけで肺結核を確定できない。陽性は感染性の強さを示すが、診断の確定には培養など他の検査が必要である。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "塗抹陽性 vs 塗抹陰性（感染性の指標と診断の除外・確定）"
+    },
+    {
+      "points": "肺結核疑い例では、感染性結核の可能性が無視できる程度と判断され、かつ他の診断で臨床像が説明できるか、3回連続の喀痰AFB塗抹陰性が得られた場合に空気感染予防策を中止できる。確定肺結核では、有効な治療を受け、臨床的に改善し、別々の日に採取した3回連続の喀痰AFB塗抹が陰性である場合にのみ中止できる。疑い例と確定例で解除の条件が異なる。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "疑い例 vs 確定例（空気感染予防策の中止基準）"
+    },
+    {
+      "points": "喀痰塗抹検査は喀痰中の抗酸菌そのものを直接検出し、排菌の有無を示す。IGRAは血液中のT細胞のインターフェロンγ放出を測る免疫学的検査であり、結核菌への感染の有無を示すが、喀痰中の菌の排菌状況は示さない。空気感染予防策の判断に必要なのは排菌の情報であり、免疫応答の情報ではない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC5"
+      ],
+      "topic": "喀痰塗抹 vs IGRA（排菌の直接検出と免疫応答）"
+    },
+    {
+      "points": "喀痰塗抹検査は喀痰中の抗酸菌を直接検出するのに対し、ツベルクリン反応は精製ツベルクリン蛋白に対する遅延型過敏反応を皮膚でみる間接的な検査である。ツベルクリン反応は判定まで48〜72時間を要し、活動性結核と潜在性結核感染を区別できないため、空気感染予防策の即時の判断には用いない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC5"
+      ],
+      "topic": "喀痰塗抹 vs ツベルクリン反応（直接検出と間接検査・判定時間）"
+    },
+    {
+      "points": "IGRAは結核菌特異抗原を用いるためBCG接種の影響を受けにくく、ツベルクリン反応より特異度が高い。一方、ツベルクリン反応はBCG接種歴や非結核性抗酸菌への曝露で偽陽性となりうる。ただし両検査とも活動性結核と潜在性結核感染を区別できず、免疫抑制患者では感度が低下する点は共通である。",
+      "sourceIds": [
+        "SRC2",
+        "SRC5"
+      ],
+      "topic": "IGRA vs ツベルクリン反応（BCGの影響と共通の限界）"
+    },
+    {
+      "points": "WHOの結核診断ガイドラインは、肺結核の初回診断検査として核酸増幅検査を塗抹検査や培養より用いることを推奨している。しかし空気感染予防策の中止基準は今も喀痰AFB塗抹の陰性化が中心であり、核酸増幅検査の結果がそのまま予防策の解除基準になるわけではない。初回診断の推奨と感染対策の基準は別のものである。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "核酸増幅検査 vs 塗抹検査（初回診断の推奨と予防策の解除基準）"
+    },
+    {
+      "points": "気管支肺胞洗浄は、喀痰を出せない、または喀痰塗抹陰性の肺結核疑い例で診断的価値がある侵襲的検査である。一方、喀痰検査は非侵襲的で繰り返し採取でき、まず行うべき検査である。ガイドラインでは、喀痰を出せない、または喀痰塗抹陰性の成人では、気管支鏡検査より先に喀痰誘発を試みることが提案されている。",
+      "sourceIds": [
+        "SRC2",
+        "SRC6"
+      ],
+      "topic": "気管支肺胞洗浄 vs 喀痰検査（侵襲性と検査の順序）"
+    },
+    {
+      "points": "胸部エックス線写真の空洞陰影は、菌量が多く排菌量が多いことを示唆し、感染性が高い病態と結びつく。一方、空洞のない浸潤影のみの肺結核では菌量が少なく、塗抹陰性となることも多い。画像所見は感染性の高さの目安にはなるが、排菌の有無そのものを決めるのは喀痰塗抹検査である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4",
+        "SRC10"
+      ],
+      "topic": "空洞陰影 vs 非空洞性病変（菌量と塗抹陽性率）"
+    },
+    {
+      "points": "関節リウマチに対するDMARDや生物学的製剤などの免疫抑制治療は、潜在性結核感染の再燃・発病リスクを高める。一方、免疫抑制状態ではツベルクリン反応やIGRAがアネルギーにより偽陰性となりうるため、陰性結果をもって結核感染を否定できない。発病リスクが高い患者ほど免疫学的検査の感度が下がる点に注意が必要である。",
+      "sourceIds": [
+        "SRC5",
+        "SRC9"
+      ],
+      "topic": "免疫抑制治療（発病リスクの上昇と免疫学的検査の偽陰性）"
+    },
+    {
+      "points": "塗抹陽性は抗酸菌の存在を示すが、結核菌以外の非結核性抗酸菌も抗酸菌として染色されるため、陽性だけでは肺結核を確定できない。結核菌であることの確定には培養による菌種同定や核酸増幅検査が必要である。塗抹陽性は「抗酸菌あり」の意味であり、「結核菌あり」と同義ではない。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "塗抹陽性（抗酸菌の検出と結核菌の確定は別）"
+    },
+    {
+      "points": "3検体のうち少なくとも1検体は早朝痰とすることが求められる。早朝痰は夜間に気道に貯留した分泌物を含むため菌の検出率が高い。一方、随時痰だけでは菌量が少なく偽陰性になりやすい。採取のタイミングも感度を左右する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "早朝痰 vs 随時痰（検出率と3検体の採取法）"
+    },
+    {
+      "points": "喀痰の採取量は少なくとも3 mL、至適には5〜10 mLが推奨される。量が少ない検体では菌量が不足して偽陰性になりやすく、唾液だけの検体は喀痰として不適切である。検体の質が塗抹検査の感度を直接左右する。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "喀痰量3 mL vs 5〜10 mL（検体の質と感度）"
+    },
+    {
+      "points": "本問の公式正答はa（喀痰抗酸菌染色）である。ただし本問の公式解説は確認できていないため、出題者が各選択肢にどの検査特性を意図したかは公式資料では裏付けられていない。[?]",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "本問の出題意図と公式解説（未確認）"
+    }
+  ],
+  "eraConsiderations": [
+    "第118回出題時（2024年2月）、ATS/IDSA/CDC結核診断ガイドライン2017、CDC結核感染対策ガイドライン2005、WHO結核診断ガイドライン第3版（2024年）が現行であり、肺結核疑い例での喀痰AFB塗抹検査の実施と、3回連続陰性による空気感染予防策の中止という枠組みは変わっていない。",
+    "WHO結核診断ガイドライン第4版（2025年）は初回診断検査として核酸増幅検査を塗抹検査より用いることを推奨しているが、空気感染予防策の中止基準の中心が喀痰AFB塗抹である点は変わっていない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Guidelines for Preventing the Transmission of Mycobacterium tuberculosis in Health-Care Settings, 2005",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16382216/",
+      "publisher": "Centers for Disease Control and Prevention",
+      "kind": "guideline",
+      "points": "CDC結核感染対策ガイドライン2005（Jensenら、MMWR 2005;54(RR-17)）。肺・喉頭結核の空気感染予防策、疑い例と確定例の3回連続AFB塗抹陰性による中止基準、8〜24時間間隔・早朝痰1検体、陰圧個室とN95レスピレーターをbrowser.openでライブ確認済み。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Official American Thoracic Society/Infectious Diseases Society of America/Centers for Disease Control and Prevention Clinical Practice Guidelines: Diagnosis of Tuberculosis in Adults and Children",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5504475/",
+      "publisher": "American Thoracic Society / Infectious Diseases Society of America / Centers for Disease Control and Prevention",
+      "kind": "guideline",
+      "points": "ATS/IDSA/CDC結核診断ガイドライン2017（Lewinsohnら、Clin Infect Dis 2017;64:e1-e33）。肺結核疑い例全例でのAFB塗抹実施（強い推奨）、3検体・3 mL以上（至適5〜10 mL）、塗抹陰性は除外できず陽性は確定できないこと、液体・固体両培養、NAAT、喀痰誘発優先、IGRA/TSTは活動性と潜在性を区別できないことをPMCでライブ確認済み。"
+    },
+    {
+      "id": "SRC3",
+      "title": "WHO consolidated guidelines on tuberculosis. Module 3: diagnosis",
+      "url": "https://www.who.int/publications/i/item/9789240107984",
+      "publisher": "World Health Organization",
+      "kind": "guideline",
+      "points": "WHO結核診断ガイドラインModule 3第4版（2025年、ISBN 9789240107984）。初回診断検査として核酸増幅検査を塗抹検査や培養より用いること、IGRAとTSTを活動性結核の診断に用いないことを検索結果で確認。WHO公式ページ本文の直接openは本runでは未実施。"
+    },
+    {
+      "id": "SRC4",
+      "title": "結核院内（施設内）感染予防の手引き",
+      "url": "https://www.mhlw.go.jp/www1/houdou/1110/h1008-1_11.html",
+      "publisher": "厚生省（現・厚生労働省）",
+      "kind": "guideline",
+      "points": "厚生省「結核院内（施設内）感染予防の手引き」（1999年）。飛沫核感染、塗抹陽性肺結核が通常の感染源、咳の激しい患者が特に危険、有効な化学療法で感染性は急速に低下、咳2週間以上での結核菌検査、菌陽性結果の直ちの報告、N95マスクをMHLW公式ページでライブ確認済み。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Gamma Interferon Release Assays for Detection of Mycobacterium tuberculosis Infection",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3910908/",
+      "publisher": "American Society for Microbiology",
+      "kind": "review",
+      "points": "Gamma interferon release assays for detection of Mycobacterium tuberculosis infection（Paiら、Clin Microbiol Rev 2014;27:3-20）。TST・IGRAとも活動性と潜在性を区別できないこと、TSTの48〜72時間判定・BCG偽陽性・免疫抑制による偽陰性、IGRAのESAT-6/CFP-10特異性とBCG非影響をPMCでライブ確認済み。"
+    },
+    {
+      "id": "SRC6",
+      "title": "The Value of Bronchoalveolar Lavage in the Diagnosis of Sputum Smear-Negative Pulmonary Tuberculosis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4539783/",
+      "publisher": "Iranian Journal of Medical Sciences",
+      "kind": "primary",
+      "points": "The Value of Bronchoalveolar Lavage in the Diagnosis of Sputum Smear-Negative Pulmonary Tuberculosis（Iran J Med Sci 2015;40:35-40）。喀痰塗抹陰性の290例でBAL塗抹陽性率38%、感度60%、特異度91%、培養は3〜8週間を要することを検索結果で確認。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Incubation Time of Mycobacterial Cultures: How Long Is Long Enough To Issue a Final Negative Report to the Clinician?",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3502948/",
+      "publisher": "American Society for Microbiology",
+      "kind": "primary",
+      "points": "Incubation Time of Mycobacterial Cultures: How Long Is Long Enough To Issue a Final Negative Report to the Clinician?（J Clin Microbiol 2012;50:4188-4189）。MGITでの平均検出時間15.3日、結核菌群17.1日、LJ培地23.9日・結核菌群25.4日を検索結果で確認。"
+    },
+    {
+      "id": "SRC8",
+      "title": "A Reevaluation of Sputum Microscopy and Culture in the Diagnosis of Pulmonary Tuberculosis",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0012369216326393",
+      "publisher": "American College of Chest Physicians",
+      "kind": "primary",
+      "points": "A Reevaluation of Sputum Microscopy and Culture in the Diagnosis of Pulmonary Tuberculosis（Chest 1989）。前向き研究で塗抹検査の感度53.1%・特異度99.8%、培養の感度81.5%・特異度98.4%を検索結果で確認。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Challenges in Diagnosing Latent Tuberculosis Infection in Patients Treated with Tumor Necrosis Factor Antagonists",
+      "url": "https://www.jrheum.org/node/7263",
+      "publisher": "The Journal of Rheumatology",
+      "kind": "review",
+      "points": "Challenges in Diagnosing Latent Tuberculosis Infection in Patients Treated with Tumor Necrosis Factor Antagonists（J Rheumatol 2011;38:1234-1243）。抗TNF-α治療に伴う潜在性結核感染の再燃、免疫抑制によるアネルギーでTST・IGRAが偽陰性となりうること、IGRAがBCGによるTST偽陽性を減らすことを検索結果で確認。"
+    },
+    {
+      "id": "SRC10",
+      "title": "Diagnosis of smear-negative pulmonary tuberculosis in people with HIV infection or AIDS in resource-constrained settings: informing urgent policy changes",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0140673607602840",
+      "publisher": "Elsevier / The Lancet",
+      "kind": "review",
+      "points": "Diagnosis of smear-negative pulmonary tuberculosis in people with HIV infection or AIDS in resource-constrained settings: informing urgent policy changes（Getahunら、Lancet Infect Dis 2007）。塗抹陽性に必要な菌量約5,000〜10,000個/mL、塗抹検査の迅速性・低コスト・特異度の高さと感度の低さを検索結果で確認。"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

@@ -1,0 +1,502 @@
+{
+  "conceptId": "urine-protein-creatinine-ratio",
+  "nameJa": "尿蛋白・クレアチニン比",
+  "nameEn": "Urine Protein-to-Creatinine Ratio",
+  "questionIds": [
+    "medical-120-A-074"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・計算",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "尿蛋白・クレアチニン比は、随時尿（スポット尿）1検体の尿蛋白濃度を同じ検体の尿中クレアチニン濃度で割った比であり、1日尿蛋白量の推定に用いる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "尿蛋白・クレアチニン比は、尿蛋白濃度（mg/dL）を尿中クレアチニン濃度（mg/dL）で割って計算する。両者の単位が同じため、比の数値はg/gCr（mg/mgと同値）として表される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "本問では随時尿の尿蛋白濃度100 mg/dLを尿中クレアチニン濃度250 mg/dLで割り、100÷250＝0.40 g/gCrとなる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "問題文の指示どおり小数第3位を四捨五入すると答えは0.40 g/gCrであり、解答欄は①0．②4③0となる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "尿蛋白・クレアチニン比の単位g/gCrとmg/mgは同じ数値を表し、mg/g単位では10を1000倍した値になる。0.40 g/gCrは400 mg/gに相当する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "尿蛋白・クレアチニン比の数値は、1日尿中クレアチニン排泄量を約1 gと仮定することで、推定1日尿蛋白量（g/日）とほぼ等しいと読み替えられる。本問の0.40 g/gCrは推定1日尿蛋白量約0.40 g/日に相当する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "rationale",
+      "title": "推定の根拠・妥当性",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "Ginsbergらは46検体を用い、随時尿の尿蛋白・クレアチニン比と24時間尿蛋白量のあいだに良好な相関があることを示し、日中の随時尿で得た比が24時間蓄尿による蛋白定量に代わりうると結論した。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "Ginsbergらの検討では、早朝第一尿の直後から就寝前までの日中に採取した検体で最も良好な相関が得られた。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "安定した腎機能のもとでは、尿蛋白・クレアチニン比が3.5（mg/mg）を超えればネフローゼ域の蛋白尿、0.2未満であれば正常範囲とみなせる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "24時間蓄尿による蛋白定量は正確であるが煩雑で、回収過不足による誤差が起きやすい。随時尿の尿蛋白・クレアチニン比は簡便で信頼できる代替法である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "尿蛋白・クレアチニン比による推定は、1日尿中クレアチニン排泄量と蛋白排泄速度が安定していることを前提とする。筋肉量が多い人ではクレアチニン排泄量が多く推定は過小評価に、筋肉量が少ない人では過大評価になりうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "categories",
+      "title": "基準値・重症度分類",
+      "statements": [
+        {
+          "id": "C12",
+          "text": "蛋白尿の重症度A区分は、尿蛋白・クレアチニン比でA1が0.15 g/gCr未満、A2が0.15〜0.49 g/gCr、A3が0.50 g/gCr以上である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "本問の0.40 g/gCrはA2（中等度増加）にあたり、CKDの診断基準である0.15 g/gCr以上を満たすが、ネフローゼ域には及ばない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "CKDは、0.15 g/gCr以上の蛋白尿（または30 mg/gCr以上のアルブミン尿）かGFR 60 mL/分/1.73m2未満のいずれかが3か月を超えて持続することで診断する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "ネフローゼ域の蛋白尿は尿蛋白・クレアチニン比で3.5 g/gCr超（1日3.5 g超）に相当し、血清アルブミン低下・浮腫・高脂血症を伴えばネフローゼ症候群とされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "成人の正常な1日尿蛋白排泄量は150 mg/日未満であり、これを超える蛋白尿は精査の対象となる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "日本腎臓学会のCKD診療ガイドライン2023では、蛋白尿が0.5 g/日を超える場合や、蛋白尿と血尿の両方が陽性の場合に、原疾患検索のための腎生検を考慮するとしている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "specimen",
+      "title": "検体・測定法",
+      "statements": [
+        {
+          "id": "C18",
+          "text": "蛋白尿・アルブミン尿の測定では、早朝第一尿の中間尿が最も望ましい検体とされる。早朝尿は濃縮されており、生物学的変動が小さい。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "早朝第一尿が得られない場合、診察時に採取した随時尿も許容される。24時間蓄尿は通常の評価には不要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "試験紙で陽性の蛋白尿・アルブミン尿は、より正確な定量検査で確認し、できるかぎり尿クレアチニンに対する比（尿蛋白・クレアチニン比または尿アルブミン・クレアチニン比）で表す。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "試験紙の蛋白1＋は約30 mg/dLに相当する半定量の結果であり、尿の濃さに左右されるため、1＋だけでは1日尿蛋白量を推定できない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "尿蛋白・クレアチニン比の計算には尿量や尿比重は不要であり、同じ検体の蛋白濃度とクレアチニン濃度だけで決まる。本問の尿量1,200 mL/日と比重1.015は計算に用いない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "comparison",
+      "title": "アルブミン・クレアチニン比との違い",
+      "statements": [
+        {
+          "id": "C23",
+          "text": "尿アルブミン・クレアチニン比はアルブミンのみを測る指標であり、KDIGO 2024では成人の蛋白尿評価の第一選択とされる。尿蛋白・クレアチニン比は総蛋白を測る指標である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "KDIGO 2024では、総蛋白を測る場合には尿蛋白・クレアチニン比を用い、試験紙による総蛋白の半定量はそれに次ぐ選択肢としている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "日本では、原疾患が糖尿病関連腎臓病の場合は尿アルブミン・クレアチニン比で、それ以外の場合は尿蛋白・クレアチニン比で蛋白尿のA区分を決める。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "尿蛋白・クレアチニン比はアルブミン以外の蛋白（尿細管性蛋白やBence Jones蛋白など）も含めて測るため、アルブミン・クレアチニン比では見逃される非アルブミン性蛋白尿も捉えることができる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "limitations",
+      "title": "解釈の注意点・限界",
+      "statements": [
+        {
+          "id": "C27",
+          "text": "発熱・激しい運動・尿路感染・起立などによる一過性蛋白尿は、原因がなくなれば消失するため、異常が出た場合は安静時や早朝尿での再検で確認する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "単回の尿蛋白・クレアチニン比の異常だけではCKDと診断せず、3か月を超える持続を確認する必要がある。急性腎障害の直後の一過性の異常を慢性とみなしてはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "尿アルブミンや尿蛋白の測定値の解釈に影響する因子（筋肉量、食事、運動、感染、月経、急性腎障害など）を理解し、必要に応じて確認検査を行う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "尿蛋白・クレアチニン比は経過観察や治療効果の指標として繰り返し測定され、上昇すればCKDの進行、低下すれば治療の有効性を示唆する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC1"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "24時間蓄尿蛋白は1日分の尿をすべて集めて蛋白量を直接測定する方法で、定量の基準となるが、蓄尿が煩雑で回収過不足による誤差が起きやすい。尿蛋白・クレアチニン比は随時尿1検体から計算でき、1日尿中クレアチニン排泄量を約1 gと仮定することで1日尿蛋白量を推定する。Ginsbergらの検討では随時尿の比と24時間尿蛋白量のあいだに良好な相関が示された。",
+      "sourceIds": [
+        "SRC3",
+        "SRC5"
+      ],
+      "topic": "尿蛋白・クレアチニン比 vs 24時間蓄尿蛋白"
+    },
+    {
+      "points": "尿アルブミン・クレアチニン比はアルブミンのみを測る指標で、KDIGO 2024では成人の蛋白尿評価の第一選択である。尿蛋白・クレアチニン比は総蛋白を測る指標で、アルブミン以外の蛋白も含む。日本では糖尿病関連腎臓病ではアルブミン・クレアチニン比、それ以外では尿蛋白・クレアチニン比で重症度A区分を決める。両者は測る物質も単位も異なり、数値をそのまま置き換えることはできない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "尿蛋白・クレアチニン比 vs 尿アルブミン・クレアチニン比"
+    },
+    {
+      "points": "試験紙法は尿蛋白を半定量で検出するスクリーニング検査で、結果は尿の濃さに左右され、1＋は約30 mg/dLに相当するにすぎない。試験紙陽性は定量検査で確認する必要があり、KDIGO 2024では試験紙で陽性の蛋白尿は尿蛋白・クレアチニン比などで定量し、クレアチニンに対する比で表すよう求めている。試験紙の1＋だけでは1日尿蛋白量は推定できない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ],
+      "topic": "尿蛋白・クレアチニン比 vs 試験紙蛋白"
+    },
+    {
+      "points": "随時尿の尿蛋白濃度（mg/dL）はその検体の濃度そのものであり、尿が濃ければ高く、薄ければ低くなる。尿蛋白・クレアチニン比は同じ検体のクレアチニン濃度で割ることで尿の濃さの影響を打ち消し、1日尿蛋白量の推定値とする。本問では蛋白濃度100 mg/dLそのものではなく、クレアチニン250 mg/dLで割った0.40 g/gCrが答えである。",
+      "sourceIds": [
+        "SRC3",
+        "SRC8"
+      ],
+      "topic": "尿蛋白・クレアチニン比 vs 尿蛋白濃度そのもの"
+    },
+    {
+      "points": "尿比重や1日尿量は尿の濃縮度や排泄総量を示すが、尿蛋白・クレアチニン比の計算には使わない。比は同じ検体中の蛋白濃度とクレアチニン濃度の割り算だけで決まる。本問の尿量1,200 mL/日と比重1.015は計算に不要な情報であり、尿量を用いて濃度×尿量で1日蛋白量を出す方法（本問では1.20 g/日）とは別の計算である。",
+      "sourceIds": [
+        "SRC3",
+        "SRC8"
+      ],
+      "topic": "尿蛋白・クレアチニン比 vs 尿量・尿比重を用いた計算"
+    },
+    {
+      "points": "蛋白尿の重症度A区分は、A1が0.15 g/gCr未満、A2が0.15〜0.49 g/gCr、A3が0.50 g/gCr以上である。本問の0.40 g/gCrはA2（中等度増加）にあたり、CKDの診断基準である0.15 g/gCr以上を満たすが、ネフローゼ域（3.5 g/gCr超）には遠く及ばない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "A1 vs A2 vs A3"
+    },
+    {
+      "points": "ネフローゼ域の蛋白尿は尿蛋白・クレアチニン比で3.5 g/gCr超（1日3.5 g超）に相当し、血清アルブミン低下・浮腫・高脂血症を伴えばネフローゼ症候群とされる。3.5 g/gCr未満の蛋白尿は非ネフローゼ域であり、0.40 g/gCrは中等度の蛋白尿であってネフローゼ域ではない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC5"
+      ],
+      "topic": "ネフローゼ域 vs 非ネフローゼ域の蛋白尿"
+    },
+    {
+      "points": "発熱・激しい運動・尿路感染・起立などによる一過性蛋白尿は、原因がなくなれば消失する。持続性蛋白尿は3か月を超えて持続するもので、CKDの診断には持続の確認が必要である。単回の尿蛋白・クレアチニン比の異常だけではCKDと診断しない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC5"
+      ],
+      "topic": "一過性蛋白尿 vs 持続性蛋白尿"
+    },
+    {
+      "points": "糸球体性蛋白尿は糸球体透過性の亢進によるもので、主にアルブミンが漏出し、1日1〜20 gと大量になることがある。尿細管性蛋白尿は尿細管での再吸収障害によるもので、通常1日2 g未満と軽度である。尿蛋白・クレアチニン比だけでは両者の区別はできず、アルブミン・クレアチニン比との対比などが参考になる。",
+      "sourceIds": [
+        "SRC5",
+        "SRC1"
+      ],
+      "topic": "糸球体性蛋白尿 vs 尿細管性蛋白尿"
+    },
+    {
+      "points": "早朝第一尿は夜間の尿が濃縮され、生物学的変動が小さいため、蛋白尿・アルブミン尿の測定に最も望ましい検体とされる。随時尿も測定可能で、KDIGO 2024では随時尿で異常が出た場合に早朝尿で確認するよう求めている。本問は随時尿の値を用いた推定であり、早朝尿での再検で確認するのが望ましい。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "早朝第一尿 vs 随時尿"
+    },
+    {
+      "points": "0.40 g/gCrと0.04 g/gCrは10倍異なり、0.04は蛋白濃度を10分の1に誤読するか、クレアチニン濃度を2,500 mg/dLと誤った場合などに生じる。本問の正しい割り算は100÷250＝0.40であり、0.04は計算ミスである。",
+      "sourceIds": [
+        "SRC8",
+        "SRC3"
+      ],
+      "topic": "0.40 g/gCr vs 0.04 g/gCr"
+    },
+    {
+      "points": "0.40 g/gCrと4.00 g/gCrは10倍異なり、4.00は蛋白濃度を1,000 mg/dLと誤換算した場合などに生じる。4.00 g/gCrはネフローゼ域に相当する値であり、本問の0.40 g/gCrとは重症度の意味が全く異なる。",
+      "sourceIds": [
+        "SRC8",
+        "SRC3"
+      ],
+      "topic": "0.40 g/gCr vs 4.00 g/gCr"
+    },
+    {
+      "points": "血清クレアチニンとeGFRは腎機能（糸球体濾過量）の指標であり、尿中クレアチニン濃度とは別物である。尿蛋白・クレアチニン比の分母は尿中クレアチニン濃度で、尿の濃さを補正するためのものであって、腎機能そのものを示すものではない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "尿蛋白・クレアチニン比 vs 血清クレアチニン・eGFR"
+    },
+    {
+      "points": "推定1日尿蛋白量は、尿蛋白・クレアチニン比の数値を1日尿中クレアチニン排泄量約1 gと仮定して読み替えたものである。実測1日尿蛋白量は24時間蓄尿で直接測った値である。筋肉量が多い人ではクレアチニン排泄量が多く推定は過小評価に、筋肉量が少ない人では過大評価になりうるため、推定値はあくまで近似である。",
+      "sourceIds": [
+        "SRC3",
+        "SRC8"
+      ],
+      "topic": "推定1日尿蛋白量 vs 実測1日尿蛋白量"
+    }
+  ],
+  "eraConsiderations": [
+    "第120回（2026年2月実施）出題時と現在で、尿蛋白・クレアチニン比の定義・計算式・A区分（A1＜0.15、A2 0.15〜0.49、A3≧0.50 g/gCr）は変わっていない。本調査で確認したKDIGO 2024ガイドラインと日本腎臓学会CKD診療ガイドライン2023はいずれも出題前に公刊されており、出題当時の標準と一致する。",
+    "Ginsbergらの原著（1983年）は出題の40年以上前の文献であるが、随時尿の尿蛋白・クレアチニン比が24時間尿蛋白量と良好に相関するという結論は現在も引用され、KDIGO 2024でも随時尿の比による評価が推奨されている。",
+    "入力ファイルの正答欄は「正答: None」となっており、公式正答は未確認[?]である。本KBの答え0.40 g/gCrは問題文の数値（蛋白100 mg/dL、クレアチニン250 mg/dL）からの計算による導出値であり、公式正答表との照合はできていない[?]。",
+    "本問に別冊画像は付属しておらず、入力ファイルに画像情報は含まれていない[?]。本KBの記述は問題文の文字情報のみに基づく。",
+    "尿蛋白・クレアチニン比の単位表記は、g/gCr、mg/mg、mg/gで数値が10の累乗で変わる点に注意が必要である。本問の答えはg/gCr単位で0.40であり、mg/g単位では400 mg/gに相当する。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease — Table 1: Recommendations and practice points from Chapters 1 and 2",
+      "url": "https://www.kidney-international.org/action/showFullTableHTML?isHtml=true&tableId=tbl1&pii=S0085-2538%2823%2900764-0",
+      "publisher": "Kidney Disease: Improving Global Outcomes (KDIGO)",
+      "kind": "guideline",
+      "points": "KDIGO 2024 CKDガイドライン第1章。早朝第一尿の中間尿が望ましいこと、蛋白測定時は尿蛋白・クレアチニン比（PCR）を用いること、試験紙陽性は定量検査で確認しクレアチニン比で表すこと、A区分（PCR A1＜150、A2 150〜500、A3＞500 mg/g）、解釈に影響する因子の理解と確認検査"
+    },
+    {
+      "id": "SRC2",
+      "title": "Essential points from evidence-based clinical practice guideline for chronic kidney disease 2023 (Clin Exp Nephrol 2024;28(6):473-495)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11116248/",
+      "publisher": "Japanese Society of Nephrology",
+      "kind": "guideline",
+      "points": "CKD診断基準（0.15 g/gCr以上の蛋白尿または30 mg/gCr以上のアルブミン尿が3か月超持続、GFR＜60）、蛋白尿＞0.5 g/日で腎生検を考慮、蛋白尿1＋以上で受診勧奨、A区分とCGA分類、蛋白尿の定期的評価とRA系阻害薬・SGLT2阻害薬などによる蛋白尿減少治療"
+    },
+    {
+      "id": "SRC3",
+      "title": "Use of single voided urine samples to estimate quantitative proteinuria",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6656849/",
+      "publisher": "New England Journal of Medicine (Ginsberg JM, et al. N Engl J Med 1983;309(25):1543-1546)",
+      "kind": "primary",
+      "points": "46検体で随時尿の尿蛋白・クレアチニン比と24時間尿蛋白量が良好に相関すること、日中の随時尿で単回尿の比が24時間蓄尿に代わりうること、クレアチニン排泄速度の違いを考慮して解釈すること、安定した腎機能下で比＞3.5（mg/mg）がネフローゼ域、＜0.2が正常範囲であること"
+    },
+    {
+      "id": "SRC4",
+      "title": "Assess Urine Albumin",
+      "url": "https://www.niddk.nih.gov/health-information/professionals/clinical-tools-patient-management/kidney-disease/identify-manage-patients/evaluate-ckd/assess-urine-albumin",
+      "publisher": "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)",
+      "kind": "official",
+      "points": "随時尿の尿アルブミン・クレアチニン比が蛋白尿評価の推奨検査であること、UACR（mg/g）＝尿アルブミン（mg/dL）÷尿クレアチニン（g/dL）で1日アルブミン排泄量（mg/日）にほぼ等しいこと、早朝第一尿が望ましく随時尿も可であること、24時間蓄尿は通常不要であること、UACR＞30 mg/gが異常であること"
+    },
+    {
+      "id": "SRC5",
+      "title": "Proteinuria (StatPearls)",
+      "url": "https://www.statpearls.com/ArticleLibrary/viewarticle/27887",
+      "publisher": "StatPearls Publishing",
+      "kind": "review",
+      "points": "24時間蓄尿は正確だが煩雑で回収誤差が多いこと、随時尿の尿蛋白・クレアチニン比が簡便で信頼できる代替法で早朝尿が望ましいこと、1日尿蛋白＞150 mg/24時間が異常、ネフローゼ域は＞3.5 g/24時間またはUPCR＞350 mg/mmolであること、試験紙1＋は約30 mg/dLに相当すること"
+    },
+    {
+      "id": "SRC6",
+      "title": "ACR (Albumin-to-Creatinine Ratio)",
+      "url": "https://www.kidney.org/kidney-health/kidneydisease/siemens_hcp_acr",
+      "publisher": "National Kidney Foundation",
+      "kind": "society",
+      "points": "随時尿のアルブミン・クレアチニン比が推奨される最初の方法であること、ACRはアルブミン濃度（mg）をクレアチニン濃度（g）で割って計算すること、随時尿検体は24時間蓄尿とよく相関すること、A1＜30・A2 30〜300・A3＞300 mg/gであること"
+    },
+    {
+      "id": "SRC7",
+      "title": "Proteinuria — UCSF Hospital Handbook",
+      "url": "https://hospitalhandbook.ucsf.edu/04-proteinuria/04-proteinuria",
+      "publisher": "University of California San Francisco",
+      "kind": "reference",
+      "points": "蛋白尿の定義（＞150 mg/日、妊娠時＞300 mg/日、ネフローゼ域＞3.5 g/日）、24時間蓄尿がゴールドスタンダードだが煩雑で尿クレアチニンによる回収確認が必要なこと、随時尿の蛋白・クレアチニン比が1日蛋白量（g/日/1.73m2）をほぼ予測すること、試験紙はスクリーニング用であること"
+    },
+    {
+      "id": "SRC8",
+      "title": "Urine protein:creatinine ratio vs 24-hour urine protein for proteinuria management: analysis from the phase 3 REFLECT study",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6738107/",
+      "publisher": "British Journal of Cancer (Kawakami T, et al. Br J Cancer 2019;121(3):218-221)",
+      "kind": "primary",
+      "points": "UPCRは随時尿の蛋白濃度（mg/dL）をクレアチニン濃度（mg/dL）で割って計算すること、1983年のGinsbergらで初めて検証されたこと、1日尿中クレアチニン排泄量と蛋白排泄速度が安定していることが前提であること、UPCRと24時間尿蛋白の相関（R2 0.75）が示されたこと"
+    },
+    {
+      "id": "SRC9",
+      "title": "Albuminuria: Albumin in the Urine",
+      "url": "https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd/tests-diagnosis/albuminuria-albumin-urine",
+      "publisher": "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)",
+      "kind": "official",
+      "points": "尿アルブミン・クレアチニン比が30 mg/gを超えると正常より高いこと、試験紙検査後に尿アルブミンとクレアチニンを測定すること、比から24時間アルブミン排泄量を推定すること"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

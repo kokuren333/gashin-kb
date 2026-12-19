@@ -1,0 +1,565 @@
+{
+  "conceptId": "wolff-parkinson-white-syndrome",
+  "nameJa": "WPW症候群",
+  "nameEn": "Wolff-Parkinson-White Syndrome",
+  "questionIds": [
+    "medical-111-D-021",
+    "medical-113-F-030"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・分類",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "WPW症候群は、副伝導路による心室早期興奮の心電図所見に、頻脈性不整脈による症状を伴うものである。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "副伝導路による早期興奮の心電図所見のみで症状がない場合はWPWパターンと呼び、症候群とは区別する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "副伝導路は心房と心室を房室結節を迂回して直接つなぐ先天性の余分な伝導路である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "WPWパターンの有病率は人口の0.1〜0.3%（1,000人に1〜3人）と推定される。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態生理・副伝導路",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "副伝導路は減衰性伝導を示さず、房室結節の遅延を迂回して心室を早期に興奮させる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "洞調律時の心電図は、短いPR間隔（120ms未満）、幅広いQRS、QRS開始部のなだらかな上行（デルタ波）からなる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "副伝導路と正常伝導系の間でリエントリー回路が形成され、房室回帰性頻拍（AVRT）が生じる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "副伝導路を介して心房細動が心室へ速く伝導されると、極めて速い心室応答となり心室細動へ移行しうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "疫学・予後",
+      "statements": [
+        {
+          "id": "C9",
+          "text": "WPWパターンの多くは無症状のまま経過するが、約5人に1人が経過中に副伝導路関連の不整脈を発症する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "WPW症候群で最も多い不整脈はAVRT（約80%）で、次いで心房細動が20〜30%にみられる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "心停止・心室細動のリスクは1,000人年あたり約2.4件と推定される。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "突然死の危険因子には、若年、AVRTの誘発可能性、複数の副伝導路、副伝導路の速い順行性伝導能がある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical",
+      "title": "臨床症状・身体所見",
+      "statements": [
+        {
+          "id": "C13",
+          "text": "症状は動悸、胸痛、呼吸困難、めまい、失神などで、発作性に出現し、突然死に至ることもある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "頻脈発作が持続すれば血圧低下、意識障害、ショック、心不全をきたすことがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "Ebstein奇形などの先天性心疾患を合併することがあり、家族性のものではPRKAG2遺伝子変異が関与することがある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "心電図・診断",
+      "statements": [
+        {
+          "id": "C16",
+          "text": "診断は12誘導心電図で行い、短いPR間隔、デルタ波、幅広いQRSを確認する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "副伝導路が逆行性伝導のみを行う場合（潜在性副伝導路）は、洞調律時の心電図に早期興奮所見が現れない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "順行性AVRTは房室結節を順行性、副伝導路を逆行性に伝導する整った狭いQRSの頻拍である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "逆行性AVRTは副伝導路を順行性に伝導する整った幅広いQRSの頻拍で、心室頻拍と鑑別を要する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "pre-excited AFは幅が不揃いの幅広いQRSが不規則に出現する頻拍で、副伝導路を介した心房細動の伝導による。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "risk-stratification",
+      "title": "リスク層別化",
+      "statements": [
+        {
+          "id": "C21",
+          "text": "高リスクの電気生理学的特徴は、心房細動中の最短pre-excited RR間隔（SPERRI）250ms以下、副伝導路の有効不応期250ms以下、複数の副伝導路、AVRTの誘発可能性である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "運動負荷試験や携帯心電図で、速い心拍数で早期興奮が突然消失すれば低リスクの副伝導路を示唆する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "無症候性WPWパターンでは、電気生理学的検査によるリスク層別化が推奨され、競技者や高リスク職種ではアブレーションが検討される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "acute-treatment",
+      "title": "急性期治療",
+      "statements": [
+        {
+          "id": "C24",
+          "text": "血行動態が不安定な頻脈（低血圧、意識障害、ショック徴候、胸痛、急性心不全を伴うもの）では、同期式電気的カルディオバージョンを行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "pre-excited AFでは房室結節遮断薬（アデノシン、ベラパミル、ジルチアゼム、β遮断薬、ジギタリス）を避けること。これらは副伝導路伝導を促進し心室細動を誘発しうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "pre-excited AFでは静注アミオダロンは推奨されず、副伝導路伝導の亢進と心室細動の報告がある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "血行動態が安定したpre-excited AFでは、静注イブチリドまたはプロカインアミドによる薬理学的カルディオバージョンが選択肢となる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "順行性AVRTで血行動態が安定している場合は、迷走神経刺激手技、アデノシン、β遮断薬、カルシウム拮抗薬が用いられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "definitive-treatment",
+      "title": "根治治療・カテーテルアブレーション",
+      "statements": [
+        {
+          "id": "C29",
+          "text": "症候性・反復性のAVRTまたはpre-excited AFに対する第一選択の治療は、副伝導路のカテーテルアブレーションである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "カテーテルアブレーションは高い急性成功率と低い合併症率を示し、根治が期待できる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "アブレーションの主な合併症は心タンポナーデ（0.13〜1.1%）と、中隔副伝導路での完全房室ブロック（0.17〜2.7%）である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "アブレーションが望ましくない、または実施できない場合は、フレカイニド・プロパフェノンなどの抗不整脈薬が選択肢となる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "chronic-therapy",
+      "title": "慢性期・薬物治療",
+      "statements": [
+        {
+          "id": "C33",
+          "text": "ジギタリスは房室結節遮断薬であり、WPW症候群に合併した心房細動では副伝導路伝導を促進し心室細動の危険があるため用いない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C34",
+          "text": "植込み型除細動器はWPW症候群の標準治療ではなく、副伝導路のアブレーションが根治治療として推奨される。植込み型除細動器は心室細動の既往などで別途適応がある場合に検討される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C35",
+          "text": "両室ペーシングによる心臓再同期療法は、心不全で左室駆出率が低下し幅広いQRSを伴う場合の治療であり、WPW症候群そのものの治療ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "WPWパターンは洞調律心電図に短いPR間隔・デルタ波・幅広いQRSを認めるのみで症状がない状態であり、WPW症候群は同じ心電図所見に頻脈性不整脈による症状を伴うものである。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "WPW症候群 vs WPWパターン"
+    },
+    {
+      "points": "順行性AVRTは房室結節を順行性、副伝導路を逆行性に伝導する整った狭いQRSの頻拍である。逆行性AVRTは副伝導路を順行性に伝導する整った幅広いQRSの頻拍であり、心室頻拍と鑑別を要する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "順行性AVRT vs 逆行性AVRT"
+    },
+    {
+      "points": "pre-excited AFは幅の不揃いな幅広いQRSが不規則に出現する頻拍で、房室結節遮断薬は禁忌である。順行性AVRTは整った狭いQRSの頻拍で、房室結節遮断薬が有効である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "pre-excited AF vs 順行性AVRT"
+    },
+    {
+      "points": "pre-excited AFと心室頻拍はともに幅広いQRSの頻拍だが、pre-excited AFは不規則でQRS幅が不揃いであるのに対し、心室頻拍は通常は整った頻拍である。診断に迷う場合は心室頻拍として扱う。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "pre-excited AF vs 心室頻拍"
+    },
+    {
+      "points": "顕性副伝導路は順行性伝導を行い、洞調律時にデルタ波を示す。潜在性副伝導路は逆行性伝導のみを行い、洞調律時の心電図は正常である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "顕性副伝導路 vs 潜在性副伝導路"
+    },
+    {
+      "points": "AVNRTは房室結節内のリエントリーによる発作性上室頻拍で、デルタ波を伴わない。WPW症候群のAVRTは副伝導路を含む回路による頻拍で、洞調律時に早期興奮所見を伴うことが多い。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "WPW症候群 vs AVNRT"
+    },
+    {
+      "points": "低血圧、意識障害、ショック徴候、胸痛、急性心不全を伴う不安定な頻脈では即時の同期式カルディオバージョンを行う。血行動態が安定した頻脈では薬物治療を検討できる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "不安定な頻脈 vs 安定した頻脈"
+    },
+    {
+      "points": "β遮断薬・ベラパミル・ジギタリスは順行性AVRTでは房室結節を遮断して有効だが、pre-excited AFでは副伝導路伝導を促進して心室細動を誘発しうるため禁忌である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "房室結節遮断薬の順行性AVRTでの使用 vs pre-excited AFでの使用"
+    },
+    {
+      "points": "カテーテルアブレーションは副伝導路を離断する根治治療で、症候性WPW症候群の第一選択である。薬物治療はアブレーションができない場合や希望しない場合の代替である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "カテーテルアブレーション vs 薬物治療"
+    },
+    {
+      "points": "カテーテルアブレーションは不整脈の原因である副伝導路を除去する根治治療である。植込み型除細動器は不整脈を止める治療ではなく、WPW症候群の第一選択ではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "カテーテルアブレーション vs 植込み型除細動器"
+    },
+    {
+      "points": "カテーテルアブレーションは副伝導路の離断を目的とする。両室ペーシングによる心臓再同期療法は左室駆出率が低下した心不全に対する両室ペーシングであり、適応が異なる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ],
+      "topic": "カテーテルアブレーション vs 心臓再同期療法"
+    },
+    {
+      "points": "無症候性WPWパターンは多くが経過観察でよいが、高リスク所見があればリスク層別化とアブレーションを検討する。症候性WPW症候群ではカテーテルアブレーションが第一選択である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "無症候性WPWパターン vs 症候性WPW症候群"
+    },
+    {
+      "points": "pre-excited AFでは、イブチリドやプロカインアミドは副伝導路伝導に作用して推奨される。一方、アミオダロンは副伝導路伝導の亢進と心室細動の報告があり推奨されない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "イブチリド・プロカインアミド vs アミオダロン（pre-excited AF）"
+    },
+    {
+      "points": "高リスクの副伝導路はSPERRI 250ms以下、副伝導路の有効不応期250ms以下、複数の副伝導路、AVRTの誘発可能性で特徴づけられる。運動負荷で早期興奮が突然消失する副伝導路は低リスクを示唆する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "高リスク副伝導路 vs 低リスク副伝導路"
+    }
+  ],
+  "eraConsiderations": [
+    "第111回（2017年）出題時は、2015年ACC/AHA/HRS上室頻拍ガイドラインが最新の国際ガイドラインであり、pre-excited AFでの房室結節遮断薬の回避と不安定例でのカルディオバージョンが推奨されていた。",
+    "第113回（2019年2月）出題時は、2019年ESC上室頻拍ガイドラインはまだ公表前（2019年8月公表）であり、2015年ACC/AHA/HRSガイドラインが基準であったが、カテーテルアブレーションが第一選択である点は両ガイドラインで共通している。",
+    "日本ではJCS/JHRS 2019年不整脈非薬物治療ガイドライン（2021年公表）で副伝導路のアブレーション成功率とCRT・ICDの適応が整理されている。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "2019 ESC Guidelines for the management of patients with supraventricular tachycardia",
+      "url": "https://academic.oup.com/eurheartj/article/41/5/655/5556821",
+      "publisher": "European Society of Cardiology, European Heart Journal",
+      "kind": "guideline",
+      "points": "WPW症候群とWPWパターンの定義、副伝導路の非減衰性伝導、デルタ波・短いPR間隔・幅広いQRS、AVRTの頻度（約80%）と心房細動（20〜30%）、心停止・心室細動リスク2.4/1,000人年、SPERRI≦250ms・副伝導路不応期≦250msなどの高リスク特徴、pre-excited AFでの房室結節遮断薬の回避とアミオダロンの非推奨、イブチリド・プロカインアミドの選択肢、カテーテルアブレーションの第一選択と合併症率（心タンポナーデ0.13〜1.1%、完全房室ブロック0.17〜2.7%）を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "2015 ACC/AHA/HRS Guideline for the Management of Adult Patients With Supraventricular Tachycardia",
+      "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000000311",
+      "publisher": "American College of Cardiology / American Heart Association / Heart Rhythm Society, Circulation",
+      "kind": "guideline",
+      "points": "症候性副伝導路に対するカテーテルアブレーションの第一選択、無症候性WPWパターンの電気生理学的検査と高リスク副伝導路・アブレーションの推奨、pre-excited AFでの房室結節遮断薬の回避、安定例でのプロカインアミド・イブチリド、順行性AVRTでの迷走神経刺激・アデノシン・β遮断薬・カルシウム拮抗薬、フレカイニド・プロパフェノンの慢性期選択肢を支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Wolff-Parkinson-White Syndrome",
+      "url": "https://www.statpearls.com/ArticleLibrary/viewarticle/31383",
+      "publisher": "StatPearls, NCBI Bookshelf",
+      "kind": "review",
+      "points": "WPW症候群の定義とデルタ波・短いPR間隔（120ms未満）・幅広いQRS（120ms超）、有病率0.1〜0.3%、副伝導路の非減衰性伝導と心室細動への移行機序、症状（動悸・失神・突然死）、潜在性副伝導路、運動負荷での早期興奮消失による低リスク評価、不安定な頻脈での同期式カルディオバージョン、pre-excited AFでの房室結節遮断薬禁忌とアミオダロンの危険性、カテーテルアブレーションの根治性と高成功率を支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11095842/",
+      "publisher": "American College of Cardiology / American Heart Association / American College of Clinical Pharmacy / Heart Rhythm Society, Circulation",
+      "kind": "guideline",
+      "points": "pre-excited AF（副伝導路を介した順行性伝導を伴う心房細動）での房室結節遮断薬（ベラパミル、ジルチアゼム、アミオダロン、ジギタリス、アデノシン、β遮断薬）の禁忌、不安定例での電気的カルディオバージョン、安定例での静注イブチリド・プロカインアミド、副伝導路のカテーテルアブレーションの推奨を支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "JCS/JHRS 2019 Guideline on Non-Pharmacotherapy of Cardiac Arrhythmias",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8339126/",
+      "publisher": "Japanese Circulation Society / Japanese Heart Rhythm Society, Journal of Arrhythmia",
+      "kind": "guideline",
+      "points": "副伝導路に対するカテーテルアブレーションの推奨と成功率、心臓再同期療法（CRT）の適応（左室収縮機能低下と幅広いQRSを伴う心不全）、植込み型除細動器（ICD）の適応を支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "2017 AHA/ACC/HRS Guideline for Management of Patients With Ventricular Arrhythmias and the Prevention of Sudden Cardiac Death",
+      "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000000549",
+      "publisher": "American College of Cardiology / American Heart Association / Heart Rhythm Society, Circulation",
+      "kind": "guideline",
+      "points": "心室性不整脈と突然死予防における植込み型除細動器の適応原則（1年以上の有意義な生存が期待できることが条件、可逆的原因による不整脈への適応の限定）、カテーテルアブレーションの位置づけを支持する。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Wolff-Parkinson-White syndrome",
+      "url": "https://medlineplus.gov/download/genetics/condition/wolff-parkinson-white-syndrome.pdf",
+      "publisher": "MedlinePlus Genetics, U.S. National Library of Medicine",
+      "kind": "official",
+      "points": "WPW症候群が先天性の副伝導路によるものであること、最も多い合併心奇形がEbstein奇形であること、一部でPRKAG2遺伝子変異が関与すること、最も多い不整脈が発作性上室頻拍であること、有病率が1,000人に1〜3人であることを支持する。"
+    },
+    {
+      "id": "SRC8",
+      "title": "A Pragmatic Approach to the Asymptomatic Patient with a WPW Pattern ECG: Based on the Latest Evidence",
+      "url": "https://www.jstage.jst.go.jp/article/jspccs/37/3/37_2020-0033/_article/-char/en",
+      "publisher": "Japanese Society of Pediatric Cardiology and Cardiac Surgery",
+      "kind": "review",
+      "points": "無症候性WPWパターンでの器質的心疾患の評価と副伝導路の鑑別、非侵襲的リスク層別化（運動負荷試験・携帯心電図）、カテーテルアブレーションの適応判断におけるリスクとベネフィットの衡量を支持する。"
+    }
+  ],
+  "researchedBy": "Muse survey (wave50)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

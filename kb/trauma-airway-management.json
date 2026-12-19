@@ -1,0 +1,505 @@
+{
+  "conceptId": "trauma-airway-management",
+  "nameJa": "外傷患者の気道管理",
+  "nameEn": "Trauma airway management",
+  "questionIds": [
+    "medical-118-B-043"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・原則",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "外傷の一次調査はABCDEの順に行い、気道（A）は最初に評価し、生命を脅かす問題が見つかればその場で対処する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "確定的気道とは、カフ付き気管チューブが気管内に留置され固定された状態をいい、誤嚥防止と確実な換気が可能になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "意識障害のある外傷患者では頸椎損傷を想定し、すべての気道操作は頸椎の用手軸上固定と併せて行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "話すことができる患者は気道が開通し脳灌流が保たれていることを示すが、話せない・声が出ないことは気道閉塞や意識障害を示唆する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "JATEC改訂第6版は日本の外傷初期診療の標準ガイドラインである。気道管理の具体的な記載内容は本文を直接確認できていない[?]。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "indication",
+      "title": "挿管の適応",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "EASTガイドラインのLevel 1推奨では、気道閉塞、低換気、酸素投与下でも持続する低酸素血症、GCS 8以下の重度意識障害、重度出血性ショック、心停止が緊急気管挿管の適応である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "GCS 8以下では気道防御反射が失われ誤嚥の危険があるため、予防的・確定的気道確保が必要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "意識低下で舌根が沈下し、いびき様呼吸を呈する場合は上気道閉塞があり、顎先挙上や口腔咽頭エアウェイなどの一時的な気道確保と確定的気道の検討が必要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "EASTガイドラインのLevel 3推奨では、気道閉塞を来しうる顔面・頸部損傷やGCS 9〜12の中等度意識障害も挿管を考慮する状況とされる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "重症頭部外傷では低酸素血症と低血圧が二次性脳損傷を悪化させるため、早期の気道確保と酸素化の維持が重要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "挿管の判断は酸素化・換気の必要性、受傷機転、予測される手術の必要性、病態の進行を総合して行う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "title": "頸椎保護と挿管手技",
+      "statements": [
+        {
+          "id": "C12",
+          "text": "外傷患者の挿管は迅速導入（RSI）が標準であり、頸椎の用手軸上固定を維持したまま行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "RSIでは挿管前にLEMONなどの構造化された気道評価を行い、困難が予測される場合は筋弛緩薬の使用に注意し、外科的気道確保を含む救済器具を直ちに使用できる状態にする。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "頸椎損傷が疑われる場合、下顎挙上ではなく頸部を伸展させない顎先挙上を優先する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "EASTガイドラインはRSIの筋弛緩薬としてサクシニルコリンを推奨し、導入薬に特定の第一選択はないとしている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "挿管前に十分な前酸素化を行い、挿管後はカプノグラフィで気管内留置を確認する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "ビデオ喉頭鏡や声門上器具などの気道補助具は挿管成功を助け、特定の患者群では好まれることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "経鼻挿管は無呼吸患者では禁忌であり、顔面骨折がある場合も避けるべきとされる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "口腔咽頭エアウェイは意識がなく咽頭反射のない患者にのみ用い、咽頭反射がある患者では嘔吐や喉頭痙攣を誘発しうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "rescue",
+      "title": "困難気道と外科的気道",
+      "statements": [
+        {
+          "id": "C20",
+          "text": "挿管に失敗した場合は声門上器具で酸素化を維持しながら次の方針を検討し、第2世代の声門上器具が推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "挿管も声門上器具も失敗し、マスク換気もできない場合は、直ちに輪状甲状膜切開を行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "救済の輪状甲状膜切開ではメスによる外科的手法が推奨され、輪状甲状膜の同定には喉頭の触診が用いられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "気道確保の試行回数は最小限にとどめ、同一器具での繰り返し試行は気道損傷と低酸素血症を悪化させる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "困難気道が予測され、マスク換気困難・誤嚥リスク・短時間の無呼吸への不耐・緊急侵襲的気道確保の困難のいずれかがある場合は、覚醒下挿管を考慮する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "management",
+      "title": "頭部外傷と二次性脳損傷",
+      "statements": [
+        {
+          "id": "C25",
+          "text": "重症頭部外傷では収縮期血圧100 mmHg未満を避け、頭蓋内圧は22 mmHg未満、脳灌流圧は60〜70 mmHgを目標とする。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "予防的な過換気は脳血管を収縮させ脳血流を低下させるため行わず、PaCO2は35〜40 mmHgを目標とする。急性ヘルニアの一時的な対処としてのみ短時間の過換気を用いる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "低酸素血症は重症頭部外傷の転帰を悪化させるため避け、SpO2は90%以上を維持する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "脳室ドレナージによる脳脊髄液排液は頭蓋内圧亢進に対する治療選択肢の一つだが、一次調査の段階で優先される手技ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "瞳孔不同と対側片麻痺、意識レベルの急速な低下は、拡大する頭蓋内血腫による脳ヘルニアの進行を示唆する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "case-application",
+      "title": "本症例の判断",
+      "statements": [
+        {
+          "id": "C30",
+          "text": "本症例はGCS 14から30分でGCS 8へ低下し、舌根沈下といびき様呼吸、酸素投与下でSpO2 93%を呈しており、気道閉塞と気道防御能の喪失があるため、気管挿管が最優先の対応である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "本症例では呼吸音に左右差がなくFASTも陰性で、緊張性気胸を示唆する所見がないため、胸腔穿刺は優先されない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "本症例は心拍数80/分・整で徐脈や血行動態不安定はなく、緊急ペーシングの適応となる症候性徐脈は存在しないため、ペーシングは優先されない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "脳室ドレナージは頭蓋内圧管理の治療であり、気道が確保されていない段階で先に行う手技ではなく、CTによる診断と脳神経外科の判断を要する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C34",
+          "text": "中心静脈カテーテル留置は循環管理の手段だが、一次調査では太い末梢静脈路の確保が先行し、気道確保より優先されることはない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "気管挿管はカフ付きチューブを気管内に留置する確定的気道で、誤嚥防止と確実な換気が可能になる。声門上器具は挿管失敗時の酸素化維持のための一時的な救済手段で、確定的気道の代わりにはならない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "気管挿管 vs 声門上器具"
+    },
+    {
+      "points": "気管挿管は外傷患者の気道確保の第一選択である。輪状甲状膜切開は挿管も声門上器具も失敗しマスク換気もできない場合の最終的な救済手技で、第一選択として行うものではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "気管挿管 vs 輪状甲状膜切開（外科的気道）"
+    },
+    {
+      "points": "迅速導入（RSI）は外傷患者の挿管の標準的方法で、誤嚥防止と迅速な気道確保を目的とする。覚醒下挿管は困難気道が予測され、マスク換気困難・誤嚥リスク・無呼吸不耐・緊急侵襲的気道確保の困難がある場合に検討される。",
+      "sourceIds": [
+        "SRC1",
+        "SRC7"
+      ],
+      "topic": "迅速導入（RSI） vs 覚醒下挿管"
+    },
+    {
+      "points": "顎先挙上（jaw thrust）は頸部を伸展させずに下顎を前方へ出す手技で、頸椎損傷が疑われる外傷患者で優先される。下顎挙上（chin lift）は頸椎損傷の心配がない場合に用いる。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "顎先挙上 vs 下顎挙上"
+    },
+    {
+      "points": "経口挿管は外傷患者で最も多く用いられる経路である。経鼻挿管は無呼吸患者では禁忌で、顔面骨折がある場合も避けるべきとされる。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "経口挿管 vs 経鼻挿管"
+    },
+    {
+      "points": "GCS 8以下はEASTガイドラインのLevel 1適応で、気道防御能の喪失として確定的気道確保が必要である。GCS 9〜12の中等度意識障害はLevel 3の考慮事項で、経過や他の所見と合わせて判断する。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "GCS 8以下 vs GCS 9〜12での挿管判断"
+    },
+    {
+      "points": "一次調査はABCDEの順に行い、気道（A）が呼吸（B）より先に評価・対処される。胸腔穿刺は緊張性気胸など呼吸の問題に対する手技で、気道が確保されていない段階で優先されることはない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "気道確保 vs 胸腔穿刺"
+    },
+    {
+      "points": "脳室ドレナージは頭蓋内圧亢進に対する治療で、CTによる診断と脳神経外科の判断を要する。一次調査の段階では気道確保が先行し、ドレナージが気道より優先されることはない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "気道確保 vs 脳室ドレナージ"
+    },
+    {
+      "points": "中心静脈カテーテル留置は循環管理の手段だが、一次調査では太い末梢静脈路の確保が先行する。気道が脅かされている患者では、中心静脈路より気管挿管が優先される。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "気道確保 vs 中心静脈カテーテル留置"
+    },
+    {
+      "points": "緊急ペーシングは症候性徐脈で血行動態が不安定な場合の治療である。心拍数80/分・整で血圧も保たれている患者には適応がなく、気道確保の代わりにはならない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC8"
+      ],
+      "topic": "気道確保 vs 緊急ペーシング"
+    },
+    {
+      "points": "予防的な過換気は脳血管収縮により脳血流を低下させ、重症頭部外傷の転帰を悪化させるため行わない。PaCO2は35〜40 mmHgを目標とし、過換気は急性ヘルニアの一時的な対処としてのみ短時間用いる。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "予防的過換気 vs 正常換気（PaCO2 35〜40 mmHg）"
+    },
+    {
+      "points": "低酸素血症と低血圧は二次性脳損傷の主因であり、気道確保・酸素化・血圧維持による予防が最優先である。頭蓋内圧治療（脳脊髄液排液・浸透圧療法など）は二次性脳損傷の予防がなされたうえでの次の段階である。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "二次性脳損傷の予防 vs 頭蓋内圧治療"
+    },
+    {
+      "points": "舌根沈下によるいびき様呼吸は、意識低下に伴う上気道の閉塞を示す。喘鳴（stridor）は喉頭・気管レベルの狭窄を示唆し、閉塞の部位と対応が異なる。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "舌根沈下・いびき様呼吸 vs 喘鳴"
+    },
+    {
+      "points": "挿管後の気管内留置の確認はカプノグラフィが最も確実で、聴診のみでは食道挿管を見逃しうる。カプノグラムの確認は挿管直後の必須の手順である。",
+      "sourceIds": [
+        "SRC7"
+      ],
+      "topic": "カプノグラフィ vs 聴診のみによる挿管確認"
+    }
+  ],
+  "eraConsiderations": [
+    "第118回（2024年）出題時と現在で、GCS 8以下の挿管適応、RSI、頸椎保護を伴う気道確保という基本は変わっていない。EASTガイドラインは2012年版が最新、ATLSは第10版（2018年）が長く標準であった。ATLS第11版が2025年に刊行されたとの二次情報があるが、版の詳細と気道管理の記載の変更点は直接確認できていない[?]。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Emergency tracheal intubation immediately following traumatic injury: an Eastern Association for the Surgery of Trauma practice management guideline",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23114490/",
+      "publisher": "Eastern Association for the Surgery of Trauma (Mayglothling J et al., 2012)",
+      "kind": "guideline",
+      "points": "Level 1適応（気道閉塞・低換気・持続する低酸素血症・GCS 8以下・重度出血性ショック・心停止）、Level 3適応（顔面・頸部損傷、GCS 9-12）、LEMONによる構造化評価、RSIが推奨方法でサクシニルコリンが推奨される筋弛緩薬、ビデオ喉頭鏡・声門上器具の有用性"
+    },
+    {
+      "id": "SRC2",
+      "title": "ATLS Student Course Manual, 10th Edition",
+      "url": "https://store.facs.org/atls-student-course-manual-10th-edition",
+      "publisher": "American College of Surgeons",
+      "kind": "society",
+      "points": "ABCDE一次調査、気道確保が最優先、GCS 8以下で確定的気道、頸椎保護と用手軸上固定、顎先挙上、経鼻挿管は無呼吸患者で禁忌、太い末梢静脈路の確保"
+    },
+    {
+      "id": "SRC3",
+      "title": "Guidelines for the management of severe traumatic brain injury, Fourth Edition",
+      "url": "https://doi.org/10.1227/NEU.0000000000001432",
+      "publisher": "Brain Trauma Foundation (Carney N et al., 2017)",
+      "kind": "guideline",
+      "points": "重症頭部外傷の定義（GCS 3-8）、低酸素血症・低血圧の回避、収縮期血圧100 mmHg未満の回避（50-69歳）、ICP 22 mmHg未満、CPP 60-70 mmHg、予防的過換気の回避とPaCO2 35-40 mmHg、脳脊髄液排液による頭蓋内圧管理"
+    },
+    {
+      "id": "SRC4",
+      "title": "Difficult Airway Society 2015 guidelines for management of unanticipated difficult intubation in adults",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26556848/?dopt=Abstract",
+      "publisher": "Difficult Airway Society (Frerk C et al., 2015)",
+      "kind": "guideline",
+      "points": "挿管失敗時の声門上器具による酸素化維持、第2世代声門上器具の推奨、挿管・声門上器具の両方失敗かつマスク換気不能時の直ちの輪状甲状膜切開、メスによる外科的手法の推奨、試行回数の最小化"
+    },
+    {
+      "id": "SRC5",
+      "title": "JSA airway management guideline 2014: to improve the safety of induction of anesthesia",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24989448/",
+      "publisher": "Japanese Society of Anesthesiologists",
+      "kind": "guideline",
+      "points": "麻酔導入時の酸素化維持を最優先とする気道管理、気道確保困難時のアルゴリズム、同一器具での3回以上の繰り返し試行の回避、声門上器具・外科的気道確保を含む救済戦略"
+    },
+    {
+      "id": "SRC6",
+      "title": "外傷初期診療ガイドライン：JATEC 改訂第6版",
+      "url": "https://ci.nii.ac.jp/ncid/BC05829026",
+      "publisher": "日本外傷学会・日本救急医学会監修、へるす出版、2021年2月",
+      "kind": "guideline",
+      "points": "日本の外傷初期診療の標準ガイドライン（書誌情報をCiNii Booksで確認）。本KBでは書誌情報のみ確認し、気道管理の具体的な記載内容は直接確認できていない"
+    },
+    {
+      "id": "SRC7",
+      "title": "Anesthesia Patient Safety Foundation Update: 2022 American Society of Anesthesiologists Practice Guidelines for Management of the Difficult Airway",
+      "url": "https://www.apsf.org/article/anesthesia-patient-safety-foundation-update-2022-american-society-of-anesthesiologists-practice-guidelines-for-management-of-the-difficult-airway/",
+      "publisher": "Anesthesia Patient Safety Foundation (2022 American Society of Anesthesiologists Practice Guidelines for Management of the Difficult Airway)",
+      "kind": "society",
+      "points": "2022年版ASA困難気道ガイドラインの解説、覚醒下挿管の適応（マスク換気困難・誤嚥リスク・無呼吸不耐・緊急侵襲的気道確保の困難）、カプノグラフィによる挿管確認、ビデオ喉頭鏡の位置づけ"
+    },
+    {
+      "id": "SRC8",
+      "title": "Transcutaneous and transvenous pacing",
+      "url": "https://www.ecgwaves.com/articles/transcutaneous-and-transvenous-pacing",
+      "publisher": "ECG Waves (AHA 2020 ACLS bradycardia algorithm の解説)",
+      "kind": "reference",
+      "points": "症候性徐脈の定義（低灌流を伴う徐脈、通常は心拍数50/分未満）、アトロピン無効時の経皮ペーシング、ペーシング開始速度60-80/分、機械的捕捉の確認"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

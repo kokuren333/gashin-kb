@@ -1,0 +1,522 @@
+{
+  "conceptId": "wound-care-and-suture-management",
+  "nameJa": "創傷ケアと縫合管理",
+  "nameEn": "Wound Care and Suture Management",
+  "questionIds": [
+    "medical-115-F-019",
+    "medical-118-B-036"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・創傷治癒の基本",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "創傷治癒は、止血期・炎症期・増殖期・再構築期の4つの重なり合う相からなる動的な過程である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "一次治癒は創縁を直接寄せて閉鎖する方法で、治癒が最も速く、瘢痕も小さい。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "二次治癒は創を開放したまま肉芽形成と上皮化を待つ方法で、感染創や組織欠損の大きい創に用いる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "遅延一次治癒は、数日間の開放管理の後に感染がないことを確認してから縫合する方法である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "縫合で閉鎖された創は12〜24時間で水や細菌に対する有効な防御バリアを形成し、5日ほどで正常な表皮に近づく。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "technique",
+      "title": "創傷の評価",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "創傷処置では、まず止血を行い、次に深部構造の損傷と異物の有無を評価する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "活動性の出血がある創は、評価に先立って直接圧迫と挙上で止血する。止血器具による血管の把持は、隣接する神経を損傷するおそれがあるため一般に避ける。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "神経損傷は創より末梢の感覚・運動異常で疑い、軽い触覚と運動機能を調べる。手指では二点識別覚が有用である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "腱損傷は安静時の変形や可動域を通じた機能検査で評価し、麻酔前に記録する。麻酔後は神経・腱の機能評価ができなくなるためである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "創の深さ・方向・受傷機転から、血管・神経・腱・骨・関節・体腔臓器の損傷を想定して確認する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "ガラス片などX線不透過性の異物が疑われる場合はX線検査を行い、木片などX線透過性の異物には超音波検査を検討する。視診・触診だけでは小さな異物を見逃しやすい。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "technique",
+      "title": "異物・壊死組織・洗浄",
+      "statements": [
+        {
+          "id": "C12",
+          "text": "創内の異物は除去する。残存した異物は感染・疼痛・治癒遅延の原因となる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "創は生理食塩水や飲用可能な水で十分に洗浄し、汚染物と細菌を除去する。洗浄は感染予防に最も重要な処置の一つである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "黒色壊死組織は温存せず、デブリードマンで除去する。壊死組織は細菌の栄養源となり、血管新生・肉芽形成・上皮化を妨げる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "乾燥して安定した痂皮で感染徴候がない場合（踵部など）は、デブリードマンを控えて経過観察する場合がある。ただしこれは例外であり、湿った壊死組織や感染を伴う壊死組織は除去の対象である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "創傷のデブリードマンには鋭的・外科的、自己融解、酵素的、機械的、生物学的方法があり、感染や広範な壊死には外科的デブリードマンが選択される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "破傷風予防として、創傷の種類とワクチン接種歴に応じてトキソイド接種や破傷風免疫グロブリンの投与を検討する。汚染創では接種歴が不明・不完全な場合にワクチンと免疫グロブリンの両方が必要となる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "management",
+      "title": "一期的縫合と閉鎖の判断",
+      "statements": [
+        {
+          "id": "C18",
+          "text": "非感染創・清潔な新鮮創は一期的に縫合するのが原則である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "感染徴候のある創、高度に汚染された創、壊死組織や異物が残存する創は一期的に縫合しない。感染への懸念が一期的縫合を控える主な理由である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "一期的縫合の可否は受傷からの経過時間だけで決めず、汚染の程度、部位と血流、組織の viability で判断する。血流の豊富な顔面・頭部は体幹・四肢より遅い時期の縫合も可能である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "汚染創では数日間の開放管理の後に感染がないことを確認してから遅延一次縫合を行う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "縫合は創縁を緊張なく寄せ、間隔をあけて行う。緊張のかかった縫合は血流障害・創離開・幅広い瘢痕の原因となる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "management",
+      "title": "熱傷",
+      "statements": [
+        {
+          "id": "C23",
+          "text": "III度熱傷は表皮・真皮全層の損傷で、皮膚は白色〜褐色・乾燥・革様となり、神経終末の破壊により無痛であることが多い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "III度熱傷では上皮の幹細胞が失われて自然な再上皮化が期待できないため、壊死組織の切除と植皮による閉鎖が原則である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "深達性II度熱傷でも治癒に3週間以上かかる場合は、感染・肥厚性瘢痕の危険から植皮が検討される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "浅達性II度熱傷は通常2〜3週間で自然治癒し、植皮は要しない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "management",
+      "title": "縫合後の管理",
+      "statements": [
+        {
+          "id": "C27",
+          "text": "縫合した創は、術後早期から水で洗っても感染率は上がらないことがランダム化比較試験で示されており、自宅での洗顔は差し支えない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "顔面の縫合糸は通常3〜5日で抜糸し、頭皮・体幹は7〜10日、四肢は10〜14日が目安である。早期の抜糸は縫合痕の残存を減らす。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "抜糸は外来で施行できる簡便な処置であり、入院を要しない。抜糸時は創を清拭した後、皮膚に入る側で糸を切って引き抜く。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "縫合後の疼痛には鎮痛薬の服用が認められる。頭部外傷後の頭痛にはアセトアミノフェンが用いられ、アスピリンやイブプロフェンなどの抗炎症薬は医師の指示がない限り避ける。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "枕の使用を禁じる指導は一般的ではなく、就寝時の体位に特別な制限はない [?]。頭部をやや高く保つことは腫脹の軽減に役立つ場合がある [?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "頭部外傷後に吐き気・嘔吐が出現した場合は、翌日まで待たずに速やかに医療機関を受診する。嘔吐は頭蓋内損傷の危険因子であり、受診の目安となる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9",
+            "SRC12"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "黒色壊死組織は温存せず、デブリードマンで除去する。壊死組織は細菌の栄養源となり、血管新生・肉芽形成・上皮化を妨げるため、温存すると感染と治癒遅延を招く。",
+      "sourceIds": [
+        "SRC1",
+        "SRC10"
+      ],
+      "topic": "黒色壊死：温存 vs デブリードマンで除去"
+    },
+    {
+      "points": "非感染の清潔な新鮮創は一期的に縫合する。感染・高度汚染・壊死組織や異物が残存する創は一期的に縫合せず、開放管理または遅延一次縫合とする。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "一期縫合 vs 開放管理・遅延一次縫合"
+    },
+    {
+      "points": "一期的縫合の可否は受傷からの経過時間だけで決めない。汚染の程度、部位と血流、組織の viability で判断し、血流の豊富な顔面・頭部は体幹・四肢より遅い時期の縫合も可能である。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "閉鎖判断：経過時間 vs 汚染・部位・組織 viability"
+    },
+    {
+      "points": "III度熱傷では表皮・真皮全層が失われ自然な再上皮化が期待できないため、壊死組織の切除と植皮による閉鎖が原則である。小範囲では周囲からの上皮化を待つ選択肢もあるが、広範囲では植皮が必要である。",
+      "sourceIds": [
+        "SRC4",
+        "SRC6"
+      ],
+      "topic": "III度熱傷：植皮が原則 vs 小範囲では上皮化待ちも可"
+    },
+    {
+      "points": "創は生理食塩水や飲用可能な水で十分に洗浄して汚染物と細菌を除去する。洗浄は感染予防に最も重要な処置の一つであり、乾燥させたまま放置するのではない。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "創洗浄：十分に洗う vs 乾燥させたまま"
+    },
+    {
+      "points": "縫合した創は術後早期から水で洗っても感染率は上がらないことがランダム化比較試験で示されており、自宅での洗顔は差し支えない。縫合創を濡らしてはいけないという指導は根拠がない。",
+      "sourceIds": [
+        "SRC7",
+        "SRC8"
+      ],
+      "topic": "縫合後の洗顔：洗ってよい vs 濡らしてはいけない"
+    },
+    {
+      "points": "抜糸は外来で施行できる簡便な処置であり、入院を要しない。顔面の抜糸は通常3〜5日、頭皮・体幹は7〜10日、四肢は10〜14日が目安である。",
+      "sourceIds": [
+        "SRC11"
+      ],
+      "topic": "抜糸：外来 vs 入院"
+    },
+    {
+      "points": "抜糸時期は部位で異なり、顔面は血流が豊富で治癒が速いため3〜5日と早い。体幹・四肢は7〜14日と長く、関節部ではさらに長い。",
+      "sourceIds": [
+        "SRC11"
+      ],
+      "topic": "抜糸時期：顔面3〜5日 vs 体幹・四肢7〜14日"
+    },
+    {
+      "points": "頭部外傷後の頭痛にはアセトアミノフェンの服用が認められる。一方、アスピリンやイブプロフェンなどの抗炎症薬は医師の指示がない限り避ける。鎮痛薬を一切服用してはいけないという指導は誤りである。",
+      "sourceIds": [
+        "SRC12"
+      ],
+      "topic": "鎮痛薬：アセトアミノフェンは可 vs NSAIDsは医師指示なしには避ける"
+    },
+    {
+      "points": "頭部外傷後に吐き気・嘔吐が出現した場合は、翌日まで待たずに速やかに医療機関を受診する。嘔吐は頭蓋内損傷の危険因子であり、受診の目安となる。",
+      "sourceIds": [
+        "SRC9",
+        "SRC12"
+      ],
+      "topic": "頭部外傷後の嘔吐：速やかに受診 vs 翌日まで待つ"
+    },
+    {
+      "points": "創内の異物は除去する。ガラス・金属などのX線不透過性の異物はX線検査で描出されるが、木片・プラスチックなどのX線透過性の異物には超音波検査やCTを検討する。",
+      "sourceIds": [
+        "SRC3",
+        "SRC10"
+      ],
+      "topic": "異物の画像検査：X線 vs 超音波・CT"
+    },
+    {
+      "points": "破傷風予防は創傷の種類と接種歴で対応が異なり、清潔な小創傷では最終接種から10年以上、汚染・深い創傷では5年以上で追加接種を検討する。接種歴が不明・不完全な場合はワクチンに加え、汚染創では破傷風免疫グロブリンも投与する。",
+      "sourceIds": [
+        "SRC10"
+      ],
+      "topic": "破傷風予防：清潔小創傷 vs 汚染・深い創傷"
+    },
+    {
+      "points": "枕の使用を禁じる指導は一般的ではなく、就寝時の体位に特別な制限はない。頭部をやや高く保つことは腫脹の軽減に役立つ場合がある。",
+      "sourceIds": [
+        "SRC12"
+      ],
+      "topic": "枕：使用制限なし vs 頭部挙上"
+    },
+    {
+      "points": "デブリードマンには外科的・鋭的、自己融解、酵素的、機械的、生物学的方法があり、感染や広範な壊死には外科的デブリードマンが選択される。乾燥して安定した痂皮で感染徴候がない場合（踵部など）は、デブリードマンを控えて経過観察する場合がある。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "デブリードマン：外科的 vs 保存的方法・温存"
+    }
+  ],
+  "eraConsiderations": [
+    "創傷処置・縫合管理の基本原則（異物除去、壊死組織のデブリードマン、非感染創の一期縫合、III度熱傷の植皮）は、第115回（2021年）から第118回（2024年）の出題期間を通じて変わっていない。",
+    "NICEの頭部外傷ガイドラインNG232（2023年）は、嘔吐を受診の危険因子としており、第118回の出題期間の基準と整合する。",
+    "CDCの破傷風創傷管理ガイダンスは2025年6月に更新されたが、創傷の洗浄・異物除去・壊死組織のデブリードマンと、接種歴に応じた予防接種の枠組みは従来と変わっていない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Wound Debridement",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK507882/",
+      "publisher": "StatPearls, NCBI Bookshelf",
+      "kind": "review",
+      "points": "壊死組織のデブリードマンの適応（感染源の除去、創床の準備、植皮前の準備）、乾燥した安定した痂皮ではデブリードマンを控える例外、デブリードマンの方法を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Physiology, Wound Healing",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK535406/",
+      "publisher": "StatPearls, NCBI Bookshelf",
+      "kind": "review",
+      "points": "創傷治癒の4相（止血・炎症・増殖・再構築）と各相の内容を支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Skin Lacerations",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/lacerations-and-abrasions/skin-lacerations",
+      "publisher": "MSD Manual Professional Edition",
+      "kind": "review",
+      "points": "裂傷の評価手順（止血、深部構造の損傷評価、異物の検出と除去）、神経・腱損傷の診察、異物の画像検査、一次治癒・遅延一次治癒・二次治癒、縫合創のバリア形成を支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Acute and Chronic Thermal Burn Evaluation and Management",
+      "url": "https://www.statpearls.com/articlelibrary/viewarticle/30048",
+      "publisher": "StatPearls",
+      "kind": "review",
+      "points": "III度熱傷の特徴（全層損傷、無痛、革様・乾燥）と、深達性II度・全層熱傷における外科的切除と分層植皮の適応、治癒に要する期間を支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Burn Debridement, Grafting, and Reconstruction",
+      "url": "https://www.statpearls.com/articlelibrary/viewarticle/18722",
+      "publisher": "StatPearls",
+      "kind": "review",
+      "points": "全層熱傷は切除すべきであり、早期切除・植皮が標準治療であること、深達性II度熱傷の植皮検討を支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "熱傷、肥厚性瘢痕・ケロイド",
+      "url": "https://www.yokohama-cu.ac.jp/fukuhp/section/depts/12_plastic_surgery.html",
+      "publisher": "横浜市立大学附属病院 形成外科",
+      "kind": "official",
+      "points": "III度熱傷の分類（皮膚が硬く黒色または黄白色、無痛）と、軟膏療法では皮膚の再生が得られず基本的には植皮術が必要であることを支持する。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Can sutures get wet? Prospective randomised controlled trial of wound management in general practice",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16636023/",
+      "publisher": "BMJ (PubMed)",
+      "kind": "primary",
+      "points": "縫合創を術後48時間以内に濡らしても感染率が上がらないこと（ランダム化比較試験、857例、湿潤群8.4% vs 乾燥群8.9%）を支持する。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Postoperative washing of sutured wounds",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5026691/",
+      "publisher": "Annals of Medicine and Surgery (PMC)",
+      "kind": "review",
+      "points": "縫合創を術後48時間以内に水道水で洗っても手術部位感染が増加しないという最良のエビデンスを支持する。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Head injury: assessment and early management (NG232)",
+      "url": "https://www.nice.org.uk/guidance/ng232/chapter/recommendations",
+      "publisher": "NICE",
+      "kind": "guideline",
+      "points": "頭部外傷後の嘔吐を受診・救急搬送の危険因子とすること、頭部外傷後の懸念があれば直ちに医療的助言を求めるべきことを支持する。"
+    },
+    {
+      "id": "SRC10",
+      "title": "Clinical Guidance for Wound Management to Prevent Tetanus",
+      "url": "https://www.cdc.gov/tetanus/hcp/clinical-guidance/index.html",
+      "publisher": "CDC",
+      "kind": "guideline",
+      "points": "創傷の洗浄、異物・汚染物の除去、壊死組織のデブリードマン、創傷の種類と接種歴に応じた破傷風予防接種・免疫グロブリンの適応を支持する。"
+    },
+    {
+      "id": "SRC11",
+      "title": "Management of wounds",
+      "url": "https://passport.world.rugby/player-welfare-medical/immediate-care-in-rugby/wound-care/management-of-wounds/",
+      "publisher": "World Rugby",
+      "kind": "guideline",
+      "points": "部位別の抜糸時期（顔面3〜5日、頭皮・体幹7〜10日、四肢・関節部7〜14日）と、抜糸の手技（滅菌ハサミまたは専用カッターで皮膚に入る側を切って引き抜く）を支持する。"
+    },
+    {
+      "id": "SRC12",
+      "title": "Head injury: suggested written discharge advice",
+      "url": "https://www.nice.org.uk/guidance/cg176/resources/head-injury-suggested-written-discharge-advice-pdf-191717245",
+      "publisher": "NICE",
+      "kind": "guideline",
+      "points": "頭部外傷後の退院時指導（アセトアミノフェンの使用可、アスピリン・抗炎症薬は医師の指示なしには避ける、嘔吐などの警告症状があれば直ちに受診）を支持する。"
+    }
+  ],
+  "researchedBy": "Muse survey (wave50)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

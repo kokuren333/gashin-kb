@@ -1,0 +1,538 @@
+{
+  "conceptId": "sarcoidosis-pulmonary-systemic",
+  "nameJa": "サルコイドーシス（肺・全身）",
+  "nameEn": "Sarcoidosis (pulmonary and systemic)",
+  "questionIds": [
+    "medical-115-D-058",
+    "medical-119-D-019"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "サルコイドーシスは原因不明の全身性肉芽腫性疾患であり、乾酪壊死を伴わない類上皮細胞肉芽腫が侵された臓器に形成される。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "肺とリンパ系が最も侵されやすいが、眼・皮膚・心臓・神経・肝臓・腎臓などほぼ全身の臓器が侵されうる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "診断は、適合する臨床像、非乾酪性肉芽腫の組織学的証明、他の肉芽腫性疾患の除外という3つの要素に基づいて行われる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "日本の診断基準では組織診断群と臨床診断群が定められており、臨床診断群では呼吸器・眼・心臓のうち2臓器以上に本症を強く示唆する所見があり、かつ特徴的検査所見5項目のうち2項目以上が陽性であることを要する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態生理",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "遺伝的に素因のある宿主が未同定の抗原に曝露されることで、活性化Tヘルパー細胞の集積と肉芽腫形成を来すと考えられている。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "肉芽腫内の活性化マクロファージは1,25-ジヒドロキシビタミンDを産生し、高カルシウム血症や高カルシウム尿症を来すことがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "心臓では肉芽腫性炎症とそれに続く線維化が刺激伝導系と心筋を障害し、房室ブロック、心室性不整脈、心不全を来す。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "肺では肉芽腫性炎症が持続すると線維化へ進展し、拘束性換気障害と拡散能低下を来す。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "疫学",
+      "statements": [
+        {
+          "id": "C9",
+          "text": "有病率は人口10万人あたり約4.7～64、発症率は年間10万人あたり約1.0～35.5と、地域・人種・性別によって大きく異なる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "好発年齢は20～40歳で女性にやや多く、北欧やアフリカ系アメリカ人で頻度が高く、日本では心臓病変と眼病変の頻度が比較的高い。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "日本ではサルコイドーシスは指定難病に指定されている。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症状・臓器病変",
+      "statements": [
+        {
+          "id": "C12",
+          "text": "肺病変では乾性咳嗽、労作時呼吸困難、胸痛、強い倦怠感がみられるが、自覚症状がなく健康診断の胸部X線異常で発見されることも多い。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "眼病変としてぶどう膜炎、皮膚病変として結節性紅斑、凍瘡様狼瘡、皮下結節などがみられる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "Löfgren症候群は両側肺門リンパ節腫脹・結節性紅斑・関節痛・発熱を呈する急性型で予後が良好であり、臨床的に診断できる場合がある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "心臓病変では動悸、失神、呼吸困難を来し、房室ブロックや心室性不整脈が突然死の原因となりうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断",
+      "statements": [
+        {
+          "id": "C16",
+          "text": "胸部X線では両側肺門リンパ節腫脹が特徴的で、Scadding分類I～IV期で病期を表す。I期は両側肺門リンパ節腫脹のみ、II期はリンパ節腫脹と肺浸潤、III期は肺浸潤のみ、IV期は線維化である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "血清ACE活性高値はサルコイドーシスの特徴的検査所見の一つであるが、診断にも除外にも単独では用いない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "日本の特徴的検査所見には、血清ACE活性またはリゾチーム値の高値、sIL-2R高値、GaシンチグラフィまたはFDG-PETにおける著明な集積、BAL検査でのリンパ球比率上昇とCD4/CD8比3.5超の上昇が含まれる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "組織採取が必要な場合、縦隔・肺門リンパ節に対しては縦隔鏡よりもEBUSガイド下リンパ節生検が初期手技として提案されている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "心臓病変の評価には心電図と心エコーに加えて心臓MRIの遅延造影と心臓FDG-PETが用いられ、FDG集積は活動性炎症を示す。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "ベースラインの評価として血清カルシウム検査が強く推奨され、眼科診察、血清クレアチニン、ALP、血算、心電図の評価が提案されている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "結核、真菌感染症、悪性リンパ腫、ベリリウム症など、他の肉芽腫性疾患を除外することが診断に必須である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C23",
+          "text": "無症状のI期・II期で肺機能が安定している場合は、無治療で経過観察されることが多い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "治療の適応は、進行性または症候性の肺病変、心臓病変、神経病変、局所治療で制御できない眼・皮膚病変、高カルシウム血症、著しいQOL低下などである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "グルココルチコイドは肺・心臓・神経・皮膚サルコイドーシスの第一選択薬である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "心臓サルコイドーシスでは、心ブロック、不整脈、心筋症などの機能的心異常がある場合に、グルココルチコイドが他の免疫抑制薬の併用の有無を問わず強く推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "グルココルチコイドで効果が不十分な場合や副作用が問題となる場合にはメトトレキサートの追加が提案され、難治例ではインフリキシマブなどのTNF阻害薬が検討される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "心臓サルコイドーシスでは免疫抑制療法に加えて、不整脈や心不全に対する治療や、リスクに応じた植込み型除細動器の検討が必要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "抗ARS抗体陽性の間質性肺炎（抗合成酵素症候群）ではグルココルチコイドが第一選択の治療であり、しばしば免疫抑制薬が併用される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC12"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prognosis",
+      "title": "予後",
+      "statements": [
+        {
+          "id": "C30",
+          "text": "約半数の症例では2年以内に自然寛解し、多くの症例は5年以内に寛解するが、5年を超えると寛解は起こりにくくなる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "Scadding分類による自然寛解率は、I期55～90%、II期40～70%、III期10～20%、IV期はほぼ0%とされ、初期病期が予後を大きく左右する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "死亡率は約0.5～5%で、主な死因は肺線維化、心臓病変、中枢神経病変である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "その他",
+      "statements": [
+        {
+          "id": "C33",
+          "text": "サルコイドーシスに特異的な治療薬や確定的な診断マーカーは存在せず、治療は免疫抑制による炎症制御が中心である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC7"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "結核は乾酪性肉芽腫と抗酸菌の証明が特徴で、サルコイドーシスの非乾酪性肉芽腫と区別する。免疫抑制療法を開始する前に結核の除外が必須である。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "結核"
+    },
+    {
+      "points": "筋炎・関節炎・mechanic's hands・レイノー現象を伴い、NSIP・器質化肺炎パターンの間質性肺炎を来す。両側肺門リンパ節腫脹は典型的ではなく、抗ARS抗体陽性が診断の鍵となる。115-D-058はこの病態であり、サルコイドーシスではない。",
+      "sourceIds": [
+        "SRC6",
+        "SRC12"
+      ],
+      "topic": "抗合成酵素症候群（抗ARS抗体陽性間質性肺炎）"
+    },
+    {
+      "points": "縦隔・肺門リンパ節腫大を来し、サルコイドーシスと画像が類似するため、組織診による除外が必須である。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "悪性リンパ腫"
+    },
+    {
+      "points": "抗原曝露歴があり、肉芽腫性炎症を来しうるため、曝露歴の聴取と他疾患の除外で区別する。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "過敏性肺炎"
+    },
+    {
+      "points": "ベリリウム曝露歴のある職業性肉芽腫性疾患で、臨床像と病理像がサルコイドーシスと酷似する。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "ベリリウム症"
+    },
+    {
+      "points": "慢性副鼻腔炎を伴う慢性気道疾患で、長期少量マクロライドが有効である。間質性肺炎とは病態が異なり、サルコイドーシスや抗ARS抗体陽性間質性肺炎の治療薬ではない。",
+      "sourceIds": [
+        "SRC8"
+      ],
+      "topic": "びまん性汎細気管支炎"
+    },
+    {
+      "points": "蜂巣肺を伴う進行性線維化が特徴で、サルコイドーシスIV期の線維化と鑑別を要する。",
+      "sourceIds": [
+        "SRC7"
+      ],
+      "topic": "特発性肺線維症"
+    },
+    {
+      "points": "心室中隔の非対称性肥大が特徴で、心臓サルコイドーシスの活動性炎症を示す所見ではなく、グルココルチコイドの適応とはならない。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "肥大型心筋症"
+    },
+    {
+      "points": "心臓サルコイドーシスとの鑑別を要する心筋症で、心臓MRIの遅延造影やFDG-PETが鑑別に有用である。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "拡張型心筋症"
+    },
+    {
+      "points": "劇症の経過をとる心筋炎で、心筋生検で多核巨細胞を認める。心臓サルコイドーシスとは経過と病理で区別される。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "巨細胞性心筋炎"
+    },
+    {
+      "points": "ベーチェット病やVogt-小柳-原田病などもぶどう膜炎を来すため、眼病変のみではサルコイドーシスと断定できない。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "ぶどう膜炎の他原因"
+    },
+    {
+      "points": "原発性副甲状腺機能亢進症や悪性腫瘍による高カルシウム血症と区別する。サルコイドーシスでは肉芽腫由来のビタミンD産生が原因となる。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "高カルシウム血症の他原因"
+    },
+    {
+      "points": "Löfgren症候群の構成要素であるが、結核、薬剤、炎症性腸疾患など他原因でも生じるため、単独ではサルコイドーシスを確定しない。",
+      "sourceIds": [
+        "SRC7"
+      ],
+      "topic": "結節性紅斑"
+    },
+    {
+      "points": "心臓FDG-PETでは生理的な心筋集積を抑えるための食事前処置が必要であり、集積の解釈には専門的な読影を要する。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "心筋FDG集積の生理的集積との区別"
+    }
+  ],
+  "eraConsiderations": [
+    "1999年のATS/ERS/WASOG共同声明が長らく診断・治療の基準だったが、2020年にATS診断ガイドライン、2021年にERS治療ガイドラインが刊行され、診断と治療が分離して更新された。",
+    "日本では2006年診断基準から2015年診断基準へ改訂され、臨床診断群の概念と特徴的検査所見5項目が整備された。",
+    "心臓サルコイドーシスはJCS 2016ガイドラインとHRS 2014コンセンサスを経て、2024年のAHA科学声明で診断の確からしさを連続体として捉える枠組みが示された。",
+    "画像診断はGaシンチグラフィ中心から心臓MRI・FDG-PET中心へ移行し、FDG集積が活動性炎症の指標として治療判断に用いられるようになった。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Diagnosis and Detection of Sarcoidosis. An Official American Thoracic Society Clinical Practice Guideline",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32293205/",
+      "publisher": "American Thoracic Society",
+      "kind": "guideline",
+      "points": "診断の3要素（適合する臨床像、非乾酪性肉芽腫、他疾患の除外）、EBUSガイド下生検、ベースライン検査（血清カルシウム強く推奨、眼科・腎・肝・血算・心電図）、ビタミンD・カルシウム代謝、他疾患の除外を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "ERS clinical practice guidelines on treatment of sarcoidosis",
+      "url": "https://publications.ersnet.org/content/erj/58/6/2004079",
+      "publisher": "European Respiratory Society",
+      "kind": "guideline",
+      "points": "治療適応（進行性・症候性肺病変、心臓・神経・皮膚病変、高カルシウム血症、QOL低下）、グルココルチコイド第一選択、心臓病変への強推奨、メトトレキサート追加、難治例へのインフリキシマブ、無症状I・II期の経過観察を支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "心臓サルコイドーシスの診療ガイドライン（JCS 2016）",
+      "url": "https://www.j-circ.or.jp/cms/wp-content/uploads/2020/02/JCS2016_terasaki_d.pdf",
+      "publisher": "日本循環器学会ほか",
+      "kind": "guideline",
+      "points": "日本における心臓病変の高頻度、指定難病としての位置づけ、2015年診断基準、心臓サルコイドーシスの診断と治療を支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Diagnosis and Management of Cardiac Sarcoidosis: A Scientific Statement From the American Heart Association",
+      "url": "https://www.ahajournals.org/doi/pdf/10.1161/CIR.0000000000001240?download=true",
+      "publisher": "American Heart Association",
+      "kind": "society",
+      "points": "心臓病変の臨床像（房室ブロック・心室性不整脈・心不全・突然死）、心臓MRI・FDG-PETによる評価、活動性炎症を伴う症例でのグルココルチコイド第一選択、デバイス治療、鑑別診断を支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "サルコイドーシスの診断基準と重症度分類（平成26年度 びまん性肺疾患に関する調査研究 サルコイドーシス分科会報告）",
+      "url": "https://mhlw-grants.niph.go.jp/system/files/2016/162051/201610027B_upload/201610027B0045.pdf",
+      "publisher": "厚生労働省びまん性肺疾患に関する調査研究班・日本サルコイドーシス／肉芽腫性疾患学会",
+      "kind": "official",
+      "points": "2015年診断基準（組織診断群・臨床診断群）、特徴的検査所見5項目（両側肺門リンパ節腫脹、ACE・リゾチーム高値、sIL-2R高値、Ga・FDG-PET集積、BALリンパ球増多とCD4/CD8比3.5超）を支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Antisynthetase syndrome – much more than just a myopathy",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0049017220303085",
+      "publisher": "Autoimmunity Reviews",
+      "kind": "review",
+      "points": "抗ARS抗体の特徴、間質性肺炎の頻度（71～81%）と臨床像、グルココルチコイド第一選択（プレドニゾロン0.5～1 mg/kg/日が典型的）を支持する。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Sarcoidosis",
+      "url": "https://www.springermedizin.de/sarcoidosis/9641630",
+      "publisher": "Springer Medizin",
+      "kind": "review",
+      "points": "疫学（有病率・発症率、好発年齢、人種差、日本での心臓・眼病変）、Scadding分類と病期別自然寛解率、経過・予後、死亡率0.5～5%を支持する。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Macrolides for diffuse panbronchiolitis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6464977/",
+      "publisher": "Cochrane Database of Systematic Reviews",
+      "kind": "review",
+      "points": "びまん性汎細気管支炎に対する長期少量マクロライド（エリスロマイシン）療法と、そのエビデンスの限界を支持する。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Management of Immune-Related Adverse Events in Patients Treated With Immune Checkpoint Inhibitor Therapy: ASCO Guideline Update",
+      "url": "https://scholarlyworks.corewellhealth.org/hematology_oncology_articles/63/",
+      "publisher": "American Society of Clinical Oncology",
+      "kind": "guideline",
+      "points": "免疫チェックポイント阻害薬による肺臓炎などの免疫関連有害事象の管理（グレード別の薬剤中止・休止と高用量グルココルチコイド）を支持する。"
+    },
+    {
+      "id": "SRC10",
+      "title": "Molecular and Clinical Features of EGFR-TKI-Associated Lung Injury",
+      "url": "https://www.mdpi.com/1422-0067/22/2/792/xml",
+      "publisher": "International Journal of Molecular Sciences",
+      "kind": "review",
+      "points": "EGFR-TKI関連間質性肺炎の発症頻度（全グレード1.1～2.2%）と重症度（EGFR-TKI関連死亡の58%を占める）を支持する。"
+    },
+    {
+      "id": "SRC11",
+      "title": "Individualising biologic therapy for paediatric severe asthma: a comparative review of all five approved agents",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13775572/",
+      "publisher": "Therapeutic Advances in Respiratory Disease",
+      "kind": "review",
+      "points": "オマリズマブ（抗IgE抗体）が重症アレルギー性喘息に対する生物学的製剤であり、間質性肺炎やサルコイドーシスの治療薬ではないことを支持する。"
+    },
+    {
+      "id": "SRC12",
+      "title": "Efficacy of Glucocorticoids and Calcineurin Inhibitors for Anti-aminoacyl-tRNA Synthetase Antibody-positive Polymyositis/dermatomyositis-associated Interstitial Lung Disease",
+      "url": "https://www.jrheum.org/content/46/5/509.full.txt",
+      "publisher": "The Journal of Rheumatology",
+      "kind": "primary",
+      "points": "抗ARS抗体陽性多発性筋炎・皮膚筋炎関連間質性肺炎に対するグルココルチコイド（プレドニゾロン）第一選択療法の有効性と良好な長期生存を支持する。"
+    }
+  ],
+  "researchedBy": "Muse survey (wave47)",
+  "researchedAt": "",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

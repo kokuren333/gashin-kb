@@ -1,0 +1,580 @@
+{
+  "conceptId": "severe-hyponatremia-treatment",
+  "nameJa": "重症・症候性低ナトリウム血症の治療",
+  "nameEn": "Treatment of severe symptomatic hyponatremia",
+  "questionIds": [
+    "medical-116-C-062",
+    "medical-119-D-053"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義と重症度分類",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "低ナトリウム血症は血清ナトリウム濃度135 mEq/L未満と定義される。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC10",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "欧州ガイドラインでは血清ナトリウム130〜135 mEq/Lを軽度、125〜129 mEq/Lを中等度、125 mEq/L未満を高度と分類する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "低ナトリウム血症は発症からの期間により48時間未満を急性、48時間以上を慢性と分ける。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC11",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "重症・症候性低ナトリウム血症の治療方針は、血清ナトリウム値そのものよりも症状の重さで決める。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC11",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態生理",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "低ナトリウム血症の多くは体内のナトリウム不足ではなく、水の相対的過剰による希釈が原因である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "バソプレシンが不適切に分泌されると集合管での水再吸収が増え、自由水の排泄が障害されて低ナトリウム血症が進行する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC10",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "急性の低ナトリウム血症では脳細胞が水を吸収して脳浮腫を生じ、頭蓋内圧上昇や脳ヘルニアの危険がある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "慢性の低ナトリウム血症では脳が細胞内浸透圧物質を排出して適応するため、急速な補正では脳細胞が脱水し浸透圧性脱髄を起こしやすい。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC5",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症状",
+      "statements": [
+        {
+          "id": "C9",
+          "text": "中等度の症状は嘔気を伴わない嘔気、錯乱、頭痛であり、重症症状は嘔吐、心肺機能の異常、深い傾眠、痙攣、昏睡である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC11",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "重症症状には意識レベルの低下、痙攣、昏睡、呼吸循環の異常が含まれ、脳浮腫による緊急事態として扱う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "軽度から中等度の低ナトリウム血症でも倦怠感、食欲不振、歩行障害、転倒傾向などの非特異的症状がみられることがある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC10",
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断と原因鑑別",
+      "statements": [
+        {
+          "id": "C12",
+          "text": "血清浸透圧が275 mOsm/kg未満であれば低張性低ナトリウム血症であり、まず高血糖による補正や偽性低ナトリウム血症を除外する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC11",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "低張性低ナトリウム血症の鑑別では尿浸透圧をまず評価し、100 mOsm/kg以下であれば水の過剰摂取が原因として考えられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "尿中ナトリウム濃度が30 mEq/Lを超える場合はSIAD、利尿薬使用、副腎機能不全などを考える。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC11",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "SIADの診断には正常な細胞外液量、尿浸透圧100 mOsm/kg超、尿中ナトリウム高値に加え、副腎機能と甲状腺機能が正常であることの確認が必要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC11",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "カルバマゼピンはバソプレシン分泌の増加や腎集合管のバソプレシン感受性亢進を介してSIAD様の低ナトリウム血症を起こすことがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "サイアザイド系利尿薬による低ナトリウム血症は高齢、低体重、低カリウム血症で起こりやすく、開始後2週間以内に発症することも多い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "原因薬剤の同定では、サイアザイド系利尿薬、カルバマゼピン、SSRI、抗癌薬などの服薬歴を確認し、原因薬剤は可能な限り中止する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7",
+            "SRC5",
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C19",
+          "text": "重症症状を伴う低ナトリウム血症では、原因や発症期間にかかわらず直ちに3%高張食塩液を静脈内投与する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC11",
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "欧州ガイドラインの重症症状に対する初回投与は3%食塩液150 mLを20分かけて静脈内投与し、20分後に血清ナトリウムを測定しながら繰り返す。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC11",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "米国専門家パネルの重症症状に対する投与は3%食塩液100 mLを10分かけて静脈内投与し、必要に応じて最大3回まで繰り返す。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "重症症状に対する高張食塩液の急性期の目標は、最初の1〜2時間で血清ナトリウムを4〜6 mEq/L上昇させて症状を改善させることである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC1",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "症状が改善して血清ナトリウムが5 mEq/L上昇したら高張食塩液の投与を中止し、原因に対する治療に移る。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC11",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "最初の24時間の血清ナトリウム上昇は10 mEq/L以下に抑え、その後は24時間あたり8 mEq/L以下に抑え、130 mEq/Lに達したら補正を終了する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC11",
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "浸透圧性脱髄の高リスク例では、24時間の血清ナトリウム上昇を8 mEq/L以下、目標を4〜6 mEq/Lとさらに厳しくする。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "血清ナトリウムは高張食塩液投与中は頻回に測定し、安定するまで6時間後、12時間後、その後は毎日測定する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC11",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "過剰補正が起きた場合や起きそうな場合は、電解質を含まない水である5%ブドウ糖液やデスモプレシンで血清ナトリウムを再低下させることが検討される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC5",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "飲水制限は慢性のSIADなど無症状から軽症の低ナトリウム血症の治療であり、重症症状がある場合の最初の治療ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC11",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "トルバプタンなどのバソプレシンV2受容体拮抗薬は、緊急に血清ナトリウムを上げる必要がある重症症状例には用いない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9",
+            "SRC2",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "低張液である5%ブドウ糖液や維持輸液は血清ナトリウムをさらに低下させるため、重症・症候性低ナトリウム血症の治療には用いない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC11",
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prognosis",
+      "title": "予後と合併症",
+      "statements": [
+        {
+          "id": "C31",
+          "text": "慢性低ナトリウム血症の過剰補正により浸透圧性脱髄症候群が起こると、構音障害、嚥下障害、四肢麻痺、意識障害などが数日後に出現し、しばしば不可逆である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "浸透圧性脱髄の高リスク因子は低ナトリウム血症の高度化、48時間以上の持続、低カリウム血症、低栄養、アルコール依存、進行した肝疾患である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC2",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "その他",
+      "statements": [
+        {
+          "id": "C33",
+          "text": "低ナトリウム血症は入院患者で最も頻度の高い電解質異常の一つであり、罹患率や死亡率の上昇と関連する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC10"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "3%食塩液はナトリウム513 mEq/Lの高張液で、重症症状の緊急補正に用いる。生理食塩液は154 mEq/Lで、細胞外液量減少型の補充には用いるが、重症症状の脳浮腫を速やかに改善する手段ではない。",
+      "sourceIds": [
+        "SRC11",
+        "SRC3"
+      ],
+      "topic": "3%高張食塩液と生理食塩液（0.9%食塩液）"
+    },
+    {
+      "points": "乳酸リンゲル液のナトリウム濃度は約130 mEq/Lで、血清ナトリウム108〜116 mEq/Lの患者では補正効果が乏しく、重症症状の治療にはならない。3%食塩液は513 mEq/Lで血清ナトリウムを速やかに上げる。",
+      "sourceIds": [
+        "SRC3",
+        "SRC11"
+      ],
+      "topic": "3%高張食塩液と乳酸リンゲル液"
+    },
+    {
+      "points": "5%ブドウ糖液はナトリウムを含まない低張液で、投与すると血清ナトリウムは低下する。過剰補正時の再低下には用いるが、重症症状の治療には逆効果である。",
+      "sourceIds": [
+        "SRC6",
+        "SRC3"
+      ],
+      "topic": "3%高張食塩液と5%ブドウ糖液"
+    },
+    {
+      "points": "ナトリウム35 mEq/Lの維持輸液は血清ナトリウムより低濃度であり、低ナトリウム血症を悪化させる。重症症状では高張食塩液が必要である。",
+      "sourceIds": [
+        "SRC3",
+        "SRC11"
+      ],
+      "topic": "3%高張食塩液と維持輸液（低ナトリウム組成）"
+    },
+    {
+      "points": "欧州は3%食塩液150 mLを20分かけて投与し、米国は100 mLを10分かけて投与する。いずれも症状改善と4〜6 mEq/Lの上昇を目標とし、繰り返し投与する点は共通する。",
+      "sourceIds": [
+        "SRC11",
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "欧州ガイドラインと米国専門家パネルのボーラス量"
+    },
+    {
+      "points": "急性では脳浮腫の危険が高く速やかな補正が必要だが、慢性では脳が適応しているため過剰補正で浸透圧性脱髄の危険が高まる。重症症状がある場合は急性・慢性を問わず高張食塩液で治療する。",
+      "sourceIds": [
+        "SRC11",
+        "SRC3",
+        "SRC6"
+      ],
+      "topic": "急性と慢性の低ナトリウム血症"
+    },
+    {
+      "points": "重症症状では直ちに高張食塩液のボーラスを繰り返す。中等度症状では1回のボーラスで24時間に5 mEq/Lの上昇を目安とするなど、より緩やかな対応がとられる。",
+      "sourceIds": [
+        "SRC11",
+        "SRC1"
+      ],
+      "topic": "重症症状と中等度症状の治療"
+    },
+    {
+      "points": "飲水制限は慢性SIADの無症状〜軽症例の第一選択だが、効果発現が遅く重症症状の救命にはならない。重症症状では高張食塩液が第一選択である。",
+      "sourceIds": [
+        "SRC4",
+        "SRC11"
+      ],
+      "topic": "飲水制限と高張食塩液"
+    },
+    {
+      "points": "トルバプタンは経口のV2受容体拮抗薬で、慢性のSIADなどに用いるが、緊急のナトリウム上昇が必要な例には禁忌である。高張食塩液は静注で速効性があり重症症状に用いる。",
+      "sourceIds": [
+        "SRC9",
+        "SRC11"
+      ],
+      "topic": "トルバプタンと高張食塩液"
+    },
+    {
+      "points": "ループ利尿薬は体液量増加型の低ナトリウム血症の治療に用いることがあるが、重症症状の最初の治療ではない。利尿により血清ナトリウムがさらに低下したり、循環血液量が減少したりする恐れがある。",
+      "sourceIds": [
+        "SRC3",
+        "SRC11"
+      ],
+      "topic": "ループ利尿薬と高張食塩液"
+    },
+    {
+      "points": "SIADは細胞外液量が正常で尿中ナトリウムが高く、飲水制限が基本である。細胞外液量減少型は尿中ナトリウムが低く、生理食塩液による補充が基本である。両者の治療は正反対である。",
+      "sourceIds": [
+        "SRC11",
+        "SRC3"
+      ],
+      "topic": "SIADと細胞外液量減少型低ナトリウム血症"
+    },
+    {
+      "points": "カルバマゼピンはSIAD様の機序で水貯留を起こし、サイアザイドは遠位尿細管でのナトリウム排泄増加と水排泄障害を起こす。いずれも高齢者で重症化しやすく、原因薬剤の中止が共通の対応である。",
+      "sourceIds": [
+        "SRC8",
+        "SRC7"
+      ],
+      "topic": "カルバマゼピンによる低ナトリウム血症とサイアザイドによる低ナトリウム血症"
+    },
+    {
+      "points": "急性期の目標は4〜6 mEq/Lの上昇で症状を改善させることであり、正常値までの回復ではない。上限は24時間で10 mEq/Lであり、目標と上限を混同してはならない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC11"
+      ],
+      "topic": "補正の目標と上限"
+    },
+    {
+      "points": "脳浮腫は低ナトリウム血症そのものによる急性の危険で、速やかな補正で防ぐ。浸透圧性脱髄は慢性例の過剰補正による遅発性の危険で、緩やかな補正で防ぐ。治療はこの二つの危険のバランスをとる。",
+      "sourceIds": [
+        "SRC3",
+        "SRC6",
+        "SRC5"
+      ],
+      "topic": "脳浮腫と浸透圧性脱髄症候群"
+    }
+  ],
+  "eraConsiderations": [
+    "欧州ガイドライン2014年版は150 mLボーラス、米国専門家パネル2013年版は100 mLボーラスと、ボーラス量の推奨がガイドライン間で異なるが、4〜6 mEq/Lの急性期上昇と24時間10 mEq/L以下の上限という枠組みは共通する。",
+    "2024年の治療標準では、間欠的ボーラス投与が持続投与より好まれること、尿素とトルバプタンがSIADの二次治療として有効であることが再確認されている。",
+    "日本ではトルバプタンがSIADにおける低ナトリウム血症の改善に保険適用されているが、欧州ガイドラインは高度のSIAD低ナトリウム血症にバソプレシン受容体拮抗薬を推奨していないなど、地域による推奨の違いがある。[?]"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Emergency management of severe and moderately severely symptomatic hyponatraemia in adult patients (2022)",
+      "url": "https://www.endocrinology.org/media/xhrhxhxm/emergency-management-of-severe-and-moderately-severely-symptomatic-hyponatraemia-in-adult-patients-2022.pdf",
+      "publisher": "Society for Endocrinology",
+      "kind": "guideline",
+      "points": "重症・中等度症状の低ナトリウム血症に対する3%食塩液150 mLボーラス、5 mEq/Lの上昇目標、24時間10 mEq/L以下の上限を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Diagnosis, evaluation, and treatment of hyponatremia: expert panel recommendations",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24074529/",
+      "publisher": "American Journal of Medicine (PubMed)",
+      "kind": "guideline",
+      "points": "米国専門家パネルの3%食塩液100 mLボーラス、補正目標と上限、高リスク例の厳しい上限、再低下の考え方を支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Diagnosis and Management of Hyponatremia: A Review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35852524/",
+      "publisher": "JAMA (PubMed)",
+      "kind": "review",
+      "points": "低ナトリウム血症の定義、症状、容量状態による分類、重症症状への高張食塩液ボーラスと4〜6 mEq/Lの目標を支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Hyponatraemia-treatment standard 2024",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39009016/",
+      "publisher": "Nephrology Dialysis Transplantation (PubMed)",
+      "kind": "review",
+      "points": "間欠的ボーラス投与の優位性、軽症例の飲水制限、SIADの二次治療としての尿素とトルバプタンを支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Treatment of hyponatremia: comprehension and best clinical practice",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11893709/",
+      "publisher": "Clinical and Experimental Nephrology (PMC)",
+      "kind": "review",
+      "points": "日本の視点からの低ナトリウム血症治療の6原則、過剰補正時の再低下、ガイドライン間の違いを支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Therapeutic Relowering of Plasma Sodium after Overly Rapid Correction of Hyponatremia: What Is the Evidence?",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7015090/",
+      "publisher": "Clinical Journal of the American Society of Nephrology (PMC)",
+      "kind": "review",
+      "points": "過剰補正の定義、浸透圧性脱髄の機序、5%ブドウ糖液とデスモプレシンによる再低下の根拠を支持する。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Thiazide-associated hyponatremia in the elderly: what the clinician needs to know",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4854958/",
+      "publisher": "Journal of Geriatric Cardiology (PMC)",
+      "kind": "review",
+      "points": "サイアザイド系利尿薬による低ナトリウム血症の高齢者での危険因子、発症時期、SIAD様の病態を支持する。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Carbamazepine-induced hyponatremia - A wakeup call",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6559088/",
+      "publisher": "Journal of Family Medicine and Primary Care (PMC)",
+      "kind": "primary",
+      "points": "カルバマゼピンによるADH増加と腎のADH感受性亢進、SIAD様の低ナトリウム血症を支持する。"
+    },
+    {
+      "id": "SRC9",
+      "title": "SAMSCA (tolvaptan) tablets - Prescribing Information",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2013/022275s009lbl.pdf",
+      "publisher": "U.S. Food and Drug Administration",
+      "kind": "official",
+      "points": "トルバプタンは緊急に血清ナトリウムを上げる必要がある患者には用いないこと、入院下での開始と頻回な血清ナトリウム測定を支持する。"
+    },
+    {
+      "id": "SRC10",
+      "title": "Hyponatremia",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK470386/",
+      "publisher": "StatPearls, NCBI Bookshelf",
+      "kind": "review",
+      "points": "低ナトリウム血症の定義、頻度、水過剰の機序、症状を支持する。"
+    },
+    {
+      "id": "SRC11",
+      "title": "Clinical practice guideline on diagnosis and treatment of hyponatraemia",
+      "url": "https://academic.oup.com/ejendo/article/170/3/G1/6668028",
+      "publisher": "European Journal of Endocrinology / Oxford Academic",
+      "kind": "guideline",
+      "points": "欧州ガイドラインの重症度分類、尿浸透圧・尿中ナトリウムによる鑑別、3%食塩液150 mLボーラス、補正上限を支持する。"
+    }
+  ],
+  "researchedBy": "Muse survey (wave47)",
+  "researchedAt": "",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

@@ -1,0 +1,535 @@
+{
+  "conceptId": "vertebral-compression-fracture",
+  "nameJa": "脊椎圧迫骨折",
+  "nameEn": "vertebral compression fracture",
+  "questionIds": [
+    "medical-119-C-054",
+    "medical-120-E-045",
+    "medical-120-E-046"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "脊椎圧迫骨折は、椎体の前方がつぶれて高さが失われる骨折であり、診療ガイドラインでは椎体骨折と呼ばれる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "骨粗鬆症による椎体骨折は、立った高さからの転倒かそれより弱い力で生じる脆弱性骨折に分類される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "椎体骨折または大腿骨近位部骨折の脆弱性骨折が存在すれば、骨密度を問わず原発性骨粗鬆症と診断される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "椎体のつぶれ方は、前方がくさび形になる楔状変形、中央がへこむ両凹変形、全体がつぶれる扁平変形に分けられる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態生理",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "骨粗鬆症では骨量減少と骨微細構造の劣化により、椎体の荷重に対する強度が低下する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "前屈や軸方向の圧迫は椎体終板の前方に最大の応力をかけ、脆弱化した椎体の前方からつぶれやすい。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "グルココルチコイドは骨形成を抑制し骨細胞の機能を障害するため、投与開始後早期から骨強度が低下し、骨密度が正常でも骨折しうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "関節リウマチでは慢性炎症、運動量低下、グルココルチコイド使用などが重なり、骨粗鬆症と椎体骨折のリスクが高まる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "疫学",
+      "statements": [
+        {
+          "id": "C9",
+          "text": "骨粗鬆症性椎体骨折は骨粗鬆症による骨折のなかでもっとも多い骨折である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "好発部位は胸腰椎移行部であり、胸椎と腰椎の境界付近の椎体に多い。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "胸腰椎移行部T12からL2がもっとも多く、全体の60から75パーセントを占めると報告されている。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "椎体骨折の約3分の2は明らかな症状がなく、画像検査で初めて発見されることがある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症状",
+      "statements": [
+        {
+          "id": "C13",
+          "text": "急性期には骨折部位の腰背部痛が突然生じ、体動や起き上がり、前屈で増悪し、体動困難となることがある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "骨折部位の背部正中に叩打痛を認めることがあり、診断の手がかりになる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "軽微な外力でも発症し、尻もち、物を持ち上げる、前屈み、ベッドからの起き上がりなどが契機になる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "単純な骨粗鬆症性圧迫骨折では、通常は下肢の感覚障害や運動障害を伴わない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "多発性の椎体骨折が重なると円背が進行し、身長が低下する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断",
+      "statements": [
+        {
+          "id": "C18",
+          "text": "脊椎エックス線撮影は椎体骨折の診断の最初の画像検査であり、椎体の高さ低下や楔状変形を確認する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "Genantの半定量的評価では、椎体高の減少が約20から25パーセントで軽度、約25から40パーセントで中等度、40パーセント超で重度とされる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "エックス線で診断がつかないが疑いが強い場合や、骨折の新旧や悪性腫瘍との鑑別が必要な場合は、脊椎MRIが有用である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "MRIでは骨髄浮腫が急性期の骨折を示唆し、骨折の新旧判定や神経構造の評価に役立つ。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "骨粗鬆症が疑われる場合は骨密度を測定し、腰椎と大腿骨近位部のDXA測定が推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "骨密度検査は骨粗鬆症の評価と再骨折予防に重要だが、急性期の骨折そのものの診断を決める最初の検査ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C24",
+          "text": "合併症のない骨粗鬆症性椎体骨折の第一選択は保存治療であり、鎮痛、安静、コルセット、リハビリテーションを組み合わせる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "多くの症例では疼痛は数週間で軽快し、骨癒合には通常3から6か月を要するとされる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "椎体形成術やバルーン椎体形成術は、保存治療で6週間以上疼痛が持続するなど選択された症例で検討される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "急性骨粗鬆症性椎体圧迫骨折に対する椎体増強術は、疼痛と機能の迅速かつ持続的な改善をもたらすとして、北米脊椎学会ガイドラインでGrade Aの推奨とされている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prognosis",
+      "title": "予後",
+      "statements": [
+        {
+          "id": "C28",
+          "text": "既存の椎体骨折があると次の椎体骨折のリスクが約5倍に高まり、大腿骨近位部骨折のリスクも高まる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "椎体骨折は慢性疼痛、円背、身長低下、日常生活動作の低下、QOL低下、死亡率上昇と関連する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "その他・注意点",
+      "statements": [
+        {
+          "id": "C30",
+          "text": "安静時の持続痛、神経症状、発熱、体重減少、悪性腫瘍の既往がある場合は、病的骨折や転移性腫瘍など他の原因を積極的に除外する必要がある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "高エネルギー外傷による破裂骨折では椎体後方要素や脊柱管への骨片突出を伴いやすく、脊髄損傷や神経症状を来しやすい。骨粗鬆症性圧迫骨折は軽微な外力で前方主体につぶれ、通常は神経症状を伴わない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "外傷性破裂骨折との対比"
+    },
+    {
+      "points": "転移による病的骨折では安静時にも痛むことが多く、椎体後方要素の破壊や軟部組織腫瘤を伴うことがある。骨粗鬆症性骨折は体動時痛が主体で、悪性腫瘍の既往がある場合は造影MRIなどで鑑別する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "病的骨折・転移性骨腫瘍との対比"
+    },
+    {
+      "points": "強直性脊椎炎は若年男性に多く、3か月以上続く炎症性腰背部痛、朝のこわばり、運動で改善する痛み、仙腸関節炎が特徴である。急性の外傷契機と骨折部位の叩打痛を伴う高齢女性の像とは異なる。",
+      "sourceIds": [
+        "SRC9"
+      ],
+      "topic": "強直性脊椎炎との対比"
+    },
+    {
+      "points": "腰部脊柱管狭窄症は歩行で下肢痛やしびれが増悪し休息で軽快する間欠性跛行が特徴で、急性の体動困難を主とする圧迫骨折とは経過が異なる。圧迫骨折では下肢症状を伴わないことが多い。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "腰部脊柱管狭窄症との対比"
+    },
+    {
+      "points": "腰椎椎間板ヘルニアは神経根圧迫により片側下肢への放散痛やしびれを来し、前屈や座位で増悪することが多い。圧迫骨折は骨折部位の正中痛が主体で、通常は放散痛を伴わない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "腰椎椎間板ヘルニアとの対比"
+    },
+    {
+      "points": "尿管結石は突然の激しい側腹部痛が鼠径部へ放散する疝痛で、血尿を伴うことが多く、患者はじっとしていられない。圧迫骨折は背部正中の叩打痛と体動時痛が主体で、血尿を伴わない。",
+      "sourceIds": [
+        "SRC10"
+      ],
+      "topic": "尿管結石との対比"
+    },
+    {
+      "points": "腎盂腎炎は発熱、側腹部痛、排尿時痛や頻尿などの尿路症状を伴う。圧迫骨折では発熱や尿路症状はなく、疼痛は骨折部位の体動に伴う。",
+      "sourceIds": [
+        "SRC10",
+        "SRC4"
+      ],
+      "topic": "腎盂腎炎との対比"
+    },
+    {
+      "points": "膵癌は上腹部痛や背部痛に加え、黄疸、体重減少、食欲不振、疲労を伴うことが多い。圧迫骨折では外傷や前屈みの契機があり、黄疸や体重減少を伴わない。",
+      "sourceIds": [
+        "SRC12"
+      ],
+      "topic": "膵癌との対比"
+    },
+    {
+      "points": "腹部大動脈瘤破裂は突然の激しい腹痛または背部痛に低血圧と拍動性腹部腫瘤を伴うことがあり、緊急疾患である。圧迫骨折では血圧は保たれ、腹部腫瘤やショックを伴わない。",
+      "sourceIds": [
+        "SRC11"
+      ],
+      "topic": "腹部大動脈瘤破裂との対比"
+    },
+    {
+      "points": "急性腰痛症は筋性・椎間関節性の疼痛で数日で軽快することが多いが、椎体骨折では骨折部位の叩打痛と体動困難が強く、エックス線で椎体変形を確認できる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "急性腰痛症（ぎっくり腰）との対比"
+    },
+    {
+      "points": "化膿性脊椎炎では発熱、炎症反応上昇、持続する局所痛を伴い、MRIで椎間板や椎体終板の炎症所見を認める。骨粗鬆症性骨折では発熱を伴わないことが多い。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "化膿性脊椎炎・椎体骨髄炎との対比"
+    },
+    {
+      "points": "多発性骨髄腫では多発性の椎体骨折、貧血、腎機能障害、高カルシウム血症、M蛋白を伴うことがある。単一の脆弱性骨折ではこれらの全身所見を欠く。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4"
+      ],
+      "topic": "多発性骨髄腫による病的骨折との対比"
+    },
+    {
+      "points": "腰椎すべり症は椎体の前方へのずれにより慢性の腰痛や下肢症状を来すことが多い。圧迫骨折は急性の体動時痛と椎体高の低下が主体である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "腰椎すべり症との対比"
+    },
+    {
+      "points": "加齢性の円背や身長低下は緩徐に進行するが、椎体骨折が重なると身長低下と円背が進行する。身長低下や円背だけでは椎体骨折と診断できず、画像で椎体変形を確認する必要がある。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "加齢による円背・身長低下との対比"
+    }
+  ],
+  "eraConsiderations": [
+    "骨粗鬆症の予防と治療ガイドラインは2025年版が刊行され、診断基準は2012年度改訂版が基本的に維持された一方、goal-directed treatmentや骨折直後の高い再骨折リスクが重視されている。",
+    "椎体増強術は2009年の偽手術対照試験で有効性が疑問視された時期があったが、急性期を対象とした後年の試験と2024年の北米脊椎学会ガイドラインでは急性骨粗鬆症性椎体骨折に対する推奨がGrade Aとされている。",
+    "グルココルチコイド誘発性骨粗鬆症の管理と治療ガイドラインは2023年版に改訂され、リスクスコアによる薬物介入基準が示されている。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "「脊椎椎体骨折」｜日本整形外科学会 症状・病気をしらべる",
+      "url": "https://www.joa.or.jp/public/sick/condition/vertebral_compression_fracture.html",
+      "publisher": "日本整形外科学会",
+      "kind": "society",
+      "points": "骨粗鬆症性椎体骨折の好発部位、症状、診断はエックス線で確定すること、保存治療とコルセット、手術適応の考え方を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "骨粗鬆症の予防と治療ガイドライン 2025年版 改定のまとめ",
+      "url": "https://www.jstage.jst.go.jp/article/numa/85/3/85_111/_pdf/-char/ja",
+      "publisher": "日本大学医学部（日大医誌）／骨粗鬆症の予防と治療ガイドライン作成委員会",
+      "kind": "guideline",
+      "points": "椎体骨折があれば骨密度を問わず骨粗鬆症と診断されること、脆弱性骨折の定義、DXA測定部位、約3分の2が無症候性であること、骨癒合に3から6か月を要することを支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "ACR Appropriateness Criteria: Management of Vertebral Compression Fractures",
+      "url": "https://gravitas.acr.org/ACPortal/GetDataForOneScenario?senarioId=6790",
+      "publisher": "American College of Radiology",
+      "kind": "guideline",
+      "points": "新規の有症状椎体圧迫骨折における脊椎MRI・CTの適応、無症状例の保存治療、骨髄浮腫を伴う有症状例での椎体増強術の位置づけを支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Vertebral Compression Fractures",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41544281/",
+      "publisher": "American Family Physician",
+      "kind": "review",
+      "points": "日常動作が契機になること、体動時痛とValsalvaでの増悪、脊椎エックス線を最初の画像検査とすること、保存治療が主体であること、6週間以上疼痛が続けば椎体形成術・椎体形成術を検討することを支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Evidence-Based Clinical Guidelines for the Diagnosis and Treatment of Adults with Osteoporotic Vertebral Compression Fractures",
+      "url": "https://www.spine.org/Portals/0/assets/downloads/ResearchClinicalCare/Guidelines/Osteoporotic-Vertebral-Compression-Fractures.pdf",
+      "publisher": "North American Spine Society",
+      "kind": "guideline",
+      "points": "急性骨粗鬆症性椎体圧迫骨折に対する椎体増強術のGrade A推奨、疼痛と機能の迅速かつ持続的な改善、治療の遅れと転帰悪化の関連を支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "グルココルチコイド誘発性骨粗鬆症について",
+      "url": "https://jsbmr.umin.jp/basic/kotutaisha_glucocorticoid.html",
+      "publisher": "日本骨代謝学会",
+      "kind": "society",
+      "points": "グルココルチコイド使用3か月以上での骨粗鬆症と骨折、30から50パーセントに骨折が生じること、骨密度が正常でも骨折すること、リスクスコア3点以上での薬物介入を支持する。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Identifying osteoporotic vertebral fracture",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4559972/",
+      "publisher": "Quantitative Imaging in Medicine and Surgery",
+      "kind": "review",
+      "points": "Genant半定量的評価のグレード1から3の椎体高減少率、椎体骨折後の再骨折リスク、身長低下と円背、死亡率上昇を支持する。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Current Concepts in the Management of Osteoporotic Vertebral Fractures: A Narrative Review",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7788360/",
+      "publisher": "Asian Spine Journal",
+      "kind": "review",
+      "points": "骨粗鬆症性椎体骨折がもっとも多い骨粗鬆症性骨折であること、再骨折リスクの増加、QOL低下、15から35パーセントが手術を要する複雑例であることを支持する。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Treatment of ankylosing spondylitis with disease modifying antirheumatic drugs",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12463451/",
+      "publisher": "PubMed",
+      "kind": "review",
+      "points": "強直性脊椎炎が若年男性に多く、炎症性腰痛と仙腸関節炎を特徴とすることを支持する。"
+    },
+    {
+      "id": "SRC10",
+      "title": "Ureterolithiasis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32809509/",
+      "publisher": "PubMed",
+      "kind": "review",
+      "points": "尿管結石が突然の激しい側腹部痛で鼠径部へ放散し、血尿を伴うことが多いこと、腎盂腎炎では発熱を伴う側腹部痛が生じることを支持する。"
+    },
+    {
+      "id": "SRC11",
+      "title": "Abdominal Aorta Aneurysm Repair",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK430752/",
+      "publisher": "StatPearls / NCBI Bookshelf",
+      "kind": "review",
+      "points": "腹部大動脈瘤破裂が激しい背部痛または腹痛、低血圧、拍動性腹部腫瘤の三徴を来しうることを支持する。"
+    },
+    {
+      "id": "SRC12",
+      "title": "Pancreatic Cancer Treatment (Adult) (PDQ)",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK65957.21/",
+      "publisher": "National Cancer Institute / NCBI Bookshelf",
+      "kind": "review",
+      "points": "膵癌が上腹部痛・背部痛、黄疸、体重減少、食欲不振、疲労を伴うことを支持する。"
+    }
+  ],
+  "researchedBy": "Muse survey (wave35)",
+  "researchedAt": "",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

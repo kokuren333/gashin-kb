@@ -1,0 +1,525 @@
+{
+  "conceptId": "transmission-based-precautions-and-ppe",
+  "nameJa": "感染経路別予防策と個人防護具",
+  "nameEn": "Transmission-based precautions and personal protective equipment",
+  "questionIds": [
+    "medical-117-C-026",
+    "medical-117-C-043",
+    "medical-118-D-055"
+  ],
+  "sections": [
+    {
+      "type": "two_tier_precautions",
+      "title": "二層構造：標準予防策と感染経路別予防策",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "標準予防策は、感染症の診断の有無にかかわらず、すべての患者に対してすべての場面で実施される感染対策の基盤である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "標準予防策の要素には、手指衛生、血液・体液への曝露が予測される場面での個人防護具の使用、呼吸器衛生・咳エチケット、安全な注射手技、鋭利器材の適切な廃棄が含まれる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "感染経路別予防策は、標準予防策に追加して実施される第二層の対策で、伝播性の高い病原体や疫学的に重要な病原体による感染・保菌が判明または疑われる患者に適用される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "感染経路別予防策は接触・飛沫・空気の3種類に分類され、病原体の伝播経路に応じて選択され、複数の種類を組み合わせて適用することもある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "airborne_precautions",
+      "title": "空気感染予防策と陰圧個室",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "空気感染は、5μm以下の飛沫核が長時間空気中に浮遊し、気流に乗って遠方まで到達することで成立する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "空気感染予防策の対象となる代表的な疾患は、肺結核・喉頭結核、麻疹、水痘、播種性帯状疱疹である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "空気感染予防策では、患者を陰圧の空気感染隔離室に収容し、扉を閉めた状態で管理する。陰圧室は1時間あたり6〜12回の換気を行い、排気は直接屋外へ出すかHEPAフィルターを通す。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "空気感染予防策で入室する医療従事者は、フィットテストを受けたN95以上の呼吸器を着用する。サージカルマスクでは飛沫核を十分に防げない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "肺結核の空気感染予防策は、効果的な治療により臨床的に改善し、喀痰塗抹検査が3回連続で陰性になるまで継続する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC9"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "droplet_precautions",
+      "title": "飛沫感染予防策",
+      "statements": [
+        {
+          "id": "C10",
+          "text": "飛沫感染は、咳・くしゃみ・会話で生じる5μmより大きい飛沫が、2m以内の近距離で粘膜に付着することで成立する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "飛沫感染予防策の対象には、インフルエンザ、流行性耳下腺炎、百日咳、髄膜炎菌感染症、風疹などが含まれる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "飛沫感染予防策では、入室時にサージカルマスクを着用し、可能な限り個室管理とし、患者の搬送時には患者にもサージカルマスクを着用させる。陰圧室は不要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "インフルエンザは飛沫感染予防策の対象であり、陰圧個室やN95呼吸器は通常不要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "contact_precautions_mdro",
+      "title": "接触感染予防策と多剤耐性菌",
+      "statements": [
+        {
+          "id": "C14",
+          "text": "接触感染は、患者との直接接触や、患者の環境・物品を介した間接接触で成立する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "接触感染予防策の対象には、多剤耐性菌、クロストリジオイデス・ディフィシル感染症、ウイルス性胃腸炎、ウイルス性結膜炎、疥癬、被覆できない排液を伴う創傷などがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "接触感染予防策では、入室時に手袋とガウンを着用し、患者専用または使い捨ての器材を用い、退室前に手袋とガウンを外して手指衛生を行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "多剤耐性緑膿菌を含む多剤耐性菌の感染・保菌には、標準予防策に加えて接触感染予防策を適用し、個室管理が望ましい。個室が確保できない場合は同じ耐性菌の患者同士のコホートや、3フィート以上のベッド間隔が考慮される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "多剤耐性菌に対する接触感染予防策では、病室に出入りするすべての人が予防策を理解し、同じ手順を守ることが求められる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "ppe_donning_doffing_hand_hygiene",
+      "title": "個人防護具の着脱と手指衛生",
+      "statements": [
+        {
+          "id": "C19",
+          "text": "個人防護具の着衣順序は、ガウン、マスクまたは呼吸器、ゴーグルまたはフェイスシールド、手袋の順である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "個人防護具の脱衣順序は、手袋、ゴーグルまたはフェイスシールド、ガウン、マスクまたは呼吸器の順で、最も汚染されたものから外す。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "個人防護具は、呼吸器を除き、病室の出入口または前室で外す。呼吸器は病室を出て扉を閉めた後に外す。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "脱衣時に最も自己汚染が起こりやすいのは手袋やガウンの外面などの汚染面であり、汚染面に触れないよう内側だけに触れて外す。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "手袋の使用は手指衛生の代わりにはならず、手袋を外した後も手指衛生が必要である。世界保健機関の手指衛生の5つのタイミングには、手袋を外した後が含まれる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "個人防護具の脱衣直後には直ちに手指衛生を行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "isolation_indications_transport",
+      "title": "隔離の適応と搬送",
+      "statements": [
+        {
+          "id": "C25",
+          "text": "隔離は必要な場合にのみ実施すべきで、不要な隔離は費用と負担を増やし、必要な隔離の実施漏れは罹患率と死亡率を高める。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "患者の搬送は医学的に必要な場合に限定し、飛沫・空気感染予防策の患者には搬送時にサージカルマスクを着用させる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "流行性角結膜炎は接触感染予防策の対象であり、アデノウイルスによるウイルス性結膜炎は手指や器具を介して伝播するため、陰圧個室は不要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "ウイルス性胃腸炎（ノロウイルス、ロタウイルスなど）は接触感染予防策の対象であり、陰圧個室は不要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "guideline_text",
+      "title": "ガイドラインの根拠文",
+      "statements": [
+        {
+          "id": "C29",
+          "text": "診療ガイドラインの根拠文として、CDC・HICPACの2007年隔離予防策ガイドラインは「標準予防策に加えて、伝播性の高い病原体または疫学的に重要な病原体による感染または保菌が判明または疑われる患者には、感染経路別予防策を用いる」としている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "同ガイドラインは、接触予防策・飛沫予防策の患者に対しては、相互作用の内容を確実に予測できないことと汚染された環境表面が重要な感染源であることから、入室時に必要な個人防護具を着用することを推奨している。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "標準予防策は診断の有無にかかわらず全患者・全場面に適用される基盤である。感染経路別予防策は、伝播性の高い病原体や疫学的に重要な病原体の感染・保菌が判明または疑われる場合に、標準予防策に追加して実施される第二層である。感染経路別予防策だけでは標準予防策の代わりにはならない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "標準予防策 vs 感染経路別予防策"
+    },
+    {
+      "points": "空気感染は5μm以下の飛沫核が長時間浮遊し遠方まで到達する。飛沫感染は5μmより大きい飛沫が2m以内の近距離で粘膜に付着する。粒子径と到達距離の違いが、陰圧個室とN95呼吸器の要否を分ける。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3",
+        "SRC6"
+      ],
+      "topic": "空気感染 vs 飛沫感染（粒子径と到達距離）"
+    },
+    {
+      "points": "陰圧個室は室内の空気が廊下へ漏れ出さないよう設計され、空気感染する患者を収容して周囲を守る。陽圧個室は室内の空気が外へ押し出される設計で、造血幹細胞移植患者などの免疫不全患者を外からの病原体から守る保護環境である。目的と気流の向きが正反対である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "陰圧個室 vs 陽圧個室（保護環境）"
+    },
+    {
+      "points": "N95呼吸器はフィットテストを受けた密着型の呼吸器で、0.3μmの粒子を95%以上ろ過し、空気感染予防策で用いる。サージカルマスクは飛沫感染予防策で用い、飛沫核を十分に防げないため、結核が疑われる患者への対応には使えない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "N95呼吸器 vs サージカルマスク"
+    },
+    {
+      "points": "インフルエンザは飛沫感染予防策の対象で、サージカルマスクと個室管理が基本であり、陰圧室は不要である。ノロウイルスなどによるウイルス性胃腸炎は接触感染予防策の対象で、手袋・ガウンと環境消毒が中心である。同じ院内感染でも経路が異なれば対策が変わる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC6"
+      ],
+      "topic": "インフルエンザ（飛沫） vs ウイルス性胃腸炎（接触）"
+    },
+    {
+      "points": "肺結核・喉頭結核は空気感染予防策の対象で、陰圧個室とN95呼吸器が必要である。肺外結核は一般に空気感染予防策の対象にならないが、排液を伴う病変がある場合は、排液が止まるまで、または培養が3回連続で陰性になるまで空気感染予防策が適用されることがある。",
+      "sourceIds": [
+        "SRC3",
+        "SRC9"
+      ],
+      "topic": "肺結核 vs 肺外結核"
+    },
+    {
+      "points": "麻疹と水痘は空気感染予防策の対象で、陰圧個室とN95呼吸器が必要である。インフルエンザと流行性耳下腺炎は飛沫感染予防策の対象で、サージカルマスクで対応し、陰圧室は不要である。発疹や発熱を伴う疾患でも経路の分類が異なる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC6"
+      ],
+      "topic": "麻疹・水痘（空気） vs インフルエンザ・流行性耳下腺炎（飛沫）"
+    },
+    {
+      "points": "流行性角結膜炎はアデノウイルスによるウイルス性結膜炎で、手指や器具を介する接触感染予防策の対象である。流行性耳下腺炎はムンプスウイルスによる飛沫感染予防策の対象である。名称が似ていても「流行性」が付く疾患同士で経路が異なる。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "流行性角結膜炎（接触） vs 流行性耳下腺炎（飛沫）"
+    },
+    {
+      "points": "多剤耐性緑膿菌とMRSAはいずれも多剤耐性菌として接触感染予防策の対象であり、入室時の手袋・ガウンと個室管理が望ましい点は共通する。ただし緑膿菌は環境中の水分系に生息しやすく、呼吸器関連の感染では喀痰などの分泌物への注意が特に重要になる。",
+      "sourceIds": [
+        "SRC5",
+        "SRC8"
+      ],
+      "topic": "多剤耐性緑膿菌 vs MRSA（どちらも接触予防策）"
+    },
+    {
+      "points": "接触感染予防策は、入室するすべての人に手袋とガウンの着用を求める正式な隔離である。強化バリア予防策は介護施設などで用いられる中間的な対策で、特定の高接触ケアの場面に限ってガウン・手袋を用いる。急性期病院の多剤耐性菌感染症では接触感染予防策が適用される。",
+      "sourceIds": [
+        "SRC5",
+        "SRC8"
+      ],
+      "topic": "接触感染予防策 vs 強化バリア予防策"
+    },
+    {
+      "points": "着衣順序はガウン、マスクまたは呼吸器、ゴーグルまたはフェイスシールド、手袋の順である。脱衣順序は手袋、ゴーグルまたはフェイスシールド、ガウン、マスクまたは呼吸器の順で、単純な逆順ではない。脱衣では最も汚染されたものから外し、呼吸器を最後に外す。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "着衣順序 vs 脱衣順序（単純な逆順ではない）"
+    },
+    {
+      "points": "個人防護具は、呼吸器を除き、病室の出入口または前室で外す。廊下で外すと汚染を廊下へ拡散させる。呼吸器は病室を出て扉を閉めた後に外すが、これは室内の空気が汚染源であるためである。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "前室での脱衣 vs 廊下での脱衣"
+    },
+    {
+      "points": "手袋は手指の汚染を減らすが、完全には防げず、手袋の使用は手指衛生の代わりにはならない。手指衛生は手袋の着用前と脱衣後の両方で必要であり、手袋を外した後に手指衛生を省略することはできない。",
+      "sourceIds": [
+        "SRC7"
+      ],
+      "topic": "手袋 vs 手指衛生"
+    },
+    {
+      "points": "個室管理は、感染経路別予防策の患者を他の患者から隔離する最も確実な配置である。個室が確保できない場合は、同じ病原体・同じ耐性菌の患者同士を集めるコホートや、多床室でのベッド間3フィート以上の間隔確保が代替策として考慮される。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5",
+        "SRC8"
+      ],
+      "topic": "個室管理 vs コホート"
+    },
+    {
+      "points": "肺結核の隔離解除は、効果的な治療による臨床的改善と喀痰塗抹検査3回連続陰性が目安である。インフルエンザの飛沫感染予防策は症状の改善とともに解除される。疾患ごとに解除基準が異なり、一律の期間では決まらない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC9"
+      ],
+      "topic": "隔離解除の基準：結核 vs インフルエンザ"
+    }
+  ],
+  "eraConsiderations": [
+    "標準予防策は1996年のCDCガイドラインで統合され、2007年のCDC・HICPACガイドラインで現在の接触・飛沫・空気の3分類と入室時着用の原則が確立した。第117回・第118回の試験範囲ではこの2007年ガイドラインの分類が基準である。",
+    "2006年のCDC多剤耐性菌管理ガイドラインは、2007年隔離予防策ガイドラインの一部として組み込まれた。多剤耐性菌への接触感染予防策の原則はこの時期に整理された。",
+    "CDCは2024年9月に2007年ガイドラインの更新版を公表しているが、標準予防策と感染経路別予防策の骨格は変わっていない。",
+    "COVID-19流行期に空気感染と飛沫感染の境界や呼吸器の使い方が再検討されたが、本概念の試験範囲では2007年ガイドラインの分類が基準である。",
+    "117-C-043の図（病室の間取り図）は質問ファイルに含まれておらず、番号①〜⑤の位置照合は未確認である。脱衣場所の判定はCDCの原則と公式正答に基づく。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "2007 Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Health Care Settings",
+      "url": "https://pmc.ncbi.nlm.nih.gov:443/articles/PMC7119119/",
+      "publisher": "Centers for Disease Control and Prevention / HICPAC (Am J Infect Control 2007;35(10 Suppl 2):S65–S164)",
+      "kind": "guideline",
+      "points": "CDC・HICPACの2007年隔離予防策ガイドライン。標準予防策を基盤とし、伝播性の高い病原体や疫学的に重要な病原体には感染経路別予防策（接触・飛沫・空気）を追加する。接触・飛沫予防策では入室時に必要な個人防護具を着用する。空気感染隔離室、個室管理、搬送時のマスク着用、多剤耐性菌管理ガイドラインの組み込み。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Infection Control",
+      "url": "https://www.statpearls.com/point-of-care/23480",
+      "publisher": "StatPearls (NCBI Bookshelf)",
+      "kind": "review",
+      "points": "感染管理の総説。標準予防策、接触・飛沫・空気感染予防策の適応と実施内容の要約表。接触予防策は多剤耐性菌やクロストリジオイデス・ディフィシル感染症など、飛沫予防策はインフルエンザ・百日咳など、空気予防策は結核・麻疹・水痘・播種性帯状疱疹など。隔離は必要な場合にのみ実施すべきこと。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Precautions, Bloodborne, Contact, and Droplet",
+      "url": "https://www.statpearls.com/articlelibrary/viewarticle/20707",
+      "publisher": "StatPearls (NCBI Bookshelf)",
+      "kind": "review",
+      "points": "血液媒介・接触・飛沫予防策の総説。空気感染予防策は5μm以下の粒子が長時間浮遊する病原体（結核・麻疹・水痘・播種性帯状疱疹）に適用し、フィットテストを受けたN95呼吸器と、6〜12回/時の換気をもつ陰圧の空気感染隔離室を用いる。肺結核の予防策解除は臨床的改善と喀痰塗抹3回連続陰性が目安。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Sequence for Donning and Removing Personal Protective Equipment (PPE)",
+      "url": "https://archive.cdc.gov/www_cdc_gov/sars/downloads/ppeposter148.pdf",
+      "publisher": "Centers for Disease Control and Prevention",
+      "kind": "official",
+      "points": "CDCの個人防護具着脱ポスター。着衣順序はガウン→マスクまたは呼吸器→ゴーグルまたはフェイスシールド→手袋。脱衣順序は手袋→ゴーグルまたはフェイスシールド→ガウン→マスクまたは呼吸器。呼吸器を除き出入口または前室で外し、呼吸器は退室・閉扉後に外す。脱衣直後に手指衛生を行う。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Management of Multidrug-Resistant Organisms in Healthcare Settings — Glossary",
+      "url": "https://www.cdc.gov/infection-control/hcp/mdro-management/glossary.html",
+      "publisher": "Centers for Disease Control and Prevention",
+      "kind": "official",
+      "points": "CDC多剤耐性菌管理ガイドラインの用語集。接触感染予防策は直接・間接接触で伝播する病原体に対する対策で、個室管理が望ましい。入室時にガウンと手袋を着用し、退室前に外して直ちに手指衛生を行う。多剤耐性菌は1〜2剤を除くすべての抗菌薬に耐性の細菌と定義される。"
+    },
+    {
+      "id": "SRC6",
+      "title": "感染対策に関する指針（薬局における感染対策ガイド）",
+      "url": "https://www.nichiyaku.or.jp/files/co/activities/R5_kansen-taisaku_guide.pdf",
+      "publisher": "日本薬剤師会（令和5年度 薬剤師の資質向上等に資する研修事業）",
+      "kind": "guideline",
+      "points": "日本の感染対策ガイド。標準予防策と感染経路別予防策の解説。空気感染は結核・麻疹・水痘（播種性帯状疱疹を含む）でN95マスクと陰圧個室。飛沫感染はインフルエンザ・流行性耳下腺炎・風疹などでサージカルマスク。接触感染は耐性菌・ウイルス性結膜炎・ウイルス性胃腸炎・クロストリジオイデス・ディフィシル感染症・疥癬など。"
+    },
+    {
+      "id": "SRC7",
+      "title": "WHO Guidelines on Hand Hygiene in Health Care (2009)",
+      "url": "https://news.gmj.ge/guideline/who-guidelines-on-hand-hygiene-in-health-care-2009/",
+      "publisher": "World Health Organization (2009) — 要約ページ",
+      "kind": "reference",
+      "points": "WHO手指衛生ガイドライン（2009年）の要約。手指衛生の5つのタイミング（患者に触れる前、清潔・無菌操作の前、体液曝露の後、患者に触れた後、患者周辺の環境に触れた後）。「手袋の使用は手指衛生の必要性を置き換えない」と明記され、手袋を外した後の手指衛生が求められる。全文はWHO IRISで公開されているが、今回は要約ページと検索結果の範囲で使用した。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Variability in contact precautions to control the nosocomial spread of multi-drug resistant organisms in the endemic setting",
+      "url": "https://www.springermedizin.de/variability-in-contact-precautions-to-control-the-nosocomial-spr/15927946",
+      "publisher": "Antimicrobial Resistance & Infection Control (Springer Medizin)",
+      "kind": "journal",
+      "points": "ESCMID 2014とHICPAC/CDC 2007の接触感染予防策の中核要素の比較表。多剤耐性菌の保菌・感染が接触感染予防策の適応で、入室時にガウンと手袋を着用し、患者専用または使い捨ての器材を用いる。個室管理が望ましく、確保できない場合は同じ耐性菌のコホートや3フィート以上のベッド間隔が考慮される。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Universal Precautions",
+      "url": "https://www.statpearls.com/point-of-care/30780",
+      "publisher": "StatPearls (NCBI Bookshelf)",
+      "kind": "review",
+      "points": "ユニバーサルプリコーションの総説。空気感染予防策は5μm以下の飛沫核が長時間浮遊する病原体に適用し、6〜12回/時の換気をもつ陰圧隔離室に収容し、扉を閉めた状態で管理する。肺結核は臨床的改善と喀痰塗抹3回連続陰性まで、肺外結核の排液性病変は排液停止または培養3回連続陰性まで予防策を継続する。"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; 2026-12-19)",
+  "researchedAt": "2026-12-19T03:20:00+09:00",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

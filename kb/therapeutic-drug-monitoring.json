@@ -1,0 +1,515 @@
+{
+  "conceptId": "therapeutic-drug-monitoring",
+  "nameJa": "治療薬物モニタリング",
+  "nameEn": "Therapeutic drug monitoring",
+  "questionIds": [
+    "medical-117-B-018"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・適応",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "治療薬物モニタリング（TDM）とは、薬物の血中濃度を測定し、投与設計を見直すことにより、安全で有効な治療を行うことである。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "TDMの適応となる薬物は、有効血中濃度と中毒濃度が近く、治療域が狭いものである。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "TDMは、効果や毒性と血中濃度の相関が明確で、薬物動態の個人差が大きい薬物で有用である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "抗菌薬ではグリコペプチド系薬とアミノグリコシド系薬、抗真菌薬ではボリコナゾールでTDMが行われる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "抗菌薬のTDM実施は、適切な抗菌薬の選択や治療期間と並び、抗菌薬適正使用を行ううえでの柱の一つと位置づけられている。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "アミノグリコシド系薬のTDM",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "アミノグリコシド系薬の代表薬は、ゲンタマイシン、トブラマイシン、アミカシン、アルベカシンである。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "アミノグリコシド系薬は細菌の30Sリボソームに結合してタンパク合成を阻害し、殺菌的に作用する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "アミノグリコシド系薬の殺菌作用は濃度依存性であり、有効性は最高血中濃度と最小発育阻止濃度の比（Cmax/MIC）で決まる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "アミノグリコシド系薬の効果の指標として、Cmax/MIC比8〜10以上が目標とされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "アミノグリコシド系薬の1日1回投与では高いピークが得られ、トラフ期間に腎尿細管への蓄積が減るため、分割投与と同等の有効性で腎毒性が軽減されうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "アミノグリコシド系薬は腎臓から未変化体で排泄されるため、腎機能低下では血中濃度が上昇しやすい。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "アミノグリコシド系薬の腎毒性は、近位尿細管への蓄積による急性尿細管障害であり、多くは中止により可逆性である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "アミノグリコシド系薬の耳毒性は、蝸牛・前庭の有毛細胞障害によるもので、しばしば不可逆性であり、投与中止後も進行しうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "1日1回投与におけるゲンタマイシン・トブラマイシンの目標は、ピーク濃度8〜10 μg/mL以上、トラフ濃度1 μg/mL未満とされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "アミカシンのトラフ目標は4 μg/mL未満とされ、ピーク目標はMICに応じて設定される。MICが4 μg/mL以下の場合のピーク目標41〜49 μg/mL以上という数値は[?]である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "アミノグリコシド系薬の血中濃度測定は、投与開始2日目に行うことが推奨される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "グリコペプチド系薬のTDM",
+      "statements": [
+        {
+          "id": "C17",
+          "text": "グリコペプチド系薬のバンコマイシンとテイコプラニンもTDMの対象である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "バンコマイシンの有効性と安全性の指標はAUC/MIC比であり、重症MRSA感染症では400〜600を目標とする。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "従来のトラフ濃度15〜20 mg/Lを目標とする方法はAUCの代替指標として不十分であることが示され、現在はAUCに基づく投与設計が推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "テイコプラニンの血中濃度測定は4日目に行い、重症時にはトラフ濃度20〜40 μg/mLを目標とする。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "comparison",
+      "title": "TDMの対象とならない抗菌薬",
+      "statements": [
+        {
+          "id": "C21",
+          "text": "カルバペネム系薬はβ-ラクタム系抗菌薬であり、治療域が広いため通常はTDMの対象とされない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "セファロスポリン系薬もβ-ラクタム系抗菌薬であり、治療域が広いため通常はTDMの対象とされない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "β-ラクタム系薬の薬効指標は、遊離薬物濃度がMICを上回る投与間隔の割合（fT>MIC）である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "重症患者ではβ-ラクタム系薬の薬物動態が大きく変動するため、個別化投与としてTDMが推奨される場合がある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "ニューキノロン系薬（フルオロキノロン系薬）は、日本の抗菌薬TDMガイドラインのTDM対象薬に含まれない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "リンコマイシン系薬（クリンダマイシンなど）は、日本の抗菌薬TDMガイドラインのTDM対象薬に含まれない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "その他のTDM対象薬",
+      "statements": [
+        {
+          "id": "C27",
+          "text": "抗菌薬以外では、ジゴキシン、テオフィリン、フェニトイン、リチウム、シクロスポリンなどがTDMの対象となる代表的な薬物である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "ボリコナゾールは抗真菌薬でTDMの対象であり、トラフ濃度は1〜2 μg/mL以上、4 μg/mL未満を目標とする。アスペルギルス感染症ではトラフ濃度2 μg/mL以上を目標とする。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "TDMの対象薬は、血中濃度と効果・毒性の関係が明確で、治療域が定められていることが条件である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC9"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "採血と結果の解釈",
+      "statements": [
+        {
+          "id": "C30",
+          "text": "血中濃度の解釈には採血時刻が不可欠であり、ピークは投与終了後、トラフは次回投与直前に測定する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "血中濃度は腎機能、年齢、体重、併用薬などにより大きく変動するため、測定値だけで判断せず、臨床所見と合わせて投与設計を見直す。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC9",
+            "SRC3"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "両者ともTDMの対象となる抗菌薬である。アミノグリコシド系薬は濃度依存性殺菌で指標はCmax/MIC比（8〜10以上）であり、グリコペプチド系薬のバンコマイシンはAUC/MIC比（400〜600）が指標である。毒性も、アミノグリコシド系薬は腎毒性・耳毒性、バンコマイシンは腎毒性・聴器毒性と重なる部分があるが、モニタリングの指標が異なる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "アミノグリコシド系薬 vs グリコペプチド系薬"
+    },
+    {
+      "points": "アミノグリコシド系薬は治療域が狭くTDMの対象であるのに対し、カルバペネム系薬はβ-ラクタム系で治療域が広く、通常はTDMの対象とされない。カルバペネム系薬の薬効指標はfT>MICであり、濃度依存性のCmax/MICとは異なる。重症患者ではβ-ラクタム系薬でも個別化投与としてTDMが行われる場合がある。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3",
+        "SRC8"
+      ],
+      "topic": "アミノグリコシド系薬 vs カルバペネム系薬"
+    },
+    {
+      "points": "アミノグリコシド系薬はTDMの対象であるのに対し、セファロスポリン系薬はβ-ラクタム系で治療域が広く、通常はTDMの対象とされない。セファロスポリン系薬は時間依存性殺菌で指標はfT>MICであり、アミノグリコシド系薬の濃度依存性殺菌とは対照的である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3",
+        "SRC8"
+      ],
+      "topic": "アミノグリコシド系薬 vs セファロスポリン系薬"
+    },
+    {
+      "points": "アミノグリコシド系薬はTDMの対象であるのに対し、ニューキノロン系薬（フルオロキノロン系薬）は日本の抗菌薬TDMガイドラインの対象薬に含まれない。ニューキノロン系薬も濃度依存性殺菌を示すが、治療域が比較的広く、腎毒性・耳毒性のような血中濃度依存の重篤毒性を回避するための定期的モニタリングは標準化されていない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "アミノグリコシド系薬 vs ニューキノロン系薬"
+    },
+    {
+      "points": "アミノグリコシド系薬はTDMの対象であるのに対し、リンコマイシン系薬（クリンダマイシンなど）はTDMの対象薬に含まれない。リンコマイシン系薬は50Sリボソームに作用する静菌性薬剤であり、30Sリボソームに作用する殺菌性のアミノグリコシド系薬とは機序もモニタリングの必要性も異なる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ],
+      "topic": "アミノグリコシド系薬 vs リンコマイシン系薬"
+    },
+    {
+      "points": "ピーク濃度は投与直後の最高濃度で、アミノグリコシド系薬では有効性（Cmax/MIC）と相関する。トラフ濃度は次回投与直前の最低濃度で、蓄積と毒性（腎毒性・耳毒性）を反映する。ピークが高くてもトラフが十分に低ければ毒性は抑えられるため、1日1回投与では高いピークと低いトラフの両立が目指される。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3",
+        "SRC5"
+      ],
+      "topic": "ピーク濃度 vs トラフ濃度"
+    },
+    {
+      "points": "1日1回投与は高いピークによる殺菌効果と、薬物フリー期間による腎尿細管の回復を両立させる。分割投与では血中濃度が毒性域に留まる時間が長くなり、腎毒性・耳毒性のリスクが高まる。ただし重症腎機能障害、妊婦、熱傷、グラム陽性菌心内膜炎の相乗療法などでは1日1回投与が適さない場合がある。",
+      "sourceIds": [
+        "SRC5",
+        "SRC6"
+      ],
+      "topic": "1日1回投与 vs 分割投与"
+    },
+    {
+      "points": "アミノグリコシド系薬の腎毒性は近位尿細管への蓄積による急性尿細管障害で、多くは中止により可逆性である。一方、耳毒性は蝸牛・前庭の有毛細胞障害で、しばしば不可逆性であり投与中止後も進行しうる。腎毒性はトラフ濃度の上昇と関連し、耳毒性は血中濃度が正常範囲でも起こりうる点が異なる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ],
+      "topic": "腎毒性 vs 耳毒性"
+    },
+    {
+      "points": "従来はトラフ濃度15〜20 mg/LをAUCの代替指標としていたが、トラフ値はAUCとよく相関しないことが示された。2020年の改訂コンセンサスガイドラインではAUC/MIC比400〜600を目標とし、ベイズ推定によるAUC評価が推奨されるようになった。トラフ値のみで15〜20 mg/Lを目指すと過剰投与による腎障害のリスクが高まる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "バンコマイシンのAUCモニタリング vs トラフモニタリング"
+    },
+    {
+      "points": "両者ともグリコペプチド系薬でTDMの対象である。バンコマイシンの指標はAUC/MIC比400〜600で測定は2日目から行うのに対し、テイコプラニンはトラフ濃度が指標で測定は4日目、重症時はトラフ20〜40 μg/mLを目標とする。半減期や投与法の違いが測定時期と目標値の違いにつながっている。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "バンコマイシン vs テイコプラニン"
+    },
+    {
+      "points": "ボリコナゾールは抗真菌薬、アミノグリコシド系薬は抗菌薬で、どちらもTDMの対象である。ボリコナゾールのTDMが必要な理由はCYP2C19の遺伝子多型による代謝の個人差が大きいことで、トラフ濃度1〜2 μg/mL以上、4 μg/mL未満を目標とする。アミノグリコシド系薬のTDMの理由は狭い治療域と腎毒性・耳毒性であり、対象となる毒性と指標が異なる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "ボリコナゾール vs アミノグリコシド系薬"
+    },
+    {
+      "points": "カルバペネム系薬やセファロスポリン系薬は治療域が広く通常はTDMの対象とされないが、重症患者では分布容積の拡大や腎機能変動により薬物動態が大きく変わるため、2020年の国際ポジションペーパーでは重症患者でのβ-ラクタム系薬のルーチンTDMが推奨されている。国家試験の設問が問う「TDMの対象」は通常の対象薬の知識であり、重症例での例外とは区別する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3",
+        "SRC8"
+      ],
+      "topic": "通常のTDM対象外 vs 重症患者でのβ-ラクタム系薬TDM"
+    },
+    {
+      "points": "両者ともアミノグリコシド系薬でTDMの対象である。ゲンタマイシンはグラム陰性菌の第一選択として広く使われ、前庭毒性が目立つのに対し、アミカシンはアミノグリコシド修飾酵素に耐性でスペクトルが最も広く、蝸牛毒性が目立つ。目標濃度も異なり、ゲンタマイシンのピーク目標は8〜10 μg/mL以上、トラフ目標は1 μg/mL未満、アミカシンのトラフ目標は4 μg/mL未満とされる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5",
+        "SRC6"
+      ],
+      "topic": "ゲンタマイシン vs アミカシン"
+    },
+    {
+      "points": "アミノグリコシド系薬やニューキノロン系薬は濃度依存性殺菌で、指標はCmax/MICやAUC/MICである。β-ラクタム系薬は時間依存性殺菌で、指標は遊離薬物濃度がMICを上回る時間の割合（fT>MIC）である。殺菌様式の違いが、1日1回投与の適否やTDMの指標の違いにつながる。",
+      "sourceIds": [
+        "SRC3",
+        "SRC5",
+        "SRC8"
+      ],
+      "topic": "濃度依存性殺菌 vs 時間依存性殺菌"
+    }
+  ],
+  "eraConsiderations": [
+    "第117回出題時（2023年）、アミノグリコシド系薬がTDMの対象であることは抗菌薬TDMガイドライン2016で確立した知識であり、本KBの内容は出題時と一致する。",
+    "抗菌薬TDMガイドラインは2012年初版、2016年改訂、2022年再改訂と版を重ねた。2022年版ではバンコマイシンの指標がトラフからAUCへ移行し、アミノグリコシド系薬の目標濃度がメタ解析に基づき見直されたが、アミノグリコシド系薬がTDM対象である点は変わっていない。",
+    "バンコマイシンのTDMは2009年の米国コンセンサスではトラフ15〜20 mg/Lが推奨されていたが、2020年改訂でAUC/MIC比400〜600を目標とするAUCガイドの投与設計へ移行した。第117回出題時点ではすでに2020年改訂が公表されていた。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "抗菌薬TDM臨床実践ガイドライン2022",
+      "url": "https://www.chemotherapy.or.jp/uploads/files/guideline/tdm2022.pdf",
+      "publisher": "日本化学療法学会・日本TDM学会",
+      "kind": "guideline",
+      "points": "TDMの定義、抗菌薬でTDMが行われる薬剤（グリコペプチド系、アミノグリコシド系、ボリコナゾール）、バンコマイシン・テイコプラニン・アミノグリコシド系薬・ボリコナゾールの採血時期と目標濃度"
+    },
+    {
+      "id": "SRC2",
+      "title": "Therapeutic Monitoring of Vancomycin for Serious Methicillin-Resistant Staphylococcus aureus Infections: A Revised Consensus Guideline and Review (ASHP/IDSA/PIDS/SIDP, 2020)",
+      "url": "https://www.idsociety.org/practice-guideline/vancomycin",
+      "publisher": "Infectious Diseases Society of America",
+      "kind": "guideline",
+      "points": "バンコマイシンのAUC/MIC比400〜600の目標、トラフからAUCへの移行、ベイズ推定によるAUC評価の推奨"
+    },
+    {
+      "id": "SRC3",
+      "title": "Antimicrobial therapeutic drug monitoring in critically ill adult patients: a Position Paper",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7223855/",
+      "publisher": "Intensive Care Medicine (ESICM/ESCMID/IATDMCT/ISAC)",
+      "kind": "society",
+      "points": "重症患者における抗菌薬TDMの推奨（アミノグリコシド系薬、β-ラクタム系薬、リネゾリド、テイコプラニン、バンコマイシン、ボリコナゾール）、アミノグリコシド系薬のCmax/MIC目標8〜10以上"
+    },
+    {
+      "id": "SRC4",
+      "title": "Therapeutic Monitoring of Vancomycin for Serious Methicillin-Resistant Staphylococcus aureus Infections: A Revised Consensus Guideline and Review (executive summary)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32658968/",
+      "publisher": "Clinical Infectious Diseases (Rybak et al., 2020)",
+      "kind": "guideline",
+      "points": "バンコマイシンのAUC/MIC比400〜600の目標、トラフ15〜20 mg/LがAUCの代替指標として不十分であること"
+    },
+    {
+      "id": "SRC5",
+      "title": "Gentamicin",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK557550/",
+      "publisher": "StatPearls (NCBI Bookshelf)",
+      "kind": "reference",
+      "points": "ゲンタマイシンの濃度依存性殺菌、腎排泄、腎毒性・耳毒性の可逆性の違い、1日1回投与と分割投与の毒性リスクの違い"
+    },
+    {
+      "id": "SRC6",
+      "title": "Aminoglycoside-Related Nephrotoxicity and Ototoxicity in Clinical Practice: A Review of Pathophysiological Mechanism and Treatment Options",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36738370/",
+      "publisher": "Advances in Therapy (Le et al., 2023)",
+      "kind": "review",
+      "points": "アミノグリコシド系薬の腎毒性（近位尿細管蓄積、可逆性）と耳毒性（有毛細胞障害、不可逆性）の機序"
+    },
+    {
+      "id": "SRC7",
+      "title": "Amikacin",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK430908/",
+      "publisher": "StatPearls (NCBI Bookshelf)",
+      "kind": "reference",
+      "points": "アミカシンの適応、腎毒性・耳毒性（聴力低下・前庭障害）、血中濃度モニタリングの必要性"
+    },
+    {
+      "id": "SRC8",
+      "title": "Beta-Lactams Dosing in Critically Ill Patients with Gram-Negative Bacterial Infections: A PK/PD Approach",
+      "url": "https://www.mdpi.com/2079-6382/10/10/1154",
+      "publisher": "Antibiotics (MDPI, 2021)",
+      "kind": "review",
+      "points": "β-ラクタム系薬（ペニシリン、セファロスポリン、カルバペネム、モノバクタム）のPK/PD、fT>MIC、重症患者でのTDMの位置づけ"
+    },
+    {
+      "id": "SRC9",
+      "title": "Therapeutic drug monitoring",
+      "url": "https://australianprescriber.tg.org.au/articles/therapeutic-drug-monitoring.html",
+      "publisher": "Australian Prescriber",
+      "kind": "reference",
+      "points": "TDMの定義、対象となる薬物の条件（薬物動態の個人差、濃度と効果・毒性の相関、狭い治療域、定められた治療域）、モニタリング対象薬の一覧（ジゴキシン、テオフィリン、フェニトインなど）"
+    }
+  ],
+  "researchedBy": "Muse (muse-lane, 2026-12-19)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

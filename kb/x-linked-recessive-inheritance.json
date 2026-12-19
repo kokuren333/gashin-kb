@@ -1,0 +1,414 @@
+{
+  "conceptId": "x-linked-recessive-inheritance",
+  "nameJa": "X連鎖劣性遺伝",
+  "nameEn": "X-Linked Recessive Inheritance",
+  "questionIds": [
+    "medical-111-E-025",
+    "medical-114-C-014"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "X連鎖劣性遺伝は、病因遺伝子がX染色体上にあり、男性ではX染色体を1本しか持たないため、病的バリアントを1コピー持つだけで発症し得る遺伝形式である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "女性では通常、X染色体上の病的バリアントを2コピー持つ場合に発症し、1コピーのみの場合は保因者となり、無症状または症状が軽いことが多い。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "女性で病的バリアントが1コピーでも明らかな症状を示す例外として、病的Xを持つX染色体が優先的に不活化されず正常Xが偏って不活化される（偏ったX染色体不活化）場合があり、45,X（Turner症候群など）のように機能するX染色体が1本しかなく、そのXに病的バリアントがある場合も発症し得る。これらは典型的な46,XX保因女性の表現型ではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC11",
+            "SRC12",
+            "SRC14"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "遺伝伝達の原則",
+      "statements": [
+        {
+          "id": "C4",
+          "text": "父親は息子にY染色体を、娘にX染色体を伝えるため、X連鎖形質には父親から息子への直接伝達（male-to-male transmission）がない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "X連鎖劣性疾患の罹患者は男性に多く、家系図では罹患男性が女性を介して複数世代に現れるパターンが典型的である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "保因者女性と非罹患男性の組合せでは、各妊娠について、息子は50%の確率で罹患し、娘は50%の確率で病的バリアントを受け継ぐ保因者となる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "罹患男性と非保因者女性の組合せでは、息子は父親からX染色体を受け取らないため罹患せず、娘は全員が父親の病的X染色体を受け継いで保因者となる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "女性罹患者が生じるには、通常、父親が罹患し母親が保因者または罹患しているなど、病的X染色体を両親から受け継ぐ状況が必要である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "保因者女性と非罹患男性の組合せでいう息子50%・娘50%は、各妊娠で子の性別を条件にした病的Xの伝達・保因状態の確率である。病的Xの伝達確率を発症確率と同一視できるのは、対象の遺伝子型で完全浸透を仮定し、他の発症原因を考えない範囲に限られる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "罹患男性の息子は父由来のXを受け取らないため、X連鎖病的バリアントの父子間伝達は起こらない。ただし、この遺伝形式上の結論を、息子が他の原因による同様の疾患を絶対に発症しないという意味に拡張してはならない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "家系図による判定",
+      "statements": [
+        {
+          "id": "C11",
+          "text": "家系図で男性罹患者が女性罹患者より多く、父から息子への直接伝達がなく、罹患男性の娘が保因者となって次世代の男児に罹患例が現れる場合、X連鎖劣性遺伝を示唆する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "第111回問題では、提示された家系図をこの特徴に照合してX連鎖劣性遺伝を選ぶ。第114回問題では、浸透率100%という条件により病的遺伝子型を持つ者は原則として発症すると解釈し、性別と父子間伝達のパターンからX連鎖劣性遺伝を判定する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "第111回E-025の図では、発端者は男性で非罹患の両親から生まれ、母方に罹患男性が2人おり、発端者の息子2人と娘2人はいずれも非罹患である。母方の非罹患女性を介して男性に罹患が現れ、発端者から息子へのX連鎖病的Xの直接伝達がないため、公式正答c（X連鎖劣性）と最も整合する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC5",
+            "SRC6",
+            "SRC13"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "第114回C-014の図では、第I世代の非罹患夫婦に罹患息子1人と非罹患娘2人があり、娘2人はそれぞれ非罹患男性との間に罹患息子を1人ずつ持つ。浸透率100%という設問条件下でも、病的Xを1コピー持つヘテロ接合女性は通常は非罹患保因者として病的Xを息子へ伝え得るため、公式正答d（X連鎖劣性）と整合する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC7",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "家系図の所見だけでは、常染色体劣性遺伝を論理的に除外できない。小規模な家系では罹患者が偶然男性に偏り、父から息子への伝達が観察されないことがあり、第114回の浸透率100%も遺伝形式をX連鎖劣性に限定する条件ではない。したがって両問の判定は、非罹患女性を介した母系の分布、男性優位、父子間非伝達を含め、提示選択肢の中で最も整合する形式を選ぶという範囲に限定する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC5",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "浸透率100%は、疾患関連遺伝子型を持つ個人が表現型を示す割合が100%であることを意味し、遺伝子がX染色体上にあるか、優性・劣性かという遺伝形式そのものを変更しない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC4",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "X連鎖劣性の典型的な判定に、罹患男性の娘を介した伝達は必要条件ではない。罹患男性の娘が病的Xを受け継ぐのは一例であり、第111回の発端者の母も第114回の第II世代の娘2人も、図では父が非罹患のため、母から病的Xを受け継いだ保因女性として次世代の息子へ伝える経路だけで両問の所見を説明できる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC5",
+            "SRC7",
+            "SRC13"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "試験での判別ポイント",
+      "statements": [
+        {
+          "id": "C18",
+          "text": "X連鎖劣性では、常染色体遺伝と異なり、男女で発症頻度が大きく異なり、父親から息子への伝達がないことが最重要の判別点である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "家系図だけから遺伝形式を断定する際は、浸透率、表現度、de novo変異、性染色体数の異常などの例外を考慮する必要があるが、試験問題で浸透率100%と明示されている場合は典型的なメンデル遺伝として判定する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "第111回E-025の問題文は家系図（別冊No.4）を示して遺伝形式を問うが、浸透率100%は明示していない。一方、第114回C-014は問題文に『浸透率100%』と明示しているため、浸透率100%を用いた遺伝子型と表現型の対応づけは第114回に限って適用する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5",
+            "SRC7"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "Y連鎖遺伝",
+      "points": "Y染色体上の遺伝子によるため男性のみが罹患し、罹患男性から息子へ伝達される。父から息子への直接伝達がないX連鎖劣性とは逆の家系図パターンである。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "X連鎖優性遺伝",
+      "points": "男性ではX染色体上の病的バリアント1コピーで発症し、女性でも1コピーで発症し得る。罹患男性は全娘に病的X染色体を伝えるが、息子には伝えない。X連鎖劣性では、女性は通常2コピーが必要で、罹患男性の娘は通常保因者となる点が異なる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "常染色体優性遺伝",
+      "points": "病的常染色体遺伝子1コピーで発症し得るため、男女が同程度に罹患し、父から息子への伝達も起こり得る。X連鎖劣性に特徴的な男性優位と父子間非伝達はみられない。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "常染色体劣性遺伝",
+      "points": "病的常染色体遺伝子を両方のコピーに持つと発症し、男女差は原則ない。両親が無症状保因者でも罹患児が生じ得て、家系図では世代を飛ばすことがある。X連鎖劣性では男性が1個の病的X染色体で発症し得る点が異なる。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "浸透率100%と遺伝形式",
+      "points": "浸透率100%は、該当する遺伝子型を持つ者が表現型を示すという条件であり、常染色体優性・常染色体劣性・X連鎖優性・X連鎖劣性・Y連鎖の分類とは別の概念である。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "小規模家系での常染色体劣性との対比",
+      "points": "常染色体劣性でも、非罹患両親から罹患児が生じ、家系が小さければ罹患者が男性に偏ったり父から息子への伝達が観察されなかったりし得る。したがって、両問の図だけで常染色体劣性を論理的に排除するのではなく、母方の非罹患女性を介した複数の罹患男性、男性優位、父子間非伝達を合わせて選択肢中で最も整合するX連鎖劣性と判定する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5",
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "罹患男性の娘を介する伝達がない場合",
+      "points": "罹患男性の娘が保因者となる経路はX連鎖劣性の典型例だが必要条件ではない。父が非罹患の保因女性が、母から受け継いだ病的Xを息子へ伝えるだけでも、母系に罹患男性が連続する家系図は成立する。第111回の発端者の母と第114回の第II世代の娘2人はこの後者の経路に該当する。",
+      "sourceIds": [
+        "SRC2",
+        "SRC5",
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "女性罹患者・明らかな女性症状の例外",
+      "points": "46,XXで病的Xを1コピー持つ女性は通常は無症状または軽症だが、偏ったX染色体不活化により病的Xが主に機能する細胞ではX連鎖劣性疾患を発症し得る。また45,Xでは機能するXが1本だけなので、そのX上の病的バリアントで発症し得る。試験図の非罹患女性を典型的な保因者と読むことと、これらの例外を混同しない。",
+      "sourceIds": [
+        "SRC11",
+        "SRC12",
+        "SRC14"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第111回（2017年）および第114回（2020年）から2026年時点まで、X連鎖劣性遺伝の基本的な判定原則（男性に多い、父から息子への直接伝達がない、女性は通常保因者）は標準的な遺伝学の説明として大きな変更は確認されない。",
+    "MedlinePlus Geneticsの公開資料は約2021年公開の内容で、2026年時点でも同じ基本原則を掲載している。今回確認した資料では、この試験範囲に関係する新たな標準変更や版による判定基準の変更は確認できなかった。",
+    "X連鎖疾患の一部は優性・劣性の分類が明瞭でないため、現在の資料では単にX連鎖と表現する場合もある。しかし、対象問題は典型的なメンデル遺伝形式の選択問題であり、X連鎖劣性として判定する範囲に限定している。",
+    "対象問題の家系図画像は入力データに添付された解像済み画像を確認した。第111回E-025は非罹患両親、母方の罹患男性2人、発端者の非罹患の息子2人・娘2人を示し、浸透率100%は問題文に明示されていない。第114回C-014は第I世代の非罹患夫婦、罹患息子1人、非罹患娘2人、および各娘の罹患息子を示し、浸透率100%を明示している。",
+    "家系図だけでは小規模家系の偶然の性別偏りや、常染色体劣性遺伝を論理的に除外できないため、両問の正答は提示選択肢の中で最も整合する形式として記録する。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "What are the different ways a genetic condition can be inherited?",
+      "url": "https://medlineplus.gov/genetics/understanding/inheritance/inheritancepatterns/",
+      "publisher": "MedlinePlus Genetics, U.S. National Library of Medicine",
+      "kind": "official",
+      "points": "常染色体優性・常染色体劣性・X連鎖優性・X連鎖劣性・Y連鎖の定義、性差、父から息子へのX連鎖形質の直接伝達がないこと、Y連鎖では父から息子へ伝達することを支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "If a genetic disorder runs in my family, what are the chances that my children will have the condition?",
+      "url": "https://medlineplus.gov/genetics/understanding/inheritance/riskassessment/",
+      "publisher": "MedlinePlus Genetics, U.S. National Library of Medicine",
+      "kind": "official",
+      "points": "X連鎖劣性における保因者女性の息子・娘への伝達確率、罹患男性の息子・娘への伝達、保因女性の症状が無症状または軽症であることを支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Penetrance",
+      "url": "https://www.ncbi.nlm.nih.gov/mesh/68019683",
+      "publisher": "National Library of Medicine, NCBI MeSH",
+      "kind": "official",
+      "points": "浸透率を、特定の遺伝子型を持つ者に表現型が現れる割合として定義する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "GeneReviews Glossary",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK5191/",
+      "publisher": "National Center for Biotechnology Information, U.S. National Library of Medicine",
+      "kind": "official",
+      "points": "浸透率、家系図、表現型などの遺伝医学用語の定義を支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "第111回医師国家試験 E問題・E問題別冊",
+      "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-01e_01.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "E025の問題文、家系図（別冊No.4）を用いて遺伝形式を問うこと、選択肢にX連鎖劣性・常染色体劣性等があることを直接確認できる。"
+    },
+    {
+      "id": "SRC6",
+      "title": "第111回医師国家試験 正答値表",
+      "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-01seitou.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "E025の公式正答がCであることを直接確認できる。"
+    },
+    {
+      "id": "SRC7",
+      "title": "第114回医師国家試験 C問題",
+      "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200421-01c_01.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "C014の問題文、浸透率100%の条件、家系図、遺伝形式の選択肢を直接確認できる。"
+    },
+    {
+      "id": "SRC8",
+      "title": "第114回医師国家試験 正答値表",
+      "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp200421-01seitou.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "C014の公式正答がDであることを直接確認できる。"
+    },
+    {
+      "id": "SRC9",
+      "title": "What are reduced penetrance and variable expressivity?",
+      "url": "https://medlineplus.gov/genetics/understanding/inheritance/penetranceexpressivity/",
+      "publisher": "MedlinePlus Genetics, U.S. National Library of Medicine",
+      "kind": "official",
+      "points": "浸透率を、特定の遺伝的バリアントを持つ人のうち表現型を示す割合として定義する。"
+    },
+    {
+      "id": "SRC10",
+      "title": "If a genetic disorder runs in my family, what are the chances that my children will have the condition?",
+      "url": "https://medlineplus.gov/genetics/understanding/inheritance/riskassessment/",
+      "publisher": "MedlinePlus Genetics, U.S. National Library of Medicine",
+      "kind": "official",
+      "points": "保因者女性の息子50%・娘50%の伝達確率、罹患男性の息子・娘への伝達、保因女性の典型的表現型を支持する。"
+    },
+    {
+      "id": "SRC11",
+      "title": "Clinical relevant Bruton's X-linked tyrosine kinase deficiency in a female with extreme X-chromosome inactivation",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12777174/",
+      "publisher": "Clinical Case Reports / PubMed Central",
+      "kind": "peer_reviewed",
+      "points": "正常Xの偏った不活化により、X連鎖劣性疾患の女性保因者が男性罹患者に似た症状を示し得ることを支持する。"
+    },
+    {
+      "id": "SRC12",
+      "title": "Turner syndrome",
+      "url": "https://medlineplus.gov/genetics/condition/turner-syndrome/",
+      "publisher": "MedlinePlus Genetics, U.S. National Library of Medicine",
+      "kind": "official",
+      "points": "45,X／monosomy Xでは通常2本のXのうち1本だけが存在することを支持する。"
+    },
+    {
+      "id": "SRC13",
+      "title": "第111回医師国家試験 E問題別冊",
+      "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp170425-01e_01a.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "E025が参照する別冊No.4の家系図画像を含む公式別冊であり、発端者、母方の罹患男性、発端者の子の性別・罹患状態を直接確認できる。"
+    },
+    {
+      "id": "SRC14",
+      "title": "Duchenne muscular dystrophy coexisting with Down syndrome or Turner syndrome: Two case reports",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13217180/",
+      "publisher": "World Journal of Clinical Pediatrics / PubMed Central",
+      "kind": "peer_reviewed",
+      "points": "X連鎖劣性のDMDが、45,Xを含むモザイクTurner症候群の女性で発症した症例を報告し、機能するX染色体が1本または限られる状況で女性発症が起こり得ることを支持する。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-10",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

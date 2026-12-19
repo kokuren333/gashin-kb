@@ -1,0 +1,503 @@
+{
+  "conceptId": "traumatic-perilymphatic-fistula",
+  "nameJa": "外傷性外リンパ瘻",
+  "nameEn": "Traumatic Perilymphatic Fistula",
+  "questionIds": [
+    "medical-113-A-026"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・病態",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "外リンパ瘻は、内耳の外リンパ腔と中耳腔（または乳突腔・頭蓋腔）との間に生じた異常な交通である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "瘻孔は最も多く前庭窓（卵円窓）または蝸牛窓（正円窓）に生じ、その他にfissula ante fenestramや水平半規管などにも生じうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "外リンパが中耳腔へ漏出すると外リンパ量が減少し、蝸牛と前庭の両方の機能障害をきたす。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "外リンパ瘻は中耳と内耳の交通を通じて逆行性感染を起こし、髄膜炎を生じうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "骨迷路の欠損により膜迷路が露出した状態を迷路瘻孔、外リンパの漏出を伴うものを外リンパ瘻として区別する定義がある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "etiology",
+      "title": "原因・誘因",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "外傷は外リンパ瘻の最も多い原因であり、耳かき棒や綿棒などによる穿通性外傷では鼓膜を貫通した異物があぶみ骨底板や内耳窓を損傷する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "側頭骨骨折などの鈍的外傷、爆風・ダイビング・飛行などの外因性圧外傷、くしゃみ・鼻かみ・重量物運搬・力みなどの内因性圧外傷も外リンパ瘻の原因となる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "医原性ではアブミ骨手術後に外リンパ瘻が生じることがあり、約1%のアブミ骨手術で発生するとされる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "真珠腫などの中耳疾患、内耳奇形、中耳・内耳手術も原因となり、十分な検索を行っても20〜40%は特発性のままである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症状",
+      "statements": [
+        {
+          "id": "C10",
+          "text": "主な症状は感音難聴、回転性めまい・ふらつき、耳鳴、耳閉塞感であり、難聴を訴えずめまい・平衡障害が主訴の場合もある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "症状の経過は急性、進行性、変動性、再発性など多様であり、聴力は突然発症する例が多いが、進行性・変動性の例もある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "水の流れるような耳鳴や水の流れる感じ、発症時に膜が破れるような音（pop音）を伴うことがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "外耳・中耳への加圧または減圧でめまいを訴えたり眼振が誘発されたりする（瘻孔症状・Hennebert徴候）。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "耳かき棒による穿通直後から聴力低下と回転性めまい、耳鳴が持続するのが外傷性外リンパ瘻の典型的な発症様式である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断",
+      "statements": [
+        {
+          "id": "C15",
+          "text": "確実例の診断は、顕微鏡・内視鏡で中耳と内耳の間の瘻孔を直接確認すること、または中耳から外リンパ特異的蛋白Cochlin-tomoprotein（CTP）を検出することによる（日本外リンパ瘻診断基準2013）。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "CTPのELISA法は感度86.4%、特異度100%、ROC曲線下面積0.918と報告されており、CTP 0.8 ng/ml以上を陽性とする。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "聴力検査では感音難聴を認めることが多く、混合性難聴となる例もある（国内8例の検討では感音難聴5例、混合性難聴3例）。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "側頭骨高分解能CTは第一選択の画像検査であるが、外リンパ瘻に特異的な所見を呈することはまれで、CTで明らかな異常を認めないことは少なくない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "CTで迷路気腫（前庭・半規管・蝸牛内の空気）がみられれば外リンパ瘻に特異的だが感度は低く、内耳窓窩の液体貯留は感度が高いが特異度は低い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "確定診断は多くの場合、鼓室試験解放術で漏出を直接確認することで得られる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療・手術適応",
+      "statements": [
+        {
+          "id": "C21",
+          "text": "治療はまず安静・保存的治療（臥床安静、頭部挙上、力み・Valsalva手技・重量物運搬・ダイビング・飛行の回避）で経過をみる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "保存的治療中に聴力低下が進行する、または改善が認められない場合、めまい症状が増悪する場合には鼓室試験解放術を行い内耳窓閉鎖術を施行する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "内耳窓閉鎖術では鼓膜を挙上し、脂肪・筋膜・軟骨膜・結合組織などで前庭窓・蝸牛窓を被覆して瘻孔を閉鎖する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "自家血を用いたblood patch（中耳腔への血液注入）も治療選択肢の一つであり、保存的治療と手術の中間の位置づけである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "外科治療ではめまい・平衡機能の改善は良好だが、難聴・耳鳴などの蝸牛症状の改善は前庭症状より劣るとされる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "発症から30日以内の手術で聴力改善が得られやすいとする報告があり、疑い例では数日間の経過観察ののち早期に手術を検討する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prognosis",
+      "title": "予後・合併症・鑑別",
+      "statements": [
+        {
+          "id": "C27",
+          "text": "放置すれば聴力低下の進行や持続するめまいをきたしうるほか、逆行性感染による髄膜炎の危険がある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "外リンパ瘻の症状はメニエール病、前庭神経炎、迷路炎、突発性難聴と類似するため、これらとの鑑別が必要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "鼓膜穿孔は外リンパ瘻そのものの所見ではなく、穿通性外傷による合併所見であり、穿孔の存在自体が外リンパ瘻の診断を直接意味するわけではない[?]。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "外リンパ瘻に対する保存的治療のみでの自然治癒率は、定量的に確立していない[?]。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "メニエール病は内リンパ水腫による反復性のめまい・変動性難聴・耳鳴・耳閉感で、蝸牛・前庭症状が発作性に反復する。外リンパ瘻も変動性・反復性の経過をとりメニエール病と区別しがたい例があるが、外傷や圧外傷などの誘因、瘻孔症状（加圧・減圧によるめまい・眼振）、CTP陽性などが外リンパ瘻を示唆する。",
+      "sourceIds": [
+        "SRC5",
+        "SRC1"
+      ],
+      "topic": "外リンパ瘻 vs メニエール病"
+    },
+    {
+      "points": "突発性難聴は原因不明の急性感音難聴で、めまいを伴うこともある。外リンパ瘻も急性感音難聴として発症しうるが、外傷・圧外傷の既往、瘻孔症状、迷路気腫、CTP陽性があれば外リンパ瘻が疑われ、鼓室試験解放術による確定診断と内耳窓閉鎖術が治療となる。",
+      "sourceIds": [
+        "SRC5",
+        "SRC10"
+      ],
+      "topic": "外リンパ瘻 vs 突発性難聴"
+    },
+    {
+      "points": "前庭神経炎・迷路炎はウイルス性などが原因の急性前庭障害で、回転性めまいと眼振をきたすが、通常は外リンパ瘻のような感音難聴や瘻孔症状を伴わない。外リンパ瘻では難聴・耳鳴・耳閉感などの蝸牛症状を伴うことが多く、誘因の既往が鑑別の手がかりとなる。",
+      "sourceIds": [
+        "SRC5"
+      ],
+      "topic": "外リンパ瘻 vs 前庭神経炎・迷路炎"
+    },
+    {
+      "points": "良性発作性頭位めまい症は頭位変換で誘発される短時間の回転性めまいで、聴力低下や耳鳴を伴わない。外リンパ瘻では持続する聴力低下・耳鳴・耳閉感を伴い、めまいは外耳・中耳への加圧・減圧でも誘発される。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "外リンパ瘻 vs 良性発作性頭位めまい症"
+    },
+    {
+      "points": "外傷性外リンパ瘻は側頭骨骨折や耳かき棒などの穿通性中耳外傷といった明確な外力に続発する。特発性は明らかな原因・誘因がなく、十分な検索を行っても20〜40%が特発性のままである。両者とも症状・診断・治療の基本は同じである。",
+      "sourceIds": [
+        "SRC3",
+        "SRC1"
+      ],
+      "topic": "外傷性 vs 特発性外リンパ瘻"
+    },
+    {
+      "points": "前庭窓（卵円窓）の瘻孔はあぶみ骨底板周辺の損傷によることが多く、正円窓（蝸牛窓）の瘻孔は正円窓膜の破裂による。国内8例の検討では術中に前庭窓6例、正円窓3例（1例は両方）からの漏出を認めた。手術では両内耳窓をともに被覆することが多い。",
+      "sourceIds": [
+        "SRC2",
+        "SRC6"
+      ],
+      "topic": "前庭窓 vs 蝸牛窓の瘻孔"
+    },
+    {
+      "points": "保存的治療は臥床安静・頭部挙上と、力み・Valsalva手技・重量物運搬・ダイビング・飛行の回避で、第一選択である。聴力低下の進行・改善なし、めまいの増悪があれば鼓室試験解放術＋内耳窓閉鎖術へ移行する。保存的治療の失敗が手術の適応であり、手術は瘻孔の直接確認と閉鎖を同時に行う。",
+      "sourceIds": [
+        "SRC2",
+        "SRC5"
+      ],
+      "topic": "保存的治療 vs 内耳窓閉鎖術"
+    },
+    {
+      "points": "外リンパの漏出は中耳腔への漏出であり、外耳道へ流れ出る耳漏とはならない。外傷後の水様性耳漏は頭蓋底骨折に伴う髄液漏を示唆し、β2トランスフェリンなどで髄液を確認する。髄液漏は髄膜炎の危険があり観察・入院を要するが、外リンパ瘻の緊急手術の適応とは別問題である。",
+      "sourceIds": [
+        "SRC8",
+        "SRC1"
+      ],
+      "topic": "外リンパ漏出 vs 髄液性耳漏（CSF otorrhea）"
+    },
+    {
+      "points": "外リンパ瘻による難聴は感音難聴が中心で、混合性難聴となる例もある。鼓膜穿孔による伝音難聴は気導骨導差として現れる。気導骨導差の縮小は伝音成分の改善を意味し、外リンパ瘻の悪化ではない。手術適応となるのは感音難聴成分の進行性低下や改善不良である。",
+      "sourceIds": [
+        "SRC2",
+        "SRC1"
+      ],
+      "topic": "感音難聴 vs 伝音難聴（気導骨導差）"
+    },
+    {
+      "points": "瘻孔検査（外耳道・中耳への加圧で眼振・めまいが誘発されるHennebert徴候）が陽性であれば外リンパ瘻を強く示唆する。ただし陰性でも外リンパ瘻は否定できず、国内8例の検討では瘻孔症状を認めたのは1例のみであった。",
+      "sourceIds": [
+        "SRC6",
+        "SRC3",
+        "SRC2"
+      ],
+      "topic": "瘻孔検査陽性 vs 陰性"
+    },
+    {
+      "points": "迷路気腫（前庭・半規管・蝸牛内の空気）は外リンパ瘻に特異的なCT所見だが感度は低く、認められなくても外リンパ瘻は否定できない。内耳窓窩の液体貯留は感度が高いが特異度は低い。側頭骨CTで明らかな異常を認めないことは外リンパ瘻では珍しくない。",
+      "sourceIds": [
+        "SRC6",
+        "SRC2"
+      ],
+      "topic": "迷路気腫あり vs なし（側頭骨CT）"
+    },
+    {
+      "points": "CTP陽性（中耳洗浄液でCTP 0.8 ng/ml以上）は外リンパ漏出の確実例の診断根拠となり、感度86.4%、特異度100%と報告されている。CTP陰性でも外リンパ瘻を完全には否定できず、臨床像と合わせて判断する。",
+      "sourceIds": [
+        "SRC4",
+        "SRC3"
+      ],
+      "topic": "CTP陽性 vs 陰性"
+    },
+    {
+      "points": "めまいの増悪は保存的治療から緊急手術へ移行する適応である。一方、味覚障害は中耳腔を走行する鼓索神経の障害によるもので、舌前2/3の味覚を担う神経の損傷で生じるが、外リンパ瘻の緊急手術の適応にはならない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC9"
+      ],
+      "topic": "めまいの増悪 vs 味覚障害の出現"
+    },
+    {
+      "points": "鼓膜穿孔の拡大は外リンパ瘻の手術適応のリストに含まれない。手術適応は聴力低下の進行・改善なしとめまいの増悪である。穿孔そのものは穿通性外傷による合併所見であり、穿孔の大きさの変化は外リンパ瘻の病勢を直接反映しない。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "鼓膜穿孔の拡大 vs めまいの増悪"
+    }
+  ],
+  "eraConsiderations": [
+    "第113回（2019年）出題時と現在で、外リンパ瘻の診断・治療の基本（保存的治療が第一選択で、めまいの増悪・聴力の進行性低下が手術適応）は変わっていない。",
+    "日本外リンパ瘻診断基準は2013年案（平成25年）に基づき、CTPのELISA法は2018年に確立された。出題当時（2019年）も現在も、確実例は瘻孔の直接確認またはCTP検出による。",
+    "CTP検査の保険収載の時期や2013年以降の診断基準の改訂の有無は未確認であり[?]、本KBでは2013年基準を前提としている。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Perilymphatic Fistula",
+      "url": "https://www.statpearls.com/point-of-care/23988",
+      "publisher": "StatPearls Publishing (NCBI Bookshelf NBK563221)",
+      "kind": "reference",
+      "points": "外リンパ瘻の定義、原因（外傷・医原性・圧外傷）、特発性20〜40%、症状（難聴・平衡障害・耳閉感・耳鳴）、アブミ骨手術後約1%、迷路瘻孔との区別"
+    },
+    {
+      "id": "SRC2",
+      "title": "外リンパ瘻症例の検討",
+      "url": "https://www.jstage.jst.go.jp/article/audiology/56/5/56_579/_pdf/-char/ja",
+      "publisher": "Audiology Japan 2013;56(5):579-580（佐藤満雄ら、近畿大学耳鼻咽喉科学講座）",
+      "kind": "primary",
+      "points": "外リンパ瘻の定義と原因・誘因、術前検査で特異的所見はまれ、治療は安静・保存的治療が第一で聴力低下の進行・改善なし・めまい増悪時に鼓室試験解放術＋内耳窓閉鎖術、術後めまい改善良好・蝸牛症状改善は劣る、8例中感音難聴5例・混合性難聴3例、前庭窓6例・正円窓3例"
+    },
+    {
+      "id": "SRC3",
+      "title": "Definite diagnosis of perilymphatic fistula (PLF) by biochemical diagnostic marker CTP — Japanese PLF diagnostic Criteria 2013",
+      "url": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000014813",
+      "publisher": "厚生省特定疾患急性高度難聴調査研究班（UMIN-CTR UMIN000012698）",
+      "kind": "official",
+      "points": "日本外リンパ瘻診断基準2013：確実例（瘻孔の直接確認またはCTP検出）、疑い例（外傷・圧外傷などの誘因＋蝸牛・前庭症状）、参考所見（水の流れるような耳鳴、pop音、Hennebert徴候、迷路気腫、急性・進行性・変動性・再発性の経過）"
+    },
+    {
+      "id": "SRC4",
+      "title": "The diagnostic performance of a novel ELISA for human CTP (Cochlin-tomoprotein) to detect perilymph leakage",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29377910",
+      "publisher": "PLoS One 2018;13(1):e0191498 (Ikezono T et al.)",
+      "kind": "primary",
+      "points": "CTP ELISA法の診断能：感度86.4%、特異度100%、AUC 0.918、陽性基準CTP 0.8 ng/ml以上、外リンパ瘻の定義"
+    },
+    {
+      "id": "SRC5",
+      "title": "Perilymphatic Fistula (PLF): Radiology, Symptoms & Treatment",
+      "url": "https://my.clevelandclinic.org/health/diseases/22383-perilymphatic-fistula",
+      "publisher": "Cleveland Clinic",
+      "kind": "official",
+      "points": "保存的治療（安静1〜2週間）が第一選択、blood patch、保存的治療無効時の手術（鼓膜挙上・組織移植片による内耳窓被覆）、術後の頭部挙上と耳への負担回避、メニエール病・前庭神経炎・迷路炎との類似"
+    },
+    {
+      "id": "SRC6",
+      "title": "Perilymphatic fistula",
+      "url": "https://radiopaedia.org/articles/perilymphatic-fistula?lang=gb",
+      "publisher": "Radiopaedia.org",
+      "kind": "reference",
+      "points": "定義（内耳と中耳の異常交通、多くは正円窓・卵円窓）、原因（鈍的外傷、耳かき棒・綿棒による穿通性外傷、圧外傷、手術）、症状、瘻孔検査（加圧で眼振）、CT所見（迷路気腫は特異的だが感度低、内耳窓窩の液体は感度高・特異度低）、治療（保存的治療、blood patch、脂肪・筋膜・軟骨膜・ゼラチンスポンジによる窓の移植）"
+    },
+    {
+      "id": "SRC7",
+      "title": "Diagnosis and Treatment of Perilymphatic Fistula",
+      "url": "https://pubmed.ncbi.nlm.nih.gov:443/29794455/",
+      "publisher": "Advances in Oto-Rhino-Laryngology 2018;81:36-46 (Deveze A et al.)",
+      "kind": "review",
+      "points": "外リンパ瘻の定義（正円窓・卵円窓、骨折部、microfissureなど）、症状・検査・画像の総説、日本のCTPを用いた診断基準と全国調査、瘻孔閉鎖による外科的治療"
+    },
+    {
+      "id": "SRC8",
+      "title": "Basilar Skull Fractures",
+      "url": "https://www.statpearls.com/point-of-care/18164",
+      "publisher": "StatPearls Publishing",
+      "kind": "reference",
+      "points": "頭蓋底骨折の徴候としての髄液性耳漏・鼻漏、β2トランスフェリンによる髄液確認、髄膜炎の危険と観察・入院の必要性、耳漏は数時間〜数日遅れて出現しうる"
+    },
+    {
+      "id": "SRC9",
+      "title": "Anatomy, Head and Neck, Chorda Tympani",
+      "url": "https://www.statpearls.com/point-of-care/19486",
+      "publisher": "StatPearls Publishing",
+      "kind": "reference",
+      "points": "鼓索神経は顔面神経の枝で中耳腔を走行し舌前2/3の味覚を担う、中耳手術での損傷はよくあるが長期的な臨床的意義は小さい、中耳の炎症性疾患でも味覚障害をきたす"
+    },
+    {
+      "id": "SRC10",
+      "title": "外リンパ瘻の臨床像—文献的考察",
+      "url": "https://webview.isho.jp/journal/detail/pdf/10.11477/mf.1492209940",
+      "publisher": "耳鼻咽喉科 1985;57(4):271-278",
+      "kind": "review",
+      "points": "外リンパ瘻の臨床像の文献的考察、逆行性感染による髄膜炎、115例の検討で発症30日以内の手術で聴力改善が多いこと、数日間の経過観察ののち30日以内の手術が推奨されること"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

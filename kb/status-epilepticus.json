@@ -1,0 +1,532 @@
+{
+  "conceptId": "status-epilepticus",
+  "nameJa": "てんかん重積状態",
+  "nameEn": "Status epilepticus",
+  "questionIds": [
+    "medical-113-E-031",
+    "medical-117-E-027"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "てんかん重積状態は、発作終結の機序の破綻、または異常に遷延する発作を来す機序の開始により生じる状態である。発作がt1を過ぎると持続的発作活動とみなされ、t2を過ぎると神経細胞死などの長期的な後遺症のリスクが生じる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "強直間代性（けいれん性）重積状態では、t1は5分、t2は30分とされる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "けいれん発作が5分以上持続する場合、または意識が回復しないまま発作を繰り返す場合には、重積状態として直ちに治療を開始する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "焦点性重積状態ではt1は10分とされ、意識障害を伴う焦点性重積状態のt2は60分を超えるとされる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態生理",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "けいれんが遷延するとGABA-A受容体が細胞内に取り込まれてベンゾジアゼピン系薬剤の効果が減弱し、NMDA受容体が上方制御されて興奮毒性が増す。そのため治療の遅延は薬剤抵抗性の増大につながる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "ベンゾジアゼピン系薬剤はGABA-A受容体に作用して抑制性伝達を増強し、けいれんを速やかに停止させる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "けいれんの持続により高体温、乳酸アシドーシス、横紋筋融解、誤嚥、呼吸不全、循環不全などの全身合併症が生じうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "けいれん性重積状態が30分以上持続すると、神経細胞の不可逆的な障害が起こりうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "疫学・原因",
+      "statements": [
+        {
+          "id": "C9",
+          "text": "てんかん重積状態の発症率は人口10万人あたり年間約7〜40例で、乳幼児期と高齢者にピークがある二峰性の年齢分布を示す。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "既知のてんかんがある成人では、抗けいれん薬の服薬中断や不遵守が重積状態の最も多い誘因の一つである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "成人の急性症候性の原因には脳卒中、頭部外傷、中枢神経感染症、代謝異常、アルコール離脱などがある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "小児では熱性けいれん重積が最も多い原因であり、中枢神経感染症や先天性代謝異常も原因となる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC6",
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症状・合併症",
+      "statements": [
+        {
+          "id": "C13",
+          "text": "けいれん性重積状態では強直間代けいれんが持続し、発作の間欠期にも意識が baseline に回復しない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "けいれんが臨床的に停止した後も意識が戻らない場合、非けいれん性重積状態が持続していることがあり、脳波検査が必要になる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "遷延するけいれんは初期には頻脈や血圧上昇を来し、経過とともに低血圧や呼吸抑制へ進展しうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "けいれん性重積状態の短期死亡率は成人で10〜30%程度とされ、高齢者や急性症候性の原因で高い。一方、小児では3%未満とされる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断",
+      "statements": [
+        {
+          "id": "C17",
+          "text": "診断と並行して気道・呼吸・循環の確保、酸素投与、静脈路確保、血糖測定を行う。低血糖があれば是正する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "原因検索として血液検査（電解質、カルシウム、マグネシウム、血糖、抗けいれん薬血中濃度）、頭部CTやMRI、髄液検査などを考慮する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "けいれんが臨床的に停止した後10分以内に意識が baseline に戻らない場合や、昏睡・麻酔薬投与中は、1時間以内の緊急脳波検査と持続脳波モニタリングを行う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "非けいれん性重積状態は臨床所見だけでは診断が困難であり、脳波所見による診断が必要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C21",
+          "text": "けいれん性重積状態の第一選択薬はベンゾジアゼピン系薬剤であり、静脈路が確保できていればジアゼパムまたはロラゼパムを静注する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "静脈路がない場合、筋注ミダゾラムが有効であり、直腸ジアゼパム、経鼻ミダゾラム、頬側ミダゾラムも選択肢となる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "日本では注射用ロラゼパムは入手できないため、静注ジアゼパムが第1期治療の標準的な薬剤である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "ジアゼパム静注の抗けいれん効果は通常約20分間であり、効果不十分な場合は5〜10分後に追加投与できるが、呼吸抑制に注意する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "ジアゼパムは筋注では効果発現が遅く変動が大きいため筋注は推奨されず、生理食塩液やブドウ糖液で希釈すると混濁するため原液で静注する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "ベンゾジアゼピン系薬剤が無効な場合の第二選択薬は、ホスフェニトイン（フェニトイン）、バルプロ酸、レベチラセタムの静注であり、ESETT試験では3剤の有効性に有意差はなかった。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "ベンゾジアゼピン系薬剤と第二選択薬が無効な難治性重積状態では、ミダゾラム、プロポフォール、バルビツール酸系薬剤などの全身麻酔薬の持続投与を行い、持続脳波で発作抑制またはバーストサプレッションを目標とする。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "ジアゼパム坐薬は速効性に乏しく、持続するけいれんの制御には通常有効でない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "febrile-status",
+      "title": "熱性けいれん重積",
+      "statements": [
+        {
+          "id": "C29",
+          "text": "熱性けいれん重積は、発熱に伴うけいれんが30分以上持続するものと定義される。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "熱性けいれん重積の急性期治療もベンゾジアゼピン系薬剤が第一選択であり、小児では直腸ジアゼパムの有効性が示されている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "解熱薬の投与はけいれんそのものを停止させる作用を持たないため、けいれん持続中の次の対応とはならない。[?]",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prognosis",
+      "title": "予後",
+      "statements": [
+        {
+          "id": "C32",
+          "text": "てんかん重積状態の予後は、原因、重積状態の持続時間、年齢に最も強く関連する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "抗けいれん薬の中断による重積状態は、脳卒中や低酸素性脳損傷などの急性症候性によるものより予後が比較的良好な傾向がある。[?]",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC6"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "単純熱性けいれんは通常15分未満の全身性けいれんで、24時間以内に再発せず良性とされる。熱性けいれん重積は発熱に伴うけいれんが30分以上持続するもので、ベンゾジアゼピン系薬剤による速やかな治療を要する。",
+      "sourceIds": [
+        "SRC7"
+      ],
+      "topic": "単純熱性けいれん"
+    },
+    {
+      "points": "単発のてんかん発作は多くが1〜2分で自然に終結する。けいれんが5分以上持続する場合は自然終結しにくく薬剤抵抗性となりやすいため、重積状態として治療を開始する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "単発のてんかん発作"
+    },
+    {
+      "points": "けいれん性重積状態は強直間代けいれんが明らかで臨床診断できる。非けいれん性重積状態は明らかなけいれんを伴わず、意識障害や昏迷のみで経過するため、脳波検査による診断が必要である。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4"
+      ],
+      "topic": "非けいれん性重積状態"
+    },
+    {
+      "points": "心因性非てんかん性発作はけいれん様の動きを呈するが、発作中に脳波でてんかん性放電を認めない。てんかん重積状態との鑑別には、治療と並行した脳波記録が有用である。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "心因性非てんかん性発作"
+    },
+    {
+      "points": "ジアゼパムとロラゼパムの静注はけいれん停止効果に有意差がないとされる。ただし日本では注射用ロラゼパムは入手できず、ジアゼパム静注が第1期の標準治療である。ジアゼパムの抗けいれん効果は通常約20分と短い。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "ジアゼパムとロラゼパム"
+    },
+    {
+      "points": "ジアゼパム注射液の直腸投与は有効性が示されている。一方、ジアゼパム坐薬は速効性に乏しく、持続するけいれんの制御には通常有効でない。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "直腸ジアゼパムとジアゼパム坐薬"
+    },
+    {
+      "points": "フェニトインとホスフェニトインはともに第2期の治療薬である。ホスフェニトインは忍容性が良好で有効血中濃度への到達が速い。フェニトインは強アルカリ性で血管痛や紫色手袋症候群、漏出による組織壊死のリスクがあり、緩徐な投与と循環モニタリングが必要である。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "フェニトインとホスフェニトイン"
+    },
+    {
+      "points": "難治性重積状態はベンゾジアゼピン系薬剤と第二選択薬が無効な状態である。超難治性重積状態は全身麻酔薬の持続投与を24時間以上行ってもけいれんが持続または再発する状態で、標準的な治療方針は確立していない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC8"
+      ],
+      "topic": "難治性重積状態と超難治性重積状態"
+    },
+    {
+      "points": "アルコール離脱によるけいれんもベンゾジアゼピン系薬剤が治療の中心となるが、原因は離脱そのものであり、離脱の管理と再発予防が別途必要である。てんかん重積状態では原因検索と原因治療も並行して行う。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "アルコール離脱けいれん"
+    },
+    {
+      "points": "低血糖によるけいれんは血糖の是正で改善しうる。けいれん性重積状態の初期対応では、抗けいれん薬投与と並行して血糖測定を行い、低血糖があれば是正する。",
+      "sourceIds": [
+        "SRC4",
+        "SRC6"
+      ],
+      "topic": "低血糖によるけいれん"
+    },
+    {
+      "points": "髄膜炎や脳炎も発熱とけいれんを来すが、中枢神経感染症では髄膜刺激症状や遷延する意識障害を伴い、髄液検査などで鑑別する。熱性けいれん重積と異なり、感染症自体の治療が必要である。",
+      "sourceIds": [
+        "SRC6",
+        "SRC7"
+      ],
+      "topic": "髄膜炎・脳炎によるけいれん"
+    },
+    {
+      "points": "気管挿管は気道確保や全身麻酔薬の持続投与の際に必要となるが、けいれんそのものを停止させる治療ではない。けいれん持続中の第一の対応はベンゾジアゼピン系薬剤の投与である。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "気管挿管による人工呼吸"
+    },
+    {
+      "points": "モルヒネやペンタゾシンはオピオイド鎮痛薬であり、抗けいれん作用はない。呼吸抑制を来しうるため、けいれん性重積状態の治療には用いない。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "オピオイド鎮痛薬"
+    },
+    {
+      "points": "重炭酸ナトリウムやグルコン酸カルシウムは、重度の代謝性アシドーシスや低カルシウム血症など原因となる代謝異常の是正に用いる薬剤であり、けいれんの第一選択治療ではない。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "重炭酸ナトリウム・グルコン酸カルシウム"
+    },
+    {
+      "points": "5分を超えて持続するけいれんは自然終結しにくく、治療の遅延は薬剤抵抗性の増大と神経障害のリスク上昇につながるため、経過観察は選択しない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "経過観察"
+    }
+  ],
+  "eraConsiderations": [
+    "ILAE 2015年の定義でt1（治療開始の時点）とt2（長期的な後遺症のリスクが生じる時点）の概念が導入され、けいれん性重積状態の治療開始は従来の30分から5分へ前倒しされた。",
+    "米国てんかん学会（AES）の2016年ガイドラインで、ベンゾジアゼピン系薬剤を第一選択とし、ホスフェニトイン・バルプロ酸・レベチラセタムを第二選択とする段階的治療アルゴリズムが整理された。",
+    "2019年のESETT試験で、ベンゾジアゼピン抵抗性の重積状態に対するレベチラセタム、ホスフェニトイン、バルプロ酸の有効性に有意差がないことが示された。",
+    "日本では注射用ロラゼパムが入手できないため、静注ジアゼパムが第1期治療の中心であり、日本神経学会のてんかん診療ガイドライン第8章に段階別の治療がまとめられている。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "A definition and classification of status epilepticus—Report of the ILAE Task Force on Classification of Status Epilepticus",
+      "url": "https://www.ncbi.nlm.nih.gov/pubmed/26336950",
+      "publisher": "International League Against Epilepsy",
+      "kind": "society",
+      "points": "てんかん重積状態の概念的定義、t1とt2の時点（強直間代性では5分と30分、焦点性では10分と60分超）、4軸分類を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Evidence-Based Guideline: Treatment of Convulsive Status Epilepticus in Children and Adults",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4749120/",
+      "publisher": "American Epilepsy Society",
+      "kind": "guideline",
+      "points": "ベンゾジアゼピン系薬剤の第一選択、筋注ミダゾラム・直腸ジアゼパムなどの代替経路、段階的治療アルゴリズム、第二選択薬の位置づけ、死亡率と予後因子を支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "てんかん診療ガイドライン 第8章 てんかん重積状態",
+      "url": "https://www.neurology-jp.org/guidelinem/epilepsy/Part1_chapter8.html",
+      "publisher": "日本神経学会",
+      "kind": "guideline",
+      "points": "重積状態の病期分類（第1〜4期）、静注ジアゼパムの用量・効果持続時間・追加投与間隔、直腸投与と坐薬の違い、ホスフェニトイン・フェノバルビタール・ミダゾラム・レベチラセタムの位置づけ、全身麻酔と脳波モニタリングを支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Guidelines for the Evaluation and Management of Status Epilepticus",
+      "url": "https://www.ncbi.nlm.nih.gov/pubmed/22528274",
+      "publisher": "Neurocritical Care Society",
+      "kind": "guideline",
+      "points": "5分以上の持続を重積状態とする操作的定義、ベンゾジアゼピン第一選択、原因の早期診断・治療、1時間以内の緊急脳波と持続脳波モニタリング、難治性重積状態の麻酔薬持続投与を支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Randomized Trial of Three Anticonvulsant Medications for Status Epilepticus (ESETT)",
+      "url": "https://www.nejm.org/doi/10.1056/NEJMoa1905795",
+      "publisher": "New England Journal of Medicine",
+      "kind": "primary",
+      "points": "ベンゾジアゼピン抵抗性の重積状態に対するレベチラセタム47%、ホスフェニトイン45%、バルプロ酸46%の60分時点でのけいれん停止・意識改善率と、3剤間の有意差なしを支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Status Epilepticus",
+      "url": "https://www.statpearls.com/articlelibrary/viewarticle/21244",
+      "publisher": "StatPearls, NCBI Bookshelf",
+      "kind": "review",
+      "points": "原因（抗けいれん薬中断、脳卒中、頭部外傷、中枢神経感染症、代謝異常、離脱）、発症率と二峰性年齢分布、短期死亡率、全身合併症、予後の概要を支持する。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Management of Febrile Status Epilepticus",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK609854/",
+      "publisher": "Jasper's Basic Mechanisms of the Epilepsies, NCBI Bookshelf",
+      "kind": "review",
+      "points": "熱性けいれん重積の30分以上の定義、ベンゾジアゼピン系薬剤による急性期治療、直腸ジアゼパムの家庭でのレスキュー使用を支持する。"
+    },
+    {
+      "id": "SRC8",
+      "title": "New Onset Refractory Status Epilepticus",
+      "url": "https://www.ncbi.nlm.nih.gov/books/n/statpearls/article-129235/",
+      "publisher": "StatPearls, NCBI Bookshelf",
+      "kind": "review",
+      "points": "難治性・超難治性重積状態の定義、1時間以内の持続脳波モニタリング開始、麻酔薬持続投与24〜48時間の維持と漸減を支持する。"
+    }
+  ],
+  "researchedBy": "Muse survey (wave48)",
+  "researchedAt": "",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

@@ -1,0 +1,565 @@
+{
+  "conceptId": "thyrotoxic-periodic-paralysis",
+  "nameJa": "甲状腺中毒性周期性四肢麻痺",
+  "nameEn": "Thyrotoxic Periodic Paralysis",
+  "questionIds": [
+    "medical-114-B-047"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・疾患概念",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "甲状腺中毒性周期性四肢麻痺は、甲状腺中毒症に伴う後天性の低カリウム性周期性四肢麻痺で、急性の弛緩性筋力低下・低カリウム血症・甲状腺中毒症の三徴を特徴とする。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "発作は数時間から72時間以内に完全回復する可逆性の病態で、発作間欠期には筋力は正常に戻る。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "原因となる甲状腺中毒症の多くはバセドウ病であるが、中毒性結節性甲状腺腫、甲状腺炎、外因性甲状腺ホルモン過剰など、あらゆる原因の甲状腺中毒症で起こりうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "家族性低カリウム性周期性四肢麻痺と異なり、甲状腺中毒性周期性四肢麻痺は散発性・後天性で、家族歴を欠くことが多い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態生理",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "低カリウム血症は体内のカリウム欠乏ではなく、細胞外から骨格筋細胞内へのカリウムの急激なシフトによるものである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "甲状腺ホルモンはNa/K-ATPaseの遺伝子転写とポンプ活性を直接高め、細胞内へのカリウム取り込みを促進する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "インスリンとカテコラミンによるβ2刺激もNa/K-ATPaseを活性化するため、高炭水化物食や運動が発作を誘発する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "骨格筋特異的な内向き整流性KチャネルKir2.6をコードするKCNJ18の機能喪失変異が、一部の患者で発症素因となる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "KCNJ18変異は甲状腺中毒性周期性四肢麻痺患者の0〜33%に検出されるにすぎず、遺伝的素因・甲状腺中毒症・環境因子が組み合わさって発症する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "発作時の低カリウム血症により筋細胞膜が過分極し、筋線維の興奮性が低下して弛緩性麻痺が生じる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "疫学",
+      "statements": [
+        {
+          "id": "C11",
+          "text": "甲状腺中毒性周期性四肢麻痺は東アジア系の若年男性に最も多く、男女比は17:1〜70:1と報告される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "中国・日本の甲状腺中毒症患者における年間発症率は約50人に1人と推定され、非アジア系の甲状腺中毒症患者では1,000人に1〜2人程度である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "発症は20〜40歳代が中心で、20歳未満の発症はまれである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "日本の甲状腺中毒症患者における頻度は約2%と推定される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症状・身体所見",
+      "statements": [
+        {
+          "id": "C15",
+          "text": "発作は夜間から早朝に多く、大量の食事・飲酒・激しい運動の数時間後に始まる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "筋力低下は近位筋優位・下肢優位で左右対称性に現れ、重症例では四肢すべてや呼吸筋に及ぶ。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "発作時には腱反射が低下し、感覚障害や意識障害を伴わないことが特徴である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "甲状腺中毒症の症状（動悸・発汗・体重減少・手指振戦など）は目立たないこともあり、麻痺が初発症状になることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "発作に先行して1〜3日間の筋肉痛や筋のこわばりを自覚することがある[?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "重症の低カリウム血症では心房細動などの不整脈や呼吸筋麻痺など致死的な合併症を起こしうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "心電図では頻脈・心房細動・高電位QRS・房室ブロックなど、低カリウム血症に伴う異常がみられることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断",
+      "statements": [
+        {
+          "id": "C22",
+          "text": "診断の決め手は、発作時の弛緩性麻痺・低カリウム血症・甲状腺中毒症（TSH抑制、FT4・FT3高値）の三徴である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "低カリウム性麻痺をみたら甲状腺機能を測定することが、甲状腺中毒性周期性四肢麻痺と他の低カリウム性周期性四肢麻痺を鑑別する鍵である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "発作時の随時尿ではカリウム排泄が低く、低リン血症・低リン尿、高尿中カルシウム/リン比が診断の補助となる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "酸塩基平衡は通常正常に保たれる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "甲状腺中毒症の原因精査にはTRAb測定や甲状腺エコーが用いられ、必要に応じて放射性ヨウ素摂取率検査が検討される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C27",
+          "text": "急性期の治療はカリウム補充であるが、体内総カリウム量は正常なため、過剰投与は回復期のリバウンド高カリウム血症を招く。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "24時間以内のカリウム投与量が90 mEqを超えるとリバウンド高カリウム血症のリスクが高まるとされる[?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "非選択性β遮断薬プロプラノロールは、発作の改善と再発予防の第一選択の代替手段となる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "根治的治療は甲状腺中毒症の是正であり、抗甲状腺薬ののち放射性ヨウ素治療または甲状腺摘出で正甲状腺機能を達成する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "正甲状腺機能が達成されるまでは、誘因（高炭水化物食・激しい運動・飲酒）の回避とプロプラノロール継続が推奨される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "呼吸筋麻痺や不整脈のリスクがあるため、急性期は心電図と血清カリウムのモニタリング下で管理する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prognosis",
+      "title": "予後",
+      "statements": [
+        {
+          "id": "C33",
+          "text": "甲状腺機能が正常化すれば発作は再発しなくなる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C34",
+          "text": "診断と治療の遅れは致死的な不整脈や呼吸不全につながるため、早期診断が予後を決める。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "家族性は常染色体優性遺伝でCACNA1S・SCN4A変異が原因となり、10歳代までの発症と家族歴が特徴。TPPは散発性・後天性で20〜40歳代の発症、家族歴を欠き、甲状腺中毒症を伴う点で区別する。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5",
+        "SRC1"
+      ],
+      "topic": "TPP vs 家族性低カリウム性周期性四肢麻痺"
+    },
+    {
+      "points": "甲状腺中毒性ミオパチーは慢性の近位筋力低下で血清Kは正常なことが多く、発作性ではない。TPPは発作性の弛緩性麻痺で、発作時に著明な低カリウム血症を伴い、発作間欠期には筋力が回復する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "TPP vs 甲状腺中毒性ミオパチー"
+    },
+    {
+      "points": "ギラン・バレー症候群は先行感染後の上行性弛緩性麻痺で腱反射消失と髄液の蛋白細胞解離が特徴だが、低カリウム血症や甲状腺中毒症は伴わない。TPPは低K血症と甲状腺中毒症の三徴で区別する。",
+      "sourceIds": [
+        "SRC5",
+        "SRC1"
+      ],
+      "topic": "TPP vs ギラン・バレー症候群"
+    },
+    {
+      "points": "重症筋無力症は眼瞼下垂・複視・球症状と日内変動・易疲労性が特徴で、胸腺腫を伴うことがある。TPPは眼症状や日内変動を欠き、発作性の低カリウム血症と甲状腺中毒症で説明される。",
+      "sourceIds": [
+        "SRC8",
+        "SRC1"
+      ],
+      "topic": "TPP vs 重症筋無力症（胸腺）"
+    },
+    {
+      "points": "原発性アルドステロン症も低カリウム血症を来すが、高血圧を伴うのが典型で、アルドステロン高値・レニン抑制（ARR高値）で診断する。本症例は血圧96/44 mmHgと低く、甲状腺中毒症状を伴う点が異なる。",
+      "sourceIds": [
+        "SRC7",
+        "SRC1"
+      ],
+      "topic": "TPP vs 原発性アルドステロン症（副腎）"
+    },
+    {
+      "points": "褐色細胞腫は発作性の高血圧・頭痛・動悸・発汗を来すが、弛緩性麻痺や低カリウム血症は主徴ではない。TPPの動悸・発汗は持続性の甲状腺中毒症によるもので、発作性高血圧を伴わない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "TPP vs 褐色細胞腫（副腎）"
+    },
+    {
+      "points": "クッシング症候群はコルチゾール過剰による中心性肥満・満月様顔貌・高血圧・耐糖能異常を来し、低カリウム血症を伴うこともあるが、発作性の四肢麻痺は主徴ではない。",
+      "sourceIds": [
+        "SRC7",
+        "SRC1"
+      ],
+      "topic": "TPP vs クッシング症候群（副腎）"
+    },
+    {
+      "points": "インスリノーマはWhipple三徴（低血糖症状、血糖低値、ブドウ糖投与による症状改善）で診断され、空腹時低血糖が特徴。本症例の血糖は85 mg/dLと正常で、低血糖症状による脱力では説明できない。",
+      "sourceIds": [
+        "SRC11",
+        "SRC1"
+      ],
+      "topic": "TPP vs インスリノーマ・低血糖（膵臓）"
+    },
+    {
+      "points": "原発性副甲状腺機能亢進症は高カルシウム血症を主徴とし、筋力低下を来すこともあるが、低カリウム血症による周期性麻痺の原因ではない。診断の鍵は血清Ca・PTHである。",
+      "sourceIds": [
+        "SRC9",
+        "SRC1"
+      ],
+      "topic": "TPP vs 原発性副甲状腺機能亢進症（副甲状腺）"
+    },
+    {
+      "points": "利尿薬・下痢・嘔吐・尿細管性アシドーシスなどによるカリウム喪失では尿中K排泄の増加や酸塩基平衡異常を伴う。TPPでは体内総カリウム量は正常で、発作時の随時尿K排泄は低い。",
+      "sourceIds": [
+        "SRC4",
+        "SRC1"
+      ],
+      "topic": "TPP vs 腎性・消化管性カリウム喪失による低カリウム性麻痺"
+    },
+    {
+      "points": "甲状腺クリーゼは発熱・頻脈・心不全・意識障害を伴う全身性の重症甲状腺中毒症で、弛緩性麻痺は主徴ではない。TPPは麻痺が主徴で意識は清明に保たれる。",
+      "sourceIds": [
+        "SRC10",
+        "SRC1"
+      ],
+      "topic": "TPP vs 甲状腺クリーゼ"
+    },
+    {
+      "points": "高カリウム性周期性四肢麻痺はSCN4A変異による常染色体優性遺伝で、発作時に血清Kが上昇し、カリウム摂取や安静が誘因となる。TPPは発作時に血清Kが低下し、甲状腺中毒症を伴う点で区別する。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5"
+      ],
+      "topic": "TPP vs 高カリウム性周期性四肢麻痺"
+    },
+    {
+      "points": "脳卒中や横断性脊髄炎は片側性・局在性の神経脱落症状や感覚障害を伴うことが多い。TPPは左右対称性の近位筋優位の弛緩性麻痺で感覚障害を欠き、低カリウム血症と甲状腺中毒症を伴う。",
+      "sourceIds": [
+        "SRC5",
+        "SRC1"
+      ],
+      "topic": "TPP vs 脳卒中・横断性脊髄炎"
+    },
+    {
+      "points": "横紋筋融解症は筋肉痛・筋力低下に加えCKの著明な上昇とミオグロビン尿を伴う。TPPではCKは通常正常範囲内にとどまることが多く、発作性の低カリウム血症が主徴である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "TPP vs 横紋筋融解症"
+    }
+  ],
+  "eraConsiderations": [
+    "第114回（2020年）出題時は、米国甲状腺学会ガイドライン2016と日本甲状腺学会バセドウ病治療ガイドライン2019が基準で、KCNJ18/Kir2.6の発見（2010年）は既知だった。",
+    "甲状腺中毒性周期性四肢麻痺の基本的な診断枠組み（三徴・細胞内シフト・甲状腺機能正常化による再発防止）は、2006年のKung総説から現在まで変わっていない。",
+    "2026年のJCEM総説では、甲状腺中毒性周期性四肢麻痺を含む重症甲状腺中毒症合併症の管理エビデンスは確実性が低いとされ、カリウム補充の至適用量などは依然として確立していない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Clinical review: Thyrotoxic periodic paralysis: a diagnostic challenge",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16608889/",
+      "publisher": "The Endocrine Society (J Clin Endocrinol Metab 2006;91:2490-2495)",
+      "kind": "review",
+      "points": "TPPの定義・三徴・細胞内Kシフト・誘因・カリウム補充とプロプラノロール・根治は甲状腺機能正常化・甲状腺機能測定による鑑別の鍵"
+    },
+    {
+      "id": "SRC2",
+      "title": "2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis",
+      "url": "https://nursing.duke.edu/sites/default/files/media/main/hyperthyroidism_guidelines_2016.pdf",
+      "publisher": "American Thyroid Association (Thyroid 2016;26:1343-1421)",
+      "kind": "guideline",
+      "points": "甲状腺中毒症の診断（TSH・FT4・TRAb）とバセドウ病の治療選択肢（抗甲状腺薬・放射性ヨウ素・手術）"
+    },
+    {
+      "id": "SRC3",
+      "title": "Mutations in potassium channel Kir2.6 cause susceptibility to thyrotoxic hypokalemic periodic paralysis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20074522/",
+      "publisher": "Cell Press (Cell 2010;140:88-98)",
+      "kind": "primary",
+      "points": "KCNJ18がコードするKir2.6の変異がTPP患者の最大33%に存在し、甲状腺ホルモンによる転写調節を受けること"
+    },
+    {
+      "id": "SRC4",
+      "title": "Thyrotoxic periodic paralysis: clinical and molecular aspects",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22918841/",
+      "publisher": "Springer (Endocrine 2013;43:274-284)",
+      "kind": "review",
+      "points": "TPPの典型像（夜間〜早朝発症、72時間以内に完全回復）、Na/K-ATPase亢進、尿所見・心電図所見、カリウム補充の注意点、プロプラノロール"
+    },
+    {
+      "id": "SRC5",
+      "title": "Orphanet: Thyrotoxic periodic paralysis",
+      "url": "https://www.orpha.net/en/disease/detail/79102",
+      "publisher": "Orphanet (INSERM)",
+      "kind": "reference",
+      "points": "TPPの定義・疫学（男女比17:1〜70:1、約50人に1人）、臨床像、鑑別疾患、治療方針"
+    },
+    {
+      "id": "SRC6",
+      "title": "Thyrotoxic Periodic Paralysis",
+      "url": "https://www.statpearls.com/ArticleLibrary/viewarticle/91319",
+      "publisher": "StatPearls Publishing",
+      "kind": "reference",
+      "points": "TPPの原因疾患・誘因・病態生理・疫学。StatPearls上でarchived扱いのため、主たる根拠には用いていない"
+    },
+    {
+      "id": "SRC7",
+      "title": "The Management of Primary Aldosteronism: Case Detection, Diagnosis, and Treatment: An Endocrine Society Clinical Practice Guideline",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26934393/",
+      "publisher": "Endocrine Society (J Clin Endocrinol Metab 2016;101:1889-1916)",
+      "kind": "guideline",
+      "points": "原発性アルドステロン症の症例検出（ARR）・機能確認検査・副腎CT・副腎静脈サンプリング・治療"
+    },
+    {
+      "id": "SRC8",
+      "title": "International Consensus Guidance for Management of Myasthenia Gravis: 2020 Update",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7884987/",
+      "publisher": "American Academy of Neurology (Neurology 2021;96:114-122)",
+      "kind": "guideline",
+      "points": "重症筋無力症の管理コンセンサス。胸腺摘出の適応はAChR抗体陽性・全身型・18〜50歳の非胸腺腫例で早期に検討される"
+    },
+    {
+      "id": "SRC9",
+      "title": "Guidelines for the Management of Asymptomatic Primary Hyperparathyroidism: Summary Statement from the Fourth International Workshop",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25162665/",
+      "publisher": "Endocrine Society (J Clin Endocrinol Metab 2014;99:3561-3569)",
+      "kind": "guideline",
+      "points": "原発性副甲状腺機能亢進症の診断（血清Ca・PTH）と手術適応・経過観察基準"
+    },
+    {
+      "id": "SRC10",
+      "title": "Approach to the patient with severe hyperthyroidism-related complications",
+      "url": "https://academic.oup.com/jcem/article/111/6/1751/8519180",
+      "publisher": "Endocrine Society (J Clin Endocrinol Metab 2026;111:1751-1764)",
+      "kind": "review",
+      "points": "心房細動・甲状腺中毒性周期性四肢麻痺・甲状腺クリーゼという重症合併症の病態・臨床像・管理と、エビデンスの確実性が低いこと"
+    },
+    {
+      "id": "SRC11",
+      "title": "Evaluation and management of adult hypoglycemic disorders: an Endocrine Society Clinical Practice Guideline",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19770298/",
+      "publisher": "Endocrine Society (J Clin Endocrinol Metab 2009;94:709-728)",
+      "kind": "guideline",
+      "points": "成人低血糖性疾患の評価・管理。インスリノーマ診断におけるWhipple三徴と72時間絶食試験"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

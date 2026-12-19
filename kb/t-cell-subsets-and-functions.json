@@ -1,0 +1,202 @@
+{
+  "conceptId": "t-cell-subsets-and-functions",
+  "nameJa": "T細胞サブセットと機能",
+  "nameEn": "T-Cell Subsets and Functions",
+  "questionIds": [
+    "medical-113-F-018"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "主要T細胞サブセットの概念",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "主要なCD4陽性T細胞サブセットには、産生するサイトカイン、発現する転写因子、誘導する免疫細胞などにより区別されるTh1、Th2、Th17、制御性T細胞（Treg）などがある。Th1・Th2・Th17は代表的なヘルパーT細胞系譜として免疫応答を促進し、Tregは免疫寛容の維持と過剰な免疫応答の抑制を担う制御性サブセットとして区別される。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "ヘルパーT細胞はB細胞、CD8陽性T細胞、マクロファージ、好中球、好酸球などをサイトカインなどにより動員・活性化する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "各サブセットの代表的機能",
+      "statements": [
+        {
+          "id": "C3",
+          "text": "Th1細胞はIFN-γなどを産生し、マクロファージを活性化して細胞内病原体に対する細胞性免疫を促進する。したがって「Th1細胞―マクロファージの活性化」は正しい組合せである。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "Th2細胞はIL-4、IL-5などを産生し、B細胞の抗体応答を補助するとともに、好酸球を含む2型炎症反応を促進する。好中球の代表的活性化はTh2の対応ではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "Th17細胞はIL-17を産生する独立したCD4陽性T細胞系譜であり、ケモカイン産生と白血球浸潤を誘導して炎症、とくに好中球性炎症に関与する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "細胞傷害性T細胞は主にCD8陽性T細胞で、パーフォリン、グランザイム、Fas-Fas ligand経路などを介して標的細胞をアポトーシスに導く。抗体産生を誘導する代表的細胞ではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "Tregは免疫寛容の維持と過剰な免疫応答の抑制を担う細胞であり、本設問で問われる代表的機能としては、他の細胞のIL-6産生を誘導する細胞としては扱わない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "選択肢判定の要点",
+      "statements": [
+        {
+          "id": "C8",
+          "text": "本設問では、Th1―マクロファージ活性化が正答であり、Th2―好中球活性化、Th17―好酸球活性化、細胞傷害性T細胞―抗体産生誘導、Treg―IL-6産生誘導はいずれも代表的機能の取り違えである。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3",
+            "SRC4",
+            "SRC5"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "Th1細胞とTh2細胞",
+      "points": "Th1はIFN-γなどを介したマクロファージ活性化・細胞性免疫が中心で、Th2はIL-4・IL-5などを介した抗体応答補助および好酸球性の2型免疫が中心である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "Th2細胞と好中球",
+      "points": "Th2は好酸球を含む2型炎症との関連が強く、好中球性炎症の代表的誘導因子としてはTh17由来IL-17とケモカイン誘導を対比する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "Th17細胞と好酸球",
+      "points": "Th17はIL-17を介してケモカイン産生、白血球浸潤、好中球性炎症を促進する系譜であり、好酸球の代表的活性化はTh2・IL-5側の機能である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "細胞傷害性T細胞と抗体産生",
+      "points": "細胞傷害性T細胞はパーフォリン・グランザイムなどにより感染細胞や腫瘍細胞などの標的細胞を傷害する。一方、抗体産生の誘導・調節は主にCD4陽性ヘルパーT細胞とB細胞の協調による。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "TregとIL-6",
+      "points": "Tregの基本機能は自己反応性や過剰な免疫応答の抑制であり、本設問で問われる代表的機能は他の細胞のIL-6産生誘導ではない。Tregは一様ではなく可塑性もあるため、特殊な病態でTreg自身がサイトカインを産生する可能性と、Tregが他の細胞のIL-6産生を誘導するかという設問上の論点は区別する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第113回（2019年）の出題時点でも、Th1―マクロファージ、Th2―好酸球・抗体応答、Th17―IL-17を介する炎症、Treg―免疫抑制という基本対応は標準的知識であり、2026年時点でも医師国家試験レベルの正誤判定は変わらない（根拠: SRC1、SRC2、SRC3、SRC5、SRC6）。",
+    "2010年代以降、ヘルパーT細胞の可塑性、Tregの機能的多様性、Th17関連細胞の異質性が明らかになったため、実際の生体内機能は単純な固定分類だけでは説明できない（根拠: SRC1、SRC5、SRC6）。ただし本設問は代表的機能の組合せを問うものであり、2026年時点で確認できるこの発展的知見は正答を変更しない（根拠: SRC1、SRC2、SRC3、SRC4、SRC5、SRC6）。",
+    "本概念は診断基準・治療適応・用量・禁忌を扱わないため、高リスク医療情報は記載していない。該当する単一の日本診療ガイドラインの版変遷は確認対象外であり、ここでは免疫学の査読レビューおよび一次研究に基づく代表的機能に限定した。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Heterogeneity and plasticity of T helper cells",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20010916/",
+      "publisher": "Cell Research / Nature Portfolio",
+      "kind": "review",
+      "points": "Th1、Th2、Th17、Tregの分類、ヘルパーT細胞によるマクロファージ・好中球・好酸球などの動員・活性化、T細胞サブセットの可塑性を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Regulation of antibody isotype secretion by subsets of antigen-specific helper T cells",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2456466/",
+      "publisher": "Nature",
+      "kind": "primary",
+      "points": "Th1がIL-2・IFN-γなど、Th2がIL-4・IL-5などを産生すること、およびヘルパーT細胞がB細胞の抗体アイソタイプ産生を調節することを支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "A distinct lineage of CD4 T cells regulates tissue inflammation by producing interleukin 17",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16200068/",
+      "publisher": "Nature Immunology",
+      "kind": "primary",
+      "points": "IL-17産生細胞がTh1・Th2とは異なるCD4陽性T細胞系譜であり、ケモカイン産生と白血球浸潤を介して組織炎症を調節することを支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "The role of perforin mediated cell cytotoxicity in psoriasis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21294326/",
+      "publisher": "Lijecnicki vjesnik",
+      "kind": "review",
+      "points": "細胞傷害性T細胞がパーフォリン、グランザイム、Fas-Fas ligandなどを介して標的細胞のアポトーシスを誘導する機序を支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Human regulatory T cells in autoimmune diseases",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20869862/",
+      "publisher": "Current Opinion in Immunology",
+      "kind": "review",
+      "points": "ヒトTregが自己免疫を防ぎ、免疫抑制機能を担うこと、およびTregの機能的多様性・可塑性を支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "T lymphocyte plasticity in chronic inflammatory diseases: The emerging role of the Ikaros family as a key Th17-Treg switch",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39719186/",
+      "publisher": "Autoimmunity Reviews / Elsevier",
+      "kind": "review",
+      "points": "2025年掲載の査読レビュー。Th17とTregを可塑性の高いCD4陽性T細胞サブセットとして扱い、環境に応じた表現型変化や相互変換を支持する。固定的な分類だけで生体内機能を説明しないという2026年時点の補足根拠となる。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-10",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

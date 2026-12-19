@@ -1,0 +1,525 @@
+{
+  "conceptId": "tuberculosis-control",
+  "nameJa": "結核の届出と接触者対応",
+  "nameEn": "Tuberculosis notification and contact management",
+  "questionIds": [
+    "medical-113-A-065"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "結核の届出制度",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "結核は感染症法上の二類感染症である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "結核と診断した医師は、感染症法第12条第1項に基づき、直ちに最寄りの保健所長を経由して都道府県知事に届け出なければならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "「直ちに」とは診断した当日中の届出が望ましいとされ、夜間や休日であっても届出を遅らせてはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "届出の対象は患者（確定例）だけでなく、治療を要する無症状病原体保有者（潜在性結核感染症）および疑似症患者も含まれる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "喀痰検査で結核菌が検出された場合は、届出基準上の患者（確定例）に該当する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "病院管理者は、結核患者の入院・退院を7日以内に保健所長へ届け出る（感染症法第53条の11）。これは医師の発生届とは別の届出である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "結核の届出が遅れた場合、感染症法第77条に基づく罰則が適用される場合がある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "結核と判明して結核病床のある病院へ紹介した場合でも、結核と診断した医師自身が必ず保健所へ届け出る。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "感染経路と感染性",
+      "statements": [
+        {
+          "id": "C9",
+          "text": "結核は空気感染（飛沫核感染）する。咳やくしゃみで排出された飛沫核が空気中に漂い、吸入により感染する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "喀痰塗抹陽性の肺結核患者は感染性が高く、咳が長く続くこと、胸部画像での空洞、排菌量が多いことが感染性を高める要因である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "感染性肺結核患者との接触では、接触の濃厚さ（同居、長時間、換気の悪い密閉空間）と接触者の感受性（乳幼児、免疫不全など）によって感染・発病のリスクが決まる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "結核に感染しても多くは潜在性結核感染症にとどまり、一部が数か月から数年後に発病する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断とキノロン系抗菌薬の問題",
+      "statements": [
+        {
+          "id": "C13",
+          "text": "結核の診断には喀痰塗抹検査、培養検査、核酸増幅法検査などの病原体検査が用いられ、病原体の検出が確定診断の根拠となる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "数か月にわたる咳嗽、微熱、喀痰は肺結核を疑う重要な症状であり、抗菌薬で一時的に改善しても結核を除外できない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "キノロン系抗菌薬は結核菌に対しても抗菌活性があり、一時的な症状改善をもたらし得るため、結核が見逃されやすい。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "結核が疑われる場合にキノロン系抗菌薬を経験的に投与すると、結核の診断・治療開始が遅れる。メタ解析では非キノロン系抗菌薬と比べた遅延の加重平均は10.9日であった。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8",
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "抗結核薬治療の原則",
+      "statements": [
+        {
+          "id": "C17",
+          "text": "感受性肺結核の標準治療は、リファンピシン、イソニアジド、ピラジナミド、エタンブトールの4剤2か月と、リファンピシン、イソニアジドの2剤4か月の計6か月である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "発病した結核に対する抗結核薬の単剤治療は禁忌であり、耐性菌の出現を招く。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "キノロン系抗菌薬（レボフロキサシン、モキシフロキサシンなど）は二線抗結核薬として用いられることがあるが、単独投与は耐性誘導の危険がある。フルオロキノロン投与後にオフロキサシン耐性を獲得した分離株が報告されている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "広域セフェム系抗菌薬は推奨される抗結核治療レジメンに含まれず、結核の治療薬にはならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "結核治療では服薬中断や不規則な服薬が耐性化と再発の原因となるため、服薬支援（DOTS）が重要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "感染対策とマスク",
+      "statements": [
+        {
+          "id": "C22",
+          "text": "感染性結核が疑われる患者には空気感染予防策をとり、陰圧個室への隔離や、医療従事者のN95レスピレーター装着などを行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "N95レスピレーターは、感染性結核患者のいる部屋に入る医療従事者などが装着するもので、フィットテストを要する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "患者にはN95マスクではなくサージカルマスクを装着させ、咳エチケットと呼吸器衛生を指導する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "N95マスクは密着性が高く呼吸抵抗が大きいため、患者への装着は一般に推奨されない [?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "喀痰塗抹陽性の肺結核患者は、感染症法第19条を第26条で準用した入院勧告の対象となり得る。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "接触者対応",
+      "statements": [
+        {
+          "id": "C27",
+          "text": "接触者健康診断は感染症法第17条に基づき保健所が実施する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "接触者の把握は感染症法第15条の積極的疫学調査として行われ、患者への聴取や面接がその出発点となる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "初発患者調査では、患者の感染性（塗抹結果、咳、空洞など）と接触状況を評価し、健診対象者の範囲と優先度を決める。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "接触者健診の対象期間（感染性期間）は、症状出現の3か月前からを目安とすることがある [?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "接触者にはツベルクリン反応検査やIGRA（インターフェロンγ遊離試験）による感染の評価を行い、潜在性結核感染症と診断されれば治療を検討する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "症状出現から4か月が経過している本症例では、発症以降の接触者を聴取することが接触者調査の起点となる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "医師の発生届（感染症法第12条）は「直ちに」であり、病院管理者の入退院届（同法第53条の11）の「7日以内」とは期限が異なる。両者を混同して届出を遅らせてはならない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "直ちに届出 vs 入退院届の7日以内"
+    },
+    {
+      "points": "発生届は結核と診断した医師の義務であり、入退院届は病院管理者の義務である。紹介先への転院があっても診断医の届出義務は免れない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "医師の発生届 vs 病院管理者の入退院届"
+    },
+    {
+      "points": "届出対象は病原体が検出された患者（確定例）に限らず、結核を強く疑う疑似症患者や、治療を要する無症状病原体保有者（潜在性結核感染症）も含まれる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC9"
+      ],
+      "topic": "確定例 vs 疑似症患者 vs 潜在性結核感染症"
+    },
+    {
+      "points": "N95レスピレーターは医療従事者などが吸入防護のために装着するものであり、患者に装着させるものではない。患者にはサージカルマスクを装着させて排出を抑える。",
+      "sourceIds": [
+        "SRC5",
+        "SRC10"
+      ],
+      "topic": "患者のサージカルマスク vs 医療従事者のN95"
+    },
+    {
+      "points": "サージカルマスクは装着者の吸入を防ぐものではなく、患者の咳・飛沫の拡散を抑える目的で用いる。医療従事者はサージカルマスクではなくN95などのレスピレーターを用いる。",
+      "sourceIds": [
+        "SRC5",
+        "SRC10"
+      ],
+      "topic": "N95（吸入防護） vs サージカルマスク（排出防護）"
+    },
+    {
+      "points": "結核の治療は4剤併用から始める多剤併用療法が原則であり、キノロン系抗菌薬の単独投与は治療にならない。単剤投与は症状の一時改善と耐性誘導を招く。",
+      "sourceIds": [
+        "SRC6",
+        "SRC7"
+      ],
+      "topic": "キノロン単剤 vs 標準4剤併用療法"
+    },
+    {
+      "points": "キノロンは結核菌にも活性があるため症状が一時的に改善し得るが、結核を治癒させるものではない。改善をもって結核を否定すると診断が数か月遅れる。",
+      "sourceIds": [
+        "SRC7",
+        "SRC8"
+      ],
+      "topic": "キノロンによる一時改善 vs 治癒"
+    },
+    {
+      "points": "広域セフェム系抗菌薬は細菌性肺炎には有効でも、推奨される抗結核治療レジメンには含まれず結核には無効である。結核が判明した時点で抗結核薬への切替えが必要である。",
+      "sourceIds": [
+        "SRC6",
+        "SRC4"
+      ],
+      "topic": "広域セフェム vs 抗結核薬"
+    },
+    {
+      "points": "保健所への届出だけでは接触者対策は完結しない。診断医・保健所は患者から感染性期間中の接触者を聴取し、健診対象者を把握する必要がある。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "接触者聴取の起点 vs 届出のみ"
+    },
+    {
+      "points": "接触者健康診断は感染症法第17条に基づき保健所が実施する法定受託事務であり、診断医の役割は届出と初発患者情報の提供である。診断医が自ら接触者健診を実施するものではない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC1"
+      ],
+      "topic": "接触者健診の実施主体：保健所 vs 診断医"
+    },
+    {
+      "points": "結核は飛沫核による空気感染であり、飛沫感染とは感染対策が異なる。空気感染予防策として陰圧個室とN95レスピレーターが必要になる。",
+      "sourceIds": [
+        "SRC5"
+      ],
+      "topic": "空気感染 vs 飛沫感染"
+    },
+    {
+      "points": "喀痰塗抹陽性は感染性が高いことの指標であり、入院勧告や優先的な接触者健診の対象となる。塗抹陰性でも培養・核酸増幅法で菌が検出されれば結核であり、感染性の評価は塗抹結果だけで決まらない。",
+      "sourceIds": [
+        "SRC5",
+        "SRC3"
+      ],
+      "topic": "塗抹陽性 vs 塗抹陰性"
+    },
+    {
+      "points": "潜在性結核感染症は症状・画像・細菌学的所見がなく感染のみの状態であり、活動性結核とは治療と届出の扱いが異なる。届出対象となるのは治療を行う場合に限られる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC9"
+      ],
+      "topic": "潜在性結核感染症 vs 活動性結核"
+    },
+    {
+      "points": "結核治療の自己中断や不規則な服薬は耐性化と再発を招くため、服薬支援（DOTS）による服薬確認が標準治療の一部である。症状改善による自己判断での中止は許されない。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "DOTS・服薬支援 vs 自己中断"
+    }
+  ],
+  "eraConsiderations": [
+    "第113回（2019年）出題時点では「結核診療ガイド2018」が最新であり、結核診療ガイドライン2024は存在しなかった。標準治療の骨格（2HRZE/4HRの6か月）は変わっていない。",
+    "接触者健診の手引きは出題当時第5版であり、改訂第6版は2022年1月に公表された。法的根拠（感染症法第15条・第17条）の骨格は変わっていない。",
+    "感染症法は2021年2月の改正で、特定患者等が保健所の調査に正当な理由なく協力しない場合の命令・過料（第15条第8項・第81条）が追加された。出題時点（2019年）にはこの規定はなかった。",
+    "WHOの薬剤感受性結核治療ガイドラインは2022年に統合版（Module 4）として更新され、4か月レジメンが追加されたが、日本の標準は6か月レジメンのままである。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "感染症の予防及び感染症の患者に対する医療に関する法律（感染症法）",
+      "url": "https://elaws.e-gov.go.jp/document?lawid=410AC0000000114",
+      "publisher": "e-Gov法令検索（デジタル庁）",
+      "kind": "law",
+      "points": "結核は二類感染症。第12条で医師の直ちに届出、第15条で積極的疫学調査、第17条で接触者健康診断、第19条（第26条準用）で入院勧告、第53条の11で入退院届（7日以内）を定める。"
+    },
+    {
+      "id": "SRC2",
+      "title": "医療機関等のみなさまへ",
+      "url": "https://www.city.hiroshima.lg.jp/living/medical/1021213/1024246/1022978.html",
+      "publisher": "広島市",
+      "kind": "official",
+      "points": "結核は二類感染症。診断した医師は感染症法第12条により直ちに保健所長へ届出。夜間・休日も直ちに届出。届出遅延には感染症法第77条の罰則。紹介した場合でも診断医が届出。入退院届は7日以内。"
+    },
+    {
+      "id": "SRC3",
+      "title": "感染症法に基づく 結核の接触者健康診断の手引き 改訂第6版（令和4年1月）",
+      "url": "https://web.pref.hyogo.lg.jp/kf16/documents/tbtbiki_v6.pdf",
+      "publisher": "厚生労働省通知に基づく手引き（兵庫県掲載）",
+      "kind": "official",
+      "points": "接触者健診の法的根拠は感染症法第17条、対象者把握の調査は同法第15条の積極的疫学調査。初発患者調査、感染性の評価、健診対象者の範囲・優先度、IGRA、感染性期間の定義を解説する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "結核診療ガイドライン2024",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I033403045",
+      "publisher": "日本結核・非結核性抗酸菌症学会（編）、南江堂",
+      "kind": "guideline",
+      "points": "わが国初のMinds規格に準拠した結核診療ガイドライン。総論（診断、結核菌検査、患者管理、治療、潜在性結核感染症）と12のClinical Questionからなる。標準治療は2HRZE/4HRの6か月、単剤治療は禁忌。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Guidelines for Preventing the Transmission of Mycobacterium tuberculosis in Health-Care Settings, 2005",
+      "url": "https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5417a1.htm",
+      "publisher": "Centers for Disease Control and Prevention (MMWR)",
+      "kind": "guideline",
+      "points": "結核の空気感染予防策。感染性結核患者の部屋に入る者はNIOSH承認N95レスピレーター等の呼吸器防護具を用い、フィットテストと定期訓練を行う。陰圧隔離室（AII room）の使用。"
+    },
+    {
+      "id": "SRC6",
+      "title": "WHO consolidated guidelines on tuberculosis. Module 4: treatment - drug-susceptible tuberculosis treatment (2022)",
+      "url": "https://www.who.int/publications/i/item/9789240048126",
+      "publisher": "World Health Organization",
+      "kind": "guideline",
+      "points": "感受性結核の標準治療は6か月レジメン 2HRZE/4HR（連日投与）。週3回投与は推奨されない。多剤併用が原則であり、単剤治療は耐性化を招く。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Empirical treatment with a fluoroquinolone delays the treatment for tuberculosis and is associated with a poor prognosis in endemic areas",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16809417/",
+      "publisher": "Thorax 2006;61:903-908 (Wang JY et al.)",
+      "kind": "primary",
+      "points": "結核診断前にフルオロキノロンを受けた患者では抗結核治療開始までの中央値が41日（非キノロン抗菌薬群16日、抗菌薬なし群7日）と遅延し、予後不良と関連。65.8%で臨床的改善を認め、投与後7日でオフロキサシン耐性を獲得した分離株があった。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Impact of fluoroquinolone treatment on delay of tuberculosis diagnosis: A systematic review and meta-analysis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6850236/",
+      "publisher": "Journal of Clinical Tuberculosis and Other Mycobacterial Diseases 2017 (PMCID: PMC6850236)",
+      "kind": "review",
+      "points": "呼吸器感染症に対するフルオロキノロン投与は結核の診断・治療を約2週間遅らせる（遅延の加重平均10.9日、95%CI 4.2-17.6）。結核が疑われる場合の使用は避けるべきと結論。"
+    },
+    {
+      "id": "SRC9",
+      "title": "医療機関の方へ／結核患者発生時の届出",
+      "url": "https://www.city.sapporo.jp/s046/32519.html",
+      "publisher": "札幌市",
+      "kind": "official",
+      "points": "感染症法第12条により結核患者・疑似症患者・治療が必要な無症状病原体保有者を診断したときは直ちに（＝その日のうちに）最寄りの保健所長へ届出。入退院届は事実発生から7日以内。"
+    },
+    {
+      "id": "SRC10",
+      "title": "Tuberculosis: Precautions",
+      "url": "https://www.dhs.wisconsin.gov/tb/precautions.htm",
+      "publisher": "Wisconsin Department of Health Services",
+      "kind": "official",
+      "points": "空気感染予防策では患者には陰圧室の外でサージカルマスクの装着を求めることがあり、医療従事者はN95またはPAPRのみを装着し、サージカルマスクは用いない。N95にはフィットテストが必要。"
+    }
+  ],
+  "researchedBy": "muse",
+  "researchedAt": "2026-12-19",
+  "verificationState": "unverified"
+}

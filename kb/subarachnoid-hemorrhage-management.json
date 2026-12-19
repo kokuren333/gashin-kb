@@ -1,0 +1,539 @@
+{
+  "conceptId": "subarachnoid-hemorrhage-management",
+  "nameJa": "くも膜下出血の治療・管理",
+  "nameEn": "Subarachnoid Hemorrhage Management",
+  "questionIds": [
+    "medical-113-A-035",
+    "medical-117-C-066",
+    "medical-117-D-034",
+    "medical-117-F-060",
+    "medical-118-D-016"
+  ],
+  "sections": [
+    {
+      "type": "initial_stabilization",
+      "title": "初期安定化・重症度・気道",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "動脈瘤性くも膜下出血では診断の遅れが予後を悪化させるため、専門医による迅速な診断・治療が推奨される。突然の激しい頭痛、嘔吐、意識障害ではまず単純CTで出血・水頭症・血腫を確認し、出血源を血管画像で同定する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "初期管理の優先順位は気道・呼吸・循環の安定化、安静、疼痛・不穏の抑制、再出血予防であり、発症直後の侵襲的検査・処置は再出血を避けるため必要最小限にする。ただし気道確保や急性水頭症へのドレナージなど生命維持に必要な処置は遅らせない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "JCSⅢ-100〜200のような深い意識障害でいびき・舌根沈下・誤嚥リスク・換気不全があれば、経鼻エアウェイや酸素投与だけでは不十分で気管挿管による確実な気道確保と換気管理を直ちに行う。低酸素と高二酸化炭素血症は脳血流・頭蓋内圧を悪化させ二次性脳損傷を増やす。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "瞳孔不同・対光反射消失、意識レベルの急速な低下は頭蓋内圧亢進、急性水頭症、脳ヘルニア、再出血を示唆する緊急所見であり、原因検索と並行して頭蓋内圧を下げる処置を優先する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "CTでくも膜下出血が確認できない場合にMRIまたは腰椎穿刺が選択肢になるが、CTで出血が明らかで意識障害・瞳孔異常・頭蓋内圧亢進が疑われる患者への腰椎穿刺は脳ヘルニアを誘発しうるため行わない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "胃管挿入や中心静脈カテーテル留置は栄養・薬剤投与・モニタリングの補助であり、気道が確保されていない深昏睡患者で気管挿管より優先される処置ではない。刺激による血圧上昇・再出血にも配慮し、気道確保後に必要性を判断する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "rebleeding_bp_drugs",
+      "title": "再出血予防・血圧管理・薬剤選択",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "未治療の破裂脳動脈瘤では再出血が早期死亡の主因であり、動脈瘤の閉鎖（クリッピングまたはコイル塞栓術）をできるだけ早期に行うことが再出血予防の根幹である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "日本脳卒中学会ガイドライン2021では、軽症〜中等症のくも膜下出血で鎮痛・鎮静とともに収縮期血圧160mmHg未満への降圧が妥当とされる。意識清明で血圧184/96mmHgの症例はこの降圧対象に当てはまる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "重症例では過度の降圧が脳灌流圧を下げ脳虚血を招くため、脳循環維持を優先し、高浸透圧利尿薬と心肺合併症に配慮した全身循環管理を行う。降圧目標は重症度・頭蓋内圧・水頭症の有無で個別化する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "動脈瘤閉鎖前の降圧には、短時間作用で調節しやすい静注薬が望ましく、日本ではカルシウム拮抗薬ニカルジピンの持続静注が代表的である。血圧変動と低血圧を避けながら緩やかに下げる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "ニトログリセリンは脳血管拡張により頭蓋内圧を上昇させ、脳灌流圧を下げるおそれがあるため、頭蓋内圧亢進が疑われるくも膜下出血の降圧薬として優先しない。ニカルジピンなど調節性の高い薬剤を選ぶ。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "ヘパリンなどの抗凝固薬、血栓溶解療法は出血を拡大・再出血を助長するため急性期くも膜下出血では禁忌であり、抗凝固薬使用中なら速やかな拮抗・是正を検討する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "アトロピンは症候性徐脈への薬剤であり心拍数が保たれた高血圧への適応はなく、プレドニゾロンなどの副腎皮質ステロイドはくも膜下出血の脳浮腫・再出血予防に有効性が確立していない。グルコン酸カルシウムは低カルシウム血症・高カリウム血症・カルシウム拮抗薬中毒などへの薬剤で、降圧薬ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "aneurysm_securing_hydrocephalus",
+      "title": "動脈瘤閉鎖・水頭症・デバイス",
+      "statements": [
+        {
+          "id": "C14",
+          "text": "破裂脳動脈瘤の根治的治療は開頭クリッピング術と血管内コイル塞栓術であり、患者状態と動脈瘤の部位・形状・大きさの総合判断で選択する。いずれも再出血予防のために行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "時期はできるだけ早期が原則で、AHA/ASA 2023では発症24時間以内の治療が望ましいとされ、日本ガイドライン2021ではWFNS Grade I〜IIIで72時間以内の開頭術または血管内治療、血管内治療は可能な限り早期が妥当とされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "両治療が可能な破裂動脈瘤では、ISATでコイル塞栓術はクリッピングに比べ1年後の死亡・要介護が少なかったが、長期の再出血はコイルでやや多く、コイル塞栓後はコイル塊の圧縮・再開通・動脈瘤再増大を長期経過観察する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "急性症候性水頭症（脳室拡大＋意識障害）では緊急の髄液ドレナージが推奨され、脳室ドレナージ術は頭蓋内圧低下と意識改善を図る救命的処置である。瞳孔異常を伴う重症例では動脈瘤閉鎖に先行してまず行うべき処置になりうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "脳室ドレナージは動脈瘤を閉鎖する治療ではないため、安定化後は速やかにクリッピングまたはコイル塞栓術による再出血予防へ進む。急激な髄液排出は動脈瘤内外圧差を変え再出血を誘発しうるため、排液量・圧は慎重に管理する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "ステント留置は破裂急性期には抗血小板薬併用が必要で出血リスクを増やすため通常の第一選択ではなく、血行再建術（バイパス）はクリッピング不能例のトラッピング・母血管閉塞時など限られた状況で併用される。いずれも急性水頭症・ヘルニア徴候への第一処置ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "慢性期の症候性水頭症には脳室・腹腔短絡術などの恒久的髄液シャントが適応になる。穿頭血腫ドレナージ術は慢性硬膜下血腫などへの術式であり、動脈瘤性くも膜下出血の根治術ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "画像上の既往推定では、プラチナコイルは動脈瘤嚢内に球状・塊状の高吸収金属塊として残り、クリッピングでは線状のクリップと開頭所見、脳室・腹腔短絡術では脳室から腹腔へ続くチューブ、穿頭術では頭蓋骨の穿頭孔、ステントでは血管走行に沿う網目状金属が手がかりになる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "delayed_ischemia_complications",
+      "title": "遅発性脳虚血・合併症管理",
+      "statements": [
+        {
+          "id": "C22",
+          "text": "発症数日後（おおむね3〜14日）には脳血管攣縮による遅発性脳虚血が問題となり、神経所見の悪化を監視し、循環血液量・血圧・ナトリウムを適正に保つ。低ナトリウム血症と循環血液量減少を避ける。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "日本ガイドラインでは遅発性脳血管攣縮予防にファスジルまたはオザグレルナトリウム静注が妥当とされ、開頭術後の脳槽ドレナージ、血管内治療後の腰椎・脳室ドレナージによるくも膜下血腫除去も選択肢になる。欧米では経腸ニモジピンが標準である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "高浸透圧療法（マンニトール、グリセロール、高張食塩水など）は頭蓋内圧上昇・脳浮腫を一時的に下げる補助療法であり、くも膜下出血重症例で脳灌流維持と併せて用いる。腎機能・電解質・循環血液量を監視する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "感染性心内膜炎では疣腫からの塞栓・感染性（真菌性）脳動脈瘤破裂によりくも膜下出血・脳内出血を来しうる。発熱、逆流性心雑音、点状出血斑、炎症反応高値の組合せでは感染性心内膜炎とその神経合併症を疑い、血液培養・心エコー・脳血管評価と抗菌薬治療を並行する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "感染性心内膜炎に頭蓋内出血を合併した場合、心臓手術の時期は神経学的重症度と出血の程度で慎重に判断し、多職種（心臓・脳神経・感染症）で方針を決める。まず気道・循環を安定させることが先行する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "post_rosc_special",
+      "title": "心停止後管理・特殊状況",
+      "statements": [
+        {
+          "id": "C27",
+          "text": "くも膜下出血に心停止を合併し自己心拍再開（ROSC）した昏睡患者では、人工呼吸による酸素化・換気の適正化（低酸素・高酸素・異常なPaCO2の回避）、血圧を含む循環管理、体温管理療法が心停止後集中治療の柱である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "JRC蘇生ガイドライン2020では、院外VFによる心停止後ROSCした昏睡成人に24時間以上32〜36℃の体温管理療法を行い、院内心停止やPEA・心静止後では体温管理療法を考慮する。発熱の予防・治療も重要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "心停止後の血圧管理では低血圧を避け脳灌流を保つ一方、未閉鎖動脈瘤がある場合は再出血リスクとのバランスを取る。目標は患者背景・心停止後の状態・頭蓋内病態で個別化する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "緊急ペーシングはアトロピン等に反応しない症候性徐脈、高度房室ブロックなど徐脈性不整脈への一時的治療であり、ROSC後に心拍数90/分・整で血圧が保たれた患者へのルーチン治療ではない。心停止そのものへのルーチン電気ペーシングも推奨されない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "ROSC後に自発呼吸がなければ気管挿管下の人工呼吸を継続し、原因である頭蓋内出血の評価・頭蓋内圧管理・動脈瘤治療の可否を専門医と検討する。心臓側の処置だけでは原疾患は治療できない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "警告頭痛（sentinel headache）が本格的破裂に数日先行することがあり、頭痛で受診した数日後に意識障害・心停止へ至る経過は再出血・重症化を示唆する。突然の強い頭痛は軽症に見えてもくも膜下出血を除外するまで緊急として扱う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "脳室ドレナージ vs コイル塞栓術（順序）",
+      "points": "急性水頭症・瞳孔異常・深昏睡ではまず脳室ドレナージで頭蓋内圧を下げ安定化し、その後速やかにコイル/クリッピングで動脈瘤を閉鎖する。ドレナージ自体は再出血予防にならない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "クリッピング vs コイル塞栓術",
+      "points": "クリッピングは開頭し頸部を挟む根治性が高い術式、コイルは血管内から嚢内を塞栓する低侵襲術式。両方可能な例ではISATでコイルの1年後転帰が良好だが再出血・再治療はやや多い。部位・形状・血腫・患者状態で選ぶ。",
+      "sourceIds": [
+        "SRC1",
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "コイル塊 vs クリップ vs シャントチューブ",
+      "points": "コイルは嚢内の球状金属塊、クリップは線状金属＋開頭痕、VPシャントは脳室〜皮下〜腹腔のチューブ、穿頭は骨孔、ステントは血管に沿う網目状金属。単純X線・CTの金属の形と走行で既往を推定する。",
+      "sourceIds": [
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "軽〜中等症 vs 重症の血圧管理",
+      "points": "軽〜中等症は収縮期160mmHg未満へ降圧し再出血を防ぐ。重症・頭蓋内圧亢進例は過降圧で脳灌流を落とさず、高浸透圧利尿薬と循環管理を優先する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "ニカルジピン vs ニトログリセリン",
+      "points": "ニカルジピン（カルシウム拮抗薬）は持続静注で調節しやすく急性期降圧の代表。ニトログリセリンは脳血管拡張で頭蓋内圧を上げうるため頭蓋内圧亢進例では避ける。",
+      "sourceIds": [
+        "SRC1",
+        "SRC9",
+        "SRC10"
+      ]
+    },
+    {
+      "topic": "カルシウム拮抗薬 vs グルコン酸カルシウム",
+      "points": "前者は血管平滑筋のカルシウム流入を抑えて降圧する薬、後者はカルシウム補充薬で低Ca・高K・拮抗薬中毒用。名称が似ても作用は逆方向であり混同しない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "ヘパリン・血栓溶解 vs 抗凝固拮抗",
+      "points": "脳梗塞では抗血栓療法が治療になるが、くも膜下出血では出血拡大を招き禁忌。抗凝固薬使用中なら拮抗・是正が再出血予防になる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "気管挿管 vs 経鼻エアウェイ・胃管・中心静脈カテーテル",
+      "points": "深昏睡・いびき・誤嚥リスクでは気管挿管が確実な気道確保。エアウェイは一時的補助、胃管・中心静脈カテーテルは気道確保後に判断する補助処置。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "腰椎穿刺の適応 vs 禁忌",
+      "points": "CTで出血が検出できない疑い例ではMRI/腰椎穿刺が選択肢。CTで出血明らか＋意識障害・瞳孔異常・頭蓋内圧亢進ではヘルニア誘発のため行わない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "動脈瘤性 vs 感染性動脈瘤のくも膜下出血",
+      "points": "動脈瘤性は嚢状動脈瘤破裂が中心。感染性心内膜炎では発熱・心雑音・塞栓徴候を伴い感染性動脈瘤破裂で出血し、抗菌薬・心臓手術時期の判断が加わる。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "ステント・血行再建 vs 通常の閉鎖術",
+      "points": "ステントは抗血小板薬が必要で破裂急性期の第一選択でない。バイパス併用はトラッピング等クリッピング不能例の例外。標準はクリッピングかコイル。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "急性水頭症 vs 慢性水頭症",
+      "points": "急性は意識障害を伴い緊急脳室ドレナージ、慢性症候性はVPシャントなど恒久的髄液 diversion。時期と術式を取り違えない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "体温管理療法・人工呼吸・血圧管理 vs 緊急ペーシング（ROSC後）",
+      "points": "ROSC後昏睡では換気・循環・体温管理が柱。ペーシングは症候性徐脈・高度ブロック用で、心拍数・血圧が保たれたROSC後患者には適応がない。",
+      "sourceIds": [
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "高浸透圧利尿薬 vs ステロイド（脳浮腫）",
+      "points": "高浸透圧療法は頭蓋内圧上昇への一時的補助として用いる。ステロイドは細菌性髄膜炎など一部を除き頭蓋内出血の脳浮腫に有効性が確立していない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "再出血予防 vs 遅発性脳虚血対策（時期）",
+      "points": "発症直後〜24時間は再出血予防（安静・降圧・早期閉鎖）が中心、3〜14日は血管攣縮・遅発性脳虚血対策（循環量・Na維持、ファスジル等）が中心になる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第113回（2019年）時点の国内指針は脳卒中治療ガイドライン2015（追補2017）であり、軽〜中等症で収縮期160mmHg未満、早期のクリッピング/コイル、急性水頭症へのドレナージという骨格は現行と共通する。",
+    "第117回（2023年2月）時点では脳卒中治療ガイドライン2021が現行で、改訂2023（2023年8月刊行）とAHA/ASAくも膜下出血ガイドライン2023（2023年5月）、ESC感染性心内膜炎ガイドライン2023はいずれも試験後である。試験当時の判断は2021年版とJCS感染性心内膜炎ガイドライン2017、JRC蘇生ガイドライン2020に基づく。",
+    "第118回（2024年）時点では脳卒中治療ガイドライン2021改訂2023とAHA/ASA 2023が利用可能であり、AHA/ASAは24時間以内の動脈瘤治療をより強調し、閉鎖前血圧は単一目標値でなく重症度に応じた個別化と低血圧回避を示す。日本の160mmHg未満という目安との読み分けが必要である。",
+    "体温管理療法はJRC2020でVF後昏睡に32〜36℃・24時間以上、PEA/心静止後は考慮と整理された。第117回F-060の選択肢はこの枠組みで、ペーシング適応の有無と対比させる出題である。",
+    "コイル塞栓術はISAT（2002年）以降標準治療の一つとなり、ステント併用・フローダイバーター等のデバイスは進歩したが、破裂急性期では抗血小板薬を要するステントは依然として慎重な適応である。",
+    "感染性心内膜炎の神経合併症についてはJCS2017が国内指針であり、2023年にESCガイドラインとDuke基準改訂が出たが、発熱・心雑音・塞栓徴候から感染性動脈瘤破裂を疑う臨床像の読み方は変わらない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Japan Stroke Society Guideline 2021 for the Treatment of Stroke",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9615334/",
+      "publisher": "日本脳卒中学会 / International Journal of Stroke (PMC)",
+      "kind": "guideline",
+      "points": "くも膜下出血章: 安静・鎮痛鎮静、軽〜中等症は収縮期160mmHg未満、重症は高浸透圧利尿薬と循環管理、WFNS I-IIIは72時間以内に開頭/血管内治療、血管内治療は可能な限り早期、コイル適応と長期経過観察、ファスジル/オザグレル、ドレナージ"
+    },
+    {
+      "id": "SRC2",
+      "title": "2023 Guideline for the Management of Patients With Aneurysmal Subarachnoid Hemorrhage: A Guideline From the American Heart Association/American Stroke Association",
+      "url": "https://www.ahajournals.org/doi/10.1161/STR.0000000000000436",
+      "publisher": "American Heart Association / Stroke",
+      "kind": "guideline",
+      "points": "2012年版の改訂。早期（望ましくは24時間以内）の動脈瘤治療と完全閉鎖、再出血予防、急性症候性水頭症への緊急髄液ドレナージ、慢性水頭症への恒久的シャント、ニモジピン、抗凝固拮抗、専門施設での管理"
+    },
+    {
+      "id": "SRC3",
+      "title": "JRC蘇生ガイドライン2020 第2章 成人の二次救命処置（ALS）",
+      "url": "https://www.jrc-cpr.org/wp-content/uploads/2022/07/JRC_0047-0150_ALS.pdf",
+      "publisher": "日本蘇生協議会",
+      "kind": "guideline",
+      "points": "ROSC後の酸素化・換気適正化、循環管理目標の設定、体温管理療法（VF後昏睡は24時間以上32〜36℃、PEA/心静止後は考慮）、発熱予防"
+    },
+    {
+      "id": "SRC4",
+      "title": "JCS 2017 Guideline on Prevention and Treatment of Infective Endocarditis",
+      "url": "https://www.jstage.jst.go.jp/article/circj/83/8/83_CJ-19-0549/_article",
+      "publisher": "日本循環器学会 / Circulation Journal",
+      "kind": "guideline",
+      "points": "感染性心内膜炎の診断・抗菌薬・早期手術適応、神経合併症（脳梗塞・頭蓋内出血・感染性動脈瘤）発生時の手術時期の判断"
+    },
+    {
+      "id": "SRC5",
+      "title": "2023 ESC Guidelines for the management of endocarditis",
+      "url": "https://academic.oup.com/eurheartj/article/44/39/3948/7243107?login=false",
+      "publisher": "European Society of Cardiology / European Heart Journal",
+      "kind": "guideline",
+      "points": "神経合併症と感染性動脈瘤の章を含む感染性心内膜炎管理、Endocarditis Teamによる多職種判断、出血性神経合併症時の手術時期"
+    },
+    {
+      "id": "SRC6",
+      "title": "Guidelines for the Acute Treatment of Cerebral Edema in Neurocritical Care Patients",
+      "url": "https://escholarship.org/content/qt1p3222rc/qt1p3222rc_noSplash_e55e011056271e7480e2e4abefddfe0b.pdf",
+      "publisher": "Neurocritical Care Society / Neurocritical Care",
+      "kind": "guideline",
+      "points": "高浸透圧療法はくも膜下出血を含む頭蓋内圧上昇・脳浮腫の低下に役立つ可能性、ステロイドは細菌性髄膜炎では有効だが脳内出血では有効でない、腎機能・電解質監視"
+    },
+    {
+      "id": "SRC7",
+      "title": "International Subarachnoid Aneurysm Trial (ISAT) of neurosurgical clipping versus endovascular coiling in 2143 patients with ruptured intracranial aneurysms: a randomised trial",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12414200/",
+      "publisher": "Lancet / PubMed",
+      "kind": "primary",
+      "points": "両治療可能な破裂動脈瘤2143例の無作為化試験。コイル群は1年後の死亡・要介護23.7%対クリッピング群30.6%と少なく、1年以降の再出血はコイルでやや多い"
+    },
+    {
+      "id": "SRC8",
+      "title": "Metal artifact reduction for flat panel detector intravenous CT angiography in patients with intracranial metallic implants after endovascular and surgical treatment",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4975832/",
+      "publisher": "Journal of NeuroInterventional Surgery (PMC)",
+      "kind": "primary",
+      "points": "プラチナコイル・クリップ・ステントはいずれも頭蓋内金属インプラントとしてCTで金属アーチファクトを生じ、形状・位置で治療歴の手がかりになる"
+    },
+    {
+      "id": "SRC9",
+      "title": "くも膜下出血後脳血管攣縮に対するニカルジピン持続静注の有用性",
+      "url": "https://www.jstage.jst.go.jp/article/scs/44/1/44_49/_article/-char/ja/",
+      "publisher": "脳卒中の外科 (J-STAGE)",
+      "kind": "primary",
+      "points": "ニカルジピンはカルシウム拮抗薬で末梢血管拡張薬。くも膜下出血後の持続静注で症候性血管攣縮・新規脳梗塞が少なかった後方視的検討"
+    },
+    {
+      "id": "SRC10",
+      "title": "Effects of intravenous nitroglycerin on the intracranial pressure and volume pressure response",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6402569/",
+      "publisher": "PubMed",
+      "kind": "primary",
+      "points": "ニトログリセリン静注で平均血圧低下とともに脳室液圧が上昇し頭蓋内コンプライアンスが低下した臨床研究"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

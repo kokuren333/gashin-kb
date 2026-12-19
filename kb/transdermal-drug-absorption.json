@@ -1,0 +1,535 @@
+{
+  "conceptId": "transdermal-drug-absorption",
+  "nameJa": "外用剤の経皮吸収",
+  "nameEn": "Transdermal Drug Absorption",
+  "questionIds": [
+    "medical-111-B-015"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "経皮吸収の定義と経路",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "経皮吸収とは、外用剤の有効成分が皮膚表面から皮膚内へ移行し、さらに真皮の毛細血管を経て全身循環へ入る過程である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC8",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "経皮吸収は局所作用を目的とする外用と異なり、全身作用を目的とする薬物送達であり、消化管を迂回するため初回通過効果を回避できる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "皮膚を介する薬物の侵入経路は大きく、角層を通る経表皮経路と、毛孔・汗腺などの皮膚付属器を通る付属器経路に分けられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "毛孔・汗腺などの付属器経路からの経皮吸収は実際に起こるため、「毛孔からは経皮吸収は起きない」という主張は誤りである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "付属器経路は定常状態における吸収総量への寄与は小さいとされるが、投与初期の一過性の侵入や大きな極性分子の侵入においては無視できない場合がある [?]。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "角層は表皮の最外層をなす死細胞層であり、角質細胞と細胞間脂質からなる構造が薬物透過の主要なバリアである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "角層バリアと吸収の規定因子",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "角層の透過性は角層の厚さに強く依存し、角層が厚い部位ほど透過抵抗が大きく、経皮吸収は低下する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "掌蹠は角層が厚いため経皮吸収が低く、陰嚢は角層が薄いため経皮吸収が高い。すなわち陰嚢の吸収は掌蹠より低いのではなく、むしろ著しく高い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "ヒドロコルチゾンのヒト in vivo 試験では、前腕を基準とした相対吸収は陰嚢で約42倍、足底では約0.1倍と報告されており、部位差は数十倍のオーダーに及ぶ。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "角層が障害された皮膚や炎症のある皮膚ではバリア機能が低下し、健常皮膚に比べて経皮吸収が高まる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "角層の除去や剥離はバリアを大きく低下させ、経皮吸収を著明に増加させる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "皮膚温の上昇や局所血流の増加は、拡散速度の上昇と吸収された薬物の除去促進を通じて経皮吸収を高める方向に働く。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "角層の水和は角層のバリア性を低下させ、多くの化合物で経皮吸収を増加させる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "薬物側の物性と吸収",
+      "statements": [
+        {
+          "id": "C14",
+          "text": "分子量が小さい物質ほど角層を透過しやすく、経皮吸収は高まる。すなわち分子量が小さいことが吸収を低くするのではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "分子量500ダルトン以下の化合物でなければ角層を通過して皮膚吸収されることは基本的にない、という500ダルトン則が提唱されている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "500ダルトン則は経験則であり、既知の接触アレルゲン・外用薬・経皮吸収製剤がすべて500ダルトン以下であるという観察に基づく。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "Potts-Guy の式では、皮膚透過係数の対数は脂溶性（オクタノール-水分配係数の対数）とともに増加し、分子量とともに減少する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "Potts-Guy の解析は分子量18から750超、分配係数の対数が-3から+6までの90種類超の化合物の透過データを対象としており、角層の細胞間脂質の性質だけで透過係数の分子量・脂溶性依存性を説明できるとした。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "脂溶性が高すぎる薬物は角層内に留まりやすく、全身循環への移行が必ずしも高まるわけではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "イオン化した薬物や強い親水性物質は角層の脂質バリアを透過しにくく、一般に経皮吸収は低い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "閉鎖密封法（ODT）と吸収促進",
+      "statements": [
+        {
+          "id": "C21",
+          "text": "閉鎖密封法（ODT）は、外用剤を塗布した部位をフィルムなどで密封し、経皮吸収を高める方法である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "密封により皮膚表面からの水分蒸散が抑えられ、角層の含水量が上昇することが、閉鎖密封法による吸収増加の主機序である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "ヒト in vivo 試験では、30分間の密封で角層含水量は約31.8%から約46.9%へ上昇し、密封解除から1時間後にはほぼ基線に戻った。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "密封による吸収促進効果は一過性であり、密封を解除して角層の水和が解消すると、吸収促進効果も消失する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "密封は多くの化合物の経皮吸収を高めるが、すべての化合物で吸収が増加するわけではなく、化合物により効果が異なる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "密封による吸収増加の程度は密封時間とともに大きくなる傾向がある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "閉鎖密封法では吸収が高まる分だけ全身性の副作用のリスクも高まるため、強力なステロイド外用薬の長期密封は避けるべきである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "閉鎖密封法でステロイドの吸収が数倍から十数倍に高まるという具体的な倍率は、薬物・部位・密封条件により大きく異なり、単一の数値としては確認できなかった [?]。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "経皮吸収製剤と臨床上の注意",
+      "statements": [
+        {
+          "id": "C29",
+          "text": "経皮吸収型製剤（貼付剤）は、一定速度で薬物を全身へ送達し、血中濃度を安定に維持できる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "経皮吸収型貼付剤には、薬物貯留層をもつリザーバー型と、薬物を粘着基剤中に分散させたマトリックス型がある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "貼付剤の密着性や皮膚透過性は製剤の品質特性であり、規制当局のガイドラインで評価項目とされている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "外用剤の基剤の種類（軟膏・クリーム・ローションなど）は密封性や皮膚への残留性を変え、経皮吸収に影響する。軟膏は一般に最も密封性が高い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "乳幼児では体表面積に対する体重の比が大きく、皮膚も薄いため、外用剤の全身吸収が相対的に高くなりやすいとされる [?]。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C34",
+          "text": "貼付剤の上からの加熱は薬物の放出・吸収を増大させ、過量投与につながるおそれがあるとされる [?]。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C35",
+          "text": "経皮吸収型製剤の刺激性・感作性は製剤成分や密封性、皮膚の状態により影響を受け、吸収プロファイルの不確実性につながりうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "経皮吸収は消化管と肝初回通過を回避し、血中濃度が安定する。経口吸収は初回通過効果を受け、血中濃度の変動が大きい。",
+      "sourceIds": [
+        "SRC8"
+      ],
+      "topic": "経皮吸収 vs 経口吸収"
+    },
+    {
+      "points": "角層経路は皮膚表面積の大部分を占め、定常状態の吸収の主経路である。付属器経路は面積が小さいが存在し、初期の一過性侵入に関与しうる。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "角層経路 vs 付属器経路"
+    },
+    {
+      "points": "陰嚢は角層が薄くヒドロコルチゾン吸収は前腕比約42倍と最も高い部類、掌蹠は角層が厚く吸収は低い。部位差は角層の厚さとほぼ対応する。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "陰嚢 vs 掌蹠"
+    },
+    {
+      "points": "分子量が小さいほど透過性は高い。500ダルトン則では500ダルトン超は基本的に角層を通過できないとされるが、経験則であり絶対的な閾値ではない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC5"
+      ],
+      "topic": "分子量が小さい vs 大きい"
+    },
+    {
+      "points": "Potts-Guy式では脂溶性が高いほど透過係数は上がるが、極端に脂溶性が高いと角層内に留まる。適度な脂溶性と小さな分子量の組み合わせが経皮吸収に有利である。",
+      "sourceIds": [
+        "SRC5"
+      ],
+      "topic": "脂溶性が高い vs 低い"
+    },
+    {
+      "points": "密封は角層を水和させて吸収を高めるが、効果は一過性で密封解除後に消失する。非密封では角層含水量は基線のままである。",
+      "sourceIds": [
+        "SRC7",
+        "SRC6"
+      ],
+      "topic": "ODT（密封）vs 非密封"
+    },
+    {
+      "points": "健常皮膚では角層バリアが吸収を制限する。湿疹・熱傷などで角層が障害された皮膚では吸収が著明に高まり、全身性副作用のリスクも上がる。",
+      "sourceIds": [
+        "SRC4",
+        "SRC9"
+      ],
+      "topic": "健常皮膚 vs 障害皮膚"
+    },
+    {
+      "points": "軟膏は油性基剤で密封性が高く吸収促進に働きやすい。クリーム・ローションは水分が多く密封性は低い。基剤選択は吸収量を変える。",
+      "sourceIds": [
+        "SRC8"
+      ],
+      "topic": "軟膏 vs クリーム vs ローション"
+    },
+    {
+      "points": "リザーバー型は薬物貯留層と放出制御膜で速度を制御する。マトリックス型は粘着基剤中の拡散で放出する。どちらも全身送達を目的とする。",
+      "sourceIds": [
+        "SRC1",
+        "SRC8"
+      ],
+      "topic": "リザーバー型 vs マトリックス型貼付剤"
+    },
+    {
+      "points": "局所作用の外用は患部への作用が目的で全身吸収はむしろ副作用要因となる。経皮吸収製剤は全身循環への移行そのものが目的である。",
+      "sourceIds": [
+        "SRC8",
+        "SRC1"
+      ],
+      "topic": "局所作用の外用 vs 全身作用の経皮吸収製剤"
+    },
+    {
+      "points": "角層が厚いほど透過抵抗が大きく吸収は低い（掌蹠）。角層が薄いほど吸収は高い（陰嚢・顔面）。「厚いほど高まる」は逆である。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "角層の厚さと吸収"
+    },
+    {
+      "points": "密封時間が長いほど角層の水和と吸収促進は大きくなりやすいが、同時に皮膚刺激・全身吸収のリスクも高まる。",
+      "sourceIds": [
+        "SRC6",
+        "SRC7"
+      ],
+      "topic": "密封時間の長短"
+    },
+    {
+      "points": "小児は体表面積/体重比が大きく皮膚も薄いため、同一の外用でも全身吸収量が相対的に大きくなりやすいとされる [?]。",
+      "sourceIds": [
+        "SRC9"
+      ],
+      "topic": "小児 vs 成人"
+    },
+    {
+      "points": "化学的促進剤は角層脂質を変化させて透過性を上げる。ODT・イオントフォレーシス・マイクロニードルなどの物理的手法はバリアを水和・迂回・破壊して促進する。",
+      "sourceIds": [
+        "SRC8",
+        "SRC6"
+      ],
+      "topic": "化学的吸収促進 vs 物理的吸収促進"
+    }
+  ],
+  "eraConsiderations": [
+    "第111回（2017年）出題時点でも、角層バリア・部位差・分子量依存性・ODTによる吸収促進の基本的事実は、Feldmann & Maibach 1967、Scheuplein & Blank 1971、Bos & Meinardi 2000、Potts & Guy 1992に基づき確立しており、現在も変わっていない。",
+    "EMAの経皮吸収貼付剤ガイドラインは2014年採択・2015年発効であり、第111回出題時（2017年）にはすでに現行の枠組みであった。",
+    "日本のアトピー性皮膚炎診療ガイドラインは2021年版を経て2024年版へ改訂されたが、外用療法が基本であり密封法が吸収を高めるという原則に変更はない。",
+    "FDAの経皮・局所送達システムに関するガイダンスは2018年草案から2023年・2026年と改訂が続いており、刺激性・感作性評価の枠組みは出題後に細分化が進んだ。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Guideline on quality of transdermal patches (EMA/CHMP/QWP/608924/2014)",
+      "url": "https://www.ema.europa.eu/en/scientific-guidelines/quality-transdermal-patches",
+      "publisher": "European Medicines Agency",
+      "kind": "guideline",
+      "points": "経皮吸収貼付剤の品質要件。貼付剤は皮膚を通して全身へ一定速度で薬物を送達する設計であり、密着性・皮膚透過性が評価項目である。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Regional variation in percutaneous penetration of 14C cortisol in man (J Invest Dermatol 1967;48:181-183)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6020682/",
+      "publisher": "Journal of Investigative Dermatology / PubMed PMID 6020682",
+      "kind": "primary",
+      "points": "ヒト in vivo で部位別経皮吸収を測定。ヒドロコルチゾンの前腕比相対吸収は陰嚢約42倍、足底約0.1倍。角層の厚さと部位差の原著データ。"
+    },
+    {
+      "id": "SRC3",
+      "title": "The 500 Dalton rule for the skin penetration of chemical compounds and drugs (Exp Dermatol 2000;9:165-169)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10839713/",
+      "publisher": "Experimental Dermatology / PubMed PMID 10839713",
+      "kind": "review",
+      "points": "分子量500ダルトン以下でなければ角層を通過して皮膚吸収されないとする500ダルトン則。既知のアレルゲン・外用薬・経皮吸収製剤がすべて500ダルトン以下である観察に基づく。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Permeability of the skin (Physiol Rev 1971;51:702-747)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/4940637/",
+      "publisher": "Physiological Reviews / PubMed PMID 4940637",
+      "kind": "review",
+      "points": "皮膚透過性の古典的総説。角層が主要バリアであること、経表皮経路と付属器経路、角層の厚さ・水和・温度・剥離の影響を体系化。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Predicting skin permeability (Pharm Res 1992;9:663-669)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1608900/",
+      "publisher": "Pharmaceutical Research / PubMed PMID 1608900",
+      "kind": "primary",
+      "points": "90種類超の化合物の透過データの解析。透過係数は脂溶性とともに増加し分子量とともに減少すること、角層細胞間脂質だけで説明できることを示した。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Occlusion Effect on in vivo Percutaneous Penetration of Chemicals in Man and Monkey: Partition Coefficient Effects (Skin Pharmacol Physiol 2013;26:85-91)",
+      "url": "https://karger.com/spp/article-abstract/26/2/85/295724/Occlusion-Effect-on-in-vivo-Percutaneous",
+      "publisher": "Skin Pharmacology and Physiology (Karger)",
+      "kind": "review",
+      "points": "密封は角層含水量を最大50%まで高めうる。密封は多くの化合物の吸収を高めるがすべてではなく、密封時間とともに増加する傾向がある。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Methodology to Measure the Transient Effect of Occlusion on Skin Penetration and Stratum Corneum Hydration In Vivo (Br J Dermatol 1988;119:307-312)",
+      "url": "https://stacks.cdc.gov/view/cdc/224115",
+      "publisher": "British Journal of Dermatology / CDC Stacks",
+      "kind": "primary",
+      "points": "ヒト in vivo で30分密封後の角層含水量31.8%から46.9%への上昇と、密封解除1時間後の基線への復帰、および吸収促進効果の一過性を実測した。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Transdermal Medications (StatPearls)",
+      "url": "https://www.statpearls.com/ArticleLibrary/viewarticle/30451",
+      "publisher": "StatPearls Publishing",
+      "kind": "reference",
+      "points": "経皮吸収薬の総論。消化管迂回・初回通過回避、分子量600未満、角層が最大の障壁、貼付剤の皮膚刺激などの基本事項。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Executive summary: Japanese guidelines for atopic dermatitis (ADGL) 2021 (J Dermatol 2022)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36064654/",
+      "publisher": "Japanese Dermatological Association / Japanese Society of Allergology / PubMed PMID 36064654",
+      "kind": "guideline",
+      "points": "日本のアトピー性皮膚炎診療ガイドライン。外用ステロイド・タクロリムス外用・保湿によるバリア修復が治療の基本であり、外用療法の位置づけを示す。"
+    },
+    {
+      "id": "SRC10",
+      "title": "Assessing the Irritation and Sensitization Potential of Transdermal and Topical Delivery Systems for ANDAs (Revised Draft Guidance, 2026; Federal Register notice)",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-08-03/pdf/2026-15633.pdf",
+      "publisher": "U.S. Food and Drug Administration",
+      "kind": "official",
+      "points": "経皮・局所送達システムの製剤成分や密封性が皮膚刺激・感作を起こし、皮膚透過性や吸収プロファイルに影響しうるとするFDAの見解。"
+    }
+  ],
+  "researchedBy": "muse",
+  "researchedAt": "2026-12-19",
+  "verificationState": "researched"
+}

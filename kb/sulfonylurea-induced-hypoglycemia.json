@@ -1,0 +1,518 @@
+{
+  "conceptId": "sulfonylurea-induced-hypoglycemia",
+  "nameJa": "スルホニル尿素薬による低血糖",
+  "nameEn": "Sulfonylurea-induced hypoglycemia",
+  "questionIds": [
+    "medical-116-A-004"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・機序",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "スルホニル尿素薬は2型糖尿病の治療に用いられる経口血糖降下薬で、膵β細胞に作用してインスリン分泌を促進するインスリン分泌促進薬である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "スルホニル尿素薬は膵β細胞のATP感受性カリウムチャネルのスルホニル尿素受容体1（SUR1）サブユニットに結合し、チャネルを閉鎖させる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "カリウムチャネルの閉鎖によりβ細胞膜が脱分極し、カルシウムが流入してインスリンが分泌される。この分泌は血糖値の高さに依存しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "スルホニル尿素薬は血糖値に関係なくインスリン分泌を促すため、単剤の内服だけでも低血糖を起こす可能性がある。ADAの薬剤比較表でもスルホニル尿素薬は低血糖リスク「あり」とされている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "代表的なスルホニル尿素薬にはグリメピリド、グリクラジド、グリピジド、グリベンクラミド（グリブリド）、クロルプロパミド、トルブタミドがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical",
+      "title": "低血糖の分類と症状",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "低血糖は3段階に分類される。レベル1は血糖値70 mg/dL未満54 mg/dL以上、レベル2は54 mg/dL未満、レベル3は血糖値にかかわらず意識・身体機能の変化により他者の介助を要する重症の状態である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "レベル2低血糖は神経糖欠乏症状が現れ始める域であり、直ちに対応を要する臨床的に重大な低血糖である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "スルホニル尿素薬による低血糖は、脱力感、易刺激性、嗜眠、錯乱、けいれん、昏睡などの症状を来しうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "重症低血糖では意識消失やけいれんを起こし、一時的または永続的な脳機能障害や死亡に至ることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "低血糖による集中力や反応能力の低下は、運転や機械操作などでは危険を伴う。自律神経障害のある患者、高齢者、β遮断薬服用者では低血糖の早期警告症状が異なったり目立たなかったりすることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical",
+      "title": "リスク因子と高リスク群",
+      "statements": [
+        {
+          "id": "C11",
+          "text": "スルホニル尿素薬による低血糖のリスクは高齢者と腎機能障害のある患者で高く、グリメピリドの添付文書では低用量からの開始と緩徐な増量が求められている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "Holsteinらの前向き人口ベース調査では、重症スルホニル尿素薬誘発性低血糖の発生率は年間10万人あたり平均7件で、139例の平均年齢は77.5歳、73%に腎機能障害を認めた。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "Holsteinらの調査では重症例の平均HbA1cは6.6%と低く、グリメピリドが98例、グリベンクラミドが40例を占め、用量と低血糖の間に一定の用量効果関係は認められなかった。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "スルホニル尿素薬による低血糖は、特に高齢者、腎機能障害がある場合、長時間作用型スルホニル尿素薬（グリベンクラミドおよびグリメピリド）で起こりやすい。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "低血糖はカロリー摂取不足、激しい運動や長時間の運動の後、飲酒時にも起こりやすくなる。衰弱した患者や栄養不良の患者、副腎・下垂体・肝機能障害のある患者は特に感受性が高い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "70歳以上のスルホニル尿素薬またはインスリン治療例では過剰治療が多く、Hamblingらの調査では29.9%がHbA1c 7%未満であり、慢性腎臓病や認知症があっても目標達成の頻度は変わらなかった。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "comparison",
+      "title": "他の血糖降下薬との比較",
+      "statements": [
+        {
+          "id": "C17",
+          "text": "DPP-4阻害薬はインクレチンを介して血糖依存性にインスリン分泌を助けるため、単剤では低血糖はほとんど起こらない。スルホニル尿素薬やインスリンとの併用では低血糖に注意が必要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "ビグアナイド薬（メトホルミン）は肝臓での糖新生を抑えインスリン感受性を高める薬で、インスリン分泌を直接促さないため、単剤では低血糖を起こさない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "SGLT2阻害薬は近位尿細管での糖再吸収を阻害して尿糖排泄を増やす薬で、インスリン分泌に直接関与しないため、単剤での低血糖リスクは低い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "αグルコシダーゼ阻害薬は腸管での糖質の分解・吸収を遅らせる薬で、インスリン分泌を促さないため、単剤では低血糖を起こさない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "ADAは新しい血糖降下薬を開始する際、低血糖リスクの高い薬剤（スルホニル尿素薬、グリニド薬、インスリン）の必要性と用量を再評価し、低血糖リスクと治療負担を最小限にするよう推奨している。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "低血糖リスクの低い薬剤でも、スルホニル尿素薬やインスリンと併用すると低血糖のリスクが高まる。単剤での安全性と併用時のリスクは分けて考える必要がある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "management",
+      "title": "対応・治療と予防",
+      "statements": [
+        {
+          "id": "C23",
+          "text": "スルホニル尿素薬による低血糖は薬効が続く限り内因性インスリン分泌が持続するため、遷延性・再発性となりやすい。ブドウ糖投与で一度回復しても再び血糖が下がることがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC6",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "オクトレオチドはスルホニル尿素薬による低血糖の再発防止に有効で、後方視的研究では患者あたりの低血糖イベントが平均3.2件から0.2件へ、50%ブドウ糖アンプル使用量が平均2.9本から0.2本へ減少した。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "動物実験とヒトのデータに基づき、スルホニル尿素薬による低血糖の治療にはブドウ糖とオクトレオチドの併用が推奨されている。ブドウ糖だけでは血糖上昇が再びインスリン分泌を促し、低血糖が再発する悪循環を来すことがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "スルホニル尿素薬服用下で意識障害を伴う低血糖を起こした場合は、必ず入院可能な施設に紹介する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "αグルコシダーゼ阻害薬を服用中に低血糖が起きた場合は、砂糖ではなくブドウ糖を投与する。砂糖は腸管での分解が遅れるため血糖上昇が遅い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8",
+            "SRC9"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical",
+      "title": "臨床的注意点",
+      "statements": [
+        {
+          "id": "C28",
+          "text": "グリベンクラミドは活性代謝物をもち作用時間が長いため、他のスルホニル尿素薬より低血糖リスクが高く、ADAの表では慢性腎臓病では一般に推奨されないとされている。米国老年医学会のBeers基準でも65歳以上では潜在的に不適切な薬剤とされている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "スルホニル尿素薬は1型糖尿病や糖尿病性ケトアシドーシスの治療には有効ではなく、またG6PD欠損症では溶血性貧血を起こすことがあるため非スルホニル尿素薬への代替が検討される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "スルホニル尿素薬の血糖降下作用は強く体重増加を伴う一方、心血管アウトカムは中立とされており、トルブタミドの古い研究に基づく心血管死亡リスク増加に関するFDAの特別警告がある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "日本におけるスルホニル尿素薬による重症低血糖の発生率の数値は、今回の調査では一次情報で確認できなかった [?]。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "スルホニル尿素薬は血糖値に関係なくインスリン分泌を促すため、単剤でも低血糖を起こしうる。DPP-4阻害薬は血糖値が高いときにだけインクレチンを介してインスリン分泌を助けるため、単剤では低血糖はほとんど起こらない。両者の違いはインスリン分泌が血糖依存性か非依存性かである。",
+      "sourceIds": [
+        "SRC1",
+        "SRC9"
+      ],
+      "topic": "スルホニル尿素薬 vs DPP-4阻害薬"
+    },
+    {
+      "points": "ビグアナイド薬（メトホルミン）は肝臓での糖新生を抑え、インスリン感受性を高める薬であり、インスリン分泌を直接促さないため、単剤では低血糖を起こさない。スルホニル尿素薬はインスリン分泌促進薬であり、単剤でも低血糖を起こす。ビグアナイド薬の重篤な副作用は低血糖ではなく乳酸アシドーシスである。",
+      "sourceIds": [
+        "SRC1",
+        "SRC9"
+      ],
+      "topic": "スルホニル尿素薬 vs ビグアナイド薬"
+    },
+    {
+      "points": "SGLT2阻害薬は近位尿細管での糖再吸収を阻害して尿糖排泄を増やす薬であり、インスリン分泌に直接関与しないため、単剤では低血糖は起こりにくい。スルホニル尿素薬はインスリン分泌を促すため単剤でも低血糖を起こす。SGLT2阻害薬の主な注意点は脱水、尿路・性器感染症、糖尿病性ケトアシドーシスである。",
+      "sourceIds": [
+        "SRC1",
+        "SRC9"
+      ],
+      "topic": "スルホニル尿素薬 vs SGLT2阻害薬"
+    },
+    {
+      "points": "αグルコシダーゼ阻害薬は腸管での糖質の分解・吸収を遅らせて食後高血糖を抑える薬であり、インスリン分泌を促さないため、単剤では低血糖を起こさない。スルホニル尿素薬はインスリン分泌促進薬であり単剤でも低血糖を起こす。αグルコシダーゼ阻害薬服用中に低血糖が起きた場合は、吸収が遅れる砂糖ではなくブドウ糖で対処する必要がある。",
+      "sourceIds": [
+        "SRC8",
+        "SRC9"
+      ],
+      "topic": "スルホニル尿素薬 vs αグルコシダーゼ阻害薬"
+    },
+    {
+      "points": "グリニド薬（速効型インスリン分泌促進薬）もスルホニル尿素薬と同じく膵β細胞のK_ATPチャネルに作用してインスリン分泌を促すため、単剤でも低血糖を起こしうる。ただし作用時間が短く食後に限定されるため、スルホニル尿素薬に比べて低血糖リスクは低いとされる。両薬剤とも食事を抜くと低血糖の危険が高まる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC8"
+      ],
+      "topic": "スルホニル尿素薬 vs グリニド薬"
+    },
+    {
+      "points": "インスリン製剤は外からインスリンを補充するため用量過多で低血糖を起こすが、スルホニル尿素薬は患者自身の膵β細胞から内因性インスリンを分泌させる点が異なる。スルホニル尿素薬による低血糖は薬効が続く限り内因性インスリン分泌が持続するため、遷延・再発しやすいという特徴がある。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "スルホニル尿素薬 vs インスリン製剤"
+    },
+    {
+      "points": "グリベンクラミド（グリブリド）は活性代謝物をもち作用時間が長いため、スルホニル尿素薬の中でも低血糖リスクが高いとされる。グリクラジドやグリピジドは比較的短時間作用型で、腎機能障害がある場合でも選ばれやすい。ADAの表でも、グリベンクラミドは慢性腎臓病では一般に推奨されないとされている。",
+      "sourceIds": [
+        "SRC1",
+        "SRC11"
+      ],
+      "topic": "グリベンクラミド vs グリクラジド・グリピジド"
+    },
+    {
+      "points": "レベル1低血糖は血糖値70 mg/dL未満54 mg/dL以上で、自己対処が可能な警告域である。レベル2低血糖は54 mg/dL未満で、神経糖欠乏症状が現れ始める臨床的に重大な域である。レベル3低血糖は血糖値にかかわらず、意識・身体機能の変化により他者の介助を要する重症の状態である。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "レベル1 vs レベル2 vs レベル3低血糖"
+    },
+    {
+      "points": "メトホルミンによる乳酸アシドーシスは、インスリン分泌過剰による低血糖とは機序が全く異なる。乳酸アシドーシスは重度の腎機能障害、脱水、高度の心肺機能障害などで起こりやすく、血糖値が低いのではなく乳酸が蓄積してアシドーシスを来す。低血糖を来さない薬でも別の重篤な副作用がありうる。",
+      "sourceIds": [
+        "SRC3",
+        "SRC9"
+      ],
+      "topic": "スルホニル尿素薬による低血糖 vs メトホルミンによる乳酸アシドーシス"
+    },
+    {
+      "points": "スルホニル尿素薬による低血糖は、薬の作用が長時間続くため、ブドウ糖投与で一度回復しても再び血糖が下がる遷延・再発型をとりやすい。食事不足や飲酒による一時的な低血糖とは異なり、長時間の観察と再発の監視が必要である。特に長時間作用型の薬剤ではこの傾向が強い。",
+      "sourceIds": [
+        "SRC4",
+        "SRC7"
+      ],
+      "topic": "遷延・再発性低血糖 vs 一過性低血糖"
+    },
+    {
+      "points": "高齢者では腎機能低下、食事量の変動、併用薬の多さ、低血糖の自覚症状の乏しさが重なり、スルホニル尿素薬による重症低血糖のリスクが高い。若年者では同じ薬剤でも重症低血糖は比較的少ない。Holsteinらの調査では重症例の平均年齢は約77.5歳で、73%に腎機能障害を認めた。",
+      "sourceIds": [
+        "SRC5",
+        "SRC10"
+      ],
+      "topic": "高齢者 vs 若年者のリスク"
+    },
+    {
+      "points": "治療用量でのスルホニル尿素薬による低血糖は、用量・食事・腎機能などの条件が重なって起こる副作用である。過量服用では同じ機序でより持続的かつ重篤な低血糖を来し、ブドウ糖だけでは制御できずオクトレオチドを要することがある。いずれも内因性インスリン分泌の持続が原因である点は共通する。",
+      "sourceIds": [
+        "SRC4",
+        "SRC6"
+      ],
+      "topic": "治療用量の低血糖 vs 過量服用による低血糖"
+    },
+    {
+      "points": "スルホニル尿素薬服用中の低血糖にはブドウ糖の投与が有効であるが、αグルコシダーゼ阻害薬を併用している場合は砂糖（ショ糖）の分解が遅れるため、ブドウ糖そのものを用いる必要がある。スルホニル尿素薬単独の場合は砂糖でも血糖は上がるが、ブドウ糖の方が速やかである。",
+      "sourceIds": [
+        "SRC8",
+        "SRC9"
+      ],
+      "topic": "ブドウ糖 vs 砂糖による低血糖対処"
+    },
+    {
+      "points": "スルホニル尿素薬による低血糖の治療では、ブドウ糖は下がった血糖を補う対症療法であるのに対し、オクトレオチドは膵β細胞からのインスリン分泌そのものを抑える原因療法である。ブドウ糖だけでは血糖上昇が再びインスリン分泌を促して低血糖が再発する悪循環を来すことがあり、再発性の場合にオクトレオチドが併用される。",
+      "sourceIds": [
+        "SRC6",
+        "SRC7"
+      ],
+      "topic": "ブドウ糖 vs オクトレオチドによる治療"
+    }
+  ],
+  "eraConsiderations": [
+    "第116回出題時（2022年）、スルホニル尿素薬が単剤でも低血糖を起こす薬剤であることはADA Standards of Careおよび日本糖尿病学会の治療ガイドで確立した知識であり、本解説の内容は出題時と一致する。",
+    "ADA Standards of Careは毎年改訂されており、本KBでは2026年版・2027年版の最新版で内容を確認した。低血糖の3段階分類やスルホニル尿素薬の低血糖リスクの位置づけは出題時から変わっていない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "9. Pharmacologic Approaches to Glycemic Treatment: Standards of Care in Diabetes—2027",
+      "url": "https://diabetesjournals.org/care/article/50/Supplement_1/S209/173038/9-Pharmacologic-Approaches-to-Glycemic-Treatment",
+      "publisher": "American Diabetes Association",
+      "kind": "guideline",
+      "points": "ADA Standards of Care in Diabetes—2027第9章。スルホニル尿素薬（第2世代）の血糖降下作用は高、低血糖リスク「あり」、体重増加、心血管・腎アウトカムは中立。グリベンクラミドは慢性腎臓病では一般に推奨されず、グリピジドとグリメピリドは低血糖を避けるため慎重に開始。推奨9.17で低血糖リスクの高い薬剤（SU薬、グリニド薬、インスリン）の見直しを推奨。browser.openでライブ確認済み。"
+    },
+    {
+      "id": "SRC2",
+      "title": "6. Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises: Standards of Care in Diabetes—2026",
+      "url": "https://diabetesjournals.org/care/article/49/Supplement_1/S132/163927/6-Glycemic-Goals-Hypoglycemia-and-Hyperglycemic",
+      "publisher": "American Diabetes Association",
+      "kind": "guideline",
+      "points": "ADA Standards of Care in Diabetes—2026第6章。低血糖の3段階分類（レベル1：70 mg/dL未満54 mg/dL以上、レベル2：54 mg/dL未満、レベル3：血糖値にかかわらず他者の介助を要する重症）。レベル2は神経糖欠乏症状が現れ始める域で直ちに対応を要する。検索結果で確認。"
+    },
+    {
+      "id": "SRC3",
+      "title": "DailyMed — GLIMEPIRIDE tablet (prescribing information)",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=49bf2d48-efa8-487b-b861-0124c3a4c951",
+      "publisher": "U.S. National Library of Medicine (DailyMed / FDA label)",
+      "kind": "official",
+      "points": "FDA承認のグリメピリド錠添付文書（DailyMed）。全てのスルホニル尿素薬は重症低血糖を起こしうること、高齢者・腎機能障害では1 mgから開始して緩徐に増量すること、カロリー摂取不足・激しい運動・飲酒で低血糖が起こりやすいこと、G6PD欠損での溶血性貧血、心血管死亡リスクの警告、1型糖尿病・DKAには無効であることを検索結果で確認。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Deadly Single Dose Agents (Sulfonylureas section)",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK441849/",
+      "publisher": "StatPearls / NCBI Bookshelf",
+      "kind": "reference",
+      "points": "NCBI Bookshelf StatPearls「Deadly Single Dose Agents」。スルホニル尿素薬はSUR1サブユニットに結合してK_ATPチャネルを閉鎖し、膜脱分極・カルシウム流入・インスリン分泌増加を来すこと、毒性では遷延・再発性低血糖を来し脱力・易刺激性・嗜眠・錯乱・けいれん・昏睡を呈すること、経口炭水化物・静注ブドウ糖に加えオクトレオチドを併用することをbrowser.openでライブ確認済み。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Severe sulfonylurea-induced hypoglycemia: a problem of uncritical prescription and deficiencies of diabetes care in geriatric patients",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20553106/",
+      "publisher": "Expert Opinion on Drug Safety",
+      "kind": "primary",
+      "points": "Holsteinらによる重症スルホニル尿素薬誘発性低血糖の前向き人口ベース観察研究（Expert Opin Drug Saf 2010）。2000〜2009年、人口20万人地域で年間10万人あたり平均7件。139例はグリメピリド98例・グリベンクラミド40例、平均年齢77.5歳、糖尿病罹病期間11年、HbA1c 6.6%、クレアチニンクリアランス46 mL/min、73%に腎機能障害。腎機能障害の見落としなど不適切な処方がリスクに寄与。検索結果の抄録で確認。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Octreotide: an antidote for sulfonylurea-induced hypoglycemia",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10918104/",
+      "publisher": "Annals of Emergency Medicine",
+      "kind": "primary",
+      "points": "スルホニル尿素薬による低血糖に対するオクトレオチドの後方視的研究（Ann Emerg Med 2000）。9例で低血糖イベントが患者あたり平均3.2件から0.2件へ、50%ブドウ糖アンプルが平均2.9本から0.2本へ減少し、再発リスクは27分の1となった。オクトレオチドとブドウ糖の併用を第一選択として検討すべきと結論。検索結果の抄録で確認。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Octreotide's Role in the Management of Sulfonylurea-Induced Hypoglycemia",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3550273/",
+      "publisher": "Journal of Medical Toxicology",
+      "kind": "review",
+      "points": "スルホニル尿素薬による低血糖に対するオクトレオチドの役割に関する総説（J Med Toxicol 2010）。動物実験・症例報告・後方視的症例集積・2件の前向き対照試験に基づき、ブドウ糖とオクトレオチドの併用が十分な根拠をもって推奨される。検索結果の抄録で確認。"
+    },
+    {
+      "id": "SRC8",
+      "title": "糖尿病標準診療マニュアル2025",
+      "url": "https://human-data.or.jp/wp-content/uploads/2025/03/DMmanual_2025.pdf",
+      "publisher": "日本糖尿病・生活習慣病ヒューマンデータ学会",
+      "kind": "guideline",
+      "points": "日本糖尿病・生活習慣病ヒューマンデータ学会「糖尿病標準診療マニュアル2025」。SU薬による低血糖は特に高齢者、腎機能障害がある場合、長時間作用型SU薬（グリベンクラミドおよびグリメピリド）で起こりやすいこと、意識障害を伴う低血糖では必ず入院可能な施設に紹介すること、αグルコシダーゼ阻害薬服用中の低血糖にはブドウ糖を投与すること、JDSの糖尿病治療ガイド2024・糖尿病診療ガイドライン2024を引用文献とすること。検索結果で確認。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Oral antidiabetic drugs: pros and cons in older adults (Table 3)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9305812/table/T3/",
+      "publisher": "PMC (review article, Table 3)",
+      "kind": "review",
+      "points": "高齢者における経口血糖降下薬の総説の比較表。メトホルミンは低血糖なし、DPP-4阻害薬は単剤で低血糖なし（SU薬併用ではリスクあり）、SGLT2阻害薬は低血糖リスク低、チアゾリジンジオンは単剤で低血糖なし、SU薬は低血糖あり。検索結果で確認。"
+    },
+    {
+      "id": "SRC10",
+      "title": "Older people with Type 2 diabetes, including those with chronic kidney disease or dementia, are commonly overtreated with sulfonylurea or insulin therapies",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28498634/",
+      "publisher": "Diabetic Medicine",
+      "kind": "primary",
+      "points": "70歳以上の2型糖尿病患者におけるスルホニル尿素薬・インスリンによる過剰治療の調査（Diabet Med 2017）。SU薬またはインスリン治療中の高齢者の29.9%がHbA1c 7%未満で、慢性腎臓病（eGFR 60未満）が47.8%、認知症が4.35%を占めた。低血糖リスクを高める併存症があってもHbA1c 7%未満への治療は変わらなかった。検索結果の抄録で確認。"
+    },
+    {
+      "id": "SRC11",
+      "title": "Glyburide",
+      "url": "https://www.statpearls.com/articlelibrary/viewarticle/22328/",
+      "publisher": "StatPearls",
+      "kind": "reference",
+      "points": "StatPearls「Glyburide」。グリベンクラミドはFDA承認の第2世代スルホニル尿素薬で、ADAの系統的レビューでは他のインスリン分泌促進薬より低血糖リスクが80%・44%高いこと、高齢者での高用量開始時に低血糖が多いこと、米国老年医学会Beers基準2019で65歳以上の潜在的に不適切な薬剤とされていること、低血糖と体重増加が最も多い副作用であること。検索結果で確認。"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

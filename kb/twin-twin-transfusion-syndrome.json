@@ -1,0 +1,551 @@
+{
+  "conceptId": "twin-twin-transfusion-syndrome",
+  "nameJa": "双胎間輸血症候群",
+  "nameEn": "Twin-Twin Transfusion Syndrome",
+  "questionIds": [
+    "medical-112-D-075",
+    "medical-116-D-066",
+    "medical-117-A-017",
+    "medical-119-A-049"
+  ],
+  "sections": [
+    {
+      "type": "definition_pathophysiology",
+      "title": "定義と病態生理",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "双胎間輸血症候群（TTTS）は一絨毛膜双胎に特有の合併症で、共有する1つの胎盤上の血管吻合を介した両児間の血流移動の不均衡によって生じる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "一絨毛膜双胎の胎盤では両児の循環をつなぐ吻合血管がほぼ常に存在するが、通常は血流が平衡しているため病的にはならず、平衡が崩れて一方向性の純移動が持続するとTTTSを発症する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "吻合血管には動脈―静脈（A-V）、動脈―動脈（A-A）、静脈―静脈（V-V）があり、胎盤小葉を介して一方向性に流れるA-V吻合が供血児から受血児への移動の主因とされる。A-A吻合は双方向性でTTTSに対して保護的に働く。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "血流を受け取る側が受血児、失う側が供血児であり、原因臓器は骨髄・臍帯・子宮・羊膜ではなく、吻合血管をもつ胎盤である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "TTTSは一絨毛膜双胎の約10〜15％に発症し、多くは妊娠中期に顕在化する。無治療の重症例では両児とも胎児死亡・新生児死亡や神経学的後遺症のリスクが高い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "供血児では循環血液量減少による腎灌流低下がレニン―アンギオテンシン―アルドステロン系を活性化し、乏尿から羊水過少に至る。活性化したホルモンは吻合血管を介して受血児にも移行しうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "受血児では循環血液量増加による前負荷過剰と、移行したレニン―アンギオテンシン系ホルモンの作用が重なり、腎血流・尿産生の亢進、多尿、羊水過多、高血圧、心不全へ進展する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "膜性診断と診断基準",
+      "statements": [
+        {
+          "id": "C8",
+          "text": "絨毛膜性・羊膜性の判定は妊娠初期（第1三半期）の超音波が最も確実で、一絨毛膜二羊膜双胎と診断されることがTTTS診断の前提になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "隔壁の起始部が三角形に突出するlambda sign（twin peak sign）は二絨毛膜性を示し、薄い隔壁が胎盤面にT字状に付着するT signは一絨毛膜性を示す。妊娠中期の隔壁が2mm未満であれば一絨毛膜性の確率が高い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "TTTSの診断は、一絨毛膜二羊膜双胎において受血児側の最大羊水深度（MVP）が8cm以上の羊水過多と、供血児側のMVPが2cm以下の羊水過少を同時に認めることで行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "羊水過多の児が受血児、羊水過少の児が供血児であり、受血児では尿量増加を反映して膀胱が拡張し、供血児では膀胱が縮小・虚脱して描出されないことがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "両児間の推定体重差や胎児発育不全はTTTSに合併しうるが診断に必須ではなく、体重差がなくても羊水量の基準を満たせばTTTSと診断される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "体外受精―胚移植による妊娠であること自体はTTTSの診断情報ではない。一卵性双胎の分裂時期により一絨毛膜性となりうるため、受精方法ではなく膜性と羊水量で判定する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "子宮頸管長の短縮は早産リスクや胎児治療の適応判断に関わる所見であり、TTTSそのものの診断基準には含まれない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "recipient_donor_findings",
+      "title": "受血児と供血児の所見",
+      "statements": [
+        {
+          "id": "C15",
+          "text": "受血児は多血・循環血液量増加の側であり、貧血になるのは血液を失う供血児の側である。受血児に貧血を認めることはTTTSの典型像ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "受血児では腎血流と尿産生が増加して多尿となり、羊水過多を呈する。母体の急激な腹囲増大・体重増加や息切れ、子宮収縮は羊水過多による症状として現れうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "受血児は循環負荷により心拡大・房室弁逆流・心機能障害を来し、うっ血性心不全から胎児水腫へ進行しやすい。胎児水腫は供血児より受血児に生じやすい。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC5",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "受血児の羊水過多は循環血液量増加と多尿によるものであり、胎児の高血糖が原因ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "供血児は循環血液量減少により乏尿・羊水過少、貧血、低血圧、腎不全を呈し、発育不全にもなりやすい。発育不全のリスクが高いのは受血児ではなく供血児である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "供血児の羊水過少が高度になると羊膜が児に張り付いたように描出されるstuck twinとなり、隔膜の同定が難しくなるため慎重な診断が必要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "出生時には供血児は小さく蒼白で貧血・脱水を呈し、受血児は大きく赤みが強く多血・高血圧を呈することがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "staging_differential",
+      "title": "重症度分類と鑑別",
+      "statements": [
+        {
+          "id": "C22",
+          "text": "Quintero分類は、stage Iが羊水過多・過少の基準を満たし供血児膀胱が見える状態、stage IIが供血児膀胱が描出されない状態である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "Quintero分類stage IIIは臍帯動脈拡張期血流の途絶・逆流、静脈管a波逆流、臍帯静脈の拍動など重大なDoppler異常、stage IVは胎児水腫、stage Vは一児または両児の胎児死亡である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "Quintero分類は必ずしも順序どおりに進行するわけではなく、stage I・IIでも受血児の心筋肥厚や三尖弁逆流など心機能障害を伴い予後に影響することがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "双胎貧血多血症（TAPS）は微小なA-V吻合による慢性的な少量移動で、羊水量の不均衡を通常伴わず、中大脳動脈収縮期最高血流速度が供血児で1.5MoM超、受血児で1.0MoM未満という乖離で診断する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "一児発育不全（selective FGR）は胎盤の不均等な分配などによる小さい児の発育不全であり、両児間の推定体重差25％などが目安になる。羊水過多・過少の組合せを欠けばTTTSとは区別されるが、両者は合併しうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "二絨毛膜双胎では胎盤を共有せず両児間の血管吻合がないためTTTSは生じない。羊水量差があっても膜性が二絨毛膜性であれば別の原因を考える。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "management",
+      "title": "管理と治療",
+      "statements": [
+        {
+          "id": "C28",
+          "text": "一絨毛膜二羊膜双胎では妊娠16週から分娩まで少なくとも2週ごとの超音波で、隔膜両側の羊水量、両児の膀胱の有無、臍帯動脈Dopplerを評価してTTTSを早期に検出する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "胎児鏡下胎盤吻合血管レーザー凝固術（FLP）は吻合血管を遮断して病態自体を断つ標準治療であり、妊娠16〜26週に発症したstage II〜IVでは第一選択とされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "日本でのFLP適応は羊水過多（MVP 8cm超）かつ羊水過少（MVP 2cm未満）、Quintero分類I〜IV、妊娠16週以上28週未満が目安で、26週以降はMVP 10cm以上を要する。頸管長は原則20mm以上で、10mm以下は禁忌とされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "無症候性のstage Iでは少なくとも週1回の胎児評価による待機的管理が推奨され、母体の羊水過多症状などを伴う場合はFLPも考慮される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "羊水除去術は受血児側の羊水を減らして母体症状や子宮内圧を緩和する方法だが、吻合血管による病態自体は止められないため、レーザー治療が可能な時期・病期ではFLPが優先される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "FLP後は再発TTTS、TAPS、発育不全の有無を監視し、TTTSが解消して両児生存の場合は妊娠34〜36週での分娩が推奨される。FLPの既往自体は分娩様式を決めない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "受血児は多尿で羊水過多（MVP 8cm以上）、供血児は乏尿で羊水過少（MVP 2cm以下）。羊水量の多い側が受血児である。",
+      "sourceIds": [
+        "SRC2",
+        "SRC8"
+      ],
+      "topic": "受血児 vs 供血児：羊水量"
+    },
+    {
+      "points": "貧血・蒼白は供血児、多血・赤み・高血圧は受血児の所見である。受血児が貧血であるとする選択肢は逆である。",
+      "sourceIds": [
+        "SRC2",
+        "SRC7"
+      ],
+      "topic": "受血児 vs 供血児：貧血と多血"
+    },
+    {
+      "points": "胎児水腫・心不全は循環負荷のある受血児に生じやすく、発育不全・腎不全は循環血液量の乏しい供血児に生じやすい。",
+      "sourceIds": [
+        "SRC2",
+        "SRC5"
+      ],
+      "topic": "受血児 vs 供血児：胎児水腫と発育不全"
+    },
+    {
+      "points": "受血児では循環血液量増加により腎血流・尿産生が増えて羊水過多になる。高血糖はTTTS受血児の病態ではない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC6"
+      ],
+      "topic": "受血児の腎血流増加 vs 高血糖"
+    },
+    {
+      "points": "診断に必要なのは一絨毛膜性であることと羊水過多・過少の組合せ（8cmと2cm）である。体外受精の既往、体重差、頸管長は診断基準ではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC6"
+      ],
+      "topic": "診断に必要な情報 vs 不要な情報"
+    },
+    {
+      "points": "両児間体重差は合併所見であって必須条件ではない。体重差がなくても羊水基準を満たせばTTTSであり、体重差だけではTTTSと診断できない。",
+      "sourceIds": [
+        "SRC6",
+        "SRC8"
+      ],
+      "topic": "体重差20％ vs 羊水量基準"
+    },
+    {
+      "points": "頸管長短縮は早産リスクとFLP適応（原則20mm以上、10mm以下は禁忌）の判断材料であり、TTTSの有無を決める所見ではない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC5"
+      ],
+      "topic": "頸管長25mm vs 診断基準"
+    },
+    {
+      "points": "体外受精でも一卵性双胎が分裂して一絨毛膜性となりうる。TTTSの可否を決めるのは受精方法ではなく絨毛膜性である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ],
+      "topic": "体外受精 vs 膜性"
+    },
+    {
+      "points": "原因は共有胎盤上の血管吻合である。臍帯付着異常は関連所見になりうるが原因そのものではなく、羊膜は羊水腔を分ける隔壁、子宮は羊水過多で圧迫される側である。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "原因：胎盤 vs 臍帯・羊膜・子宮・骨髄"
+    },
+    {
+      "points": "lambda sign（twin peak sign）は二絨毛膜性、薄い隔壁のT signは一絨毛膜性を示す。TTTSが起こるのはT sign側である。",
+      "sourceIds": [
+        "SRC3",
+        "SRC6"
+      ],
+      "topic": "lambda sign vs T sign"
+    },
+    {
+      "points": "TTTSは羊水過多・過少の不均衡が中心で、TAPSは羊水量差を通常伴わず中大脳動脈血流速度の乖離による貧血・多血が中心である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ],
+      "topic": "TTTS vs TAPS"
+    },
+    {
+      "points": "selective FGRは小さい児の発育不全（体重差25％などが目安）が中心で、TTTSは羊水量の不均衡が中心である。供血児の発育不全として両者が重なることがある。",
+      "sourceIds": [
+        "SRC2",
+        "SRC9"
+      ],
+      "topic": "TTTS vs selective FGR"
+    },
+    {
+      "points": "stage Iは羊水基準のみ、IIは供血児膀胱の消失、IIIは重大なDoppler異常、IVは胎児水腫である。ただし軽症stageでも受血児の心機能障害はありうる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC5",
+        "SRC8"
+      ],
+      "topic": "stage I・II vs stage III・IV"
+    },
+    {
+      "points": "FLPは吻合血管を遮断して病態を断つ標準治療で、羊水除去術は減圧・症状緩和にとどまり病態は止まらない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "FLP vs 羊水除去術"
+    },
+    {
+      "points": "妊娠中期の一絨毛膜双胎で急激な腹囲増大・体重増加・息切れがあれば、受血児側の羊水過多によるTTTSを疑い、両児の羊水量と膀胱を直ちに評価する。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "急激な腹囲増大 vs 正常な子宮増大"
+    }
+  ],
+  "eraConsiderations": [
+    "古典的診断基準は両児間の体重差20％以上とHb差5g/dL以上であったが、超音波による羊水量基準（受血児MVP 8cm以上・供血児MVP 2cm以下）へ置き換わった。第112回（2018年）以降の出題は羊水量と膜性で判定する現行基準に基づく。",
+    "受血児MVPの閾値には地域差があり、日本では8cm以上が診断・治療適応の目安である一方、妊娠20週以降は10cm以上とするEurofetus基準や、18週未満6cm以上とする案も議論されている。第116回（2022年）の8cm・2cmという数値は日本の基準では診断に必要な情報に当たる。",
+    "日本のFLP適応は当初妊娠26週未満であったが、現在は28週未満まで拡大され、26週以降はMVP 10cm以上を要する。治療可能週数の上限は時代と施設基準で変わるため、診断基準と治療適応を混同しない。",
+    "Quintero分類は1999年以来の標準だが、順序どおりに進行しないことや軽症stageでも受血児心機能障害があることが指摘され、供血児・受血児を分けて評価する改訂案が国際的Delphi法で検討されている。現行の出題ではQuintero分類の定義自体が問われる。",
+    "SMFM Consult Series #72（2024年）は一絨毛膜二羊膜双胎に妊娠16週から2週ごとの監視と中大脳動脈DopplerによるTAPS評価を推奨した。第119回（2025年）時点でも、原因が胎盤吻合血管であるという病態の核心は変わっていない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Society for Maternal-Fetal Medicine Consult Series #72: Twin-twin transfusion syndrome and twin anemia-polycythemia sequence (2024)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39029545/",
+      "publisher": "Society for Maternal-Fetal Medicine (SMFM) / American Journal of Obstetrics & Gynecology",
+      "kind": "guideline",
+      "points": "第1三半期の膜性診断、16週から2週ごとの羊水量・膀胱・臍帯動脈Doppler監視、16〜26週stage II〜IVへのFLP標準治療、stage Iの待機的管理、TAPSの中大脳動脈血流速度基準（供血児1.5MoM超・受血児1.0MoM未満）、FLP後34〜36週分娩"
+    },
+    {
+      "id": "SRC2",
+      "title": "双胎間輸血症候群（TTTS）の胎児治療における現状と今後の展望",
+      "url": "https://www.jstage.jst.go.jp/article/jjspnm/61/3/61_665/_pdf/-char/ja",
+      "publisher": "日本周産期・新生児医学会雑誌（胎児治療委員会企画）",
+      "kind": "society",
+      "points": "診断は受血児MVP 8cm以上かつ供血児MVP 2cm以下、受血児の膀胱拡張・多尿・心不全・胎児水腫と供血児の膀胱虚脱・乏尿・発育不全、RAA系ホルモンの移行、日本のFLP適応（16週以上28週未満、26週以降MVP 10cm以上、頸管長原則20mm以上・10mm以下禁忌）、閾値改訂の議論"
+    },
+    {
+      "id": "SRC3",
+      "title": "多胎妊娠・分娩／双胎間輸血症候群",
+      "url": "https://fa.kyorin.co.jp/jsog/readPDF.php?file=to63/59/12/KJ00005050143.pdf",
+      "publisher": "日本産科婦人科学会（日産婦誌59巻12号研修コーナー）",
+      "kind": "society",
+      "points": "妊娠初期の膜性診断の重要性、lambda signは二絨毛膜性・隔壁2mm未満は一絨毛膜性の確率が高いこと、古典的基準（体重差20％以上・Hb差5g/dL以上）から羊水量基準（供血児2cm以下・受血児8cm以上）への移行、補助所見としての膀胱・Doppler・胎児水腫"
+    },
+    {
+      "id": "SRC4",
+      "title": "Twin-twin transfusion syndrome (TTTS) patient information leaflet",
+      "url": "https://www.isuog.org/clinical-resources/patient-information-series/patient-information-pregnancy-conditions/multiple-pregnancies/twin-twin-transfusion-syndrome-ttts.html",
+      "publisher": "International Society of Ultrasound in Obstetrics and Gynecology (ISUOG)",
+      "kind": "society",
+      "points": "一絨毛膜双胎の約15％に発症、供血児の羊水過少と受血児の羊水過多、胎盤血管連絡の不均衡が原因、急激な腹囲増大・息切れなどの母体症状、重症度stage 1〜5、FLPは吻合を遮断し羊水除去術は病態を止めないこと"
+    },
+    {
+      "id": "SRC5",
+      "title": "Consensus update on twin-twin transfusion syndrome staging: An international Delphi study",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13344756",
+      "publisher": "PMC (international Delphi consensus study)",
+      "kind": "review",
+      "points": "一絨毛膜妊娠の約15％に発症、受血児は容量負荷と心不全・供血児は循環不全とRAA系活性化という異なる病態、Quintero分類は順序どおりに進行しないこと、stage II〜IVは胎児治療施設へ紹介、Eurofetus閾値（20週以降10cm）への変更は合意に至らなかったこと"
+    },
+    {
+      "id": "SRC6",
+      "title": "Twin-to-Twin Transfusion Syndrome",
+      "url": "https://www.statpearls.com/point-of-care/30697",
+      "publisher": "StatPearls",
+      "kind": "review",
+      "points": "一絨毛膜二羊膜双胎の95％超で胎盤循環を共有、lambda signとT sign、診断はMVP 2cm未満と8cm超の組合せで体重差・発育不全は必須でないこと、A-V吻合が主因でA-A吻合は保護的、供血児の腎灌流低下と受血児の多尿・弁逆流・心機能障害、TAPSは羊水量変化を通常伴わないこと"
+    },
+    {
+      "id": "SRC7",
+      "title": "Twin-to-twin transfusion syndrome",
+      "url": "https://medlineplus.gov/ency/article/001595.htm",
+      "publisher": "MedlinePlus (U.S. National Library of Medicine)",
+      "kind": "official",
+      "points": "共有胎盤を介して一児の血液が他児へ移る病態、供血児は小さく貧血・脱水・蒼白、受血児は大きく多血・高血圧で高容量により心不全を来しうること、胎児レーザー手術で吻合を止める治療"
+    },
+    {
+      "id": "SRC8",
+      "title": "Twin-to-Twin Transfusion Syndrome: Prenatal Diagnosis and Treatment",
+      "url": "https://www.thieme-connect.com/products/ejournals/abstract/10.1055/s-0034-1372428?innerWidth=412&offsetWidth=412&id=&lang=de&device=desktop",
+      "publisher": "American Journal of Perinatology (Thieme)",
+      "kind": "review",
+      "points": "受血児MVP 8cm超の羊水過多と供血児MVP 2cm未満の羊水過少で診断すること、Quintero分類は供血児膀胱・Doppler異常・胎児水腫・胎児死亡で重症度を分けること"
+    },
+    {
+      "id": "SRC9",
+      "title": "Twin-twin transfusion syndrome and related monochorionic disorders: historical perspectives, current controversies, and evidence-based opportunities",
+      "url": "https://www.ajog.org/article/S0002-9378(26)00294-2/abstract",
+      "publisher": "American Journal of Obstetrics & Gynecology",
+      "kind": "review",
+      "points": "TTTSは胎盤血管吻合に起因し、診断閾値のばらつき、TAPSやselective FGRとの重なりが臨床判断を複雑にすること、胎盤血管解剖とQuintero分類を統合した評価の必要性"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

@@ -1,0 +1,555 @@
+{
+  "conceptId": "viral-respiratory-infection-covid-influenza",
+  "nameJa": "ウイルス性呼吸器感染症：COVID-19・インフルエンザ",
+  "nameEn": "Viral respiratory infection: COVID-19 and influenza",
+  "questionIds": [
+    "medical-116-F-055",
+    "medical-119-A-028"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "COVID-19はSARS-CoV-2による感染症で、軽症の上気道炎から重症肺炎、ARDS、多臓器不全まで幅広い病態をとる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "インフルエンザはインフルエンザウイルスによる急性呼吸器感染症で、突然の発熱、咳嗽、咽頭痛、筋肉痛などの全身症状を特徴とする。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "重症COVID-19は、肺炎の徴候に加えて呼吸数30回/分超、重度の呼吸困難、室内気でのSpO2 90%未満のいずれかを伴うものと定義される。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "ARDSは、1週間以内の急性発症、両側性の陰影、心不全や体液過負荷では説明できない呼吸不全、およびPEEP 5 cmH2O以上でのPaO2/FiO2低下で定義される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC11"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態生理",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "SARS-CoV-2はACE2受容体を介して肺胞上皮細胞に感染し、びまん性肺胞傷害を来してCOVID-19肺炎の本態となる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "重症COVID-19では免疫系の過剰な活性化による炎症性肺傷害が病態の中心であり、副腎皮質ステロイドがこの過剰な免疫応答を抑える。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "インフルエンザウイルスは気道上皮を傷害し、細菌の付着と侵入を容易にすることで二次性細菌性肺炎を誘発する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "インフルエンザ後の黄色ブドウ球菌肺炎では、Panton-Valentineロイコシジンなどの毒素により壊死性肺炎を来すことがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "疫学・分類",
+      "statements": [
+        {
+          "id": "C9",
+          "text": "65歳以上の高齢者、糖尿病などの慢性疾患を有する者、妊婦、免疫不全者はインフルエンザの合併症・重症化の高リスク群である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5",
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "インフルエンザ後の二次性細菌性肺炎の主な原因菌は、肺炎球菌、黄色ブドウ球菌、A群連鎖球菌である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "黄色ブドウ球菌による市中肺炎は全体の1〜3%程度とまれだが、インフルエンザ後に多くみられ、急速に重症化しうる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "COVID-19の重症化は発症から約1週間後に起こることが多く、呼吸困難と低酸素血症が主症状となる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC9"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症状・身体所見",
+      "statements": [
+        {
+          "id": "C13",
+          "text": "COVID-19肺炎では発熱と乾性咳嗽に始まり、重症化すると安静時でも呼吸困難を訴え、呼吸数が増加する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "インフルエンザ後の二次性細菌性肺炎は、一旦解熱・改善した後に発熱、膿性痰、呼吸困難が再燃する二相性の経過をとることが特徴である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "二次性細菌性肺炎では、好中球優位の著明な白血球増多とCRP上昇を伴うことが多い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "黄色ブドウ球菌肺炎は急速に進行し、壊死性肺炎、菌血症、敗血症を合併しうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "検査・画像診断",
+      "statements": [
+        {
+          "id": "C17",
+          "text": "COVID-19肺炎の胸部CTでは、両側性・末梢優位・下葉優位のすりガラス陰影が典型的で、経過とともにconsolidationやcrazy-pavingパターンを伴う。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "胸部CT所見は病期により変化し、発症後10〜11日頃に陰影がピークとなり、その後徐々に改善するか斑状の線維化を残すことがある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "SARS-CoV-2の診断には、唾液を含む検体を用いたPCRなどの核酸増幅検査が用いられる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "喀痰Gram染色でブドウ状に配列するグラム陽性球菌を認め、血液培養でも同一菌が検出されれば、黄色ブドウ球菌による侵襲性感染症の診断根拠となる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "重症COVID-19では、リンパ球減少、血小板減少、LDH上昇、CRP上昇、Dダイマー上昇が人工呼吸管理や死亡と関連する重症化マーカーである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断",
+      "statements": [
+        {
+          "id": "C22",
+          "text": "インフルエンザ罹患後に再発熱と膿性痰・呼吸困難が出現した場合は二次性細菌性肺炎を疑い、喀痰培養と血液培養による原因菌の同定を行う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "重症肺炎では、抗菌薬治療の開始前に喀痰と血液の培養検査を行うことが重要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "マイコプラズマは細胞壁をもたないため、Gram染色では検出されない [?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "ARDSの診断では、呼吸不全が心不全や体液過負荷では説明できないことを確認し、必要に応じて心エコー検査などで心原性肺水腫を除外する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC11"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C26",
+          "text": "酸素投与を要する重症・重篤なCOVID-19患者には、全身性副腎皮質ステロイド（デキサメタゾン6 mg/日、最長10日間）が強く推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "デキサメタゾンは人工呼吸管理下または酸素投与下の患者で28日死亡率を低下させたが、呼吸補助を要しない患者では有益性は示されず、死亡率が上昇する傾向がみられた。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "軽症・非重症のCOVID-19患者には副腎皮質ステロイドは推奨されない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "COVID-19によるARDSの人工呼吸管理は、非COVID-19のARDSと同様に肺保護換気（低一回換気量、プラトー圧30 cmH2O未満）が基本であり、重症例では腹臥位療法が検討される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "入院中、重症、または合併症の高リスクがあるインフルエンザ患者には、発症からの期間にかかわらず速やかにノイラミニダーゼ阻害薬を開始する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "インフルエンザ肺炎に対して副腎皮質ステロイドや免疫グロブリンの追加投与は推奨されない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療の適応外・注意点",
+      "statements": [
+        {
+          "id": "C32",
+          "text": "抗線維化薬（ニンテダニブ、ピルフェニドン）は特発性肺線維症や進行性肺線維症の治療薬であり、急性期のCOVID-19肺炎に対する適応はない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "シクロフォスファミドは全身性強皮症に伴う間質性肺疾患などの膠原病関連間質性肺疾患で用いられる免疫抑制薬であり、COVID-19肺炎の治療薬ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C34",
+          "text": "急性期の重症COVID-19肺炎では、SARS-CoV-2 PCR陽性と画像・臨床経過による診断で十分であり、診断のために侵襲的な肺生検を行う必要はない [?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "COVID-19肺炎とインフルエンザ肺炎はともにウイルス性肺炎で発熱・咳嗽・呼吸困難を来すが、COVID-19肺炎では両側末梢優位のすりガラス陰影が典型であり、インフルエンザでは一次ウイルス性肺炎に加えて二次性細菌性肺炎を来しやすい点が異なる。",
+      "sourceIds": [
+        "SRC8",
+        "SRC5"
+      ],
+      "topic": "COVID-19肺炎とインフルエンザ肺炎"
+    },
+    {
+      "points": "一次インフルエンザ肺炎はウイルスそのものによる両側性の肺障害で発症早期から重症化するのに対し、二次性細菌性肺炎は一旦改善した後に発熱・膿性痰・呼吸困難が再燃する二相性の経過と、好中球優位の白血球増多が特徴である。",
+      "sourceIds": [
+        "SRC12",
+        "SRC5"
+      ],
+      "topic": "一次インフルエンザ肺炎と二次性細菌性肺炎"
+    },
+    {
+      "points": "重症・重篤なCOVID-19ではデキサメタゾンを含む全身性副腎皮質ステロイドが死亡率を低下させるが、呼吸補助を要しない軽症・非重症のCOVID-19では有益性が示されず投与は推奨されない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "重症COVID-19と軽症COVID-19におけるステロイド"
+    },
+    {
+      "points": "デキサメタゾンは急性期の過剰な炎症を抑える治療であり、ニンテダニブやピルフェニドンなどの抗線維化薬は慢性の線維化の進行を遅らせる治療である。適応する病期と病態が異なり、急性期のCOVID-19肺炎に抗線維化薬の適応はない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC7"
+      ],
+      "topic": "デキサメタゾンと抗線維化薬"
+    },
+    {
+      "points": "黄色ブドウ球菌と肺炎球菌はともにインフルエンザ後肺炎の主な原因菌であるが、黄色ブドウ球菌はGram染色でブドウ状のグラム陽性球菌として認められ、肺炎球菌は双球菌として認められる。黄色ブドウ球菌肺炎は壊死性肺炎を来しやすい点でも異なる。",
+      "sourceIds": [
+        "SRC6",
+        "SRC5"
+      ],
+      "topic": "黄色ブドウ球菌と肺炎球菌"
+    },
+    {
+      "points": "MSSAとMRSAはメチシリン感受性の有無で区別され、MRSAではβ-ラクタム系抗菌薬が無効であり、バンコマイシンやリネゾリドによる治療が選択肢となる。感受性試験による区別が治療選択に直結する。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "MSSAとMRSA"
+    },
+    {
+      "points": "黄色ブドウ球菌はGram染色で描出されるグラム陽性球菌であるのに対し、レジオネラはGram染色では描出されにくいグラム陰性桿菌である。レジオネラ肺炎の診断には尿中抗原検査や核酸増幅検査が用いられる。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "黄色ブドウ球菌とレジオネラ"
+    },
+    {
+      "points": "マイコプラズマは細胞壁をもたないためGram染色では検出されず、通常は白血球増多に乏しい非定型肺炎の経過をとる。これに対し黄色ブドウ球菌肺炎は膿性痰と著明な好中球優位の白血球増多を伴う。",
+      "sourceIds": [
+        "SRC6",
+        "SRC5"
+      ],
+      "topic": "黄色ブドウ球菌とマイコプラズマ"
+    },
+    {
+      "points": "黄色ブドウ球菌はグラム陽性球菌、緑膿菌はグラム陰性桿菌であり、Gram染色所見で区別できる。緑膿菌肺炎は気管支拡張症などの構造的肺疾患や院内環境で多い菌である。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "黄色ブドウ球菌と緑膿菌"
+    },
+    {
+      "points": "カンジダ肺炎は高度の免疫不全者にみられる真菌感染症であり、通常のインフルエンザ後細菌性肺炎の原因菌ではない。インフルエンザ後の二次性肺炎では細菌性病原体をまず考える。",
+      "sourceIds": [
+        "SRC5",
+        "SRC6"
+      ],
+      "topic": "黄色ブドウ球菌とカンジダ"
+    },
+    {
+      "points": "ARDSと心原性肺水腫はともに両側陰影と低酸素血症を来すが、ARDSは透過性亢進による非心原性肺水腫であり、心不全の身体所見や心エコー所見、病歴で区別する。ARDSの診断には心原性肺水腫の除外が要件である。",
+      "sourceIds": [
+        "SRC11"
+      ],
+      "topic": "ARDSと心原性肺水腫"
+    },
+    {
+      "points": "COVID-19肺炎はすりガラス陰影優位の急性ウイルス性肺炎であるのに対し、器質化肺炎はreverse halo signなどを伴う亜急性の陰影パターンとして鑑別に挙がる。CT所見だけでは確定できず臨床経過と合わせて判断する。",
+      "sourceIds": [
+        "SRC8"
+      ],
+      "topic": "COVID-19肺炎と器質化肺炎"
+    },
+    {
+      "points": "副腎皮質ステロイドは重症COVID-19の急性炎症に対する治療であり、シクロフォスファミドは全身性強皮症に伴う間質性肺疾患などの膠原病関連間質性肺疾患に対する免疫抑制治療である。適応疾患が異なり、互いに代用できない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC10"
+      ],
+      "topic": "副腎皮質ステロイドとシクロフォスファミド"
+    },
+    {
+      "points": "COVID-19の重症化ではリンパ球減少、血小板減少、LDH上昇が目立つのに対し、二次性細菌性肺炎では好中球優位の著明な白血球増多とCRP上昇が目立つ。検査パターンの違いが病態の鑑別に役立つ。",
+      "sourceIds": [
+        "SRC3",
+        "SRC12"
+      ],
+      "topic": "COVID-19重症化マーカーと細菌性肺炎の検査所見"
+    }
+  ],
+  "eraConsiderations": [
+    "WHOのCOVID-19治療リビングガイドラインは2023年11月版まで更新され、重症・重篤例への全身性副腎皮質ステロイドの強い推奨が維持されている。",
+    "厚生労働省「新型コロナウイルス感染症（COVID-19）診療の手引き」は第10.0版まで改訂され、重症度分類と肺保護換気の方針が示されている。",
+    "ATS/ERS/JRS/ALATの特発性肺線維症ガイドラインは2022年に更新され、進行性肺線維症の概念とニンテダニブの条件付き推奨が追加された。",
+    "ATSの全身性強皮症関連間質性肺疾患ガイドラインは2024年に公表され、シクロフォスファミドは条件付き推奨、ミコフェノール酸モフェチルは強い推奨とされた。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Coronavirus disease (COVID-19): Corticosteroids, including dexamethasone",
+      "url": "https://www.who.int/news-room/q-a-detail/q-a-dexamethasone-and-covid-19/",
+      "publisher": "World Health Organization",
+      "kind": "official",
+      "points": "重症・重篤なCOVID-19への全身性副腎皮質ステロイドの強い推奨、デキサメタゾン6 mg/日を7〜10日間、非重症例への投与は推奨されないこと、重症の定義を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Dexamethasone in Hospitalized Patients with Covid-19",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32678530/",
+      "publisher": "New England Journal of Medicine (via PubMed)",
+      "kind": "primary",
+      "points": "RECOVERY試験：デキサメタゾン6 mg/日・最長10日間で28日死亡率が低下し、効果は人工呼吸管理下（29.3%対41.4%）と酸素投与下（23.3%対26.2%）で認められ、呼吸補助なしの患者では有益性がなかったことを支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "新型コロナウイルス感染症（COVID-19）診療の手引き 第10.0版",
+      "url": "https://www.mhlw.go.jp/content/001136720.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "COVID-19の重症度分類とマネジメント、肺保護換気・プラトー圧制限、重症化マーカー（リンパ球減少、血小板減少、LDH上昇、CRP上昇、Dダイマー上昇）、病理像としてのびまん性肺胞傷害、PCRによる診断を支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Clinical Practice Guidelines by the Infectious Diseases Society of America: 2018 Update on Diagnosis, Treatment, Chemoprophylaxis, and Institutional Outbreak Management of Seasonal Influenza",
+      "url": "https://www.idsociety.org/globalassets/idsa/practice-guidelines/2018-seasonal-influenza.pdf",
+      "publisher": "Infectious Diseases Society of America",
+      "kind": "guideline",
+      "points": "入院・重症・高リスクのインフルエンザ患者への発症期間にかかわらない速やかなノイラミニダーゼ阻害薬の開始、オセルタミビルの優先、インフルエンザ肺炎に対する副腎皮質ステロイドや免疫グロブリンの追加投与は推奨されないことを支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Clinical Signs and Symptoms of Influenza",
+      "url": "https://www.cdc.gov/flu/hcp/clinical-signs/index.html",
+      "publisher": "Centers for Disease Control and Prevention",
+      "kind": "official",
+      "points": "インフルエンザの合併症として一次ウイルス性肺炎と二次性細菌性肺炎（肺炎球菌、黄色ブドウ球菌、A群連鎖球菌）があり、急性肺障害・ARDS・敗血症に進展しうること、高齢者や糖尿病などの慢性疾患が重症化リスクであることを支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Staphylococcal Pneumonia",
+      "url": "https://preview.ncbi.nlm.nih.gov/books/NBK559152/",
+      "publisher": "StatPearls, NCBI Bookshelf",
+      "kind": "review",
+      "points": "黄色ブドウ球菌肺炎は市中肺炎の1〜3%だがインフルエンザ後によくみられ、急速に壊死性肺炎・菌血症・敗血症へ進展すること、グラム陽性球菌のブドウ状配列、MRSAの治療選択肢を支持する。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Idiopathic Pulmonary Fibrosis (an Update) and Progressive Pulmonary Fibrosis in Adults: An Official ATS/ERS/JRS/ALAT Clinical Practice Guideline",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35486072/?dopt=Abstract",
+      "publisher": "American Thoracic Society / European Respiratory Society / Japanese Respiratory Society / ALAT (via PubMed)",
+      "kind": "guideline",
+      "points": "ニンテダニブとピルフェニドンは特発性肺線維症および進行性肺線維症の治療薬であり、抗線維化薬の適応が慢性線維化性間質性肺疾患であることを支持する。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Review of the Chest CT Differential Diagnosis of Ground-Glass Opacities in the COVID Era",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7350036/",
+      "publisher": "PMC (Dermatology and Therapy / review of chest CT in COVID-19)",
+      "kind": "review",
+      "points": "COVID-19肺炎の胸部CT所見として両側性・末梢優位・下葉優位のすりガラス陰影、crazy-paving、consolidation、reverse halo sign、発症後10〜11日頃のピークとその後の改善・残存線維化を支持する。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Lessons Learned in Mechanical Ventilation/Oxygen Support in Coronavirus Disease 2019",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9678831/",
+      "publisher": "PMC (Clinics in Chest Medicine)",
+      "kind": "review",
+      "points": "COVID-19によるARDSの人工呼吸管理は非COVID-19のARDSと同様の肺保護換気が基本であること、重症化が発症約1週間後に起こること、HFNCや腹臥位療法の位置づけを支持する。"
+    },
+    {
+      "id": "SRC10",
+      "title": "Treatment of Systemic Sclerosis-associated Interstitial Lung Disease: Evidence-based Recommendations. An Official American Thoracic Society Clinical Practice Guideline",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37772985/",
+      "publisher": "American Thoracic Society (via PubMed)",
+      "kind": "guideline",
+      "points": "シクロフォスファミドは全身性強皮症関連間質性肺疾患に対する条件付き推奨の免疫抑制薬であり、ミコフェノール酸モフェチルが強い推奨であることを支持する。"
+    },
+    {
+      "id": "SRC11",
+      "title": "Acute Respiratory Distress Syndrome: The Berlin Definition",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22797452/",
+      "publisher": "JAMA (via PubMed)",
+      "kind": "primary",
+      "points": "ARDSのベルリン定義（1週間以内の急性発症、両側陰影、心不全で説明できない呼吸不全、PEEP 5 cmH2O以上でのPaO2/FiO2による重症度分類：軽症201〜300、中等症101〜200、重症100以下）を支持する。"
+    },
+    {
+      "id": "SRC12",
+      "title": "Recent Advances in the Diagnosis and Treatment of Influenza Pneumonia",
+      "url": "https://www.springermedizin.de/recent-advances-in-the-diagnosis-and-treatment-of-influenza-pneu/9090992",
+      "publisher": "Springer Medizin (Current Infectious Disease Reports)",
+      "kind": "review",
+      "points": "インフルエンザ後の二次性細菌性肺炎は一旦改善後の発熱・呼吸症状の再燃で疑うこと、主な原因菌に肺炎球菌・MRSAを含む黄色ブドウ球菌があること、糖尿病を含む高リスク群を支持する。"
+    }
+  ],
+  "researchedBy": "Muse survey (wave49)",
+  "researchedAt": "",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

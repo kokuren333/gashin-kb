@@ -1,0 +1,544 @@
+{
+  "conceptId": "tricyclic-antidepressant-overdose",
+  "nameJa": "三環系抗うつ薬中毒",
+  "nameEn": "Tricyclic Antidepressant Overdose",
+  "questionIds": [
+    "medical-115-E-045"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・概要",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "三環系抗うつ薬にはアミトリプチリン、イミプラミン、ノルトリプチリン、クロミプラミン、ドキセピンなどがあり、うつ病のほか神経障害性疼痛や片頭痛予防などにも用いられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "三環系抗うつ薬の過量服用は救急外来でみられる薬物中毒の主要な原因の一つであり、致死性は主に心血管毒性による。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "自殺企図による大量服用が多く、ベンゾジアゼピン系薬など他剤との併用も珍しくない。併用がある場合は三環系抗うつ薬単独とは異なる対応が必要になることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態生理",
+      "statements": [
+        {
+          "id": "C4",
+          "text": "心筋ナトリウムチャネル遮断により心室内伝導が遅延し、QRS幅延長、房室ブロック、心室性不整脈、心筋抑制を来す。これが致死的な心毒性の本体である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "ムスカリン受容体拮抗により散瞳、口渇、皮膚乾燥、尿閉、腸管運動低下、頻脈を来す。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "αアドレナリン受容体遮断により血管拡張と低血圧を来し、ヒスタミン受容体拮抗と中枢抑制が鎮静・意識障害に寄与する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "ナトリウムチャネル遮断など複数の機序により痙攣閾値が低下し、痙攣を起こしうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "三環系抗うつ薬は蛋白結合率が高く分布容積が大きいため、血液透析や強制利尿による薬物の除去は期待できない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症状・症候",
+      "statements": [
+        {
+          "id": "C9",
+          "text": "中枢神経症状として意識障害、昏睡、痙攣、興奮、せん妄がみられ、重症例では呼吸抑制を伴う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "心血管症状として洞性頻脈が最も多く、QRS幅延長、QT延長、PR延長、房室ブロック、心室頻拍・心室細動、低血圧がみられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "抗コリン症状として散瞳、口渇、皮膚乾燥、尿閉、腸雑音減弱がみられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "毒性の徴候と症状は過量服用後速やかに出現するため、できるだけ早く病院でのモニタリングが必要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "過量服用の重症度は服用量だけでは決まらず、体重あたりの服用量が目安になる。多くの三環系抗うつ薬では5mg/kg超の服用が救急受診を考慮する目安とされる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断・重症度評価",
+      "statements": [
+        {
+          "id": "C14",
+          "text": "12誘導心電図が最も重要な検査であり、最大四肢誘導QRS幅が重症度と合併症リスクの指標となる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "前向き研究49例では、QRS幅100ms未満の13例では痙攣・心室性不整脈は0例であったのに対し、QRS幅100ms以上の36例では痙攣34%、心室性不整脈14%であった。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "心室性不整脈はQRS幅160ms以上の場合にのみみられた。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "血清中三環系抗うつ薬濃度は痙攣や心室性不整脈の発生を予測できず、急性期の管理方針決定には用いない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "aVR誘導の終末R波3mm以上は痙攣・不整脈の独立した予測因子であり、79例の検討で感度81%であった。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "本症例の心電図記載からはaVR誘導の終末R波の有無は判断できない [?]。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "連続心電図モニタリングと心電図の反復評価が必要であり、最低6時間の心電図モニタリング下での観察が推奨される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療・初期対応",
+      "statements": [
+        {
+          "id": "C21",
+          "text": "気道確保が最優先であり、意識障害で気道防御反射が保たれない場合は直ちに気管挿管を行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "生命を脅かす心毒性（QRS幅延長、心室性不整脈、輸液不応性低血圧など）には高張重炭酸ナトリウム静注が第一選択であり、AHAはClass 1で推奨する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "重炭酸ナトリウムは血清pH 7.45〜7.55を目標に投与し、血清ナトリウム150〜155mEq/L超やpH 7.50〜7.55超の過剰なアルカローシスを避ける。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "重炭酸ナトリウムが不十分な場合の心室性不整脈にはリドカインが第二選択となりうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "痙攣にはベンゾジアゼピン系薬が第一選択であり、フェニトインはナトリウムチャネル遮断を悪化させるため避ける。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "低血圧にはまず輸液を行い、重炭酸ナトリウムとノルアドレナリンを追加する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "難治性心原性ショックにはVA-ECMOが考慮され、早期の導入準備が推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "胃洗浄は日常的に行うべきではなく、気道防御反射が失われた患者では挿管なしには禁忌である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "活性炭は服用後1時間以内の意識清明で気道が保護された患者に限り検討され、意識障害例では誤嚥の危険があるため気道確保が先行する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "フルマゼニルはベンゾジアゼピン併用例でも三環系抗うつ薬中毒では痙攣・不整脈リスクを高めるため使用しない（AHA Class 3: Harm）。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "フィゾスチグミンは原則使用せず、致死的症状で他治療無効の場合も毒物センターと相談の上でしか用いない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "ステロイド（プレドニゾロン）や利尿薬（フロセミド）は三環系抗うつ薬中毒の治療としての役割はなく、強制利尿も有効ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prognosis",
+      "title": "経過・予後・精神科的対応",
+      "statements": [
+        {
+          "id": "C33",
+          "text": "6時間無症状で心電図正常（QRS幅100ms未満）であれば退院が検討されうるが、精神科的評価が別途必要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C34",
+          "text": "自殺企図による服用のため、身体的安定後も精神科的評価と自殺再企図予防が必須である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C35",
+          "text": "QRS幅延長、不整脈、痙攣、低血圧、意識障害を呈した症例は集中治療室での管理を要する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC6"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "意識障害（JCS III-100）で舌根沈下と低酸素があり気道防御が保たれない本症例では、気道確保が最優先である。胃洗浄は気道確保なしには禁忌で、服用から時間が経過した本症例では適応もない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC7",
+        "SRC9"
+      ],
+      "topic": "気管挿管 vs 胃洗浄"
+    },
+    {
+      "points": "胃洗浄は日常的に行うべきではなく、活性炭は服用後1時間以内で意識清明かつ気道保護された場合に限る。いずれも意識障害例では気道確保が先行する。",
+      "sourceIds": [
+        "SRC7",
+        "SRC8",
+        "SRC2"
+      ],
+      "topic": "胃洗浄 vs 活性炭"
+    },
+    {
+      "points": "心毒性の治療はナトリウム負荷とアルカローシスによる重炭酸ナトリウムが中心であり、アトロピンはナトリウムチャネル遮断を解除しない。抗コリン作用が既にある本症例でアトロピンは頻脈を助長しうる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ],
+      "topic": "重炭酸ナトリウム vs アトロピン"
+    },
+    {
+      "points": "重炭酸ナトリウムが心毒性の第一選択で、リドカインは重炭酸ナトリウム不応の心室性不整脈に対する第二選択である。Ia・Ic群抗不整脈薬（キニジン、プロカインアミド、フレカイニドなど）はナトリウムチャネル遮断を悪化させるため禁忌である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC9"
+      ],
+      "topic": "重炭酸ナトリウム vs リドカイン"
+    },
+    {
+      "points": "三環系抗うつ薬は蛋白結合率が高く分布容積が大きいため、利尿による強制利尿や透析による除去は期待できない。低血圧には輸液、重炭酸ナトリウム、ノルアドレナリンで対応する。",
+      "sourceIds": [
+        "SRC6",
+        "SRC1"
+      ],
+      "topic": "フロセミド vs 輸液・昇圧薬"
+    },
+    {
+      "points": "ステロイドは三環系抗うつ薬中毒の治療に位置づけがなく、ガイドラインの治療一覧にも含まれない。治療の柱は気道確保、重炭酸ナトリウム、痙攣に対するベンゾジアゼピン、循環支持である。",
+      "sourceIds": [
+        "SRC2",
+        "SRC1"
+      ],
+      "topic": "プレドニゾロン vs 解毒・支持療法"
+    },
+    {
+      "points": "重症度判定は最大四肢誘導QRS幅で行い、血清薬物濃度は痙攣・不整脈を予測しない。QRS幅100ms以上で痙攣34%、160ms以上でのみ心室性不整脈がみられた。",
+      "sourceIds": [
+        "SRC4",
+        "SRC9"
+      ],
+      "topic": "QRS幅 vs 血清薬物濃度"
+    },
+    {
+      "points": "QRS幅とaVR終末R波はいずれもリスク予測に用いるが、79例の検討ではaVR終末R波3mm以上が唯一の独立予測因子であった。感度はQRS幅100ms以上と同程度（82%対81%）である。",
+      "sourceIds": [
+        "SRC5",
+        "SRC4"
+      ],
+      "topic": "QRS幅 vs aVR終末R波"
+    },
+    {
+      "points": "本症例のようにベンゾジアゼピン系睡眠薬を併用していても、三環系抗うつ薬中毒ではフルマゼニルは痙攣・不整脈を誘発するため禁忌である。痙攣にはベンゾジアゼピン系薬を用いる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ],
+      "topic": "ベンゾジアゼピン vs フルマゼニル（併用中毒）"
+    },
+    {
+      "points": "三環系抗うつ薬中毒の痙攣にはベンゾジアゼピン系薬が第一選択であり、フェニトインはナトリウムチャネル遮断薬であり心毒性を悪化させるため避ける。",
+      "sourceIds": [
+        "SRC6",
+        "SRC1"
+      ],
+      "topic": "ベンゾジアゼピン vs フェニトイン（痙攣治療）"
+    },
+    {
+      "points": "抗コリン症状があってもフィゾスチグミンは原則使用せず、アトロピンは抗コリン作用を強める方向に働き治療にならない。抗コリン症状自体は支持療法で経過をみる。",
+      "sourceIds": [
+        "SRC9",
+        "SRC6"
+      ],
+      "topic": "フィゾスチグミン vs アトロピン（抗コリン症状）"
+    },
+    {
+      "points": "三環系抗うつ薬はナトリウムチャネル遮断による致死的心毒性が特徴であるのに対し、SSRI・SNRIの過量服用ではセロトニン症候群が主となり、QRS幅延長を伴う心毒性は目立たない。",
+      "sourceIds": [
+        "SRC6",
+        "SRC1"
+      ],
+      "topic": "三環系抗うつ薬 vs SSRI・SNRIの過量服用"
+    },
+    {
+      "points": "サリチル酸中毒では耳鳴り、過換気、代謝性アシドーシスが中心で、重炭酸ナトリウムは尿アルカリ化が目的である。三環系抗うつ薬中毒では重炭酸ナトリウムの目的はナトリウム負荷と血清アルカリ化によるナトリウムチャネル遮断の解除である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ],
+      "topic": "三環系抗うつ薬中毒 vs サリチル酸中毒"
+    },
+    {
+      "points": "ベンゾジアゼピン単独では呼吸抑制・意識障害が主で心毒性は乏しく、フルマゼニルが選択肢になりうる。三環系抗うつ薬併用時は心毒性と痙攣リスクが加わりフルマゼニルは禁忌となる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "三環系抗うつ薬中毒 vs ベンゾジアゼピン単独過量服用"
+    }
+  ],
+  "eraConsiderations": [
+    "第115回（2021年）出題時は、AHA 2023年フォーカスアップデート以前の基準（2020年AHAガイドラインおよびGEMNet 2011、Woolf 2007）が参照枠であったが、気道確保最優先・重炭酸ナトリウム第一選択・胃洗浄非推奨という骨格は現在も変わっていない。",
+    "FDAアミトリプチリン添付文書は現在も「大量胃洗浄後に活性炭」と記載するが、2004年のAACT/EAPCCT胃洗浄ポジションペーパー以降、胃洗浄は日常的に行うべきではないとされ、添付文書の記載は現行の毒物学コンセンサスと食い違う。解説では現行コンセンサスを優先する。",
+    "AHA 2023年フォーカスアップデートで三環系抗うつ薬中毒に対する重炭酸ナトリウムがClass 1、フルマゼニルがClass 3（Harm）、VA-ECMOが難治性心原性ショックに対する選択肢として明文化された。",
+    "QRS幅100ms・160msの閾値は1985年のBoehnert & Lovejoyの49例前向き研究に由来し、その後の研究でも基本的な枠組みは維持されているが、小規模コホート由来の記述的閾値である点に留意する。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "2023 American Heart Association Focused Update on the Management of Patients With Cardiac Arrest or Life-Threatening Toxicity Due to Poisoning",
+      "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001161",
+      "publisher": "American Heart Association",
+      "kind": "guideline",
+      "points": "三環系抗うつ薬中毒の生命を脅かす心毒性に対する重炭酸ナトリウムClass 1推奨、リドカイン第二選択、VA-ECMO、フルマゼニルClass 3（Harm）。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Guidelines in Emergency Medicine Network (GEMNet): guideline for the management of tricyclic antidepressant overdose",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21436332/",
+      "publisher": "Emergency Medicine Journal",
+      "kind": "guideline",
+      "points": "三環系抗うつ薬過量服用の救急診療ガイドライン。気道確保、心電図評価、重炭酸ナトリウム、ICU管理の枠組み。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Tricyclic antidepressant poisoning: an evidence-based consensus guideline for out-of-hospital management",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17453872/",
+      "publisher": "Clinical Toxicology",
+      "kind": "guideline",
+      "points": "院外管理のエビデンスに基づくコンセンサスガイドライン。受診勧奨の用量閾値（多くは5mg/kg超）、自殺企図例の即受診、併用時の注意。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Value of the QRS duration versus the serum drug level in predicting seizures and ventricular arrhythmias after an acute overdose of tricyclic antidepressants",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/4022081/",
+      "publisher": "New England Journal of Medicine",
+      "kind": "primary",
+      "points": "49例前向き研究。QRS幅100ms未満で痙攣・不整脈0例、100ms以上で痙攣34%・不整脈14%、不整脈は160ms以上でのみ。血清濃度は予測不能。"
+    },
+    {
+      "id": "SRC5",
+      "title": "ECG lead aVR versus QRS interval in predicting seizures and arrhythmias in acute tricyclic antidepressant toxicity",
+      "url": "https://www.annemergmed.com/article/S0196-0644(95)70151-6/abstract",
+      "publisher": "Annals of Emergency Medicine",
+      "kind": "primary",
+      "points": "79例の検討。aVR終末R波3mm以上が痙攣・不整脈の唯一の独立予測因子（感度81%、OR 6.9）。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Tricyclic antidepressant overdose: a review",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1725608/",
+      "publisher": "Emergency Medicine Journal",
+      "kind": "review",
+      "points": "薬物動態、臨床像、治療の総説。抗コリン症状、透析・強制利尿の無効性、痙攣・低血圧の管理。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Position paper: gastric lavage",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15641639",
+      "publisher": "American Academy of Clinical Toxicology; European Association of Poisons Centres and Clinical Toxicologists",
+      "kind": "guideline",
+      "points": "胃洗浄は日常的に行うべきではない。気道防御反射喪失例では挿管なしには禁忌。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Position paper: single-dose activated charcoal",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15822758/",
+      "publisher": "American Academy of Clinical Toxicology; European Association of Poisons Centres and Clinical Toxicologists",
+      "kind": "guideline",
+      "points": "単回活性炭の適応と限界。服用後1時間以内、意識清明で気道保護された場合に検討。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Amitriptyline Hydrochloride Tablets, USP — FDA-approved labeling (DailyMed)",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=6dc30652-39c8-49a9-b411-3d238bc0ef1a",
+      "publisher": "U.S. Food and Drug Administration / National Library of Medicine (DailyMed)",
+      "kind": "official",
+      "points": "過量服用の項。QRS幅0.10秒以上が重症度の最良の指標、重炭酸ナトリウムでpH 7.45〜7.55維持、意識障害時は胃洗浄前に気道確保、最低6時間の心電図モニタリング、フィゾスチグミン原則非推奨。"
+    }
+  ],
+  "researchedBy": "muse",
+  "researchedAt": "2026-12-19",
+  "verificationState": "unverified"
+}

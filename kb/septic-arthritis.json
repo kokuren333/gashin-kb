@@ -1,0 +1,532 @@
+{
+  "conceptId": "septic-arthritis",
+  "nameJa": "化膿性関節炎",
+  "nameEn": "Septic Arthritis",
+  "questionIds": [
+    "medical-113-D-036"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・分類",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "化膿性関節炎は関節腔の細菌感染による炎症で、速やかに診断・治療しなければ軟骨を不可逆的に破壊する整形外科的緊急疾患である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "成人では膝関節が最も侵されやすく、次いで股関節、足関節、肩関節の順である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "自験関節の化膿性関節炎と人工関節感染は、微生物学、病態、診断基準、治療が異なる別個の病態として扱われる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "感染経路は血行性播種が最も多く、外傷・手術・関節内注射による直接接種や、隣接する骨髄炎・蜂窩織炎からの連続性波及もある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "疫学・危険因子",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "化膿性関節炎の発症率は年間10万人あたり2人から6人である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "成人の危険因子は高齢、糖尿病、関節リウマチ、最近の関節手術、人工関節、皮膚感染、HIV感染である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "関節リウマチ患者では抗TNF療法により化膿性関節炎のリスクが約2倍になる。発症率は抗TNF群で4.2/1,000人年、非生物学的DMARD群で1.8/1,000人年、調整ハザード比は2.3であった。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "関節リウマチ自体が化膿性関節炎の主要な危険因子であり、疾患による関節障害と免疫抑制治療の両方がリスクを高める。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "抗IL-6受容体抗体であるトシリズマブはIL-6の作用を阻害して急性期反応を抑えるため、重症の細菌感染があっても発熱やCRP上昇がみられず、CRPが正常のままとなりうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "成人における非淋菌性化膿性関節炎の原因菌は黄色ブドウ球菌が最も多く、次いで連鎖球菌である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical-features",
+      "title": "臨床像",
+      "statements": [
+        {
+          "id": "C11",
+          "text": "典型像は急性発症の単関節痛、腫脹、発赤、熱感、可動域の著明な制限である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "発熱は40%から60%の症例にしかみられず、発熱の欠如は化膿性関節炎を否定しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "化膿性関節炎における関節痛の感度は85%、関節腫脹の既往の感度は78%、発熱の感度は57%である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "高齢者や免疫抑制状態の患者では、発熱や著明な局所炎症所見を欠く非典型的な軽い所見のみで発症しうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "淋菌性関節炎は若年の性活動期に多く、移動性多関節痛から1関節への限局、腱鞘炎、膿疱性皮膚病変を伴う播種性淋菌感染症として発症する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "検査・診断",
+      "statements": [
+        {
+          "id": "C16",
+          "text": "化膿性関節炎が疑われたら遅滞なく関節穿刺を行い、滑液を白血球数と分画、グラム染色、培養、結晶検査に送る。関節穿刺は最も重要な診断手技である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "関節穿刺は抗菌薬投与前に行うのが理想であり、経験的抗菌薬は関節穿刺と培養採取の後に速やかに開始する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "滑液白血球数の尤度比は2万5千/μL未満で0.32、2万5千/μL以上で2.9、5万/μL超で7.7、10万/μL超で28.0であり、好中球90%以上では3.4である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "滑液白血球数が2万5千/μL未満であれば感染の可能性は下がるが、早期感染、免疫抑制、淋菌感染、抗菌薬の先行投与では低値となりうるため、単独で除外はできない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "グラム染色や培養で起炎菌を証明すれば診断が確定するが、グラム染色の感度は29%から50%程度にとどまり、陰性でも化膿性関節炎を否定できない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "滑液中に結晶を認めても化膿性関節炎を除外できない。結晶性関節炎と感染は同一関節に併存しうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "末梢血白血球増多、赤沈上昇、CRP上昇は診断を支持するが特異的ではなく、診断も除外もできない。特にトシリズマブ投与中はCRPが感染の指標にならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "MRIは関節液や骨髄浮腫の検出感度が高いが特異性は低く、単独の所見も所見の組み合わせも感染を確定することや除外することができない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC9"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療・予後",
+      "statements": [
+        {
+          "id": "C24",
+          "text": "治療の基本は速やかな経験的抗菌薬投与と関節ドレナージであり、関節腔の感染は閉鎖性膿瘍と同様に扱い、抗菌薬単独では不十分である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "関節ドレナージは診断後24時間から48時間以内に行うのが望ましい。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "経験的抗菌薬は黄色ブドウ球菌（MRSAを含む）と連鎖球菌をカバーし、グラム染色所見と培養・感受性結果で狭域化する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "外科的洗浄後の抗菌薬投与期間は、2週間投与が4週間投与に非劣性であった。無作為化非劣性試験154例で治癒率は2週間群99%、4週間群97%であった。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "急性の重症感染症では生物学的製剤を中止すべきであり、トシリズマブは重症感染の後1年間は避けることが英国リウマチ学会ガイドラインで推奨されている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "予後は不良で、適切な抗菌薬治療にもかかわらず3分の1の患者に重度の機能障害が残り、中央値2年での死亡率は約7%から15%である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "合併症には骨髄炎、慢性疼痛、骨壊死、再発感染、切断、死亡がある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "differential",
+      "title": "鑑別",
+      "statements": [
+        {
+          "id": "C31",
+          "text": "急性単関節炎の鑑別には、結晶性関節炎、関節リウマチの増悪、反応性関節炎などの炎症性関節炎、変形性関節症、外傷、腫瘍、血友病などの出血性疾患が含まれる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "関節リウマチの単関節増悪はまれであり、単関節炎をみたら常に化膿性関節炎を考えるべきである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "淋菌性関節炎では滑液培養がしばしば陰性となるため、診断には咽頭・尿道・子宮頸部・直腸などからの淋菌培養や核酸増幅検査が必要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C34",
+          "text": "人工関節感染では滑液白血球数の診断閾値が自験関節より低く、1,100/μLかつ好中球64%で感染が示唆され、診断基準も治療も自験関節と異なる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "関節リウマチの単関節増悪はまれであり、単関節炎をみたら常に化膿性関節炎を考えるべきである。関節リウマチ患者では化膿性関節炎と基礎疾患の増悪の区別がつきにくいが、発赤・熱感を伴う急性単関節炎では関節穿刺による滑液検査が決め手となる。抗IL-6受容体抗体投与中は発熱やCRP上昇が乏しく、臨床像だけでの区別はさらに困難になる。",
+      "sourceIds": [
+        "SRC4",
+        "SRC1"
+      ],
+      "topic": "化膿性関節炎 vs 関節リウマチの単関節増悪"
+    },
+    {
+      "points": "痛風も急性単関節炎で発赤・腫脹・熱感を来し、滑液白血球数が5万/μLを超えることもある。滑液中の尿酸塩結晶の証明が痛風を支持するが、結晶の存在は化膿性関節炎を除外せず、両者は同一関節に併存しうる。鑑別にはグラム染色と培養が必須である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "化膿性関節炎 vs 痛風"
+    },
+    {
+      "points": "偽痛風も急性単関節炎を来し、滑液白血球数が高値となりうる。滑液中のピロリン酸カルシウム結晶が偽痛風を支持するが、痛風と同様に結晶の存在は感染を除外しない。発熱や炎症所見の程度だけでは区別できず、滑液のグラム染色・培養で判断する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "化膿性関節炎 vs 偽痛風（CPPD結晶沈着症）"
+    },
+    {
+      "points": "非淋菌性では黄色ブドウ球菌が最も多く、滑液培養の陽性率が高い。一方、淋菌性は若年の性活動期に多く、移動性多関節痛、腱鞘炎、膿疱性皮膚病変を伴い、滑液培養はしばしば陰性で淋菌の核酸増幅検査が必要である。治療も異なり、淋菌性ではセフトリアキソンが中心となる。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "非淋菌性 vs 淋菌性化膿性関節炎"
+    },
+    {
+      "points": "自験関節では滑液白血球数5万/μL超が感染を示唆するが、人工関節感染では1,100/μLかつ好中球64%という低い閾値が用いられる。人工関節感染ではバイオフィルム形成により診断も治療も異なり、デブリードマンや人工関節の交換を要することがある。両者を混同して同じ閾値で判断してはならない。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "自験関節の化膿性関節炎 vs 人工関節感染"
+    },
+    {
+      "points": "骨髄炎は隣接関節への連続性波及で化膿性関節炎を合併しうる。化膿性関節炎の合併症としても骨髄炎が生じる。MRIは骨髄浮腫の検出に優れるが、骨髄浮腫だけでは両者の区別はつかず、関節穿刺と培養、臨床経過をあわせて判断する。骨髄炎合併例では抗菌薬投与期間が4〜6週間以上と長くなる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC7"
+      ],
+      "topic": "化膿性関節炎 vs 骨髄炎"
+    },
+    {
+      "points": "反応性関節炎は先行する腸管・尿路感染の後に生じる無菌性の炎症性関節炎で、単関節炎を来しうる。化膿性関節炎と異なり関節内に菌は存在せず、滑液培養は陰性で、通常は抗菌薬やドレナージを要しない。両者の区別は滑液のグラム染色・培養が決め手となる。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "化膿性関節炎 vs 反応性関節炎"
+    },
+    {
+      "points": "変形性関節症の急性増悪でも関節痛・腫脹・関節液貯留を来すが、通常は発赤・熱感や全身症状に乏しく、滑液は非炎症性で白血球数2,000/μL未満である。化膿性関節炎では滑液白血球数が高値で好中球優位となる。ただし変形性関節症のある関節にも感染は起こりうるため、急性の熱感を伴う増悪では穿刺を検討する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC8"
+      ],
+      "topic": "化膿性関節炎 vs 変形性関節症の急性増悪"
+    },
+    {
+      "points": "関節穿刺は滑液の細胞数・グラム染色・培養・結晶検査により診断と起炎菌同定を同時に行える唯一の手技で、疑われたら遅滞なく行う。MRIは感度が高いが特異性が低く、感染を確定も除外もできず、穿刺を遅らせる理由にならない。画像検査は深部関節の評価や合併症の検索など補助的な役割にとどまる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC7",
+        "SRC9"
+      ],
+      "topic": "関節穿刺 vs 関節MRI（診断の第一手）"
+    },
+    {
+      "points": "培養採取前の抗菌薬投与は起炎菌の同定率を下げ、診断を妨げるため、安定した患者では関節穿刺と培養採取を先に行う。敗血症性ショックなど全身状態が不良な場合は抗菌薬を遅らせてはならないが、本症例のように体温37.0℃で安定している場合は穿刺が先である。いずれの場合も抗菌薬開始を不必要に遅らせてはならない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC8"
+      ],
+      "topic": "抗菌薬先行 vs 穿刺先行"
+    },
+    {
+      "points": "滑液白血球数5万/μL超は尤度比7.7、10万/μL超は28.0と感染を強く示唆するが、2万5千〜5万/μLの範囲は炎症性関節炎と重なり、単独では判断できない。早期感染、免疫抑制、淋菌感染、抗菌薬先行投与では低値となりうるため、臨床像、グラム染色、培養、経過を総合して判断する。",
+      "sourceIds": [
+        "SRC2",
+        "SRC1"
+      ],
+      "topic": "滑液白血球数5万/μL超 vs 2万5千〜5万/μLのグレーゾーン"
+    },
+    {
+      "points": "トシリズマブ投与中はIL-6阻害により発熱やCRP上昇が抑制され、重症感染でもCRPが正常のままとなりうる。非投与中は通常、感染時にCRPが上昇するため経過観察の指標になるが、投与中はCRPを感染の有無や重症度の判断に使えない。投与中の新規の単関節炎では、炎症所見の乏しさにかかわらず化膿性関節炎を疑い関節穿刺を行う。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "トシリズマブ投与中の感染 vs 非投与中の感染"
+    },
+    {
+      "points": "ウイルス性関節炎は多関節炎を来すことが多く、発熱や皮疹を伴い、滑液は炎症性だが培養陰性で、通常は自然軽快する。化膿性関節炎は急性単関節炎で滑液白血球数が高値となり、グラム染色・培養で菌が証明されることがある。ウイルス性と判断するには細菌感染の除外が必要であり、急性単関節炎ではまず関節穿刺を行う。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "化膿性関節炎 vs ウイルス性関節炎"
+    },
+    {
+      "points": "化膿性関節炎は典型的には急性単関節炎であるが、免疫抑制患者や重症敗血症では多関節炎を来すことがある。関節リウマチなど基礎疾患のある患者では多関節の炎症が基礎疾患によるものか播種性感染によるものかの判断が難しい。多関節炎では播種性感染を念頭に置き、血液培養と各関節の評価を行う。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "急性単関節炎 vs 多関節炎"
+    }
+  ],
+  "eraConsiderations": [
+    "第113回出題時（2019年）、トシリズマブ投与中のCRP抑制と感染マスクは2013年の症例報告などで既に知られており、発熱やCRP上昇の乏しさで感染を除外できないことは当時から指摘されていた。",
+    "外科的洗浄後の抗菌薬投与期間に関するGjikaらの無作為化試験は2019年に発表されたもので、第113回出題時点では2週間投与の非劣性はまだ確立していなかった。標準的な投与期間は3〜4週間とされていた。",
+    "ACR Appropriateness Criteriaの2022年改訂は第113回出題後のものであるが、MRIの感度の高さと特異性の低さ、関節穿刺を遅らせてはならないという原則は出題当時から変わらない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Septic Arthritis",
+      "url": "https://www.statpearls.com/point-of-care/17857",
+      "publisher": "StatPearls Publishing",
+      "kind": "reference",
+      "points": "Kurapati R et al. StatPearls（2026年11月19日更新）。化膿性関節炎は関節腔の感染症で整形外科的緊急疾患であること、成人では膝関節が最も侵されやすいこと、黄色ブドウ球菌が最も多い原因菌であること、関節穿刺が最も重要な診断手技で抗菌薬投与前に行うのが理想であること、滑液白血球数5万/μL超と好中球75%以上が細菌性を示唆すること、結晶の存在は感染を除外しないこと、治療は抗菌薬と関節ドレナージであること、予後不良例が3分の1に及ぶことなどをbrowser.openで全文ライブ確認済み。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Does this adult patient have septic arthritis?",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17405973/",
+      "publisher": "JAMA",
+      "kind": "primary",
+      "points": "Margaretten ME et al. JAMA. 2007;297(13):1478-1488. 14研究・6,242例のシステマティックレビュー。滑液白血球数の尤度比は2万5千/μL未満で0.32、2万5千以上で2.9、5万超で7.7、10万超で28.0、好中球90%以上で3.4であること、関節痛の感度85%、関節腫脹の既往78%、発熱の感度57%であること、危険因子は年齢・糖尿病・関節リウマチ・関節手術・人工関節・皮膚感染・HIVであることをPubMed抄録でライブ確認済み。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Approach to Septic Arthritis",
+      "url": "https://www.aafp.org/afp/2011/0915/p653.pdf",
+      "publisher": "American Family Physician",
+      "kind": "review",
+      "points": "Horowitz DL et al. Am Fam Physician. 2011;84(6):653-660. 急性単関節炎では化膿性関節炎を疑い関節穿刺を行い、滑液を白血球数、結晶検査、グラム染色、培養に送ること、滑液白血球数5万/mm3超と多形核球90%超が感染性関節炎と相関すること、結晶があっても感染を除外できないこと、滑液ブドウ糖や蛋白の測定は有用でないことを検索結果で確認済み。"
+    },
+    {
+      "id": "SRC4",
+      "title": "C reactive protein may not be reliable as a marker of severe bacterial infection in patients receiving tocilizumab",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3822052/",
+      "publisher": "BMJ Case Reports",
+      "kind": "primary",
+      "points": "Bari SF et al. BMJ Case Rep. 2013. トシリズマブ投与中の関節リウマチ患者が発熱なし・CRP正常で左膝の化膿性関節炎（黄色ブドウ球菌）を発症した症例報告。トシリズマブはIL-6受容体を阻害して急性期反応を抑え、重症敗血症でもCRP産生を完全に抑制しうること、関節リウマチの単関節炎では常に化膿性関節炎を考えるべきこと、急性重症感染症では生物学的製剤を中止すべきことが英国リウマチ学会ガイドラインに沿って述べられていることをPMC全文でライブ確認済み。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Risk of septic arthritis in patients with rheumatoid arthritis and the effect of anti-TNF therapy: results from the British Society for Rheumatology Biologics Register",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3168332/",
+      "publisher": "Annals of the Rheumatic Diseases",
+      "kind": "primary",
+      "points": "Galloway JB et al. Ann Rheum Dis. 2011;70(10):1810-1814. 英国リウマチ学会生物学的製剤レジスターの前向き観察研究（抗TNF治療11,881例、非生物学的DMARD治療3,673例）。化膿性関節炎の発症率は抗TNF群4.2/1,000人年、非生物学的DMARD群1.8/1,000人年、調整ハザード比2.3であり、関節リウマチ患者の化膿性関節炎リスクは治療によらず4〜15倍高いことが述べられている。検索結果で確認済み（browser.openはレート制限のため未実施）。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Two weeks versus four weeks of antibiotic therapy after surgical drainage for native joint bacterial arthritis: a prospective, randomised, non-inferiority trial",
+      "url": "https://ard.bmj.com/content/78/8/1114",
+      "publisher": "Annals of the Rheumatic Diseases",
+      "kind": "primary",
+      "points": "Gjika E et al. Ann Rheum Dis. 2019;78(8):1114-1121. 外科的洗浄後の自験関節細菌性関節炎154例を対象とした前向き無作為化非劣性試験。2週間投与群の治癒率99%、4週間投与群97%で、2週間投与は4週間投与に非劣性であり、有害事象や後遺症に差はなかった。検索結果で確認済み（browser.openはレート制限のため未実施）。"
+    },
+    {
+      "id": "SRC7",
+      "title": "ACR Appropriateness Criteria Suspected Osteomyelitis, Septic Arthritis, or Soft Tissue Infection (Excluding Spine and Diabetic Foot): 2022 Update",
+      "url": "https://www.jacr.org/article/S1546-1440(22)00647-0/fulltext",
+      "publisher": "American College of Radiology",
+      "kind": "guideline",
+      "points": "ACR Appropriateness Criteria 2022年改訂。造影MRIは筋骨格感染症の評価に優れ、骨髄炎の診断に最も感度が高いこと、MRI・CT・超音波は関節および軟部組織感染症に有用であること、画像所見は関節穿刺や治療開始を不必要に遅らせてはならないことが述べられている。検索結果で確認済み。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Acute Mono-Arthritis and Synovial Fluid Analysis",
+      "url": "https://hospitalhandbook.ucsf.edu/content/03-acute-mono-arthritis-and-synovial-fluid-analysis",
+      "publisher": "University of California, San Francisco (Hospital Handbook)",
+      "kind": "official",
+      "points": "UCSF Hospital Handbook。細菌性化膿性関節炎は緊急疾患で、関節穿刺で関節液を採取し、経験的抗菌薬を開始し、整形外科に早期に相談すること、病歴・身体所見だけでは診断も除外もできないこと、滑液白血球数と好中球分画が鍵であること、グラム染色の感度は29〜50%、培養の感度は82%にとどまることが述べられている。検索結果で確認済み。"
+    },
+    {
+      "id": "SRC9",
+      "title": "The septic versus nonseptic inflamed joint: MRI characteristics",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10591923/",
+      "publisher": "Skeletal Radiology",
+      "kind": "primary",
+      "points": "Karchevsky M et al. Skeletal Radiol. 1999;28(11):616-620. 感染性関節と非感染性炎症関節のMRI所見の比較研究。骨びらんと骨髄浮腫の併存は感染性関節を強く示唆するが、単独の所見も組み合わせも感染を確定することも除外することもできなかった。検索結果で確認済み。"
+    },
+    {
+      "id": "SRC10",
+      "title": "ANA (Antinuclear Antibody) Test",
+      "url": "https://medlineplus.gov/lab-tests/ana-antinuclear-antibody-test/",
+      "publisher": "MedlinePlus (U.S. National Library of Medicine)",
+      "kind": "official",
+      "points": "米国国立医学図書館MedlinePlus。抗核抗体検査は全身性エリテマトーデスなどの自己免疫疾患の診断を助ける血液検査であり、単独では特定の疾患を診断できないことが述べられている。検索結果で確認済み。"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}
