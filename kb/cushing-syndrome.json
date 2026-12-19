@@ -1,0 +1,522 @@
+{
+  "conceptId": "cushing-syndrome",
+  "nameJa": "Cushing症候群",
+  "nameEn": "Cushing Syndrome",
+  "questionIds": [
+    "medical-111-A-036",
+    "medical-116-D-067",
+    "medical-117-D-057",
+    "medical-117-F-013"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義と大分類",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "Cushing症候群は、体内のコルチゾール過剰によって生じる症候群であり、病因によりACTH依存性（下垂体のCushing病と異所性ACTH症候群）とACTH非依存性（副腎腺腫・副腎皮質癌・両側副腎過形成など）に大別される。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4",
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "成人の内因性Cushing症候群では、ACTH依存性が約80〜85%を占め、そのうちCushing病（下垂体ACTH産生腺腫）が内因性Cushing症候群の約75〜80%を占める。ACTH非依存性は約15〜20%とされる。この割合は成人の内因性Cushing症候群についての値であり、小児の病因分布とは別に扱う。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC6",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態生理と血中ACTH",
+      "statements": [
+        {
+          "id": "C3",
+          "text": "Cushing病は下垂体のACTH産生腺腫によるACTH依存性であり、異所性ACTH症候群は下垂体外の腫瘍がACTH（稀にCRH）を産生することによるACTH依存性である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "ACTH非依存性（副腎性）では副腎でのコルチゾール自律分泌により下垂体のACTH分泌が抑制されるため、血中ACTHは抑制（低値）となる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "ACTH依存性、特に異所性ACTH症候群ではACTHが上昇し、異所性では極めて高値となることもあるが、ACTH値のみでは起源を確定できず、Cushing病との重なりがある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "POMC由来ペプチド（ACTHおよびαMSH）の過剰は皮膚の色素沈着を起こし、重症かつ急性発症の異所性ACTH症候群では高度の皮膚色素沈着がみられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "ACTH非依存性（副腎性）では血中ACTHが抑制されPOMC由来ペプチドの過剰を欠く。研究班2015年改定案（未確定）の副腎性症候の最終一覧には色素沈着が含まれていない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC5",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "褐色細胞腫は副腎髄質（クロマフィン細胞）由来の腫瘍であり、副腎皮質由来の腺腫・副腎皮質癌とは起源が異なる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "小児の副腎性Cushing症候群",
+      "statements": [
+        {
+          "id": "C9",
+          "text": "小児の副腎性Cushing症候群では副腎皮質癌が重要な原因であり、スウェーデンの15年登録（2025年報告、対象は21歳以下の副腎腫瘍230例）では、コルチゾール産生副腎皮質癌が9例、良性機能性腺腫による副腎性Cushing症候群が4例であった。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "小児の副腎腫瘍は悪性が多く（230例中132例、57.4%）、悪性群は良性群より若い（平均年齢2歳対18歳）。若年の副腎性Cushing症候群では、腺腫と副腎皮質癌の鑑別が必要になる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "小児では、体重増加と身長の伸びの低下（成長速度低下）がCushing症候群の鑑別に重要な所見であり、Cushing病の指定難病基準では肥満を伴う小児の発育遅延が特異的症候に挙げられている。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "臨床症状と鑑別に有用な所見",
+      "statements": [
+        {
+          "id": "C12",
+          "text": "満月様顔貌、中心性肥満（野牛肩を含む）、皮下出血斑（易出血性）、近位筋の筋力低下、幅1cm以上の赤紫色の皮膚線条は、Cushing症候群の鑑別に有用な比較的特異的な所見である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "副腎性Cushing症候群104例の研究班データでは、満月様顔貌が86.5%、中心性肥満が68.2%、皮下出血斑が35.6%、筋力低下が21.2%、赤色皮膚線条が20.2%に認められた。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "浮腫、高血圧、耐糖能異常、骨粗鬆症（椎体骨折を含む）、多毛、ざ瘡、月経異常などはCushing症候群にみられるが、一般人口にも頻度が高く特異度は低い。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "色素沈着と末梢性浮腫（peripheral edema）は、2008ガイドライン（SRC1）およびCushing病の指定難病基準（SRC9）で非特異的所見に分類される。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "スクリーニングと病因診断",
+      "statements": [
+        {
+          "id": "C16",
+          "text": "初期検査（スクリーニング）は、尿中遊離コルチゾール（UFC、少なくとも2回）、深夜唾液コルチゾール（2回）、1 mg夜間デキサメサゾン抑制試験、2 mg/日×48時間の少量デキサメサゾン試験のいずれかから、症例に適したものを選択する（2008年Endocrine Societyガイドライン、成人の症例）。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "UFCは24時間蓄尿で測定され、24時間のコルチゾール分泌を統合的に反映する指標である。ただし日ごとに変動する症例があり、反復測定が必要になることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "2008年Endocrine Societyガイドライン（SRC1）では、Cushing症候群を示唆する基準は、UFCが測定法の基準範囲上限を超えること、1 mg DST後のコルチゾールが1.8 μg/dL（50 nmol/L）を超えること、深夜唾液コルチゾールが145 ng/dL（4 nmol/L）を超えることである。1.8 μg/dLのカットオフは特異度が約80%である。日本の指定難病基準（SRC9）では、クッシング病の検査所見として0.5 mg DST翌朝の血中コルチゾール5 μg/dL以上、深夜睡眠時の血中コルチゾール5 μg/dL以上を用い、閾値が異なる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "随時（ランダム）の血清コルチゾールおよび血漿ACTHの単回測定は、Cushing症候群のスクリーニングには推奨されない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "小児では体重45kg以上の場合に成人の基準範囲を用いてよく、UFCの感度は小児で約89%と報告されている（SRC1）。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "Cushing症候群と確定した後に血漿ACTHを測定し、ACTH依存性とACTH非依存性を区別する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "ACTH依存性と判定された場合は下垂体MRIが行われることが多いが、画像所見のみでは起源（下垂体か異所性か）の確定は困難であり、CRH試験、デスモプレシン試験、高用量デキサメサゾン抑制試験、下錐体静脈洞サンプリング（BIPSS）などを組み合わせる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "CRH試験ではACTHの反応が大きい場合はCushing病を、反応が乏しい場合は異所性ACTH症候群を示唆する。ただし一部の神経内分泌腫瘍はCRH受容体を持ち反応することがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "2023年のメタ解析では、CRH試験はCushing病の検出感度がACTHで約87%、異所性ACTH症候群の検出特異度がACTHで約94%と報告されている（成人、ACTH依存性Cushing症候群の鑑別を対象とする）。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "2008ガイドラインは、病因探索に用いる検査（血漿ACTH、CRH刺激試験、8 mg DSTなど）は健常者でも異常となり、Cushing症候群患者でも正常となることがあるため、Cushing症候群の診断確定には有用でないとしている。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "研究班の副腎性Cushing症候群診断基準改定案（未確定）では、コルチゾール過剰の証明、血中コルチゾールの日内変動消失、ACTH抑制（血中ACTH基礎値低下およびCRH負荷に対するACTHの無〜低反応）、1 mg DSTでのコルチゾール抑制欠如を組み合わせ、Cushing病と異所性ACTH症候群を除外する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "Cushing症候群の生化学的検査の前に、外因性グルココルチコイド使用による医原性Cushing症候群を薬歴で除外する（2008ガイドラインの推奨、エビデンスの強さ1⊕⊕⊕⊕）。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "UFCは、多量の水分摂取（5 L/日以上）で有意に上昇する。重症腎不全では、初回検査としてUFCより1 mg DSTが推奨される（2008ガイドライン）。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "健常者の血中コルチゾールは0300〜0400頃から上昇して0700〜0900頃にピークに達し、深夜には非常に低値となる。Cushing症候群ではこの深夜の低値（日内変動）が消失し、その消失は一貫した生化学的異常である。したがって、早朝値の反復測定では日内変動の消失を評価できず、深夜血中または深夜唾液コルチゾールが必要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "日本の指定難病基準（クッシング病、厚労省56-5）では、CRH試験（ヒトCRH 100 μg静注）でACTH頂値が前値の1.5倍以上に増加することを、異所性ACTH症候群・異所性CRF産生腫瘍との鑑別の所見として用いる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "日本の指定難病基準（SRC9）では、選択的静脈洞血サンプリングで中枢と末梢のACTH比（c/p比）が2以上（CRH刺激後は3以上）であればCushing病、2未満であれば異所性ACTH産生腫瘍の可能性が高いとされる。下錐体静脈洞サンプリングは下垂体由来と非下垂体由来のACTHを区別するゴールドスタンダードとされる（SRC5）。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "従来型の下垂体MRIは、ACTH産生下垂体腺腫（Cushing病）の最大60%で陰性となりうる。一方、異所性ACTH症候群でも下垂体MRIの偽陽性所見がありうる。画像だけでは起源を確定できない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "Cushing症候群ではない高コルチゾール状態（偽Cushing状態）として、妊娠、うつ病などの精神疾患、アルコール依存、高度肥満、コントロール不良の糖尿病、身体的ストレス（入院・手術・疼痛）、低栄養などがあり、Cushing症候群の一部の特徴を示すことがある。妊娠中の初期評価ではUFCを用い、デキサメサゾン試験は避ける（2008ガイドライン）。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C34",
+          "text": "CYP3A4を誘導する薬（フェニトイン、カルバマゼピン、フェノバルビタール、リファンピシンなど）や阻害する薬（イトラコナゾール、リトナビル、フルオキセチン、ジルチアゼムなど）は、デキサメサゾン代謝を変えてデキサメサゾン抑制試験の評価を妨げる。エストロゲンはCBGを上昇させ、総コルチゾール測定で夜間デキサメサゾン試験の偽陽性率を上げる（SRC1）。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "下垂体腺腫（Cushing病）・異所性ACTH症候群 vs 副腎腺腫",
+      "points": "前二者はACTH依存性で血中ACTHは上昇し、副腎腺腫はACTH非依存性で血中ACTHは抑制される。CRH試験の反応で前二者を区別する（ACTH無反応は異所性を示唆）。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5",
+        "SRC3",
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "褐色細胞腫",
+      "points": "副腎髄質（クロマフィン細胞）由来の腫瘍であり、副腎皮質由来のコルチゾール過剰（腺腫・癌）の原因ではない。Cushing症候群の病因分類（下垂体・異所性ACTH・副腎）には含まれない。",
+      "sourceIds": [
+        "SRC8",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "副甲状腺腫（原発性副甲状腺機能亢進症）",
+      "points": "PTH過剰による高カルシウム血症が特徴で、高カルシウム血症の最多原因とされる。Cushing症候群の病因ではなく、Cushing症候群の診断で用いるホルモンはコルチゾールとACTHである。",
+      "sourceIds": [
+        "SRC7",
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "甲状腺腫",
+      "points": "Cushing症候群の病因（下垂体ACTH産生腺腫、異所性ACTH産生腫瘍、副腎）に甲状腺は含まれない。",
+      "sourceIds": [
+        "SRC6",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "黄体形成ホルモン（LH）・思春期",
+      "points": "小児のCushing症候群では思春期早発・遅延が臨床症状として挙げられるが（2008ガイドライン表1）、LHは診断に用いる検査ではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "色素沈着：ACTH依存性 vs 副腎性",
+      "points": "ACTH依存性（Cushing病・異所性ACTH症候群）ではPOMC由来ペプチドの過剰により色素沈着が生じ得る（SRC5）。研究班の副腎性改定案（未確定）の最終症候一覧には色素沈着が含まれず（SRC2）、Cushing病の指定難病基準では非特異的症候に分類される（SRC9）。",
+      "sourceIds": [
+        "SRC5",
+        "SRC2",
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "浮腫（末梢性）",
+      "points": "研究班の副腎性Cushing症候群の症候一覧に浮腫（⑩）が含まれる。2008ガイドラインとCushing病の指定難病基準では、浮腫は非特異的所見である。眼瞼に限定した記載はない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC1",
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "満月様顔貌（円形顔貌）",
+      "points": "副腎性Cushing症候群で最も頻度の高い特徴（86.5%）であり、特異的所見の一つとして挙げられる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC1",
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "骨粗鬆症",
+      "points": "胸腰椎の骨粗鬆症・圧迫骨折は研究班の副腎性Cushing症候群の症候（⑫）に含まれる。2008ガイドラインと指定難病基準では非特異的所見であり、一般人口にも多く特異度は低い。",
+      "sourceIds": [
+        "SRC2",
+        "SRC1",
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "赤色皮膚線条",
+      "points": "幅1cm以上の赤紫色の線条は、2008ガイドラインと指定難病基準で特異的所見とされ、副腎性Cushing症候群でも20.2%に認められる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "小児の副腎性Cushing症候群：副腎腺腫 vs 副腎皮質癌",
+      "points": "小児では副腎皮質癌の比率が高く、ACTH非依存性と判明した後も腺腫と癌の鑑別が必要である。腺腫の確定には画像・病理の確認が要る。",
+      "sourceIds": [
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "内因性Cushing症候群 vs 偽Cushing状態",
+      "points": "妊娠、うつ病、アルコール依存、高度肥満、コントロール不良の糖尿病、身体的ストレスなどで高コルチゾール血症が生じる。スクリーニングの陽性所見は、これらの状態と区別して解釈する。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "出題時期との対応は、第111回（2017年）から第117回（2023年）を対象とする。第118回以降の対応は本文で確認していない。",
+    "国際基準の本文は2008年Endocrine Society版のみ。2021年Pituitary Societyコンセンサスは要旨のみ取得し、本文の推奨は未確認。2023年以降のESE/ENDO等のガイドライン本文は未取得で、後続版との差分は未確認。",
+    "日本の指定難病「クッシング病」診断基準（厚労省56-5）は本文を取得したが、版と改訂年は本文から確認できなかった。0.5 mg DSTの5 μg/dL基準はこの版に基づく。学会総説で推奨される3 μg/dLのカットオフは検索要約でのみ確認し、本文は未取得。",
+    "副腎性Cushing症候群の研究班資料（SRC2）は2015年の改定案で未確定。色素沈着は改定案の最終症候一覧から外れた。",
+    "CRH試験は2008ガイドラインの時点で病因探索の検査として既に記載されており、2023年メタ解析（SRC3）はその感度・特異度を数量化したものである。『2023年以降に位置づけが整理された』という旧記述は誤りとして扱う。",
+    "ACTH非依存性の割合は、15〜20%と約20%の記載が一致する。2026年総説の20〜30%は本文で数値を確認できなかった。",
+    "UFCと深夜唾液コルチゾールの閾値は測定法（ELISA、LC-MS/MS等）により異なるとガイドライン自身が注記しており、現行の測定系での数値は施設基準で確認すること。小児UFCの感度89%（SRC1）は、成人基準を体重45kg以上の小児に用いる前提である。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "The Diagnosis of Cushing's Syndrome: An Endocrine Society Clinical Practice Guideline",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2386281/",
+      "publisher": "The Endocrine Society（J Clin Endocrinol Metab 93:1526–1540, 2008; doi:10.1210/jc.2008-0125）",
+      "kind": "guideline",
+      "points": "初期検査、判定基準（UFC・1 mg DST後1.8 μg/dL・深夜唾液145 ng/dL）、随時コルチゾールとACTH単回測定の非推奨、日内変動（深夜低値の消失）、UFCの偽陽性要因（水分摂取≥5 L/日）、重症腎不全での1 mg DST推奨、外因性GCの薬歴確認、偽Cushing状態の表2、薬剤によるDST評価への影響、小児の成人基準（45 kg以上）、小児UFC感度約89%、小児の特異的所見（肥満を伴う成長速度低下）。"
+    },
+    {
+      "id": "SRC2",
+      "title": "（資料3）顕性副腎性Cushing症候群 — 厚生労働科学研究費補助金 難治性疾患政策研究事業 研究班資料（H27年度副腎性OCS診断基準改定案）",
+      "url": "https://mhlw-grants.niph.go.jp/system/files/2019/192051/201911039A_upload/201911039A202005271246351380012.pdf",
+      "publisher": "厚生労働科学研究費補助金 難治性疾患政策研究事業（研究班資料、課題番号201911039A）",
+      "kind": "official",
+      "points": "副腎性OCSの症候一覧（H27案は⑭色素沈着を含む。改定案の最終一覧には色素沈着が含まれない）、頻度（満月様顔貌86.5%、中心性肥満68.2%、皮下出血35.6%、筋力低下21.2%、赤色皮膚線条20.2%）、104例のACTH基礎値（103例が10 pg/mL未満）、日内変動消失と夜間コルチゾール5 μg/dL以上、1 mg DSTでの非抑制、除外規定（CD・EAS・外因性GC）。改定案で未確定。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Dynamic Testing for Differential Diagnosis of ACTH-Dependent Cushing Syndrome: A Systematic Review and Meta-analysis",
+      "url": "https://www.endocrine.org/journals/jcem/differential-diagnosis-of-acth-dependent-cushing-syndrome",
+      "publisher": "The Journal of Clinical Endocrinology & Metabolism（Endocrine Society）, 2023; doi:10.1210/clinem/dgac686",
+      "kind": "society",
+      "points": "要旨（学会サイトの紹介ページ）。CRH試験のCushing病に対する感度（ACTH 86.9%、コルチゾール 86.2%）と異所性ACTH症候群に対する特異度（ACTH 93.9%、コルチゾール 89.4%）、HDDST・デスモプレシン試験との比較、ACTH陽性反応はCushing病を強く示唆するという結論。閾値の詳細は要旨に含まれない。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Emerging diagnostic methods and imaging modalities in Cushing's syndrome",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10407789/",
+      "publisher": "Frontiers in Endocrinology, 2023; doi:10.3389/fendo.2023.1230447",
+      "kind": "review",
+      "points": "ACTH依存性・非依存性の二分類（ACTH非依存性は約20%）、抑制ACTHは副腎性を示す、従来型下垂体MRIは CD の最大60%で陰性となり異所性では偽陽性もありうる、UFCは日ごとの変動と尿量・ナトリウム摂取の影響を受けるため反復が必要、副腎偶発腫の評価。"
+    },
+    {
+      "id": "SRC5",
+      "title": "An Overview of Cushing's Syndrome Caused by Ectopic Adrenocorticotropin Secretion",
+      "url": "https://doi.org/10.3390/jcm15208192",
+      "publisher": "Journal of Clinical Medicine, 2026; doi:10.3390/jcm15208192",
+      "kind": "review",
+      "points": "ECSはECS全体の10〜20%、重症急性型ECSの高度皮膚色素沈着（POMC由来ペプチド）、CRH試験の反応の解釈（無反応・減弱は異所性を示唆、一部NENは反応）、BIPSSが下垂体と非下垂体のACTH源を区別するゴールドスタンダードであること。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Cushing's Syndrome: Rapid Evidence Review",
+      "url": "https://www.aafp.org/pubs/afp/issues/2024/0900/cushings-syndrome.html",
+      "publisher": "American Family Physician（American Academy of Family Physicians）, 2024",
+      "kind": "society",
+      "points": "内因性Cushing症候群のACTH依存性80〜85%・ACTH非依存性15〜20%、内因性の75〜80%がCushing病であること、ACTH依存性の主な原因（下垂体腺腫・異所性）。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Primary Hyperparathyroidism",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6182311/",
+      "publisher": "The Journal of Clinical Endocrinology & Metabolism, 2018; doi:10.1210/jc.2018-01225（Bilezikian JP）",
+      "kind": "review",
+      "points": "原発性副甲状腺機能亢進症は高カルシウム血症の最多原因であり、PTH過剰が特徴であること。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Adrenal Tumors in Children and Adolescents in Sweden: A Register-Based Study Covering 15 Years",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11986419/",
+      "publisher": "Journal of the Endocrine Society, 2025; doi:10.1210/jendso/bvaf058",
+      "kind": "primary",
+      "points": "21歳以下の副腎腫瘍230例（悪性132例57.4%、良性77例33.5%、平均年齢は悪性2歳・良性18歳）、コルチゾール産生ACC 9例、良性機能性腺腫7例のうち副腎性Cushing症候群4例、褐色細胞腫は髄質由来・副腎皮質腫瘍は皮質由来という起源の区別。"
+    },
+    {
+      "id": "SRC9",
+      "title": "難治性疾患 56-5 クッシング病 診断基準（厚生労働省）",
+      "url": "https://www.mhlw.go.jp/bunya/kenkou/nanbyo/dl/56-5(1).pdf",
+      "publisher": "厚生労働省 難病情報（指定難病の診断基準）",
+      "kind": "official",
+      "points": "主症候の特異的症候（満月様顔貌、中心性肥満、皮膚線条幅1cm以上、皮膚の薄化・皮下溢血、近位筋萎縮、小児の肥満を伴う発育遅延）と非特異的症候（色素沈着を含む）、検査所見（血中ACTHとコルチゾールの同時測定、UFC、0.5 mg一晩DST翌朝コルチゾール5 μg/dL以上、深夜血中コルチゾール5 μg/dL以上、DDAVP試験ACTH1.5倍）、鑑別（CRH 100 μg後ACTH頂値1.5倍以上、8 mg DSTでのコルチゾール半減以下、MRI、c/p比2以上（CRH後3以上）でCushing病）。"
+    }
+  ],
+  "researchedBy": "haiku (claude -p, ai-server; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

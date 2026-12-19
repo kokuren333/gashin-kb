@@ -1,0 +1,261 @@
+{
+  "conceptId": "body-fluid-compartments-and-extracellular-fluid",
+  "nameJa": "体液区分と細胞外液量",
+  "nameEn": "Body Fluid Compartments and Extracellular Fluid Volume",
+  "questionIds": [
+    "medical-117-F-075",
+    "medical-118-B-016"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "体液区分の基本",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "総体液量（TBW）は細胞内液（ICF）と細胞外液（ECF）に分かれ、ECFは主に血漿と間質液から構成される。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "第117回F75の計算で用いる60-40-20の概算は、身長175cm、体重70kg、BMI22.8、腹囲81cm、体脂肪率18%の標準的な体組成をもつ健常成人男性を適用の目安とする。健常成人男性では体重に対するTBWは概ね60%、ICFは約40%、ECFは約20%である。性別、高齢、肥満、脱水、浮腫その他の体液異常がある個人の実測ECF量を、この係数だけで評価してはならない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "体液割合は年齢、性別、体脂肪量などで変動し、脂肪組織は水分含量が少ないため、体脂肪量が多いほど体重に占める総体液量の割合は低くなる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "年齢による体液区分の変化",
+      "statements": [
+        {
+          "id": "C4",
+          "text": "新生児では、成人やより年長の乳児と比較して細胞内液の相対量が少なく、細胞外液および総体液量の相対量が多い。ここでの相対量は主として体重に対する割合であり、在胎週数、出生体重、出生後の測定時点で変動する。特に早産児・低出生体重児では正期産新生児よりTBWおよびECFの体重比が高くなり得るため、一般的な新生児へ無条件に外挿しない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC6",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "発達に伴う代表値の一例では、体重を分母としたTBW/ECF/ICFは、正期産新生児で約75%/35〜44%/約33%、生後4〜6か月で約60%/約23%/約37%、思春期で約60%/約20%/約40%、成人で約50〜60%/約20%/約40%とされる。したがってECF/TBWは正期産新生児で約0.47〜0.59、生後4〜6か月で約0.38、思春期で約0.33、成人で約0.33〜0.40となり、設問の新生児・乳児・幼児・学童・成人の比較では新生児が最も高い。幼児・学童の厳密な代表値は資料・年齢区分・測定法で異なるため、単一の固定値として扱わない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "成長に伴って細胞外液の体重に占める割合は低下し、成人では細胞外液は概ね体重の20%となるため、体液量に占める細胞外液量の割合は新生児で最も高い。これは在胎週数や出生後の測定時点をそろえた発達比較として解釈する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC6",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "総体液量そのものは成長に伴って増加する一方、体重に占める総体液量の割合は一般に加齢で低下する。ただし、3〜98歳を対象にした研究では、正常体重男性のTBW/体重は3〜10歳から成人期まで大きく変化しない一方、60歳超で低下し、正常体重女性では思春期に低下し、60歳超でさらに低下した。したがって、この結果を新生児・乳児へ外挿せず、性別・年齢区間・体重状態を明示して用いる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "推定細胞外液量の計算",
+      "statements": [
+        {
+          "id": "C8",
+          "text": "健常成人男性の概算では、細胞外液量（L）は体重（kg）×0.20で求める。ただし、標準的な体組成を想定した試験問題上の概算であり、性別、年齢、体脂肪量、脱水・浮腫などを考慮した個別の実測・推定値ではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "体重70kgの健常成人男性では、推定細胞外液量は70×0.20＝14.0Lであり、医師国家試験117回F問題の正答は14Lである。問題文は小数点以下の数値が得られた場合、小数第1位を四捨五入して整数Lで答えるよう指示している。厚生労働省の公式正答値表でもF075は14とされている。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "身長、BMI、腹囲、体脂肪率は体液量推定の背景因子になり得るが、この設問の標準的な概算では、健常成人男性として体重に対する細胞外液割合20%を用いる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "exam",
+      "title": "医師国家試験の公式資料",
+      "statements": [
+        {
+          "id": "C11",
+          "text": "第117回医師国家試験F75は、30歳の健常男性について推定細胞外液量を問う計算問題であり、厚生労働省公開問題の指示は小数第1位を四捨五入して整数Lで答えること、公式正答は14である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "第118回医師国家試験B16は「体液量に占める細胞外液量の割合が最も高いのはどれか」と問い、選択肢は新生児、乳児、幼児、学童、成人で、厚生労働省の公式正答は新生児（A）である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "新生児と成人",
+      "points": "正期産新生児では体重に対するTBWが約75%、ECFが約35〜44%であるのに対し、成人ではTBWが約50〜60%、ECFが約20%である。ECF/TBWも新生児で高く、体液量に占める細胞外液量を問う第118回B16では新生児が成人より高い。",
+      "sourceIds": [
+        "SRC5",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "新生児と乳児・幼児・学童",
+      "points": "生後4〜6か月ではTBW約60%、ECF約23%（ECF/TBW約38%）まで低下し、思春期ではECF約20%、TBW約60%（約33%）となる。幼児・学童はこの発達過程の中間から年長児側に位置するが、厳密な値は年齢、体組成、測定法で変動するため、固定値を断定しない。",
+      "sourceIds": [
+        "SRC5",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "総体液量と細胞外液量の混同",
+      "points": "総体液量は細胞内液と細胞外液の合計であり、標準的成人男性では体重の約60%である。一方、細胞外液量は体重の約20%であり、60%を細胞外液量として用いてはならない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "体脂肪量の影響",
+      "points": "体脂肪は水分含量が少ないため、肥満や体脂肪率上昇では体重に占める総体液量の割合が低下し得る。ただし、117回F75の標準的な健常男性では、設問が要求する標準概算として体重×20%を用いる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "実測法と概算値",
+      "points": "体液量は同位体希釈法や生体電気インピーダンス法などで推定できるが、国家試験の標準計算問題では体重に基づく60-40-20の概算を用いる。実測値は年齢、性別、体組成、測定法、脱水や浮腫などにより変動する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "出題選択肢の分母",
+      "points": "第118回B16の「体液量に占める細胞外液量の割合」はECF/TBWを意味し、ECF/体重だけを比較してはならない。新生児ではTBW/体重も高いが、ECF/体重の増加がTBW/体重の増加を上回る発達パターンが示され、ECF/TBWが最も高くなる。",
+      "sourceIds": [
+        "SRC5",
+        "SRC6"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第111〜120回（2017〜2026年頃）の医師国家試験で用いられる体液区分の標準概念は、標準的成人男性の60-40-20概算と、新生児で細胞外液の相対割合が高いという発達生理学的整理である。第117回F75の公式問題・正答、第118回B16の公式問題・正答を厚生労働省公開資料で確認した。",
+    "体液区分の基本概念を変更する日本の診療ガイドライン改訂は、今回確認した厚生労働省・学会系公開情報の範囲では確認できなかった。これは「最新版が存在しない」と断定するものではなく、本調査で確認した範囲に該当する診療ガイドラインを同定できなかったという限定である。",
+    "2023年の査読論文は3〜98歳を対象とし、正常体重男性では小児期から成人期までTBW/体重が大きく変化しない群がある一方、60歳超で低下し、女性では思春期にも低下することを示した。したがって、加齢によるTBW/体重低下を全年齢に一様に外挿せず、新生児・乳児には別の発達資料を用いる。",
+    "発達期の代表値は資料により分母表記と年齢区分が異なる。SRC6の表は体重に対する割合として、正期産新生児、4〜6か月、思春期、成人を提示している。早産児・低出生体重児では在胎週数・出生体重・出生後時点によりTBWおよびECFが変動するため、一般的な新生児の数値へ無条件に外挿しない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Body Fluid Compartments",
+      "url": "https://www.openanesthesia.org/keywords/body-fluid-compartments/",
+      "publisher": "OpenAnesthesia / International Anesthesia Research Society",
+      "kind": "society",
+      "points": "総体液量は平均して体重の約60%であり、細胞内液と細胞外液に分かれること、成人の60-40-20概算、ECFの構成、年齢・性別・体組成による変動を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Body water percentage from childhood to old age",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10265208/",
+      "publisher": "Kidney Research and Clinical Practice / Korean Society of Nephrology; PubMed and PMC",
+      "kind": "primary",
+      "points": "3〜98歳の545人を対象とした研究で、正常体重男性では3〜10歳から成人期までTBW/体重が大きく変化しない一方、60歳超で低下し、女性では思春期および60歳超で低下すること、過体重者で低いこと、TBW/体重の定義と測定法を支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Water--the major nutrient",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6963537/",
+      "publisher": "Acta Paediatrica Scandinavica Supplement; PubMed, National Library of Medicine",
+      "kind": "review",
+      "points": "特に低出生体重児では、より大きい乳児と比較して細胞内液の相対量が少なく、細胞外液および総体液量の相対量が多いことを支持する。対象条件は低出生体重児を含む新生児期のレビューであり、全新生児への単一値の外挿には限界がある。"
+    },
+    {
+      "id": "SRC4",
+      "title": "第１１７回医師国家試験問題および正答について",
+      "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp230502-01.html",
+      "publisher": "厚生労働省",
+      "kind": "government",
+      "points": "第117回医師国家試験の公式問題、F問題PDF、正答値表を掲載する。F75は小数第1位を四捨五入して整数Lで答える指示があり、公式正答値表のF075は14である。"
+    },
+    {
+      "id": "SRC5",
+      "title": "第118回医師国家試験問題および正答について",
+      "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp240424-01.html",
+      "publisher": "厚生労働省",
+      "kind": "government",
+      "points": "第118回医師国家試験の公式問題、B問題PDF、正答値表を掲載する。B16は体液量に占める細胞外液量の割合を問う問題で、選択肢は新生児、乳児、幼児、学童、成人、公式正答はA（新生児）である。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Developmental clinical pharmacology",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6821278/",
+      "publisher": "Pharmaceutics; PubMed Central",
+      "kind": "primary",
+      "points": "発達段階別の体重に対するTBW、ECF、ICFの代表値を表で提示し、正期産新生児、4〜6か月、思春期、成人の比較を支持する。正期産新生児はTBW約75%、ECF約35〜44%、ICF約33%、4〜6か月はTBW約60%、ECF約23%、ICF約37%、思春期はTBW約60%、ECF約20%、ICF約40%、成人はTBW約50〜60%、ECF約20%、ICF約40%とされる。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Total body water in full-term and preterm newborns: systematic review and meta-analysis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33789970/",
+      "publisher": "Archives of Disease in Childhood - Fetal and Neonatal Edition; PubMed",
+      "kind": "primary",
+      "points": "希釈法を用いた系統的レビュー・メタ解析で、正期産新生児のTBWは平均73.8%、早産児では在胎週数が低いほどTBWが高く、26週で最大約90%から36週相当で約75%へ低下することを支持する。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（公開一次情報をシェルで取得・内容確認済み、人間による十分な検証は未実施）"
+}

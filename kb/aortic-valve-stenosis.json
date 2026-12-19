@@ -1,0 +1,575 @@
+{
+  "conceptId": "aortic-valve-stenosis",
+  "nameJa": "大動脈弁狭窄症",
+  "nameEn": "Aortic valve stenosis",
+  "questionIds": [
+    "medical-111-H-025",
+    "medical-113-A-052",
+    "medical-113-B-049",
+    "medical-116-A-049",
+    "medical-116-B-044",
+    "medical-116-B-045",
+    "medical-119-B-009",
+    "medical-114-B-042"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・疫学",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "大動脈弁狭窄症（AS）は大動脈弁口の狭窄により左室流出路に慢性の圧負荷を生じる疾患である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "先進国では加齢に伴う大動脈弁尖の変性（肥厚・線維化・石灰化）によるASが主で、手術を要する重症ASの80%以上を占める。70歳未満の重症ASは1%未満、80歳以上では約7%とされる。二尖弁は加齢性以外の代表的な先天性原因で、有病率は全人口の0.5〜2%、男女比は約3:1で男性に多い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態",
+      "statements": [
+        {
+          "id": "C3",
+          "text": "慢性の左室圧負荷に対して左室肥大が生じ、進行すると左室収縮機能低下を経て血行動態の破綻に至る。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症状と身体所見",
+      "statements": [
+        {
+          "id": "C4",
+          "text": "ASに特異的な症状はなく、労作時息切れなどの心不全症状、胸痛、失神で気づかれることが多い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "身体所見では頸部に放散する収縮期駆出性雑音が特徴で、雑音の最強点は胸骨右縁第2肋間から心尖部まで患者により大きく異なる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "II音の奇異性分裂、遅脈（脈波の立ち上がりが遅い）、鶏冠状の頸動脈波を認めることがある。ASでは anacrotic pulse とシャダーが特徴的である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "左室機能低下により一回拍出量が低下すると収縮期雑音は小さくなるため、雑音の強弱で重症度を判断するのは誤りである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "心尖拍動は持続性（sustained）で、初期は正常位置にあり、左室収縮機能低下時に変位する。左室拡大による心尖拍動の変位は左下方向である（僧帽弁閉鎖不全症の所見、SRC1）。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "ASの収縮期雑音は、しゃがみ込みやValsalva解除で増強し、Valsalva負荷や等尺性ハンドグリップで減弱する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "閉塞性肥大型心筋症の収縮期雑音は胸骨左縁第4肋間から心尖部に聴取され、頸部への放散は弱いかない。立位やValsalva負荷で増強し、しゃがみ込みで減弱する。頸動脈波は二峰脈を呈する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断・重症度",
+      "statements": [
+        {
+          "id": "C11",
+          "text": "診断と重症度評価は主に心エコー図検査で行い、連続波ドプラ法で大動脈弁最大血流速度（Vmax）と平均圧較差（mPG）を、連続の式で大動脈弁口面積（AVA）を求める（推奨クラスI）。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "重症ASは、AVA<1.0 cm²かつ（Vmax≥4.0 m/秒またはmPG≥40 mmHg）で定義される。AVA≥1.0 cm²の場合は軽症または中等症に該当し、中等症はAVA 1.0〜1.5 cm²、Vmax 3.0〜3.9 m/秒、mPG 20〜39 mmHgである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "超重症ASは、Vmax≥5.0 m/秒、mPG≥60 mmHg、またはAVA<0.6 cm²で定義される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "Vmax<4.0 m/秒かつmPG<40 mmHgの低圧較差で一回拍出量（SVi）≤35 mL/m²の低流量重症ASでは、真性と偽性の鑑別にドブタミン負荷心エコー（一回拍出量が20%以上増加しない場合は収縮予備能低下）やCTの石灰化スコアを用いる（ドブタミン負荷は推奨クラスIIa）。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "術前の冠動脈造影は標準的な診断法である。冠動脈CTで有意な病変がなく胸部症状もなければ、必ずしも術前の冠動脈造影は必要ない。（高齢者や冠動脈造影のリスクが高い場合は冠動脈CTの方が安全で陰性適中率も高い。）",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C16",
+          "text": "有症候性重症ASに対する手術介入（SAVRまたはTAVI）は推奨クラスI（エビデンスレベルB）である。SAVRとTAVIの選択は年齢（目安として75歳未満はSAVR、80歳以上はTAVIを優先的に考慮）、弁の耐久性、手術リスク、解剖、併存疾患、フレイルを加味して弁膜症チームで決める（表32の注、JCS 2020）。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "無症候性重症ASでLVEF<50%を認める場合、他の開心術を施行する場合、運動負荷で症状を呈する場合は手術介入が推奨クラスI（エビデンスレベルC）である。運動負荷で有意な血圧低下を呈する場合は推奨クラスIIa（C）である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "無症候性超重症AS（Vmax≥5 m/秒、mPG≥60 mmHg、またはAVA<0.6 cm²）で低手術リスクの患者に対する手術介入は推奨クラスIIa（エビデンスレベルB）である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "ASに対する直接的な内科治療はない。高血圧を合併する場合は血圧管理を行うが、過度な血圧低下を招かないよう配慮する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "手術適応のない重症ASの経過観察は、通常6か月から1年ごとに心エコー図検査で行う。（対象は無症候性で手術適応のない重症ASに限る。有症候性重症ASは経過観察ではなく手術適応である（表32、推奨クラスI）。JCS 2020は手術時期決定のための定期的TTEを推奨（表31、クラスI、エビデンスB）と記載し、間隔の数値は本文に示していない。）",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "植込み型除細動器（ICD）の一次予防は、非虚血性心筋症ではNSVTを伴い、十分な薬物治療下でNYHA心機能分類II以上かつLVEF≦35%の場合にクラスIとされる（表16）。虚血性心疾患では、心筋梗塞後の持続性VTでLVEF≦35%を条件とする（表13）。弁膜症を基礎疾患とする場合の基準は本出典の範囲外である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC11"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "他疾患との鑑別所見（雑音・心音・血行動態）",
+      "statements": [
+        {
+          "id": "C22",
+          "text": "慢性の重症大動脈弁逆流では大きな脈圧を呈し、左室拡大により心尖拍動が外側に変位する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "収縮期駆出性雑音の形状について、I音の後に遅れて始まるダイヤモンド型は駆出性雑音、II音に続く早期漸減型は半月弁逆流、I音に続く雑音は逆流性、II音から離れた低調な雑音は房室弁狭窄を示す。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "大動脈弁狭窄の心雑音は頸動脈に放散し、肺動脈弁狭窄の心雑音は胸骨左縁上部から背部に放散することがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "III音・IV音の亢進により3部調律・4部調律が聴取される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "肺動脈弁領域（胸骨左縁第2肋間）でII音の亢進があれば肺高血圧を疑う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "心房中隔欠損症では、胸骨左縁第2肋間の駆出性収縮期雑音とII音の固定性分裂を聴取する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "動脈管開存症は収縮期から拡張期へ連続する連続性心雑音を示す。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "標準的な聴診部位は、肺動脈領域（胸骨左縁上部）、大動脈領域（胸骨右縁上部）、三尖弁領域（胸骨左縁下部）、僧帽弁領域（心尖部）の4か所である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "左室流出路閉塞性の患者で合併する僧帽弁逆流の雑音は、心尖部または腋窩領域で汎収縮期の高調な音として聴取される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "頸静脈拍動の高さ（胸骨角からの高さ）に、胸骨角から右房までの垂直距離を加えて推定中心静脈圧を求める。この距離は仰臥位で約5 cm、45度挙上では平均約9.7 cmである。挙上角度により距離が変わるため、角度を指定して計算する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "Kussmaul徴候（吸気時に頸静脈圧が上昇する現象）は右室充満障害（収縮性心膜炎など）で出現し、非特異的な所見である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "ABI 0.90以下は主幹動脈の狭窄・閉塞を示唆する（推奨クラスI、エビデンスレベルB）。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C34",
+          "text": "脈波伝播速度（PWV）は動脈硬化の指標として用いられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C35",
+          "text": "一次性僧帽弁閉鎖不全症では、視診と触診で左室拡大に伴い心尖拍動が左下方へ偏位し、聴診では全収縮期雑音とIII音が特徴的である。全収縮期雑音は左室左房圧較差により生じ、急性の重症例ではダイヤモンド型を呈することがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "大動脈弁狭窄症 vs 大動脈弁閉鎖不全症",
+      "points": "ASは遅脈（小さく遅い脈）、II音の奇異性分裂、頸部放散する駆出性雑音を呈する。慢性ARは大きな脈圧と心尖拍動の外側変位を呈し、拡張期雑音が特徴である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "大動脈弁狭窄症 vs 閉塞性肥大型心筋症",
+      "points": "AS雑音は頸部放散し、しゃがみ込みで増強、Valsalvaで減弱する。HCM雑音は胸骨左縁第4肋間〜心尖部で頸部放散が弱く、立位やValsalvaで増強、しゃがみ込みで減弱する。HCMの頸動脈波は二峰脈を呈する。",
+      "sourceIds": [
+        "SRC2",
+        "SRC5",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "大動脈弁狭窄症 vs 僧帽弁閉鎖不全症",
+      "points": "一次性MRは全収縮期雑音とIII音が特徴で、左室拡大により心尖拍動が左下方へ偏位する（SRC1）。左室流出路閉塞を合併する場合は心尖部〜腋窩領域に聴取される（SRC2）。AS雑音は駆出性で頸部に放散する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "大動脈弁狭窄症 vs 僧帽弁狭窄症（II音後の雑音）",
+      "points": "MSは僧帽弁開放音を伴うI音亢進と心尖部拡張中期ラ音を特徴とする（SRC1 MS章）。ASはI音後の駆出性雑音で頸部へ放散する。II音の後に僧帽弁開放音を伴う前収縮期強調の雑音はMSの型である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "大動脈弁狭窄症 vs 心房中隔欠損症・肺動脈弁狭窄症",
+      "points": "ASDは胸骨左縁第2肋間の駆出性雑音とII音の固定性分裂を呈する。PSの雑音は胸骨左縁上部から背部へ放散する。ASの雑音は頸動脈へ放散する。",
+      "sourceIds": [
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "大動脈弁狭窄症 vs 動脈管開存症",
+      "points": "PDAは連続性心雑音を呈し、ASは収縮期に限られる駆出性雑音である。",
+      "sourceIds": [
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "大動脈弁狭窄症 vs 奔馬調律・II音亢進",
+      "points": "III音・IV音の亢進による3部・4部調律は奔馬調律を指す。II音の亢進は肺動脈弁領域で肺高血圧を示唆する。ASのII音は奇異性分裂が特徴である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "大動脈弁狭窄症 vs 収縮性心膜炎（Kussmaul徴候）",
+      "points": "Kussmaul徴候は吸気時の頸静脈圧上昇で、右室充満障害（収縮性心膜炎など）に伴う非特異的所見である。AS の典型身体所見には含まれない。選択肢のKussmaul呼吸はASの所見として挙げられない。",
+      "sourceIds": [
+        "SRC9",
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "頸静脈圧の推定 vs 5 cmH2O",
+      "points": "JVP10 cm（胸骨角から）の挙上では、胸骨角〜右房の垂直距離を加えて推定CVPが約15〜20 cmH2Oとなる。胸骨角〜右房距離は体位で変化し（仰臥位約5 cm、45度約9.7 cm、SRC7・SRC8）、5 cmH2Oは仰臥位の距離のみに相当する。この所見に当てはまらない。",
+      "sourceIds": [
+        "SRC7",
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "大動脈弁狭窄症 vs 末梢動脈疾患（ABI低下）",
+      "points": "ABI 0.90以下は下肢主幹動脈の狭窄・閉塞の指標である。ASの評価項目ではなく、ABI低下はASの所見として挙げられない。",
+      "sourceIds": [
+        "SRC4",
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "大動脈弁狭窄症の検査 vs MIBG心筋シンチグラフィ",
+      "points": "AS評価の検査推奨（TTE、心臓カテーテル、CT、MRI、運動負荷、ドブタミン負荷心エコー、TEE）にMIBG心筋シンチグラフィは含まれず、AS治療方針の情報として挙げられない。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "大動脈弁狭窄症の治療 vs 植込み型除細動器",
+      "points": "ASの治療は手術（SAVRまたはTAVI）が中心で、ICDはASに対する治療手段として挙げられない。ICDの一次予防はLVEF≦35%などの基準で判断される（SRC11）。本症例のLVEF 40%はその基準を満たさない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC11"
+      ]
+    },
+    {
+      "topic": "有症候性 vs 無症候性重症AS：運動負荷試験の位置づけ",
+      "points": "運動負荷試験は、症状の有無が不明確な無症候性重症ASで症状の顕性化を見るための検査である（表31、推奨クラスIIa）。図17では症状ありの場合は運動負荷を経ずに手術（推奨クラスI）へ進む。有症候性重症ASで運動負荷試験を行うことを推奨する記載はない。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "大動脈弁狭窄症 SAVR vs TAVI（45歳・低手術リスクの例）",
+      "points": "JCS 2020表32注は、優先的に考慮する目安として75歳未満はSAVR、80歳以上はTAVIとする。SAVRとTAVIの選択は年齢、弁の耐久性、手術リスク（STS・EuroSCORE・Japan SCOREなど）、解剖、併存疾患、フレイルを加味し、弁膜症チームで決定する。45歳の有症候性重症ASで手術リスクが低い場合は年齢の目安からSAVRが該当する。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "大動脈弁狭窄症 vs 急性心不全の薬物治療（hANP）",
+      "points": "組換えヒトANP（カルペリチド）は肺うっ血を伴う急性心不全の治療薬であり、血管拡張と利尿で心負荷を軽減する。予後改善は示されていない（SRC12）。ASに対する直接的な内科治療はなく、有症候性重症ASの根本治療は手術である（SRC1）。",
+      "sourceIds": [
+        "SRC12",
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "僧帽弁閉鎖不全症 vs 大動脈弁狭窄症（心尖拍動の変位方向）",
+      "points": "左室拡大を伴うMRでは心尖拍動が左下方へ偏位する（SRC1 MR章）。慢性の重症ARでは心尖拍動が外側へ変位する（SRC1 AR章）。ASの心尖拍動は持続性で、初期は正常位置にある（SRC5）。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "基準版は2020年改訂版 弁膜症治療のガイドライン（2020年3月13日発行、2020年10月16日更新）。JCS公式PDF（SRC1）を取得し本文を確認した。",
+    "出題年（第111〜120回、2017〜2026年頃）当時に用いられていた2012年改訂版の弁膜症ガイドラインは、本文を取得できていない（searchAttemptsに記録）。旧版との閾値・TAVI位置づけの差は未確認である。",
+    "2020年版は2019年に発表された低リスク患者のTAVI対SAVRのRCTを取り込み、TAVIの位置づけを拡大している。TAVIの年齢基準についてJCSは明確な年齢を定めず、表32注で75歳未満SAVR・80歳以上TAVIを優先的な目安として示す（ESC/EACTSの75歳を参考としている）。",
+    "2026年の弁膜症ガイドライン本文は確認できなかった。JCS公式一覧にある2026年改訂版（JCS2026_Izumi.pdf）は感染性心内膜炎ガイドラインである。最新版の診断閾値・治療推奨は本ファイルに反映されていない可能性がある。",
+    "AHA/ACC 2020 VHD ガイドラインとESC/EACTS 2021 ガイドラインの本文は取得できなかった（出版社サイトが403を返した）。欧米版の閾値・推奨との一致は確認していない。",
+    "心不全の薬物治療（hANP）はJCS 2017/JHFS 2017ガイドラインのダイジェスト版（Circ J 2019; 83: 2084–2184）で確認した。本文PDFは未取得で、2021年フォーカスアップデート版との差は未確認である。",
+    "ICDの一次予防基準はJCS/JHRS 2018年改訂版（2019年3月発行）の不整脈非薬物治療ガイドラインで確認した。出題年当時の版との差は未確認である。弁膜症を基礎とする場合のICD基準は本出典で確認していない。",
+    "脈圧、MIBG、Kussmaul呼吸、運動負荷の禁忌などの判別事実は、JCS 2020本文・取得できた一次資料では明示を確認できていないため、本ファイルでは出典の範囲に限定して記載した。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "2020年改訂版 弁膜症治療のガイドライン（JCS/JATS/JSVS/JSCS 2020 Guideline on the Management of Valvular Heart Disease）",
+      "url": "https://www.j-circ.or.jp/cms/wp-content/uploads/2020/04/JCS2020_Izumi_Eishi.pdf",
+      "publisher": "日本循環器学会・日本胸部外科学会・日本血管外科学会・日本心臓血管外科学会 合同研究班",
+      "kind": "guideline",
+      "points": "AS：病態・自然歴、症状と身体所見（遅脈、II音奇異性分裂、鶏冠状頸動脈波、頸部放散する駆出性雑音、雑音強弱の誤解）、表31（検査推奨、無症候性重症ASの運動負荷IIa、MIBGの記載なし）、4.3（冠動脈CTとCAGの使い分け）、表32・図17（手術適応、SAVR/TAVIの年齢目安と選択要素、有症候性は手術I）、経過観察（定期TTE）。MR：3.2.2（全収縮期雑音・III音、左室拡大による心尖拍動の左下方偏位、急性重症例のダイヤモンド型）。AR：大きな脈圧、心尖拍動の外側変位。MS：I音亢進・僧帽弁開放音・心尖部拡張中期ラ音。"
+    },
+    {
+      "id": "SRC2",
+      "title": "心筋症診療ガイドライン（2018年改訂版）（JCS 2018 Guideline on Diagnosis and Treatment of Cardiomyopathies）",
+      "url": "https://www.j-circ.or.jp/cms/wp-content/uploads/2018/08/JCS2018_tsutsui_kitaoka.pdf",
+      "publisher": "日本循環器学会・日本心不全学会 合同ガイドライン",
+      "kind": "guideline",
+      "points": "閉塞性肥大型心筋症の収縮期雑音（胸骨左縁第4肋間〜心尖部、頸部放散が弱い、立位・Valsalvaで増強）、二峰脈、左室流出路閉塞に伴う僧帽弁逆流の雑音（心尖部・腋窩領域、汎収縮期）"
+    },
+    {
+      "id": "SRC3",
+      "title": "先天性心疾患並びに小児期心疾患の診断検査と薬物療法ガイドライン（2018年改訂版）",
+      "url": "https://www.j-circ.or.jp/cms/wp-content/uploads/2020/02/JCS2018_Yasukochi.pdf",
+      "publisher": "日本循環器学会（合同研究班）",
+      "kind": "guideline",
+      "points": "心雑音の聴診部位4か所、駆出性・半月弁逆流・逆流性・房室弁狭窄の雑音の時相と形状、連続性心雑音（動脈管開存）、ASD の駆出性雑音と II 音固定性分裂、II 音亢進と肺高血圧、III・IV 音による 3 部・4 部調律、大動脈弁狭窄と肺動脈弁狭窄の放散部位、軽症 AR で前傾姿勢により雑音が明らかになること"
+    },
+    {
+      "id": "SRC4",
+      "title": "2022年改訂版 末梢動脈疾患ガイドライン（JCS/JSVS 2022 Guideline on the Management of Peripheral Arterial Disease）",
+      "url": "https://www.j-circ.or.jp/cms/wp-content/uploads/2022/03/JCS2022_Azuma.pdf",
+      "publisher": "日本循環器学会・日本血管外科学会 合同ガイドライン",
+      "kind": "guideline",
+      "points": "ABI 0.90 以下で主幹動脈の狭窄・閉塞が疑われる（推奨クラス I、エビデンス B）、ABI 1.40 超で石灰化を疑う"
+    },
+    {
+      "id": "SRC5",
+      "title": "Aortic Stenosis（MSD Manual 専門家版、Valvular Disorders）",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/valvular-disorders/aortic-stenosis",
+      "publisher": "MSD（Merck & Co.）",
+      "kind": "review",
+      "points": "AS の触診所見（持続性心尖拍動、LV 機能低下時の変位）、AS 雑音の動的変化（しゃがみ・Valsalva 解除で増強、Valsalva・ハンドグリップで減弱）。JCS2020では未確認の記述の補助に限る。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Maneuvers That Aid in Diagnosis of Murmurs（MSD Manual 専門家版、表）",
+      "url": "https://www.msdmanuals.com/professional/multimedia/table/maneuvers-that-aid-in-diagnosis-of-murmurs",
+      "publisher": "MSD（Merck & Co.）",
+      "kind": "review",
+      "points": "しゃがみ込みが AS 雑音を増強し、HOCM 雑音を減弱させること、Valsalva 解除が AS 雑音を増強すること"
+    },
+    {
+      "id": "SRC7",
+      "title": "Measurement of jugular venous pressure（Medical Journal of Australia 2010; 193(1)）",
+      "url": "https://www.mja.com.au/journal/2010/193/1/measurement-jugular-venous-pressure",
+      "publisher": "Medical Journal of Australia（MJA）",
+      "kind": "review",
+      "points": "頸静脈圧の測定基準として胸骨角を用いること、仰臥位で胸骨角が右房中心の約5 cm上方にあるとする従来の推定と CT での中央値 5.4 cm"
+    },
+    {
+      "id": "SRC8",
+      "title": "The jugular venous pressure revisited（Cleveland Clinic Journal of Medicine 2013; doi:10.3949/ccjm.80a.13039）",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4865399",
+      "publisher": "Cleveland Clinic Journal of Medicine",
+      "kind": "review",
+      "points": "胸骨角から右房までの距離は体位で変化し、30度で約8 cm、45度で約9.7 cm、60度で約9.8 cmであり、5 cm 固定は挙上時に過小評価となる"
+    },
+    {
+      "id": "SRC9",
+      "title": "Jugular venous pulse in constrictive pericarditis（BMJ Case Reports 2020; doi:10.1136/bcr-2019-233078）",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7199175",
+      "publisher": "BMJ Case Reports",
+      "kind": "primary",
+      "points": "Kussmaul 徴候（吸気時の JVP 上昇）は右室充満障害（収縮性心膜炎を含む）で出現し、非特異的な身体所見である（症例報告による記載）"
+    },
+    {
+      "id": "SRC10",
+      "title": "循環器疾患・糖尿病等生活習慣病対策総合研究事業 2019年度分担研究報告書（19FA1008）：SESSA における ABI/PWV と冠動脈石灰化の関連",
+      "url": "https://mhlw-grants.niph.go.jp/system/files/2019/192031/201909024A_upload/201909024A0015.pdf",
+      "publisher": "厚生労働科学研究費補助金（厚生労働省研究班）",
+      "kind": "official",
+      "points": "脈波伝播速度（PWV）を動脈硬化に関連する指標として扱うこと（baPWV と冠動脈石灰化の関連）。JSH2019本文のPWV基準は取得できていない。"
+    },
+    {
+      "id": "SRC11",
+      "title": "不整脈非薬物治療ガイドライン（2018年改訂版）（2018 JCS/JHRS Guideline on Non-Pharmacotherapy of Cardiac Arrhythmias）",
+      "url": "https://www.j-circ.or.jp/cms/wp-content/uploads/2018/07/JCS2018_kurita_nogami.pdf",
+      "publisher": "日本循環器学会・日本不整脈心電学会 合同ガイドライン",
+      "kind": "guideline",
+      "points": "表13（心筋梗塞後の持続性VT：LVEF≦35%などでICD適応クラスI）、表16（非虚血性心筋症の一次予防：十分な薬物治療下・NYHA II以上・LVEF≦35%・NSVTでクラスI、LVEF≦35%のみではクラスIIa）、図4"
+    },
+    {
+      "id": "SRC12",
+      "title": "JCS 2017/JHFS 2017 Guideline on Diagnosis and Treatment of Acute and Chronic Heart Failure ― Digest Version（Circulation Journal 2019; 83: 2084–2184）",
+      "url": "https://www.jstage.jst.go.jp/article/circj/83/10/83_CJ-19-0342/_article",
+      "publisher": "日本循環器学会・日本心不全学会（Circulation Journal）",
+      "kind": "guideline",
+      "points": "4.3.3 カルペリチド（組換えヒトANP）：肺うっ血の治療に適応、難治性心不全でカテコラミン等と併用、急性心不全に対する予後改善は示されていない、低用量から開始し低血圧に注意"
+    }
+  ],
+  "researchedBy": "haiku (audit revision; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

@@ -1,0 +1,287 @@
+{
+  "conceptId": "clinical-findings-of-anemia",
+  "nameJa": "貧血の症候・身体所見",
+  "nameEn": "Clinical findings of anemia",
+  "questionIds": [
+    "medical-111-G-019"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "貧血に共通する症候",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "貧血では酸素運搬能低下により、易疲労感、息切れ、動悸、頭痛、めまいなどが生じ、身体所見として皮膚・眼瞼結膜の蒼白や頻脈を認めることがある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "選択肢に関連する病態",
+      "statements": [
+        {
+          "id": "C2",
+          "text": "Hunter舌炎（Moeller-Hunter glossitis）は、舌乳頭の萎縮による平滑で発赤した疼痛性の舌炎で、ビタミンB12欠乏、とくに悪性貧血でみられる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "慢性溶血では非抱合ビリルビン産生が増加し、胆汁中のビリルビンが増えるため、遺伝性溶血性貧血では黒色系色素胆石を生じうる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "鉄欠乏では皮膚・粘膜・爪などの上皮組織に変化が現れ、匙状爪（koilonychia）や異食症を生じることがある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC5",
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "疾患別の症候・身体所見",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "悪性貧血では、ビタミンB12欠乏に伴うHunter舌炎として、平滑・発赤・疼痛性の舌を認めることがある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "Evans症候群は自己免疫性溶血性貧血と免疫性血小板減少症が同時または異時性に合併する病態であり、血小板減少に伴う紫斑、点状出血、鼻出血、歯肉出血などを呈しうる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "再生不良性貧血は骨髄低形成と末梢血の汎血球減少を典型像とするが、日本の平成28年度改訂診断基準（令和4年度改訂参照ガイド掲載）では、ヘモグロビン10.0 g/dL未満・好中球1,500/μL未満・血小板10万/μL未満の3項目のうち少なくとも2項目を満たし、汎血球減少の原因となる他疾患を除外して診断を疑う。したがって軽症・中等症では貧血と血小板減少のみ、病初期には血小板減少のみのこともあり、末梢血3系統すべての減少が常に初診時から必須という意味ではない。貧血による疲労・蒼白、血小板減少による紫斑・粘膜出血、好中球減少による発熱・感染症を呈しうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC7",
+            "SRC9",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "再生不良性貧血の典型的な身体所見は汎血球減少に由来する出血・感染・貧血症状であり、匙状爪は典型的所見ではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC6",
+            "SRC7",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "先天性溶血性貧血、とくに遺伝性球状赤血球症などの慢性溶血性疾患では、黄疸、脾腫、胆汁色素による胆石を認めうる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "鉄欠乏性貧血では、異食症、特に氷を食べたがるpagophagiaを認めることがあり、匙状爪、脆い爪、舌炎、口角炎などの鉄欠乏に伴いうる所見を認めることがある。ただし、これらの所見はいずれも単独で鉄欠乏または鉄欠乏性貧血を確定する所見ではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC5",
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "選択肢判定に必要な鑑別",
+      "statements": [
+        {
+          "id": "C11",
+          "text": "匙状爪は慢性鉄欠乏との関連が古典的であり、鉄欠乏性貧血では認められるが、再生不良性貧血を示す代表的身体所見ではない。再生不良性貧血の患者でも鉄欠乏を併存すれば匙状爪を認めうるため、選択肢cの判定は再生不良性貧血そのものの典型所見としての組合せに適用する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC5",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "この設問での紫斑は、Evans症候群に合併する免疫性血小板減少症に伴う皮膚・粘膜出血として説明できる。紫斑一般を血小板減少だけに帰するのではなく、選択肢bではEvans症候群の免疫性血小板減少という文脈に限定して判定する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "Hunter舌炎はビタミンB12欠乏で典型的にみられる一方、鉄欠乏でも舌炎や萎縮性舌炎は生じうるため、舌炎だけで両者を区別することはできない。ただし、Hunter舌炎という名称は悪性貧血・B12欠乏との結びつきが強い。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "悪性貧血とHunter舌炎",
+      "points": "正しい組合せ。悪性貧血はビタミンB12欠乏による巨赤芽球性貧血であり、Hunter舌炎は舌乳頭の萎縮、平滑化、発赤、疼痛を特徴とする。鉄欠乏性貧血でも舌炎は生じうるが、Hunter舌炎という名称はB12欠乏との関連が典型的である。",
+      "sourceIds": [
+        "SRC2",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "Evans症候群と紫斑",
+      "points": "正しい組合せ。Evans症候群は自己免疫性溶血性貧血に免疫性血小板減少症が合併するため、紫斑、点状出血、鼻出血、歯肉出血などの血小板減少性出血を呈しうる。溶血性貧血だけでは紫斑は典型的ではなく、Evans症候群では血小板減少が対比点となる。",
+      "sourceIds": [
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "再生不良性貧血とスプーン爪",
+      "points": "誤った組合せ。再生不良性貧血の中心病態は骨髄低形成と血球減少で、典型的には汎血球減少だが、軽症・中等症では貧血と血小板減少のみ、病初期には血小板減少のみのこともある。主な臨床所見は貧血症状、血小板減少による紫斑・出血、好中球減少による感染症である。スプーン爪は典型的には慢性鉄欠乏、特に鉄欠乏性貧血に関連する。ただし、再生不良性貧血に鉄欠乏が併存すれば匙状爪は生じうるため、cは再生不良性貧血そのものの典型所見として誤りと判定する。なお、先天性骨髄不全症候群の一部では爪・骨格異常を伴うことがあるが、一般的な再生不良性貧血の所見とは区別する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6",
+        "SRC7",
+        "SRC8",
+        "SRC10"
+      ]
+    },
+    {
+      "topic": "先天性溶血性貧血と胆石",
+      "points": "正しい組合せ。遺伝性球状赤血球症などの慢性溶血ではビリルビン産生が増加し、胆汁色素胆石を生じうる。関連所見として黄疸、脾腫、溶血所見を伴うことがある。",
+      "sourceIds": [
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "鉄欠乏性貧血と異食症",
+      "points": "正しい組合せ。鉄欠乏では異食症、とくに氷食症（pagophagia）がみられることがあり、匙状爪、脆い爪、舌炎、口角炎なども伴いうる。異食症は貧血が明らかになる前の鉄欠乏でも生じうる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5",
+        "SRC8"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第111回（2017年頃）の出題時点でも、Hunter舌炎＝ビタミンB12欠乏・悪性貧血、Evans症候群における紫斑＝免疫性血小板減少、胆石＝慢性溶血、匙状爪・異食症＝鉄欠乏という対応は標準的知識であり、令和4年度改訂参照ガイド（SRC9・SRC10）および2026年時点の公開資料でも、この設問の5選択肢の対応関係は維持されている。",
+    "再生不良性貧血については、平成28年度改訂診断基準を掲載した令和4年度改訂参照ガイド（SRC10）で、3血球系統のうち少なくとも2項目の減少と他疾患除外を診断の入口とし、軽症・中等症の2系統減少や病初期の血小板減少のみも記載している。令和4年度改訂（SRC9・SRC10）は主に診断・重症度評価・治療方針を更新したが、本問は治療適応や重症度基準ではなく身体所見の対応を問うため、cを誤りとする判定は第111回時点から変わらない。",
+    "鉄欠乏性貧血の診療指針について、今回確認できた公開資料では日本鉄バイオサイエンス学会の診療指針を参照する二次資料は確認できたが、最新版本文を一次ページから十分に取得・検証できなかった。そのため、鉄欠乏に伴う匙状爪・異食症の記載は、NHLBI公式資料および査読レビューで確認できる範囲に限定した。",
+    "ここでは、用量、禁忌、治療開始基準、輸血閾値などの高リスク情報は扱っていない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Your Guide to Anemia",
+      "url": "https://www.nhlbi.nih.gov/sites/default/files/publications/nhlbi-ospeec-your-guide-to-anemia-booklet-release-508.pdf",
+      "publisher": "National Heart, Lung, and Blood Institute, National Institutes of Health",
+      "kind": "official",
+      "points": "貧血の一般症状、鉄欠乏性貧血における匙状爪と異食症。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Cutaneous signs of nutritional disorders",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8721081/",
+      "publisher": "Clinical and Experimental Dermatology / PubMed Central",
+      "kind": "review",
+      "points": "ビタミンB12欠乏・悪性貧血とHunter舌炎の関連、舌乳頭萎縮・発赤などの特徴。"
+    },
+    {
+      "id": "SRC3",
+      "title": "The management of immune thrombocytopenic purpura",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4688873/",
+      "publisher": "British Journal of Haematology / PubMed Central",
+      "kind": "review",
+      "points": "Evans症候群の定義、免疫性溶血性貧血と免疫性血小板減少症の合併、紫斑・点状出血・粘膜出血。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Hepatic Manifestations in Hematological Disorders",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3626309/",
+      "publisher": "International Journal of Hepatology / PubMed Central",
+      "kind": "review",
+      "points": "溶血性貧血における黄疸、脾腫、ビリルビン胆石の臨床所見。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Iron Deficiency Anemia",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10440944/",
+      "publisher": "Turkish Archives of Pediatrics / PubMed Central",
+      "kind": "review",
+      "points": "鉄欠乏性貧血における異食症、匙状爪、舌炎、口角炎などの非血液学的所見。"
+    },
+    {
+      "id": "SRC6",
+      "title": "再生不良性貧血（指定難病60）",
+      "url": "https://www.nanbyou.or.jp/entry/106",
+      "publisher": "難病情報センター",
+      "kind": "official",
+      "points": "再生不良性貧血が赤血球・白血球・血小板のすべてが減少する疾患であること、および令和4年度改訂版診療参照ガイドへのリンク。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Diagnosis and Treatment of Aplastic Anemia",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5804354/",
+      "publisher": "Current Treatment Options in Hematology / PubMed Central",
+      "kind": "review",
+      "points": "再生不良性貧血の汎血球減少・骨髄低形成、疲労、紫斑・出血、感染症などの臨床像。"
+    },
+    {
+      "id": "SRC8",
+      "title": "British Society of Gastroenterology guidelines for the management of iron deficiency anaemia in adults",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8515119/",
+      "publisher": "Gut / British Society of Gastroenterology, PubMed Central",
+      "kind": "guideline",
+      "points": "鉄欠乏性貧血の臨床評価における息切れ、疲労、舌炎、匙状爪、異食症・氷食症など。"
+    },
+    {
+      "id": "SRC9",
+      "title": "再生不良性貧血診療の参照ガイド—令和4年度改訂版のポイント—",
+      "url": "https://www.jstage.jst.go.jp/article/rinketsu/64/9/64_892/_article/-char/ja/",
+      "publisher": "日本血液学会・臨床血液",
+      "kind": "society",
+      "points": "日本の再生不良性貧血診療参照ガイドの令和4年度改訂と、その標準的診療方針の変遷。"
+    },
+    {
+      "id": "SRC10",
+      "title": "再生不良性貧血の診断基準と診療の参照ガイド（令和4年度改訂）",
+      "url": "https://zoketsushogaihan.umin.jp/file/2022/AA_final20230801.pdf",
+      "publisher": "厚生労働科学研究費補助金 難治性疾患政策研究事業 特発性造血障害に関する調査研究班",
+      "kind": "guideline",
+      "points": "再生不良性貧血の定義、平成28年度改訂診断基準、3項目中2項目の血球減少と他疾患除外、軽症・中等症での2系統減少や病初期の血小板減少のみの扱い、骨髄低形成、臨床症状、先天性骨髄不全症候群との鑑別。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

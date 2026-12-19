@@ -1,0 +1,578 @@
+{
+  "conceptId": "hematuria-evaluation",
+  "nameJa": "血尿の評価",
+  "nameEn": "Hematuria Evaluation",
+  "questionIds": [
+    "medical-112-D-069",
+    "medical-112-F-067"
+  ],
+  "sections": [
+    {
+      "type": "definition_epidemiology",
+      "title": "定義・分類",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "肉眼的血尿は尿が鮮紅色〜暗赤褐色を呈し、尿1 L中に血液1 mL以上を含む状態をいう。顕微鏡的血尿は肉眼では認めず、尿沈渣で赤血球5個/HPF以上、無遠心尿で赤血球20個/μL以上を認める状態をいう。この定義は2013年版と同じである（2013年版も尿中赤血球20個/μL以上、尿沈渣5個/HPF以上）。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "尿潜血試験紙陽性だけでは血尿と確定しない。ヘモグロビン尿、ミオグロビン尿、酸化剤混入、強いアルカリ尿などでも陽性になりうるため、尿沈渣で赤血球を確認する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "血尿の評価では、糸球体性か非糸球体性かを分ける。変形赤血球、赤血球円柱、蛋白尿、腎機能障害は糸球体疾患を示唆し、均一赤血球は尿路からの出血を示唆する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "コーラ色の褐色尿、高度蛋白尿、進行性腎機能低下、全身症状を伴う肉眼的血尿では、IgA腎症などの糸球体疾患を含む内科的腎疾患を早期に考える。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "蛋白尿を伴わない顕微鏡的血尿でも尿路悪性腫瘍は否定できない。顕微鏡的血尿で同定される尿路悪性腫瘍の多くは膀胱癌を含む尿路上皮癌である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "causes_risk",
+      "title": "原因・尿路上皮癌リスク",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "成人の肉眼的血尿で注意すべき悪性腫瘍は尿路上皮癌（膀胱癌、腎盂・尿管癌）、腎細胞癌、前立腺癌であり、良性原因には尿路結石、尿路感染症、前立腺肥大症、放射線性膀胱炎、腎動静脈奇形、特発性腎出血などがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "尿路上皮癌の危険因子には高齢、男性、喫煙、芳香族アミンなど有害物質への曝露、肉眼的血尿、膀胱刺激症状、鎮痛薬多用、骨盤放射線照射歴、シクロホスファミド投与歴、尿路異物の長期留置がある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "血尿診断ガイドライン2023の高リスク群は、男女とも60歳以上、尿中赤血球25個/HPF超、喫煙歴あり、肉眼的血尿の既往のいずれかに該当する群である。本ガイドラインの表は喫煙を箱年数で区分せず、喫煙歴の有無だけで高リスクとする。肉眼的血尿は高リスク群に準じて扱う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "2023年版の中リスク群は男性40〜59歳または女性50〜59歳、尿中赤血球11〜25個/HPF、表脚注の危険因子（有害物質曝露、膀胱刺激症状、フェナセチン等の鎮痛薬多用、骨盤放射線照射歴、シクロホスファミド投与歴、尿路への長期異物留置）を1つ以上有する、のいずれかに該当する群である。低リスク群は男性40歳未満かつ女性50歳未満で、尿中赤血球5〜10個/HPF、危険因子なし、のすべてを満たす群である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "AUA/SUFU 2020は喫煙を10箱年・30箱年で区分し、女性の低リスク年齢を50歳未満としていた。AUA/SUFU 2025改訂では女性の低リスク年齢を60歳未満とし（中リスクは60歳以上）、女性を年齢のみで高リスクにしない。喫煙の箱年閾値（10・30）は2020年と2025年で同じである。日本の2023年版は箱年区分を採らず、女性の年齢閾値は2020年と同じ50歳を用いる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC9",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "65歳男性で20本/日を40年間喫煙（40箱年）し、赤血球10〜20個/HPFの顕微鏡的血尿がある場合は、日本の2023年版（60歳以上かつ喫煙歴あり）でも、AUA/SUFU 2025（男性60歳以上かつ30箱年超）でも高リスクに該当する。蛋白尿陰性であることは泌尿器科的精査を省略する理由にならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "排尿時痛がない無症候性血尿は、膀胱炎などの感染だけでは説明しにくく、尿路上皮癌を含む尿路疾患の検索が重要である。排尿時痛や発熱がある場合は尿路感染症も鑑別に入る。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "抗血小板薬・抗凝固薬服用中でも、血尿を薬剤のせいと決めつけず、悪性腫瘍を含む通常の精査を行う（AUA/SUFU 2025も服薬の有無で同じ評価とする）。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "gross_hematuria_evaluation",
+      "title": "肉眼的血尿の評価",
+      "statements": [
+        {
+          "id": "C14",
+          "text": "肉眼的血尿は高リスク群に準じて扱い、2023年版の標準精査は膀胱鏡検査、CT urography（CTU）、尿細胞診である。腹部（腎・膀胱部）超音波検査は初期の非侵襲的スクリーニングとして位置づけられ、これだけで精査を完結させない。尿管口からの出血を確認すれば上部尿路出血の側も推定できる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "腹部超音波検査は非侵襲的に腎腫瘍、腎・膀胱結石、水腎症、膀胱腫瘍、血塊、残尿などをスクリーニングできるが、小さな腎腫瘍や上部尿路上皮癌の検出感度は十分でなく、陰性でも精査を終える根拠にはならない。2013年版も、超音波は画像診断の限界から小さい膀胱腫瘍に対する感度が低いとしている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "膀胱鏡検査は膀胱粘膜を直接観察し、膀胱癌、放射線性膀胱炎の拡張血管、結石、炎症、出血部位を評価する検査であり、肉眼的血尿や高リスク顕微鏡的血尿で中心となる（AUA/SUFU 2025は白色光膀胱鏡を推奨）。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "尿路上皮癌リスクが高い肉眼的血尿では、膀胱鏡と尿細胞診に加えて、CT urography（CTU）による上部尿路（腎盂・尿管）検索が推奨される。腹部超音波はその代替として完全ではない。CTUを造影剤アレルギーなどで施行できない場合、AUA/SUFU 2025はMR urography（中等度推奨）を挙げ、それも不可なら逆行性腎盂造影と非造影軸位画像または腎超音波の併用を専門家意見として挙げる。2023年版も、ヨードアレルギーでCTUができない例にMR urographyを挙げるが、MR urographyで検出できるのは狭窄や閉塞の部位で、結石や腫瘍の検出には追加のMRIが必要とする。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "間欠的な肉眼的血尿でも、一度止まったことを理由に放置しない。膀胱癌に伴う血尿は間欠的に出現するため、検査時に血尿がなくても過去の血尿の有無を詳細に聴取する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "microscopic_hematuria_evaluation",
+      "title": "顕微鏡的血尿の評価",
+      "statements": [
+        {
+          "id": "C19",
+          "text": "顕微鏡的血尿の初期対応では、まず尿路感染症、月経、激しい運動、外傷、直近の泌尿器科的処置などの良性原因を病歴と検査で鑑別し、原因の治療後に尿検査を再度行う。そのうえで、尿沈渣による赤血球確認、蛋白尿と細胞円柱の有無、血清クレアチニン、赤血球形態を確認し、糸球体性が疑われれば腎臓内科、非糸球体性では泌尿器科的評価へ進む。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "血尿診断ガイドライン2023では、低リスク群は半年以内の再検査または中リスク群に準じた検査を選び、中リスク群は膀胱鏡検査・腎超音波検査・尿細胞診、高リスク群は膀胱鏡検査・CT urography・尿細胞診を行う。膀胱鏡が困難な場合は膀胱・腎超音波と尿細胞診で代用する。日本の実臨床では膀胱鏡より超音波が先に用いられることが多いとも記されている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "尿細胞診は尿中に排出された尿路上皮細胞の異型を評価し、高異型度尿路上皮癌や上皮内癌の検出に役立つが、感度は十分でなく陰性でも尿路上皮癌を否定できない。単独で用いず、膀胱鏡や画像検査と組み合わせる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "尿細胞診の感度は報告により0〜59％程度、特異度は97〜100％程度とされ、低異型度腫瘍では陰性になりやすい。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "AUA/SUFU 2020は顕微鏡的血尿を3個/HPF以上と定義し、年齢、喫煙（10箱年・30箱年で区分）、赤血球数、肉眼的血尿既往などで低・中・高リスクに分け、中リスクでは膀胱鏡と腎超音波、高リスクでは膀胱鏡とCT urographyを推奨した。2025年改訂でも定義と喫煙の箱年閾値は変わらず、女性の年齢閾値は60歳に改められた。日本の2023年版は定義を尿沈渣5個/HPF以上としている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC9",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "AUA/SUFU 2025は、低リスク・高リスクの膀胱鏡判断に尿細胞診や尿中腫瘍マーカーをルーチンに用いないとし（statement 19）、中リスクで膀胱鏡を希望しない患者にのみ条件付きで提供できるとする（statement 13）。日本の2023年版は中・高リスクで尿細胞診を含めるため、ルーチン使用の扱いは異なる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9",
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "radiation_prostate_context",
+      "title": "放射線照射後・前立腺癌既往の読み方",
+      "statements": [
+        {
+          "id": "C25",
+          "text": "放射線性膀胱炎は骨盤内放射線治療に起因する出血性膀胱炎で、2023年版は照射後6か月〜10年で発症するとし、膀胱鏡で拡張した網目状の血管を認めることが多いとする。CUAの報告は照射後の新規症状が最大20年後まで報告されていると記すため、10年を超える発症を否定しない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "前立腺癌への放射線照射から約18年後の肉眼的血尿でも、放射線性膀胱炎は鑑別に入るが、膀胱癌の新規発生や上部尿路病変を除外せずに放射線性膀胱炎と決めつけない。CUAのガイドラインは、血尿を有する患者に少なくとも1回の膀胱鏡（疑わしい病変は生検）を推奨している。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "放射線照射後の血尿では、二次的原因を除外するため、尿検査・尿培養・尿細胞診、上部尿路画像、膀胱鏡評価を行い、悪性が疑われる病変は生検を検討する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "骨盤放射線照射歴は尿路上皮癌の危険因子であり（2023年版の脚注）、照射歴のある患者の肉眼的血尿は年齢や喫煙に関わらず高リスク群に準じて精査する。前立腺癌への外照射後は、照射を受けない患者に比べ膀胱癌が増える（観察研究のメタ解析、4研究の調整ハザード比1.67、95%CI 1.55〜1.80）が、小線源治療では同様の関連は示されず、絶対発生率は低いとされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "前立腺癌の骨シンチ省略の根拠は、未治療の初診患者（PSA 20 ng/mL以下かつGleason 6以下）を対象とした一次研究であり（SRC8）、照射後の生化学的再発患者には外挿となる。照射後の生化学的再発は、PSAがnadirより2 ng/mL以上上昇した時点で定義される（RTOG-ASTRO Phoenix）。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8",
+            "SRC11"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "test_limitations",
+      "title": "各検査の適応と限界",
+      "statements": [
+        {
+          "id": "C30",
+          "text": "骨シンチグラフィは前立腺癌の骨転移検索に用いる検査であり、尿路内の出血源を同定する検査ではない。骨転移の頻度は、PSA・Gleason・臨床病期が高いほど高いとされる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "腎シンチグラフィは腎血流、分腎機能、尿排泄・閉塞の機能評価に用い、血尿の原因となる膀胱・尿路上皮病変を直接検出する検査ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "レノグラムは腎シンチグラフィで得られる時間放射能曲線により分腎機能や尿路閉塞・排泄遅延を評価するもので、顕微鏡的血尿の腫瘍スクリーニング検査ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "FDG-PETはFDGが尿中に排泄され膀胱内に集積するため、膀胱壁病変が隠れて評価しにくい。浸潤性膀胱癌の再病期診断では、利尿薬と水分負荷後の遅延像で検出の改善が図られている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C34",
+          "text": "排尿時膀胱尿道造影（VCUG）は主に小児の膀胱尿管逆流の評価に用いられ、尿路感染症の後の確認にも使われる（患者向け解説）。成人の血尿における位置づけはこの出典では扱われていない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C35",
+          "text": "CT urographyは上部尿路上皮癌の検出に優れるが、被ばくと造影剤のリスクがあるため、顕微鏡的血尿では高リスク群を中心に用いる。50歳未満の肉眼的血尿では、尿路上皮癌のリスクが低いことを考慮し、超音波での精査を考慮すべきとする見解が2023年版にある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "肉眼的血尿 vs 顕微鏡的血尿",
+      "points": "肉眼的血尿は高リスクに準じて膀胱鏡とCT urographyによる上部尿路評価を急ぐ。顕微鏡的血尿は年齢・喫煙・赤血球数・既往でリスク分類し、検査の強さを決める。",
+      "sourceIds": [
+        "SRC1",
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "糸球体性血尿 vs 非糸球体性血尿",
+      "points": "変形赤血球、赤血球円柱、蛋白尿、コーラ色尿は糸球体性を示唆する。均一赤血球で蛋白尿がなければ尿路結石・腫瘍などの非糸球体性を考え泌尿器科的評価を進める。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "尿潜血陽性 vs 血尿確定",
+      "points": "試験紙潜血はヘモグロビンやミオグロビンでも陽性になる。沈渣で赤血球5個/HPF以上を確認して初めて顕微鏡的血尿とする。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "膀胱鏡検査 vs 尿細胞診",
+      "points": "膀胱鏡は膀胱内病変を直接見る検査で肉眼的血尿の中心。尿細胞診は非侵襲的で高異型度癌・上皮内癌に有用だが感度が低く、陰性でも癌を否定できず膀胱鏡の代替にならない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "腹部超音波検査 vs CT urography",
+      "points": "超音波は非侵襲的スクリーニングで腎腫瘍・結石・水腎・膀胱病変を見るが上部尿路上皮癌の感度は不十分。高リスクではCT urographyで腎盂・尿管を評価する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "放射線性膀胱炎 vs 膀胱癌",
+      "points": "どちらも骨盤照射後に無痛性肉眼的血尿を来しうる。放射線性膀胱炎は拡張した網目状血管が特徴だが、照射歴は尿路上皮癌の危険因子でもあり、膀胱鏡で腫瘍を除外する。照射後の膀胱癌増加はメタ解析で示されている。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4",
+        "SRC10"
+      ]
+    },
+    {
+      "topic": "前立腺癌再発・骨転移 vs 尿路出血",
+      "points": "骨シンチは骨転移を検索する検査で、尿路出血源の同定には使わない。血尿では膀胱・上部尿路の出血源を膀胱鏡と画像で探すことが先である。",
+      "sourceIds": [
+        "SRC8",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "骨シンチグラフィ vs FDG-PET",
+      "points": "骨シンチは骨転移、FDG-PETは糖代謝亢進病変を見る検査で、どちらも尿路内出血源の初期同定には適さない。FDGは尿中排泄で膀胱病変が隠れる。",
+      "sourceIds": [
+        "SRC8",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "腎シンチグラフィ vs レノグラム",
+      "points": "腎シンチグラフィは画像、レノグラムはその時間放射能曲線で、いずれも分腎機能・排泄・閉塞の機能評価が目的である。血尿の腫瘍検索ではない点で共通する。",
+      "sourceIds": [
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "尿道膀胱造影 vs 膀胱鏡",
+      "points": "排尿時膀胱尿道造影は逆流や尿道形態を見る造影検査で、主に小児の膀胱尿管逆流が対象。膀胱鏡は成人の血尿で膀胱粘膜病変を直接見る検査である。",
+      "sourceIds": [
+        "SRC7",
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "喫煙歴あり vs 骨盤放射線照射歴",
+      "points": "2023年版では喫煙歴ありは単独で高リスク、骨盤照射歴は危険因子（中リスクの条件）である。ただし肉眼的血尿では照射歴があれば高リスク群に準じて精査する。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "蛋白尿あり vs 蛋白尿なしの顕微鏡的血尿",
+      "points": "蛋白尿や円柱を伴えば糸球体疾患を考え腎臓内科評価が優先される。蛋白尿陰性で高齢・喫煙があれば、尿路上皮癌を含む泌尿器科的精査が中心になる。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "排尿時痛あり vs 無痛性血尿",
+      "points": "排尿時痛・頻尿・発熱は膀胱炎・前立腺炎・腎盂腎炎を示唆する。痛みのない間欠的肉眼的血尿は尿路上皮癌や放射線性膀胱炎など、感染以外の原因を強く考える。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "上部尿路病変 vs 下部尿路病変",
+      "points": "腎盂・尿管癌、腎癌、結石は超音波やCT urographyで、膀胱癌や放射線性膀胱炎は膀胱鏡で評価する。片方だけでは尿路全体を評価したことにならない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "日本の尿細胞診の位置づけ vs AUA",
+      "points": "日本の2023年版は中・高リスク群に尿細胞診を含む。AUA/SUFU 2025はルーチンの尿細胞診を低・高リスクで推奨せず、中リスクで膀胱鏡を希望しない場合の補助に限る。尿細胞診単独で精査を完結させない点は共通する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "女性の年齢閾値 日本2023年版 vs AUA/SUFU 2025",
+      "points": "日本の2023年版は女性の低リスク年齢を50歳未満とし、AUA/SUFU 2025は60歳未満とする。女性の年齢のみで高リスクとする扱いも、AUA 2025では行わない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC9"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第112回（2018年）出題時点で現行だったのは血尿診断ガイドライン2013（SRC2）。定義は尿中赤血球20個/μL以上・尿沈渣5個/HPF以上、CQ9で尿路上皮癌スクリーニングを推奨し、高リスク（40歳以上の男性、喫煙、化学薬品曝露、肉眼的血尿など）に膀胱鏡を加える枠組みであった。肉眼的血尿に対する尿細胞診はCQ14で推奨（推奨グレードB）された（SRC2）。2013年版には男女別の年齢区分も箱年区分もなく、男性40歳以上を危険因子とした（SRC2）。",
+    "2013年版の標準検査は尿沈渣・尿細胞診・腹部超音波で、膀胱鏡は高リスク群の適応とされた（SRC2）。第112回のD-069・F-067で超音波と尿細胞診が正答となる判定は、出題時の標準に沿う（SRC2）。現行の2023年版では高リスク肉眼的血尿の標準精査が膀胱鏡・CTU・尿細胞診となり、超音波は単独で精査を完結させない（SRC1）。",
+    "版の変遷は2006年に初版、2013年に改訂、2023年に改訂（SRC1）。2023年版はAUA/SUFU 2020のリスク分類を基礎に、定義（尿沈渣5個/HPF以上）、女性の年齢閾値、危険因子を日本向けに改変した（SRC1）。",
+    "AUA/SUFU顕微鏡的血尿ガイドラインは2020年に公表され、第112回出題時点には存在しなかった（SRC3）。2025年に改訂され（Published 2020; Amended 2025）、女性の年齢閾値を60歳に変更し、女性を年齢のみで高リスクとしない改訂が行われた。2020年版の表は現行版ではない（SRC9）。",
+    "放射線性膀胱炎の発症時期は、2023年版は照射後6か月〜10年（SRC1）、CUAの報告は新規症状が最大20年後まで報告されていると記す（SRC4）。出題時期と現在で、照射後の遅発例の扱いに差はない。",
+    "111〜120回（2017〜2026年）を通じ、骨シンチグラフィ、腎シンチグラフィ、レノグラム、FDG-PET、尿道膀胱造影を成人の血尿初期精査の中心に置く標準はなく、これらは骨転移、分腎機能・閉塞、全身腫瘍検索、逆流・尿道形態など別の目的の検査である（SRC1、SRC2、SRC5〜SRC8）。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "血尿診断ガイドライン2023",
+      "url": "https://cdn.jsn.or.jp/medic/guideline/pdf/guide/2023-hematuria-diagnostic-guidelines.pdf",
+      "publisher": "日本腎臓学会・日本泌尿器科学会・日本小児腎臓病学会・日本医学放射線学会・日本臨床検査医学会・日本臨床衛生検査技師会",
+      "kind": "guideline",
+      "points": "序: 2006初版、2013改訂、2023改訂の経緯。定義（尿沈渣5個/HPF以上）。BQ10表（p.22）: 低リスク=男性40歳未満・女性50歳未満かつ赤血球5〜10個/HPFかつ危険因子なし、中リスク=男性40〜59歳・女性50〜59歳、または赤血球11〜25個/HPF、または危険因子1つ以上、高リスク=男女とも60歳以上、または赤血球25個/HPF超、または喫煙歴あり、または肉眼的血尿既往。脚注の危険因子（p.22）: 有害物質曝露、膀胱刺激症状、フェナセチン等の鎮痛薬多用、骨盤放射線照射、シクロホスファミド、尿路への異物長期留置。中リスクは膀胱鏡・腎超音波・尿細胞診、高リスクは膀胱鏡・CTU・尿細胞診（p.22〜24）。AUA 2020表3（p.39）に箱年閾値。尿細胞診の感度0〜59%・特異度97〜100%（p.27）。一過性血尿の鑑別（月経・激しい運動・尿路感染・直近の処置、p.27）。日本の実臨床では超音波が膀胱鏡より多い（p.29）。ヨードアレルギーでCTU不可の場合のMR urography（p.42）。50歳未満の肉眼的血尿でCTUよりUS考慮（p.50）。放射線性膀胱炎は照射後6か月〜10年、網目状血管（p.54）。"
+    },
+    {
+      "id": "SRC2",
+      "title": "血尿診断ガイドライン2013（日本腎臓学会・日本泌尿器科学会ほか）",
+      "url": "https://jsn.or.jp/guideline/pdf/hugl2013.pdf",
+      "publisher": "日本腎臓学会・日本泌尿器科学会・日本小児腎臓病学会・日本臨床検査医学会・日本臨床衛生検査技師会",
+      "kind": "guideline",
+      "points": "2013年版本文（旧版）。血尿の定義（尿中赤血球20個/μL以上・尿沈渣5個/HPF以上）。CQ9: 顕微鏡的血尿に尿路上皮癌スクリーニングを推奨（グレードB）、高リスク（40歳以上の男性、喫煙、化学薬品曝露、肉眼的血尿、泌尿器科疾患、排尿刺激症状、尿路感染既往、鎮痛薬多用、骨盤放射線照射、シクロホスファミド）に膀胱鏡。解説: 超音波と尿細胞診は非侵襲的だが膀胱腫瘍の感度は低い。尿細胞診の感度11〜76%・特異度>90%、異型細胞では膀胱鏡。CQ14: 肉眼的血尿に尿細胞診を推奨（グレードB）。膀胱癌に伴う血尿は間欠的。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Microhematuria: AUA/SUFU Guideline (2020)",
+      "url": "https://www.auanet.org/documents/guidelines/pdf/microhematuria%20guideline.pdf",
+      "publisher": "American Urological Association",
+      "kind": "guideline",
+      "points": "2020年版（2025年に改訂、現行ではない）。顕微鏡的血尿は3個/HPF以上。Table 4（2020）: 女性<50/男性<40歳、喫煙<10/10〜30/>30箱年、高リスクは60歳以上・>30箱年・>25 RBC/HPF・肉眼的血尿既往。Statement 13: CTU不可ならMR urography、それも不可なら逆行性腎盂造影と非造影画像またはUS。Statement 17: 尿細胞診のルーチン非推奨。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Goucher G et al. Canadian Urological Association Best Practice Report: Diagnosis and management of radiation-induced hemorrhagic cystitis. Can Urol Assoc J 2019;13:15-23",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6363576/",
+      "publisher": "Canadian Urological Association / PMC",
+      "kind": "society",
+      "points": "放射線性出血性膀胱炎は照射後6〜12か月で病理変化、新規症状は照射後最大20年まで報告。血尿患者は少なくとも1回の膀胱鏡（疑わしい病変の生検を含む）を推奨（Grade 3C）。照射後血尿では尿検査・培養・細胞診、上部尿路画像（CTUが望ましい）、膀胱鏡、悪性が疑われれば生検。"
+    },
+    {
+      "id": "SRC5",
+      "title": "18F-FDG PET/CT Delayed Images After Diuretic for Restaging Invasive Bladder Cancer. J Nucl Med 2007;48:764-770",
+      "url": "https://jnm.snmjournals.org/node/16682",
+      "publisher": "Journal of Nuclear Medicine",
+      "kind": "primary",
+      "points": "FDGは尿中に排泄され膀胱内に集積するため膀胱病変の評価が制限される。利尿薬と経口水分負荷後の遅延像で局所再発の検出を改善できる。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Radionuclide Investigations of the Urinary Tract in the Era of Multimodality Imaging. J Nucl Med 2006;47:1819-1836",
+      "url": "https://jnm.snmjournals.org/content/47/11/1819.full",
+      "publisher": "Journal of Nuclear Medicine",
+      "kind": "review",
+      "points": "腎シンチグラフィは腎血流・分腎機能・尿流・閉塞の評価。利尿レノグラフィは上部尿路拡張で閉塞と非閉塞を分ける検査。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Pediatric VCUG (Voiding Cystourethrogram)",
+      "url": "https://www.radiologyinfo.org/en/info/voidcysto?google=amp",
+      "publisher": "RadiologyInfo.org (ACR/RSNA)",
+      "kind": "society",
+      "points": "患者向け解説（ACR/RSNA）。排尿時膀胱尿道造影は主に小児の膀胱尿管逆流の評価に用いられ、UTI後の確認として推奨されることがある。成人の血尿評価の記述はない。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Bone scan can be spared in asymptomatic prostate cancer patients with PSA of ≤20 ng/ml and Gleason score of ≤6 at the initial stage of diagnosis. Jpn J Clin Oncol 2011;41:1209-1213",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21862505/",
+      "publisher": "PubMed / Japanese Journal of Clinical Oncology",
+      "kind": "primary",
+      "points": "未治療の初診前立腺癌857例。骨転移は年齢・PSA・臨床病期・Gleason score が高いほど高率（多変量でPSA>50 ng/mLとGleason 4+3以上が独立因子）。PSA 20以下かつGleason 6以下では骨シンチを省略できるとする。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Microhematuria: AUA/SUFU Guideline (2025 amended, unabridged)",
+      "url": "https://www.auanet.org/documents/Guidelines/PDF/2025%20Guidelines/MH%20Unabridged%20FINAL.pdf",
+      "publisher": "American Urological Association",
+      "kind": "guideline",
+      "points": "2025年改訂版（現行）。Statement 1: 顕微鏡的血尿は≥3 RBC/HPF。Table 4（2025）: 低リスク=女性<60/男性<40、喫煙<10箱年、3〜10 RBC、危険因子なし。中リスク=女性≥60/男性40〜59、10〜30箱年、11〜25 RBC、危険因子あり。高リスク=男性≥60、>30箱年、>25 RBC、肉眼的血尿既往、女性は年齢のみで高リスクにしない。Statement 4: 抗血小板薬・抗凝固薬でも同じ評価。Statement 7: UTI治療後に再検尿。Statement 10: 低リスクは6か月以内の再尿検。Statement 12: 中リスクは膀胱鏡と腎超音波。Statement 13: 中リスクで膀胱鏡を望まない場合に尿細胞診・UBTMを条件付きで使用。Statement 15: 高リスクは膀胱鏡とaxial upper tract imaging、CTU→MR urography→逆行性腎盂造影と非造影画像/US。Statement 16: 白色光膀胱鏡。Statement 19: 低・高リスクでの尿細胞診・UBTMのルーチン非推奨。"
+    },
+    {
+      "id": "SRC10",
+      "title": "Wallis CJD et al. Second malignancies after radiotherapy for prostate cancer: systematic review and meta-analysis. BMJ 2016;352:i851",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26936410/",
+      "publisher": "BMJ",
+      "kind": "review",
+      "points": "観察研究21件のメタ解析。膀胱癌の調整ハザード比1.67（95%CI 1.55〜1.80、4研究）。外照射で関連が一貫し、小線源では関連なし。絶対発生率は低く、長期追跡研究が必要と結論。"
+    },
+    {
+      "id": "SRC11",
+      "title": "Roach M et al. Defining biochemical failure following radiotherapy with or without hormonal therapy in men with clinically localized prostate cancer: recommendations of the RTOG-ASTRO Phoenix Consensus Conference. Int J Radiat Oncol Biol Phys 2006;65(4):965-974",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16798415/",
+      "publisher": "International Journal of Radiation Oncology, Biology, Physics",
+      "kind": "society",
+      "points": "RTOG-ASTRO Phoenixコンセンサス。外照射後（ホルモン療法の有無を問わず）の生化学的再発は、nadir PSAより2 ng/mL以上の上昇を標準定義とし、failure dateは遡及せず（at call）とする。ASTRO 1996の3回連続上昇の定義を改訂。"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11); audit-gap supplement by haiku kbfix",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

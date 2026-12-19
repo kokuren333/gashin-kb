@@ -1,0 +1,535 @@
+{
+  "conceptId": "bladder-cancer",
+  "nameJa": "膀胱癌",
+  "nameEn": "Bladder Cancer",
+  "questionIds": [
+    "medical-113-A-027",
+    "medical-116-D-072",
+    "medical-117-C-056",
+    "medical-118-C-036",
+    "medical-120-D-050"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・分類",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "膀胱癌の大部分は膀胱内面の尿路上皮から発生する尿路上皮癌であり、膀胱壁への深達度により筋層非浸潤性膀胱癌と筋層浸潤性膀胱癌に分類される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "筋層非浸潤性膀胱癌には、Ta（非浸潤性乳頭状癌）、T1（粘膜下結合組織、すなわち粘膜固有層への浸潤）、CIS（粘膜に限局する平坦な高異型度の上皮内癌）が含まれ、いずれも排尿筋には浸潤しない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態・危険因子",
+      "statements": [
+        {
+          "id": "C3",
+          "text": "膀胱癌では尿路上皮内に多発性・再発性病変を生じることがあり、病変の数、大きさ、深達度、異型度、CISの有無などが再発・進展リスク評価に用いられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "腎盂・尿管の尿路上皮癌を治療した患者では膀胱内再発を生じ得るため、特に腎尿管全摘除術後は、術式、腫瘍リスク、膀胱癌既往に応じて膀胱鏡を含む定期監視を行う。EAU 2026年版では、腎尿管全摘除術後の低リスク例は3か月、陰性なら9か月後およびその後5年間は毎年、高リスク例は膀胱癌既往の有無に応じて尿細胞診を併用し、より短い間隔で監視する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症状",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "膀胱癌の主な症状は血尿であり、肉眼的血尿だけでなく顕微鏡的血尿として発見されることもある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "頻尿、排尿時痛、残尿感、尿意切迫感を伴うことがあり、血尿は疼痛を伴わないことも多い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "examinations",
+      "title": "検査",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "尿検査では尿潜血と尿細胞診を確認し、膀胱鏡検査では腫瘍の有無、部位、大きさ、数、形態を評価する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "CTやMRIなどの画像検査は、膀胱癌の局所進展、リンパ節転移、遠隔転移、上部尿路病変の評価に用いられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "膀胱鏡で腫瘍を認めた場合でも、肉眼所見だけでは深達度や異型度を確定できないため、切除組織の病理検査が必要である。膀胱鏡は筋層浸潤を示唆するが、その予測精度は限定的であり、TURBT標本には可能な限り排尿筋を含めて病理学的病期を評価する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC4",
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断",
+      "statements": [
+        {
+          "id": "C10",
+          "text": "膀胱癌が疑われる患者に一律に直ちにTURBTを行うのではなく、膀胱鏡で切除対象となる可視腫瘍を認めた場合には、診断、病期・異型度評価、可能な範囲の初期治療を兼ねてTURBTを行い、切除組織を病理学的に評価する。可視腫瘍を認めず尿細胞診が陽性の場合は、上部尿路癌、膀胱CIS、男性の前立腺部尿道病変を除外するため、マッピング生検または光力学診断ガイド下生検、必要に応じた前立腺部尿道生検などを行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "TURBTは尿道から内視鏡を挿入して膀胱内の可視腫瘍を切除する手技であり、膀胱癌の確定診断と初期治療を兼ねる。ただし単独CISなど可視乳頭状腫瘍がない場合は、完全切除を一律の前提とせず、生検による病理診断とその後のリスクに応じた治療を検討する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3",
+            "SRC4",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "第113回A-027の膀胱鏡像は、乳頭状の外向性腫瘍が膀胱内腔に突出する可視病変を示し、第118回C-036の4Aも乳頭状隆起、4Bも膀胱右後壁付近から内腔へ突出する軟部組織病変として読影できる。いずれも遠隔転移を示す所見がないことだけでは排尿筋浸潤の有無は確定できず、まずTURBTで組織を採取・切除して病理学的深達度、異型度、排尿筋の有無を評価する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "第120回D-050の膀胱鏡像（別冊No.20）にも膀胱粘膜上の可視病変を認め、既往の上部尿路癌と遠隔転移なしだけでは膀胱病変の深達度を決められないため、初回処置はTURBTによる病理診断・病期評価とする。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4",
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C14",
+          "text": "筋層非浸潤性膀胱癌のうち可視乳頭状腫瘍では、まず完全切除を目標にTURBTを行い、その病理結果と再発・進展リスクに基づいて膀胱内注入療法などを追加する。単独CISで可視腫瘍がない場合は、膀胱生検などで病理診断を行い、BCGを含む治療を検討するため、可視腫瘍の完全切除を一律の前提にはしない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "筋層非浸潤性膀胱癌の膀胱内注入療法には、細胞障害性抗癌薬またはBCGが用いられる。術直後の細胞障害性抗癌薬単回注入は適格例では最終病理結果を待たずTURBT後24時間以内に行い得る一方、その後の計画的な注入回数・期間やBCGの適応は病理所見とリスク分類により決定する。BCGは特に高リスク群およびCISで重要な治療選択肢となる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "BCG膀胱内注入は、TURBT後少なくとも2週間は行わず、肉眼的血尿、外傷性カテーテル挿入、症候性尿路感染がある場合も延期または回避する。実際の投与時期・禁忌は採用するガイドラインの版および使用製剤の添付文書に従う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "術直後の細胞障害性抗癌薬単回膀胱内注入は、適格例ではTURBT後24時間以内に行うが、膀胱穿孔が明らかな場合または疑われる場合、あるいは持続膀胱灌流を要する出血がある場合は見送る。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "TURBT後24時間以内の細胞障害性抗癌薬単回膀胱内注入は、低リスクと推定される初発腫瘍、または前回TURBTから1年を超えて出現した小さな低異型度Ta相当の乳頭状再発など、術後単回注入の利益が見込まれる腫瘍側条件で検討する。高い再発リスクをもつ腫瘍では単回注入だけでは不十分で、病理とリスク分類に基づく追加治療を要する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "BCG膀胱内注入の絶対禁忌は製剤・添付文書に依存するが、EAUの術後早期、肉眼的血尿、外傷性カテーテル挿入、症候性尿路感染に加え、採用製剤の添付文書で免疫抑制状態、活動性結核、BCGまたは成分への過敏症、重篤な感染症などが禁忌または延期条件とされる場合は投与しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC13"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "BCG後の膀胱全摘は単なる『再発』全般の適応ではない。EAU 2026年版では、十分なBCG（導入6回中5回以上に加え、再導入6回中2回以上または維持3回中2回以上）後に、T1またはTa高異型度が6か月以内、またはCISが12か月以内に再発するBCG-unresponsive腫瘍、BCG-refractory腫瘍などで早期全摘を推奨し、低異型度再発やこの時間枠外の再発は同じ定義に含めない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "再TURBTは「高リスク」に限られず、初回TURBTが不完全または完全性に疑いがある場合、初回標本に排尿筋が含まれない場合（ただしTa低異型度腫瘍および原発性CISは例外）、T1腫瘍で検討する。適応時は初回切除から2〜6週以内に原発腫瘍部位を含めて行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "超高リスクの定義は採用するリスク分類の版に依存し、EAU 2021リスク分類では、前立腺部尿道CIS、特定の組織型、リンパ血管侵襲などを超高リスク群に含め、原発性CISは高リスク群として扱う。BCG未治療の初回超高リスク例では、患者の手術適格性、全身状態、併存疾患、希望を踏まえて早期膀胱全摘除術を検討し、BCG不応・再発・無反応例の救済膀胱全摘とは区別する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC6",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "転移のない筋層浸潤性膀胱癌では、根治的膀胱全摘除術は主に局所病期T2〜T4a、臨床的リンパ節転移陰性または選択されたN1、遠隔転移陰性で、切除可能かつ手術に耐えられる患者に対する標準治療の一つであり、尿路変向術を併施する。適応は遠隔転移の有無だけで決めず、局所病期、リンパ節所見、切除可能性、腎機能、全身状態、併存疾患、患者希望を考慮する。選択された患者では、経尿道的切除、化学療法、放射線療法を組み合わせる膀胱温存治療も選択肢となる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "cN1で膀胱全摘を検討する場合は、遠隔転移がなく、骨盤内単一リンパ節病変を含め切除可能で、全身治療を含む集学的治療の一部として手術を行う選択例に限る。cN0の標準適応とcN1を同じ無条件の適応として扱わず、化学療法への反応、切除可能性、全身状態、専門チームでの判断を含めて決定する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "第113回A-027と第118回C-036のような可視乳頭状腫瘍では、放射線療法は選択された筋層浸潤性癌の膀胱温存治療の一部として検討され得るが、初回の組織診断・病期評価に先行する処置ではない。膀胱部分切除は限られた部位・病変の選択例、腎尿管全摘除術は主に腎盂・尿管など上部尿路病変の術式である。分子標的薬、全身性殺細胞性抗癌薬、免疫チェックポイント阻害薬も病期・転移・治療段階・適応条件に応じた治療であり、両設問の初回TURBTの代替ではない。第118回のaは全身治療であり、TURBT後の適格例に行う膀胱内単回注入とは別物である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "第116回D-072の図29Aは膀胱内腔へ突出する腫瘤、29Bは乳頭状腫瘍を示し、想定されるTURBTの合併症として尿道狭窄、膀胱穿孔、術後尿路感染に伴う急性前立腺炎を挙げる。逆行性射精と腹圧性尿失禁は、前立腺部尿道・膀胱頸部や括約筋を主な対象とする別術式で問題となる合併症であり、本症例の標準的な膀胱腫瘍TURBTで選ぶ根拠は乏しい。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC14"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "第117回C-056では、両側水腎症・尿管拡張と膀胱内腫瘤、乏尿、Cr 5.1 mg/dLを合わせ、膀胱腫瘤による両側尿管閉塞性の腎後性急性腎障害と判断する。直ちに腎瘻造設を行い、技術的に可能なら尿管ステントも選択肢として上部尿路を減圧する。尿道カテーテルや膀胱瘻は膀胱出口の排液にはなるが尿管閉塞を解除せず、利尿薬も閉塞解除にならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "閉塞解除自体は透析では達成できないが、初期の内科的治療に反応しない高カリウム血症、重度の代謝性アシドーシス、尿毒症の症状・合併症、体液過剰・肺水腫があれば、尿路減圧と並行して緊急腎代替療法を検討する。透析開始はK 5.8 mEq/LやCr 5.1 mg/dLという単独値では決めず、患者全体の状態で判断する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "management",
+      "title": "経過観察",
+      "statements": [
+        {
+          "id": "C29",
+          "text": "筋層非浸潤性膀胱癌では、病期、病理所見、リスク分類、膀胱内注入療法の有無などに応じて膀胱鏡を定期的に行う。尿細胞診は全リスク群に一律ではなく、高リスク・超高リスク例やCISが疑われる状況で膀胱鏡と併用し、低リスク例では中心的な監視手段としない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "EAU 2026年版では、低リスクTa腫瘍は3か月、陰性なら9か月後、その後5年間は毎年の膀胱鏡を推奨し、高リスク・超高リスク腫瘍は3か月時点から膀胱鏡と尿細胞診を併用し、陰性なら2年間は3か月ごと、その後5年までは6か月ごと、以後は毎年行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "EAU 2026年版の膀胱鏡監視は、低リスクTaでは術後3か月、陰性なら術後12か月（すなわち初回3か月から9か月後）、その後5年間は毎年行う。中間リスクでは術後3か月、陰性なら2年間は6か月ごと、その後10年までは毎年を基本とし、高異型度中間リスクは高リスクに近い監視を考慮する。高リスク・超高リスクでは術後3か月から尿細胞診併用で2年間3か月ごと、5年までは6か月ごと、その後は生涯毎年行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC12"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "経尿道的膀胱腫瘍切除術（TURBT）",
+      "points": "膀胱鏡で切除対象となる可視腫瘍を認めた場合の初期対応であり、腫瘍の部位・大きさ・数・形態を記録し、可視乳頭状または乳頭状・充実性病変を切除して病理診断と病期評価を同時に行えるため、本設問の正答となる。別冊No.20の原図が提示されている場合は、実際の病変の部位と形態がこの可視腫瘍に該当するかを確認する。画像がない場合は、原図上の具体的な部位・形態を断定してはならない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3",
+        "SRC4",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "BCG膀胱内注入療法",
+      "points": "主にTURBT後の高リスク筋層非浸潤性膀胱癌およびCISで、再発・進展リスクに応じて検討する治療であり、腫瘍の病理診断前にTURBTに代えて行う処置ではない。単独CISでは可視腫瘍の完全切除ではなく、生検による病理診断後にBCGなどを検討する。TURBT後2週間以内、肉眼的血尿、外傷性カテーテル挿入、症候性尿路感染時は投与しない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "殺細胞性薬膀胱内注入療法",
+      "points": "筋層非浸潤性膀胱癌でTURBT後にリスク分類に応じて検討される膀胱内治療であり、初回の腫瘍切除・病理診断に代わる処置ではない。術直後単回注入は適格例ではTURBT後24時間以内に行い得るが、膀胱穿孔が明らかまたは疑われる場合、持続膀胱灌流を要する出血がある場合は注入を見送る。",
+      "sourceIds": [
+        "SRC4",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "膀胱全摘除術",
+      "points": "主に局所進行だが切除可能な筋層浸潤性膀胱癌（概ねT2〜T4a、選択されたリンパ節病変、遠隔転移なし）または一部の超高リスク・BCG不応筋層非浸潤性膀胱癌で検討される。遠隔転移がないというCT所見だけでは筋層浸潤や全摘適応は確定せず、膀胱鏡は病変の可視化、CT/MRIは局所・リンパ節・遠隔病変の評価、TURBT病理は深達度・異型度・排尿筋浸潤の評価を担う。年齢のみで適応を決めず、切除可能性、全身状態、腎機能、併存疾患、患者希望を考慮する。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3",
+        "SRC4",
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "経直腸的前立腺生検術",
+      "points": "前立腺癌の診断を目的に前立腺組織を採取する検査であり、膀胱腫瘍の確定診断と初期治療にはTURBTを行うため、本設問の処置には該当しない。なお、膀胱鏡陰性で尿細胞診陽性の場合には、膀胱CISや上部尿路癌とともに前立腺部尿道病変を除外するため、前立腺部尿道生検が別途問題となる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC6",
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "第113回A-027・第118回C-036の画像と初回処置",
+      "points": "113回の膀胱鏡像と118回4Aの乳頭状隆起、118回4Bの膀胱右後壁付近の内腔突出病変は、可視膀胱腫瘍としてTURBTによる組織診断・病期評価につなげる。乳頭状外観や遠隔転移なしだけでは排尿筋浸潤を確定できない。118回aの全身性殺細胞性抗癌薬、bの腎尿管全摘、cのBCG、eの免疫チェックポイント阻害薬は、病期・治療段階に応じた適応であり、初回TURBTの代替ではない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3",
+        "SRC4",
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "第116回D-072のTURBT合併症",
+      "points": "図29Aの膀胱内腔突出腫瘤と29Bの乳頭状腫瘍からTURBTを想定し、尿道狭窄、膀胱穿孔、術後感染としての急性前立腺炎を選ぶ。逆行性射精と腹圧性尿失禁は、前立腺手術や括約筋・膀胱頸部に関係する別術式の合併症として理解し、標準的TURBTの選択肢にはしない。",
+      "sourceIds": [
+        "SRC4",
+        "SRC14"
+      ]
+    },
+    {
+      "topic": "第117回C-056の両側尿管閉塞と減圧",
+      "points": "両側水腎症・尿管拡張、乏尿、高度腎機能障害を膀胱腫瘤による腎後性急性腎障害と結び付け、腎瘻を直ちに造設する。技術的に可能なら尿管ステントも減圧手段である。透析、尿道カテーテル、膀胱瘻、利尿薬は尿管閉塞そのものを解除しない。ただし内科的治療に反応しない高K血症、重度アシドーシス、尿毒症性合併症、肺水腫などがあれば、減圧と並行して腎代替療法を検討し、CrやKの単独値だけで開始しない。",
+      "sourceIds": [
+        "SRC10"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "国立がん研究センターの現行公開情報は2025年更新であるが、膀胱癌の治療説明は日本泌尿器科学会『膀胱癌診療ガイドライン2019年版［増補版］』などを参照している。",
+    "EAU非筋層非浸潤性膀胱癌ガイドラインは2026年版を参照し、Ta・T1・CISの定義、可視腫瘍に対するTURBT、陽性尿細胞診かつ膀胱鏡陰性時のマッピング生検、再TURBTの適応・時期、BCGおよび術直後化学療法の禁忌、リスク別監視を確認した。",
+    "EAU筋層浸潤性・転移性膀胱癌ガイドラインは2026年版を参照し、T2〜T4a N0M0を中心とした根治的膀胱全摘除術の適応、超高リスクNMIBC・BCG不応例との区別、手術適格性と患者背景の考慮を確認した。",
+    "EAU上部尿路尿路上皮癌ガイドラインは2026年版を参照し、腎尿管全摘除術後の膀胱鏡・尿細胞診監視が術式、腫瘍リスク、膀胱癌既往により異なることを確認した。",
+    "第111〜112回の出題対象年（2017〜2018年頃）には、現在のEAU 2026年版のBCG-unresponsive定義やリスク別監視表は未公表であり、当時は国内2015年版・2019年版増補版などの標準を優先して正誤を判定する。可視腫瘍のTURBTという初回方針、TURBTの膀胱穿孔・感染性合併症、閉塞性腎障害の尿路減圧は、当時から現在まで正誤判定を変える改訂差を確認できない。",
+    "第113回A-027（2019年頃）と第118回C-036（2024年頃）は、可視乳頭状膀胱腫瘍にまずTURBTを行い病理で深達度を評価するという点で、EAU 2026年版と結論が一致する。図像は乳頭状・内腔突出を示すが、画像だけから排尿筋浸潤は断定しない。",
+    "第116回D-072（2022年頃）はTURBTの術式別合併症を問う問題で、EAU本文が膀胱穿孔を手技上の合併症として扱い、公開論文が経尿道的膀胱・前立腺手術後の感染性合併症を扱う。急性前立腺炎を含める正誤は、術式の解剖学的範囲と術後感染の臨床文脈に限定して記録する。",
+    "第117回C-056（2023年頃）は、NICE NG148の現行推奨と同様に、両側上部尿路閉塞を伴う急性腎障害では腎瘻またはステントによる緊急減圧を優先し、腎代替療法は難治性高K血症、アシドーシス、尿毒症性合併症、肺水腫等の全身適応で追加する。",
+    "第120回D-050（2026年頃）の設問本文・選択肢・別冊No.20画像は入力資料で確認でき、膀胱鏡で可視腫瘍を認めるため正答はTURBTである。ただしここでは、2026年版EAUの追跡間隔・BCG定義を反映できる範囲に限定し、画像から病理病期や最終治療を断定していない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "膀胱がん",
+      "url": "https://ganjoho.jp/public/cancer/bladder/index.html",
+      "publisher": "国立がん研究センター がん情報サービス",
+      "kind": "official",
+      "points": "膀胱癌の定義、主症状、尿路上皮癌、筋層非浸潤性・筋層浸潤性の分類を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "膀胱がん 検査",
+      "url": "https://ganjoho.jp/public/cancer/bladder/diagnosis.html",
+      "publisher": "国立がん研究センター がん情報サービス",
+      "kind": "official",
+      "points": "尿検査、尿細胞診、膀胱鏡、画像検査、TURBTによる確定診断を支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "膀胱がん 治療",
+      "url": "https://ganjoho.jp/public/cancer/bladder/treatment.html",
+      "publisher": "国立がん研究センター がん情報サービス",
+      "kind": "official",
+      "points": "TURBT後の膀胱内注入療法、BCG、リスク分類、膀胱全摘除術、筋層浸潤性膀胱癌の治療を支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "EAU Guidelines on Non-muscle-invasive Bladder Cancer",
+      "url": "https://uroweb.org/guidelines/non-muscle-invasive-bladder-cancer",
+      "publisher": "European Association of Urology",
+      "kind": "guideline",
+      "points": "Ta、T1、CISの病理学的定義、膀胱鏡所見、可視腫瘍に対するTURBT、陽性尿細胞診かつ膀胱鏡陰性時の生検、膀胱内治療、高リスク・超高リスク例、経過観察を支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Bladder Cancer Treatment (PDQ®)–Patient Version",
+      "url": "https://www.cancer.gov/types/bladder/patient/bladder-treatment-pdq",
+      "publisher": "National Cancer Institute",
+      "kind": "official",
+      "points": "膀胱内治療および膀胱全摘除術の一般的な位置づけを支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "EAU Guidelines on Non-muscle-invasive Bladder Cancer, 2026 full text recommendations",
+      "url": "https://uroweb.org/guidelines/non-muscle-invasive-bladder-cancer",
+      "publisher": "European Association of Urology",
+      "kind": "guideline",
+      "points": "2026年版の推奨として、TURBT後2〜6週以内の再TURBT、再TURBTの適応と排尿筋欠如の例外、BCGの絶対禁忌、術直後化学療法の24時間以内投与と膀胱穿孔・灌流を要する出血時の中止、リスク別膀胱鏡・尿細胞診監視を支持する。"
+    },
+    {
+      "id": "SRC7",
+      "title": "EAU Guidelines on Muscle-invasive and Metastatic Bladder Cancer",
+      "url": "https://uroweb.org/guidelines/muscle-invasive-and-metastatic-bladder-cancer",
+      "publisher": "European Association of Urology",
+      "kind": "guideline",
+      "points": "2026年版の筋層浸潤性膀胱癌ガイドラインとして、膀胱鏡の筋層浸潤予測の限界、TURBT病理による病期評価、T2〜T4a N0M0を中心とする根治的膀胱全摘除術の適応、BCG不応・超高リスクNMIBCとの区別、患者の健康状態・併存疾患を考慮することを支持する。"
+    },
+    {
+      "id": "SRC8",
+      "title": "EAU Guidelines on Upper Urinary Tract Urothelial Cell Carcinoma",
+      "url": "https://uroweb.org/guidelines/upper-urinary-tract-urothelial-cell-carcinoma",
+      "publisher": "European Association of Urology",
+      "kind": "guideline",
+      "points": "2026年版の上部尿路尿路上皮癌ガイドラインとして、腎尿管全摘除術後の膀胱内再発監視を、低リスク・高リスク、膀胱癌既往の有無、術式に応じて異なる膀胱鏡・尿細胞診間隔で行うことを支持する。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Tests and next steps for prostate cancer",
+      "url": "https://www.nhs.uk/conditions/prostate-cancer/tests-and-next-steps/",
+      "publisher": "NHS",
+      "kind": "official",
+      "points": "前立腺生検が前立腺組織を採取して癌細胞を確認する前立腺癌診断検査であることを支持する。"
+    },
+    {
+      "id": "SRC10",
+      "title": "Acute kidney injury: prevention, detection and management (NG148), Recommendations",
+      "url": "https://www.nice.org.uk/guidance/ng148/chapter/Recommendations",
+      "publisher": "National Institute for Health and Care Excellence",
+      "kind": "guideline",
+      "points": "両側上部尿路閉塞または閉塞性AKIでは腎瘻またはステントを診断後できるだけ早く、12時間以内に行うこと、ループ利尿薬を routine に用いないこと、腎代替療法は内科治療に反応しない高K血症・代謝性アシドーシス・尿毒症性合併症・体液過剰/肺水腫で検討し、単独の尿素・Cr・K値で決めないことを支持する。"
+    },
+    {
+      "id": "SRC11",
+      "title": "EAU Guidelines on Muscle-invasive and Metastatic Bladder Cancer, Disease management chapter",
+      "url": "https://uroweb.org/guidelines/muscle-invasive-and-metastatic-bladder-cancer/chapter/disease-management",
+      "publisher": "European Association of Urology",
+      "kind": "guideline",
+      "points": "根治的膀胱全摘のT2〜T4a N0M0を中心とする適応、BCG-refractory/relapsing/unresponsive NMIBCや超高リスク例との区別、患者の健康状態・併存疾患を含む選択、膀胱温存集学的治療の位置づけを支持する。"
+    },
+    {
+      "id": "SRC12",
+      "title": "EAU Guidelines on Non-muscle-invasive Bladder Cancer, Follow-up of patients with NMIBC",
+      "url": "https://uroweb.org/guidelines/non-muscle-invasive-bladder-cancer/chapter/followup-of-patients-with-nmibc",
+      "publisher": "European Association of Urology",
+      "kind": "guideline",
+      "points": "低リスクの術後3か月・12か月起点と5年間の年1回、中間リスクの3か月後6か月ごと2年間とその後年1回、高リスク・超高リスクの尿細胞診併用3か月間隔、5年以後の生涯年1回監視を支持する。"
+    },
+    {
+      "id": "SRC13",
+      "title": "TICE BCG (bacillus calmette-guerin) prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8c4e6b0e-1dce-4a1c-9c59-6e3a3c0e3d8b",
+      "publisher": "U.S. National Library of Medicine, DailyMed",
+      "kind": "official",
+      "points": "BCG製剤の添付文書上の結核、免疫抑制、感染症、過敏症等に関する製品固有の禁忌・警告を確認するための直接情報源。製剤・地域により条件が異なるため、採用製剤の添付文書を優先する。"
+    },
+    {
+      "id": "SRC14",
+      "title": "Prevalence and predictive factors of complicated urinary tract infections post bladder and prostate transurethral resections",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40569461/",
+      "publisher": "PubMed-indexed peer-reviewed study",
+      "kind": "peer_reviewed",
+      "points": "膀胱・前立腺の経尿道的切除後に複雑性尿路感染が生じ得ることを支持し、TURBT後感染性合併症の根拠とする。急性前立腺炎への適用は、前立腺部を通過する経尿道操作と術後感染という範囲に限定する。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（公開情報源を実取得・確認した出典つき文単位データ）"
+}

@@ -1,0 +1,231 @@
+{
+  "conceptId": "growth-hormone-and-nutritional-state",
+  "nameJa": "成長ホルモンと栄養状態",
+  "nameEn": "Growth Hormone and Nutritional State",
+  "questionIds": [
+    "medical-114-E-021"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "食事と血中ホルモン濃度",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "健常成人ではGHはパルス状に分泌され、食事、絶食、睡眠、運動、年齢、体組成などにより変動する。したがって単回採血のGH濃度は、栄養状態と採血時刻の影響を強く受ける。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "健常成人では、糖質を含む一般的な食事または経口ブドウ糖負荷後の初期から数時間の観察で、食前値または負荷前値に比べて血中GH分泌が一過性に抑制される。ただしGHはパルス状に分泌されるため、任意の単回採血で必ず低下することを意味しない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "栄養状態によるGH調節",
+      "statements": [
+        {
+          "id": "C3",
+          "text": "健常成人男性6名を対象とした研究では、5日間絶食の1日目および5日目に、摂食時と比べてGHパルス頻度、最大振幅、24時間積算GH濃度が増加し、1日目から5日目にかけて血中ソマトメジンC（IGF-1）が低下した。したがって、本文のGH増加とIGF-1低下は、少なくともこの5日間絶食条件で確認された所見であり、一晩の絶食に同じ程度に一般化できるとは限らない。栄養不足に伴うインスリン低下と肝臓のGH抵抗性が、IGF-1による負のフィードバックを弱めることが機序の一部である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "絶食時に増加したGHは脂肪分解を促進し、脂質をエネルギー基質として利用することで、糖新生と蛋白節約に寄与する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "食後は血糖、インクレチン、インスリンが上昇し、糖質を含む食事では高血糖の作用などを介してGH分泌が抑制される。食事内容により反応は異なり、蛋白・アミノ酸摂取はGHを刺激し得るため、すべての食事が同じ程度にGHを低下させるわけではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "各選択肢の食後変化",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "インスリンは、食後に吸収されたブドウ糖とインクレチン刺激に反応して膵β細胞から分泌され、通常は食後に血中濃度が上昇する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "血中グルコースは、糖質を含む食事後の初期には小腸からの吸収により食前値から上昇し、その後インスリン作用などによりピークから低下して基礎値へ戻る。したがって、設問の食後初期反応と食前値との比較では、血中グルコースは低下する項目ではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "トリグリセリドは、食事由来脂質がカイロミクロンとして血中に現れるため、食後は時間をおいて上昇する。上昇は血糖・インスリンより遅れることが多い。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "健常者では、食前・絶食時と食後で遊離サイロキシン（FT4）に有意な急性差を認めない報告があり、食事により低下する代表的な血中成分ではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "以上より、健常成人に糖質を含む食事または経口ブドウ糖負荷を行い、食前値または負荷前値と食後初期から数時間の値を比較した場合、血中濃度が一過性に低下する選択肢はGHである。ただし、単回採血のGH値はパルス状分泌のため採血時刻に依存する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC5",
+            "SRC6",
+            "SRC7"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "インスリン",
+      "points": "GHとは逆に、食後の血糖・インクレチン上昇によりインスリン分泌は増加する。",
+      "sourceIds": [
+        "SRC3",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "グルコース",
+      "points": "糖質を含む食事後の初期には血中グルコースが食前値から上昇し、その後インスリン作用でピークから低下して基礎値に戻る。したがって、設問の初期反応では低下とは判定しない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "トリグリセリド",
+      "points": "食後は脂質吸収とカイロミクロン出現によりトリグリセリドが遅れて上昇する。食事内容や脂質量により上昇の程度は異なる。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "遊離サイロキシン（FT4）",
+      "points": "FT4はGHのように食後初期に明瞭に低下する項目ではなく、健常者の検討では絶食時・食後で有意差を認めなかった。",
+      "sourceIds": [
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "食事内容の違い",
+      "points": "「食事でGH低下」は糖質を含む一般的な食事または経口ブドウ糖負荷を前提とし、食前値または負荷前値との比較および食後初期から数時間の観察として解釈する。蛋白質やアミノ酸はGHを刺激し得るため、食事成分を無視して一律に解釈しない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3",
+        "SRC7"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第114回の出題時期（2020年頃）には、健常成人の経口ブドウ糖負荷後にGH分泌が抑制されること、絶食でGH分泌が増強されることは既に標準的な生理学的理解であった。経口ブドウ糖負荷後の健常者のGH抑制は2003年の一次研究でも確認されている（SRC7）。",
+    "2026年時点で、本問のような糖質を含む食事または経口ブドウ糖負荷に対するGHの急性抑制、ならびに絶食時のGH増加という生理学的方向性を変更する根拠は、今回確認した資料の範囲では認めなかった。ただし、Endotextの最新版本文は取得時にNCBI側のアクセス制限により全文確認できなかったため、2026年時点の文献を網羅したという主張はしない。GH・IGF-1測定法、基準値、負荷試験の判定閾値は測定系やガイドライン版に依存するため、本問の食後方向性の判定に診断用カットオフを適用してはならない。",
+    "絶食研究SRC2は健常成人男性6名の5日間絶食を扱っており、GHパルス増加とIGF-1低下を一晩絶食や全対象集団へそのまま一般化しない。食後のトリグリセリド上昇は脂質量・食事組成・採血時刻に依存し、FT4も測定法や採血条件の影響を受け得る。本問では健常成人の一般的な急性食後変化として解釈した。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Normal Physiology of Growth Hormone in Normal Adults",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK279056/",
+      "publisher": "Endotext, NCBI Bookshelf / National Library of Medicine",
+      "kind": "review",
+      "points": "GHのパルス状分泌、食事・絶食による調節、栄養状態に応じたGHとIGF-1の代謝作用、糖質・高血糖によるGH抑制を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Fasting enhances growth hormone secretion and amplifies the complex rhythms of growth hormone secretion in man",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3127426/",
+      "publisher": "Journal of Clinical Investigation / PubMed",
+      "kind": "primary",
+      "points": "健常成人男性6名の5日間絶食で、GHパルス頻度、最大振幅、24時間積算GH濃度が摂食時より増加し、1日目から5日目に血中ソマトメジンC（IGF-1）が低下したことを支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "血液検査③食事の影響を受ける検査",
+      "url": "https://jaclap.org/guests/guests-2881/",
+      "publisher": "一般社団法人日本臨床検査専門医会",
+      "kind": "society",
+      "points": "食後に血糖、インスリン、トリグリセリドが上昇すること、食後血糖上昇に応じてインスリンが分泌されることを支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Oral Glucose Mobilizes Triglyceride Stores From the Human Intestine",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6357697/",
+      "publisher": "Journal of Lipid Research / PubMed Central",
+      "kind": "primary",
+      "points": "健常者で食後にインスリンが上昇し、トリグリセリドが食後ピークへ上昇する時間経過を支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Complex physiology and clinical implications of time-restricted eating",
+      "url": "https://journals.physiology.org/doi/full/10.1152/physrev.00006.2022",
+      "publisher": "Physiological Reviews",
+      "kind": "review",
+      "points": "混合食後の血糖・インスリン上昇、食後血糖の時間経過、食後トリグリセリド上昇が遅れることを支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Does Time of Sampling or Food Intake Alter Thyroid Function Test?",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5434716/",
+      "publisher": "Journal of Clinical and Diagnostic Research / PubMed Central",
+      "kind": "primary",
+      "points": "健常者のFT4について、絶食時、延長絶食時、食後で有意差を認めなかった検討を支持する。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Three-hour spontaneous GH secretion profile is as reliable as oral glucose tolerance test for the diagnosis of acromegaly",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12739738/",
+      "publisher": "Journal of Endocrinological Investigation / PubMed",
+      "kind": "primary",
+      "points": "健常者82名を対象とした研究で、75g経口ブドウ糖負荷中にGH分泌の抑制がみられ、正常者では3時間以内にGH nadirが得られたことを支持する。2003年発表。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（公開情報源をシェルで再取得・確認。人間による十分な検証は未実施）"
+}

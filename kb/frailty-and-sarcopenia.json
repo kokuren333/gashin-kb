@@ -1,0 +1,624 @@
+{
+  "conceptId": "frailty-and-sarcopenia",
+  "nameJa": "フレイル・サルコペニア・ロコモティブシンドローム",
+  "nameEn": "Frailty, Sarcopenia, and Locomotive Syndrome",
+  "questionIds": [
+    "medical-112-C-028",
+    "medical-112-C-054",
+    "medical-113-F-027",
+    "medical-114-C-039",
+    "medical-116-F-033",
+    "medical-120-C-044"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "フレイルの定義",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "フレイルは、加齢に伴う予備能力の低下により、ストレスに対する回復力が低下し、要介護状態や死亡に至る危険が高くなった状態である。身体的問題だけでなく、認知・心理面および社会面を含む多面的概念であり、適切な介入により改善し得る。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "身体的フレイルの代表的評価項目は、意図しない体重減少、疲労感、身体活動量低下、通常歩行速度低下、握力低下である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC13"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "身体的フレイルの評価",
+      "statements": [
+        {
+          "id": "C3",
+          "text": "FriedらのCHS基準では、体重減少、主観的疲労感、日常生活活動量低下、歩行速度低下、握力低下の5項目のうち3項目以上をフレイル、1～2項目をプレフレイルとする。睡眠時間の短縮や日中の眠気は、この5項目そのものではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4",
+            "SRC14"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "2020年改訂日本版J-CHS基準では、体重減少は6か月で2 kg以上の意図しない減少、握力低下は男性28 kg未満・女性18 kg未満、通常歩行速度低下は1.0 m/秒未満である。疲労感は「ここ2週間、わけもなく疲れたような感じがする」と回答した場合、身体活動低下は「軽い運動・体操」または「定期的な運動・スポーツ」のいずれも行っていない場合を該当とする。5項目中0項目はロバスト、1～2項目はプレフレイル、3項目以上はフレイルと判定する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC13",
+            "SRC15"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "75歳女性で疲れやすさ、歩行速度低下、半年間で3 kgの体重減少、握力右14 kg・左11 kgがある場合、体重減少と握力低下は改訂J-CHSの数値・条件を満たすが、歩行速度低下は実測値、体重減少は意図しない減少か、疲労感は規定の2週間の質問条件を満たすかを確認しないと該当とは確定できない。日中の眠気は、J-CHSの身体的フレイル評価項目ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC13",
+            "SRC15"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "definition",
+      "title": "サルコペニアの定義と診断",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "サルコペニアは、主として高齢期にみられる骨格筋量の低下に、筋力低下または身体機能低下を伴う病態である。一次性は加齢によるもの、二次性は疾患、低栄養、不活動、侵襲などによるものを含む。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "AWGS2019はアジア人、とくにアジアの高齢者を対象とするコンセンサス基準である。地域・プライマリケアでは、症例抽出後に握力または5回椅子立ち上がり試験を評価し、低筋力または低身体機能があればサルコペニア疑いとして筋量を測定する。病院では握力または5回椅子立ち上がり試験を先に評価し、低筋力または低身体機能があれば筋量を測定する。施設の測定機器の有無だけでなく、地域・プライマリケア用または病院用の経路を対象と状況に応じて選択する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "AWGS2019の低握力は男性28 kg未満・女性18 kg未満、低身体機能は通常歩行速度1.0 m/秒未満、5回椅子立ち上がり試験12秒以上、またはSPPB 9点以下のいずれかで判定する。測定条件と採用する検査を明示する必要がある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "AWGS2019の低筋量は、DXAで男性7.0 kg/m²未満・女性5.4 kg/m²未満、BIAで男性7.0 kg/m²未満・女性5.7 kg/m²未満を用いる。測定法別・性別の閾値であり、測定機器や集団が異なる場合に自動的に置き換えてはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "AWGS2019では、低筋力または低身体機能のみでは確定診断にならず、低筋量を組み合わせてサルコペニアと診断する。低筋量・低筋力・低身体機能の3要素すべてが低下している場合は重症サルコペニアとする。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "DXAまたはBIAによる筋肉量測定ができない施設でも、症例抽出、握力、5回椅子立ち上がり試験によりサルコペニア疑いを抽出できるが、AWGS2019に基づく確定診断には筋肉量評価を含めた基準の適用が必要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "廃用、不活動、低栄養、フレイル、慢性疾患、侵襲はサルコペニアと関連し、脊椎椎体骨折者ではサルコペニアの有病率が高いとされる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC11"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "definition",
+      "title": "ロコモティブシンドローム",
+      "statements": [
+        {
+          "id": "C13",
+          "text": "ロコモティブシンドロームは、骨、関節、筋肉などの運動器の障害により、立つ・歩くなどの移動機能が低下した状態であり、要介護状態またはそのリスクが高い状態を含む。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "ロコモの評価には立ち上がりテスト、2ステップテスト、ロコモ25を用いる。各テストのうち最も進行した判定を採用し、ロコモ度1、2、3に分類する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9",
+            "SRC16"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "脊椎圧迫骨折後は、疼痛、活動量低下、廃用、筋力低下、転倒再発などを介して移動機能が低下し得るため、ロコモ、サルコペニア、フレイルを横断的に評価する必要がある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "身体機能低下と廃用",
+      "statements": [
+        {
+          "id": "C16",
+          "text": "高齢者が骨折後に長期臥床すると、活動量低下から筋力・身体機能が低下し、歩行障害や転倒を生じる悪循環に陥りやすい。早期離床・リハビリテーションを行う場合は、骨折の安定性、神経症状、疼痛、荷重・活動制限、全身状態を事前に確認し、急性椎体骨折が不安定、神経症状がある、疼痛が制御できない、または主治医が荷重・離床を制限している場合は、立ち上がり試験や歩行訓練を見合わせるか、主治医・リハビリテーション担当者の指示下で行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC17",
+            "SRC18"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "身体機能低下は、基本ADLが保たれている段階でも存在し得る。握力低下や歩行速度低下があり、Barthel指数、IADL、MMSE、GDSが保たれている場合は、ADL低下、認知機能低下、抑うつよりも身体機能低下が主要な所見となる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC10",
+            "SRC19"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "第112回C-054の症例では、Barthel指数100点、IADL 8点、MMSE 27点、GDS 2点は、それぞれ基本ADL、手段的ADL、認知機能、抑うつの大きな低下を示さない所見として読む。一方、低握力・低歩行速度は身体機能低下の所見であり、同居やIADL良好だけでは社会的支援が十分とは判定できない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10",
+            "SRC19"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "予防・介入",
+      "statements": [
+        {
+          "id": "C19",
+          "text": "高齢者の介護予防では、フレイル、サルコペニア、ロコモティブシンドロームを早期に発見し、運動、栄養、疾病管理、転倒予防、社会参加を組み合わせて介入することが重要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC5",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "サルコペニアでは、レジスタンストレーニングを含む運動介入により筋力や歩行速度の改善が期待される。運動と栄養療法を組み合わせた包括的介入は推奨されるが、2017年版ガイドラインでは長期アウトカム改善のエビデンスは限定的である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "2017年版サルコペニア診療ガイドラインでは、サルコペニア予防として適正体重1 kg当たり1日1.0 g以上のたんぱく質摂取が示されているが、これは主として高齢者の予防に関する記載であり、既存サルコペニアの治療目標や、保存期CKD・維持透析患者へ一律に適用する推奨ではない。腎機能、透析の有無、併存疾患、栄養状態を個別に確認する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC20"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "サルコペニアに対して、2017年版ガイドラインでは承認された薬物療法はなく、運動・栄養介入が中心である。この記載は2017年版の刊行時点の国内承認状況に限定され、現在の全疾患・全地域の薬事承認を意味しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC21"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "対象問題への適用",
+      "statements": [
+        {
+          "id": "C23",
+          "text": "腰椎圧迫骨折後の生活指導では、ロコモ、サルコペニア、廃用症候群、フレイルはいずれも移動能力、転倒、要介護化に関連するため考慮すべきである。むずむず脚症候群は、安静時に悪化し運動で軽快する下肢の不快感・運動欲求を特徴とする睡眠関連疾患であり、骨折後の介護予防を構成する主要概念ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC5",
+            "SRC8",
+            "SRC22"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "腰椎圧迫骨折後、安静臥床を続け、退院後にふらつき、握力14 kg、通常歩行速度0.7 m/秒を示す84歳女性では、ADL、IADL、認知機能、抑うつは比較的保たれている一方、身体機能低下が明らかである。ただし、骨折の安定性、疼痛、神経症状、荷重制限を確認せずに立ち上がり試験や歩行訓練を行ってはならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC4",
+            "SRC17",
+            "SRC18"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "透析中の82歳男性で、歩行速度低下、横断歩道を渡りきれない、階段昇降困難、外出制限、体重減少、下肢筋力低下を認める場合、サルコペニアは歩行困難の重要な候補だが、筋量、握力、定量的身体機能が提示されなければ原因を確定できない。透析患者でBIAを用いる場合は体液量や測定時点が筋量推定に影響し得るため、測定条件を記録し、必要に応じて別法や反復測定を検討する。高尿酸血症や高リン血症は、AWGSのサルコペニア診断項目ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC11",
+            "SRC23"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prognosis",
+      "title": "予後と関連病態",
+      "statements": [
+        {
+          "id": "C26",
+          "text": "フレイル、サルコペニア、ロコモはいずれも転倒、歩行障害、要介護化と関連し、相互に重なり得るが、同一概念ではない。フレイルは全人的な予備能力低下、サルコペニアは骨格筋量・筋力・身体機能の病態、ロコモは運動器障害による移動機能低下を主に表す。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC5",
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "definition",
+      "title": "AWGS2025と版の扱い",
+      "statements": [
+        {
+          "id": "C27",
+          "text": "AWGS2025は、AWGS2019とは異なる新しいアジア人向けコンセンサス更新であり、50～64歳にも年齢層別の筋健康評価基準を設け、サルコペニアの確定診断では低筋量と低筋力の併存を求め、身体機能を主としてアウトカム指標として位置づける。したがって、AWGS2019の診断閾値・経路をAWGS2025の基準として記載してはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC24"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "むずむず脚症候群",
+      "points": "むずむず脚症候群は主に安静時に下肢の不快感と運動欲求を生じ、運動で一時的に軽快する睡眠関連疾患であり、フレイルの身体的評価項目、サルコペニア診断基準、ロコモの主要概念には含まれない。",
+      "sourceIds": [
+        "SRC6",
+        "SRC11",
+        "SRC22"
+      ]
+    },
+    {
+      "topic": "睡眠時間短縮・日中の眠気",
+      "points": "睡眠時間の短縮および日中の眠気は、身体的フレイルのJ-CHS評価項目ではない。疲労感は評価項目だが、眠気とは区別する。",
+      "sourceIds": [
+        "SRC13",
+        "SRC15"
+      ]
+    },
+    {
+      "topic": "ADL低下",
+      "points": "ADLは生活機能の結果を評価する指標であり、身体的フレイルの5項目そのものではない。ADLが保たれていても、握力低下や歩行速度低下により身体的フレイルまたはサルコペニアを認め得る。",
+      "sourceIds": [
+        "SRC3",
+        "SRC10",
+        "SRC19"
+      ]
+    },
+    {
+      "topic": "抑うつ状態・認知機能低下",
+      "points": "抑うつや認知機能低下はフレイルの心理・認知面に関与し得るが、J-CHSの身体的フレイル5項目ではない。GDSやMMSEが保たれていても身体的フレイルは否定できない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3",
+        "SRC10"
+      ]
+    },
+    {
+      "topic": "社会的支援不足",
+      "points": "独居、孤立、社会的支援不足は社会的フレイルの要因となり得るが、身体的フレイルの診断項目ではない。夫との同居やIADL良好でも社会的支援の充足を判定できず、身体機能低下も生じ得る。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC10"
+      ]
+    },
+    {
+      "topic": "廃用症候群",
+      "points": "廃用症候群は安静・不活動に伴う全身の機能低下であり、サルコペニアを合併しやすい。脊椎圧迫骨折後の長期臥床では、廃用、サルコペニア、フレイル、ロコモを併せて評価する。",
+      "sourceIds": [
+        "SRC5",
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "腎性貧血",
+      "points": "腎性貧血は透析患者の運動耐容能低下や倦怠感に関与し得るが、サルコペニアの診断項目ではない。歩行速度低下、体重減少、筋力低下を認める場合は、貧血の有無とは別にサルコペニアを評価する。",
+      "sourceIds": [
+        "SRC5",
+        "SRC11"
+      ]
+    },
+    {
+      "topic": "高尿酸血症・高リン血症",
+      "points": "高尿酸血症および高リン血症は透析患者の代謝異常として管理対象となり得るが、AWGSのサルコペニア診断項目ではない。これらの検査値だけでは歩行困難の主因をサルコペニアから置き換えられない。",
+      "sourceIds": [
+        "SRC5",
+        "SRC11"
+      ]
+    },
+    {
+      "topic": "閉塞性動脈硬化症",
+      "points": "閉塞性動脈硬化症では間欠性跛行、脈拍低下、皮膚・虚血所見などを評価する。足背動脈が左右差なく触知されても下肢動脈疾患を完全には除外できないため、症状があればABI等を含む血管評価を検討する。神経診察にも異常がなく、筋力低下・体重減少・歩行速度低下が前景にある場合は、サルコペニアも鑑別に置く。",
+      "sourceIds": [
+        "SRC11",
+        "SRC25"
+      ]
+    },
+    {
+      "topic": "トキシドローム・アナフィラキシー",
+      "points": "トキシドロームとアナフィラキシーは急性中毒・急性アレルギー反応に関する救急病態であり、高齢者の介護予防で評価するフレイル、サルコペニア、ロコモとは異なる領域である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5",
+        "SRC8"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第111回は2017年2月、第112回は2018年2月、第113回は2019年2月、第114回は2020年2月、第116回は2022年2月、第120回は2026年2月に実施された。第112回C-054の0.8 m/秒は設問が提示した基準であり、J-CHSまたはAWGS2019の1.0 m/秒基準と混同しない。",
+    "第112回・第113回では2020年改訂J-CHS公表前であり、旧J-CHSまたはFried/CHS基準を前提とした出題時点の解釈が必要である。第114回は2020年2月実施で、改訂J-CHSの公表時期と近接しているため、設問が提示する基準を優先し、後年の基準を遡及適用しない。第116回は改訂J-CHS公表後だが、数値判定を問う設問でなければ、症状の記載だけから全項目の該当を確定しない。",
+    "AWGS2019は2019年に公表され、国際誌での刊行時期は第114回試験の実施時期に近い。第114回の設問を一律にAWGS2019以前の旧基準として扱うことはできないが、実際の正誤判定は設問中に提示された基準と出題時点の教育内容を優先する。AWGS2019では男性握力基準が26 kg未満から28 kg未満へ、歩行速度基準が0.8 m/秒未満から1.0 m/秒未満へ変更された。",
+    "AWGS2025は第120回試験前の2025年に公表されたが、第120回C-044は身体的フレイルの評価項目を問う設問であり、AWGS2025のサルコペニア診断変更は正答に影響しない。ここ中のAWGS2019型の閾値・経路はAWGS2019版として明示し、AWGS2025の基準と混同しない。",
+    "ロコモは2007年に日本整形外科学会が提唱され、2015年にロコモ度1・2の判定基準が示され、2020年前後以降はロコモ度3を含む評価が普及した。ロコモティブシンドローム診療ガイド2021および日本整形外科学会公式判定資料を現行の国内資料として参照する。",
+    "サルコペニア診療ガイドライン2017年版の公開ステートメントを確認できたが、2026年12月時点で同学会の最新版本文全体を公開ページから取得できたとは限らない。運動・栄養・薬物療法に関する2017年版の記述は同版の刊行時点に限定する。2025年の栄養管理ガイドラインは、サルコペニア一般の治療目標ではなく、対象集団・病態別の栄養管理として照合する必要がある。",
+    "用量、禁忌、個別疾患の治療閾値は、ガイドライン級の確認がない事項を記載しない。脊椎椎体骨折後の離床・立ち上がり試験は、骨折安定性、神経症状、疼痛、荷重制限を確認したうえで実施する。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "高齢者の虚弱（「フレイル」）について",
+      "url": "https://www.jpn-geriat-soc.or.jp/info/topics/pdf/20140513_01_01.pdf",
+      "publisher": "日本老年医学会",
+      "kind": "society",
+      "points": "フレイルの定義、多面的概念、介入により改善し得ること、身体・心理・社会面の関連。"
+    },
+    {
+      "id": "SRC2",
+      "title": "フレイル診療ガイド",
+      "url": "https://jssf.umin.jp/clinical_guide.html",
+      "publisher": "日本サルコペニア・フレイル学会",
+      "kind": "guideline",
+      "points": "フレイルの概念、サルコペニアとの関連、評価・介入の考え方。"
+    },
+    {
+      "id": "SRC3",
+      "title": "フレイルの診断",
+      "url": "https://www.tyojyu.or.jp/NET/byouki/frailty/shindan.html",
+      "publisher": "国立長寿医療研究センター・健康長寿ネット",
+      "kind": "official",
+      "points": "Fried/CHS基準、改訂J-CHS基準、体重減少・握力・疲労感・歩行速度・身体活動の基準。"
+    },
+    {
+      "id": "SRC4",
+      "title": "高齢者のフレイルのスクリーニング",
+      "url": "https://www.mhlw.go.jp/content/12600000/001450451.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "高齢者フレイルの主要スクリーニング項目。"
+    },
+    {
+      "id": "SRC5",
+      "title": "サルコペニア診療ガイドライン2017年版のCQとステートメント",
+      "url": "https://www.jasf.jp/contents/guidelines.html",
+      "publisher": "日本サルコペニア・フレイル学会",
+      "kind": "guideline",
+      "points": "サルコペニアの定義、低栄養・不活動・フレイル・廃用との関連、運動・栄養介入、薬物療法の位置づけ。"
+    },
+    {
+      "id": "SRC6",
+      "title": "サルコペニア診断基準の改訂（AWGS2019発表）",
+      "url": "https://www.jasf.jp/pdf/revision_20191111.pdf",
+      "publisher": "日本サルコペニア・フレイル学会",
+      "kind": "society",
+      "points": "AWGS2019の国内公表資料。原著基準の補助資料として使用。"
+    },
+    {
+      "id": "SRC7",
+      "title": "サルコペニア診療ガイドライン2017年版",
+      "url": "https://www.mhlw.go.jp/content/10904750/001564254.pdf",
+      "publisher": "日本サルコペニア・フレイル学会・国立長寿医療研究センター",
+      "kind": "guideline",
+      "points": "2017年版サルコペニア診療ガイドライン本文。"
+    },
+    {
+      "id": "SRC8",
+      "title": "ロコモティブシンドローム（ロコモ）",
+      "url": "https://www.joa.or.jp/public/locomo/index.html",
+      "publisher": "日本整形外科学会",
+      "kind": "society",
+      "points": "ロコモの定義、運動器障害による移動機能低下、要介護リスクとの関係。"
+    },
+    {
+      "id": "SRC9",
+      "title": "ロコモ度判定方法",
+      "url": "https://locomo-joa.jp/check/judge",
+      "publisher": "日本整形外科学会公式ロコモ啓発サイト",
+      "kind": "society",
+      "points": "立ち上がりテスト、2ステップテスト、ロコモ25、ロコモ度1～3の判定。"
+    },
+    {
+      "id": "SRC10",
+      "title": "高齢者総合機能評価（CGA）に関する資料",
+      "url": "https://www.ncgg.go.jp/ri/lab/cgss/department/frailty/documents/chojutext_2020.pdf",
+      "publisher": "国立長寿医療研究センター",
+      "kind": "official",
+      "points": "ADL、IADL、認知機能、心理・社会面、フレイルおよびロコモの包括的評価。"
+    },
+    {
+      "id": "SRC11",
+      "title": "Asian Working Group for Sarcopenia: 2019 Consensus Update on Sarcopenia Diagnosis and Treatment",
+      "url": "https://www.sciencedirect.com/science/article/pii/S1525861019308722",
+      "publisher": "Asian Working Group for Sarcopenia",
+      "kind": "guideline",
+      "points": "AWGS2019の対象集団、地域・プライマリケア用および病院用経路、低握力・低身体機能・低筋量の閾値、重症サルコペニアの定義。"
+    },
+    {
+      "id": "SRC12",
+      "title": "2020年改訂 日本版CHS基準（J-CHS基準）",
+      "url": "https://www.ncgg.go.jp/ri/lab/cgss/department/frailty/documents/J-CHS2020_230427ver.pdf",
+      "publisher": "国立長寿医療研究センター",
+      "kind": "official",
+      "points": "2020年改訂J-CHSの5項目、質問文、陽性条件、0項目・1～2項目・3項目以上の判定区分。"
+    },
+    {
+      "id": "SRC13",
+      "title": "フレイル研究部・2020年改訂J-CHS基準の掲載ページ",
+      "url": "https://www.ncgg.go.jp/ri/lab/cgss/department/frailty/",
+      "publisher": "国立長寿医療研究センター",
+      "kind": "official",
+      "points": "改訂J-CHSの公表時期、基準資料、Satake and Arai 2020の書誌情報。"
+    },
+    {
+      "id": "SRC14",
+      "title": "Frailty in Older Adults: Evidence for a Phenotype",
+      "url": "https://doi.org/10.1093/gerona/56.3.M146",
+      "publisher": "Journal of Gerontology: Medical Sciences",
+      "kind": "primary",
+      "points": "Fried/CHS表現型の原著。体重減少、疲労、身体活動、歩行速度、握力の5項目と判定区分。"
+    },
+    {
+      "id": "SRC15",
+      "title": "Satake S, Arai H. The revised Japanese version of the Cardiovascular Health Study criteria (revised J-CHS criteria)",
+      "url": "https://doi.org/10.1111/ggi.13898",
+      "publisher": "Geriatrics & Gerontology International",
+      "kind": "primary",
+      "points": "2020年改訂J-CHSの公表原著。"
+    },
+    {
+      "id": "SRC16",
+      "title": "ロコモティブシンドローム診療ガイド2021",
+      "url": "https://www.joa.or.jp/publication/book/locomo_guideline2021.html",
+      "publisher": "日本整形外科学会",
+      "kind": "guideline",
+      "points": "ロコモの診療、評価、ロコモ度判定の版と適用範囲。"
+    },
+    {
+      "id": "SRC17",
+      "title": "脊椎椎体骨折の診療ガイドライン2021改訂第2版",
+      "url": "https://www.joa.or.jp/publication/book/spine_vertebral_fracture_guideline.html",
+      "publisher": "日本整形外科学会・日本脊椎脊髄病学会",
+      "kind": "guideline",
+      "points": "脊椎椎体骨折における病態評価、神経症状・疼痛・安定性・荷重制限を踏まえた治療およびリハビリテーションの適用。"
+    },
+    {
+      "id": "SRC18",
+      "title": "Clinical Practice Guideline for the Management of Osteoporosis and Spinal Fractures",
+      "url": "https://www.nogg.org.uk/full-guideline/section-6-management-vertebral-fractures",
+      "publisher": "National Osteoporosis Guideline Group",
+      "kind": "guideline",
+      "points": "椎体骨折後の疼痛、安定性、神経所見を踏まえた活動・リハビリテーションの条件。"
+    },
+    {
+      "id": "SRC19",
+      "title": "高齢者総合機能評価ガイドライン",
+      "url": "https://www.jpn-geriat-soc.or.jp/publications/other.html",
+      "publisher": "日本老年医学会",
+      "kind": "guideline",
+      "points": "Barthel指数、IADL、認知機能、抑うつ、社会面を身体機能と区別して評価する考え方。"
+    },
+    {
+      "id": "SRC20",
+      "title": "高齢者のサルコペニアに対する栄養療法に関するCQ・ステートメント（2017年版）",
+      "url": "https://jasf.jp/contents/guidelines.html",
+      "publisher": "日本サルコペニア・フレイル学会",
+      "kind": "guideline",
+      "points": "適正体重1 kg当たり1日1.0 g以上のたんぱく質摂取に関する2017年版の対象と限定。"
+    },
+    {
+      "id": "SRC21",
+      "title": "サルコペニア診療ガイドライン2017年版・薬物療法に関するCQ",
+      "url": "https://jasf.jp/contents/guidelines.html",
+      "publisher": "日本サルコペニア・フレイル学会",
+      "kind": "guideline",
+      "points": "2017年版刊行時点のサルコペニア薬物療法の位置づけ。"
+    },
+    {
+      "id": "SRC22",
+      "title": "Treatment of restless legs syndrome and periodic limb movement disorder: an American Academy of Sleep Medicine clinical practice guideline",
+      "url": "https://doi.org/10.5664/jcsm.11390",
+      "publisher": "Journal of Clinical Sleep Medicine",
+      "kind": "guideline",
+      "points": "むずむず脚症候群の診断概念と睡眠関連症状。"
+    },
+    {
+      "id": "SRC23",
+      "title": "Bioimpedance analysis in patients receiving hemodialysis: limitations related to fluid status",
+      "url": "https://doi.org/10.1093/ckj/sfad055",
+      "publisher": "Clinical Kidney Journal",
+      "kind": "primary",
+      "points": "血液透析患者におけるBIA筋量推定と体液量・測定時点の限界。"
+    },
+    {
+      "id": "SRC24",
+      "title": "A focus shift from sarcopenia to muscle health in the Asian Working Group for Sarcopenia 2025 Consensus Update",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41188603/",
+      "publisher": "Nature Aging",
+      "kind": "guideline",
+      "points": "AWGS2025の対象年齢、筋健康概念、低筋量・低筋力を用いる診断方針、身体機能のアウトカムとしての位置づけ。"
+    },
+    {
+      "id": "SRC25",
+      "title": "2024 AHA/ACC/Multisociety Guideline for the Management of Lower Extremity Peripheral Artery Disease",
+      "url": "https://doi.org/10.1161/CIR.0000000000001251",
+      "publisher": "American Heart Association/American College of Cardiology",
+      "kind": "guideline",
+      "points": "下肢末梢動脈疾患における間欠性跛行、脈拍、虚血所見、ABI等による評価。"
+    },
+    {
+      "id": "SRC26",
+      "title": "第111回～第120回医師国家試験の施行日程",
+      "url": "https://www.mhlw.go.jp/content/10803000/001674268.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "第111回から第120回までの試験実施年月日。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（公開一次情報を取得して確認。人間による十分な検証は未実施）"
+}

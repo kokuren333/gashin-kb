@@ -1,0 +1,551 @@
+{
+  "conceptId": "deep-vein-thrombosis-risk-diagnosis",
+  "nameJa": "深部静脈血栓症のリスク・診断",
+  "nameEn": "Deep Vein Thrombosis: Risk Factors and Diagnosis",
+  "questionIds": [
+    "medical-112-C-016",
+    "medical-117-A-010",
+    "medical-119-E-001",
+    "medical-119-E-027",
+    "medical-120-B-009"
+  ],
+  "sections": [
+    {
+      "type": "definition_pathophysiology",
+      "title": "定義・病態",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "深部静脈血栓症（DVT）は深部静脈内に血栓が形成される静脈血栓塞栓症（VTE）の一型で、肺血栓塞栓症（PTE）と併せて評価する。確定後は下大静脈・腸骨・大腿・膝窩静脈の中枢型と、下腿静脈のみの末梢型に分類する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "血栓形成はVirchowの三徴、すなわち静脈うっ滞（不動・圧迫）、血管内皮障害（手術・外傷・カテーテル）、凝固亢進（癌・妊娠・血栓性素因等）の組合せで説明される。単一因子より複数因子の重なりでリスクが高まる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "中枢型DVTは症状が重くPTE・再発・血栓後症候群のリスクが高いため原則抗凝固療法の適応となり、末梢型は無症候も多く再発も少ないため全例一律の抗凝固とは限らない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "誘因は一過性（手術・不動等）、誘因なし、持続性（癌等）に分けられ、この順に再発リスクが高くなる。誘因評価は抗凝固療法の継続期間決定に用いる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "DVTは無症候のこともあり、とくに下腿限局型の末梢型では無症状例が多い。症状がないことだけで除外できない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "risk_factors_acquired",
+      "title": "後天性・状況的リスク因子",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "活動性癌（治療中、6か月以内の治療、緩和治療を含む）はDVT用Wellsスコアの項目であり、担癌状態は代表的な持続性誘因である。化学療法薬やホルモン療法もリスクを上げうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "妊娠・分娩後は凝固亢進と子宮による静脈圧迫・うっ滞のためDVTリスクが上がる。妊娠は下肢DVTのリスクファクターとして選ぶ。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "エストロゲンを含む経口避妊薬やエストロゲン療法、タモキシフェン等のホルモン調節薬は凝固亢進を介してVTEリスクを上げる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "大手術・外傷、臥床安静3日以上、12週以内の全身・部分麻酔を伴う大手術、下肢固定・ギプス、完全・不全麻痺はWellsスコアにも入る一過性誘因である。人工膝関節置換術のような整形外科大手術は周術期VTE予防の対象となる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "長時間の不動（長時間移動・デスクワーク主体の生活等）、肥満、高齢（60歳以上）、VTE既往、静脈カテーテル、心不全、感染に伴う活動性低下と全身性炎症もリスク因子に挙げられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "う歯治療そのものはDVTの確立したリスクファクターではない。歯科処置は一過性の侵襲ではあるが、下肢静脈うっ滞・凝固亢進を来す大手術や不動とは同列に扱わない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "Helicobacter pylori感染は胃炎・潰瘍・胃癌等の原因だが、DVTの確立したリスクファクターではない。感染一般が炎症・不動を介してリスクとなりうることと、特定病原体の慢性感染を直接の因子とすることは区別する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "thrombophilia",
+      "title": "血栓性素因と出血性欠乏症の区別",
+      "statements": [
+        {
+          "id": "C13",
+          "text": "アンチトロンビン欠乏症は凝固抑制因子の欠乏による血栓性素因で、DVTの発症リスクとなる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "プロテインS欠乏症は活性化プロテインCの補因子であるプロテインSの欠乏により凝固抑制が弱まる血栓性素因で、DVTの発症リスクとなる。プロテインC欠乏症も同様である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "抗リン脂質抗体症候群、第V因子Leiden変異（活性化プロテインC抵抗性）、プロトロンビン遺伝子変異、高ホモシスチン血症なども血栓性素因に挙げられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "第XIII因子欠損症はフィブリン架橋形成の障害による出血性疾患であり、DVTリスクではない。凝固因子の欠乏は原則として出血傾向の方向に働く。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "フィブリノゲン欠乏症は血栓の材料であるフィブリンの前駆体不足による出血傾向であり、DVTリスクではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "プラスミノゲン活性化抑制因子1（PAI-1）欠損症では線溶が亢進して血栓が溶けやすくなり出血傾向を示すため、DVTリスクではない。逆にPAI-1過剰・線溶低下の方向が血栓性に働く。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms_differential_edema",
+      "title": "症状・浮腫の鑑別",
+      "statements": [
+        {
+          "id": "C19",
+          "text": "DVTの典型所見は片側肢の腫脹・浮腫、疼痛、色調変化、熱感、下腿の把握痛、深部静脈走行に沿った圧痛、腓腹部周径の左右差3cm超、症状側の圧痕性浮腫、表在静脈の側副血行路発達である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "片側の下腿浮腫をきたすことが多いのはDVTである。全身性原因による浮腫は原則として両側性・対称性に現れる点が判別点になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "肝硬変、うっ血性心不全、ネフローゼ症候群、橋本病による甲状腺機能低下症の浮腫は全身性の体液貯留・低アルブミン血症・粘液水腫によるもので、両側性が基本であり片側下腿浮腫の第一候補にはならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC6",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "下肢の冷感は動脈血流障害（末梢動脈疾患・急性動脈閉塞等）を示唆する所見であり、静脈うっ滞で腫脹・熱感・色調変化を示すDVTの組合せとしては誤りである。重症DVTの有痛性青股腫・静脈壊疽は稀な例外として区別する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "排尿障害は腰部脊柱管狭窄症（馬尾障害）、歩行障害は頸椎性脊髄症、腰背部痛は解離性大動脈瘤、膝関節腫脹は偽痛風（CPPD結晶沈着）でみられうる組合せであり、いずれも症候と疾患の対応として成立する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "DVTの臨床所見だけでは診断が難しく類似症状の疾患も多いため、検査前臨床的確率の推定とDダイマー、画像検査を組み合わせる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断手順",
+      "statements": [
+        {
+          "id": "C25",
+          "text": "診断の原則は、臨床所見から検査前臨床的確率（DVT用Wellsスコア等）を推定し、否定診断にDダイマーを用い、否定できない患者に確定診断として下肢静脈超音波検査を行うことである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "Dダイマーは陰性的中率が高く、検査前確率が低〜中程度で陰性ならほぼ否定できるが、陽性は癌・術後・炎症・妊娠・高齢等でも上がるため確定診断にはならない。陽性なら画像検査が必要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "下肢静脈超音波検査は低侵襲な確定診断の第一選択で、下腿まで含む全下肢静脈の検索が一般的であり、血栓性状から血栓年齢も推定できる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "造影CTは被曝と造影剤の侵襲からDVTでは第一選択ではないが、下大静脈・腸骨静脈など超音波で描出不十分な領域では優れた診断能を示し、超音波が施行できないときの代替となる。腎機能低下例では造影剤負担も考慮する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "PT-INRが正常であることはDVTを否定しない。凝固スクリーニング検査は血栓の存在診断には使えない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "足関節上腕血圧比（ABI）と下肢動脈造影は動脈狭窄・閉塞の評価であり、静脈血栓の診断検査ではない。腎シンチグラフィもDVT診断には用いない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC9"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "perioperative_case",
+      "title": "周術期・症例の読み方",
+      "statements": [
+        {
+          "id": "C31",
+          "text": "乳癌術後で抗癌治療中、肥満、デスクワーク主体、片側下肢の圧痕性浮腫、Dダイマー著明高値（基準1.0以下に対し9.0 μg/mL）がそろえば、人工膝関節置換術の術前評価の段階で既存DVTを強く疑い、手術前に下肢静脈超音波検査で確定診断を行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "クレアチニン2.0 mg/dLの腎機能低下がある症例では、造影CTより造影剤を使わない下肢静脈超音波検査が優先される。腹部単純CTでは静脈血栓の確定はできない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "既存DVTが疑われるまま人工膝関節置換術に進むと、術中・術後のPTEや血栓進展の危険があるため、術前評価でDVTの有無を確定し、抗凝固療法と手術時期を調整することが重要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "凝固抑制因子欠乏 vs 凝固因子欠乏",
+      "points": "アンチトロンビン・プロテインC/S欠乏はブレーキ不足で血栓性。第XIII因子・フィブリノゲン欠乏は血栓材料・架橋の不足で出血性。欠乏の方向を見る。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "PAI-1欠損 vs 線溶低下",
+      "points": "PAI-1欠損は線溶亢進で出血傾向。血栓性に働くのは線溶が抑えられる方向であり、名称の『抑制因子』に惑わされない。",
+      "sourceIds": [
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "妊娠・経口避妊薬 vs う歯治療・H. pylori感染",
+      "points": "妊娠とエストロゲン製剤は凝固亢進による確立した因子。う歯治療とH. pylori感染はDVT因子として確立していない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "担癌状態 vs 局所感染・慢性感染",
+      "points": "活動性癌とその治療は持続性誘因でWells項目。慢性感染の存在自体を同列の因子にしない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "片側浮腫 vs 両側浮腫",
+      "points": "片側下腿浮腫はDVTなど局所の静脈・リンパ障害を考える。肝硬変・心不全・ネフローゼ・甲状腺機能低下は両側性が基本。",
+      "sourceIds": [
+        "SRC2",
+        "SRC6",
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "DVTの熱感・腫脹 vs 動脈閉塞の冷感",
+      "points": "静脈うっ滞は腫脹・熱感・色調変化、動脈血流障害は冷感・蒼白・脈拍減弱。下肢冷感とDVTの組合せは誤り。",
+      "sourceIds": [
+        "SRC2",
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "Dダイマー陽性 vs 確定診断",
+      "points": "Dダイマーは否定診断に有用で陽性は非特異的。確定は下肢静脈超音波（必要時造影CT）による血栓描出。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "下肢静脈超音波 vs 造影CT",
+      "points": "超音波が低侵襲な第一選択。造影CTは腸骨・下大静脈など描出困難部や超音波不能時に用い、腎機能低下では造影剤負担を避ける。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "静脈検査 vs 動脈検査（ABI・動脈造影）",
+      "points": "ABIと下肢動脈造影は動脈狭窄・閉塞の評価。静脈血栓の有無は判定できない。",
+      "sourceIds": [
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "中枢型DVT vs 末梢型DVT",
+      "points": "中枢型（下大静脈〜膝窩）はPTE・再発・血栓後症候群リスクが高く原則抗凝固。末梢型（下腿のみ）は無症候も多く経過観察が妥当な例もある。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "一過性誘因 vs 持続性誘因",
+      "points": "手術・不動など一過性は誘因消失で再発リスク低下。癌など持続性は再発リスクが高く抗凝固期間が長くなる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "Wellsスコア高確率 vs 低確率",
+      "points": "高確率（3分類で3点以上）は画像診断へ。低〜中確率でDダイマー陰性なら陰性的中率96〜99％でほぼ否定できる。",
+      "sourceIds": [
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "術前スクリーニング vs 症候性DVTの診断",
+      "points": "無症候の周術期予防と、片側浮腫・Dダイマー高値を伴う既存DVTの確定診断は別問題。後者は手術前に超音波で確定する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "PT-INR正常 vs DVT否定",
+      "points": "PT-INRは凝固スクリーニングであり正常でも血栓は否定できない。Dダイマーと画像で評価する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第112回（2018年）時点では日本循環器学会『肺血栓塞栓症および深部静脈血栓症の診断・治療・予防に関するガイドライン（2017年改訂版）』が骨格であり、アンチトロンビン・プロテインS欠乏を血栓性素因とする判別は現行と共通する。",
+    "第117回（2023年）でも2017年改訂版が現行であり、妊娠・担癌・経口避妊薬をリスクファクターとする読み方は変わっていない。静脈血栓塞栓症予防の周術期評価は日本麻酔科学会等の周術期ガイドラインでも扱われてきた。",
+    "第119回（2025年）は2025年改訂版ガイドライン（日本循環器学会／日本肺高血圧・肺循環学会、2025年3月29日発行）の公表時期に重なる。重症度と誘因の評価が明確化されたが、臨床的確率→Dダイマー→下肢静脈超音波という診断手順と、片側浮腫・熱感という症候の読み方は従来と共通する。",
+    "第120回（2026年）時点では2025年改訂版が現行であり、中枢型／末梢型分類、誘因による再発リスク分類が明示されている。片側下腿浮腫をDVTに結びつける判別は不変である。",
+    "Dダイマーの基準値は測定法により異なるため、症例では示された基準（1.0 μg/mL以下）と実測値（9.0 μg/mL）の対比で読む。年齢調整カットオフは主にPTE診断で議論される考え方であり、本概念の症例判別には用いない。",
+    "DOACの普及など治療面の変化は本概念のリスク・診断の判別には影響しない。血栓性素因と出血性欠乏症の方向の区別、動脈所見（冷感）と静脈所見（腫脹・熱感）の区別は全期間を通じて不変である。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "2025年改訂版 肺血栓塞栓症・深部静脈血栓症および肺高血圧症に関するガイドライン",
+      "url": "https://www.j-circ.or.jp/cms/wp-content/uploads/2025/03/JCS2025_Tamura.pdf",
+      "publisher": "日本循環器学会／日本肺高血圧・肺循環学会",
+      "kind": "guideline",
+      "points": "VTEの定義・危険因子、診断フローチャート、中枢型／末梢型分類、誘因評価、がん関連VTE、周術期予防。既存KB（wave7）で全文fetch確認済み、SRC2の引用でも存在確認"
+    },
+    {
+      "id": "SRC2",
+      "title": "Diagnosis of venous thromboembolism: 2025 Guideline on the Management of Pulmonary Thromboembolism, Deep Venous Thrombosis, and Pulmonary Hypertension",
+      "url": "https://www.jstage.jst.go.jp/article/jjsth/36/6/36_2025_JJTH_36_6_737-743/_html/-char/en",
+      "publisher": "日本血栓止血学会誌（J-STAGE）",
+      "kind": "society",
+      "points": "DVT診断手順（臨床的確率→Dダイマー否定→下肢静脈超音波で確定）、片側腫脹・浮腫・疼痛・色調変化・熱感、Wellsスコア項目（活動性癌・下肢固定・臥床3日以上／12週以内大手術・圧痕性浮腫等）と陰性的中率、造影CTの位置づけ、中枢型／末梢型、誘因と再発リスク。全文fetch確認"
+    },
+    {
+      "id": "SRC3",
+      "title": "深部静脈血栓症および肺塞栓症の危険因子",
+      "url": "https://www.msdmanuals.com/ja-jp/professional/multimedia/table/深部静脈血栓症および肺塞栓症の危険因子",
+      "publisher": "MSDマニュアル プロフェッショナル版",
+      "kind": "reference",
+      "points": "危険因子一覧：がん・化学療法、経口避妊薬を含む外因性エストロゲン／プロゲスチン、タモキシフェン、妊娠／分娩後、肥満、心不全、長時間不動、外傷／手術、血栓性素因（アンチトロンビン欠乏症、プロテインC／S欠乏症、抗リン脂質抗体症候群等）。fetch確認"
+    },
+    {
+      "id": "SRC4",
+      "title": "Acute Pulmonary Embolism",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK560551/",
+      "publisher": "StatPearls / NCBI Bookshelf",
+      "kind": "review",
+      "points": "Virchowの三徴、危険因子（不動・手術・悪性腫瘍・肥満）、VTEの病態生理。既存KB（wave7）で全文fetch確認済み"
+    },
+    {
+      "id": "SRC5",
+      "title": "The American Society of Colon and Rectal Surgeons Clinical Practice Guidelines for the Reduction of Venous Thromboembolic Disease in Colorectal Surgery (2023)",
+      "url": "https://www.ascrsu.com/ascrs/view/ASCRS-Evidence-Based-Guidelines-and-Expert-Consensus/3982030/all/Reduction_of_Venous_Thromboembolic_Disease_in_Colorectal_Surgery__2023_",
+      "publisher": "American Society of Colon and Rectal Surgeons",
+      "kind": "guideline",
+      "points": "周術期VTEリスク評価と予防の枠組み。既存KB（wave3）で出典確認済み"
+    },
+    {
+      "id": "SRC6",
+      "title": "肝硬変診療ガイドライン2020（改訂第3版）",
+      "url": "http://www.jsge.or.jp/committees/guideline/guideline/pdf/kankouhen2020_re.pdf",
+      "publisher": "日本消化器病学会",
+      "kind": "guideline",
+      "points": "肝硬変の腹水・浮腫は全身性の体液貯留として扱われる。既存KB（wave4）で出典確認済み"
+    },
+    {
+      "id": "SRC7",
+      "title": "甲状腺機能低下症 MSDマニュアル プロフェッショナル版",
+      "url": "https://www.msdmanuals.com/ja-jp/professional/10-内分泌疾患と代謝性疾患/甲状腺疾患/甲状腺機能低下症?media=print",
+      "publisher": "MSDマニュアル",
+      "kind": "reference",
+      "points": "甲状腺機能低下症の粘液水腫・浮腫は全身性所見。既存KBで出典確認済み"
+    },
+    {
+      "id": "SRC8",
+      "title": "大動脈瘤・大動脈解離診療ガイドライン（2011年改訂版）",
+      "url": "https://jscvs.or.jp/wp-content/uploads/JCS2011_takamoto_h.pdf",
+      "publisher": "日本循環器学会ほか合同研究班",
+      "kind": "guideline",
+      "points": "解離性大動脈瘤の疼痛（腰背部痛を含む）の位置づけ。2020年改訂版あり。既存KB（wave6）で出典確認済み"
+    },
+    {
+      "id": "SRC9",
+      "title": "2017 ESC Guidelines on the Diagnosis and Treatment of Peripheral Arterial Diseases",
+      "url": "http://academic.oup.com/eurheartj/article/39/9/763/4095038?login=true",
+      "publisher": "European Society of Cardiology / European Heart Journal",
+      "kind": "guideline",
+      "points": "末梢動脈疾患の診断におけるABI等の動脈評価、下肢冷感など動脈血流障害の所見。既存KBで出典確認済み"
+    },
+    {
+      "id": "SRC10",
+      "title": "Malignant tumor is the greatest risk factor for pulmonary embolism in hospitalized patients: a single-center study",
+      "url": "https://link.springer.com/article/10.1186/s12959-021-00334-2",
+      "publisher": "Thrombosis Journal / Springer Nature",
+      "kind": "study",
+      "points": "入院患者で悪性腫瘍が最多のVTE危険因子である単施設研究。既存KB（wave7）で検索結果確認済み"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

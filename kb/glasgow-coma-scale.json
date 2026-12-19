@@ -1,0 +1,258 @@
+{
+  "conceptId": "glasgow-coma-scale",
+  "nameJa": "Glasgow昏睡尺度",
+  "nameEn": "Glasgow Coma Scale",
+  "questionIds": [
+    "medical-119-C-059"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "構成と採点",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "Glasgow Coma Scale（GCS）は、意識障害を開眼反応（E）、言語反応（V）、最良運動反応（M）の3要素で評価する尺度であり、各要素を個別に記載する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "開眼反応（E）は、自発的に開眼4点、呼びかけ・音声で開眼3点、指先への圧刺激後に開眼2点、開眼なし1点である。眼瞼の局所損傷などの妨害因子がある場合は、評価方法を調整しても開眼を評価できないときに限り、無理に点数化せずNT（not testable）とする。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "言語反応（V）は、氏名・場所・日付を正しく答える見当識あり5点、会話は成立するが見当識障害がある4点、理解可能な単語のみ3点、うめき声・発声のみ2点、聴取可能な反応なし1点である。難聴・言語差・発語障害・気管挿管などの妨害因子がある場合は、言語・筆談など評価方法を調整しても当該成分を評価できないときに限りNTとし、妨害因子だけで低い点数を推測しない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "最良運動反応（M）は、2段階の指示に従う6点、頭頸部への刺激に対して手を鎖骨より上に持っていく局在反応5点、圧刺激に対する速い肘屈曲で異常屈曲の特徴が優勢でない正常屈曲4点、異常屈曲3点、伸展2点、運動反応なし1点である。麻痺などの妨害因子がある場合は、評価方法を調整しても当該成分を評価できないときに限りNTとする。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "GCSの合計は、E・V・Mの全成分を数値化できる場合に3〜15点となる。1成分でもNT（not testable）なら合計点は算出・報告せず、評価できた成分とNTとなった理由を記録する。合計点だけでなくE・V・Mの各成分を示すことが重要である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "本症例への適用",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "患者は診察時に開眼しており、刺激を加えなくても開眼しているため、E4である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "患者は大きな声で話しかければ、氏名、年齢、日付、場所などを正確に答え、診察状況も理解しているため、見当識が保たれた言語反応としてV5である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "患者は指示に従って四肢を動かせるため、最良運動反応はM6である。これは設問文から一般的なM6の基準（指示に従う）を満たすとの判定であり、実地では公式評価表の2段階の指示に対する反応を確認する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "したがって来院時のGCSはE4 V5 M6であり、正答はaである。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "難聴がある場合でも、評価者は意思疎通を妨げる因子を確認し、聞こえるように十分な音量で音声指示を行って評価する。本症例では大きな声で正確な応答が得られているため、難聴だけを理由にV4以下やNTとはしない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "誤選択肢の判定に必要な対比",
+      "statements": [
+        {
+          "id": "C11",
+          "text": "E3は、患者が自発的には開眼せず、呼びかけ・音声刺激で初めて開眼する場合である。自発開眼している本症例には該当しない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "V4は、発語や会話は成立するものの、氏名・場所・日付などの見当識が完全ではない混乱状態を示す。本症例は正確に回答できるためV5である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "V3は理解可能な単語のみ、V2はうめき声などの発声のみ、V1は聴取可能な言語反応なしを示し、本症例の応答レベルとは異なる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "M5は頭頸部への圧刺激に対して手を鎖骨より上へ持っていく局在反応、M4は圧刺激に対する速い肘屈曲で異常屈曲の特徴が優勢でない反応、M3は異常屈曲、M2は伸展、M1は運動反応なしであり、指示に従って四肢を動かせる本症例のM6とは異なる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "選択肢a：E4 V5 M6",
+      "points": "自発開眼はE4、氏名・場所・日付を正確に答える見当識ありの応答はV5、指示に従う運動反応はM6であり、本症例に一致する。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "選択肢b：E4 V5 M5",
+      "points": "E4とV5は正しいが、M5は頭頸部への刺激に対して手を鎖骨より上へ持っていく局在反応である。指示に従って運動できる本症例はM6であり、M5ではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "選択肢c：E4 V5 M4",
+      "points": "M4は圧刺激に対して肘を速く屈曲し、異常屈曲の特徴が優勢でない正常屈曲反応であり、指示に従う運動反応を表すM6より低い。屈曲反応を観察した症例ではないため不適切である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "選択肢d：E3 V4 M6",
+      "points": "E3は音声刺激後の開眼、V4は見当識障害を伴う混乱した会話を示す。本症例は自発開眼し、正確に見当識を答えているため、E4 V5である。M6のみは症例に一致する。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "選択肢e：E3 V4 M5",
+      "points": "E3・V4はいずれも本症例より低い反応レベルであり、M5も指示遂行ではなく刺激への局在反応を示す点数であるため不適切である。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "難聴とGCS評価",
+      "points": "難聴など意思疎通を妨げる因子は評価前に確認し、音声を聞き取れる条件を整える、筆談を使うなど評価方法を調整する。正確な応答が得られればその反応に基づいて採点し、調整しても評価不能な場合だけ低い点数を推測せずNTとする。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "GCSは1974年のTeasdale・Jennettの原著で提唱され、E・V・Mの3要素による基本構造は維持されている。ただし原著の運動成分は5段階で、1976年に正常屈曲と異常屈曲を分ける6段階の拡張運動尺度が追加され、現在は拡張6段階が広く用いられ、公式解説も全目的での使用を推奨している。",
+    "2014年の40周年レビューでは、GCSの評価精度・再現性・伝達性を高めるため、評価を妨げる因子の確認、自然な反応の観察、音声刺激、必要時の身体刺激、最良反応の採用を含む構造化評価が強調された。公式評価表では、開眼の表現も原著以来の「痛み」から、刺激の性質をより正確に表す「圧」へ変更されている。",
+    "現在確認できた公式評価資料はSir Graham Teasdale名義の2015年GCS Assessment AidおよびGlasgow Coma Scale公式サイトであり、2026年時点のより新しい日本語版公式評価表本文は本調査で確認できなかった。そのため、採点基準と構造化評価については確認できた公式資料の範囲に限定して記載した。",
+    "第119回（2025年頃）の本問題では、従来から標準的なE4 V5 M6の採点が問われており、2014年以降の構造化評価の考え方とも整合する。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "The Glasgow structured approach to assessment of the Glasgow Coma Scale / Glasgow Coma Scale Assessment Aid",
+      "url": "https://www.glasgowcomascale.org/",
+      "publisher": "Sir Graham Teasdale; Institute of Neurological Sciences, NHS Greater Glasgow and Clyde",
+      "kind": "official",
+      "points": "E・V・M各項目の採点基準、音声・身体刺激、最良反応の採用、評価妨害因子がある場合のNT、構造化評価を支持する。公式Assessment Aidは2015年版。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Assessment of coma and impaired consciousness. A practical scale",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/4136544/",
+      "publisher": "Teasdale G, Jennett B; The Lancet",
+      "kind": "primary",
+      "points": "GCSの原著であり、急性の意識障害を実用的な反応尺度で評価する基本概念を支持する。Lancet. 1974;2(7872):81-84. doi:10.1016/S0140-6736(74)91639-0."
+    },
+    {
+      "id": "SRC3",
+      "title": "The Glasgow Coma Scale at 40 years: standing the test of time",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25030516/",
+      "publisher": "Teasdale G, Maas A, Lecky F, Manley G, Stocchetti N, Murray G; The Lancet Neurology",
+      "kind": "review",
+      "points": "GCSの40年間の使用実績、基本構造の継続性、評価・記録・伝達における構造化の重要性を支持する。Lancet Neurol. 2014;13(8):844-854. doi:10.1016/S1474-4422(14)70120-6."
+    },
+    {
+      "id": "SRC4",
+      "title": "Frequently Asked Questions: Glasgow Coma Scale",
+      "url": "https://www.glasgowcomascale.org/faq/",
+      "publisher": "Sir Graham Teasdale; Glasgow Coma Scale official website",
+      "kind": "official",
+      "points": "妨害因子への対応、気管挿管時のVのNT、欠測成分を1点にせずNTとすること、1成分でもNTなら合計点を報告しないこと、GCS合計3〜15点の条件を支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Glasgow Coma Scale Assessment Aid (English, 2015)",
+      "url": "https://www.glasgowcomascale.org/downloads/GCS-Assessment-Aid-English.pdf",
+      "publisher": "Sir Graham Teasdale; Institute of Neurological Sciences, NHS Greater Glasgow and Clyde",
+      "kind": "official",
+      "points": "E2の指先刺激後開眼、M6の2段階指示、M5の頭頸部刺激に対する鎖骨上への手の到達、M4の速い肘屈曲かつ異常屈曲優位でない基準、各成分のNT欄を支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "The Glasgow Coma Scale: history and changes in terminology and motor scoring",
+      "url": "https://www.glasgowcomascale.org/gcs-aid/",
+      "publisher": "Sir Graham Teasdale; Glasgow Coma Scale official website, GCS Aid explanation",
+      "kind": "official",
+      "points": "開眼の「痛み」から「圧」への用語変更、1976年の正常屈曲・異常屈曲の追加による5段階から6段階への拡張、および現行の拡張尺度の位置づけを支持する。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-10",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

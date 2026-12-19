@@ -1,0 +1,366 @@
+{
+  "conceptId": "head-and-neck-cancer-field-cancerization",
+  "nameJa": "頭頸部癌の重複癌",
+  "nameEn": "Field cancerization in head and neck cancer",
+  "questionIds": [
+    "medical-115-D-062",
+    "medical-117-C-057"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義と概念",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "field cancerization（場の癌化）とは、発がん物質への広範な曝露により上皮の広い領域に前がん変化が生じ、同一領域内に多発・独立した癌が生じうるという概念である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "頭頸部癌と食道癌は、喫煙・飲酒・噛みタバコ等の共通発がん物質に曝露される上部気道消化管（UADT）に属するため、重複癌（second primary tumor, SPT）の高リスク群とされる。SRC2はこの発がん野（field）をUADTと呼び、喫煙・飲酒・betel quidへの曝露を挙げる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "危険因子と発生機序",
+      "statements": [
+        {
+          "id": "C3",
+          "text": "食道扁平上皮癌の危険因子として喫煙と習慣的飲酒が挙げられ、野菜・果物の摂取は発生を抑制する因子として挙げられている。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "日本では喫煙と習慣的飲酒が、食道癌の診断例の約90%（扁平上皮癌）で危険因子として同定されている。両者の併用は食道癌リスクを相乗的に高めるとされる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "食道癌は同時性または異時性の多重癌を高頻度に伴うことが知られている。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "アセトアルデヒドは2009年のWHO/IARC作業部会により Group 1（ヒトに対する発がん性あり）と指定されている。アルコールや アセトアルデヒドの代謝能に関わる遺伝因子は、飲酒に関連する癌リスクを修飾すると報告されている。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "浸潤性陰茎癌について、小児期未割礼の男性では包皮嚢（phimosis）が浸潤癌と強く関連し（OR 11.4、95%CI 5.0–25.9）、喫煙は浸潤癌のリスクを4.5倍（95%CI 2.0–10.1）とし、腫瘍の79.8%に高リスクHPV DNAが検出された（1979〜1998年、米国ワシントン州の人口ベース症例対照研究、2005年報告。抄録に基づく）。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "日本人男性44,970例の多施設コホート（JPHC研究、食道扁平上皮癌215例）では、大量飲酒は喫煙と組み合わさるとESCCリスクを高め、フラッシング反応のある大量喫煙者では大量飲酒のHRが3.41（95%CI 2.10–5.51）であった。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "飲酒後の顔面紅潮（フラッシング）を問う問診は、不活性型ALDH2（ALDH2*1/*2等）の存在を検出する信頼できる指標とされる（日本人飲酒者の検診研究）。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "日本人アルコール依存症男性10,073例の内視鏡検診（1993〜2025年、横断解析）では、不活性型ALDH2*2とADH1B*2の組み合わせが、基準群（ADH1B*2かつALDH2*1/*1）に比べ食道扁平上皮癌（OR 10.2、95%CI 7.33–14.2）と頭頸部扁平上皮癌（OR 11.3、95%CI 5.99–21.4）の高いオッズと関連した。対象は検診を受けた飲酒依存男性であり、一般人口へ直接一般化できない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "同検診研究では、重複癌（多重癌）の検出割合は食道扁平上皮癌で39.8%、頭頸部扁平上皮癌で52.6%、胃腺癌で30.8%であり、不活性型ALDH2*2は多重癌の検出と関連した（食道OR 2.96、頭頸部OR 14.0、胃OR 5.41）。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "同じ日本人飲酒者の検討では、ALDH2*1/*2とH. pylori関連萎縮性胃炎の組み合わせが胃癌リスクを最も高めると報告されている。胃癌は、UADT（頭頸部・食道）の扁平上皮の発がん野とは別の機序で生じる腺癌として扱う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC12",
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "重複癌の頻度と部位",
+      "statements": [
+        {
+          "id": "C13",
+          "text": "頭頸部癌患者の重複癌（SPT）の有病割合は、28研究・51,454例の総説でプール12%と報告されている（日本人を含む研究の統合であり、指標癌・検診の有無により変動する）。SPTの部位は頭頸部領域が最も多く、次いで肺と食道である。全SPT 5,742例の内訳は、頭頸部463例ではなく、食道463例（8.1%）、肺1,376例（23.9%）、頭頸部2,222例（38.7%）、その他1,681例（29.3%）である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "非アジア人の頭頸部癌患者を対象とした系統的レビュー・メタ解析（26研究・8,071例、スクリーニング研究）では、SPTのプール有病割合は全体で5.4%（95%CI 4.1–7.2）、食道5.3%（3.7–7.7）、頭頸部4.6%（1.0–18.1）、肺4.0%（2.6–6.2）であった。日本人への直接適用はできない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "同メタ解析では、検出されたSPTの60.0%が指標癌を下咽頭癌とする症例に伴っており、結論として非アジア人では下咽頭癌患者に対して食道SPTの内視鏡スクリーニングを考慮すべきとされる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "日本の単施設報告（下咽頭癌患者、根治的放射線治療、ルゴール色素内視鏡で食道を検査）では、食道癌が28例に検出され（抄録の記載では41%；同時性18例、異時性10例）、食道癌の5年生存率は0期83%、I期47%、IIA期以降0%であった。抄録中の分母と割合は一致しない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "同総説では、異時性SPTの標準化発生比（SIR）は、頭頸部内では中咽頭17.82（95%CI 6.79–46.77）、下咽頭9.17（3.51–23.98）、喉頭4.12（2.87–5.90）であり、頭頸部外では食道4.64（3.12–6.89）が最も高い。指標癌は頭頸部癌全体であり、指標部位別の値ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "頭頸部癌患者の約13%（14研究・2,743例、画像強調内視鏡による検出、95%CI 9–19%）に食道の高度異形成または扁平上皮癌が報告されており、総説では頭頸部癌患者に合併した食道SPTの予後は不良とされる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "米国SEERの頭頸部扁平上皮癌75,087例では、SPM（重複癌）の全体SIRは2.2で、指標癌が下咽頭の場合にSIR 3.5と最も高く、喉頭の場合にSIR 1.9と最も低かった。喉頭癌と下咽頭癌の指標癌では最も多いSPM部位は肺であり、口腔癌と中咽頭癌では頭頸部領域であった（米国、2011年報告、HPV前後の解析を含む）。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "全国がん登録（2018年、厚生労働省公表）では、陰茎癌（C60）の罹患数は513例、粗罹患率は総数0.4（人口10万対、男性0.8）であり、陰茎癌は稀ながんである。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC11"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "概念の原典",
+      "statements": [
+        {
+          "id": "C21",
+          "text": "field cancerization と多中心性発生の臨床的意義は、1953年のSlaughterらの報告（口腔重層扁平上皮）に始まる概念である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "食道 vs 口腔・喉頭（頭頸部内のSPT）",
+      "points": "SRC3の食道5.3%・頭頸部4.6%は非アジア人のスクリーニング研究のプール値で、分母は頭頸部癌患者の検出割合である。SRC2のTable 1は全SPT（5,742例）に占める部位の割合（食道8.1%、頭頸部38.7%）で、分母が異なる。両者の順位は直接比較できない。口腔・喉頭の個別プール値はいずれの文献にも示されていない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "口腔・喉頭 vs 下咽頭 vs 食道（異時性SIR）",
+      "points": "SRC2の頭頸部内の異時性SIRは中咽頭17.82、下咽頭9.17、喉頭4.12であり、頭頸部外の食道は4.64。SEER解析（SRC9）でも下咽頭（SIR 3.5）は喉頭（SIR 1.9）より高い。いずれも頭頸部癌全体の指標癌に基づく数値であり、指標部位を喉頭に限定した食道SIRは本文献群に含まれない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "胃・十二指腸",
+      "points": "SRC2・SRC3の主要なSPT部位（頭頸部・肺・食道）に胃・十二指腸は挙がらない。例外として、ALDH2不活性型を持つ日本人飲酒男性では胃腺癌が多重癌として検出される（SRC7）が、これは飲酒者の検診研究であり、UADTの発がん野に基づくSPTではない。十二指腸の個別データは本文献群にない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3",
+        "SRC7",
+        "SRC12"
+      ]
+    },
+    {
+      "topic": "陰茎 vs UADT（頭頸部・食道の発がん野）",
+      "points": "陰茎はUADTの発がん野（頭頸部・食道、SRC2）には含まれない。陰茎癌の危険因子は包皮嚢・HPV・喫煙（SRC5）で、喫煙は両者に共通するが、SEERの頭頸部癌のSPT部位には陰茎は挙がらない（SRC9）。全国の罹患率は粗0.4/10万（SRC11）であり、重複癌として頻度は低い。",
+      "sourceIds": [
+        "SRC2",
+        "SRC5",
+        "SRC9",
+        "SRC11"
+      ]
+    },
+    {
+      "topic": "肺 vs 食道（頭頸部癌の重複部位）",
+      "points": "SRC2のTable 1では、全SPTに占める割合は肺23.9%、食道8.1%。SEERでは喉頭・下咽頭の指標癌で最も多いSPM部位が肺（SRC9）。食道は頭頸部外の異時性SIRが最も高い（SRC2、SIR 4.64）が、頻度（件数）では肺が上回る。",
+      "sourceIds": [
+        "SRC2",
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "ALDH2不活性型による食道と胃（飲酒者の多重癌）",
+      "points": "SRC7では、ALDH2不活性型と多重癌の関連はOR 2.96（食道）、14.0（頭頸部）、5.41（胃）。SRC12ではフラッシング問診が不活性型ALDH2の指標とされ、胃癌の最大リスクはH. pylori関連萎縮性胃炎との併存で示される。食道・頭頸部はALDH2の影響が大きく、胃はH. pylori等の別因子が加わる。",
+      "sourceIds": [
+        "SRC7",
+        "SRC12"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "食道癌診療ガイドラインは、第3版（2012年）、第4版（2017年）、第5版（2022年9月、金原出版）と改訂されてきた。本ファイルの危険因子・多重癌の記載は第5版Part 1（SRC1）に基づく。2017年版以前の本文は出典に含めていない。",
+    "頭頸部癌診療ガイドラインは2013年版、2018年版、2022年版（日本頭頸部癌学会、金原出版、2022年5月30日）が存在する。Mindsの2022年版ページは旧版扱いで、CQ・推奨の本文は取得できず、本ファイルの出典には含めていない（searchAttempts参照）。",
+    "出題時点（第115回＝2021年、第117回＝2023年）の標準は、本ファイルの多くの出典（SRC2 2022、SRC3 2025、SRC7 2026、SRC12 2015を除く一次研究）より後に刊行されたものを含む。これらの数値は現在の知見として扱い、出題時点の標準とは区別する。",
+    "非アジア人のメタ解析（SRC3）、米国SEER（SRC9、2011年、HPV導入前後の解析）、米国ワシントン州の症例対照研究（SRC5、1979〜1998年の症例）、日本の飲酒者の検診集団（SRC7、SRC12）は、対象集団・時代が異なるため、そのまま日本の頭頸部癌患者に適用できない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Esophageal cancer practice guidelines 2022 edited by the Japan esophageal society: part 1",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10024303/",
+      "publisher": "Esophagus（Springer）, 2023／日本食道学会",
+      "kind": "guideline",
+      "points": "食道癌の危険因子（日本では喫煙・習慣的飲酒が扁平上皮癌の約90%で同定、併用で相乗的リスク）、野菜・果物が防御因子、多重癌の高頻度、アセトアルデヒドのIARC Group 1指定（WHO 2009）と遺伝因子による修飾。本文はEurope PMCのfull text XMLで確認。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Endoscopic Screening for Second Primary Tumors of the Esophagus Among Head and Neck Cancer Patients",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9209650/",
+      "publisher": "Frontiers in Oncology（Chung CS ら）, 2022／PMC",
+      "kind": "review",
+      "points": "UADT field cancerization（喫煙・飲酒・betel quidへの曝露）。28研究・51,454例、SPT有病割合12%。Table 1（全SPT 5,742例：食道463（8.1%）、肺1,376（23.9%）、頭頸部2,222（38.7%）、その他1,681（29.3%））。異時性SIR（中咽頭17.82、下咽頭9.17、喉頭4.12、頭頸部外の食道4.64）。14研究・2,743例で13%（CI 9–19%）に食道HGD/ESCC。PMCページは curl で CAPTCHA が返るため本文は Europe PMC REST（fullTextXML）で確認。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Screening for second primary tumors in the aerodigestive tract in non-Asian populations with head and neck cancer – systematic review and meta-analysis",
+      "url": "https://doi.org/10.1016/j.esmogo.2025.100167",
+      "publisher": "ESMO Gastrointestinal Oncology（Elsevier）, 2025; PMID 41646277; PMCID PMC12836664",
+      "kind": "review",
+      "points": "非アジア人26研究・8,071例。SPTプール有病割合5.4%（4.1–7.2）、食道5.3%（3.7–7.7）、頭頸部4.6%（1.0–18.1）、肺4.0%（2.6–6.2）。SPTの60.0%が指標癌下咽頭に伴う。結論：非アジア人で食道SPTの内視鏡スクリーニングを考慮、特に下咽頭癌。抄録はPubMed（PMID 41646277）で確認。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Field cancerization in oral stratified squamous epithelium; clinical implications of multicentric origin",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/13094644/",
+      "publisher": "PubMed記録（PMID 13094644）, 1953年（Slaughter DP ら）",
+      "kind": "primary",
+      "points": "field cancerization と多中心性発生の概念の原典（書誌情報のみ。抄録・本文は未確認）。定義の主根拠はSRC2に置く。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Penile cancer: importance of circumcision, human papillomavirus and smoking in in situ and invasive disease",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15825185/",
+      "publisher": "International Journal of Cancer, 2005; PMID 15825185（Daling JR ら）",
+      "kind": "primary",
+      "points": "米国ワシントン州の人口ベース症例対照研究（浸潤性陰茎癌62例・上皮内75例、1979〜1998年）。未割礼（浸潤OR 2.3）、包皮嚢（OR 11.4）、喫煙（4.5倍、95%CI 2.0–10.1）、HPV DNA陽性79.8%。抄録で確認。日本の陰茎癌ガイドラインは本調査で出典にできなかった。"
+    },
+    {
+      "id": "SRC6",
+      "title": "食道癌診療ガイドライン",
+      "url": "https://www.esophagus.jp/private/guideline/",
+      "publisher": "日本食道学会",
+      "kind": "society",
+      "points": "公式ページで第5版（2022年版、金原出版、2022年9月）が最新版であることを確認。版歴（第3版2012、第4版2017）は本ページ本文には記載されていないため、本ファイルでは版歴の根拠として用いない。"
+    },
+    {
+      "id": "SRC7",
+      "title": "ADH1B-ALDH2 genotype combinations, age-related risk, and field cancerization in head and neck and upper GI cancer screening in 10 073 alcohol-dependent men",
+      "url": "https://doi.org/10.1093/carcin/bgag034",
+      "publisher": "Carcinogenesis 47(3):bgag034, 2026（Yokoyama A, Omori T, Yokoyama T）; PMID 42217254",
+      "kind": "primary",
+      "points": "日本人アルコール依存男性10,073例（1993〜2025年の内視鏡検診）。ADH1B*2+ALDH2*2の食道扁平上皮癌OR 10.2（7.33–14.2）、頭頸部扁平上皮癌OR 11.3（5.99–21.4）、胃腺癌OR 3.71（2.19–6.30）。多重癌検出割合（食道39.8%、頭頸部52.6%、胃30.8%）。不活性型ALDH2*2と多重癌（食道OR 2.96、頭頸部OR 14.0、胃OR 5.41）。抄録で確認。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Effect of alcohol consumption, cigarette smoking and flushing response on esophageal cancer risk: a population-based cohort study (JPHC study)",
+      "url": "https://doi.org/10.1016/j.canlet.2008.10.020",
+      "publisher": "Cancer Letters 275(2):240–246, 2009; PMID 19036500（Ishiguro S ら、JPHC Study Group）",
+      "kind": "primary",
+      "points": "日本人男性44,970例、ESCC 215例。大量飲酒は喫煙と組み合わさると特にリスク増（大量喫煙者でフラッシング反応ありの場合HR 3.41、95%CI 2.10–5.51）。抄録で確認。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Second primary cancers after an index head and neck cancer: subsite-specific trends in the era of human papillomavirus-associated oropharyngeal cancer",
+      "url": "https://doi.org/10.1200/JCO.2010.31.8311",
+      "publisher": "Journal of Clinical Oncology 29(6):739–746, 2011; PMID 21189382; PMCID PMC3056657（Morris LG ら）",
+      "kind": "primary",
+      "points": "SEER 75,087例のHNSCC。SPMのSIR全体2.2、下咽頭指標SIR 3.5（最高）、喉頭指標SIR 1.9（最低）。喉頭・下咽頭指標癌の最多SPM部位は肺、口腔・中咽頭指標癌では頭頸部。抄録で確認。"
+    },
+    {
+      "id": "SRC10",
+      "title": "Significance of endoscopic screening and endoscopic resection for esophageal cancer in patients with hypopharyngeal cancer",
+      "url": "https://doi.org/10.1093/jjco/hyq068",
+      "publisher": "Japanese Journal of Clinical Oncology 40(10):938–943, 2010; PMID 20462982（Morimoto M ら）",
+      "kind": "primary",
+      "points": "単施設（大阪府立成人病センター系）、下咽頭癌で根治的放射線治療を受けた患者。ルゴール染色の内視鏡検査で食道癌28例（抄録の記載で41%、同時性18・異時性10）。食道癌の5年生存率：0期83%、I期47%、IIA–IVB 0%。抄録の分母（64例）と割合（41%）は整合しない。抄録で確認。"
+    },
+    {
+      "id": "SRC11",
+      "title": "全国がん登録 罹患数・率 報告 2018（平成30年）",
+      "url": "https://www.mhlw.go.jp/content/001727977.pdf",
+      "publisher": "厚生労働省 健康局 がん・疾病対策課／国立がん研究センター",
+      "kind": "government",
+      "points": "付表1（部位別罹患数・率）：陰茎（C60）罹患数513（男性513、女性なし）、粗罹患率 総数0.4、男性0.8（人口10万対）。PDF本文で確認。"
+    },
+    {
+      "id": "SRC12",
+      "title": "Genetic polymorphisms of alcohol dehydrogenase-1B and aldehyde dehydrogenase-2, alcohol flushing, mean corpuscular volume, and aerodigestive tract neoplasia in Japanese drinkers",
+      "url": "https://doi.org/10.1007/978-3-319-09614-8_15",
+      "publisher": "Advances in Experimental Medicine and Biology 815:265–279, 2015; PMID 25427912（Yokoyama A, Mizukami T, Yokoyama T）",
+      "kind": "primary",
+      "points": "飲酒後のフラッシング問診は不活性型ALDH2の信頼できる指標。ADH1B*1/*1＋ALDH2*1/*2で上部消化管扁平上皮癌・異形成の多重化リスクが相乗的に上昇。胃癌の最大リスクはH. pylori関連萎縮性胃炎＋ALDH2*1/*2。6,014例の内視鏡検診（食道扁平上皮癌4.1%、頭頸部扁平上皮癌1.0%）。抄録で確認。"
+    }
+  ],
+  "researchedBy": "haiku (claude-haiku-5-5, audit-fix pass 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

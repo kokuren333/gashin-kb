@@ -1,0 +1,256 @@
+{
+  "conceptId": "gastrointestinal-symptom-disease-associations",
+  "nameJa": "消化器症状と疾患の対応",
+  "nameEn": "Gastrointestinal Symptom-Disease Associations",
+  "questionIds": [
+    "medical-111-A-012"
+  ],
+  "sections": [
+    {
+      "type": "symptoms",
+      "title": "疾患と代表的消化器症状の対応",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "ノロウイルス感染症の主な症状は、吐き気、嘔吐、下痢、腹痛であり、嘔吐は典型的な症状の一つである。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "甲状腺機能亢進症では代謝・腸管運動が亢進し、頻便または下痢が代表的な消化器症状である。便秘は甲状腺機能亢進症よりも甲状腺機能低下症に典型的であるため、「甲状腺機能亢進症―便秘」は標準的な対応ではない。ただし、便秘が併存することだけで甲状腺機能亢進症を除外できるわけではなく、症状単独で診断・除外はしない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "上部消化管出血では、血液が消化されることにより黒色でタール状の便（黒色便、melena）を呈することがある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "潰瘍性大腸炎では、持続性または反復性の血性下痢・粘血便が典型的な主症状であり、腹痛や頻回の便意を伴うことがある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "消化管閉塞（腸閉塞）は、機械的閉塞と、腸管の蠕動低下による麻痺性イレウスなどの非機械的な腸管拡張を含む広い用語である。いずれも腹部膨満、悪心・嘔吐、腹痛、排便・排ガス障害を呈しうるが、疝痛性・波状性の腹痛は主に機械的閉塞でみられ、麻痺性イレウスでは持続性の膨満・不快感など異なる経過をとりうる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC7",
+            "SRC9"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "症状からの鑑別上の注意",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "粘血便や血性下痢は潰瘍性大腸炎に特徴的だが、感染性腸炎やアメーバ性大腸炎でも生じうるため、症状だけで潰瘍性大腸炎を確定できない。検査は病歴・曝露歴、発熱、重症度、免疫状態、流行状況などに応じて選び、発熱または血性・粘液便、強い腹痛・圧痛、敗血症徴候があれば細菌学的便検査を行う。寄生虫検査は旅行・流行・免疫不全などの状況で追加し、持続または原因不明の下痢、急性の大腸炎・直腸炎では内視鏡検査を検討する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC6",
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "黒色便は上部消化管出血を示唆するが、鉄剤、ビスマス製剤、食物などによる非出血性の黒色便もあり、便色のみで出血部位を確定できない。さらに、上部消化管だけでなく小腸や右側結腸からの出血でもタール状便（melena）を呈しうるため、黒色便だけで出血部位を確定できない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4",
+            "SRC5",
+            "SRC8",
+            "SRC13"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "機械的腸閉塞では疝痛性腹痛が多い一方、持続性・増悪する腹痛は腸管虚血・絞扼、壊死、穿孔、腹膜炎を懸念させるため緊急評価が必要である。ただし、持続痛だけでは絞扼を確定・除外できないので、診察、検査値、画像所見、全身状態を合わせて判断する。WSESガイドラインでは腹膜炎、絞扼、虚血が保存的治療の禁忌とされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC9",
+            "SRC10",
+            "SRC11"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "ノロウイルス感染症",
+      "points": "ノロウイルス感染症は嘔吐、下痢、腹痛を主症状とする急性胃腸炎であり、便秘を代表症状とする疾患ではない。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "甲状腺機能亢進症と甲状腺機能低下症",
+      "points": "甲状腺機能亢進症では頻便・下痢が典型的で、甲状腺機能低下症では便秘が典型的である。したがって、便秘との組合せは甲状腺機能低下症を想起させるが、便秘の併存だけで甲状腺機能亢進症を除外してはならず、症状単独で診断・除外はできない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "上部消化管出血と下部消化管出血",
+      "points": "上部消化管出血では吐血、コーヒー残渣様嘔吐、黒色便がみられやすい。一方、下部消化管出血では鮮血便・血便が主体となりやすい。ただし大量の上部消化管出血では血便となることもある。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5",
+        "SRC8",
+        "SRC13"
+      ]
+    },
+    {
+      "topic": "潰瘍性大腸炎と感染性腸炎・アメーバ性大腸炎",
+      "points": "潰瘍性大腸炎は持続性・反復性の血性下痢や粘血便を呈するが、感染性腸炎やアメーバ性大腸炎も粘血便を呈しうる。便検査は病歴・曝露歴、発熱、重症度、免疫状態、流行状況に応じて選択し、発熱または血性・粘液便、強い腹痛・圧痛、敗血症徴候があれば細菌学的検査を行う。寄生虫検査は旅行・流行・免疫不全などの状況で追加し、持続・原因不明の下痢や急性大腸炎・直腸炎では内視鏡を検討する。",
+      "sourceIds": [
+        "SRC6",
+        "SRC12"
+      ]
+    },
+    {
+      "topic": "消化管閉塞と便秘",
+      "points": "消化管閉塞では腹痛に加えて腹部膨満、嘔吐、排便・排ガス障害を呈する。疝痛性腹痛は主に機械的閉塞でみられる。部分閉塞では間欠的な便や排ガス、時に下痢が残ることがあるため、排便・排ガスがあるだけで閉塞を除外できない。麻痺性イレウスは非機械的な蠕動低下による腸管拡張で、機械的閉塞とは経過・所見が異なる。",
+      "sourceIds": [
+        "SRC7",
+        "SRC9"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第111回は2017年実施であり、当時の基本的な症状対応（ノロウイルス感染症と嘔吐、上部消化管出血と黒色便、潰瘍性大腸炎と粘血便、腸閉塞と腹痛、甲状腺機能亢進症では頻便・下痢）は現在も大きく変わっていない。選択肢別には、ノロウイルスはSRC1、甲状腺疾患はSRC2・SRC3、上部消化管出血と黒色便はSRC4・SRC5・SRC8・SRC13、潰瘍性大腸炎と感染性下痢の鑑別はSRC6・SRC12、腸閉塞の症状と重症化所見はSRC7・SRC9・SRC10・SRC11で対応する。",
+    "第111回（2017年）当時の腸閉塞の基本症状の理解と、2026年時点のWSES 2017 updateガイドライン（公開は2018年）に基づく重症所見の扱いは整合する。ただし、部分閉塞では便・排ガスが残りうること、持続痛だけでは絞扼を確定・除外できないことを追記した。",
+    "血性・粘液便の検査選択は、2017年のIDSA感染性下痢ガイドライン（SRC12）に基づく条件付き記載である。日本消化器病学会IBD診療ガイドラインは2020年版を参照し、2026年時点で今回確認した公開ページでは同版を使用した。",
+    "潰瘍性大腸炎については、日本消化器病学会の炎症性腸疾患（IBD）診療ガイドライン2020を参照した。2026年時点で、今回確認できた日本消化器病学会の公開ページでは同領域の2020年版が公開されている。",
+    "甲状腺疾患については、日本甲状腺学会の甲状腺疾患診断ガイドライン2024の公開本文およびバセドウ病の診断ガイドライン2016を確認した。便秘は甲状腺機能低下症の症状として記載され、甲状腺機能亢進症では下痢・頻便が支持されている。",
+    "ノロウイルスについては、厚生労働省Q&Aの最終改定が2021年11月19日であり、嘔吐を含む主症状の記載を確認した。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "ノロウイルスに関するQ&A",
+      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/syokuchu/kanren/yobou/040204-1.html",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "ノロウイルス感染症の主症状が吐き気、嘔吐、下痢、腹痛であること。"
+    },
+    {
+      "id": "SRC2",
+      "title": "バセドウ病の診断ガイドライン2016",
+      "url": "https://www.japanthyroid.jp/doctor/img/Basedow_gl2016.pdf",
+      "publisher": "日本甲状腺学会",
+      "kind": "guideline",
+      "points": "甲状腺中毒症・バセドウ病に関連する症状として下痢などが記載されていること。"
+    },
+    {
+      "id": "SRC3",
+      "title": "甲状腺疾患診断ガイドライン2024",
+      "url": "https://www.japanthyroid.jp/doctor/guideline/japanese.html",
+      "publisher": "日本甲状腺学会",
+      "kind": "guideline",
+      "points": "甲状腺機能低下症の症状として便秘が記載されていること。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Management of Patients With Ulcer Bleeding",
+      "url": "https://gi.org/guideline/management-of-patients-with-ulcer-bleeding/",
+      "publisher": "American College of Gastroenterology",
+      "kind": "guideline",
+      "points": "顕性上部消化管出血の症状として吐血、黒色便（melena）、血便が挙げられること。"
+    },
+    {
+      "id": "SRC5",
+      "title": "障害支援区分認定調査員マニュアル関連資料",
+      "url": "https://www.mhlw.go.jp/content/12400000/000603890.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "消化管等の出血の例として黒色便やコーヒー残渣様嘔吐が記載されていること。"
+    },
+    {
+      "id": "SRC6",
+      "title": "炎症性腸疾患（IBD）診療ガイドライン2020",
+      "url": "https://www.jsge.or.jp/committees/guideline/guideline/pdf/ibd2020_.pdf",
+      "publisher": "日本消化器病学会",
+      "kind": "guideline",
+      "points": "潰瘍性大腸炎の主症状として持続性・反復性の血性下痢・粘血便が挙げられ、感染性腸炎やアメーバ性大腸炎との鑑別が必要であること。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Dilated gut conditions: diagnosis and management",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11298501/",
+      "publisher": "Clinical Medicine / Royal College of Physicians",
+      "kind": "review",
+      "points": "腸管閉塞・腸管拡張の代表症状として悪心・嘔吐、腹部膨満、疝痛性腹痛、便秘が挙げられること。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Black or tarry stools",
+      "url": "https://medlineplus.gov/ency/article/003130.htm",
+      "publisher": "MedlinePlus / U.S. National Library of Medicine",
+      "kind": "official",
+      "points": "黒色便は通常上部消化管出血を示すが、鉄剤、ビスマス製剤、黒色の食物でも非出血性に生じること。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Small Bowel Obstruction",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8292006/",
+      "publisher": "StatPearls Publishing / NCBI Bookshelf",
+      "kind": "review",
+      "points": "機械的閉塞の疝痛性腹痛と、部分閉塞で便・排ガスや下痢が残りうること、麻痺性イレウスなど非閉塞性病態との鑑別。"
+    },
+    {
+      "id": "SRC10",
+      "title": "Bologna guidelines for diagnosis and management of adhesive small bowel obstruction (ASBO): 2017 update",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6006983/",
+      "publisher": "World Society of Emergency Surgery",
+      "kind": "guideline",
+      "points": "ASBOにおいて腹膜炎、絞扼、腸管虚血は非手術的治療の禁忌であり、CTを含む評価が必要であること。"
+    },
+    {
+      "id": "SRC11",
+      "title": "Preoperative recognition of intestinal strangulation obstruction: Prospective evaluation of diagnostic capability",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6849489/",
+      "publisher": "American Journal of Surgery",
+      "kind": "primary",
+      "points": "完全機械的小腸閉塞51例の前向き研究で、持続性腹痛を含む単一の臨床所見では絞扼を確実に確定・除外できなかったこと。"
+    },
+    {
+      "id": "SRC12",
+      "title": "2017 Infectious Diseases Society of America Clinical Practice Guidelines for the Diagnosis and Management of Infectious Diarrhea",
+      "url": "https://www.idsociety.org/practice-guideline/infectious-diarrhea/",
+      "publisher": "Infectious Diseases Society of America",
+      "kind": "guideline",
+      "points": "詳細な病歴・曝露歴の聴取、発熱・血性/粘液便・強い腹痛・敗血症徴候での便検査、流行や免疫状態に応じた検査選択、持続・原因不明例や急性大腸炎・直腸炎での内視鏡検討。"
+    },
+    {
+      "id": "SRC13",
+      "title": "Overview of Gastrointestinal Bleeding",
+      "url": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/gastrointestinal-bleeding/overview-of-gastrointestinal-bleeding",
+      "publisher": "MSD Manual Professional Edition",
+      "kind": "reference",
+      "points": "melenaは通常上部消化管出血だが、小腸または右側結腸の出血でも生じうること、鉄剤・ビスマス・食物で非出血性の黒色便が生じうること。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-10",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

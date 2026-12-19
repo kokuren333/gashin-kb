@@ -1,0 +1,256 @@
+{
+  "conceptId": "glomerular-filtration-barrier",
+  "nameJa": "糸球体濾過障壁と濾過性",
+  "nameEn": "Glomerular Filtration Barrier and Permeability",
+  "questionIds": [
+    "medical-116-F-025"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "糸球体濾過障壁の構造と選択性",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "糸球体濾過障壁は、糸球体毛細血管内皮、糸球体基底膜、足細胞の足突起とスリット膜から構成される。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "濾過性は主に分子の大きさ・形状・電荷によって決まり、低分子（例：水、尿素、クレアチニン）ではsieving coefficientが約1に近い一方、蛋白では分子径の増大に伴って低下する。したがって「中等度分子」を一律に高透過性とみなすことはできず、同程度の大きさでも形状・変形性・電荷、ならびにプローブと測定・推定法により値が異なる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "濾過性（sieving coefficient）は、原尿中濃度を血漿中濃度と比較した指標であり、値が低いほど糸球体で濾過されにくい。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "各物質の正常糸球体における濾過性",
+      "statements": [
+        {
+          "id": "C4",
+          "text": "IgGは約160 kDaの高分子で、sieving coefficient約0.00004はヒトで報告された文献値（原尿中濃度／血漿中濃度）であり、特定の測定・推定条件に依存する代表値である。個人差や糸球体病変などで変動し得るが、正常糸球体では非常に低く、選択肢中で最も濾過されにくい。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "イヌリンは約5,200 Daの低分子ポリマーで、糸球体を自由に濾過され、尿細管で再吸収・分泌されないため、濾過量の基準物質として用いられる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "グルコースやナトリウムなどの小分子・電解質は、正常糸球体で自由に濾過される。濾液との定量的な濃度比較は蛋白を含む血漿全体ではなく、蛋白をほぼ含まない血漿水相（protein-free ultrafiltrate）を基準に「ほぼ同じ」と表現する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "クレアチニンは正常糸球体で自由に濾過されるが、近位尿細管からも分泌されるため、クレアチニンクリアランスは真のGFRを過大評価し得る。ただし分泌の相対的寄与は個人内外で変動し、腎機能低下や進行腎不全では乖離が大きくなり得るため、「やや」と一律に小さいとは限らない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "正常糸球体では、IgGのような高分子は著しく制限されるのに対し、イヌリン、グルコース、ナトリウム、クレアチニンは濾過されるため、設問の正答はIgGである。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC3",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "濾過と尿中排泄の区別",
+      "statements": [
+        {
+          "id": "C9",
+          "text": "糸球体で濾過されるかどうかと、最終尿中にどれだけ排泄されるかは別の概念である。グルコースとナトリウムは自由に濾過されるが、尿細管で広範に再吸収されるため、最終尿中排泄量は濾過量より少ない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "正常糸球体でグルコースが自由濾過されることは、常に最終尿中にほとんど出ないことを意味しない。血糖上昇により濾過負荷が近位尿細管の再吸収能を上回ると尿糖が出現し、SGLT2阻害薬使用時も再吸収が抑制され尿中グルコース排泄が増加する。したがって、これは正常糸球体での濾過性の説明ではなく、尿細管再吸収の容量・阻害薬による例外である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC7",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "イヌリンは自由に濾過された後、尿細管で再吸収も分泌もされないため、そのクリアランスはGFRを反映する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "クレアチニンは自由に濾過されるが、尿細管分泌が加わるため、イヌリンのような完全なGFR指標ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "IgGとイヌリン",
+      "points": "IgGは約160 kDaの高分子で濾過が強く制限される。一方、イヌリンは約5,200 Daで自由に濾過され、尿細管で再吸収・分泌されない。したがって、イヌリンは濾過されにくい物質ではなく、GFR測定の基準物質である。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "IgGとグルコース",
+      "points": "グルコースは小分子で糸球体を自由に濾過される。ただし、濾過後に近位尿細管で再吸収されるため、最終尿中排泄が少ないことを「濾過されにくい」と誤認しない。",
+      "sourceIds": [
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "IgGとナトリウム",
+      "points": "ナトリウムは小さな電解質で、糸球体を自由に濾過される。その後、各尿細管で再吸収され、最終尿中排泄量が調節される。",
+      "sourceIds": [
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "IgGとクレアチニン",
+      "points": "クレアチニンは低分子で自由に濾過される。近位尿細管分泌もあるため、クレアチニンクリアランスはGFRを近似するが、分泌の程度は個人・腎機能・薬剤で変動し、濾過のみを反映するイヌリンクリアランスとは異なる。",
+      "sourceIds": [
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "グルコースと高血糖・SGLT2阻害薬",
+      "points": "グルコースは正常糸球体で自由に濾過されるが、通常は近位尿細管で再吸収される。高血糖で再吸収閾値を超えると尿糖が出現し、SGLT2阻害薬では再吸収を抑制するため尿糖排泄が増える。この尿中排泄増加は、糸球体で濾過されにくいことを示さない。",
+      "sourceIds": [
+        "SRC7",
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "ナトリウムの濃度比較",
+      "points": "ナトリウムの自由濾過という設問上の判定と、濾液の濃度を血漿と比較する定量表現は区別する。『ほぼ同じ濃度』の基準は蛋白を含む血漿全体ではなく血漿水相である。",
+      "sourceIds": [
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "正常糸球体と糸球体障害",
+      "points": "糸球体濾過障壁が障害されると、サイズ選択性や電荷選択性が低下し、アルブミンやIgGなどの高分子蛋白の濾過が増加して蛋白尿を生じ得る。正常糸球体でIgGが濾過されにくいことは、障害時の蛋白尿との対比で理解する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第116回は2022年の出題であり、当時も現在も、正常糸球体では小分子・電解質が自由濾過され、高分子蛋白は制限されるという基本生理に変更はない。",
+    "糸球体濾過障壁を内皮・基底膜・足細胞の三層構造として理解する枠組みは、2012年以降の総説および2018年以降の構造研究でも維持されている。",
+    "GFR評価については、KDIGO 2012 CKDガイドライン（Kidney International Supplements 2013、SRC6）からKDIGO 2024 CKDガイドライン（SRC5）へ更新された。両版で、より正確なGFR把握が治療判断に影響する場合に外因性濾過マーカーを考慮する位置付けは確認できる。2024年版はクレアチニン分泌などの非GFR決定因子と、測定クレアチニンクリアランスの誤差が一方向とは限らない点をより明示しているが、本設問の基本生理（イヌリンは自由濾過され尿細管処理を受けず、クレアチニンは分泌を受ける）は第116回（2022年）時点から現在まで正答を左右する変更はない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "The Glomerular Filtration Barrier: Components and Crosstalk",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3426247/",
+      "publisher": "International Journal of Nephrology / Hindawi",
+      "kind": "review",
+      "points": "糸球体濾過障壁の三構成要素、小分子に対する高い透過性、高分子に対する相対的な不透過性、蛋白尿との関連を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Measurement of renal function in patients with chronic kidney disease",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3791974/",
+      "publisher": "British Journal of Clinical Pharmacology",
+      "kind": "review",
+      "points": "イヌリンが自由濾過され再吸収・分泌されないこと、クレアチニンが自由濾過されるが尿細管分泌を受けることを支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "The complexity of kidney disease and diagnosing it – cystatin C, selective glomerular hypofiltration syndromes and proteome regulation",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10107454/",
+      "publisher": "Journal of Internal Medicine / Wiley",
+      "kind": "review",
+      "points": "分子ごとのsieving coefficient、低分子の係数が約1であること、IgG約160 kDaの係数がヒトで約0.00004であることを支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Physiology, Glomerular Filtration Rate",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK500032/",
+      "publisher": "NCBI Bookshelf / StatPearls Publishing",
+      "kind": "review",
+      "points": "血漿中の有機・無機小分子が自由濾過され、糸球体濾液中に血漿と同濃度で存在するという基本生理を支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
+      "url": "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf",
+      "publisher": "Kidney Disease: Improving Global Outcomes",
+      "kind": "guideline",
+      "points": "現在のGFR評価におけるクレアチニン、シスタチンC、外因性濾過マーカーの位置付けを確認するために参照した。"
+    },
+    {
+      "id": "SRC6",
+      "title": "KDIGO 2012 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
+      "url": "https://kdigo.org/wp-content/uploads/2017/02/KDIGO_2012_CKD_GL.pdf",
+      "publisher": "Kidney Disease: Improving Global Outcomes / Kidney International Supplements",
+      "kind": "guideline",
+      "points": "2012年版の公式本文。GFR評価、クレアチニンクリアランス、外因性濾過マーカーに関する版間比較の基準として参照した。"
+    },
+    {
+      "id": "SRC7",
+      "title": "JARDIANCE (empagliflozin) Prescribing Information, revised 09/2023",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/204629s040lbl.pdf",
+      "publisher": "U.S. Food and Drug Administration",
+      "kind": "regulatory-label",
+      "points": "SGLT2阻害薬が尿中グルコース排泄を増加させ、尿糖検査を陽性化し得ることを支持する。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Renal threshold for glucose reabsorption predicts diabetes improvement by sodium-glucose cotransporter 2 inhibitor therapy",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5009138/",
+      "publisher": "Journal of Diabetes Investigation / Wiley",
+      "kind": "original-study",
+      "points": "腎糖再吸収閾値を超える血糖で尿糖が出現する概念と、SGLT2阻害薬が近位尿細管の濾過糖再吸収を減らすことを支持する。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-10",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

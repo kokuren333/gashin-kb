@@ -1,0 +1,276 @@
+{
+  "conceptId": "arterial-blood-gas-preanalytical-error",
+  "nameJa": "動脈血ガス分析における採血前後の誤差",
+  "nameEn": "Preanalytical Errors in Arterial Blood Gas Analysis",
+  "questionIds": [
+    "medical-115-F-064"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "動脈血ガス分析と前分析過程",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "動脈血ガス分析は、血液のpH、PaO2、PaCO2、酸素飽和度などを測定する検査であり、採血、抗凝固、混和、搬送、分析までの前分析過程が結果に影響する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "動脈血ガス検体では、患者の臨床状態と結果が一致しない場合、またはpH・PaCO2・HCO3−などの値が内部的に矛盾する場合、再採血・再分析を考慮する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "採血時の誤差",
+      "statements": [
+        {
+          "id": "C3",
+          "text": "動脈血ガス採血では、ガスタイトなシリンジを用い、空気との接触を避ける必要がある。シリンジ内への空気混入や気泡は、血液との平衡化によりPaO2を実際の値から変化させ、長時間の曝露ではPaCO2低下・pH上昇を来しうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "過度のシリンジ吸引は、溶血や採血器具・針・カテーテルに関連する前分析誤差の原因となりうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "静脈血は動脈血の代用として酸素化評価には適さず、採血部位や動脈・静脈の別を記録して解釈する必要がある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "本問の検査値の解釈",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "PaO2 30 Torrという著明な低値が、採血時と同等のroom air条件で測定され、脈波・末梢灌流が良好で体動などの影響がない信頼できるSpO2 94％、来院時から変化しない呼吸数・呼吸状態と一致しない場合は、真の急激な低酸素血症よりも、動脈血ガス検体の採血・取扱い上の誤差を疑う。ただしSpO2が低灌流、体動、センサー不良、皮膚・爪の状態、異常ヘモグロビンなどで信頼できない場合、この乖離だけで検体誤差とは判断しない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "本問では、シリンジへの逆流が弱く陰圧をかけて採血していたため、採血手技に伴う検体の信頼性低下が疑われる。静脈血の誤採取または静脈血混入は、PaO2 30 Torrと信頼できるSpO2 94％の乖離を説明しうるが、弱い逆流と陰圧採血だけでは静脈血だったとは確定できない。室内気で呼吸状態が悪化せず、上記の条件でSpO2が信頼できる場合は、採血部位・血液の種類を確認して動脈血を採取しなおし、再分析する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "SpO2や臨床状態は動脈血ガスの解釈に有用な情報であるが、パルスオキシメトリは動脈血ガスの完全な代替ではない。SpO2を判断材料にする場合は、採血時と同等の酸素投与条件、安定した脈波と良好な末梢灌流を確認し、体動・低灌流・センサー不良・皮膚や爪の状態・異常ヘモグロビンなどで信頼性が損なわれていないかを評価する。これらを満たして検査値が臨床状態と矛盾する場合は検体再確認が必要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "採血後の検体管理",
+      "statements": [
+        {
+          "id": "C9",
+          "text": "採血後も血液細胞の代謝により酸素消費、二酸化炭素産生、乳酸産生が進行し、時間経過に伴って検体のpH・ガス値が変化するため、分析までの時間は短くする。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "プラスチックシリンジでは低温保存によりガス透過性の影響が問題となりうるため、従来のガラスシリンジを氷上保存する方法をそのまま適用すべきではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "採血後は抗凝固薬と血液を十分に混和し、分析前にも赤血球沈降を避けるため再混和する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "本問の対応",
+      "statements": [
+        {
+          "id": "C12",
+          "text": "室内気で呼吸状態が悪化しておらず、採血時と同等の条件で測定した信頼できるSpO2が保たれ、PaO2だけが著しく臨床状態と矛盾し、採血手技にも問題がある場合は、深呼吸、酸素投与、Dダイマー測定、心エコーより先に、採血部位と血液の種類を確認した信頼できる動脈血の再採取・再分析を行う。呼吸状態、SpO2、脈波または灌流が不安定なら、この再検優先の判断を適用せず、臨床的な酸素化評価と救急対応を優先する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC6",
+            "SRC7",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "酸素投与は患者の実際の酸素化と臨床状態に基づいて判断する治療であり、室内気で呼吸状態と信頼できるSpO2が安定し、採血誤差が疑われる異常なPaO2だけを理由に開始する対応ではない。一方、呼吸不全または重篤な低酸素血症が臨床的に疑われる場合は、検体誤差の可能性があっても再採血の結果を待たず、必要な酸素投与・呼吸管理を開始し、同時に信頼できる酸素化評価を行う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC7"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "深呼吸を促す",
+      "points": "深呼吸は換気状態を変化させうるが、採血された検体そのものの誤りを修正しない。本問のようにPaO2が臨床状態と不一致で採血手技に問題がある場合は、呼吸操作ではなく再採血が必要である。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "酸素投与を開始する",
+      "points": "酸素投与は確認された低酸素血症や臨床状態に応じて行う治療である。患者のSpO2・脈波・末梢灌流・呼吸状態が安定し、PaO2だけが極端に低い場合は、まず検体誤差を確認する。本問では再採血が優先される。ただし呼吸不全や重篤な低酸素血症が疑われる場合は、再採血を待たず酸素投与・呼吸管理を行う。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3",
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "Dダイマー測定",
+      "points": "Dダイマーは静脈血栓塞栓症、特に肺血栓塞栓症が臨床的に疑われる場合の診断アルゴリズムで用いる検査であり、動脈血ガス検体の信頼性を評価・修正する検査ではない。肺血栓塞栓症を疑う臨床状況がなければ、異常なPaO2だけを理由に優先して測定するものではない。肺塞栓症を疑う場合でも、Dダイマーは検査前確率が低いまたは中等度で、適用するアルゴリズムが除外検査として認める対象に限って用い、検査前確率が高い場合に陰性Dダイマーだけで除外しない。",
+      "sourceIds": [
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "心エコー検査",
+      "points": "心エコーは心腔の大きさ・容積、心室機能など心臓の構造・機能を定量評価する検査であり、採血手技による動脈血ガスの誤差を解決しない。本問の最初の対応は心エコーではなく、動脈血の再採取である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "静脈血・不適切な採血",
+      "points": "静脈血は動脈血より酸素分圧が低く、動脈酸素化の評価には不適切である。弱い逆流に対して陰圧をかけた採血では、静脈血の誤採取や静脈血混入を含む検体不良を疑うが、静脈血だったとは断定せず、採血部位・血液の種類・採血操作を再確認して信頼できる動脈血を採取しなおす。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "対象問題の第115回は2021年出題である。2021年時点では、SRC1が引用するCLSI C46-A2の考え方と2017年BTS酸素ガイドラインが参照可能であった。2026年時点で公開取得できたBTS公式ページは2023年から目標酸素飽和度のガイドライン更新が開始された旨を示すが、最新版全文の該当条項を本調査では取得できなかったため、2017〜2026年に再検の原則が完全に不変であるとは断定せず、本問の条件下での検体確認・再分析という限定的主張にとどめる。",
+    "SRC1は2013年のレビューで、IFCC 1995年勧告およびCLSI C46-A2を基礎に、空気混入回避、迅速搬送、適切な混和、臨床所見と不一致時の再分析をまとめている。",
+    "CLSIの最新版本文は公開範囲を確認できなかったため、採血後の具体的な許容時間などはここでは断定せず、一般原則に限定した。",
+    "プラスチックシリンジの使用が一般化したため、従来のガラスシリンジを前提とした氷上保存の扱いは現在の標準と一致しない可能性があり、容器材質と施設手順を考慮する必要がある。",
+    "FDAは2025年に医療用パルスオキシメータの精度・性能改善に関するドラフトガイダンスを公表しており、皮膚色を含む測定精度の問題は更新中である。したがってSpO2は採血時の酸素条件、脈波、灌流、体動、センサー状態を確認したうえで補助的に解釈し、異常ヘモグロビンが疑われる場合はパルスオキシメータ単独で酸素化を確定しない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Preanalytical considerations in blood gas analysis",
+      "url": "https://www.biochemia-medica.com/en/journal/23/1/10.11613/BM.2013.005",
+      "publisher": "Croatian Society of Medical Biochemistry and Laboratory Medicine, Biochemia Medica",
+      "kind": "review",
+      "points": "動脈・静脈血ガスの使い分け、空気混入、気泡、過度の吸引、抗凝固薬、混和、搬送遅延、温度、臨床状態と不一致時の再分析を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Approved IFCC recommendations on whole blood sampling, transport and storage for simultaneous determination of pH, blood gases and electrolytes",
+      "url": "https://doi.org/10.1515/cclm.1995.33.4.247",
+      "publisher": "International Federation of Clinical Chemistry and Laboratory Medicine",
+      "kind": "guideline",
+      "points": "全血の採取、搬送、保存に関する国際的勧告。"
+    },
+    {
+      "id": "SRC3",
+      "title": "British Thoracic Society Guideline for oxygen use in adults in healthcare and emergency settings",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28883921/",
+      "publisher": "British Thoracic Society / BMJ Respiratory Research",
+      "kind": "guideline",
+      "points": "成人における酸素投与は臨床状態と酸素化評価に基づいて管理することを支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "2019 ESC Guidelines for the diagnosis and management of acute pulmonary embolism",
+      "url": "https://academic.oup.com/eurheartj/article/41/4/543/5556136",
+      "publisher": "European Society of Cardiology",
+      "kind": "guideline",
+      "points": "肺血栓塞栓症が疑われる場合の臨床確率評価とDダイマーの位置づけを支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Recommendations for Cardiac Chamber Quantification by Echocardiography in Adults",
+      "url": "https://www.asecho.org/guidelines/",
+      "publisher": "American Society of Echocardiography",
+      "kind": "society",
+      "points": "心エコーが心腔・心機能など心臓構造と循環動態の評価に用いられることを支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Pulse Oximeter Basics",
+      "url": "https://www.fda.gov/consumers/consumer-updates/pulse-oximeter-basics",
+      "publisher": "U.S. Food and Drug Administration",
+      "kind": "government",
+      "points": "SpO2は血中酸素レベルの推定値であり、低灌流、皮膚色、皮膚厚、皮膚温、喫煙、マニキュアなどで精度が影響されること、臨床症状など他の情報と併せて解釈することを支持する。"
+    },
+    {
+      "id": "SRC7",
+      "title": "BTS Guideline for oxygen use in adults in healthcare and emergency settings: Web Appendix 3, Summary of guideline for hospital use",
+      "url": "https://www.brit-thoracic.org.uk/document-library/guidelines/emergency-oxygen/web-appendix-03-summary-of-guideline-for-hospital-use",
+      "publisher": "British Thoracic Society",
+      "kind": "guideline",
+      "points": "酸素は薬剤として処方し、急性期成人では臨床状況に応じた目標SpO2を設定して投与・調整し、安定後は減量・中止するという方針を支持する。原著はO’Driscoll BR et al. Thorax. 2017;72(Suppl 1):i1-i90."
+    },
+    {
+      "id": "SRC8",
+      "title": "Recommendations for Cardiac Chamber Quantification by Echocardiography in Adults: An Update from ASE and EACVI",
+      "url": "https://www.asecho.org/wp-content/uploads/2016/02/2015_ChamberQuantificationREV.pdf",
+      "publisher": "American Society of Echocardiography / European Association of Cardiovascular Imaging, Journal of the American Society of Echocardiography",
+      "kind": "guideline",
+      "points": "成人の心腔サイズ・容積、左室駆出率などを心エコーで定量評価する勧告本文。Lang RM et al. J Am Soc Echocardiogr. 2015;28:1-39."
+    },
+    {
+      "id": "SRC9",
+      "title": "第115回医師国家試験 正答値表",
+      "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp210416-01seitou.pdf",
+      "publisher": "厚生労働省",
+      "kind": "government",
+      "points": "第115回医師国家試験F064の正答をEとする公式正答値表。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-10",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

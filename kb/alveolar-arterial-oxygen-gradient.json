@@ -1,0 +1,288 @@
+{
+  "conceptId": "alveolar-arterial-oxygen-gradient",
+  "nameJa": "肺胞気動脈血酸素分圧較差",
+  "nameEn": "Alveolar-Arterial Oxygen Gradient",
+  "questionIds": [
+    "medical-111-E-069",
+    "medical-112-C-066",
+    "medical-114-D-075",
+    "medical-117-F-071",
+    "medical-119-C-074"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義と計算式",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "肺胞気動脈血酸素分圧較差（A−aDO2）は、肺胞気酸素分圧（PAO2）から動脈血酸素分圧（PaO2）を引いた値であり、A−aDO2＝PAO2−PaO2で求める。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "臨床で用いる簡略肺胞気方程式は、PAO2＝FiO2×（PB−PH2O）−PaCO2／Rである。PBは大気圧、PH2Oは37℃で47 Torr、FiO2は吸入酸素濃度、PaCO2は動脈血二酸化炭素分圧、Rは呼吸商である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "この簡略式では、動脈血のPaCO2を肺胞気CO2分圧の近似として用い、R＝0.8は設問で指定された値または計算上の仮定として扱う。完全な肺胞気方程式に含まれるFiO2とRに依存する補正項を省略するため、低FiO2・通常の室内気での設問計算に適し、高FiO2では省略の影響が大きくなり得る。第114回の97 Torrはこの簡略式による公式正答である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "室内気ではFiO2＝0.21を用いるか、標準大気圧付近で37℃の飽和水蒸気圧47 Torrを差し引いた加湿後の吸入気酸素分圧（0.21×（760−47）≒150 Torr）を、問題文が指定する近似として用いる。第111回・第112回は設問指定またはこの近似を用い、第119回のように大気圧が指定される場合は、指定したPBから吸入気酸素分圧を計算する。明示的にPB、PH2O、Rが与えられた場合は、それらを方程式に代入する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "A−aDO2の計算にはPaO2、PaCO2、FiO2、大気圧、37℃の水蒸気圧、呼吸商を用いるため、pHやHCO3−は直接の計算項ではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態生理と解釈",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "A−aDO2の正常範囲・開大の判定には、年齢、測定時のFiO2（酸素投与の有無）、大気圧などの条件が関係するため、固定した単一の基準値をすべての患者・測定条件に適用しない。対象5問では、まず設問条件から数値を算出し、その後に年齢・FiO2を踏まえた臨床的解釈と区別する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "低酸素血症でA−aDO2が正常範囲に保たれる主な状況は、肺胞低換気や吸入気酸素分圧低下などが単独で低酸素血症を生じ、肺胞に到達する酸素分圧自体が低下する場合である。吸入気酸素分圧低下には、FiO2が同じでも大気圧が低下する場合を含む。V/Q不均衡、右左シャント、拡散障害などが併存すればA−aDO2は開大し得る。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "換気血流比不均衡、右左シャント、肺胞毛細血管膜を介する酸素拡散障害では、肺胞酸素分圧に比べて動脈血酸素分圧が低下するため、A−aDO2は開大する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "肺塞栓では肺血流が遮断された領域で高V/Q比・肺胞死腔が増加し、反射性過換気やV/Q不均衡によって低酸素血症を来し得るため、A−aDO2は開大し得る。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "線維化を伴う間質性肺疾患（特に特発性肺線維症など）では、肺胞毛細血管膜の肥厚・拡散能低下が低酸素血症、特に労作時低酸素血症に寄与し得る。ただし、間質性肺疾患全般に一律に同じ病態があるとはいえず、臨床所見とA−aDO2の開大だけで特発性肺線維症を確定したり、低酸素血症を拡散障害だけに帰属したりはできない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "対象問題の計算",
+      "statements": [
+        {
+          "id": "C11",
+          "text": "medical-111-E-069では、PAO2＝150−32／0.8＝110 Torr、A−aDO2＝110−71＝39 Torrとなる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "medical-112-C-066では、PAO2＝150−36／0.8＝105 Torr、A−aDO2＝105−79＝26 Torrとなる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "medical-114-D-075では、PAO2＝0.28×（760−47）−36／0.8＝154.64 Torr、A−aDO2＝154.64−58＝96.64 Torrであり、四捨五入して97 Torrとなる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "medical-117-F-071では、PAO2＝0.21×（760−47）−26／0.8＝117.23 Torr、A−aDO2＝117.23−52＝65.23 Torrであり、四捨五入して65 Torrとなる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "medical-119-C-074では、PAO2＝0.21×（767−47）−38／0.8＝103.7 Torr、A−aDO2＝103.7−68＝35.7 Torrであり、四捨五入して36 Torrとなる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "medical-117-F-071の胸痛、頻呼吸、頻脈、低酸素血症、右下腿浮腫、経口避妊薬使用は肺塞栓を示唆する臨床情報であり、A−aDO2の開大は肺血栓塞栓症に伴うガス交換障害と整合する。ただし、A−aDO2単独で肺塞栓を確定診断することはできず、正常範囲でも急性肺塞栓症を除外できない。なお、出題文は「経口避妊薬」とのみ記載し、エストロゲン含有配合製剤かプロゲスチン単剤かを特定していないため、薬剤の種類によるVTEリスク差まではこの設問から判定できない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC5",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "medical-119-C-074の進行性労作時呼吸困難、咳嗽、両側肺底部fine crackles、胸部X線の線状網状影は、線維化を伴う間質性肺疾患（特発性肺線維症を含む）にみられる所見と整合し、拡散障害を含むガス交換障害によるA−aDO2開大を考える根拠となる。ただし、問題文の症状・聴診所見・胸部X線の記述（画像自体は添付されていない）とA−aDO2だけから、特発性肺線維症の確定や拡散障害への単独帰属はできない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC6"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "肺胞低換気",
+      "points": "肺胞低換気、またはFiO2が同じでも大気圧低下などによる吸入気酸素分圧低下が単独で低酸素血症を生じる場合、PAO2とPaO2が同程度に低下し、A−aDO2は通常大きく開大しない。V/Q不均衡、シャント、拡散障害などが併存すれば開大し得る。一方、V/Q不均衡、シャント、拡散障害ではA−aDO2が開大する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "肺塞栓症",
+      "points": "肺塞栓症では肺動脈血流遮断による高V/Q領域・死腔増加、反射性過換気、V/Q不均衡により低酸素血症を来し得る。A−aDO2開大は整合するが、正常範囲でも急性肺塞栓症を除外できず、A−aDO2単独では診断できない。経口避妊薬は一括りにせず、エストロゲン含有配合ホルモン製剤とプロゲスチン単剤を区別する必要がある。第117回の出題文は製剤を特定していない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3",
+        "SRC5",
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "間質性肺疾患・特発性肺線維症",
+      "points": "線維化を伴う間質性肺疾患、特に特発性肺線維症では、進行性労作時呼吸困難、乾性咳嗽、fine crackles、網状陰影などが手掛かりとなり、拡散を含むガス交換障害を来し得る。ただし、これらの所見とA−aDO2だけで特発性肺線維症を確定したり、拡散障害だけに帰属したりはできない。肺塞栓症の急性胸痛・頻脈・下肢腫脹とは臨床経過が異なり得る。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3",
+        "SRC4",
+        "SRC5",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "pH・HCO3−",
+      "points": "pHとHCO3−は酸塩基平衡の評価には重要だが、A−aDO2の直接計算には用いない。計算に必要なのはFiO2、大気圧、37℃の水蒸気圧、PaCO2、呼吸商、PaO2である。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第111〜119回（2017〜2025年頃）の対象問題では、設問条件に応じて簡略肺胞気方程式PAO2＝FiO2×（PB−PH2O）−PaCO2／R、37℃のPH2O＝47 Torr、R＝0.8を用いる計算法が採用され、提示された5問の公式正答はこの計算で再現できる。なお、SRC1は式の根拠であり、各設問の条件・公式正答そのものを直接提示する資料ではない。",
+    "A−aDO2の定義と肺胞気方程式は現在も基本概念として継続しているが、正常範囲の判定は年齢・FiO2・大気圧などの条件依存であり、固定値の時代差として扱わない。PIOPED（1995）は正常値の複数定義を比較し、正常でも肺塞栓を除外できないと報告した。",
+    "IPFについてはATS/ERS/JRS/ALAT 2022年ガイドライン（2023年PMC公開）を確認した。IPFの診断はUIPパターン等を含む臨床・画像・病理の統合であり、第119回の記述だけからIPF確定とはしない。第120回の対象問題はここに含まれず、同回相当への外挿や公式正答の裏付けは行っていない。",
+    "今回確認できた資料の範囲では、日本の診療ガイドラインによるA−aDO2計算式の版変更は確認できなかった。肺塞栓症・間質性肺疾患について、治療適応、薬剤用量、禁忌、緊急対応は記載していない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Causes and management of impaired gas exchange in critically ill patients",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11873002/",
+      "publisher": "BJA Education / Elsevier",
+      "kind": "review",
+      "points": "A−aDO2の定義、肺胞気方程式、正常A−a較差の考え方、低換気・V/Q不均衡・シャント・拡散障害・肺塞栓におけるガス交換異常を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Interpretation of arterial blood gas",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2936733/",
+      "publisher": "Indian Journal of Critical Care Medicine / Indian Society of Critical Care Medicine",
+      "kind": "review",
+      "points": "肺胞気方程式、PB＝760 mmHg、PH2O＝47 mmHg、R＝0.8、低酸素血症におけるA−a較差の解釈を支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Pulmonary Embolism (PE)",
+      "url": "https://www.merckmanuals.com/professional/pulmonary-disorders/pulmonary-embolism-pe/pulmonary-embolism-pe",
+      "publisher": "Merck Manual Professional Edition",
+      "kind": "review",
+      "points": "肺塞栓症の症状・徴候、頻呼吸・頻脈・低酸素血症、V/Q不均衡、経口避妊薬を含む血栓塞栓症リスク因子を支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Idiopathic Pulmonary Fibrosis",
+      "url": "https://www.merckmanuals.com/professional/pulmonary-disorders/interstitial-lung-diseases/idiopathic-pulmonary-fibrosis",
+      "publisher": "Merck Manual Professional Edition",
+      "kind": "review",
+      "points": "特発性肺線維症に限定した二次資料であり、進行性労作時呼吸困難、乾性咳嗽、fine crackles、網状陰影、拘束性障害、DLCO低下、労作時低酸素血症を支持する。間質性肺疾患全般への外挿には用いない。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Alveolar-arterial oxygen gradient in the assessment of acute pulmonary embolism",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7632205/",
+      "publisher": "PIOPED investigators / CHEST",
+      "kind": "primary-study",
+      "points": "血管造影で肺塞栓を診断・除外したPIOPED研究。正常A−a較差の定義を20 mmHg以下、年齢/4＋4、文献由来の年齢別値として比較し、正常値でも急性肺塞栓症を除外できないことを支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Idiopathic Pulmonary Fibrosis (An Update) and Progressive Pulmonary Fibrosis in Adults: An Official ATS/ERS/JRS/ALAT Clinical Practice Guideline",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9851481/",
+      "publisher": "American Thoracic Society / European Respiratory Society / Japanese Respiratory Society / Asociación Latinoamericana de Tórax",
+      "kind": "guideline",
+      "points": "IPFを原因不明の慢性線維化性間質性肺炎と定義し、UIPの画像所見として下葉・胸膜下優位の網状異常、牽引性気管支拡張、蜂巣肺などを扱う。線維化性ILDとIPFを同一視せず、臨床・画像・病理を統合した診断が必要であることを支持する。"
+    },
+    {
+      "id": "SRC7",
+      "title": "U.S. Medical Eligibility Criteria for Contraceptive Use, 2024",
+      "url": "https://www.cdc.gov/mmwr/volumes/73/rr/rr7304a1.htm",
+      "publisher": "U.S. Centers for Disease Control and Prevention",
+      "kind": "official",
+      "points": "避妊法をプロゲスチン単剤（POCs）と配合ホルモン避妊薬（CHCs：配合経口薬・貼付剤・膣リングなど）に区分し、VTEリスクの評価が製剤群・臨床条件ごとに異なることを支持する。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

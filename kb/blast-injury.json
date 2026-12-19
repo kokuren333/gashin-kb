@@ -1,0 +1,213 @@
+{
+  "conceptId": "blast-injury",
+  "nameJa": "爆傷",
+  "nameEn": "Blast injury",
+  "questionIds": [
+    "medical-112-C-005"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "爆傷の分類",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "一次爆傷は爆発直後の衝撃波・圧力波による直接的な圧外傷であり、飛散物による二次爆傷、身体の吹き飛ばし・物体への衝突による三次爆傷、熱傷・吸入傷害・圧挫傷などの四次爆傷とは区別される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "圧力波による臓器障害",
+      "statements": [
+        {
+          "id": "C2",
+          "text": "一次爆傷は、急激な高圧相とその後の陰圧相からなる圧力波によって生じ、空気を含む臓器、または空気と組織・液体の境界を有する部位が障害されやすい。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "一次爆傷で典型的に障害されるのは肺、消化管、聴覚器であり、肺では肺胞破裂、肺出血、気胸などを生じうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "眼球は空気を含む臓器ではないが、眼球の一次爆傷は爆風の圧力波そのものによって生じうる。SRC3は角膜位置の圧力波を測定した実験であり、臨床的な眼外傷の発生率を示す研究ではないため、眼球が一次爆傷の対象となりうるという分類上の根拠はSRC5、角膜に圧力波が到達しうることの実験的根拠はSRC3として区別する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "胸椎のような骨性構造は、空気を含む臓器ではないため、典型的な圧力波による一次爆傷は受けにくい。胸椎骨折を二次・三次爆傷と分類できるのは、飛散物の直撃、または身体の吹き飛ばしによる固定物・地面への衝突など、その機序が確認された場合であり、損傷部位だけから機序を決めてはならない。同一患者には一次・二次・三次・四次の機序が併存しうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "代表的な障害部位",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "鼓膜は圧力波に対して脆弱で、鼓膜穿孔、耳痛、難聴、耳鳴などの聴覚器障害を生じうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "肺の一次爆傷では、呼吸困難、低酸素血症、肺出血、気胸などを生じうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "消化管も空気を含むため一次爆傷の対象となり、腸管壁損傷、出血、穿孔などを生じうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "問題への適用",
+      "statements": [
+        {
+          "id": "C9",
+          "text": "第112回 medical-112-C-005のように、典型的な爆発条件で「圧力波による一次爆傷を受けにくい臓器」を比較する設問では、眼球、鼓膜、肺、消化管はいずれも一次爆傷を生じうる一方、胸椎は空気を含まない骨性構造であるため、選択肢上の正答は胸椎となる。ただし、実際の相対的な受傷性は爆発規模、距離、圧力波の方向・入射角、遮蔽、眼保護具、飛散物や衝突の有無などで変わり、「胸椎が常に最も受傷しにくい」または眼球が常に胸椎より受傷しやすいという一般則を意味しない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3",
+            "SRC5"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "眼球",
+      "points": "眼球は典型的な空気含有臓器ではないが、一次眼球爆傷は圧力波そのものによって起こりうる。SRC5は一次眼球爆傷を分類として明記し、SRC3は角膜位置の圧力波を実験的に測定している。ただし、SRC3は眼保護具の形状・適合と角膜圧力の研究で、臨床眼外傷の頻度を直接測定したものではない。したがって本問では、眼球を胸椎との比較対象に含めるが、爆発条件、距離、入射角、遮蔽、眼保護具などにより実際の受傷性は変わり、胸椎より常に受傷しやすいとは断定しない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "鼓膜",
+      "points": "鼓膜は圧力波に対して非常に脆弱な聴覚器であり、鼓膜穿孔や難聴を生じうる。一次爆傷を受けやすい代表部位である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "肺",
+      "points": "肺は空気を含むため一次爆傷の主要標的であり、肺胞破裂、肺出血、気胸などを生じうる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "消化管",
+      "points": "消化管は管腔内に空気を含むため、圧力波による一次爆傷を受けうる。腸管損傷や穿孔は一次爆傷に含まれる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "胸椎",
+      "points": "胸椎は骨性構造で空気を含まないため、典型的な圧力波による一次爆傷は受けにくい。胸椎骨折などを二次爆傷または三次爆傷と呼べるのは、飛散物の直撃、身体の吹き飛ばし、固定物・地面への衝突などの具体的機序が確認された場合であり、部位だけでは分類できない。また、同一患者に複数の爆傷機序が併存しうる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第112回（2018年）の出題時点に近い公開資料として、SRC1（1986年）は一次爆傷がほぼ空気含有臓器に生じること、SRC5（2011年）は眼球の一次・二次・三次・四次爆傷を区別しうることを示していた。したがって、当時の設問は肺・消化管・聴覚器を典型例、骨性構造を相対的に受けにくい部位として比較する基本分類で判定できる。",
+    "出題後のSRC2（2016年）は一次〜四次爆傷と、一次＝圧力波、二次＝飛散物、三次＝身体の移動・衝突という機序分類を整理している。SRC3（2017年）は眼保護具条件を変えた角膜位置の圧力測定を報告しており、眼球の受傷性が保護具の適合や入射条件に依存することを補足するが、臨床眼外傷の発生率の資料ではない。",
+    "2026年時点で今回取得できた範囲では、爆傷全般を対象とする日本の診療ガイドライン最新版は確認できなかった。また、第112回から現在までの間に、一次爆傷の基本分類（圧力波、飛散物、移動・衝突、その他）を変更する資料は確認できないため、ここでの主張はSRC1・SRC2・SRC5の総説とSRC3の実験が支持する範囲に限定する。実際の受傷性は爆発条件、距離、方向、遮蔽、眼保護具、飛散物・衝突の有無で変動するため、設問の相対比較を臨床上の普遍的順位に一般化しない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Primary blast injuries",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3535591/",
+      "publisher": "Annals of Emergency Medicine / Elsevier",
+      "kind": "review",
+      "points": "一次爆傷の定義、二次・三次爆傷との区別、空気を含む臓器である肺・消化管・聴覚器が主な障害部位であること、肺損傷の概要を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Blast Injuries: From Improvised Explosive Device Blasts to the Boston Marathon Bombing",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26761543/",
+      "publisher": "Radiological Society of North America, Radiographics",
+      "kind": "review",
+      "points": "一次〜四次爆傷の分類、一次爆傷が爆発時の圧力波によること、二次爆傷が飛散物、三次爆傷が身体の移動・衝突によることを支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Blast Wave Dynamics at the Cornea as a Function of Eye Protection Form and Fit",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28291478/",
+      "publisher": "Association of Military Surgeons of the United States, Military Medicine",
+      "kind": "primary",
+      "points": "圧力波が角膜部に作用し、一次性眼外傷が生じうることを支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "爆傷に関連した衝撃波の生体作用",
+      "url": "https://www.jstage.jst.go.jp/article/jshpreview/34/4/34_183/_article/-char/ja",
+      "publisher": "日本高圧力学会・高圧力の科学と技術",
+      "kind": "society",
+      "points": "爆傷に関連する衝撃波の生体作用と、耳・鼓膜を含む聴覚器障害の概説を支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "The injured eye",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3013431/",
+      "publisher": "Philosophical Transactions of the Royal Society B / Royal Society",
+      "kind": "review",
+      "points": "眼球の爆傷は一次（爆風そのもの）、二次（飛散物）、三次（構造物の崩壊・固定物への衝突）、四次（熱傷など）に分類できることを支持する。眼球の一次爆傷が起こりうることの臨床的分類根拠として用い、眼外傷の頻度やSRC3の角膜圧力測定結果とは区別する。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-10",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

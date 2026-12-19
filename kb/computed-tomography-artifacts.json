@@ -1,0 +1,249 @@
+{
+  "conceptId": "computed-tomography-artifacts",
+  "nameJa": "CTアーチファクト",
+  "nameEn": "Computed Tomography Artifacts",
+  "questionIds": [
+    "medical-120-C-059"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "CTアーチファクトとは、実際の組織・物体のX線減弱係数や位置・形状と、再構成画像上のCT値・位置・形状との不一致として現れる、実在しない濃度・構造、位置ずれ、二重像、ぼけなどの画像品質低下である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "アーチファクトの原因は、患者由来（体動、金属など）、物理現象由来（ビームハードニング、散乱、光子不足など）、装置由来、再構成・撮像法由来に分類できる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "発生機序",
+      "statements": [
+        {
+          "id": "C3",
+          "text": "撮像中の患者・呼吸・心拍などの運動は投影データの整合性を損ない、ぼけ、二重像、帯状または線状アーチファクトを生じうる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "金属は高いX線減弱によりビームハードニング、散乱、光子不足を生じ、金属周囲の明暗の線状・放射状アーチファクトを来しうる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "心臓ペースメーカの本体・リードは金属を含むため、胸部CTで金属アーチファクトの原因となりうる。ただし影響の程度は金属の材質、位置、ガントリ面との関係、撮像・再構成条件に依存する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "設問への適用",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "本症例で胸部単純CTのアーチファクト原因となるのは、④心臓ペースメーカ植込み術後と⑤撮像中に絶えず右半身を動かす状態であり、厚生労働省の第120回医師国家試験正答値表でもC-059の正答はD・E（d、e）である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC4",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "ペースメーカは金属アーチファクト、体動はモーションアーチファクトを生じるため、肺結節の評価を妨げる可能性がある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "各選択肢との対比",
+      "statements": [
+        {
+          "id": "C8",
+          "text": "気腫性変化は肺実質の低吸収域としてCTで観察される実在の病変所見であり、それ自体は体動や金属による画像再構成上のアーチファクトではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "大動脈の石灰化は高吸収物質としてCT上に描出される実在の解剖学的・病理学的所見であり、高密度物質としてビームハードニング等に関与しうる。ただし本設問では、ペースメーカのような金属植込みや撮像中の体動と比較して、単独の大動脈石灰化を典型的な患者由来アーチファクト原因とする選択肢ではない、という設問内の比較判断に限って除外する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC6",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "経鼻経管栄養は製品により材質・放射線不透過ライン・金属部品の有無が異なるため、チューブの存在だけから金属アーチファクトを断定できない。通常の胸部単純CTで本設問のような主要なアーチファクト原因と判定するには、撮像範囲内の高密度マーカー・金属部品やそれによる局所的な画像障害の記載が必要であり、設問の記載だけからは推定しない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC7"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "①経鼻経管栄養",
+      "points": "経鼻経管栄養チューブは製品仕様が一様ではなく、公式製品情報でもポリウレタン製で放射線不透過ラインを備える製品がある一方、放射線不透過性やラインの有無が製品ごとに示される。したがってチューブの存在のみで金属アーチファクトを判定せず、撮像範囲内の高密度部品・マーカーと画像障害の記載がある場合に限って局所的影響を考える。本設問ではその記載がない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "②気腫性変化",
+      "points": "気腫は肺野の低吸収域として描出される実在の肺実質病変であり、モーションアーチファクトや金属アーチファクトの原因ではない。",
+      "sourceIds": [
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "③大動脈の石灰化",
+      "points": "石灰化は高吸収物質として描出される実在所見で、高密度物質はビームハードニング等に関与しうる。しかしSRC6は心臓・冠動脈・大動脈弁石灰化の報告指針であり、大動脈壁石灰化が本設問でアーチファクトを生じないことを直接示す資料ではない。したがって、本設問での除外は『単独の大動脈石灰化をペースメーカや体動と同列の典型的原因とは扱わない』という選択肢比較に限定する。",
+      "sourceIds": [
+        "SRC2",
+        "SRC6",
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "④心臓ペースメーカ",
+      "points": "ペースメーカ・ICDリードの高密度材料はビームハードニングやstreak artifactを生じ、診断可能性を低下させうる。正解選択肢であり、公式正答値表でもDが正答に含まれる。",
+      "sourceIds": [
+        "SRC4",
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "⑤絶えず右半身を動かす状態",
+      "points": "撮像中の患者体動は投影データの不整合を生じ、ぼけ、二重像、線状・帯状アーチファクトを来す。正解選択肢である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第111〜120回（2017〜2026年頃）の標準でも、患者体動によるモーションアーチファクトと金属によるアーチファクトをCTの代表的な患者由来アーチファクトとする整理は現在も基本的に変わらない。第120回C-059（2026年）の公式正答は厚生労働省正答値表でD・Eと確認できる。",
+    "2017年のレビューは密度の高い物体由来の不可避アーチファクトと撮像・再構成条件由来の回避可能アーチファクトを整理している【SRC2】。その後、2019年には画像ベースの金属アーチファクト低減アルゴリズム【SRC9】、2022年の心臓デバイスレビューではデュアルエネルギーCT・後処理による影響低減【SRC4】が報告されている。これらは補正・低減技術の進歩を示すが、金属や体動が原因となる原理自体の変更を示すものではない。",
+    "今回確認できた資料には、CTアーチファクト一般を対象とする日本の診療ガイドラインは含まれなかったため、一般原理は放射線医学の査読レビュー、医学教科書、ペースメーカ関連の査読論文に基づいて限定的に記載した。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Artifacts in CT: recognition and avoidance",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15537976/",
+      "publisher": "Radiological Society of North America / Radiographics",
+      "kind": "review",
+      "points": "CTアーチファクトの分類、患者体動・金属による患者由来アーチファクト、予防・回避の基本原理。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Computed Tomography Artifacts",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-319-53496-1_3",
+      "publisher": "Springer Nature",
+      "kind": "review",
+      "points": "CT値と実際の減弱係数の不一致としてのアーチファクト、密度の高い物質による不可避アーチファクト、金属アーチファクト低減法。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Computed Tomography",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31725230/",
+      "publisher": "Springer International Publishing / Medical Imaging Systems: An Introductory Guide",
+      "kind": "textbook chapter",
+      "points": "登録URLの文献はStatPearlsではなく、Maierら編『Medical Imaging Systems: An Introductory Guide』第8章（Springer、2018年）である。CTの基礎的説明を参照するが、金属・体動の具体的主張はSRC1、SRC2、SRC4で補う。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Coronary computed tomography and cardiac devices: Diagnostic results or nothing but artifacts?",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35788766/",
+      "publisher": "European Heart Journal - Cardiovascular Imaging / PubMed",
+      "kind": "review",
+      "points": "ペースメーカ・ICDリードによる金属アーチファクト、ビームハードニング・線状アーチファクト、影響因子。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Utility of lung density measurements in the diagnosis of emphysema",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17307350/",
+      "publisher": "European Respiratory Journal / PubMed",
+      "kind": "primary",
+      "points": "肺気腫がCT上の低吸収域として評価される実在の肺実質所見であること。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Reporting incidental coronary, aortic valve and cardiac calcification on non-gated thoracic computed tomography",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7774698/",
+      "publisher": "British Society of Cardiovascular Imaging, British Society of Cardiac Computed Tomography, British Society of Thoracic Imaging",
+      "kind": "guideline",
+      "points": "非ゲート胸部CTで冠動脈・大動脈弁・心臓の石灰化を高吸収物質として同定・評価するためのコンセンサス。大動脈壁石灰化のアーチファクト非発生や本設問の除外判断を直接根拠づける資料ではない。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Polyurethane feeding tubes - with stylet",
+      "url": "https://www.vygon.com/en/products/enteral/enfitr-nutrifittm-feeding-systems/feeding-tubes/polyurethane-feeding-tubes-stylet",
+      "publisher": "Vygon official product information",
+      "kind": "manufacturer information",
+      "points": "成人・小児の経腸栄養用ポリウレタン経管栄養チューブで、放射線不透過ラインを備える製品仕様を示す。経鼻経管栄養チューブの材質・放射線不透過性が製品依存であることの一次情報。"
+    },
+    {
+      "id": "SRC8",
+      "title": "第120回医師国家試験正答値表",
+      "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken01/dl/seitou.pdf#page=2",
+      "publisher": "厚生労働省",
+      "kind": "official answer key",
+      "points": "第120回C-059の正答をD・Eとする公式正答値表。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Model Image-Based Metal Artifact Reduction for Computed Tomography",
+      "url": "https://link.springer.com/article/10.1007/s10278-019-00210-6",
+      "publisher": "Journal of Imaging Informatics in Medicine / Springer",
+      "kind": "primary",
+      "points": "2019年発表の画像ベース金属アーチファクト低減アルゴリズムとファントム・臨床画像での評価。2017年以降の補正技術進歩を時点付きで示す。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-10",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

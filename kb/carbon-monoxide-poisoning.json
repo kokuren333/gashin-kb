@@ -1,0 +1,423 @@
+{
+  "conceptId": "carbon-monoxide-poisoning",
+  "nameJa": "一酸化炭素中毒",
+  "nameEn": "Carbon monoxide poisoning",
+  "questionIds": [
+    "medical-114-A-051",
+    "medical-116-C-057"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・曝露源",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "一酸化炭素（CO）は不完全燃焼で発生する無色・無臭の気体で、ガソリンエンジン、暖炉、発電機、練炭、火災などが曝露源となる。閉鎖空間で内燃機関を使用すると、複数人が同時に頭痛・悪心・意識障害を呈し得る。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "自然換気が不十分な場所では、内燃機関を有する機械や練炭コンロの使用を避け、やむを得ない場合も換気、CO濃度測定、作業方法の改善などを行う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態生理",
+      "statements": [
+        {
+          "id": "C3",
+          "text": "COはヘモグロビンに酸素より高い親和性で結合してカルボキシヘモグロビン（COHb）を形成し、血液の酸素運搬を障害する。また、細胞内呼吸、ミトコンドリア機能、酸素利用も障害し、心筋と中枢神経系を傷害する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "COHb濃度は曝露終了後に低下するため、来院時のCOHb値は曝露時の最高値や中毒の重症度を必ずしも反映しない。治療判断は曝露歴、意識障害、神経症状、心筋障害、アシドーシスなどの臨床所見を重視する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "CO中毒では急性期の症状が改善した後、数日から数週後に記憶・認知障害、精神症状、運動障害、けいれんなどの遅発性神経学的後遺症が出現することがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症状・身体所見",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "代表症状は頭痛、めまい、脱力、悪心・嘔吐、胸痛、息切れ、意識障害であり、重症例では失神、昏睡、けいれん、低血圧、代謝性アシドーシス、心筋虚血・不整脈を来す。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "発熱を伴わず、同一環境にいた複数人が同様の頭痛・悪心・意識障害を呈する場合は、CO中毒を強く疑う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "通常のパルスオキシメータは酸化ヘモグロビンとCOHbを区別できないため、CO中毒でもSpO2が正常または高値に見えることがある。SpO2 97〜99％はCO中毒を否定しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "紅潮または鮮紅色の皮膚はCO中毒の必須所見ではなく、チアノーゼがないことでもCO中毒を除外できない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "血液ガスのPaO2は血漿に溶解した酸素の分圧を示すため、COHbによるヘモグロビンの酸素運搬障害を直接評価しない。乳酸上昇やアシデミアは重症度評価の材料となるが、CO中毒の原因を単独で確定する所見ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断",
+      "statements": [
+        {
+          "id": "C11",
+          "text": "診断は、CO曝露を示唆する病歴・環境情報と症状に加え、血中COHbを多波長分光光度計（CO-oximeter）で測定して行う。動脈血または静脈血を用いることができるが、搬送中を含む先行酸素投与でもCOHbは低下し得るため、曝露歴と症状が整合する場合は低値・陰性でも臨床的疑いを維持する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "CDCの2026年8月21日更新の臨床指針では、COHb 2％以上（非喫煙者）または9％超（喫煙者）は、適切な曝露歴がある場合にCO中毒を強く支持する。ただし曝露終了後または搬送中の酸素投与でCOHbは低下するため、低値・陰性だけで否定できない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "COHb値だけでは重症度、転帰、治療反応を十分に予測できないため、意識状態、神経診察、心電図・心筋逸脱酵素、酸塩基平衡などを併せて評価する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "意識障害の鑑別として、低血糖、薬物・アルコール中毒、外傷、煙吸入、脳卒中などを評価する。CO中毒が疑われても、必要に応じて血糖、毒物検査、頭部CTまたはMRIなどを追加する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "重症CO中毒、特に意識消失または心肺症状を伴う場合は、心電図・心筋バイオマーカー、胸部画像、頭部画像を検討するが、これらは酸素投与や気道・呼吸・循環の安定化に先行しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "初期治療",
+      "statements": [
+        {
+          "id": "C16",
+          "text": "疑った時点で患者をCO曝露環境から安全に離脱させ、気道・呼吸・循環を評価し、直ちに高濃度の100％酸素を投与する。COHb測定結果を待って酸素投与を開始してはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "自発呼吸と気道防御が保たれている患者には、リザーバー付きマスクなどで高濃度の100％酸素を投与する。換気が不十分、意識障害で気道防御が困難、または呼吸不全の場合は、バッグ換気や気管挿管を含む補助換気・気道確保を行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "100％酸素はCOHbの解離・消失を促進する。症状が消失するまで継続し、臨床経過、神経学的所見、可能ならCOHbの正常化を反復評価して終了を判断する。意識障害などが遷延する場合は、CO中毒だけで説明せず、煙吸入、外傷、低血糖、薬物中毒、脳卒中などの併存・鑑別病態を再評価する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "成人のけいれん性てんかん重積状態は、全身けいれんが5分以上持続する場合、または発作間に意識が回復しないまま反復する場合を目安とし、持続時は呼吸・循環管理と並行してベンゾジアゼピン系薬剤を用いる。JRC蘇生ガイドライン2020では、成人の初期治療薬としてジアゼパムまたはロラゼパム静注を扱っている。投与時は呼吸抑制と血圧低下を監視し、短時間で停止して意識が回復した発作に一律に追加投与する意味ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "高気圧酸素療法（HBO）は、100％酸素による初期安定化の代替ではない。意識障害の遷延・一過性意識消失、神経学的異常、重度アシドーシス、心筋障害、呼吸不全、COHb高値、妊娠などでは、施設の可否と搬送リスクを含めて専門医と適応を検討する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "HBOの有効性に関するエビデンスは研究間の異質性が大きく、2025年のACEP臨床方針では、症候性患者の一部で重症度、HBO施設までの距離・時間などを考慮して検討し得るというレベルCの推奨であり、全例への一律適応ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "HBOの検討では、CDCが示すCOHb 25〜30％超を一つの材料とするが、臨床所見や曝露歴によってはそれ未満でも検討する。ドイツSRC2k 2021は可能なら曝露後6時間以内の開始を想定し、曝露終了から24時間を超えて受診した患者には推奨しないため、常圧酸素と初期安定化を続けながら早期に専門医へ相談する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "2025年ACEP臨床方針のHBO推奨対象は、救急外来を受診する成人の急性CO中毒のうち症候性患者である。院外救急、小児、妊婦・胎児曝露、慢性中毒、曝露終了から24時間を超える遅発受診には適用しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "妊娠可能年齢のCO中毒疑い例では妊娠検査を行う。妊娠中は母体の中毒が比較的軽く見えても胎児曝露を考慮し、CDCはHBOを優先する立場を示している。小児では成人の適応をそのまま外挿せず、搬送中の安定性と小児集中治療・高気圧酸素治療体制を踏まえて個別に判断する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "HBO施行前には搬送・治療の利益とリスク、耳・肺の圧外傷などを評価し、未処置の気胸は絶対禁忌であるため、疑えば施行前に確認・処置する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prognosis",
+      "title": "予後・フォローアップ",
+      "statements": [
+        {
+          "id": "C26",
+          "text": "急性期に改善しても遅発性神経学的後遺症が起こり得るため、退院時には再受診すべき神経症状を説明し、神経学的フォローアップを行う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC5"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "胃管挿入・胃洗浄",
+      "points": "COは吸入性ガスであり、胃内に存在する毒物ではない。胃管挿入や胃洗浄はCOの除去にならず、初期対応は曝露からの離脱、高濃度酸素、ABC評価である。薬物摂取が疑われる場合は別途鑑別・毒物検査を行う。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "ブドウ糖静注",
+      "points": "意識障害では血糖を速やかに測定して低血糖を評価する。低血糖を示す情報がないCO曝露例の第一選択は酸素投与であり、ブドウ糖はCOの解毒薬ではない。血糖測定が直ちに可能でない場合の処置は、低血糖の疑いの強さ、静脈路、意識・気道状態を含めて救急蘇生プロトコルで判断する。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "アドレナリン筋注",
+      "points": "アドレナリン筋注はCOHb形成や組織低酸素を改善せず、CO中毒の解毒・酸素運搬障害の治療にはならない。アナフィラキシーなど別の適応が併存する場合を除き、CO中毒の初期治療は高濃度酸素である。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "吸入β刺激薬",
+      "points": "吸入β刺激薬はCOHb形成や組織低酸素を改善せず、CO中毒の初期対応にはならない。気管支攣縮など別の気道病態が併存する場合は、その病態に対する処置として別途判断する。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "ジアゼパム",
+      "points": "ジアゼパムはCOを除去する薬剤ではないが、CO中毒に伴うけいれんの停止を目的とした初期治療として位置付けられる。したがって、けいれんを認める問題では酸素投与とともに選択肢となる。",
+      "sourceIds": [
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "頭部MRI・胸部エックス線",
+      "points": "頭部MRIや胸部エックス線は、重症例や鑑別診断、合併症評価に有用だが、酸素投与、けいれん対応、ABC安定化に先行する初期処置ではない。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "高気圧酸素療法",
+      "points": "意識障害・けいれんはHBOを検討する重症所見になり得るが、最初に行うべき対応は直ちに100％酸素を投与し、けいれん・気道・呼吸・循環を安定化することである。HBOは適応、搬送時間、施設可用性、合併症を考慮してその後に判断する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "煙吸入・シアン化物中毒",
+      "points": "閉鎖空間火災や煙吸入では、CO中毒に気道熱傷、肺障害、シアン化物中毒などが併存し得る。著明なアシドーシス、循環不全、神経症状が強い場合、または初期酸素投与で改善しない場合は、CO単独と決めつけず、気道熱傷・換気障害・シアン化物などの併存病態を評価する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第111〜120回の出題時期（2017〜2026年頃）を通じて、CO中毒を疑った場合の即時高濃度酸素投与、正常SpO2では否定できないこと、COHb測定、重症例でのHBO検討という基本方針は大きく変わっていない。",
+    "HBOの適応は一貫した閾値がなく、2017年ACEP方針はHBOまたは高流量常圧酸素を用いるレベルBとしつつ長期神経認知転帰の優越性は不明としていた。2025年ACEP臨床方針は、救急外来を受診する成人の急性・症候性患者に限り、症状の重症度と施設への距離・搬送時間を踏まえて選択的に検討するレベルCへ整理している。2017年版の書誌情報はACEP Clinical Policy, Ann Emerg Med. 2017;69(1):98-107. doi:10.1016/j.annemergmed.2016.11.003。",
+    "2021年のドイツSRC2kガイドラインは、意識障害の持続、代謝性アシドーシス、呼吸不全、心筋虚血などの重症所見および妊娠でHBOを提案しているが、エビデンスの確実性は低く議論がある。",
+    "日本の公的にアクセス可能な資料として確認できた厚生労働省資料は主に職場曝露予防を扱い、CO中毒治療全般に関する日本独自の最新診療ガイドライン本文は今回確認できなかった。そのため治療適応の詳細はCDC、ドイツSRC2k、ACEP 2025の範囲に限定して記載した。",
+    "けいれん治療については、出題時点（第116回は2022年頃）はJRC蘇生ガイドライン2020（2021年刊行）の成人てんかん重積の記載が対応し、ジアゼパムまたはロラゼパム静注を初期治療薬として扱う。JRC公式ページで確認できる2025版は、2025年10月公開のオンライン版がパブリックコメント用で、最終書籍版は2026年7月13日刊行とされる。今回取得できた公式ページでは脳神経蘇生章の最終本文を確認できないため、2025版の薬剤レジメンの詳細な差は根拠にしない。",
+    "JRC 2020・2025の版情報は、JRC公式ページの公開状況に基づく。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Clinical Guidance for Carbon Monoxide Poisoning Following Disasters and Severe Weather",
+      "url": "https://www.cdc.gov/carbon-monoxide/hcp/clinical-guidance/",
+      "publisher": "Centers for Disease Control and Prevention",
+      "kind": "official",
+      "points": "曝露源、症状、診断、COHb測定、正常SpO2の問題、100％酸素、HBO検討条件、鑑別検査、遅発性神経合併症を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "SRC2k guideline diagnosis and treatment of carbon monoxide poisoning",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8607608/",
+      "publisher": "German Interdisciplinary Association of Critical Care and Emergency Medicine等",
+      "kind": "guideline",
+      "points": "CO中毒の診断、病態、即時酸素投与、HBO適応、エビデンスの不確実性、遅発性神経学的後遺症を支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "建設業における一酸化炭素中毒予防のためのガイドラインの策定について",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tb2091&dataType=1&pageNo=1",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "自然換気不十分な場所での内燃機関使用、換気、CO濃度測定、作業管理などの職場曝露予防を支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "JRC蘇生ガイドライン2020 脳神経蘇生",
+      "url": "https://www.jrc-cpr.org/wp-content/uploads/2022/07/JRC_0315-0326_Neuro.pdf",
+      "publisher": "一般社団法人日本蘇生協議会",
+      "kind": "guideline",
+      "points": "成人のけいれん性てんかん重積状態に対するベンゾジアゼピン系薬剤、ジアゼパムまたはロラゼパム静注の初期治療を支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "A Critical Issue in the Management of Adult Patients Presenting to the Emergency Department With Acute Carbon Monoxide Poisoning",
+      "url": "https://www.acep.org/siteassets/sites/acep/media/clinical-policies/final-cp-pdfs/carbonmonoxide3-cp.pdf",
+      "publisher": "American College of Emergency Physicians",
+      "kind": "guideline",
+      "points": "2025年ACEP臨床方針として、HBOの選択的適応、エビデンスの限界、搬送距離・時間と有害事象の考慮を支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Carbon Monoxide Poisoning",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK557888/",
+      "publisher": "StatPearls, National Library of Medicine Bookshelf",
+      "kind": "review",
+      "points": "高流量100％酸素を初期治療とする一般的中毒学的整理、およびHBOの位置付けを補足する。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Clinical Policy: Carbon Monoxide Poisoning",
+      "url": "https://doi.org/10.1016/j.annemergmed.2016.11.003",
+      "publisher": "American College of Emergency Physicians",
+      "kind": "guideline",
+      "points": "2017年ACEP臨床方針。HBOまたは高流量常圧酸素の選択、長期神経認知転帰に関するHBO優越性が不明であることを支持する。"
+    },
+    {
+      "id": "SRC8",
+      "title": "JRC蘇生ガイドライン2025 公式案内",
+      "url": "https://www.jrc-cpr.org/jrc-guideline-2025/",
+      "publisher": "一般社団法人日本蘇生協議会",
+      "kind": "official",
+      "points": "2025年10月のオンライン版（パブリックコメント用）と、2026年7月13日刊行の最終書籍版という版の変遷を支持する。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Medical Oxygen 100% Medicinal gas, compressed: Summary of Product Characteristics",
+      "url": "https://assets.hpra.ie/products/Human/29566/Licence_PA1848-005-003_30042024151138.pdf#page=4",
+      "publisher": "Health Products Regulatory Authority, Ireland",
+      "kind": "official",
+      "points": "高気圧酸素療法の未処置気胸を絶対禁忌とする医療用酸素製品情報を支持する。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

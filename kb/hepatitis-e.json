@@ -1,0 +1,439 @@
+{
+  "conceptId": "hepatitis-e",
+  "nameJa": "E型肝炎",
+  "nameEn": "Hepatitis E",
+  "questionIds": [
+    "medical-111-I-031",
+    "medical-120-F-056"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "E型肝炎は、E型肝炎ウイルス（HEV）によって引き起こされるウイルス性肝炎である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "HEVはヘペウイルス科に属する1本鎖RNAウイルスである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態生理・感染経路",
+      "statements": [
+        {
+          "id": "C3",
+          "text": "主な感染経路は、HEVに汚染された水や食品の摂取による経口感染である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "HEVは主として経口感染するが、まれに感染初期のウイルス血症を介した輸血感染などの非経口感染も報告されている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "肝炎ウイルスの主な感染経路は、A型・E型では経口、B型・C型・D型では血液であり、D型肝炎ウイルスはHBVをヘルパーウイルスとしてHBV感染者にのみ感染する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "日本では、ブタやイノシシなどの肉・内臓の生食または加熱不十分な喫食が重要な感染原因である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "HEVは人獣共通感染症として扱われ、国内では主に遺伝子型G3およびG4がブタやイノシシ由来の感染に関与する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "疫学",
+      "statements": [
+        {
+          "id": "C8",
+          "text": "E型肝炎の潜伏期間はおおむね15～50日で、平均約6週間である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "国立健康危機管理研究機構の2025年更新概要は、日本で年間400～600例程度と要約している。IASRの2014年1月～2021年9月の集計では2,770例で、2018年以降は年間400例を超えており、この概数は主に近年の届出動向を示すもので、2017年（第111回）以前の各年にそのまま適用できる値ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "日本の届出例では、国内感染例が多く、40～70歳代の男性が多い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症状",
+      "statements": [
+        {
+          "id": "C11",
+          "text": "不顕性感染も多いが、発症すると発熱、全身倦怠感、食欲不振、悪心、腹痛、褐色尿、黄疸などを呈する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "肝腫大やトランスアミナーゼ上昇などの肝機能障害を認めることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "妊娠第3三半期の妊婦で劇症化・母体死亡が増えるとの知見は、主に流行地域のHEV遺伝子型1・2に関するものである。EASL 2018は遺伝子型3・4の妊娠例が少数で、同様の過剰母体死亡は観察されていないとしており、国内で主にみられる遺伝子型3・4へ遺伝子型1・2流行地のリスクをそのまま外挿できない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "まれに劇症肝炎となり、死亡することがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "examinations",
+      "title": "検査",
+      "statements": [
+        {
+          "id": "C15",
+          "text": "急性肝炎ではAST・ALTなどのトランスアミナーゼ上昇を認めることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "HEV感染の検査には、血清抗HEV IgM抗体またはIgA抗体の検出が用いられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "確実な病原体診断法としてRT-PCRなどによるHEV RNA検出があるが、血中ウイルス血症はおおむね感染後3～6週、便中排泄は4～6週で、採取時期により陰性となり得る。免疫抑制患者では抗HEV抗体が検出されないことがあり、抗体陰性でも感染を除外できず、血液または便のHEV RNA検査が重要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断",
+      "statements": [
+        {
+          "id": "C18",
+          "text": "急性肝炎に加えて、発症前2～9週間の加熱不十分なブタ・イノシシ・シカ肉の喫食歴がある場合はE型肝炎を考える。ただし、感染源不明例や水系感染・輸血感染もあるため、該当する肉の喫食歴がなくてもE型肝炎を除外できず、急性肝炎の患者では喫食歴の有無にかかわらず検査を考慮する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "急性E型肝炎の診断には血清抗HEV IgMまたはIgA抗体、あるいは血液・便のHEV RNA検出を用いるが、IgMは感染初期に出現し通常3～4か月以内に低下し、RNAも採取時期により検出されないことがある。臓器移植患者など免疫抑制状態でHEV RNAが血清または便に少なくとも3か月持続すれば慢性感染と判定する根拠となり、この状況では抗体陰性でもRNA検査を優先する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "E型肝炎は感染症法上の四類感染症である。臨床症状を示す患者（確定例）は、E型肝炎を疑う臨床的特徴と、PCR法による病原体遺伝子検出（検体は血液または便）または血清IgM/IgA抗体検出を満たして診断した場合に、診断後直ちに届け出る。無症状病原体保有者も同じ検査要件で直ちに届出対象となり、感染症死亡者の死体は臨床的特徴・検査要件、感染症死亡疑い者の死体は臨床的特徴に基づく届出区分である。これは臨床上の疑い・確定診断の説明とは別に、法定届出基準として適用される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C21",
+          "text": "通常の急性E型肝炎は自然軽快することが多く、特異的治療法はなく支持・対症療法が中心となる。ただしEASL 2018は、重症急性E型肝炎または急性増悪型肝不全では、専門医がリバビリンを個別に検討し得るとしており、急性E型肝炎全例に投与する推奨ではない。日本でのE型肝炎に対する承認適応・用法用量はこの国際ガイドラインからは確認できないため、ここでは具体的用量を記載しない。妊婦へのリバビリンはEASLで支持データがなく、PMDA添付文書上も妊婦等は禁忌である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC6",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "意識障害、凝固障害（急性肝不全ではプロトロンビン時間40％以下が重要な目安）などから急性肝不全・劇症化が疑われる場合は、直ちに肝臓専門の高次施設へ相談・搬送し、血漿交換などの人工肝補助療法や肝移植を、病態・意識障害・全身状態に応じて検討する。急性肝不全で昏睡型またはその予測段階では、速やかに移植施設と連携する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prognosis",
+      "title": "予後",
+      "statements": [
+        {
+          "id": "C23",
+          "text": "多くの急性感染例は自然軽快するが、まれに劇症化する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "免疫抑制状態にある臓器移植患者などではHEV感染が慢性感染を引き起こすことがあり、EASL 2018では、血清または便でHEV RNAが少なくとも3か月持続することを慢性感染の判定根拠とする。抗体ではなく、対象検体（血清・血漿または便）のRNA持続を確認する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "management",
+      "title": "予防・管理",
+      "statements": [
+        {
+          "id": "C25",
+          "text": "ブタ、イノシシ、シカなどの肉や内臓は生食せず、中心部を75℃で1分間以上、または70℃3分、69℃4分、68℃5分、67℃8分、66℃11分、65℃15分など同等以上の条件で加熱する。これは厚生労働省の野生鳥獣肉衛生管理上の食肉加熱条件であり、肉の中心温度・保持時間として適用する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "HEVは十分な加熱により感染性を失うため、加熱不十分な食肉の摂取を避けることが予防に重要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "国内で承認されたE型肝炎ワクチンはない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "A型肝炎ウイルス",
+      "points": "A型肝炎も経口感染で急性肝炎を起こすが、E型肝炎ではブタ・イノシシ・シカなどの加熱不十分な肉の喫食が重要な手掛かりとなる。A型肝炎では二枚貝などの汚染食品が感染源となることが多い。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "B型肝炎ウイルス",
+      "points": "B型肝炎の主な感染経路は血液で、母子感染、性的接触、注射針・輸血などが問題となるため、経口感染を主とする選択肢ではない。B型は慢性化し得る点も、通常は慢性化しないE型との対比になる。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "C型肝炎ウイルス",
+      "points": "C型肝炎の主な感染経路は血液であり、感染者の血液への曝露が中心で、経口感染を主とするE型とは異なる。C型は慢性化し得る。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "D型肝炎ウイルス",
+      "points": "D型肝炎の主な感染経路は血液で、HDVは不完全ウイルスとしてHBVをヘルパーウイルスとするため、HBV感染がなければ感染は成立しない。経口感染を主とするE型とは異なる。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "Campylobacter jejuni",
+      "points": "加熱不十分な肉から感染し得るが、通常は2～5日程度の潜伏期間後に下痢、腹痛、発熱などの急性胃腸炎を呈するため、発症まで約3週間を要し肝機能障害を主体とする本症例とは合いにくい。",
+      "sourceIds": [
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "Salmonella spp.",
+      "points": "通常は8～48時間の潜伏期間後に下痢、腹痛、発熱を主症状とする急性胃腸炎を起こすため、長い潜伏期間と肝炎所見を示す本症例とは合いにくい。",
+      "sourceIds": [
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "Yersinia enterocolitica",
+      "points": "通常は2～5日の潜伏期間後に腹痛、下痢、発熱を主症状とする胃腸炎を起こし、強い腹痛では虫垂炎様症状を示すため、本症例の肝炎像とは合いにくい。",
+      "sourceIds": [
+        "SRC4"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第111回（2017年頃）の出題時点では、厚生労働省の従来Q&A・届出基準はE型肝炎を原則として慢性化しない急性肝炎と整理していた。一方、IASR 2021は臓器移植患者など免疫抑制状態での慢性感染を明記し、EASL 2018は血清または便のHEV RNAが3か月以上持続する場合を慢性感染の実務的判定根拠としている。第120回（2026年頃）の監査時点では後者を併記し、一般免疫正常者と免疫抑制患者を区別する。",
+    "HEV診断は、従来のRT-PCRやIgM抗体検出に加え、2011年10月のIgA抗体検出キットの保険適用以降、IgA抗体検出が国内の主要な診断法となった。",
+    "第111回（2017年頃）の届出基準でもPCR、血清IgMまたはIgAが検査要件だったが、現行の厚生労働省基準（2023年改正通知掲載版）では患者、無症状病原体保有者、感染症死亡者の死体、感染症死亡疑い者の死体を区分して直ちに届出る。",
+    "妊娠後期の重症化リスクは、出題時に一般化されがちだったが、EASL 2018は主にHEV遺伝子型1・2の流行地域の知見とし、遺伝子型3・4の妊娠例では過剰母体死亡が観察されていないと限定している。",
+    "第120回医師国家試験の本症例では、加熱不十分な猪肉の喫食歴、約3週間（喫食から発症まで）の潜伏期間、倦怠感とトランスアミナーゼ上昇が、E型肝炎を示す主要な手掛かりである。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "E型肝炎ウイルスの感染事例・E型肝炎Q&A",
+      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/hepatitis-e-virus_qa.html",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "E型肝炎の定義、感染経路、潜伏期間、症状、診断、治療、劇症化、食肉の加熱による予防を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "E型肝炎",
+      "url": "https://id-info.jihs.go.jp/infectious-diseases/hepatitis-e/index.html",
+      "publisher": "国立健康危機管理研究機構 感染症情報提供サイト",
+      "kind": "official",
+      "points": "2025年更新の概要情報として、国内疫学、感染経路、臨床像、病原体診断、治療、予防、ワクチン、感染症法上の分類を支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "IASR 42(12) E型肝炎 2014～2021年",
+      "url": "https://id-info.jihs.go.jp/niid/ja/hepatitis-e-m/hepatitis-e-iasrtpc/10837-502t.html",
+      "publisher": "国立健康危機管理研究機構",
+      "kind": "official",
+      "points": "遺伝子型、国内感染の特徴、慢性感染、輸血感染、届出状況、IgA抗体検出の保険適用後の診断動向を支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "小規模なジビエ（イノシシ・シカ）食肉処理施設向け HACCPの考え方を取り入れた衛生管理のための手引書",
+      "url": "https://www.mhlw.go.jp/content/12401000/001072562.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "Campylobacter jejuni/coli、Salmonella、Yersinia enterocoliticaの潜伏期間および急性胃腸炎症状、ならびに野生鳥獣肉の中心温度75℃1分または同等条件の加熱を支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "感染症の予防及び感染症の患者に対する医療に関する法律に基づく医師の届出基準等について（E型肝炎）",
+      "url": "https://www.mhlw.go.jp/content/001101181.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "現行掲載版の四類感染症E型肝炎について、患者（確定例）、無症状病原体保有者、感染症死亡者の死体、感染症死亡疑い者の死体の届出区分、診断後直ちに行う届出、PCR（血液・便）または血清IgM/IgA検査要件を支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "EASL Clinical Practice Guidelines on hepatitis E virus infection",
+      "url": "https://easl.eu/wp-content/uploads/2018/10/EASL-CPG-hepatitis-E-virus-infection.pdf",
+      "publisher": "European Association for the Study of the Liver, Journal of Hepatology 2018;68:1256-1271",
+      "kind": "guideline",
+      "points": "遺伝子型1/2流行地の妊娠リスクと遺伝子型3/4の限定、採取時期によるRNA検出、免疫抑制患者での抗体陰性、血清・便HEV RNA 3か月以上による慢性感染、重症急性例でのリバビリン検討を支持する。"
+    },
+    {
+      "id": "SRC7",
+      "title": "B型肝炎治療ガイドライン 第4版（2022年6月）",
+      "url": "https://www.jsh.or.jp/lib/files/medical/guidelines/jsh_guidlines/B_v4_20220817.pdf",
+      "publisher": "日本肝臓学会",
+      "kind": "guideline",
+      "points": "急性肝不全への悪化が危惧される場合のプロトロンビン時間40％以下の目安、昏睡型または予測段階での肝移植検討と移植施設との速やかな連携を支持する。HEV固有の治療適応を定める資料ではないため、HEVへの適用は急性肝不全管理の一般的条件に限定する。"
+    },
+    {
+      "id": "SRC8",
+      "title": "レベトールカプセル添付文書",
+      "url": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/170050_6250022M1021_1_46",
+      "publisher": "医薬品医療機器総合機構（PMDA）",
+      "kind": "official",
+      "points": "リバビリンは妊婦、妊娠している可能性のある女性等を禁忌とし、催奇形性等の注意を支持する。E型肝炎への承認適応を支持する資料ではない。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-10",
+  "verificationState": "AI生成・AI検証（出典照合は決定論チェック＋査読段で実施）"
+}

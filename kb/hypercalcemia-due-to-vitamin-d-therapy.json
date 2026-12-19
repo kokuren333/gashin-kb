@@ -1,0 +1,481 @@
+{
+  "conceptId": "hypercalcemia-due-to-vitamin-d-therapy",
+  "nameJa": "ビタミンD製剤による高カルシウム血症",
+  "nameEn": "Hypercalcemia Due to Vitamin D Therapy",
+  "questionIds": [
+    "medical-118-B-049",
+    "medical-118-B-050"
+  ],
+  "sections": [
+    {
+      "type": "definition_epidemiology",
+      "title": "定義・位置づけ",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "活性型ビタミンD製剤（エルデカルシトール等）は腸管からのカルシウム吸収を促進し、過量または蓄積により薬剤性の高カルシウム血症を来す。ビタミンD中毒は高カルシウム血症の薬剤性原因の一つとして挙げられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "エルデカルシトールの添付文書では、高カルシウム血症（補正Ca 11.0 mg/dLを超える場合として集計）が1.5%に認められ、重大な副作用として挙げられている。血清Ca上昇を伴う急性腎障害（頻度不明）もある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "血清Caはアルブミンで補正して評価し、国内学会資料の補正式は補正Ca（mg/dL）＝実測Ca＋（4.0−血清アルブミン）である。症例（Ca 13.6 mg/dL、アルブミン3.6 g/dL）の補正Caは約14.0 mg/dL（約3.5 mmol/L）となる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "高カルシウム血症の重症度はmmol/Lの補正Caで区分される。3.0〜3.5 mmol/Lは症状を伴えば速やかな治療、3.5 mmol/L超は不整脈・昏睡の危険があり緊急補正が必要とされる。症例は約3.5 mmol/Lで意識レベル低下を伴うため、速やかな治療の対象となる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "添付文書は、腎機能障害、悪性腫瘍、原発性副甲状腺機能亢進症等の高カルシウム血症のおそれのある患者では、投与初期に頻回に血清Caを測定するなど特に注意するよう定める。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "エルデカルシトールの添付文書は血清Caを定期的（3〜6か月に1回程度）に測定し、異常時は直ちに休薬するよう定める。この測定間隔はエルデカルシトールの記載であり、他の活性型ビタミンD製剤に一律に当てはまるとは限らない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "precipitants_pathophysiology",
+      "title": "病態・誘因",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "高カルシウム血症の原因として、SRC1は不動（immobilisation）、リチウム、サイアザイド、ビタミンD過剰、ミルク・アルカリ症候群、原発性副甲状腺機能亢進症などを挙げる。骨折後の臥床などの不動は増悪因子になりうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "高カルシウム血症は腎障害を来しうるほか、腎結石・腎石灰化の原因にもなる（SRC1）。エルデカルシトールの添付文書でも、血清Ca上昇を伴う急性腎障害と尿路結石が副作用として記載されている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical_features",
+      "title": "臨床像",
+      "statements": [
+        {
+          "id": "C9",
+          "text": "高カルシウム血症の代表症状は多尿・口渇、食欲不振・悪心・便秘、認知機能低下・錯乱であり、重症では昏睡に至る。短縮QTや不整脈を来しうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "エルデカルシトールの添付文書は、高カルシウム血症に関連する症状として倦怠感、いらいら感、嘔気、口渇感、食欲減退、意識レベルの低下を挙げる。症例の食欲不振・意識障害はこれに合致する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "テタニー、Trousseau徴候、Chvostek徴候は低カルシウム血症の所見であり、高カルシウム血症の所見ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "QT短縮は高カルシウム血症の心電図所見であり（SRC1）、低カルシウム血症ではQT延長がみられる（SRC3）。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "laboratory",
+      "title": "検査・鑑別",
+      "statements": [
+        {
+          "id": "C13",
+          "text": "評価では補正Ca、リン、PTH、電解質、クレアチニン、心電図（QT）、体液状態を確認し、薬剤歴（サプリメント・市販薬を含む）を聴取する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "PTHが高値で高Caなら原発性・三次性副甲状腺機能亢進症、PTHが低値で高Caなら悪性腫瘍などのその他の原因を考える。ビタミンD中毒はその他の原因の一つとして挙げられ、服薬歴で区別する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "Barré（上肢挙上試験）は閉眼で上肢を前方に伸ばし、一方が下がる・回内する（arm drift）かを見る検査で、錐体路障害の検出に用いられる。日本神経学会の資料では、上肢Barré徴候はMingazzini上肢挙上試験と同じ検査として扱われる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "高カルシウム血症の神経症状は、認知機能低下・錯乱・昏睡など全般性の脳症として現れる。片側の錐体路徴候（Barré陽性）はその特徴ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "固定姿勢保持困難（asterixis）は姿勢保持中の筋収縮の不随意な中断による陰性ミオクローヌスで、肝性脳症・腎不全・呼吸不全・脳血管障害など複数の原因でみられ、高カルシウム血症に特異的ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C18",
+          "text": "初期治療の第一選択は等張の0.9%生理食塩液の静脈内輸液による脱水補正と細胞外液量の回復である。英国の緊急ガイダンスは成人で4〜6 L/24時間を目安とし、高齢者・腎障害では体液過剰を監視しながら行うよう求める。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "原因となる活性型ビタミンD製剤は直ちに休薬する（SRC2）。カルシウム剤・ビタミンD剤を服用していた場合は直ちに中止する（SRC8）。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "再開は血清Caが正常域まで回復した後に、減量して行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "ループ利尿薬はCaを下げる効果に乏しく、体液過剰が生じた場合にのみ用いる。脱水補正の前に利尿薬を投与する順序は避ける。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "輸液で改善しない場合、二次治療として静注ビスホスホネート、カルシトニン（専門医管理下）、ビタミンD中毒（25(OH)D高値を伴う場合）におけるグルココルチコイド（プレドニゾロン等）が考慮される。重度の腎不全では透析を検討する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "蒸留水（滅菌水）は低張で溶血を起こすため、等張化せずに直接静注しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "50%ブドウ糖液は浸透圧比約11（生理食塩液比）の高張液である。添付文書は水補給に5%液を用いるよう定め、高張液は血栓性静脈炎に注意するとする。効能は低血糖時の糖質補給・高カリウム血症等で、高カルシウム血症の初期治療の効能は記載されていない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "炭酸水素ナトリウム注（メイロン）の効能は、薬物中毒の排泄促進、アシドーシス、動揺病等に伴う悪心・嘔吐・めまい、急性蕁麻疹であり、高カルシウム血症は含まれない。アルカローシスは遠位ネフロンでのCa再吸収を増やし、高カルシウム血症を悪化させうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "グルコン酸カルシウム注（カルチコール）は、高カルシウム血症の患者、腎結石のある患者、重篤な腎不全のある患者に禁忌である。重症低カルシウム血症に対する静注Ca補充薬である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "高齢・低体重・心腎機能低下のある患者では、輸液量・速度を個別化し、尿量・電解質・Ca・腎機能・体液過剰の徴候を頻回に監視する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "Na 146 mEq/Lが示されていても、初期輸液はSRC1が示す0.9%生理食塩液であり、低張の蒸留水や50%ブドウ糖液は初期輸液として選ばない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC6",
+            "SRC9"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "多尿 vs テタニー",
+      "points": "多尿・口渇は高カルシウム血症の典型症状（SRC1）。テタニーは低カルシウムによる神経筋興奮性亢進の所見（SRC3）で、Ca異常の方向が逆。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "Trousseau徴候 vs QT短縮",
+      "points": "Trousseau徴候・Chvostek徴候は低カルシウムの所見（SRC3）。高カルシウムではQT短縮が心電図所見（SRC1）。",
+      "sourceIds": [
+        "SRC3",
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "Barré徴候 vs asterixis",
+      "points": "Barré徴候は錐体路障害を調べる上肢挙上試験で、回内・下垂（arm drift）を見る（SRC5、SRC11）。asterixisは代謝性脳症などでみられる非特異的な陰性ミオクローヌス（SRC4）。",
+      "sourceIds": [
+        "SRC5",
+        "SRC11",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "生理食塩液 vs 蒸留水",
+      "points": "等張の生理食塩液は細胞外液量を回復させる初期輸液（SRC1）。滅菌水（蒸留水）は低張で溶血を起こすため、直接静注しない（SRC6）。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "生理食塩液 vs 50%ブドウ糖液",
+      "points": "50%ブドウ糖液は浸透圧比約11の高張液で、水補給には5%液を用いると添付文書が定める（SRC9）。効能は低血糖時の糖質補給・高カリウム血症等で、高カルシウム血症の初期治療の効能は記載されていない（SRC9）。初期輸液は0.9%生理食塩液（SRC1）。",
+      "sourceIds": [
+        "SRC9",
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "炭酸水素ナトリウムの適応",
+      "points": "メイロン静注の効能は薬物中毒の排泄促進・アシドーシス・動揺病等・急性蕁麻疹で、高カルシウム血症は含まれない（SRC7）。アルカローシスは遠位ネフロンのCa再吸収を増やし、高カルシウム血症を悪化させうる（SRC12）。",
+      "sourceIds": [
+        "SRC7",
+        "SRC12"
+      ]
+    },
+    {
+      "topic": "グルコン酸カルシウムの適応",
+      "points": "添付文書上、高カルシウム血症の患者は禁忌（SRC10）。低カルシウム血症の緊急時の静注Ca補充薬（SRC3）であり、高カルシウム血症では選択肢として真逆。",
+      "sourceIds": [
+        "SRC10",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "ビタミンD性 vs 原発性副甲状腺機能亢進症",
+      "points": "高カルシウム血症でPTH高値は原発性・三次性副甲状腺機能亢進症（SRC1）。ビタミンD中毒はPTH低値側の原因群に含まれ、服薬歴で区別する（SRC1）。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "ビタミンD性 vs 悪性腫瘍性高カルシウム血症",
+      "points": "高カルシウム血症でPTHが低値なら悪性腫瘍などのその他の原因（SRC1）。ビタミンD中毒はこの群に含まれるため、服薬歴（活性型ビタミンD製剤）で区別する（SRC1）。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "輸液 vs ループ利尿薬の順序",
+      "points": "まず生理食塩液で脱水・細胞外液量を補正する。ループ利尿薬はCa低下目的では有効性が乏しく、体液過剰時のみ用いる（SRC1）。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "補正Ca vs 実測Ca",
+      "points": "補正Ca＝実測Ca＋（4.0−アルブミン）（SRC8）。症例は13.6 mg/dLから約14.0 mg/dL（約3.5 mmol/L）となり、SRC1の重症度閾値に当たる（SRC1）。",
+      "sourceIds": [
+        "SRC8",
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "食欲不振・意識障害の読み方",
+      "points": "高齢者の食欲不振・意識レベル低下は認知症や感染に帰されがちだが、活性型ビタミンD製剤の服用下では高カルシウム血症の症状としてCa測定が必要（SRC2の症状一覧）。",
+      "sourceIds": [
+        "SRC2",
+        "SRC1"
+      ],
+      "riskLevel": "high"
+    }
+  ],
+  "eraConsiderations": [
+    "Society for Endocrinologyの急性高カルシウム血症緊急ガイダンスは2016年に公表され、第111回（2017年）の出題より前に存在する（SRC1）。",
+    "エルデカルシトールの添付文書は2024年2月改訂（第3版）で、高カルシウム血症時の即時休薬・定期Ca測定の記載をこの版で確認した（SRC2）。第111〜117回出題時点の旧版との差は本ファイルでは確認していない。",
+    "骨粗鬆症の予防と治療ガイドラインは2025年版の刊行が書誌上確認されるが、本文の推奨は取得しておらず、本ファイルの主張には用いていない。",
+    "サルコイドーシス資料（SRC8）はループ利尿薬を必要に応じて併用するとするが、同資料は肉芽腫性疾患の文脈であり、本ファイルのループ利尿薬の扱いはSRC1（体液過剰時のみ）に従う。",
+    "Endocrine Societyの悪性腫瘍性高カルシウム血症ガイドラインは本ファイルの根拠に用いていない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Walsh J et al. Society for Endocrinology Endocrine Emergency Guidance: Emergency management of acute hypercalcaemia in adult patients. Endocrine Connections 2016;5(5):G9–G11 (PMID 27935816)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5314807/",
+      "publisher": "Society for Endocrinology / Endocrine Connections（PMC全文）",
+      "kind": "guideline",
+      "points": "重症度区分（3.0/3.5 mmol/L）、多尿・口渇・食欲不振・悪心・便秘・認知障害・昏睡、短縮QT・不整脈、腎石灰化、原因（PTH高値/低値による鑑別、不動・リチウム・サイアザイド・ビタミンD過剰等）、アルブミン補正、0.9%生理食塩液4〜6 L/24時間（高齢者・腎障害で体液過剰を監視）、ループ利尿薬は体液過剰時のみ、ビスホスホネート・カルシトニン・25OHD中毒でのプレドニゾロン・透析、服薬歴（サプリメント含む）の聴取"
+    },
+    {
+      "id": "SRC2",
+      "title": "エディロール（エルデカルシトール）添付文書 2024年2月改訂（第3版）",
+      "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00070558",
+      "publisher": "JAPIC添付文書（KEGG DRUG掲載）",
+      "kind": "official",
+      "points": "高カルシウム血症1.5%（補正Ca 11.0 mg/dL超で集計）、急性腎障害（頻度不明）、8.1 初期頻回測定・定期測定（3〜6か月に1回程度）・異常時の直ちに休薬、8.2 症状（倦怠感・いらいら感・嘔気・口渇感・食欲減退・意識レベル低下）、7 再開は正常域回復後に減量、相互作用欄の腸管Ca吸収促進"
+    },
+    {
+      "id": "SRC3",
+      "title": "Turner J et al. Society for Endocrinology Endocrine Emergency Guidance: Emergency management of acute hypocalcaemia in adult patients. Endocrine Connections 2016;5(5):G7–G8",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5314808/",
+      "publisher": "Society for Endocrinology / Endocrine Connections（PMC全文）",
+      "kind": "guideline",
+      "points": "低Caの所見（Trousseau徴候・Chvostek徴候、テタニー、QT延長）、重症低Caの緊急時に静注グルコン酸カルシウム"
+    },
+    {
+      "id": "SRC4",
+      "title": "Rissardo JP et al. Flapping Tremor: Unraveling Asterixis—A Narrative Review. Medicina 2024;60:362",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10972428/",
+      "publisher": "PMC",
+      "kind": "review",
+      "points": "asterixisは陰性ミオクローヌス、非特異的で肝性脳症・腎不全・呼吸不全・脳血管障害・薬剤性などでみられる"
+    },
+    {
+      "id": "SRC5",
+      "title": "Teitelbaum JS, Eliasziw M, Garner M. Tests of motor function in patients suspected of having mild unilateral cerebral lesions. Can J Neurol Sci",
+      "url": "https://resolve.cambridge.org/core/services/aop-cambridge-core/content/view/78026E91403731ADAE0B6C57B62282FB/S0317167100002201a.pdf/tests-of-motor-function-in-patients-suspected-of-having-mild-unilateral-cerebral-lesions.pdf",
+      "publisher": "Cambridge University Press（Canadian Journal of Neurological Sciences）",
+      "kind": "primary",
+      "points": "Straight arm raising（Barré）・pronator drift・Mingazzini試験を軽微な片側錐体路障害の検出法として比較"
+    },
+    {
+      "id": "SRC6",
+      "title": "Sterile Water for Injection USP（B. Braun、Pharmacy Bulk Package）添付文書（DailyMed）",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8924e52e-8622-4ed6-a061-1908183e0a18",
+      "publisher": "DailyMed（米国国立医学図書館）",
+      "kind": "official",
+      "points": "Warning: Hypotonic and hemolytic. Do not inject until made approximately isotonic by addition of appropriate solute. Not For Direct Infusion"
+    },
+    {
+      "id": "SRC7",
+      "title": "メイロン静注7%（炭酸水素ナトリウム）添付文書",
+      "url": "https://www.kegg.jp/medicus-bin/japic_med_product?id=00055502",
+      "publisher": "JAPIC添付文書（KEGG掲載）",
+      "kind": "official",
+      "points": "効能・効果：薬物中毒の際の排泄促進（pH上昇で排泄促進される薬物に限る）、アシドーシス、動揺病等に伴う悪心・嘔吐・めまい、急性蕁麻疹（高カルシウム血症は含まれない）"
+    },
+    {
+      "id": "SRC8",
+      "title": "5-8 高カルシウム血症（サルコイドーシス診療資料）",
+      "url": "https://www.jssog.com/wp/wp-content/themes/jssog/images/system/guidance/2-5-8.pdf",
+      "publisher": "日本サルコイドーシス／肉芽腫性疾患学会（jssog）",
+      "kind": "society",
+      "points": "補正式（Ca濃度＋（4−Alb濃度））、高カルシウム血症の原因表（ビタミンD中毒・サイアザイド・リチウム等）、カルシウム剤・ビタミンD剤の即時中止。サルコイドーシス固有の治療（フロセミド併用、プレドニゾロン）は本ファイルでは引用しない"
+    },
+    {
+      "id": "SRC9",
+      "title": "ブドウ糖注50%シリンジ「テルモ」添付文書",
+      "url": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/470034_3231400G9034_1_05",
+      "publisher": "PMDA 医療用医薬品 詳細表示",
+      "kind": "official",
+      "points": "禁忌（低張性脱水症の患者）、浸透圧比約11、効能（低血糖時の糖質補給・高カリウム血症・溶解希釈剤等）、水補給は5%液を用いる、高張液は血栓性静脈炎に注意"
+    },
+    {
+      "id": "SRC10",
+      "title": "カルチコール注射液8.5%（グルコン酸カルシウム水和物）添付文書",
+      "url": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/530169_3213400A2047_2_04",
+      "publisher": "PMDA 医療用医薬品 詳細表示",
+      "kind": "official",
+      "points": "禁忌：2.1 高カルシウム血症の患者（高カルシウム血症を助長）、2.2 腎結石のある患者、2.3 重篤な腎不全のある患者"
+    },
+    {
+      "id": "SRC11",
+      "title": "廣瀬源二郎「Barré試験と Mingazzini試験―Mingazzini 原著の重要性―」『臨床神経学』（オンライン先行公開）",
+      "url": "https://neurology-jp.org/Journal/public_pdf/055070455.pdf",
+      "publisher": "日本神経学会（臨床神経学）",
+      "kind": "society",
+      "points": "上肢Barré試験とMingazzini上肢挙上試験の同一性と命名の混乱、回内・arm driftを見る検査、日本神経学会の手引きで「上肢バレー徴候（Mingazzini の上肢拳上試験）」と記載"
+    },
+    {
+      "id": "SRC12",
+      "title": "Milk-alkali syndrome（レビュー論文、PMID 33732556）",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7955894/",
+      "publisher": "PMC（PMC7955894）",
+      "kind": "review",
+      "points": "高カルシウム血症・代謝性アルカローシス・腎障害の三徴。アルカローシスは遠位ネフロンでのCa再吸収を増やし高カルシウム血症を増悪させる"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11); audit-gap supplement by haiku kbfix",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

@@ -1,0 +1,490 @@
+{
+  "conceptId": "defibrillation-for-cardiac-arrest",
+  "nameJa": "心停止に対する電気的除細動",
+  "nameEn": "Defibrillation for Cardiac Arrest",
+  "questionIds": [
+    "medical-112-B-045"
+  ],
+  "sections": [
+    {
+      "type": "vf_definition_pathophysiology",
+      "title": "心室細動の定義と病態生理",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "心室細動は心室筋の無秩序で混沌とした電気活動により、有効な心室収縮と心拍出が完全に消失した状態である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "心室細動は成人の突然心停止の最も多い原因であり、無治療では数分で除細動不能な状態へ移行し、救命は極めて困難になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "除細動は臨界量の心筋をほぼ同時に脱分極させて混沌とした電気活動をいったん停止させ、洞結節など心臓本来のペースメーカーに調律の再開を委ねる処置である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "除細動は心臓を「再始動」させる処置ではない。停止した心臓を動かすのではなく、無秩序な電気活動をリセットして自己の調律が戻る機会を作るものである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "心室細動は時間経過とともに振幅の大きい粗い波形から振幅の小さい細かい波形へ移行し、振幅が小さくなるほど除細動の成功率は低下する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "arrest_rhythm_classification",
+      "title": "心停止リズムの分類と認識",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "心停止の心電図リズムは4つに分けられ、ショック適応は心室細動と無脈性心室頻拍のみで、無脈性電気活動と心静止はショック非適応である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "無脈性心室頻拍は幅広いQRSの規則的な頻拍でありながら脈が触れない状態で、心室細動と同じく直ちに除細動の対象となる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "無脈性電気活動は心電図上にまとまった電気活動があるのに脈が触れない状態で、除細動は無効であり、胸骨圧迫・アドレナリン・可逆的原因の検索が治療の中心となる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "心静止は心室の電気活動がほぼみられない状態で、除細動の対象にはならず、胸骨圧迫とアドレナリン投与および可逆的原因の検索を行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "細かい心室細動は振幅が小さくほぼ平坦に見えるため心静止と誤認されやすい。疑わしい場合は別の誘導で確認したりゲインを上げたりして、ショック適応の見逃しを防ぐ。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "defibrillation_technique_timing",
+      "title": "除細動の手技とタイミング",
+      "statements": [
+        {
+          "id": "C11",
+          "text": "心室細動または無脈性心室頻拍では、直ちに非同期の電気的除細動を行う。同期を待つことは許されず、ショックの遅れがそのまま生存率の低下につながる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "心室細動に対する早期除細動は、高品質の胸骨圧迫と並んで生存に最も重要な要素であり、除細動の遅れ1分ごとに生存率はおよそ7〜10%低下する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "ショック直後はリズムチェックや脈拍チェックをせず、直ちに胸骨圧迫を再開して2分間継続し、その後にリズムチェックを行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "除細動器の充電中も胸骨圧迫を継続し、ショック前後の中断を最小限にする。ショック前の中断が5秒を超えるとショック成功の確率が低下する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "パッドの標準配置は前側方配置で、右鎖骨下と左腋窩中線の心尖部に貼る。前後配置は代替として認められ、難治例ではベクトル変更として用いられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "ショック時は全員が患者から離れていることを確認し、酸素は胸部から離すなど安全確認を行ってから通電する。手袋をしたまま胸骨圧迫を続けながらの通電は危険である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "energy_waveform_pads",
+      "title": "エネルギー・波形・パッド配置",
+      "statements": [
+        {
+          "id": "C17",
+          "text": "二相性除細動器が現在の標準であり、初回ショックは機器推奨量（120〜200J）で、機器の推奨量が不明な場合は最大エネルギーで通電する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "単相性除細動器を用いる場合のエネルギー量は360Jとする。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "初回ショックが不成功だった場合、次回以降のショックは同じかそれ以上のエネルギーに上げ、エネルギーを下げてはならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "小児の除細動エネルギーは成人と異なり、初回は2J/kg、その後は4J/kgまで増量するとされる。本問は成人の症例であり、この量は適用されない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "難治性心室細動ではパッド配置のベクトル変更や二重連続除細動が検討される。2020年時点のAHAガイドラインはルーチン使用を推奨しなかったが、DOSE-VF試験では退院時生存率の改善が示された。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "post_shock_care_drugs",
+      "title": "除細動後の対応と薬剤",
+      "statements": [
+        {
+          "id": "C22",
+          "text": "アドレナリンは心停止の全リズムで用いる血管収縮薬で、1mgを静注または骨髄内投与し、3〜5分ごとに繰り返す。ショック適応リズムでは最初の除細動試行が不成功だった後に投与する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "無脈性電気活動や心静止などの非ショック適応リズムでは、アドレナリンをできるだけ早く投与する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "アミオダロン300mgは3回目のショック後も心室細動・無脈性心室頻拍が持続する場合に投与し、持続すればさらに150mgを追加できる。リドカイン1〜1.5mg/kgはアミオダロンが使えない場合の代替である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "静脈路確保や薬剤投与のために電気ショックが遅れてはならない。薬剤は除細動の補助であり、ショックを優先する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "蘇生と並行して可逆的原因（低酸素血症・循環血液量減少・酸塩基異常・低体温・低カリウム血症／高カリウム血症、緊張性気胸・心タンポナーデ・中毒・血栓症）を検索し、見つかれば治療する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pitfalls_differentials",
+      "title": "誤りやすい処置と鑑別点",
+      "statements": [
+        {
+          "id": "C27",
+          "text": "アトロピンは心停止（心静止・無脈性電気活動）では推奨されない。アトロピンの適応は脈のある症候性徐脈であり、心停止の場面で選択してはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "ニトログリセリンは脈があり血圧の保たれた患者の虚血性胸痛に対する血管拡張薬で、収縮期血圧90mmHg未満では禁忌である。脈のない心停止の患者に投与する薬剤ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "脈のある頻拍に対する電気ショックは同期下カルディオバージョンであり、ショックをR波に同期させる。非同期ショックがT波に重なるとR-on-T現象で心室細動を誘発しうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "調査入力には別冊No.6の心電図画像が含まれていないため、モニター心電図が心室細動であったことは公式正答からの推定であり、波形の直接確認はできていない[?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "除細動は非同期の高エネルギーショックで、脈のないVF・無脈性VTが対象。同期下カルディオバージョンはショックをR波に同期させ、脈のある頻拍（心房細動・心房粗動・SVT・脈のあるVT）が対象。同期を待つことがVFでは致命的な遅れになる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC7"
+      ],
+      "topic": "除細動 vs 同期下カルディオバージョン"
+    },
+    {
+      "points": "VFはQRSを同定できない混沌とした波形で心拍出ゼロ。無脈性VTは幅広いQRSの規則的な頻拍だが脈が触れない。両者ともショック適応で同じアルゴリズムで扱うが、波形の見え方が違う。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "心室細動 vs 無脈性心室頻拍"
+    },
+    {
+      "points": "VFは電気活動自体が無秩序で除細動でリセットできる。PEAは心電図上にまとまった電気活動があるのに心筋が有効収縮できない状態で、除細動では治らずCPR・アドレナリン・可逆的原因の検索が主体。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "心室細動 vs 無脈性電気活動"
+    },
+    {
+      "points": "細かいVFは振幅の小さい不規則波で、ほぼ平坦に見えて心静止と誤認されやすい。心静止は心室電気活動がほぼない。細かいVFはショック適応、心静止は非適応と治療が正反対になるため、別誘導やゲイン上昇での確認が重要。",
+      "sourceIds": [
+        "SRC3",
+        "SRC1"
+      ],
+      "topic": "細かい心室細動 vs 心静止"
+    },
+    {
+      "points": "粗いVFは振幅の大きい不規則波で発症早期に多く、除細動成功率が高い。細かいVFは時間経過とともに振幅が小さくなったもので成功率が低い。いずれもショック適応である点は同じ。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "粗い心室細動 vs 細かい心室細動"
+    },
+    {
+      "points": "二相性は電流の向きを途中で反転させ、120〜200Jの低エネルギーで単相性と同等以上の成功率を示す。単相性は一方向の電流で360Jが必要。現在の標準は二相性である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC7"
+      ],
+      "topic": "二相性波形 vs 単相性波形"
+    },
+    {
+      "points": "非ショック適応リズムではアドレナリンをできるだけ早く投与する。ショック適応リズムでは除細動を優先し、最初の除細動試行が不成功だった後に投与する。AHAは2回目のショック後、ERCは3回目のショック後の投与を位置づけており、ガイドラインで時期の表現が異なる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "アドレナリン投与時期：ショック適応 vs 非適応リズム"
+    },
+    {
+      "points": "アミオダロン300mgは3回目のショック後も持続するVF・無脈性VTの第一選択の抗不整脈薬。リドカイン1〜1.5mg/kgはアミオダロンが使えない場合の代替。両者を併用しない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "アミオダロン vs リドカイン"
+    },
+    {
+      "points": "アトロピンは心停止（心静止・PEA）では推奨されない。適応は脈のある症候性徐脈で、迷走神経緊張が関与する徐脈に用いる。心停止で徐脈をみてもアトロピンを選んではならない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "アトロピン：心停止 vs 脈のある症候性徐脈"
+    },
+    {
+      "points": "ニトログリセリンは脈があり血圧の保たれた虚血性胸痛に対する血管拡張薬で、収縮期血圧90mmHg未満では禁忌。脈のない心停止では血圧をさらに下げるだけで役割はなく、直ちに行うべき処置ではない。",
+      "sourceIds": [
+        "SRC8",
+        "SRC1"
+      ],
+      "topic": "ニトログリセリン：急性冠症候群 vs 心停止"
+    },
+    {
+      "points": "AEDはリズム解析を自動で行いショック適応を判定して音声指示する。手動式除細動器は医療従事者が波形を判読してエネルギー・同期を選択する。どちらもVF・無脈性VTへの早期ショックという目的は同じ。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "AED vs 手動式除細動器"
+    },
+    {
+      "points": "通常の心停止では1回のショックの後に直ちに2分間の胸骨圧迫を行い、連続ショックはしない。例外として目撃されたモニター下のVFで除細動器が直ちに使える場合（心臓カテーテル中など）に限り、最大3連続ショックが考慮されうる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC1"
+      ],
+      "topic": "1ショック＋2分CPR vs 3連続ショック"
+    },
+    {
+      "points": "ベクトル変更はパッドを前側方から前後配置に変える方法、二重連続除細動は2台の除細動器で異なるベクトルから連続ショックする方法。DOSE-VF試験では両者とも退院時生存率が標準除細動より高かったが、神経学的転帰の有意な改善は二重連続除細動のみだった。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "ベクトル変更 vs 二重連続除細動"
+    },
+    {
+      "points": "除細動はVF・無脈性VTを止める唯一の確立した治療で、薬剤だけではVFは停止しない。アドレナリンやアミオダロンは除細動の補助であり、胸骨圧迫と早期ショックが土台になる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "除細動 vs 薬剤のみの治療"
+    }
+  ],
+  "eraConsiderations": [
+    "第112回（2018年）出題時はAHAガイドライン2015およびJRC蘇生ガイドライン2015が基準だった。2020年改訂でも心停止アルゴリズムに大きな変更はなく、VF・無脈性VTへの早期除細動という結論は変わらない。",
+    "アドレナリンの投与時期はAHA 2015・2020ではショック適応リズムで2回目のショック後、ERC 2015・2021では3回目のショック後と表現が異なる。いずれも「除細動を優先し、薬剤のためにショックを遅らせない」という原則は共通である。",
+    "二重連続除細動は2020年時点のAHAガイドラインでは有用性が確立しておらずルーチン推奨されなかったが、DOSE-VF試験（2022年）で難治性VFの生存率改善が示され、2023年以降のILCORの議論で位置づけが見直されつつある。第112回当時の判断には影響しない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Part 3: Adult Basic and Advanced Life Support: 2020 American Heart Association Guidelines for CPR and Emergency Cardiovascular Care (Panchal AR et al., Circulation 2020;142:S366-S468)",
+      "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000000916",
+      "publisher": "American Heart Association",
+      "kind": "guideline",
+      "points": "AHAガイドライン2020 Part 3（Circulation 2020;142:S366-S468）。VF・無脈性VTでは早期除細動と高品質CPRが生存に決定的。ショック後は脈チェックなしで直ちに2分間CPR。アドレナリン1mgを3〜5分ごと、ショック適応では2回目ショック後、非適応では可及的速やか。アミオダロン300mgは3回目ショック後、追加150mg。アトロピンは心停止では非推奨。二相性120〜200J、単相性360J。"
+    },
+    {
+      "id": "SRC2",
+      "title": "European Resuscitation Council Guidelines 2021: Adult advanced life support (Soar J et al., Resuscitation 2021;161:115-151)",
+      "url": "https://www.resuscitationjournal.com/article/S0300-9572(21)00063-0/fulltext",
+      "publisher": "European Resuscitation Council",
+      "kind": "guideline",
+      "points": "ERCガイドライン2021 成人ALS（Resuscitation 2021;161:115-151）。二相性初回150J以上、パルス二相性120〜150J、機器推奨量不明時は最大エネルギー。単回ショック＋2分CPR、3連続ショックは目撃されたモニター下のVFで除細動器が直ちに使える場合のみ。アドレナリン1mgは3回目ショック後、アミオダロン300mgは3回目ショック後、追加150mgは5回目ショック後。充電中の胸骨圧迫継続、ショック前中断を5秒未満に。難治性VFでエネルギー増量と前後配置への変更を考慮。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Defibrillation (Goyal A et al., StatPearls [Internet])",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK499899/",
+      "publisher": "StatPearls Publishing (NCBI Bookshelf)",
+      "kind": "review",
+      "points": "StatPearls Defibrillation（NCBI Bookshelf NBK499899、2025年更新）。VFは成人の突然心停止の最多原因。電気的除細動はVF・無脈性VTに対する決定的治療で、遅れ1分ごとに成功率が約10%低下する。心筋の臨界量のほぼ同時脱分極により洞結節が調律を再開する。細かいVFは心静止と見誤りやすい。AEDによる早期除細動。禁忌はない。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Adult Advanced Life Support: 2020 International Consensus on Cardiopulmonary Resuscitation and Emergency Cardiovascular Care Science With Treatment Recommendations (Soar J et al., Circulation 2020;142:S92-S139)",
+      "url": "https://www.ahajournals.org/doi/full/10.1161/CIR.0000000000000893",
+      "publisher": "International Liaison Committee on Resuscitation",
+      "kind": "guideline",
+      "points": "ILCOR 2020 ALS CoSTR（Circulation 2020;142:S92-S139）。非ショック適応リズムではCPR中にできるだけ早くアドレナリン投与を強く推奨。ショック適応リズムでは最初の除細動試行が不成功だった後にアドレナリン投与を弱く推奨。ショック抵抗性VF・無脈性VTにはアミオダロンまたはリドカインを弱く推奨。マグネシウムのルーチン使用は推奨しない。"
+    },
+    {
+      "id": "SRC5",
+      "title": "ALS 大阪 JRC 蘇生ガイドライン 2020 準拠コンセンサス 二次救命処置研修会",
+      "url": "https://www.osaka.med.or.jp/img/doctor/acls_consensus_2020.pdf",
+      "publisher": "大阪府医師会（JRC蘇生ガイドライン2020準拠）",
+      "kind": "guideline",
+      "points": "JRC蘇生ガイドライン2020準拠ALS大阪コンセンサス。VF・無脈性VTに対する早期電気ショックの必要性、リズムチェックと電気ショックの要否判断、ショック後は脈チェックなしで直ちに2分間CPR。二相性は機器推奨量、単相性360J。薬剤投与のために電気ショックが遅れてはならない。小児の電気ショックは4J/kg。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Defibrillation Strategies for Refractory Ventricular Fibrillation (Cheskes S et al., N Engl J Med 2022;387:1947-1956)",
+      "url": "https://www.nejm.org/doi/abs/10.1056/NEJMoa2207304",
+      "publisher": "New England Journal of Medicine",
+      "kind": "primary",
+      "points": "DOSE-VF試験（Cheskes S et al., N Engl J Med 2022;387:1947-1956）。難治性VFの院外心停止405例のクラスター無作為化試験。退院時生存率は標準除細動13.3%、ベクトル変更21.7%（RR 1.71）、二重連続除細動30.4%（RR 2.21）。良好な神経学的転帰は二重連続除細動のみ有意に多かった。COVID-19のため計画930例に対し405例で早期中止。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Defibrillation and Cardioversion (TSRA Primer, AATS)",
+      "url": "https://www.aats.org/tsra-primer-defibrillation-cardioversion",
+      "publisher": "American Association for Thoracic Surgery",
+      "kind": "review",
+      "points": "AATS TSRA Primer：除細動とカルディオバージョン。非同期除細動はVF・無脈性VTに120〜200J（二相性）。同期下カルディオバージョンは心房細動120〜200J、心房粗動50〜100J、脈のあるVT100J（二相性）。同期がQRSの別部位に合うとショックがVFを誘発しうる。パッド配置は前後・右上胸骨傍-左側方・右肩甲骨下-左側方。"
+    },
+    {
+      "id": "SRC8",
+      "title": "2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary Syndromes (Rao SV et al., Circulation 2025;151:e771-e862)",
+      "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001309",
+      "publisher": "American College of Cardiology / American Heart Association",
+      "kind": "guideline",
+      "points": "2025 ACC/AHA/ACEP/NAEMSP/SCAI 急性冠症候群ガイドライン（Circulation 2025;151:e771-e862）。ニトログリセリンは舌下0.3〜0.4mgを5分ごとに最大3回、または静注10μg/min開始。血行動態安定で収縮期血圧90mmHg以上の患者に使用し、右室梗塞疑いや収縮期血圧90mmHg未満では回避する。持続する狭心痛や高血圧・肺水腫合併時に考慮する。"
+    }
+  ],
+  "researchedBy": "muse",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

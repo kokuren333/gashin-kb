@@ -1,0 +1,610 @@
+{
+  "conceptId": "infectious-mononucleosis",
+  "nameJa": "伝染性単核症",
+  "nameEn": "Infectious mononucleosis",
+  "questionIds": [
+    "medical-111-C-024",
+    "medical-112-D-070",
+    "medical-113-D-017",
+    "medical-114-D-011",
+    "medical-115-D-045",
+    "medical-116-D-058",
+    "medical-116-E-047",
+    "medical-116-E-048",
+    "medical-118-A-074",
+    "medical-118-D-052"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "伝染性単核症は大部分がEBVの初感染によって起こる急性感染症で、発熱、咽頭扁桃炎、リンパ節腫脹、発疹、末梢リンパ球増加、異型リンパ球増加、肝機能異常、肝脾腫を示す。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病因・感染経路",
+      "statements": [
+        {
+          "id": "C2",
+          "text": "主な感染経路はEBVを含む唾液を介した感染で、一部は輸血による感染も報告されている。EBV既感染者の約15〜20%は唾液中にウイルスを排泄しており、感染源となりうる（JIHS）。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "CDCは、EBVは主に唾液などの体液を介して広がるとし、血液・精液を介する感染として性交渉、輸血、臓器移植を挙げている。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "伝染性単核症様の疾患はEBV以外でも起こり、AAFP 2023はCMVが約10%の症例の原因であり、HHV-6、アデノウイルス、単純ヘルペスウイルスも類似の疾患を起こすとしている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "CMVによる伝染性単核症は、EBVによる場合に比べて咽頭扁桃炎と巨大脾腫の頻度が少なく、異好抗体を産生しない（JIHS）。両者は臨床像だけでは区別しにくいため、EBV関連の所見との違いを病原診断の材料として扱う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "HIV感染者ではEBV関連の二次的疾患が生じることがあり、HIV感染はヘテロファイル抗体の偽陽性を起こしうる（AAFP 2023）。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "IDSA 2012の表3では、EBVは伝染性単核症、CMVはCMV単核球症、HIVは初感染急性HIV感染症に対応する病原体として挙げられている。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症状・身体所見",
+      "statements": [
+        {
+          "id": "C8",
+          "text": "典型症状は極度の倦怠感、発熱、咽頭痛、頭痛・身体痛、頸部と腋窩のリンパ節腫脹、肝脾腫、発疹で、感染後4〜6週の潜伏期を経て出現する（JIHS、CDC）。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "後頸部リンパ節腫大は伝染性単核症の古典的所見であり、AAFP 2023は後頸部リンパ節腫脹を伝染性単核症を最も強く予測する所見（陽性尤度比3.2）とする。腋窩・鼠径部のリンパ節腫大も多く、他の感染性咽頭炎との鑑別に役立つ。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "両眼性の上眼瞼浮腫（Hoagland徴候）は伝染性単核症で報告される所見である。AAFP 2019によれば、両側性・早期・一過性で、咽頭炎やリンパ節腫脹より先行することがある。報告は少数例に限られ、小児に多いとされる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "発疹について、AAFP 2019は伝染性単核症の発疹を3〜15%、AAFP 2023は斑状丘疹状・蕁麻疹様・点状出血性の発疹は5%未満とする。JIHSは、発疹は主に体幹・上肢に現れる斑状丘疹状で麻疹様・風疹様の紅斑であり形態は多彩とし、アンピシリン内服後は鮮明な浸出性紅斑様皮疹や丘疹を呈するとする。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7",
+            "SRC12",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断",
+      "statements": [
+        {
+          "id": "C12",
+          "text": "伝染性単核症の診断は通常、症状に基づく臨床診断である。CDCは典型例では臨床検査は通常不要とする。一方AAFP 2023は、初期検査として血球分画（リンパ球>40%、異型リンパ球>10%）と迅速ヘテロファイル抗体検査を費用対効果の高い検査として挙げ、ヘテロファイル抗体陰性で臨床的な疑いが高い場合はVCA IgGおよびIgM検査が有用とする。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "末梢血の異型リンパ球は症例により10〜50%以上と幅があり、数%以下の症例も認められる（JIHS）。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "AAFP 2023は、異型リンパ球が10%超、20%超、40%超の場合に伝染性単核症を示唆する陽性尤度比がそれぞれ9.0、28、50であるとしている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "迅速ヘテロファイル抗体検査（Monospot）は、系統的レビューで感度87%、特異度91%と報告される。AAFP 2023はこの数値が実地臨床より高く出る可能性があると注記し、発症第1週の成人では最大25%が偽陰性、5歳未満の小児でも偽陰性が多いとする。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "VCA IgMは初感染の急性期に検出され、乳幼児では検出されないことがある。慢性活動性EBV感染でも陽性となりうる。EBNA抗体は伝染性単核症の急性期には検出されず、感染後数か月経過してから出現し、その後持続する（JIHS）。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "急性期にEBNA抗体が陰性であることは、EBNA抗体が急性期には検出されないため、EBV初感染を否定する根拠にならない。VCA IgM陽性とEBNA陰性の組み合わせは、急性期のEBV初感染の所見として解釈されうる。ただし、単一の抗体価だけで病態を把握することは困難である（JIHS）。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "JIHSは、急性期と4〜6週後の回復期の複数血清で判定すべきとし、必要な場合はさらに数か月後の血清も用いるとする。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C19",
+          "text": "伝染性単核症に特異的な治療法はなく、一般に自己限定的であるため対症療法が基本である（JIHS、AAFP 2023）。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "CDCは、水分摂取、休養、市販の鎮痛解熱薬による対症療法を挙げている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "アシクロビルは伝染性単核症の症状改善に効果が認められていない（JIHS）。JIHSは、アシクロビルは鼻咽頭へのウイルス排泄は抑制するが症状改善の効果は認められないとする。同ページは、重症例や致死的伝染性単核症が疑われる場合には抗ウイルス薬の併用が必要になると考えられるとも記載する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "AAFP 2023は、uncomplicatedな伝染性単核症にコルチコステロイドと抗ウイルス薬を用いるべきでないとし、この推奨の強さをAとする。抗菌薬の日常使用は正当化されないが、溶連菌性咽頭炎を併発する患者では考慮しうるとする。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "解熱鎮痛目的のアセトアミノフェンは慎重に使用することが考慮され、肝毒性のある薬剤と過量のアルコールは避けるべきとAAFP 2023は記載している。国内添付文書（カロナール）は重篤な肝障害のある患者を禁忌とし、1日総量1500mgを超す高用量で長期投与する場合は定期的に肝機能を確認するよう求める。添付文書は「重篤」の数値基準を示していない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "AAFP 2023は、気道閉塞や重症例では副腎皮質ステロイドを考慮しうると記載しており、ルーチンの使用は推奨していない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "アンピシリン・クロキサシリン配合製剤（ビクシリンS）の添付文書では、伝染性単核症のある患者が禁忌とされ、アンピシリン投与で発疹の発現頻度が高まることがあると記載されている。同じ禁忌は単剤のビクシリンカプセル250mg（アンピシリン水和物）にもある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "CDCは、伝染性単核症の患者にはampicillinやamoxicillinなどのペニシリン系抗菌薬を服用すべきでないとしている。JIHSもアンピシリン内服による薬疹を理由に使用を避けるべきとする。アモキシシリン（カプセル・錠・細粒）の添付文書（2026年11月改訂 第6版）も伝染性単核症の患者を禁忌とし、発疹の発現頻度を高めるおそれがあるとする。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "AAFP 2023は、発症前10日以内にβ-ラクタム系抗菌薬、特にアモキシシリンを投与された患者の90〜100%に斑状丘疹状の発疹が生じると記載している。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prognosis",
+      "title": "経過・予後",
+      "statements": [
+        {
+          "id": "C28",
+          "text": "AAFP 2023は、伝染性単核症は典型的には自己限定的で、症状は3日〜8週間続くとしている。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "倦怠感は数週間続くことがあり、一部の患者では6か月以上続くこともある（AAFP 2023）。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "AAFP 2023は、運動による脾破裂のおそれから、発症後3週間は運動を控えるよう現行ガイドラインの推奨として記載している。JIHSは、巨大脾腫から脾破裂に至ることがあるため注意を要するとする。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "咽頭炎の鑑別（溶連菌・ウイルス）",
+      "statements": [
+        {
+          "id": "C31",
+          "text": "IDSA 2012の表3では、咽頭炎の病原体と症候群として、アデノウイルス（咽頭結膜熱）、HSV1/2（歯肉口内炎）、ライノウイルス（普通感冒）、コロナウイルス（普通感冒）、インフルエンザA/B（インフルエンザ）、パラインフルエンザ（感冒・クループ）、EBV（伝染性単核症）、CMV（CMV単核球症）、コクサッキーウイルス（ヘルパンギーナ）、HIV（初感染急性HIV感染症）が挙げられ、水痘・帯状疱疹ウイルスは挙げられていない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "AAFP 2024は、溶連菌性咽頭炎を疑わせる所見として発熱、扁桃滲出物、頸部リンパ節炎、3〜15歳を挙げ、咳はウイルス感染をより示唆するとしている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "McIsaacらのスコア（CMAJ 1998）は、咽頭痛患者で溶連菌感染を同定するための0〜4点のスコアとして、3〜76歳の患者で導出・検証された。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C34",
+          "text": "AAFP 2024は、Centor・修正Centor（McIsaac）・FeverPAINを検証済みの臨床判断ルールとし、中等度リスクの患者に迅速抗原検査を行うとしている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C35",
+          "text": "IDSA 2012は、成人では通常の状況で迅速抗原検査が陰性の場合、バックアップの咽頭培養は必要ないとしている（推奨の強さstrong、エビデンスmoderate）。AAFP 2024は、小児・青年では迅速抗原検査陰性後に咽頭培養を推奨するとしている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8",
+            "SRC9"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "溶連菌性咽頭炎と伝染性単核症",
+      "points": "溶連菌は発熱、扁桃滲出物、頸部リンパ節炎、3〜15歳で疑いが高まる（AAFP 2024）。咳はウイルス感染を示唆する（AAFP 2024）。伝染性単核症は後頸部リンパ節腫大（陽性尤度比3.2）、異型リンパ球、肝脾腫が特徴（AAFP 2023、JIHS）。",
+      "sourceIds": [
+        "SRC9",
+        "SRC7",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "普通感冒ウイルス（ライノウイルス・コロナウイルス）",
+      "points": "IDSA表3で普通感冒の病原体とされ、伝染性単核症の病原体ではない。",
+      "sourceIds": [
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "アデノウイルス",
+      "points": "咽頭結膜熱（咽頭炎と結膜炎）を起こす。結膜炎の有無は、伝染性単核症との鑑別の根拠として出典では扱われていない。",
+      "sourceIds": [
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "口蓋垂偏位",
+      "points": "扁桃周囲膿瘍で見られる所見で、感染扁桃の内側下方への偏位と対側への口蓋垂偏位、hot potato様の声、開口障害（trismus）を伴う。細菌性の局所合併症を示し、ウイルス感染の指標ではない。診断は穿刺吸引が標準とされる。",
+      "sourceIds": [
+        "SRC11"
+      ]
+    },
+    {
+      "topic": "単純ヘルペスウイルス",
+      "points": "IDSA表3で歯肉口内炎の病原体とされる。伝染性単核症の病原体として挙げられていない。",
+      "sourceIds": [
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "インフルエンザ",
+      "points": "IDSA表3でインフルエンザA/Bがインフルエンザ症候群の病原体とされ、伝染性単核症の病原体ではない。",
+      "sourceIds": [
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "CMV",
+      "points": "CMV単核球症を起こし、伝染性単核症様の症例の約10%の原因とされる（AAFP 2023）。CMV感染はEBVに比べ咽頭扁桃炎と巨大脾腫が少なく、異好抗体を産生しない（JIHS）。",
+      "sourceIds": [
+        "SRC8",
+        "SRC7",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "HIV",
+      "points": "IDSA表3で初感染急性HIV感染症が咽頭炎の病原体として挙がる。HIV感染はヘテロファイル抗体の偽陽性を起こしうる（AAFP 2023）。",
+      "sourceIds": [
+        "SRC8",
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "水痘・帯状疱疹ウイルス",
+      "points": "IDSA表3の咽頭炎病原体の一覧に含まれていない。",
+      "sourceIds": [
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "アシクロビル",
+      "points": "伝染性単核症の症状改善に効果が認められていない（JIHS）。特異的治療法はなく、対症療法が基本。コルチコステロイドと抗ウイルス薬はuncomplicated IMに用いるべきでない（AAFP 2023）。",
+      "sourceIds": [
+        "SRC2",
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "オセルタミビル（抗インフルエンザ薬）",
+      "points": "伝染性単核症の病原体はEBVやCMVであり、インフルエンザ病原体のリストにはIMが含まれない。",
+      "sourceIds": [
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "アンピシリン・アモキシシリン",
+      "points": "ビクシリンS（SRC3）、ビクシリンカプセル（SRC3b）、アモキシシリン（SRC3c）の添付文書はいずれも伝染性単核症のある患者を禁忌とし、発疹の発現頻度を高めるおそれを理由とする。CDCは服用すべきでないとする。AAFP 2023は発症前10日以内のβ-ラクタム系（特にアモキシシリン）で発疹が90〜100%と記載する。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4",
+        "SRC5",
+        "SRC1",
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "アセトアミノフェン",
+      "points": "発熱と咽頭痛の対症療法として慎重に使用することが考慮される（AAFP 2023）。添付文書は重篤な肝障害のある患者を禁忌とし、1日総量1500mgを超す高用量の長期投与では定期的な肝機能確認を求める（カロナール）。",
+      "sourceIds": [
+        "SRC7",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "副腎皮質ステロイド（プレドニゾロン等）",
+      "points": "日常的な適応ではなく、気道閉塞や重症例で考慮される（AAFP 2023）。",
+      "sourceIds": [
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "EBV抗体（VCA IgMとEBNA）",
+      "points": "VCA IgMは初感染の急性期に検出され、乳幼児では検出されないことがある。EBNA抗体は急性期には検出されず、感染後数か月で出現し持続する（JIHS）。",
+      "sourceIds": [
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "異型リンパ球と迅速ヘテロファイル抗体（Monospot）",
+      "points": "異型リンパ球は10%超で陽性尤度比9.0、20%超で28、40%超で50。Monospotは感度87%、特異度91%だが、発症第1週の成人で最大25%が偽陰性（AAFP 2023）。",
+      "sourceIds": [
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "後頸部リンパ節と頸部リンパ節炎",
+      "points": "後頸部リンパ節腫脹は伝染性単核症を最も強く予測する所見（陽性尤度比3.2、AAFP 2023）。溶連菌性咽頭炎では頸部リンパ節炎が疑いを高める所見として挙がる（AAFP 2024）。前頸部と後頸部の判別力の比較は本ファイルの出典では扱わない。",
+      "sourceIds": [
+        "SRC7",
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "CK・アルブミン・アミラーゼ・クレアチニン（血液検査項目）",
+      "points": "伝染性単核症の症状・所見として挙げられる項目（発熱、扁桃炎、リンパ節腫脹、発疹、リンパ球増加、異型リンパ球、肝機能異常、肝脾腫）に含まれず、診断的意義は示されない（JIHS）。",
+      "sourceIds": [
+        "SRC2"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "出題年（第111〜120回、2017〜2026年頃）の標準と現在の版の差について、日本語の一次情報はJIHSの伝染性単核症ページ（id-info.jihs.go.jp）を主に用いた。このページは「更新作業中のため、ページの一部に古い情報が含まれる場合がある」との注記があり、引用元はIDWR 2003年第23号週で、改訂日は表示されない。アシクロビルの記述はこのページ由来で、現行版との差は確認していない。",
+    "EBV血清学の版差：JIHSは急性期と4〜6週後の回復期の複数血清による判定を示す。別の一次ページ（CDC検査ページ）の記載（EBNAの出現時期の具体的な月数、回復期ペア血清の有用性の評価）とは差がある可能性があるが、出典数の上限のため本ファイルでは採用していない。EBNA抗体の出現時期は本ファイルでは「数か月後」とした。",
+    "アンピシリン系の禁忌の根拠は、ビクシリンS配合製剤（2023年5月改訂、SRC3）、ビクシリンカプセル（単剤のアンピシリン水和物、SRC3b）、アモキシシリンカプセル・錠・細粒（2026年11月改訂 第6版、SRC3c）の添付文書。出題年ごとの添付文書の禁忌の有無は個別に確認していない。",
+    "発疹頻度：AAFP 2023はアモキシシリン投与後の発疹を90〜100%とする一方、伝染性単核症全体の発疹は5%未満とする。AAFP 2019は伝染性単核症全体の発疹を3〜15%とし、版によって数値が異なる。近年の研究を検索要約で見た範囲では、アモキシシリンの発疹頻度はより低いとの報告があるが、一次資料は取得していない。",
+    "Hoagland徴候の頻度：AAFP 2019は「少数例の報告」とする。古典的な頻度の記載（約3分の1）と、近年の前向き研究での一般的とする記載は、一次資料を取得していないため、本ファイルでは頻度の数値を書いていない。",
+    "IDSA 2012は2012年版のガイドラインで、より新しい版の有無は未確認。IDSA表3は全行を読み取った範囲で水痘・帯状疱疹ウイルスを含まない。",
+    "咽頭炎の判定基準（Centor／McIsaac）：IDSA 2012（2012年）とAAFP 2024（2024年）を現行枠組みとした。McIsaacの項目原文（前頸部リンパ節の有無、各項目の点数）は、CMAJ 1998の抄録（SRC10）とAAFP 2024の要約では確認できていない。",
+    "副腎皮質ステロイドの適応（気道閉塞・重症例）：AAFP 2023の記載に依拠した。学会またはガイドライン本文は検索では見つからなかった。Cochrane系レビューの評価はAAFP 2023で引用された範囲に限る。",
+    "抗ウイルス薬：AAFP 2023はuncomplicated IMへの抗ウイルス薬使用を推奨しないとし、Cochraneの系統的レビューに言及する。Cochraneレビュー本文は出典上限のため採用していない。",
+    "静脈補液：出典に静脈補液の適応基準は見つからなかった。本ファイルは経口的な水分摂取のみを対症療法として記載する。",
+    "AAFP 2019・2023・2024は出題年（111〜116回）より後の資料を含む。出題年時点で同じ臨床事実が成り立っていたかは個別に確認していない。",
+    "扁桃周囲膿瘍：AAFP 2002は古い版（2002年）。MSD Manualの現行版は出典上限のため不採用。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "About Infectious Mononucleosis (Mono) | EBV and Mono",
+      "url": "https://www.cdc.gov/epstein-barr/about/mononucleosis.html",
+      "publisher": "Centers for Disease Control and Prevention (CDC), National Center for Immunization and Respiratory Diseases",
+      "kind": "official",
+      "points": "EBVは主に唾液などの体液を介して広がる。性交渉、輸血、臓器移植による血液・精液を介する感染もある。ampicillinやamoxicillinなどのペニシリン系抗菌薬は服用しないこと。対症療法は水分摂取、休養、市販の鎮痛解熱薬。典型例では臨床検査は通常不要。"
+    },
+    {
+      "id": "SRC2",
+      "title": "伝染性単核症",
+      "url": "https://id-info.jihs.go.jp/infectious-diseases/infectious-mononucleosis/detail/index.html",
+      "publisher": "国立健康危機管理研究機構（JIHS）感染症情報提供サイト（注記：更新作業中のため一部に古い情報を含む。IDWR 2003年第23号週を引用）",
+      "kind": "official",
+      "points": "大部分がEBVの初感染による。主な感染経路は唾液を介した感染（一部輸血）。EBV既感染者の約15〜20%は唾液中にウイルスを排泄し感染源となりうる。4〜6週間の潜伏期を経て発熱、咽頭扁桃炎、リンパ節腫脹、発疹、末梢リンパ球増加、異型リンパ球増加、肝機能異常、肝脾腫。発疹は主に体幹・上肢の斑状丘疹状で麻疹様・風疹様紅斑。アンピシリン内服で薬疹。異型リンパ球は10%から50%、数%以下もある。VCA IgMは初感染急性期に検出。EBNA抗体は急性期に陰性で感染後数か月で出現し持続。急性期と4〜6週後の回復期の複数血清で判定すべき。特異的治療法なし、対症療法が基本。アシクロビルは鼻咽頭へのウイルス排泄を抑えるが症状改善効果は認められない。重症例では抗ウイルス薬併用が必要になると考えられる。CMVによるIMはEBVより咽頭扁桃炎・巨大脾腫が少なく異好抗体を産生しない。脾破裂に注意。"
+    },
+    {
+      "id": "SRC3",
+      "title": "注射用ビクシリンS500／注射用ビクシリンS1000、注射用ビクシリンS100、ビクシリンS配合錠（添付文書、2023年5月改訂）",
+      "url": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/780009_6191401D2034_1_13",
+      "publisher": "独立行政法人医薬品医療機器総合機構（PMDA）医療用医薬品添付文書情報（アンピシリン・クロキサシリン配合製剤）",
+      "kind": "official",
+      "points": "禁忌 2.2「伝染性単核症のある患者［アンピシリンの投与により発疹の発現頻度を高めることがある。］」。"
+    },
+    {
+      "id": "SRC4",
+      "title": "ビクシリンカプセル250mg（添付文書）",
+      "url": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/780009_6131002M1147_1_09",
+      "publisher": "独立行政法人医薬品医療機器総合機構（PMDA）医療用医薬品添付文書情報（一般名：アンピシリン水和物）",
+      "kind": "official",
+      "points": "単剤のアンピシリン水和物。禁忌 2.1 本剤の成分に対し過敏症の既往歴のある患者、2.2 伝染性単核症のある患者［発疹の発現頻度を高めることがある。］"
+    },
+    {
+      "id": "SRC5",
+      "title": "アモキシシリンカプセル・錠・細粒（添付文書、2026年11月改訂 第6版）",
+      "url": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/171911_6131001C1210_2_10",
+      "publisher": "独立行政法人医薬品医療機器総合機構（PMDA）医療用医薬品添付文書情報（PDF）",
+      "kind": "official",
+      "points": "禁忌 2.2 伝染性単核症の患者［発疹の発現頻度を高めるおそれがある。］。サワシリン錠250を含む製剤群。"
+    },
+    {
+      "id": "SRC6",
+      "title": "カロナール原末（アセトアミノフェン）添付文書",
+      "url": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/172190_1141001X1100_4_06",
+      "publisher": "独立行政法人医薬品医療機器総合機構（PMDA）医療用医薬品添付文書情報",
+      "kind": "official",
+      "points": "禁忌 2.1 重篤な肝障害のある患者、2.2 有効成分に対する過敏症の既往歴のある患者。警告：重篤な肝障害が発現するおそれがあることに注意し、1日総量1500mgを超す高用量で長期投与する場合は定期的に肝機能等を確認するなど慎重に投与する。アセトアミノフェンを含む他の薬剤（一般用医薬品を含む）との併用を避ける。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Infectious Mononucleosis: Rapid Evidence Review",
+      "url": "https://www.aafp.org/pubs/afp/issues/2023/0100/infectious-mononucleosis.html",
+      "publisher": "American Family Physician 2023;107(1):71-78（Sylvester JE, Buchanan BK, Silva TW）",
+      "kind": "review",
+      "points": "後頸部リンパ節腫脹は伝染性単核症を最も強く予測する所見（陽性尤度比3.2）。腋窩・鼠径リンパ節も多い。発疹は5%未満で、アモキシシリン使用後に多い。アモキシシリン等のβ-ラクタムで発症前10日以内の投与で発疹90〜100%（記載）。異型リンパ球>10%・>20%・>40%の陽性尤度比9.0・28・50。ヘテロファイル抗体は感度87%、特異度91%、発症第1週の成人で最大25%偽陰性、実地臨床より高く出る可能性。CBCと迅速ヘテロファイル抗体が初期検査。ヘテロファイル陰性で疑い高ければVCA IgG・IgM。治療は支持療法。コルチコステロイドと抗ウイルス薬はuncomplicated IMに用いるべきでない（推奨A）。抗菌薬の日常使用は不要だが溶連菌併発時は考慮。気道閉塞・重症例ではステロイドを考慮。アセトアミノフェンは慎重に、肝毒性薬と過量アルコールを避ける。運動は脾破裂のおそれから3週間制限（現行ガイドライン）。CMV約10%、HHV-6・アデノウイルス・単純ヘルペスが類似。HIV感染者ではEBV関連二次疾患、ヘテロファイル偽陽性。症状は3日〜8週間、倦怠感は6か月以上続くことも。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Clinical Practice Guideline for the Diagnosis and Management of Group A Streptococcal Pharyngitis: 2012 Update by the Infectious Diseases Society of America（Shulman ST ほか）",
+      "url": "https://academic.oup.com/cid/article/55/10/e86/366549",
+      "publisher": "Infectious Diseases Society of America／Clinical Infectious Diseases 2012;55(10):e86-e102",
+      "kind": "guideline",
+      "points": "表3 Microbial Etiology of Acute Pharyngitis：Group A streptococcus（咽頭扁桃炎・猩紅熱）、アデノウイルス（咽頭結膜熱）、HSV1/2（歯肉口内炎）、コクサッキーウイルス（ヘルパンギーナ）、ライノウイルス（普通感冒）、コロナウイルス（普通感冒）、インフルエンザA/B、パラインフルエンザ、EBV（伝染性単核症）、CMV（CMV単核球症）、HIV（初感染急性HIV感染症）、Mycoplasma pneumoniae、Chlamydophila pneumoniae、C. psittaci。水痘・帯状疱疹ウイルスは表に含まれない。成人の通常の状況で迅速抗原検査陰性後のバックアップ咽頭培養は不要（推奨 strong、エビデンス moderate）。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Streptococcal Pharyngitis: Rapid Evidence Review",
+      "url": "https://www.aafp.org/pubs/afp/issues/2024/0400/streptococcal-pharyngitis",
+      "publisher": "American Family Physician 2024;109(4):343-349（Hamilton JL, McCrea L）",
+      "kind": "review",
+      "points": "溶連菌を疑わせる所見として発熱、扁桃滲出物、頸部リンパ節炎、3〜15歳。咳はウイルス感染をより示唆する。Centor・修正Centor（McIsaac）・FeverPAINを検証済みの臨床判断ルールとする。中等度リスクで迅速抗原検査。陰性後は小児・青年で咽頭培養を推奨。ペニシリンまたはアモキシシリンが第一選択。"
+    },
+    {
+      "id": "SRC10",
+      "title": "A clinical score to reduce unnecessary antibiotic use in patients with sore throat",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1228750",
+      "publisher": "CMAJ 1998;158(1):75-83（McIsaac WJ, White D, Tannenbaum D, Low DE）、PMCID PMC1228750、PMID 9475915",
+      "kind": "primary",
+      "points": "抄録に基づく：咽頭痛患者で溶連菌（GAS）を同定するための0〜4点のスコアを導出・検証（3〜76歳の新規上気道感染患者）。項目の点数の本文は未確認。"
+    },
+    {
+      "id": "SRC11",
+      "title": "Peritonsillar Abscess: Diagnosis and Treatment",
+      "url": "https://www.aafp.org/pubs/afp/issues/2002/0101/p93.html",
+      "publisher": "American Family Physician 2002年1月（p.93）",
+      "kind": "review",
+      "points": "扁桃周囲膿瘍：感染扁桃の内側下方変位と対側への口蓋垂偏位（contralateral deviation of the uvula）、thickened muffled voice（hot potato）、開口障害（trismus）。穿刺吸引が診断・治療の標準（gold standard）。"
+    },
+    {
+      "id": "SRC12",
+      "title": "Child with Swollen Eyes（Hoagland sign の解説）",
+      "url": "https://www.aafp.org/pubs/afp/issues/2019/0901/p313.html",
+      "publisher": "American Family Physician 2019;100(5):313-314",
+      "kind": "review",
+      "points": "伝染性単核症でHoagland徴候（眼瞼浮腫）は報告されるが、少数例の報告に限られ、小児に多い。両側性・早期・一過性で、咽頭炎やリンパ節腫脹に先行しうる。伝染性単核症全体の所見として、リンパ節腫脹90%、脾腫50%、肝腫10%、発疹3〜15%（報告値）。"
+    }
+  ],
+  "researchedBy": "haiku (revision after audit, 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

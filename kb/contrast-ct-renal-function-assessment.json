@@ -1,0 +1,281 @@
+{
+  "conceptId": "contrast-ct-renal-function-assessment",
+  "nameJa": "造影CT前の腎機能評価",
+  "nameEn": "Renal Function Assessment Before Contrast-enhanced CT",
+  "questionIds": [
+    "medical-117-B-045"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "造影CT前に評価すべき腎機能",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "ヨード造影剤を用いる造影CTの実施前には、できるだけ直近の血清クレアチニン値から算出したeGFRを用いて腎機能を評価する。したがって、提示肢ではeGFRが造影CT実施可否を判断するうえで最も重要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "腎機能検査の結果を待つことで患者に害が及ぶ緊急検査では、eGFRの結果待ちを理由に必要な造影検査を遅らせない。結果を取得できない場合は、臨床状況の許す範囲で高リスク患者として扱い、検査の利益と腎リスクを個別に勘案する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "血清クレアチニン値が正常範囲でも、造影剤投与前の腎機能評価はeGFRで行う。eGFRは血清クレアチニン値が概ね定常状態にあることを前提とするため、急性疾患や進行中のAKIでは単回の正常クレアチニン値・eGFR値（本症例の70.1を含む）だけでAKIを除外できず、基準値からの推移、尿量、脱水・低血圧・感染などを併せて評価する。造影後のAKI評価はeGFRの変化ではなく、主として血清クレアチニン値の変化と尿量で行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "造影剤関連急性腎障害とリスク評価",
+      "statements": [
+        {
+          "id": "C4",
+          "text": "従来の造影剤腎症（CIN）は、国内2018年版ではヨード造影剤投与後72時間以内に血清クレアチニン値が前値より0.5 mg/dL以上または25%以上増加した場合と定義するが、これは時間的定義であり、感染症、循環血液量減少、低血圧、腎毒性薬など腎機能悪化を説明する他の原因を除外して造影剤との因果関係を証明するものではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "用語と基準は指針・版により区別する。ESURのPC-AKIは血管内造影剤投与後48〜72時間以内の血清クレアチニン0.3 mg/dL超またはベースラインの1.5倍超で、ACR・NKFではPC-AKIと同義のCA-AKIを造影後48時間以内に生じたAKIとし、いずれも時間的関連を示すだけで造影剤起因を意味しない。造影剤が原因と因果的に帰属できる部分はCI-AKI（旧CINに相当）として区別し、他の原因の評価が必要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "CKDは造影剤関連急性腎障害のリスク因子であり、2018年版日本ガイドラインでは腎機能低下の指標としてeGFR 60 mL/分/1.73 m2未満を扱っている。ただし、単回のeGFR 60未満だけでCKDと確定せず、慢性経過または持続する腎障害マーカーを確認する。eGFR 60以上でも持続する腎障害マーカーがあればCKDに該当し得る。経静脈的造影CTでは経動脈的投与よりリスクが低い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "成人一般集団における経静脈的ヨード造影CTの実用的なリスク閾値はeGFR 30 mL/分/1.73 m2未満とされることが多い。これは既存AKIを含めて一律に適用する閾値ではなく、AKIは別に評価する。経動脈投与では腎動脈への初回通過曝露を伴う場合（左心、胸部・腎上部大動脈、腎動脈など）やICU患者ではESURがeGFR 45未満を用い、肺・末梢循環で希釈される二回目通過曝露では静注と同じ30未満を用いる。eGFR 30未満でも造影CTが自動的に禁忌となるわけではないが、検査の必要性、代替検査、患者背景を検討し、リスクを説明する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "本症例のeGFR 70.1 mL/分/1.73 m2は、安定した腎機能であればeGFR 60未満の腎機能低下には該当せず、腎機能だけを理由に造影CTを控える値ではない。しかし急性疾患では単回のeGFR 70.1で進行中のAKIを除外できないため、発熱、嘔吐、脱水、感染症、低血圧、尿量低下、過去値からのクレアチニン上昇を併せて判断する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "予防的静脈補液は、ACR・NKFでは維持透析を受けていないAKIまたはeGFR 30 mL/分/1.73 m2未満で適応とし、eGFR 30〜44では多数のリスク因子、最近のAKI、境界域eGFRなど個別の高リスク例で考慮する。ただし心不全などの容量過剰リスクでは一律に補液せず、維持透析患者では通常の予防補液を一律に行わず、残存腎機能や臨床状況を個別化する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "設問の誤選択肢との対比",
+      "statements": [
+        {
+          "id": "C10",
+          "text": "尿沈渣中の白血球は尿路感染症や尿路炎症の評価に関連する所見であり、造影CT前の腎機能評価の主要指標ではない。造影剤投与前の腎機能評価にはeGFRを用いる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "総ビリルビンは主として肝胆道系の評価に用いる検査値であり、ヨード造影剤投与前に腎機能を評価する主要指標ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "尿酸値は高尿酸血症や尿酸代謝の評価に用いる値であり、造影CT前の腎機能評価を直接代替しない。腎機能評価にはeGFRを用いる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "血清Na値は体液・電解質バランスの評価値であり、造影CT前の腎機能評価の主要指標ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "糖尿病は、CKD（eGFR 60 mL/分/1.73 m2未満）を伴う場合には造影剤腎症のリスク因子となるが、CKDを伴わない糖尿病単独がリスク因子であるかは明らかでない。したがって、糖尿病の存在だけで造影CTの可否を決めず、eGFRを確認する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "SGLT2阻害薬内服という糖尿病治療歴は、造影CT前の腎機能評価そのものを代替する情報ではない。造影CTの腎機能面での判断は、直近の腎機能、特にeGFRと急性腎障害を示唆する臨床状態に基づく。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "①尿沈渣白血球",
+      "points": "尿中白血球は尿路感染症・尿路炎症の評価に有用だが、造影CT前の腎機能評価の主要指標ではない。腎機能評価にはeGFRを用いる。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "②総ビリルビン",
+      "points": "総ビリルビンは肝胆道系の異常を評価する検査値であり、造影剤関連腎障害のリスクを直接評価する指標ではない。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "③eGFR",
+      "points": "造影剤投与前の腎機能評価に用いる指標であり、本問の正答。eGFR 70.1 mL/分/1.73 m2は、腎機能が安定していれば腎機能低下を理由に造影CTを避ける水準ではないが、急性疾患では単回値だけでAKIを除外できない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC5",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "④尿酸",
+      "points": "尿酸値は高尿酸血症・尿酸代謝を反映するが、造影CT前の腎機能評価に用いる標準的な指標ではない。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "⑤Na",
+      "points": "血清Na値は電解質・体液状態の評価値であり、造影剤投与前の腎機能を直接評価する指標ではない。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "糖尿病・SGLT2阻害薬",
+      "points": "糖尿病はCKDを伴う場合に造影剤腎症のリスク因子となるが、糖尿病単独のリスクは明確でない。ここでいうCKDは単回のeGFR 60未満と同一視せず慢性経過を確認する。SGLT2阻害薬内服の有無だけで造影CTの可否を決めず、eGFRと脱水・急性腎障害の有無を確認する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "CIN・PC-AKI・CA-AKI・CI-AKI",
+      "points": "CINの従来基準は造影後のクレアチニン上昇を時間的に定義したもので、感染症や脱水など他原因を除外しなければ造影剤起因とはいえない。PC-AKI/CA-AKIは造影後に生じたAKIを時間的関連で捉える用語、CI-AKIはそのうち造影剤との因果関係があるものとして区別する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5",
+        "SRC6"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第117回（2023年頃）の出題時点では、日本では『腎障害患者におけるヨード造影剤使用に関するガイドライン2018』が主要な国内指針であり、造影CT前の腎機能評価にeGFRを用いる考え方が標準であった。【sourceIds:SRC1】",
+    "2012年版は造影剤腎症のリスク評価で経静脈投与のeGFR 45未満などを重視していたが、2018年版は経静脈的造影CTのリスクが従来より低いことを反映し、eGFR 30未満を中心に評価する内容へ変化した。2012年版の閾値は同版の本文・リスク評価、2018年版の閾値は同版のCQ⑥-1に基づく。【sourceIds:SRC1,SRC3】",
+    "2026年12月11日に確認した日本医学放射線学会の現行解説は、一般集団の経静脈的造影CTについてeGFR 30 mL/分/1.73 m2未満を実用的なリスク閾値としつつ、造影CTを絶対禁忌とはしていない。【sourceIds:SRC2】",
+    "今回確認できた国内一次資料では、ヨード造影剤に関する2018年版を置き換える新しい国内ガイドライン本文は確認できなかった。したがって、2026年の現行標準に関する記述はJRS現行解説と、補液・用語・静注一般の適応範囲は2020年のACR・NKF共同声明およびESUR公開ガイドラインの範囲に限定する。【sourceIds:SRC2,SRC5,SRC6】"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "腎障害患者におけるヨード造影剤使用に関するガイドライン2018",
+      "url": "https://cdn.jsn.or.jp/data/guideline-201911.pdf",
+      "publisher": "日本腎臓学会・日本医学放射線学会・日本循環器学会",
+      "kind": "guideline",
+      "points": "造影剤投与前のeGFRによる腎機能評価、CKD・糖尿病・脱水などのリスク因子、CINの診断、2018年時点の造影CTリスク評価を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "造影剤の安全使用：ヨード造影剤とGd造影剤に関して",
+      "url": "https://jrs-gl.radiology.jp/general/3354/",
+      "publisher": "日本医学放射線学会ガイドラインサイト",
+      "kind": "society",
+      "points": "CINからCA-AKIへの概念変化、経静脈的造影CTの腎障害リスク、eGFR 30未満を実用的閾値とする現行の国内解説、造影CTを絶対禁忌としない考え方を支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "腎障害患者におけるヨード造影剤使用に関するガイドライン2012",
+      "url": "https://www.radiology.jp/guideline/20130603.html",
+      "publisher": "日本医学放射線学会",
+      "kind": "guideline",
+      "points": "2012年版ガイドラインの公開ページであり、2012年版から2018年版への時代的変遷を確認する基礎資料である。"
+    },
+    {
+      "id": "SRC4",
+      "title": "腎機能や肝機能が低下した患者の肝腫瘍の診断において推奨される画像検査は何か？",
+      "url": "https://jrs-gl.radiology.jp/articles/3263/",
+      "publisher": "日本医学放射線学会ガイドラインサイト",
+      "kind": "guideline",
+      "points": "eGFR 30 mL/分/1.73 m2未満ではヨード造影剤による造影剤腎症リスクが上昇するという国内ガイドライン記載を支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "ESUR Guidelines on Contrast Agents: B. Renal adverse reactions (post-contrast acute kidney injury, PC-AKI)",
+      "url": "https://esur-cm.org/index.php/en/b-renal-adverse-reactions-2",
+      "publisher": "European Society of Urogenital Radiology (ESUR)",
+      "kind": "guideline",
+      "points": "PC-AKIの48〜72時間基準、血清クレアチニンからのeGFR評価、経静脈・経動脈の初回/二回目通過曝露別のeGFR閾値、緊急時のeGFR結果待ちの扱い、心不全・終末期腎不全での予防的補液の個別化を支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Use of Intravenous Iodinated Contrast Media in Patients With Kidney Disease: Consensus Statements from the ACR and NKF",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7525144/",
+      "publisher": "American College of Radiology and National Kidney Foundation; Radiology 2020;296:660-668",
+      "kind": "consensus",
+      "points": "CA-AKI/PC-AKIとCI-AKIの区別、AKI・CKDでの血清クレアチニン/eGFRの限界、静注造影CTにおけるeGFR 30未満・AKIの補液適応、30〜44の個別考慮、心不全・維持透析での例外、必要な造影検査を腎機能だけで遅らせない考え方を支持する。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-10",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}
