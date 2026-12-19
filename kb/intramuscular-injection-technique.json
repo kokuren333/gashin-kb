@@ -1,0 +1,521 @@
+{
+  "conceptId": "intramuscular-injection-technique",
+  "nameJa": "筋肉注射の適応部位と手技",
+  "nameEn": "Intramuscular injection: appropriate sites and technique",
+  "questionIds": [
+    "medical-112-E-006",
+    "medical-116-E-018"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義と目的",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "筋肉注射は、皮膚と皮下組織を通して薬液を骨格筋内に注入する投与経路であり、血流の豊富な筋肉から薬液が吸収される。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "筋肉注射は皮下注射より速やかな吸収が期待でき、ワクチン、デポ製剤、刺激性のある薬剤などに用いられる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "筋肉注射の部位選択では、十分な筋厚があること、近くに太い神経や血管が走っていないこと、体位を取りやすく苦痛が少ないことが重視される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "針が筋肉に届かず皮下脂肪にとどまると、ワクチンの免疫原性が低下したり局所反応が増えたりするおそれがあるため、筋肉に届く針の長さを選ぶことが重要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "適応部位とランドマーク",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "成人のワクチン筋肉注射の標準的な部位は三角筋であり、肩峰から約2〜3横指下、腋窩ひだより上の三角筋中央部・最も厚い部分に注射する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "三角筋中央部は、肩峰の高さを底辺とし腋窩の高さを頂点とした逆三角形の中央部として定義されることもある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "中殿筋は臀部における筋肉注射の部位であり、クラークの点、四分三分法、ホッホシュテッターの部位などで位置を決める。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "腹側殿筋部位は中殿筋と小殿筋を標的とし、大転子、上前腸骨棘、腸骨稜で囲まれる部位で、太い神経や血管が少なく筋厚があるため、成人で大きな容量や刺激性のある薬剤に好まれる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "大腿前外側部の外側広筋は、大腿の中央3分の1の前外側に位置し、乳児では最も発達した筋肉であるためワクチン筋肉注射の第一選択とされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC2",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "大殿筋を用いる背側殿部はかつて臀部筋肉注射の定番であったが、深部を坐骨神経が走行し、誤穿刺による神経損傷の報告があるため、現在は中殿筋・腹側殿筋が優先される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC8",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "日本小児科学会は、臀部は筋肉の容積が小さく脂肪組織や神経組織が多く、坐骨神経損傷の可能性があるため、適切なワクチン接種部位ではないとしている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "上腕二頭筋は筋肉注射の標準的な部位ではなく、その内側を上腕動脈、正中神経、尺骨神経などが走行するため、神経血管損傷のリスクが高い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "大腿二頭筋は大腿後面にあり坐骨神経に近接するため筋肉注射には用いず、大腿で筋肉注射を行う場合は前外側の外側広筋を選択する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "三角筋の下方に刺しすぎると橈骨神経損傷、上方に刺しすぎると肩関節障害のリスクがあるため、ランドマークを触知して部位を決め、目測だけに頼らないことが求められる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC7",
+            "SRC9"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "針・角度・注入手技",
+      "statements": [
+        {
+          "id": "C15",
+          "text": "成人のワクチン筋肉注射では22〜25ゲージの針を用い、性別と体重に応じて25mmまたは25〜38mmの針長を選択する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "18ゲージはワクチン接種の標準的な針ではなく、粘性が高く太い針を要する薬剤で用いられることがある太い針である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "筋肉注射では針を皮膚に対して直角、すなわち90度で刺入し、筋肉内に針全体を挿入するのが原則である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "斜めに刺入すると筋肉への到達が不十分になりやすく、皮下組織への漏出や効果低下につながるおそれがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "ワクチンの筋肉注射では、推奨部位に太い血管が存在しないため、内筒を引いて血液の逆流を確認する操作は原則として不要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC6",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "吸引操作は針先の微細な動きや疼痛を増やすおそれがあり、ワクチン接種では推奨されないが、薬剤の添付文書に指示がある場合や殿部への高リスク薬剤投与時は添付文書の指示に従う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "接種後は接種部位を揉まず、ガーゼや綿球で数秒軽く押さえる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "強く揉むと疼痛や局所反応、皮下出血を助長するおそれがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "刺激性のある薬剤では、皮膚と皮下組織を横に引いてから90度で刺入し、注入後に針を抜いてから皮膚を戻すZ-track法により、薬液の皮下への逆流や皮膚への漏出を防ぐ方法がある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "三角筋への1回の注入量は一般に1mL程度までとされ、腹側殿筋や外側広筋など大きな筋肉では成人で最大3mL程度まで許容されるとする教科書的記載がある。[?]",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "年齢別の部位と接種後の観察・合併症",
+      "statements": [
+        {
+          "id": "C25",
+          "text": "1歳未満は大腿前外側部、1〜2歳は大腿前外側部または三角筋中央部、3歳以上は三角筋中央部が小児のワクチン筋肉注射の標準的な部位である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "明らかに筋肉量が少ない場合は、年齢に関係なく大腿前外側部に接種することも可能である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "接種後はアナフィラキシーが起こりうるため、少なくとも15分間は被接種者の状態を観察する必要があり、過去にアナフィラキシーを含む重いアレルギー症状がある者では30分程度の観察が必要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "接種後5分間の観察だけでは、アナフィラキシーに対する標準的な観察時間として不十分である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "三角筋に高すぎる位置へ接種すると、ワクチンが肩関節包や滑液包に入り、肩の痛みと可動域制限が持続する肩関節障害を起こすことがあり、48時間以内に発症し鎮痛薬で改善しない肩痛が特徴である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "刺入時に激痛の訴えや血液の逆流がみられた場合は、直ちに針を抜き、部位を変えて注射することが添付文書上の注意として示されている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "進行性骨化性線維異形成症の児では、筋肉内接種により接種部位の異所性骨化を生じるため筋肉内接種は禁忌である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "出血傾向のある児では筋肉内接種により筋肉内に血腫を作る可能性があり、接種後は接種部位を少なくとも2分程度押さえ、揉まないことが示されている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "三角筋は成人ワクチンの第一選択で少量投与に適し、中殿筋・腹側殿筋は大きな容量や刺激性のある薬剤に適する。三角筋は肩峰下の中央部、中殿筋は骨性ランドマークで位置を決める。",
+      "sourceIds": [
+        "SRC1",
+        "SRC10"
+      ],
+      "topic": "三角筋と中殿筋"
+    },
+    {
+      "points": "中殿筋・腹側殿筋は坐骨神経から離れており現在優先されるのに対し、大殿筋を用いる背側殿部は坐骨神経損傷のリスクがあり、ワクチン接種部位としては適切ではないとされる。",
+      "sourceIds": [
+        "SRC3",
+        "SRC8"
+      ],
+      "topic": "中殿筋と大殿筋"
+    },
+    {
+      "points": "外側広筋は大腿前外側の中央3分の1にあり乳児の第一選択であるのに対し、大腿二頭筋は大腿後面で坐骨神経に近く、筋肉注射には用いない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC10"
+      ],
+      "topic": "外側広筋と大腿二頭筋"
+    },
+    {
+      "points": "三角筋は神経・血管から一定の距離があり標準部位であるのに対し、上腕二頭筋は内側に上腕動脈・正中神経・尺骨神経が走行し、筋肉注射の標準部位ではない。",
+      "sourceIds": [
+        "SRC10"
+      ],
+      "topic": "上腕二頭筋と三角筋"
+    },
+    {
+      "points": "筋肉注射は90度で筋肉内に注入し速やかな吸収を期待するのに対し、皮下注射は30〜45度で皮下脂肪組織に注入する。ワクチンを誤って皮下に投与すると効果低下や局所反応増加のおそれがある。",
+      "sourceIds": [
+        "SRC3",
+        "SRC2"
+      ],
+      "topic": "筋肉注射と皮下注射"
+    },
+    {
+      "points": "筋肉注射は90度で筋肉層に届かせるのに対し、皮内注射は5〜15度で真皮内に浅く投与し、膨疹の形成が目安となる。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "筋肉注射と皮内注射"
+    },
+    {
+      "points": "成人ワクチンの筋肉注射は22〜25ゲージが標準であり、18ゲージは太すぎて標準ではない。18〜21ゲージは粘性・油性の薬剤で用いられることがある。",
+      "sourceIds": [
+        "SRC1",
+        "SRC10"
+      ],
+      "topic": "22〜25ゲージと18ゲージ"
+    },
+    {
+      "points": "筋肉注射は皮膚に直角の90度が原則であり、45度は皮下注射の角度である。斜めの刺入では筋肉への到達が不十分になりやすい。",
+      "sourceIds": [
+        "SRC3",
+        "SRC6"
+      ],
+      "topic": "90度と45度"
+    },
+    {
+      "points": "かつては内筒を引いて血液逆流を確認することが鉄則とされたが、現在のワクチン筋肉注射では推奨部位に太い血管がないため原則不要である。ただし添付文書に指示がある場合はその指示に従う。",
+      "sourceIds": [
+        "SRC3",
+        "SRC6"
+      ],
+      "topic": "吸引確認をする場合としない場合"
+    },
+    {
+      "points": "接種後に揉むことは不要であり、強く揉むと疼痛・局所反応・皮下出血を助長するおそれがある。ガーゼや綿球で数秒軽く押さえるのが標準である。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "揉む場合と軽く押さえる場合"
+    },
+    {
+      "points": "接種後5分間の観察は不十分であり、少なくとも15分間の観察が必要で、重いアレルギー既往がある者では30分程度の観察が必要である。",
+      "sourceIds": [
+        "SRC5"
+      ],
+      "topic": "観察5分と観察15分・30分"
+    },
+    {
+      "points": "成人では三角筋中央部がワクチンの標準部位であるのに対し、1歳未満では三角筋が未発達のため大腿前外側部の外側広筋が第一選択である。",
+      "sourceIds": [
+        "SRC3",
+        "SRC2"
+      ],
+      "topic": "成人三角筋と乳児外側広筋"
+    },
+    {
+      "points": "腹側殿筋は骨性ランドマークで同定でき、疼痛・出血・血腫が背側殿筋より少ないことがメタ解析で示されている。背側殿筋は坐骨神経と上殿動脈に近く、脂肪が厚く筋肉に届きにくいこともある。",
+      "sourceIds": [
+        "SRC8",
+        "SRC10"
+      ],
+      "topic": "腹側殿筋と背側殿筋"
+    },
+    {
+      "points": "ワクチンは少量を三角筋へ90度で注入し、吸引・揉む操作は不要である。一方、刺激性・油性薬剤は大きな筋肉を選び、Z-track法や太い針を用いることがあり、容量も大きくなる。",
+      "sourceIds": [
+        "SRC3",
+        "SRC10"
+      ],
+      "topic": "ワクチンと刺激性・油性薬剤"
+    }
+  ],
+  "eraConsiderations": [
+    "かつて臀部筋肉注射の定番であった大殿筋・背側殿部は、坐骨神経損傷の報告を受けて中殿筋・腹側殿筋へ置き換わる方向に変わった。",
+    "日本では1970年代に解熱薬や抗菌薬の筋肉内注射による大腿四頭筋拘縮症が約3,600名報告され、筋肉内注射自体が避けられる傾向があったが、ワクチンについてはpHがほぼ中性で浸透圧が生理的なものに近いことから、筋肉内接種が標準的接種法として再評価された。",
+    "三角筋の部位決めは、従来の肩峰から3横指下という目安に加え、前後腋窩線を結ぶ線と肩峰中央からの垂線の交点を用いる方法が提案され、肩関節障害や神経損傷の回避が重視されるようになった。",
+    "ワクチン筋肉注射における内筒を引く血液逆流確認は、かつての必須手技から原則不要へ変わった。",
+    "接種後の揉む指導は、かつての吸収促進の目的から、現在は揉まずに軽く押さえる指導へ変わった。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Vaccine Administration: Intramuscular (IM) injections: Adults 19 years of age and older",
+      "url": "https://cdc.gov/vaccines/hcp/admin/downloads/IM-injection-adult.pdf",
+      "publisher": "Centers for Disease Control and Prevention",
+      "kind": "guideline",
+      "points": "成人ワクチンの三角筋部位、22〜25ゲージ、体重・性別別の針長25〜38mm、90度での刺入を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Vaccine Administration: During Vaccination",
+      "url": "https://www.cdc.gov/vaccines/hcp/administration/during.html",
+      "publisher": "Centers for Disease Control and Prevention",
+      "kind": "guideline",
+      "points": "年齢別の針の太さ・長さと注射部位、筋肉注射の定義、三角筋と外側広筋の使い分けを支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "小児に対するワクチンの筋肉内接種法について（改訂第4版）",
+      "url": "https://www.jpeds.or.jp/uploads/files/20250422_kinniku.pdf",
+      "publisher": "日本小児科学会 予防接種・感染症対策委員会",
+      "kind": "society",
+      "points": "年齢別の標準部位、三角筋中央部の定義、臀部がワクチン接種部位として不適切な理由、90度刺入、逆血確認不要、揉まないこと、禁忌・出血傾向への注意を支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "新型コロナウイルスワクチンを安全に接種するための注意とポイント",
+      "url": "https://www.mhlw.go.jp/content/10906000/000783966.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "三角筋中央部・肩峰の約3横指下、約90度での刺入、激痛や血液逆流時の抜針・部位変更を支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "新型コロナウイルス感染症に係る臨時の予防接種実施要領",
+      "url": "https://www.mhlw.go.jp/content/000971814.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "接種後少なくとも15分間の観察、重いアレルギー既往がある者では30分程度の観察を支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Vaccine administration: A guide to landmarking",
+      "url": "https://www.canada.ca/en/public-health/services/publications/vaccines-immunization/vaccine-administration-guide-landmarking.html",
+      "publisher": "Public Health Agency of Canada",
+      "kind": "official",
+      "points": "筋肉注射は90度、皮下注射は45度、皮内注射は5〜15度、吸引は推奨されないこと、三角筋と外側広筋のランドマークを支持する。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Getting it in the right spot: Shoulder injury related to vaccine administration (SIRVA) and other injection site events",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6344966/",
+      "publisher": "Canadian Pharmacists Journal / PMC",
+      "kind": "review",
+      "points": "高すぎる三角筋接種による肩関節障害の機序、48時間以内の発症、ランドマーク確認の重要性を支持する。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Adverse effects of dorsogluteal intramuscular injection versus ventrogluteal intramuscular injection: a systematic review and meta-analysis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10415997/",
+      "publisher": "Nursing Open / PMC",
+      "kind": "review",
+      "points": "腹側殿筋が背側殿筋より疼痛・出血・血腫が少ないこと、坐骨神経から離れていることを支持する。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Establishing a new appropriate intramuscular injection site in the deltoid muscle",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28604191/",
+      "publisher": "Human Vaccines & Immunotherapeutics / PubMed",
+      "kind": "primary",
+      "points": "前後腋窩線と肩峰中央からの垂線の交点が腋窩神経・後上腕回旋動脈・肩峰下滑液包から離れた適切な三角筋部位であることを支持する。"
+    },
+    {
+      "id": "SRC10",
+      "title": "18.6 Administering Intramuscular Medications",
+      "url": "https://openwa.pressbooks.pub/nursingskills/chapter/18-6-administering-intramuscular-medications/",
+      "publisher": "Open RN Nursing Skills (OpenWA Pressbooks)",
+      "kind": "review",
+      "points": "腹側殿筋・外側広筋・三角筋のランドマーク、針の太さと長さ、90度刺入、Z-track法、容量の目安を支持する。"
+    }
+  ],
+  "researchedBy": "Muse survey (wave42)",
+  "researchedAt": "",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

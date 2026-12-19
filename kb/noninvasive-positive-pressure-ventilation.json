@@ -1,0 +1,560 @@
+{
+  "conceptId": "noninvasive-positive-pressure-ventilation",
+  "nameJa": "非侵襲的陽圧換気",
+  "nameEn": "Noninvasive positive pressure ventilation",
+  "questionIds": [
+    "medical-111-E-038",
+    "medical-118-F-038",
+    "medical-117-F-064"
+  ],
+  "sections": [
+    {
+      "type": "definition_and_mechanism",
+      "title": "定義と機序",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "NIPPVは気管挿管や気管切開を行わず、マスクなどのインターフェースを介して陽圧換気を送る方法で、侵襲的人工呼吸に伴う人工呼吸器関連肺炎などの合併症を回避できる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "陽圧は吸気筋の仕事量を軽減し、一回換気量を増やして二酸化炭素排出を改善するとともに、呼気終末陽圧様の作用で虚脱した肺胞を再開通させ酸素化を改善する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "心原性肺水腫では胸腔内陽圧が前負荷と後負荷を軽減し、心機能への血行動態的な利益ももたらす。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "NIPPVの成功には患者の自発呼吸と協力、気道確保と自己排痰の能力が前提となり、これらが欠ける場合は適応にならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "indications_acute",
+      "title": "急性呼吸不全における適応",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "ERS/ATS 2017ガイドラインは、COPD急性増悪による急性または急性増悪性呼吸性アシドーシス（pH 7.35以下）に対してバイレベルNIVを強く推奨している。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "COPD急性増悪でNIVを考慮する目安は、pH 7.35以下、PaCO2 45 mmHg超、標準治療にもかかわらず呼吸数20〜24回/分超である。日本呼吸器学会ガイドラインでは閉塞性障害で呼吸数24回/分超、PaCO2 45 Torr超、pH 7.35未満としている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "ERS/ATS 2017ガイドラインは、急性心原性肺水腫による急性呼吸不全に対してバイレベルNIVまたはCPAPのいずれかを強く推奨している。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "免疫不全患者の急性呼吸不全、術後呼吸不全、抜管後高リスク例の再挿管予防、胸部外傷、緩和ケア目的のNIVは条件付き推奨とされている。一方、非アシドーシス性の高二酸化炭素血症に対する予防的使用や、確立した抜管後呼吸不全への治療的使用は推奨されていない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "COPD急性増悪におけるNIVは挿管率と院内死亡率を低下させ、死亡率をほぼ半減させるとされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "indications_chronic_als",
+      "title": "慢性呼吸不全とALS",
+      "statements": [
+        {
+          "id": "C10",
+          "text": "ALSを含む神経筋疾患では、慢性呼吸不全に対する在宅NIVが標準的治療で、生存期間の延長とQOL改善が示されている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "ALSの無作為化比較試験では、NIV群の生存期間中央値が標準治療群より205日長く、利益は重度の球麻痺のない患者で大きかった。1日4時間以上の使用で生存改善との関連が報告されている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "慢性呼吸不全では肺結核後遺症、胸郭変形、肥満低換気症候群、COPDの持続性高二酸化炭素血症などもNIVの適応となり、睡眠時低換気による早朝頭痛や傾眠、寝苦しさなどの症状と、在宅酸素療法中の増悪反復が導入の目安になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "contraindications",
+      "title": "禁忌",
+      "statements": [
+        {
+          "id": "C13",
+          "text": "呼吸停止・心停止はNIPPVの絶対禁忌で、NIPPVは自発呼吸のない患者を換気できず、直ちに気管挿管が必要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "上気道閉塞はNIPPVの適応ではなく、陽圧が閉塞部位をバイパスできないため換気を改善できない。気道確保と閉塞の解除が優先される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "高度の意識障害で気道防御反射が保てない場合、多量の気道分泌物や自己排痰不能、誤嚥リスクが高い場合、顔面外傷・熱傷などでマスクが装着できない場合は禁忌または適応注意である。ただし二酸化炭素ナルコーシスによる軽度の意識低下は、可逆性が期待できるため絶対禁忌にはならないことがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "循環動態不安定、ドレナージされていない気胸、最近の上気道・顔面・食道・胃の手術後、嘔吐や消化管出血・腸管閉塞もNIPPVの禁忌または相対禁忌である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "modes_and_settings",
+      "title": "モードと設定",
+      "statements": [
+        {
+          "id": "C17",
+          "text": "CPAPは呼吸周期を通じて一定の陽圧をかけ、肺胞の開存維持と心臓への負荷軽減が主作用で、換気補助効果は乏しい。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "BiPAPはIPAPとEPAPの2段階の圧をかけ、IPAPとEPAPの差がプレッシャーサポートとなり、一回換気量を増やして二酸化炭素排出を改善する。EPAPはPEEPに相当し酸素化を担う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "BiPAPの初期設定の目安はIPAP 8〜12 cmH2O、EPAP 4〜5 cmH2O、バックアップ呼吸数12〜14回/分で、IPAPを1〜2 cmH2Oずつ上げて一回換気量6〜8 mL/kgを目標に調節する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "酸素化の改善にはFiO2とEPAPを、換気の改善にはIPAPとEPAPの差（駆動圧）と呼吸数を調節する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "目標SpO2は一般に92〜98%、慢性高二酸化炭素血症例では88〜92%とし、過剰な酸素投与は高二酸化炭素血症を悪化させうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "monitoring_and_intubation",
+      "title": "モニタリングと挿管への移行",
+      "statements": [
+        {
+          "id": "C22",
+          "text": "開始後30分以内に臨床評価を行い、1〜2時間後に動脈血ガスを再検する。pH・PaCO2・呼吸数の改善がなければNIV不成功の可能性が高い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "HACORスコアは心拍数、アシドーシス（pH）、意識（GCS）、酸素化（PaO2/FiO2比）、呼吸数の5項目からなる27点満点のスコアで、NIV開始1〜2時間後の5点超はNIV不成功の予測に有用である。意識障害の配点が最も大きく、最大11点を占める。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "NIV不成功の予測因子には、開始時pHの低値（7.25未満）、意識障害の持続、頻呼吸の持続、重症度スコアの高値、肺炎やARDSの合併がある。NIV不成功率は原因疾患により5〜60%と幅がある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "意識レベルの悪化、循環動態の悪化、血液ガスの改善不良または悪化、新たな合併症の出現、同調不良があれば直ちにNIVを中止して気管挿管へ移行する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "NIVの試行による挿管の遅延は予後を悪化させうるため、改善しない場合は早期に挿管を決断する。確立した抜管後呼吸不全に対してNIVで再挿管を先延ばしにしてはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "complications",
+      "title": "合併症",
+      "statements": [
+        {
+          "id": "C27",
+          "text": "マスク関連の皮膚障害は5〜15%にみられ、鼻梁部の褥瘡が代表的で、過度なストラップの締め付けが悪化させる。保護ドレッシングやインターフェースの見直しで対応する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "空気漏れは5〜25%にみられ、換気効率の低下と眼刺激の原因となり、インターフェースの適合とフィッティングが重要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "胃内への空気流入と胃膨満は0.5〜10%にみられ、誤嚥の原因になりうる。胃膨満を避けるため吸気圧20 cmH2O超は避けることが推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "気胸などの圧外傷は1%未満とまれだが、高圧設定や水疱性COPD・ARDSで起こりうる。新たな胸痛、低血圧、片側の呼吸音消失があれば気胸を疑う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "weaning",
+      "title": "離脱",
+      "statements": [
+        {
+          "id": "C31",
+          "text": "急性呼吸不全からの離脱の目安は、EPAP 4 cmH2O、IPAP 6 cmH2O以下、FiO2 0.3以下でSpO2 97%以上、呼吸数30回/分以下、脈拍100回/分以下とされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "離脱してはいけない条件には、呼吸数35回以上、FiO2 0.4以上でSpO2 95%以下、心拍数140超または50未満、収縮期血圧180超または70未満、意識レベルの低下、奇異性呼吸がある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "NIPPVはマスクを介して陽圧を送る非侵襲的な換気補助で、気道確保が不要な代わりに気道防御ができない。侵襲的人工呼吸は気管挿管により確実な気道確保と分泌物の吸引が可能だが、人工呼吸器関連肺炎、鎮静の必要性、抜管困難などの合併症を伴う。呼吸停止や高度の意識障害ではNIPPVは適応にならず侵襲的人工呼吸が選択される。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "NIPPV vs 侵襲的人工呼吸（気管挿管）"
+    },
+    {
+      "points": "CPAPは呼吸周期を通じて一定の陽圧をかけ、肺胞の開存維持と心臓の前負荷・後負荷軽減が主作用で、換気補助効果は乏しい。BiPAPはIPAPとEPAPの2段階の圧をかけ、その差がプレッシャーサポートとなって一回換気量を増やし二酸化炭素排出を改善する。高二酸化炭素血症にはBiPAP、心原性肺水腫にはCPAPまたはBiPAPが用いられる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3",
+        "SRC11"
+      ],
+      "topic": "CPAP vs BiPAP"
+    },
+    {
+      "points": "高流量鼻カニュラ酸素療法は加温加湿した高流量酸素を送り、酸素化と呼吸仕事量の軽減に寄与するが、換気補助はなく二酸化炭素排出の改善は限定的である。FLORALI試験では非高二酸化炭素血症性の急性低酸素血症性呼吸不全において、高流量酸素とNIPPVの挿管率に有意差はなかった。高二酸化炭素血症が主体の場合はNIPPVが選択される。",
+      "sourceIds": [
+        "SRC3",
+        "SRC9"
+      ],
+      "topic": "NIPPV vs 高流量鼻カニュラ酸素療法（HFNC）"
+    },
+    {
+      "points": "標準酸素療法は酸素化のみを改善し、換気補助や呼吸筋の仕事量軽減の効果はない。COPD急性増悪による呼吸性アシドーシスや心原性肺水腫では、標準酸素療法にNIPPVを加えることで挿管率と死亡率が低下する。過剰な酸素投与は慢性高二酸化炭素血症例で二酸化炭素蓄積を悪化させうるため、目標SpO2は88〜92%に設定する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "NIPPV vs 標準酸素療法"
+    },
+    {
+      "points": "急性期NIVはCOPD増悪や心原性肺水腫などの急性呼吸不全に対し、数時間から数日間の短期使用で挿管回避を目的とする。慢性期の在宅NIVはALSや胸郭変形などの慢性呼吸不全に対し、睡眠時を中心に長期使用し、症状緩和と生存期間延長を目的とする。急性期は病院での厳密なモニタリング下で行い、慢性期は在宅での自己管理が中心になる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "急性期NIV vs 慢性期（在宅）NIV"
+    },
+    {
+      "points": "気管切開下の陽圧換気は長期の人工呼吸管理に用いられ、確実な気道確保、分泌物の吸引、発声や経口摂取のしやすさが利点である。NIPPVはマスク装着のみで開始でき可逆的だが、長時間の連続使用や重度の球麻痺では限界がある。ALSではNIPPVが第一選択だが、進行してNIPPVで維持できなくなれば気管切開下換気への移行が検討される。",
+      "sourceIds": [
+        "SRC4",
+        "SRC10"
+      ],
+      "topic": "NIPPV vs 気管切開下陽圧換気"
+    },
+    {
+      "points": "上気道閉塞では陽圧が閉塞部位をバイパスできず、NIPPVは換気を改善できないため、気道確保と閉塞の解除が優先される。下気道・肺胞レベルの病態であるCOPD増悪や心原性肺水腫では、陽圧が気道・肺胞に到達して換気と酸素化を改善する。閉塞性睡眠時無呼吸では、EPAPが上気道を開存させる作用によりCPAPが有効である点は急性の上気道閉塞とは異なる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "上気道閉塞 vs 下気道・肺胞レベルの病態"
+    },
+    {
+      "points": "COPD急性増悪に対するNIVは最も強いエビデンスがあり、ERS/ATS 2017ガイドラインで強く推奨されている。喘息急性増悪に対するNIVのエビデンスは限定的で、ERS/ATS 2017は推奨を出しておらず、日本呼吸器学会ガイドラインでも条件付きの推奨にとどまる。喘息では気管支拡張薬と全身ステロイドが主治療であり、NIVはあくまで補助的な位置づけである。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "COPD急性増悪 vs 喘息急性増悪"
+    },
+    {
+      "points": "心原性肺水腫は左心不全による肺うっ血で、陽圧による前負荷・後負荷軽減と肺胞再開通が奏効し、NIPPVまたはCPAPが強く推奨される。非心原性肺水腫（ARDSなど）ではNIPPVの有効性は確立しておらず、挿管の遅延が問題になりやすい。両者の鑑別には心エコー、BNP、胸部X線での肺うっ血所見と心拡大の有無が用いられる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC7"
+      ],
+      "topic": "心原性肺水腫 vs 非心原性肺水腫（ARDS）"
+    },
+    {
+      "points": "高二酸化炭素血症性（II型）呼吸不全は換気不全が主体で、BiPAPによる換気補助が二酸化炭素排出を改善し、NIVの適応が最も強い。低酸素血症性（I型）呼吸不全は酸素化障害が主体で、NIVの効果は限定的であり、肺炎やARDSでは挿管の遅延に注意が必要である。II型ではpHとPaCO2、I型ではPaO2/FiO2比が治療効果の指標になる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC9"
+      ],
+      "topic": "高二酸化炭素血症性（II型） vs 低酸素血症性（I型）呼吸不全"
+    },
+    {
+      "points": "ASVは睡眠時無呼吸、特に中枢性睡眠時無呼吸やチェーン・ストークス呼吸に対して、呼吸パターンに応じて圧を自動調節する陽圧療法である。NIPPVは換気不全に対する換気補助が目的で、設定したIPAP・EPAPで換気を補助する。ASVは心不全に伴う中枢性睡眠時無呼吸に用いられるが、左室駆出率の低下した心不全例では予後悪化の報告があり使用に注意が必要である。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "NIPPV vs ASV（adaptive servo ventilation）"
+    },
+    {
+      "points": "NIV不成功はNIPPVで改善せず気管挿管が必要になる状態で、開始1〜2時間後の血液ガス改善不良やHACORスコア高値で予測できる。挿管の遅延は死亡率上昇と関連するため、改善しない場合は早期の挿管決断が重要である。一方、NIVの試行自体が直ちに予後を悪化させるわけではなく、適切な症例選択と早期の効果判定が鍵になる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6",
+        "SRC7"
+      ],
+      "topic": "NIV不成功 vs 挿管の遅延"
+    },
+    {
+      "points": "口鼻マスクは急性期に最もよく用いられ、口呼吸でも換気が維持できるが、空気漏れと皮膚障害が起こりやすい。鼻マスクは慢性期・在宅で用いられやすく、会話や咳嗽がしやすいが、口からの漏れが問題になる。ヘルメット型は皮膚障害が少なく漏れも少ないが、死腔が大きく二酸化炭素再呼吸の懸念がある。インターフェースの選択は病態と患者の忍容性で決める。",
+      "sourceIds": [
+        "SRC3",
+        "SRC8",
+        "SRC11"
+      ],
+      "topic": "口鼻マスク vs 鼻マスク vs ヘルメット型インターフェース"
+    },
+    {
+      "points": "機械的咳介助は咳嗽の呼気相に陰圧をかけて分泌物の喀出を助ける装置で、ALSなどの神経筋疾患における気道クリアランスの補助が目的である。NIPPVは換気補助が目的で、分泌物の喀出を直接助けるものではない。神経筋疾患では両者を併用し、NIPPVで換気を、咳介助で排痰を補う。分泌物が多く自己排痰できない場合はNIPPV単独では不十分である。",
+      "sourceIds": [
+        "SRC4",
+        "SRC10"
+      ],
+      "topic": "NIPPV vs 機械的咳介助（カフアシスト）"
+    }
+  ],
+  "eraConsiderations": [
+    "ERS/ATS 2017ガイドラインは急性呼吸不全におけるNIVの初の合同ガイドラインで、COPD急性増悪と心原性肺水腫に対する強い推奨を確立した。2017年以前の各国の推奨も同じ方向性であったが、GRADE法による11の臨床設問への系統的な推奨が初めて整理された。",
+    "日本呼吸器学会NPPVガイドライン改訂第2版（2015年）は日本の標準で、COPD急性増悪と心原性肺水腫が推奨度A、肺結核後遺症の急性増悪も推奨度Aとされている。第118回（2024年）の肺結核後遺症例はこの国内ガイドラインの適応に合致する。",
+    "FLORALI試験（2015年）以降、非高二酸化炭素血症性の急性低酸素血症性呼吸不全では高流量鼻カニュラ酸素療法がNIPPVと並ぶ選択肢となり、NIPPVが第一選択となるのは高二酸化炭素血症性呼吸不全と心原性肺水腫に絞られる傾向が強まった。",
+    "ALSに対するNIVはBourkeらの無作為化比較試験（2006年）で生存期間延長が示され、欧州神経学会連合のガイドラインで推奨された。第111回（2017年）の時点でALSはNIPPVの確立した適応である。",
+    "HACORスコアは2017年に開発され、2019年のCOPD患者での検証でNIV開始1〜2時間後の予測精度が確認された。従来の経験的な効果判定に加え、定量的な不成功予測が可能になった。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Official ERS/ATS clinical practice guidelines: noninvasive ventilation for acute respiratory failure",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28860265/",
+      "publisher": "European Respiratory Society / American Thoracic Society (Eur Respir J 2017;50:1602426)",
+      "kind": "guideline",
+      "points": "ERS/ATS 2017合同ガイドライン。COPD急性増悪の呼吸性アシドーシス（pH≦7.35）にバイレベルNIVを強く推奨、心原性肺水腫にバイレベルNIVまたはCPAPを強く推奨。条件付き推奨：免疫不全、術後、抜管後高リスク例の再挿管予防、胸部外傷、緩和ケア、高二酸化炭素血症例の離脱促進。非推奨：非アシドーシス性高二酸化炭素血症への予防的使用、確立した抜管後呼吸不全への治療的使用。喘息とde novo低酸素血症性呼吸不全には推奨なし。"
+    },
+    {
+      "id": "SRC2",
+      "title": "NPPV（非侵襲的陽圧換気療法）ガイドライン 改訂第2版",
+      "url": "https://www.jrs.or.jp/publication/file/NPPVGL.pdf",
+      "publisher": "日本呼吸器学会 NPPVガイドライン作成委員会（南江堂、2015年）",
+      "kind": "guideline",
+      "points": "日本呼吸器学会NPPVガイドライン改訂第2版。急性呼吸不全の導入基準（呼吸数＞24回/分（閉塞性）・＞30回/分（拘束性）、PaCO2＞45 Torr・pH＜7.35、PF比＜200）、絶対禁忌（呼吸停止、マスク装着不可）、相対禁忌（循環動態不安定、昏睡、誤嚥リスク、多量分泌物、最近の上気道・食道・胃手術後など）、疾患別推奨度（COPD増悪・心原性肺水腫・肺結核後遺症の急性増悪は推奨度A）、離脱基準（EPAP 4、IPAP≦6、FiO2≦0.3でSpO2≧97%、呼吸数≦30、脈拍≦100）。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Critical Care Device Series: Noninvasive Positive Pressure Ventilation",
+      "url": "https://preproduction.emra.org/emresident/article/device-series-nppv",
+      "publisher": "Emergency Medicine Residents' Association (EMRA)",
+      "kind": "review",
+      "points": "EMRAのNPPVデバイス解説。NPPVの定義、適応のエビデンスレベル、絶対禁忌（呼吸・心停止、マスク装着不可、緊急の侵襲的人工呼吸の必要性）と相対禁忌、BiPAPの機序（IPAPは吸気補助・一回換気量増加、EPAPはPEEP相当で酸素化）、設定（FiO2・EPAP・IPAP・呼吸数）、酸素化にはFiO2とEPAP、換気には駆動圧と呼吸数を調節すること、目標SpO2（一般92〜98%、慢性高二酸化炭素血症例88〜92%）、心原性肺水腫での血行動態効果。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Noninvasive Ventilation in Amyotrophic Lateral Sclerosis",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S1556407X20300680",
+      "publisher": "Clinics in Chest Medicine (ScienceDirect)",
+      "kind": "journal",
+      "points": "ALSにおけるNIVの総説。在宅NIVは生存期間とQOLを改善し、特に球麻痺が保たれている例で利益が大きい。唯一の無作為化比較試験（Bourkeら）ではNIV群の生存期間中央値が205日長かった。米国神経学会ガイドラインは呼吸不全例でのNIV開始を推奨。重度の球麻痺はNIV不成功の危険因子。モニタリングは症状と夜間オキシメトリ、遠隔モニタリングで行う。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Identifying who will benefit from non-invasive ventilation in amyotrophic lateral sclerosis/motor neurone disease in a clinical cohort",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25857659/",
+      "publisher": "Journal of Neurology, Neurosurgery & Psychiatry (PubMed)",
+      "kind": "journal",
+      "points": "ALS/MND 1,198例のコホート。NIV治療例の気管切開なし生存期間中央値は28か月、未治療例は15か月（ハザード比0.61）。球麻痺発症例でもNIVで生存が19か月延長した。2021年の別コホート（452例）ではNIVで死亡率26%低下、1日4時間以上の使用で生存改善がみられた。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Early prediction of noninvasive ventilation failure in COPD patients: derivation, internal validation, and external validation of a simple risk score",
+      "url": "https://link.springer.com/article/10.1186/s13613-019-0585-9",
+      "publisher": "Annals of Intensive Care (Springer)",
+      "kind": "journal",
+      "points": "HACORスコアの開発・検証論文。心拍数、アシドーシス（pH）、意識（GCS）、酸素化（PaO2/FiO2比）、呼吸数の5項目、27点満点。NIV開始1〜2時間後のAUCは0.90（derivation）、0.89（internal validation）、0.71（external validation）。5点超ではNIV不成功率50.2%。意識障害の配点が最大11点で最も重要。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Noninvasive and invasive positive pressure ventilation for acute respiratory failure in critically ill patients: a comparative cohort study",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4842833/",
+      "publisher": "Journal of Thoracic Disease (PMC)",
+      "kind": "journal",
+      "points": "急性呼吸不全のNPPV不成功に関する後ろ向きコホート。NPPV不成功は30.8%で、ICU滞在延長と生存率低下と関連した。不成功の予測因子は重症敗血症、SAPS-II高値、PF比低値。NPPV不成功の危険因子として年齢、重症度スコア、ARDS・市中肺炎の合併、アシドーシス（pH＜7.25）、頻呼吸持続、高二酸化炭素血症持続、神経学的スコア不良が挙げられ、不成功率は原因により5〜60%と幅がある。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Adverse Events in Non-invasive Ventilation Approaches: Systematic Review",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12572904/",
+      "publisher": "Thoracic Research and Practice (PMC)",
+      "kind": "journal",
+      "points": "NIVの有害事象に関する2025年の系統的レビュー。生理学的有害事象（高二酸化炭素血症2〜10%、低酸素血症1〜5%、血行動態影響1〜3%、圧外傷＜1%）、機械的・局所性（皮膚障害5〜15%、空気漏れ5〜25%、胃膨満・誤嚥0.5〜10%、患者-人工呼吸器の非同調2〜8%）、患者関連（不快感10〜30%、不安5〜15%）。フェイスマスクは空気漏れと不耐性が多く、ヘルメット型は合併症が少ない。"
+    },
+    {
+      "id": "SRC9",
+      "title": "High-flow oxygen through nasal cannula in acute hypoxemic respiratory failure",
+      "url": "https://pubmed.ncbi.nlm.nih.gov:443/25981908/?dopt=Abstract",
+      "publisher": "New England Journal of Medicine (PubMed)",
+      "kind": "journal",
+      "points": "FLORALI試験（NEJM 2015）。非高二酸化炭素血症性の急性低酸素血症性呼吸不全310例を高流量酸素・標準酸素・NIPPVに無作為化。28日以内の挿管率は高流量38%、標準47%、NIPPV 50%で有意差なし。28日無人工呼吸日数は高流量が有意に多く、90日死亡率は高流量が有利な二次評価項目であった。"
+    },
+    {
+      "id": "SRC10",
+      "title": "Noninvasive respiratory assistance as aid for respiratory care in neuromuscular disorders",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10233137/",
+      "publisher": "Frontiers in Rehabilitation Sciences (PMC)",
+      "kind": "review",
+      "points": "神経筋疾患における非侵襲的呼吸補助の総説。NIVと機械的咳介助は呼吸不全の標準的ケアで、低換気症状の改善、肺機能低下の抑制、睡眠の質の改善、生存期間延長に寄与する。ALSの開始基準として欧州神経学会連合ガイドラインの5項目（呼吸症状、FVC＜80%、MIP＜60 cmH2O、SNP＜40 cmH2O、著明な夜間脱飽和）が挙げられている。"
+    },
+    {
+      "id": "SRC11",
+      "title": "Non-invasive positive pressure ventilation (NIPPV) protocol",
+      "url": "https://www.cuhk.edu.hk/med/ans/Trainee%20Manual/Respiratory%20Problems/NIPPV.pdf",
+      "publisher": "Chinese University of Hong Kong, Prince of Wales Hospital ICU",
+      "kind": "reference",
+      "points": "香港中文大学のNIPPVプロトコル文書。適応（COPD増悪、心原性肺水腫、免疫不全例、低酸素血症性呼吸不全）、禁忌（心・呼吸停止、GCS＜10の脳症、重度の上部消化管出血・血行動態不安定、顔面外傷、上気道閉塞、非協力的、気道防御不能、喀痰排出不能、誤嚥高リスク）、開始手順（IPAP 8〜10、EPAP 5から開始しIPAPを20まで漸増、2時間以内に血液ガス再検、CPAP 8〜15 cmH2Oを心原性肺水腫に試行）、S/Tモードの説明。"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; 2026-12-19)",
+  "researchedAt": "2026-12-19T02:26:00+09:00",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

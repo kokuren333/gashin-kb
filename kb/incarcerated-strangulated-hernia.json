@@ -1,0 +1,538 @@
+{
+  "conceptId": "incarcerated-strangulated-hernia",
+  "nameJa": "嵌頓・絞扼性ヘルニア",
+  "nameEn": "Incarcerated and Strangulated Hernia",
+  "questionIds": [
+    "medical-111-H-015",
+    "medical-116-A-036",
+    "medical-117-A-074",
+    "medical-120-D-028"
+  ],
+  "sections": [
+    {
+      "type": "terminology_and_classification",
+      "title": "用語と分類：還納性・非還納性・嵌頓・絞扼",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "ヘルニアは腹壁の筋膜の弱い部分から腹腔内容が脱出する病態で、内容が腹腔内に戻せるものを還納性、戻せないものを非還納性という。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "嵌頓は、脱出した内容がヘルニア門で締め付けられて戻らなくなった状態で、腸管が含まれれば腸閉塞を起こす。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "絞扼は嵌頓に血流障害が加わった状態で、最初に静脈還流が妨げられて腸管が浮腫み、続いて動脈血流も途絶えて壊死・穿孔へ進む。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "嵌頓から絞扼への移行は臨床所見や炎症反応だけでは判断しにくいため、整復できない嵌頓は絞扼の有無にかかわらず緊急手術が原則である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "2023年のHerniaSurgeガイドライン改訂では、英語のincarcerated herniaという用語の使用を強く推奨しないこととされ、急性非還納性ヘルニア、慢性非還納性ヘルニア、絞扼性ヘルニアの3用語に整理された。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "急性非還納性ヘルニアは、発症前は還納可能だったが発症後に還納できなくなったもので、血流障害の有無を問わない。慢性非還納性ヘルニアは慢性的に脱出して還納できないもので、突然の発症と関係しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "絞扼性ヘルニアの用語の意味は改訂前後で変わっておらず、画像診断や手術診断でヘルニア内容に血流障害があるものを指す。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "strangulated_ileus_causes",
+      "title": "絞扼性イレウス（絞扼性腸閉塞）の病態と原因",
+      "statements": [
+        {
+          "id": "C8",
+          "text": "絞扼性イレウスは機械的イレウスのうち、腸管内腔の閉塞に加えて腸間膜血管も締め付けられて血流障害を伴う病態である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "絞扼性イレウスの代表的な原因は、ヘルニア嵌頓、癒着や索状物による絞扼、腸軸捻転、腸重積、内ヘルニアである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "鼠径ヘルニアの嵌頓では、狭いヘルニア門から脱出した腸管が還納できなくなり、腸管内腔の閉塞と同時に門のところで腸間膜の静脈・動脈が圧迫される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "急性膵炎は膵周囲の炎症が腸管に波及して蠕動を止める麻痺性イレウスの原因であり、機械的閉塞を起こさないため絞扼性イレウスの原因ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "急性虫垂炎は穿孔して汎発性腹膜炎を起こすと麻痺性イレウスを生じるが、虫垂炎そのものが腸管と腸間膜を締め付けるわけではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "潰瘍性大腸炎は慢性炎症による線維化で狭窄を起こしうるが、生じても血流障害を伴わない単純性イレウスであり、絞扼は起こさない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "下腸間膜動脈血栓症は腸間膜血管閉塞症で、血流障害はあるが腸管を物理的に閉塞・締め付ける機転がないため絞扼性イレウスには該当しない。虚血で蠕動が低下すれば麻痺性イレウスの像を呈しうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical_signs_and_tests",
+      "title": "嵌頓・絞扼を疑う所見と検査",
+      "statements": [
+        {
+          "id": "C15",
+          "text": "嵌頓の典型は、以前は出たり戻ったりしていた膨隆が急に戻らなくなり、緊満して強い圧痛を伴い、咳嗽衝撃が消失することである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "絞扼を疑う所見は、急に始まる持続性の激しい腹痛、腹膜刺激症状、発熱、頻脈、血圧低下、膨隆部の発赤や熱感である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "膨隆部の皮膚変化は虚血腸管の独立した予測因子であり、絞扼が疑われる場合は徒手整復を行わず緊急手術とする。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "血液検査では白血球増多、CK・LDH上昇、乳酸上昇を伴う代謝性アシドーシスが絞扼を示唆するが、乳酸が正常でも絞扼を否定できない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC7",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "造影CTでは腸管壁の造影不良、腸間膜の浮腫・液体貯留、closed loop、腸間膜が渦を巻くwhirl signが絞扼を示唆する所見である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "Richter型ヘルニアでは腸管壁の一部だけが嵌頓するため、腸管の通過が保たれて腸閉塞症状が乏しいまま絞扼・壊死が進むことがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "management",
+      "title": "対応：徒手整復と緊急手術",
+      "statements": [
+        {
+          "id": "C21",
+          "text": "絞扼が疑われる場合は緊急手術を直ちに行い、壊死腸管を腹腔内に押し戻す危険があるため徒手整復は行わない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "HerniaSurge 2023では、腸管虚血が疑われない急性非還納性ヘルニアにはすべて徒手整復を試みることが弱い推奨とされている。整復に失敗すれば緊急手術の適応となる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "徒手整復は鎮痛・鎮静下に仰臥位で頭を低くし、氷冷を併用して、穏やかで持続的な圧を5〜15分かけて1回試みるのが通例である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "一度試みて還納できなかった嵌頓に無理な整復を繰り返すと、浮腫んだ腸管の損傷・穿孔や、血流障害を起こした腸管を腹腔内に押し戻して壊死を見逃す危険がある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "整復に成功しても腸管の遅発性虚血がありうるため、整復後は疼痛や腹膜刺激症状、バイタルサインの変化を観察し、待機的なメッシュ修復を数週間以内に計画する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "機械的腸閉塞がある状態での下剤投与は、腸蠕動の亢進と腸管内圧の上昇により腸管の虚血や穿孔を招く危険があり禁忌である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "鎮痛薬だけでは嵌頓は解除されず、痛みが和らぐことで絞扼や腹膜炎への進行が見えにくくなり、手術の時機を逃す危険がある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "ヘルニア嚢の穿刺は脱出した腸管を損傷して腹膜炎を起こす危険があり、穿刺では嵌頓自体も解除されない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "WSESガイドラインでは、腸管嵌頓のみで絞扼や腸切除を伴わない清潔術野では合成メッシュによる修復が推奨され、腸管壊死や穿孔を伴う汚染の強い術野では一次修復や生体メッシュが検討される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "site_specific_features",
+      "title": "部位別の特徴：鼠径・大腿・閉鎖孔・臍ヘルニア",
+      "statements": [
+        {
+          "id": "C30",
+          "text": "大腿ヘルニアは鼠径靱帯の下の大腿輪から脱出し、ヘルニア門が狭く硬いため嵌頓しやすく、女性に多い。緊急手術となる割合は鼠径ヘルニアより高い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "閉鎖孔ヘルニアはやせた高齢の経産婦に多く、閉鎖管を通って小腸が脱出する。脱出部位が深い筋層の下にあるため、体表からは膨隆を触れにくい。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "Howship-Romberg徴候は、閉鎖管内の閉鎖神経が圧迫されることで、股関節の伸展・外転・内旋により大腿内側から膝にかけて痛みやしびれが放散する所見で、感度は約50%である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "閉鎖孔ヘルニアの診断には骨盤部CTが有用で、恥骨筋と外閉鎖筋の間に脱出した腸管を確認する。右側に多いのは、S状結腸が左の閉鎖孔を覆っているためとされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C34",
+          "text": "成人の臍ヘルニアは腹水、肥満、妊娠などによる腹圧上昇が誘因となる後天性のもので、小児と異なり自然治癒せず、ヘルニア門が比較的小さいため嵌頓しやすい。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C35",
+          "text": "肝硬変で腹水を伴う臍ヘルニアでは、膨隆部の皮膚が薄くなって破れ、腹水が漏れて細菌性腹膜炎を起こすこともあり、嵌頓と同様に緊急手術の対象となる。待機的に修復する場合は利尿薬などで腹水をコントロールしてから行うのが望ましい。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "還納性は内容が腹腔内に戻せる状態、非還納性は戻らないが血流障害はない状態、嵌頓はヘルニア門で締め付けられて戻らなくなった状態である。非還納性と嵌頓はどちらも戻らないが、嵌頓は急な発症と症状を伴い緊急性がある。",
+      "sourceIds": [
+        "SRC4",
+        "SRC9"
+      ],
+      "topic": "還納性 vs 非還納性 vs 嵌頓"
+    },
+    {
+      "points": "嵌頓は戻らない状態そのもの、絞扼はそこに血流障害が加わった状態である。嵌頓があれば腸閉塞を起こし、絞扼に進めば腸管壊死・穿孔へ至る。両者の移行は臨床所見だけでは判断しにくい。",
+      "sourceIds": [
+        "SRC4",
+        "SRC9"
+      ],
+      "topic": "嵌頓 vs 絞扼"
+    },
+    {
+      "points": "旧来の非還納性・嵌頓・絞扼性という3分類は、2023年のHerniaSurge改訂で急性非還納性・慢性非還納性・絞扼性に整理され、incarcerated herniaの使用は推奨されなくなった。絞扼性の意味自体は変わっていない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "旧用語 vs 2023年改訂用語"
+    },
+    {
+      "points": "どちらも機械的イレウスだが、単純性は血流障害を伴わず、絞扼性は腸間膜血管の締め付けによる血流障害を伴う。潰瘍性大腸炎の狭窄は起きても単純性であり、絞扼は起こさない。",
+      "sourceIds": [
+        "SRC8"
+      ],
+      "topic": "絞扼性イレウス vs 単純性イレウス"
+    },
+    {
+      "points": "絞扼性は腸管が物理的に閉塞する機械的イレウス、麻痺性は閉塞がなく蠕動が止まる機能的イレウスである。急性膵炎や虫垂炎穿孔による腹膜炎、腸間膜血管閉塞症は麻痺性イレウスの原因になる。",
+      "sourceIds": [
+        "SRC8"
+      ],
+      "topic": "絞扼性イレウス vs 麻痺性イレウス"
+    },
+    {
+      "points": "どちらも腸管の血流障害を伴うが、腸間膜動脈血栓症には腸管を物理的に閉塞・締め付ける機転がないため絞扼性イレウスには該当しない。絞扼性の決め手は機械的閉塞と血流障害の両方がそろうことである。",
+      "sourceIds": [
+        "SRC8"
+      ],
+      "topic": "絞扼性イレウス vs 腸間膜血管閉塞症"
+    },
+    {
+      "points": "腸管虚血が疑われない急性非還納性ヘルニアでは徒手整復を試みることが推奨されるが、発赤・強い圧痛・発熱・頻脈・腹膜刺激症状など絞扼を示唆する所見があれば整復せず緊急手術とする。",
+      "sourceIds": [
+        "SRC7",
+        "SRC3"
+      ],
+      "topic": "徒手整復を試みる場合 vs 絞扼疑いで整復禁忌"
+    },
+    {
+      "points": "徒手整復は穏やかに1回試みるのが通例で、一度失敗した嵌頓に無理な整復を繰り返すと腸管損傷・穿孔や壊死腸管の見逃しの危険がある。整復不能と判断した時点で手術に移る。",
+      "sourceIds": [
+        "SRC7",
+        "SRC9"
+      ],
+      "topic": "徒手整復1回 vs 反復整復"
+    },
+    {
+      "points": "乳酸上昇は絞扼を示唆するが、絞扼した組織が少量であれば乳酸は正常のことも多く、正常値で絞扼を否定できない。白血球やCK・Dダイマーも特異度が低く、所見と組み合わせて判断する。",
+      "sourceIds": [
+        "SRC3",
+        "SRC7"
+      ],
+      "topic": "乳酸正常 vs 絞扼否定"
+    },
+    {
+      "points": "鼠径ヘルニアは最も多い型だが、大腿ヘルニアは門が狭く硬いため嵌頓しやすく、女性に多く、緊急手術となる割合が高い。外鼠径ヘルニアは内鼠径輪から鼠径管を通る間接型、内鼠径ヘルニアはヘッセルバッハ三角から出る直接型で、門が広く嵌頓は比較的まれである。",
+      "sourceIds": [
+        "SRC8",
+        "SRC7"
+      ],
+      "topic": "鼠径ヘルニア vs 大腿ヘルニアの嵌頓しやすさ"
+    },
+    {
+      "points": "鼠径・大腿・臍ヘルニアは体表に膨隆として現れるが、閉鎖孔ヘルニアは脱出部位が深い筋層の下にあるため外から見えず触れにくい。診断にはCTが有用で、Howship-Romberg徴候が手がかりになる。",
+      "sourceIds": [
+        "SRC5",
+        "SRC6"
+      ],
+      "topic": "閉鎖孔ヘルニア vs 他の鼠径部ヘルニア"
+    },
+    {
+      "points": "腹部膨隆やびまん性の圧痛は腸閉塞一般の所見で原因を特定できない。反跳痛や筋性防御の有無は腹膜炎の評価である。股関節の伸展・外転・内旋で大腿内側から膝に放散する痛み・しびれだけが、閉鎖神経の圧迫を介して閉鎖孔ヘルニアという原因に結びつく。",
+      "sourceIds": [
+        "SRC5",
+        "SRC10"
+      ],
+      "topic": "Howship-Romberg徴候 vs 一般の腸閉塞所見"
+    },
+    {
+      "points": "小児は臍輪が閉じきらずに残ったもので、多くは1〜2歳頃までに自然閉鎖し嵌頓もまれである。成人は腹圧上昇が加わった後天性のもので、自然治癒せず、門が小さいため嵌頓しやすい。",
+      "sourceIds": [
+        "SRC9"
+      ],
+      "topic": "小児臍ヘルニア vs 成人臍ヘルニア"
+    },
+    {
+      "points": "絞扼や腸切除を伴わない清潔術野では合成メッシュ修復が推奨される。腸管壊死や穿孔で汚染の強い術野では一次修復や生体メッシュが検討され、メッシュの使い方は術野の汚染度で変わる。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "清潔術野 vs 汚染術野でのメッシュ使用"
+    }
+  ],
+  "eraConsiderations": [
+    "2023年のHerniaSurgeガイドライン改訂と2024年1月の日本ヘルニア学会の決定により、incarcerated herniaという用語の使用が推奨されなくなり、急性非還納性ヘルニア・慢性非還納性ヘルニア・絞扼性ヘルニアに整理された。第111回（2017年）・第116回（2022年）・第117回（2023年）の出題時点では旧用語が現役だったが、嵌頓から絞扼へ進む病態の理解自体は変わらない。",
+    "2015年の急性腹症診療ガイドライン以降、わが国では機械的閉塞を「腸閉塞」、閉塞を伴わない腸管麻痺を「イレウス」と呼び分けることが推奨され、絞扼性イレウスは絞扼性腸閉塞とも呼ばれる。第111回（2017年）の問題文は従来の「絞扼性イレウス」の名称を用いている。",
+    "日本ヘルニア学会の鼠径部ヘルニア診療ガイドライン2024（第2版）が刊行され、緊急手術の章で嵌頓・絞扼性ヘルニアが扱われている。2023年のHerniaSurge改訂を踏まえた用語整理が反映されている。",
+    "2025年4月1日の日本外科学会外科学用語集改訂で、「嵌頓性 strangulated」から「嵌頓性 incarcerated」へ、「絞扼性 strangulated」へと表記が修正され、「鼠径部ヘルニア groin hernia」などが新規採用された。",
+    "WSESの緊急修復ガイドラインは2017年更新版が現行の参照枠であり、絞扼が疑われれば直ちに緊急修復を行うこと、SIRS・造影CT・乳酸・CK・Dダイマーが絞扼の予測因子であることが示されている。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "学術・用語（日本ヘルニア学会の決定事項）",
+      "url": "https://www.jhs.gr.jp/technical_term.html",
+      "publisher": "日本ヘルニア学会",
+      "kind": "official",
+      "points": "2023年HerniaSurge改訂に伴いincarcerated herniaの使用を推奨せず、急性非還納性・慢性非還納性・絞扼性の3用語に整理。旧定義（非還納性・嵌頓・絞扼性）と新定義の対応。2025年4月の日本外科学会用語集改訂"
+    },
+    {
+      "id": "SRC2",
+      "title": "Update of the international HerniaSurge guidelines for groin hernia management",
+      "url": "https://academic.oup.com/bjsopen/article/7/5/zrad080/7325871?login=false&utm_id=97758_v0_s00_e0_tv4_a1demonz7eorgn",
+      "publisher": "BJS Open（Oxford Academic）",
+      "kind": "guideline",
+      "points": "2023年のHerniaSurgeガイドライン改訂。39の新ステートメントと32の推奨。incarceratedという用語の廃止と急性・慢性非還納性ヘルニア、絞扼性ヘルニアへの整理"
+    },
+    {
+      "id": "SRC3",
+      "title": "2017 update of the WSES guidelines for emergency repair of complicated abdominal wall hernias",
+      "url": "https://link.springer.com/article/10.1186/s13017-017-0149-y/tables/3",
+      "publisher": "World Journal of Emergency Surgery（Springer Nature）",
+      "kind": "guideline",
+      "points": "絞扼が疑われれば直ちに緊急修復。SIRS・造影CT・乳酸・CK・Dダイマーが絞扼の予測因子。術野の汚染度別のメッシュ使用と修復法、抗菌薬予防投与"
+    },
+    {
+      "id": "SRC4",
+      "title": "Strangulated Hernia",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32310432/",
+      "publisher": "StatPearls Publishing（NCBI Bookshelf）",
+      "kind": "reference",
+      "points": "還納性・嵌頓・絞扼の定義。絞扼は血流障害による腸管虚血で、狭いヘルニア門で起こりやすい。内ヘルニアも絞扼性腸管を来し外科的緊急事態になる"
+    },
+    {
+      "id": "SRC5",
+      "title": "Obturator Hernia",
+      "url": "https://www.statpearls.com/point-of-care/26088",
+      "publisher": "StatPearls Publishing",
+      "kind": "reference",
+      "points": "やせた高齢女性に多い。Howship-Romberg徴候は感度約50%、Hannington-Kiff徴候。CTで診断し治療は手術。閉鎖管に閉鎖神経・動静脈が通る。右側に多い"
+    },
+    {
+      "id": "SRC6",
+      "title": "Obturator hernia",
+      "url": "https://radiopaedia.org/articles/obturator-hernia?lang=gb",
+      "publisher": "Radiopaedia.org",
+      "kind": "reference",
+      "points": "恥骨筋と外閉鎖筋の間に腸管が脱出する。体表から診断が難しく、CTで診断。Howship-Romberg徴候は約半数にみられる。腹水・COPDなど腹圧上昇が関連"
+    },
+    {
+      "id": "SRC7",
+      "title": "Incarcerated hernia",
+      "url": "https://www.emergencymedicine.app/cited/incarcerated-hernia",
+      "publisher": "Emergency Medicine App（EMA Cited）",
+      "kind": "reference",
+      "points": "絞扼疑いでは整復せず直ちに手術。虚血が疑われない急性非還納性ヘルニアには徒手整復を試みる（HerniaSurge 2023弱い推奨）。皮膚変化は虚血の独立予測因子。乳酸正常でも絞扼を否定できない。大腿ヘルニアと女性が高リスク"
+    },
+    {
+      "id": "SRC8",
+      "title": "〖111H15〗絞扼性イレウスの原因―鼠径ヘルニア嵌頓から学ぶ絞扼性イレウス",
+      "url": "https://www.studymed.jp/question/111H-15/",
+      "publisher": "StudyMed医師国家試験",
+      "kind": "reference",
+      "points": "絞扼性イレウスは機械的閉塞と血流障害の両方がそろう病態。原因はヘルニア嵌頓・索状物・腸軸捻転・腸重積など。急性膵炎・虫垂炎は麻痺性、潰瘍性大腸炎の狭窄は単純性、下腸間膜動脈血栓症は機械的閉塞なし。2015年急性腹症ガイドラインの用語整理"
+    },
+    {
+      "id": "SRC9",
+      "title": "〖116A36〗肝硬変患者の臍ヘルニア嵌頓は待ったなし",
+      "url": "https://www.studymed.jp/question/116A-36/",
+      "publisher": "StudyMed医師国家試験",
+      "kind": "reference",
+      "points": "成人臍ヘルニアは腹水・肥満・妊娠による腹圧上昇が誘因で自然治癒せず嵌頓しやすい。整復不能な嵌頓は緊急手術。下剤禁忌、鎮痛薬のみの経過観察・整復反復・穿刺は不適切。肝硬変では皮膚破綻による腹水漏出・腹膜炎も"
+    },
+    {
+      "id": "SRC10",
+      "title": "〖120D28〗Howship-Romberg徴候で見抜く閉鎖孔ヘルニア",
+      "url": "https://www.studymed.jp/question/120D-28/",
+      "publisher": "StudyMed医師国家試験",
+      "kind": "reference",
+      "points": "Howship-Romberg徴候は閉鎖神経圧迫による大腿内側から膝への痛み・しびれで、閉鎖孔ヘルニアに特徴的。腹部膨隆・圧痛は腸閉塞一般の所見、反跳痛・筋性防御の欠如は腹膜炎の評価。CTで恥骨筋と外閉鎖筋の間の脱出腸管を確認"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-19)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

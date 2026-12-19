@@ -1,0 +1,475 @@
+{
+  "conceptId": "icf-framework-and-adl-assessment",
+  "nameJa": "国際生活機能分類（ICF）とADL評価",
+  "nameEn": "International Classification of Functioning, Disability and Health (ICF) and ADL Assessment",
+  "questionIds": [
+    "medical-112-F-033",
+    "medical-113-C-003",
+    "medical-114-F-047",
+    "medical-115-C-008",
+    "medical-115-F-056",
+    "medical-117-C-020",
+    "medical-117-C-028",
+    "medical-117-C-052",
+    "medical-118-B-038",
+    "medical-119-C-041"
+  ],
+  "sections": [
+    {
+      "type": "definition_purpose",
+      "title": "ICFの定義・目的・対象",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "ICF（International Classification of Functioning, Disability and Health、国際生活機能分類）は、健康状態に関連する生活機能と障害を記述するための共通言語・概念的枠組みであり、2001年にWHOで採択された。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "ICFの対象は障害者だけではない。年齢や健康状態を問わず、すべての人の生活機能を記述できる分類であり、人そのものを「障害者／非障害者」に分ける分類ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "ICFは障害程度を基準に人を格付けする分類ではない。心身機能・身体構造、活動、参加の状態と背景因子との相互作用を記述するもので、同じ診断でも生活機能は人により異なる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "ICFの用途は統計分類が主目的ではない。統計・研究に加え、臨床記録、多職種間の共通理解、サービス計画・評価、社会政策、教育など多様な目的に使われる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "ICFはWHO国際分類ファミリー（WHO-FIC）の一つであり、疾病・傷害などの健康状態を主に分類するICDと相互補完的に用いる。診断だけから日常生活への参加を推測することはできない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "ICFは1980年のICIDH（国際障害分類）の改訂版である。ICIDHの機能障害・能力障害・社会的不利というマイナス面中心・一方向の見方から、生活機能というプラス面も含めて中立的に記述する見方へ転換した。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "components",
+      "title": "構成要素（生活機能と障害・背景因子）",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "ICFは「生活機能と障害」と「背景因子」の2部門からなる。前者の構成要素は心身機能、身体構造、活動、参加であり、環境因子はここには含まれない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "背景因子は環境因子と個人因子からなる。環境因子は背景因子に含まれ、生活機能そのものの構成要素ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "心身機能は身体系の生理的・心理的機能、身体構造は器官・肢体などの解剖学的部分をいう。右上下肢の重度運動麻痺は心身機能・身体構造の問題（機能障害）に分類される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "活動は課題や行為の個人による遂行（歩く、階段を昇る、食事をするなど）、参加は生活・人生場面への関わり（仕事、家庭内の役割、地域・近所との関わり、趣味の教室への参加など）をいう。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "健康状態には疾病、変調、傷害などが含まれる。脳梗塞・脳出血そのものは健康状態であり、心身機能・身体構造や参加とは区別する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "個人因子には年齢、性別、生活歴、価値観、ライフスタイル、性格、意欲・態度などが含まれるが、社会・文化的相違が大きいためICFでは分類（コード化）されていない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "interaction_model",
+      "title": "相互作用モデルと障害の用語",
+      "statements": [
+        {
+          "id": "C13",
+          "text": "ICFでは健康状態、心身機能・身体構造、活動、参加、環境因子、個人因子が双方向に影響し合う相互作用モデルをとる。一つの要素への介入が他の要素を変えうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "生活機能の各レベルに問題が生じた状態を、心身機能・身体構造では機能障害（構造障害を含む）、活動では活動制限、参加では参加制約という。これらを包括する用語が障害である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "健康状態は参加に影響を与えうる。ただし影響は一方向・必然ではなく、環境因子や個人因子によって参加の状態は変わる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "機能障害がなくても、環境因子や個人因子のために活動が制約されたり参加が制約されたりしうる。逆に機能障害があっても、環境を整えれば活動・参加は促される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "参加制約は生活環境に起因しうる。段差・階段、交通の不便、周囲の態度、制度の有無などが、参加を妨げる阻害因子にも促す促進因子にもなる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "参加制約と社会的不利は同義語ではない。社会的不利（handicap）はICIDHの用語であり、ICFでは参加というプラス面の記述とその問題である参加制約に置き換えられた。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "environmental_personal_classification",
+      "title": "症例文の分類（環境因子・個人因子・参加）",
+      "statements": [
+        {
+          "id": "C19",
+          "text": "環境因子には、住環境・地理的条件（山間部の過疎地域、一人暮らしの住まい等）、福祉用具、家族・専門職などの支援と関係、周囲の人の態度、サービス・制度・政策が含まれる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "妻と2人で暮らしていることは、支援と関係という環境因子として捉えるのが基本であり、それ自体は参加ではない。近所付き合いがないことは、対人関係・地域生活への関わりの問題として参加（参加制約）に分類される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "俳句教室に通わなくなり家に閉じこもりがちになることは、余暇・地域生活への関わりの低下であり参加制約に分類される。長距離を歩けないことや階段を昇れないことは活動制限である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "会社が資材管理部門への配置転換を提案することは、職場の配慮・雇用に関するサービス・制度・態度に当たるため環境因子（促進因子）である。就労そのものへの関わりは参加だが、提案・配慮自体は環境側の要素である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "積極的にリハビリテーションに取り組む意欲・態度は個人因子として捉えられ、心身機能・身体構造ではない。独力で事業を展開していたことは仕事への関わりとして参加に当たる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "おしゃべり好きという性格・嗜好は個人因子であり、マンションに一人暮らしをしていることは住環境・生活環境として環境因子に当たる。いずれも参加制約そのものではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "adl_assessment",
+      "title": "ADL・IADL評価と他尺度との区別",
+      "statements": [
+        {
+          "id": "C25",
+          "text": "ADL（日常生活動作）は食事、移乗、整容、トイレ動作、入浴、歩行、階段昇降、更衣、排便・排尿コントロールなど、身の回りの基本的動作をいう。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "Barthel Index（BI）はADLの代表的評価法で、食事・イスとベッド間の移乗・整容・トイレ動作・入浴・平地歩行・階段昇降・更衣・排便コントロール・排尿コントロールの10項目を評価する（厚労省のリハビリテーション計画書様式でもADL評価に活用される）。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "掃除、洗濯、買い物、食事の用意・片づけなどはIADL（手段的日常生活動作）であり、基本的ADLの評価項目には含まれない。厚労省様式ではIADL評価にFrenchay Activity Indexが活用され、洗濯・掃除や整頓・買物などがその項目に挙がる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "食事摂取が左手で可能であることとトイレ動作が自立していることは、いずれもADLの評価項目に含まれる。ヘルパーに掃除・洗濯・買い物をしてもらっていることはIADLの援助状況である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "Japan Coma Scale（JCS）は覚醒度による意識障害の分類（3-3-9度方式）、Glasgow Coma Scale（GCS）は開眼・言語・運動反応による意識レベルの評価であり、いずれもADL評価法ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "Brief Psychiatric Rating Scale（BPRS）は精神症状の有無と重症度を評価する尺度、Mini-Mental State Examination（MMSE）は見当識・記憶・注意・言語など認知機能のスクリーニング検査であり、いずれもADL評価法ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC8"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "心身機能・身体構造・活動・参加が「生活機能と障害」の構成要素。環境因子と個人因子は背景因子であり、環境は前者に含まれない。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "生活機能と障害 vs 背景因子"
+    },
+    {
+      "points": "運動麻痺そのものは心身機能の問題。歩けない・階段を昇れない・食事ができないといった行為の遂行の難しさは活動制限である。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "心身機能・身体構造 vs 活動"
+    },
+    {
+      "points": "活動は課題・行為の遂行、参加は生活・人生場面への関わり。歩行や階段昇降は活動、仕事・近所付き合い・趣味の教室への参加は参加である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "活動 vs 参加"
+    },
+    {
+      "points": "長距離を歩けない・階段を昇れないのは活動制限。教室に通わなくなり家に閉じこもる、近所付き合いがないのは参加制約である。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "活動制限 vs 参加制約"
+    },
+    {
+      "points": "住環境・地理・家族の支援・周囲の態度・制度は環境因子。年齢・性格・意欲・価値観・生活歴は個人因子で、ICFでは分類されていない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "環境因子 vs 個人因子"
+    },
+    {
+      "points": "妻と同居していることや会社の配置転換の提案は環境側の条件・配慮。就労や近所付き合いへの実際の関わり（またはその欠如）が参加である。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "環境因子 vs 参加"
+    },
+    {
+      "points": "脳梗塞・脳出血という疾病は健康状態。残存する運動麻痺は心身機能・身体構造の問題であり、両者を混同しない。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "健康状態 vs 心身機能・身体構造"
+    },
+    {
+      "points": "ICIDHは機能障害→能力障害→社会的不利のマイナス面・一方向モデル。ICFは生活機能のプラス面も記述し、環境因子を含む相互作用モデルである。参加制約と社会的不利は同義ではない。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "ICF vs ICIDH"
+    },
+    {
+      "points": "同じ環境要素でも、バリアフリーや職場の配慮は活動・参加を促す促進因子、段差・偏見・制度の欠如は妨げる阻害因子になる。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "促進因子 vs 阻害因子"
+    },
+    {
+      "points": "食事・トイレ動作・入浴・更衣・歩行など身の回りの基本動作がADL。掃除・洗濯・買い物・食事の用意などはIADLで、基本的ADL項目には入らない。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "ADL vs IADL"
+    },
+    {
+      "points": "BIはADL10項目の自立度評価。JCSとGCSは意識レベルの評価であり、日常生活動作の自立度を測るものではない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC5",
+        "SRC6"
+      ],
+      "topic": "Barthel Index vs JCS・GCS"
+    },
+    {
+      "points": "BIはADL評価。BPRSは精神症状の重症度、MMSEは認知機能のスクリーニングであり、ADLそのものの評価法ではない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC7",
+        "SRC8"
+      ],
+      "topic": "Barthel Index vs BPRS・MMSE"
+    },
+    {
+      "points": "ICFは統計にも使えるが主目的は統計分類ではない。臨床・多職種連携・サービス計画・政策などでの共通理解のための枠組みである。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "統計分類 vs 共通言語としてのICF"
+    }
+  ],
+  "eraConsiderations": [
+    "ICFは2001年5月の第54回WHO総会で採択され、日本語版「国際生活機能分類－国際障害分類改訂版－」は2002年に公表された。第112〜119回（2018〜2025年）の出題期間を通じて、構成要素と相互作用モデルの骨格は変わっていない。",
+    "1980年のICIDHの用語（能力障害・社会的不利）はICFでは使われない。第117回で「参加制約と社会的不利は同義語」が誤りとされるのは、この用語転換を前提としている。",
+    "WHOのICF実用マニュアル（How to use the ICF）は2013年10月公表の exposure draft（意見募集用草案）であり、ICF本体（2001年）に代わるものではない。本KBでは概念の裏付けに用い、分類そのものの正本はICF本体である。",
+    "ICFはWHO-FICのもとで年次更新が行われており、WHOの分類ブラウザでは2024-01・2025-01・2026-01等のリリースが公開されている。ただし本KBの出題範囲（構成要素・背景因子・参加制約の考え方）に影響する変更はない。",
+    "厚生労働省のリハビリテーションマネジメントに関する通知（2015年）は、心身機能・活動・参加にバランスよく働きかける枠組みと、ADL評価にBarthel Index、IADL評価にFrenchay Activity Indexを活用する様式を示しており、出題期間中の国内実務と一致する。",
+    "Barthel Index、JCS、GCS、BPRS、MMSEはいずれも出題期間より前に確立した尺度であり、ADL評価か否かという区別は期間を通じて変わっていない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "How to use the ICF: A Practical Manual for using the International Classification of Functioning, Disability and Health (ICF). Exposure draft for comment, October 2013",
+      "url": "https://cdn.who.int/media/docs/default-source/classification/icf/drafticfpracticalmanual2.pdf?sfvrsn=8a214b01_4",
+      "publisher": "World Health Organization",
+      "kind": "official",
+      "points": "ICFは生活機能と障害の共通言語、健康状態・環境因子・個人因子の動的相互作用、生物・心理・社会的アプローチ、診断から参加は推測できない、個人因子は未分類、統計・臨床・政策・教育など多様な用途"
+    },
+    {
+      "id": "SRC2",
+      "title": "How to use the ICF - A Practical Manual for using the International Classification of Functioning, Disability and Health（出版物ページ）",
+      "url": "https://www.who.int/publications/m/item/how-to-use-the-icf---a-practical-manual-for-using-the-international-classification-of-functioning-disability-and-health",
+      "publisher": "World Health Organization",
+      "kind": "official",
+      "points": "WHO公式出版物として2013年10月1日に公表されたICF実用マニュアルであることの確認"
+    },
+    {
+      "id": "SRC3",
+      "title": "リハビリテーションマネジメント加算等に関する基本的な考え方並びにリハビリテーション計画書等の事務処理手順及び様式例の提示について（老老発0327第3号、平成27年3月27日）",
+      "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-12300000-Roukenkyoku/0000081003.pdf",
+      "publisher": "厚生労働省老健局老人保健課",
+      "kind": "official",
+      "points": "心身機能・活動・参加にバランスよく働きかけるリハビリテーション、参加状況（家庭内役割・余暇・社会・地域活動）、環境因子（家族・介護者、福祉用具、住環境、社会資源、交通）、ADL（Barthel Index活用）の10項目、IADL（Frenchay Activity Index活用）の洗濯・掃除や整頓・買物等の項目"
+    },
+    {
+      "id": "SRC4",
+      "title": "International Classification of Functioning, Disability and Health（ICF分類ブラウザ／リリース一覧）",
+      "url": "https://icd.who.int/browse/releases/icf/en",
+      "publisher": "World Health Organization",
+      "kind": "official",
+      "points": "ICFがWHO国際分類ファミリーの分類としてWHO公式ブラウザで年次リリース（2024-01、2025-01、2026-01等）公開されていること"
+    },
+    {
+      "id": "SRC5",
+      "title": "南河内圏域 脳卒中地域連携クリティカルパスの手引き（改訂第5版）用語の定義、解説",
+      "url": "https://www.pref.osaka.lg.jp/documents/22895/noupasstebiki.pdf",
+      "publisher": "大阪府（南河内圏域脳卒中地域連携クリティカルパス検討会）",
+      "kind": "official",
+      "points": "JCSは日本で主に使用される意識障害分類で覚醒度による3-3-9度方式であること、FIMは運動ADL13項目と認知ADL5項目からなるADL評価法であること"
+    },
+    {
+      "id": "SRC6",
+      "title": "What is the Glasgow Coma Scale?",
+      "url": "https://www.glasgowcomascale.org/what-is-gcs/",
+      "publisher": "Glasgow Coma Scale 公式サイト（Teasdale & Jennett）",
+      "kind": "official",
+      "points": "GCSは1974年にTeasdaleとJennettが急性脳損傷患者の意識レベルを伝達するために記述した尺度で、開眼・言語・運動の3要素からなる"
+    },
+    {
+      "id": "SRC7",
+      "title": "Brief Psychiatric Rating Scale (BPRS)",
+      "url": "https://dictionary.apa.org/brief-psychiatric-rating-scale",
+      "publisher": "American Psychological Association（APA Dictionary of Psychology）",
+      "kind": "society",
+      "points": "BPRSは臨床的精神症状の有無と重症度を24因子・7段階で評価する尺度で、1962年にOverallとGorham（APA表記ではGorman）が導入した"
+    },
+    {
+      "id": "SRC8",
+      "title": "Mini-Mental State Examination (MMSE)",
+      "url": "https://dictionary.apa.org/mini-mental-state-examination",
+      "publisher": "American Psychological Association（APA Dictionary of Psychology）",
+      "kind": "society",
+      "points": "MMSEは認知状態の簡易スクリーニングで、時間・場所の見当識、記憶、注意、計算、言語を評価し、1975年にFolsteinらが考案した"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

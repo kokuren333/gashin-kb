@@ -1,0 +1,560 @@
+{
+  "conceptId": "legionella-pneumonia",
+  "nameJa": "レジオネラ肺炎",
+  "nameEn": "Legionella pneumonia (Legionnaires' disease)",
+  "questionIds": [
+    "medical-115-D-008",
+    "medical-116-D-069"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・病原体",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "レジオネラ肺炎は、レジオネラ属菌による細菌性肺炎であり、レジオネラ症の肺炎型（在郷軍人病）にあたる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "起因菌のおよそ9割はLegionella pneumophilaであり、その多くは血清群1である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC5",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "レジオネラ属菌はグラム陰性桿菌で、細胞内寄生性であり、肺胞マクロファージなどの貪食細胞内で増殖する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "レジオネラ症には肺炎型と、肺炎を伴わないインフルエンザ様のポンティアック熱型の2つの病型がある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態生理・感染経路",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "レジオネラ属菌は土壌や淡水など自然界に広く存在し、20〜50℃の水中で増殖し、36℃前後で最もよく増殖する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "冷却塔水、循環式浴槽水、給湯設備などの人工水系では、アメーバなどの原虫の細胞内で大量に増殖する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "感染は、汚染された水から発生するエアロゾル（微細な水滴）の吸入による経気道感染が主であり、ヒトからヒトへの感染は通常みられない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "喀痰グラム染色では多核好中球を多数認める一方、明らかな原因菌が確認できないことがある[?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC9"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "疫学",
+      "statements": [
+        {
+          "id": "C9",
+          "text": "共通の汚染水源を介して集団感染（アウトブレイク）がみられ、ホテル・病院・介護施設・クルーズ船などの大規模で複雑な水系が感染源となりやすい。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "発症の危険因子は50歳以上、喫煙、慢性肺疾患、免疫抑制状態、悪性腫瘍、糖尿病、腎不全、肝不全などである。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "男性に多く、高齢者に多い。夏から初秋に多いが、年間を通して発生する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症状・身体所見",
+      "statements": [
+        {
+          "id": "C12",
+          "text": "潜伏期間は2〜10日（多くは5〜6日）であり、ポンティアック熱では数時間〜3日と短い。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "初期症状は発熱、全身倦怠感、頭痛、食欲不振、筋肉痛などで、次いで咳嗽、38℃以上の高熱、胸痛、呼吸困難が現れる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "中枢神経系症状として意識障害（意識レベルの低下）、幻覚、振戦などがみられることがあり、レジオネラ肺炎の特徴とされる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "下痢などの消化器症状を伴うことがある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "高熱にもかかわらず脈拍の上昇が乏しい相対的徐脈（体温-脈拍解離）が支持所見となることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "適切な治療がなされない場合、急速に進行し、呼吸不全や多臓器不全に至り、命にかかわることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断・検査",
+      "statements": [
+        {
+          "id": "C18",
+          "text": "症状のみでは他の肺炎との鑑別は困難であり、確定診断には特異的な検査が必要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "尿中抗原検出キットは約15分で結果が得られる迅速検査であり、レジオネラ肺炎の迅速診断に有用である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "尿中抗原検査は主にLegionella pneumophila血清群1を検出するものであり、血清群1以外の感染では陰性となりうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "尿中抗原は治療後も数日から数週間陽性が続くことがある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "尿中抗原陰性でもレジオネラ症は否定できない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "下気道分泌物の培養（選択培地を用いる）は確定診断となり、感染源調査にも不可欠である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "遺伝子検査（PCR・LAMP法）はレジオネラ属菌を広く検出でき、LAMP法は2011年から保険適用されている。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "診断の最良の方法は、下気道検体の培養・遺伝子検査と尿中抗原検査を併せて行うことであり、検体採取のために抗菌薬投与を遅らせてはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "検査所見の手がかりとして、低ナトリウム血症、低リン血症、CK上昇、肝酵素上昇、白血球増多（リンパ球減少を伴う）、CRP・フェリチン上昇、顕微鏡的血尿などが挙げられる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "胸部X線では浸潤影を認めるが、所見は非特異的であり、画像のみでレジオネラ肺炎と診断することはできない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C28",
+          "text": "β-ラクタム系抗菌薬はレジオネラ肺炎に有効性が認められておらず、細胞内寄生菌であるため細胞内移行性の高い薬剤が必要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "治療の第一選択はマクロライド系（アジスロマイシンなど）と呼吸器キノロン系（レボフロキサシンなど）である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "重症市中肺炎では、β-ラクタム系薬とマクロライド系薬の併用、またはβ-ラクタム系薬と呼吸器キノロン系薬の併用が推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "早期の適切な抗菌薬投与が重要であり、投与の遅れは重篤化につながる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "ポンティアック熱は通常2〜5日で自然に改善する自己限定性の疾患である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prognosis",
+      "title": "予後",
+      "statements": [
+        {
+          "id": "C33",
+          "text": "致死率は全体で約10%、医療関連例では約25%とされる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "届出・予防",
+      "statements": [
+        {
+          "id": "C34",
+          "text": "日本では感染症法上の四類感染症であり、診断した医師は直ちに最寄りの保健所へ全数届出を行う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C35",
+          "text": "予防の基本は水系の衛生管理であり、貯湯槽を60℃以上に保つこと、浴槽水の塩素消毒と定期的な換水・清掃、冷却塔の定期点検・清掃などが行われる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "肺炎球菌性肺炎はβ-ラクタム系薬が有効で、膿性痰を伴う急性発症が多い。レジオネラ肺炎はβ-ラクタム系薬が無効で、肺外症状（下痢・意識障害・低ナトリウム血症）を伴いやすい点で異なる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC6"
+      ],
+      "topic": "肺炎球菌性肺炎"
+    },
+    {
+      "points": "マイコプラズマ肺炎は若年者に多く、乾性咳嗽が主で、胸部X線所見と症状の乖離（walking pneumonia）が特徴。β-ラクタム系薬が無効でマクロライド系薬が有効な点は共通だが、レジオネラ肺炎は高齢・重症化しやすい点で異なる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC6"
+      ],
+      "topic": "マイコプラズマ肺炎"
+    },
+    {
+      "points": "クラミドフィラ肺炎も細胞内寄生菌による非定型肺炎でβ-ラクタム系薬が無効だが、経過は緩徐で乾性咳嗽が主であり、レジオネラ肺炎のような急速な重症化や肺外症状は目立たない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC6"
+      ],
+      "topic": "クラミドフィラ（クラミジア）肺炎"
+    },
+    {
+      "points": "同じレジオネラ属菌によるが、肺炎を伴わず、潜伏期間は数時間〜3日と短く、通常2〜5日で自然に改善するインフルエンザ様疾患である。抗菌薬治療は通常不要であり、肺炎型とは重症度が大きく異なる。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "ポンティアック熱"
+    },
+    {
+      "points": "ウイルス性肺炎は抗菌薬が無効であり、迅速抗原検査やPCRによるウイルス検出で診断する。レジオネラ肺炎は細菌性で抗菌薬治療が必須であり、細菌学的検査で診断する点が異なる。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "インフルエンザウイルス肺炎"
+    },
+    {
+      "points": "肺結核は数週間以上の慢性経過をとり、上葉優位の浸潤影や空洞を呈し、喀痰抗酸菌検査・培養・PCRで診断して抗結核薬で治療する。レジオネラ肺炎は急性経過で、ニューキノロン系薬の投与が結核診断を遅らせるおそれがある点にも注意が必要である。",
+      "sourceIds": [
+        "SRC2",
+        "SRC6"
+      ],
+      "topic": "肺結核"
+    },
+    {
+      "points": "院内肺炎は入院48時間以降に発症し、MRSAや緑膿菌などの耐性菌を想定して抗MRSA薬・抗緑膿菌薬を検討する。レジオネラ肺炎は市中発症が主だが、医療関連例もあり、院内肺炎でもレジオネラ検査が考慮される場合がある。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "院内肺炎（MRSA・緑膿菌）"
+    },
+    {
+      "points": "誤嚥性肺炎は高齢者や嚥下障害のある患者に多く、口腔内常在菌や嫌気性菌が原因となり、β-ラクタム系薬とβ-ラクタマーゼ阻害薬の配合剤などが有効である。水系曝露歴や肺外症状を伴うレジオネラ肺炎とは原因菌と治療薬が異なる。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "誤嚥性肺炎"
+    },
+    {
+      "points": "クレブシエラなどのグラム陰性桿菌による肺炎は院内・誤嚥関連が多く、喀痰グラム染色で菌が確認でき、β-ラクタム系薬が有効な場合が多い。レジオネラ肺炎はグラム染色で菌が見えにくく、β-ラクタム系薬が無効な点で異なる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC6"
+      ],
+      "topic": "その他のグラム陰性桿菌による肺炎"
+    },
+    {
+      "points": "尿中抗原検査は肺炎球菌とレジオネラでそれぞれ別のキットであり、肺炎球菌抗原検査は重症例でのみ推奨されるのに対し、レジオネラ抗原検査は重症例・集団発生・旅行歴がある場合に推奨される。レジオネラ抗原検査は血清群1のみを検出する点にも注意が必要である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "尿中抗原検査：肺炎球菌とレジオネラ"
+    },
+    {
+      "points": "マイコプラズマ・クラミジア・レジオネラはいずれも非定型肺炎で、β-ラクタム系薬が無効であり、マクロライド系薬・ニューキノロン系薬・テトラサイクリン系薬が有効という共通点がある。ただし重症度、好発年齢、疫学（水系曝露）、診断法はそれぞれ異なる。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "非定型肺炎全般"
+    },
+    {
+      "points": "原因菌によらず重症肺炎では集中治療や臓器サポートが必要になるが、レジオネラ肺炎では非定型菌カバーを含む早期の適切な抗菌薬選択が予後を左右する。原因菌不明の重症肺炎ではレジオネラも鑑別に入れる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC7"
+      ],
+      "topic": "重症肺炎・敗血症一般"
+    },
+    {
+      "points": "インフルエンザ菌肺炎は慢性肺疾患の急性増悪などでみられ、β-ラクタム系薬（アモキシシリン・クラブラン酸など）が有効である。レジオネラ肺炎はβ-ラクタム系薬が無効で、水系曝露と肺外症状が手がかりになる点で異なる。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "インフルエンザ菌肺炎"
+    },
+    {
+      "points": "オウム病は鳥類への曝露歴がある非定型肺炎で、テトラサイクリン系薬が有効である。レジオネラ肺炎は水系エアロゾルへの曝露歴が手がかりとなり、第一選択薬はマクロライド系薬・呼吸器キノロン系薬である点が異なる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC6"
+      ],
+      "topic": "オウム病（クラミジア・シッタシ）"
+    }
+  ],
+  "eraConsiderations": [
+    "1976年に米国フィラデルフィアの在郷軍人集会で集団肺炎として発見され、Legionnaires' disease（在郷軍人病）と命名された。",
+    "日本では2003年に尿中抗原検査が保険適用となり、2005年の日本呼吸器学会ガイドラインで中等症以上の肺炎のフローチャートに明記されたことで届出数が増加した。",
+    "遺伝子検査（LAMP法）は2011年から保険適用され、2019年からは血清群1以外のL. pneumophilaも検出可能な尿中抗原キットが使用できるようになった。",
+    "ATS/IDSAガイドラインは2007年版から2019年版へ改訂され、尿中抗原検査は重症例・集団発生・旅行歴がある場合に限定して推奨されるようになり、重症市中肺炎ではβ-ラクタム系薬とマクロライド系薬の併用がより強く推奨されるようになった。",
+    "日本の1979〜1992年の集計では致死率32%と報告されていたが、早期診断・早期治療の普及により、現在は全体で約10%とされる。",
+    "日本呼吸器学会「成人肺炎診療ガイドライン2024」ではレジオネラ肺炎の診断予測スコアが推奨されたとされるが、一次資料で確認できていないため詳細は未確認[?]。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "What Clinicians Need to Know about Legionnaires' Disease",
+      "url": "https://www.cdc.gov/legionella/downloads/FS-legionella-clinicians.pdf",
+      "publisher": "Centers for Disease Control and Prevention (CDC)",
+      "kind": "official",
+      "points": "診断・検査の適応、尿中抗原検査と培養・分子検査の併用、治療の第一選択（マクロライド系・呼吸器キノロン系）、感染経路、危険因子、致死率（全体約10%、医療関連約25%）、集団発生と水系感染源を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Diagnosis and Treatment of Adults with Community-acquired Pneumonia. An Official Clinical Practice Guideline of the American Thoracic Society and Infectious Diseases Society of America",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6812437/",
+      "publisher": "American Thoracic Society / Infectious Diseases Society of America (Am J Respir Crit Care Med 2019;200:e45-e67)",
+      "kind": "guideline",
+      "points": "尿中抗原検査の適応（重症例・集団発生・旅行歴）、重症市中肺炎の経験的治療（β-ラクタム系薬とマクロライド系薬または呼吸器キノロン系薬の併用）、非定型肺炎の治療原則を支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Legionellosis (Legionnaires' disease and Pontiac fever)",
+      "url": "https://www.who.int/news-room/questions-and-answers/item/legionellosis-legionnaires-disease",
+      "publisher": "World Health Organization (WHO)",
+      "kind": "official",
+      "points": "潜伏期間（レジオネラ肺炎2〜10日、ポンティアック熱は数時間〜3日）、初期症状、ポンティアック熱の自己限定性（2〜5日で改善）、エアロゾル感染を支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "レジオネラ症を予防するために必要な措置に関する技術上の指針",
+      "url": "https://www.mhlw.go.jp/topics/bukyoku/kenkou/legionella/030725-1.html",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "貯湯槽60℃以上・末端給湯栓55℃以上、浴槽水の塩素消毒・換水・清掃、冷却塔の定期点検・清掃など、予防の衛生管理措置を支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "レジオネラ症 1999.4〜2000.7（病原微生物検出情報 IASR Vol.21 No.9）",
+      "url": "https://idsc.niid.go.jp/iasr/21/247/tpc247-j.html",
+      "publisher": "国立感染症研究所",
+      "kind": "official",
+      "points": "細胞内寄生性と貪食細胞内での増殖、20〜50℃での増殖と36℃前後での最適増殖、β-ラクタム剤の無効性、四類感染症としての届出義務、男性優位・高齢者優位を支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Legionnaires' Disease (StatPearls)",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK430807/",
+      "publisher": "National Center for Biotechnology Information (NCBI Bookshelf)",
+      "kind": "review",
+      "points": "相対的徐脈、低ナトリウム血症・低リン血症・CK上昇・肝酵素上昇・白血球増多などの検査所見、細胞内寄生性、代替薬（ドキシサイクリン・チゲサイクリン）を支持する。"
+    },
+    {
+      "id": "SRC7",
+      "title": "レジオネラ症対策：レジオネラの基本情報・臨床・診断・治療（生活と環境 Vol.69 No.5, 2024）",
+      "url": "https://www.jesc.or.jp/Portals/0/center/library/seikatsu%20to%20kankyo/202409_Maekawa.pdf",
+      "publisher": "一般財団法人日本環境衛生センター（著者：国立感染症研究所 細菌第一部 前川純子）",
+      "kind": "review",
+      "points": "尿中抗原検査の約15分での迅速判定と95%以上の届出割合、LAMP法の保険適用（2011年）と2019年からの非血清群1対応キット、意識障害・下痢などの臨床像、β-ラクタム系薬の細胞内移行性の悪さ、早期治療の重要性を支持する。"
+    },
+    {
+      "id": "SRC8",
+      "title": "感染症の予防及び感染症の患者に対する医療に関する法律",
+      "url": "https://elaws.e-gov.go.jp/document?lawid=410AC0000000114",
+      "publisher": "e-Gov法令検索（デジタル庁）",
+      "kind": "law",
+      "points": "レジオネラ症が四類感染症に指定され、診断した医師が直ちに保健所長へ届け出る義務があることの法令上の根拠。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Legionella Infections (MSD Manual Professional Version)",
+      "url": "https://www.msdmanuals.com/professional/infectious-diseases/gram-negative-bacilli/legionella-infections",
+      "publisher": "MSD Manual",
+      "kind": "review",
+      "points": "喀痰グラム染色での菌の見えにくさ、潜伏期間2〜10日、臨床像と診断・治療の概要を支持する。"
+    },
+    {
+      "id": "SRC10",
+      "title": "Can Legionnaires Disease Be Diagnosed by Clinical Criteria? A Critical Review (CHEST 2001;120:1049-1057)",
+      "url": "https://legionella.org/wp-content/uploads/ld_clinical_criteria.pdf",
+      "publisher": "American College of Chest Physicians (CHEST)",
+      "kind": "review",
+      "points": "高熱・相対的徐脈・意識障害・下痢・低ナトリウム血症・肝機能障害・CK上昇などの古典的臨床パラメータと、それら単独では診断特異度が低いことを支持する。"
+    }
+  ],
+  "researchedBy": "Muse survey (wave42)",
+  "researchedAt": "",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

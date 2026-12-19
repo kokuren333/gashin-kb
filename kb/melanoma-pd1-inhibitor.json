@@ -1,0 +1,492 @@
+{
+  "conceptId": "melanoma-pd1-inhibitor",
+  "nameJa": "悪性黒色腫に対するPD-1阻害薬",
+  "nameEn": "PD-1 Inhibitors for Malignant Melanoma",
+  "questionIds": [
+    "medical-115-A-004"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・標的",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "切除不能の悪性黒色腫に対する抗体薬の代表は抗PD-1抗体で、その標的抗原はT細胞表面のPD-1である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "ニボルマブ（オプジーボ）はPD-1阻害抗体で、切除不能または転移性メラノーマに単剤またはイピリムマブとの併用で適応がある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "ペムブロリズマブ（キイトルーダ）も抗PD-1抗体で、進行期メラノーマの治療に用いられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "PD-1はprogrammed cell death-1の略で、T細胞に発現する免疫チェックポイント受容体である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "日本皮膚科学会のメラノーマ診療ガイドライン2025では、切除不能・進行期メラノーマの一次治療として抗PD-1抗体などが提案されている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "mechanism",
+      "title": "作用機序",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "PD-1は活性化したT細胞に発現し、リガンドのPD-L1・PD-L2と結合するとT細胞の働きが抑えられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "メラノーマ細胞はPD-L1を発現してT細胞の攻撃から逃れることがあり、抗PD-1抗体はPD-1とリガンドの結合を阻害してT細胞の抗腫瘍活性を回復させる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "ニボルマブはPD-1に結合するモノクローナル抗体で、PD-1とそのリガンドの結合を遮断することにより免疫のブレーキを外す。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "イピリムマブはCTLA-4を標的とする別の免疫チェックポイント阻害薬で、PD-1阻害薬とは免疫を活性化する段階が異なる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "免疫チェックポイント阻害薬の効果は、腫瘍内にT細胞が浸潤し、PD-1/PD-L1経路でその働きが抑えられている場合に発揮されやすい[?]。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "indications-agents",
+      "title": "適応・薬剤",
+      "statements": [
+        {
+          "id": "C11",
+          "text": "ニボルマブは切除不能または転移性メラノーマのほか、完全切除後のIIB・IIC・III・IV期メラノーマの術後補助療法にも適応がある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "ASCOガイドラインでは、BRAF野生型の切除不能・転移性メラノーマにイピリムマブ＋ニボルマブ、ニボルマブ単剤、ペムブロリズマブ単剤のいずれかを提案している。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "BRAF V600変異陽性の切除不能・転移性メラノーマでは、上記の抗PD-1抗体を中心とする治療に加えて、BRAF/MEK阻害薬併用も選択肢となる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "治療選択の前にBRAF V600変異の有無を調べることが推奨される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "ニボルマブ単剤の用法は240mgを2週ごとまたは480mgを4週ごとで、イピリムマブ併用時はニボルマブ1mg/kgを3週ごとに最大4回投与する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "evidence",
+      "title": "エビデンス",
+      "statements": [
+        {
+          "id": "C16",
+          "text": "KEYNOTE-006試験（834例）では、ペムブロリズマブ群の6か月無増悪生存率は47.3%と46.4%で、イピリムマブ群の26.5%より高かった。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "同試験の12か月全生存率はペムブロリズマブ群で74.1%と68.4%、イピリムマブ群で58.2%だった。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "CheckMate 067試験（945例）では、3年全生存率はニボルマブ＋イピリムマブ併用群58%、ニボルマブ単剤群52%、イピリムマブ単剤群34%だった。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "同試験の無増悪生存期間中央値は併用群11.5か月、ニボルマブ単剤群6.9か月、イピリムマブ単剤群2.9か月だった。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "併用療法は単剤より効果が高い一方、グレード3～4の治療関連有害事象は併用群で約55～59%と、ニボルマブ単剤群の約16～21%より多い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "adverse-effects",
+      "title": "副作用・管理",
+      "statements": [
+        {
+          "id": "C21",
+          "text": "抗PD-1抗体の主な副作用は免疫関連有害事象で、皮膚障害、下痢・大腸炎、肝障害、内分泌障害、間質性肺炎などが起こりうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "免疫関連有害事象は従来の細胞障害性抗がん剤の副作用とは性質が異なり、重症度に応じて休薬と副腎皮質ステロイド投与などで対応する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "KEYNOTE-006試験では、グレード3～5の治療関連有害事象はペムブロリズマブ群で13.3%と10.1%、イピリムマブ群で19.9%だった。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "免疫チェックポイント阻害薬の使用中は、副作用の早期発見のための定期的なモニタリングが重要である[?]。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pitfalls",
+      "title": "鑑別・誤りやすい点",
+      "statements": [
+        {
+          "id": "C25",
+          "text": "ベバシズマブはVEGFに結合して血管新生を抑える抗体薬で、大腸癌や肺癌などに用いられるが、切除不能メラノーマの抗体薬の標的はVEGFではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "セツキシマブはEGF受容体に結合する抗体薬で、大腸癌や頭頸部癌に用いられるが、メラノーマの標準治療薬ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "セクキヌマブはIL-17Aに結合する抗体薬で、尋常性乾癬や関節症性乾癬など自己免疫疾患の治療薬であり、メラノーマには用いられない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "トシリズマブは可溶性および膜結合型IL-6受容体に結合する抗体薬で、関節リウマチなどの治療薬であり、メラノーマには用いられない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "抗PD-1抗体はBRAF変異の有無にかかわらず使用でき、BRAF V600変異陽性例ではBRAF/MEK阻害薬との使い分けが問題となる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "「切除不能」とは手術で完全に取り切れない進行期を指し、この段階では全身薬物療法が治療の中心となる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "PD-1阻害薬は末梢の腫瘍局所でT細胞のブレーキを外し、CTLA-4阻害薬はリンパ節でのT細胞活性化の初期段階に働く。KEYNOTE-006とCheckMate 067で抗PD-1抗体はイピリムマブより生存期間が長く、高グレードの有害事象は少なかった。併用すると効果は上がるが有害事象も増える。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4"
+      ],
+      "topic": "PD-1阻害薬 vs CTLA-4阻害薬（イピリムマブ）"
+    },
+    {
+      "points": "両者とも抗PD-1抗体で、切除不能・転移性メラノーマの一次治療として同等に位置づけられる。ニボルマブは240mg隔週または480mg4週ごと、ペムブロリズマブは別の投与間隔で用いられるが、標的と作用機序は同じである。直接比較した大規模試験はない[?]。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "ニボルマブ vs ペムブロリズマブ"
+    },
+    {
+      "points": "PD-1はT細胞側の受容体、PD-L1は腫瘍細胞などが発現するリガンドである。ニボルマブ・ペムブロリズマブはT細胞側のPD-1をふさぐ。PD-L1阻害薬（アテゾリズマブなど）は腫瘍側のリガンドをふさぐ別の抗体薬で、本問の答えはPD-1である。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "PD-1 vs PD-L1（標的の違い）"
+    },
+    {
+      "points": "免疫チェックポイント阻害薬はT細胞の働きを回復させ、効果が出るまで時間がかかるが長期持続しやすい。BRAF/MEK阻害薬はBRAF V600変異陽性例にだけ使え、奏効は速いが耐性が出やすい。ASCOガイドラインではBRAF変異陽性例の一次治療に両方が選択肢として挙がる。",
+      "sourceIds": [
+        "SRC5"
+      ],
+      "topic": "免疫チェックポイント阻害薬 vs BRAF/MEK阻害薬"
+    },
+    {
+      "points": "抗PD-1抗体はT細胞の免疫チェックポイントを外す薬で、抗VEGF抗体は血管新生を抑える薬である。ベバシズマブはVEGFに結合して受容体との相互作用を防ぐが、メラノーマの標準治療薬ではなく、標的も作用もまったく異なる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC7"
+      ],
+      "topic": "抗PD-1抗体 vs 抗VEGF抗体（選択肢e）"
+    },
+    {
+      "points": "抗PD-1抗体は免疫細胞の受容体を標的とし、抗EGFR抗体は腫瘍細胞の増殖シグナル受容体を標的とする。セツキシマブはEGFRに結合してEGFの結合を阻害し、大腸癌・頭頸部癌に用いられる。メラノーマではEGFR阻害薬は標準治療ではない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC8"
+      ],
+      "topic": "抗PD-1抗体 vs 抗EGFR抗体（選択肢b）"
+    },
+    {
+      "points": "抗PD-1抗体はがん免疫療法、抗IL-17抗体は自己免疫疾患の治療薬である。セクキヌマブはIL-17Aを中和して乾癬などの炎症を抑えるが、抗腫瘍免疫を高める薬ではない。IL-17はサイトカイン、PD-1はT細胞の受容体と、標的の種類も異なる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC9"
+      ],
+      "topic": "抗PD-1抗体 vs 抗IL-17抗体（選択肢a）"
+    },
+    {
+      "points": "抗PD-1抗体はT細胞の抑制シグナルを外して免疫を活性化するが、抗IL-6受容体抗体は炎症性サイトカインのシグナルを遮断して免疫を抑える方向に働く。トシリズマブは関節リウマチなどの治療薬で、メラノーマの治療薬ではない。IL-6受容体阻害は免疫チェックポイント阻害とは逆の発想の治療である。",
+      "sourceIds": [
+        "SRC2",
+        "SRC10"
+      ],
+      "topic": "抗PD-1抗体 vs 抗IL-6受容体抗体（選択肢c）"
+    },
+    {
+      "points": "切除可能例では手術が中心で、術後に再発予防として抗PD-1抗体の補助療法が検討される。切除不能・転移例では手術ができず、抗PD-1抗体を中心とする全身薬物療法が治療の主軸となる。本問は切除不能例の抗体薬を問うている。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "切除不能メラノーマ vs 切除可能メラノーマ"
+    },
+    {
+      "points": "CheckMate 067では併用群の3年全生存率58%がニボルマブ単剤群52%を上回ったが、グレード3～4の有害事象は併用群59%に対し単剤群21%と大幅に多かった。効果と毒性のバランスで使い分ける。併用時はニボルマブ1mg/kgを3週ごとに最大4回投与する。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "単剤 vs 併用（ニボルマブ＋イピリムマブ）"
+    },
+    {
+      "points": "補助療法は完全切除後の再発予防で、対象はIIB・IIC・III・IV期の切除例である。進行期治療は切除不能・転移例に対する治療で、同じ抗PD-1抗体でも目的が異なる。日本皮膚科学会ガイドライン2025では両方の場面で抗PD-1抗体が提案されている。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "補助療法 vs 進行期治療"
+    },
+    {
+      "points": "免疫関連有害事象は免疫の過剰な活性化によるもので、皮膚・腸・肝・内分泌・肺など全身に現れ、投与後遅れて出ることもある。従来の細胞障害性抗がん剤の副作用（骨髄抑制・嘔吐・脱毛など）とは機序が異なり、対応も休薬と副腎皮質ステロイドが中心である。",
+      "sourceIds": [
+        "SRC2",
+        "SRC5"
+      ],
+      "topic": "免疫関連有害事象 vs 従来の抗がん剤の副作用"
+    },
+    {
+      "points": "抗PD-1抗体はBRAF変異の有無にかかわらず使える。BRAF V600変異陽性例ではBRAF/MEK阻害薬併用も選択肢になるが、変異陰性例では免疫チェックポイント阻害薬が中心となる。治療前にBRAF検査を行うのはこの使い分けのためである。",
+      "sourceIds": [
+        "SRC5"
+      ],
+      "topic": "BRAF変異の有無と抗PD-1抗体の使い方"
+    },
+    {
+      "points": "免疫チェックポイント阻害薬では、T細胞の浸潤により画像上いったん腫瘍が大きく見える偽性増悪が起こることがあるとされる[?]。真の増悪と区別するには経時的な画像評価と臨床経過の総合判断が必要で、安易な中止は避ける[?]。KEYNOTE-006の評価では無増悪生存期間と全生存期間が主要評価項目とされた。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "偽性増悪 vs 真の増悪"
+    }
+  ],
+  "eraConsiderations": [
+    "第115回（2021年）出題時、ニボルマブは2014年に日本で世界に先駆けてメラノーマに承認されており、ペムブロリズマブも含め抗PD-1抗体はすでに切除不能メラノーマの標準治療だった。KEYNOTE-006（2015年）とCheckMate 067（2015年）も出題前に公表されており、本問の正答は変わらない。",
+    "日本皮膚科学会メラノーマガイドラインは2025年に第4版へ改訂されたが、切除不能メラノーマの抗体薬の標的がPD-1であるという基本は変わらない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Japanese Dermatological Association Guidelines: Clinical Questions of Guidelines for Melanoma 2025",
+      "url": "https://doi.org/10.1111/1346-8138.17740",
+      "publisher": "Japanese Dermatological Association (The Journal of Dermatology, 2025)",
+      "kind": "guideline",
+      "points": "日本皮膚科学会メラノーマ診療ガイドライン2025（第4版）。切除不能・進行期メラノーマの一次治療として抗PD-1抗体、抗PD-1＋抗CTLA-4併用、BRAF/MEK阻害薬を同程度に提案。術後補助療法のCQも含む。DOI 10.1111/1346-8138.17740"
+    },
+    {
+      "id": "SRC2",
+      "title": "OPDIVO (nivolumab) injection, for intravenous use — Prescribing Information",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/125554s132lbl.pdf",
+      "publisher": "U.S. Food and Drug Administration (OPDIVO prescribing information, 2025)",
+      "kind": "official",
+      "points": "OPDIVOはprogrammed death receptor-1（PD-1）blocking antibody。切除不能または転移性メラノーマに単剤またはイピリムマブ併用で適応。完全切除後IIB・IIC・III・IV期の補助療法にも適応。米国初回承認2014年。単剤240mg隔週または480mg4週ごと、併用時ニボルマブ1mg/kg3週ごと最大4回。免疫関連有害事象への対応も記載"
+    },
+    {
+      "id": "SRC3",
+      "title": "Pembrolizumab versus Ipilimumab in Advanced Melanoma",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25891173/",
+      "publisher": "New England Journal of Medicine (Robert et al., 2015)",
+      "kind": "primary",
+      "points": "KEYNOTE-006試験、834例。ペムブロリズマブはPD-1免疫チェックポイントを阻害する抗体。6か月PFS 47.3%/46.4%対26.5%、12か月OS 74.1%/68.4%対58.2%、奏効率33.7%/32.9%対11.9%、グレード3～5有害事象13.3%/10.1%対19.9%。PMID 25891173、DOI 10.1056/NEJMoa1503093"
+    },
+    {
+      "id": "SRC4",
+      "title": "Overall Survival with Combined Nivolumab and Ipilimumab in Advanced Melanoma",
+      "url": "https://www.nejm.org/doi/10.1056/NEJMoa1709684",
+      "publisher": "New England Journal of Medicine (Wolchok et al., 2017)",
+      "kind": "primary",
+      "points": "CheckMate 067試験の3年全生存率解析、945例。3年OSは併用群58%、ニボルマブ単剤群52%、イピリムマブ単剤群34%。OS中央値は併用群未到達、ニボルマブ群37.6か月、イピリムマブ群19.9か月。PFS中央値11.5/6.9/2.9か月。グレード3～4有害事象は併用群59%、ニボルマブ群21%、イピリムマブ群28%"
+    },
+    {
+      "id": "SRC5",
+      "title": "Systemic Therapy for Melanoma: ASCO Guideline",
+      "url": "https://ascopubs.org/doi/pdfdirect/10.1200/JCO.20.00198",
+      "publisher": "American Society of Clinical Oncology (Journal of Clinical Oncology, 2020)",
+      "kind": "guideline",
+      "points": "ASCOメラノーマ全身療法ガイドライン。BRAF野生型の切除不能・転移性メラノーマにイピリムマブ＋ニボルマブ、ニボルマブ単剤、ペムブロリズマブ単剤を提案。BRAF変異陽性例にはBRAF/MEK阻害薬併用も選択肢。J Clin Oncol 38:3947-3970"
+    },
+    {
+      "id": "SRC6",
+      "title": "Pembrolizumab for Advanced Melanoma",
+      "url": "https://www.cancer.gov/types/skin/research/pembrolizumab",
+      "publisher": "National Cancer Institute",
+      "kind": "official",
+      "points": "NCIによるKEYNOTE-006試験の解説。ペムブロリズマブとイピリムマブは標的療法で、ペムブロリズマブ群で無増悪生存期間と全生存期間が長く、有害事象が少なかった。NEJM 2015年4月19日掲載"
+    },
+    {
+      "id": "SRC7",
+      "title": "AVASTIN (bevacizumab) injection, solution — Drug Label Information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=939b5d1f-9fb2-4499-80ef-0607aa6b114e",
+      "publisher": "U.S. National Library of Medicine (DailyMed, Avastin label)",
+      "kind": "official",
+      "points": "ベバシズマブは血管内皮増殖因子阻害薬で、VEGFに結合しVEGF受容体（Flt-1、KDR）との相互作用を防ぐ組換えヒト化モノクローナルIgG1抗体。適応は転移性大腸癌など"
+    },
+    {
+      "id": "SRC8",
+      "title": "ERBITUX (cetuximab) injection, for intravenous use — Prescribing Information",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/125084s273lbl.pdf",
+      "publisher": "U.S. Food and Drug Administration (ERBITUX prescribing information, 2019)",
+      "kind": "official",
+      "points": "セツキシマブはEGF受容体（EGFR）に特異的に結合する組換えヒト/マウスキメラモノクローナル抗体で、EGFなどのリガンド結合を競合的に阻害する。適応は頭頸部癌・大腸癌"
+    },
+    {
+      "id": "SRC9",
+      "title": "Cosentyx 150mg and 300mg solution for injection — Summary of Product Characteristics",
+      "url": "https://www.medicines.org.uk/emc/medicine/29848",
+      "publisher": "electronic Medicines Compendium (UK SmPC, Cosentyx)",
+      "kind": "official",
+      "points": "セクキヌマブはIL-17Aに選択的に結合して中和する完全ヒトIgG1/κモノクローナル抗体で、IL-17受容体との相互作用を阻害する。適応は尋常性乾癬、関節症性乾癬、強直性脊椎炎など"
+    },
+    {
+      "id": "SRC10",
+      "title": "Targeting Interleukin-6: All the Way to Treat Autoimmune and Inflammatory Diseases",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3491446/",
+      "publisher": "International Journal of Rheumatic Diseases (review, 2012)",
+      "kind": "primary",
+      "points": "トシリズマブはヒト化抗ヒトIL-6受容体モノクローナル抗体で、膜貫通型および可溶性IL-6受容体へのIL-6結合を阻害してIL-6シグナル伝達を遮断する。関節リウマチ、キャッスルマン病、全身型若年性特発性関節炎などに承認"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

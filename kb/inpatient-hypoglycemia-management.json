@@ -1,0 +1,498 @@
+{
+  "conceptId": "inpatient-hypoglycemia-management",
+  "nameJa": "入院中の低血糖対応",
+  "nameEn": "Inpatient Hypoglycemia Management",
+  "questionIds": [
+    "medical-113-F-069"
+  ],
+  "sections": [
+    {
+      "type": "definition_diagnosis",
+      "title": "定義・診断",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "低血糖は血糖値70 mg/dL未満と定義される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "レベル1は血糖値54 mg/dL以上70 mg/dL未満、レベル2は54 mg/dL未満、レベル3は血糖値にかかわらず他者の援助を要する精神・身体機能の変化である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "低血糖の診断にはWhippleの三徴、すなわち低血糖に合致する症状、低血糖値の確認、血糖補正による症状の消失が用いられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "本症例の血糖値45 mg/dLはレベル2に該当し、神経糖欠乏症状をきたしうる水準である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "etiology",
+      "title": "病態・原因",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "血糖値が低下するとインスリン分泌が抑制され、グルカゴンとアドレナリンをはじめとするカウンターレギュレーション・ホルモンの分泌が増加する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "アドレナリンなどの上昇により、発汗、振戦、動悸、空腹感、不安などの自律神経症状が現れる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "血糖値がさらに低下すると、意識混濁、行動異常、痙攣、昏睡などの神経糖欠乏症状が現れる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "大腸内視鏡の腸管洗浄前処置では、長時間の絶食と無カロリーの洗浄液摂取、血糖降下薬の継続などが低血糖リスクを高める。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "糖尿病治療中の低血糖の最も多い原因は薬剤であり、インスリン、スルホニル尿素薬、メグリチニドが主因となる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical_features",
+      "title": "症状・身体所見",
+      "statements": [
+        {
+          "id": "C10",
+          "text": "本症例の顔面蒼白と発汗は、低血糖による自律神経症状に合致する所見である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "低血糖ではQT間隔の延長や心拍数・心リズムの異常が起こりうるため、脈拍の不整は低血糖に伴う不整脈の可能性を示唆する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "本症例では呼びかけに返答があり意識は保たれているが、低血糖が進行すれば意識障害から昏睡に至ることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "低血糖は片麻痺などの巣症状を呈することがあり、脳血管障害と誤認されうる[?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "laboratory_imaging",
+      "title": "評価・検査",
+      "statements": [
+        {
+          "id": "C14",
+          "text": "意識のある患者では速効性炭水化物15 gを投与し、15分後に血糖値を再検査し、低血糖が解消するまで繰り返す。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "12誘導心電図は、低血糖に伴うQT延長や不整脈の有無を評価するために有用である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "低血糖時には心拍数と収縮期血圧が上昇しうるため、バイタルサインの再評価は病態把握に役立つ。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "簡易血糖測定値が症状と合わない場合には測定を繰り返し、確認することが求められる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "severity_prognosis",
+      "title": "重症度・予後",
+      "statements": [
+        {
+          "id": "C18",
+          "text": "レベル3の低血糖では患者自身では回復できず、他者による治療が必要となり、経口摂取が不能な場合がある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "重症の低血糖は致死的となりうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "スルホニル尿素薬や長時間作用型インスリンによる低血糖は遷延・再発しうるため、24〜48時間の血糖モニタリングを続ける。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "血糖値が安定して4.0 mmol/L以上に維持できない場合には、10%ブドウ糖液の持続静注を検討する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C22",
+          "text": "意識があり安全に嚥下できる患者では、15 gの速効性炭水化物を経口投与することが第一選択である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "意識障害がある場合や絶食中の場合には、静脈路があれば高張ブドウ糖液を静注し、静脈路がなければグルカゴン1 mgを筋注する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "50%ブドウ糖20 mLはブドウ糖10 gに相当する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "グルカゴンは低栄養、重症肝疾患、スルホニル尿素薬による低血糖、反復する低血糖では効果が乏しいことがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "低血糖から回復した後は、長時間作用型炭水化物20 g（ビスケット2枚、食パン1枚、牛乳200〜300 mLなど）または次の食事を与え、再発を防ぐ。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "レベル2またはレベル3の低血糖を経験した場合には、治療計画を見直し、治療の強度を下げることや薬剤の変更を検討する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "differential",
+      "title": "鑑別",
+      "statements": [
+        {
+          "id": "C28",
+          "text": "上部消化管出血の入院例では24時間以内の内視鏡が推奨されるが、対象は吐血、下血、血便などの顕性出血を呈する患者である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "本症例では眼瞼結膜に貧血を認めず、血便もなく腹部は平坦・軟であり、顕性上部消化管出血を示す所見を欠く。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "低血糖による虚脱は発汗・蒼白・動悸を伴うことが多く、血糖値の測定で確定できる点が消化管出血と異なる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "低血糖は意識障害、痙攣、巣症状を呈しうるため、脳血管障害や痙攣性疾患との鑑別を要する[?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "非糖尿病患者での真の低血糖はまれであり、原因として薬剤、アルコール、重症疾患、ホルモン欠乏、腫瘍などが挙げられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "本症例の虚脱は、絶食と腸管洗浄液内服の後に顔面蒼白・発汗を伴って起こり、血糖値45 mg/dLが確認されており、低血糖で説明できる。一方、消化管出血による虚脱では吐血、下血、血便、貧血、腹痛などの出血を示す所見を伴うことが多い。本症例では眼瞼結膜に貧血を認めず、血便もなく腹部は平坦・軟であり、出血の所見を欠く。",
+      "sourceIds": [
+        "SRC4",
+        "SRC7"
+      ],
+      "topic": "低血糖による虚脱 vs 消化管出血による虚脱"
+    },
+    {
+      "points": "レベル1は血糖値54 mg/dL以上70 mg/dL未満で、速やかな治療により進行を防ぐ段階である。レベル2は54 mg/dL未満で、神経糖欠乏症状が現れうる臨床的に重要な水準である。レベル3は血糖値にかかわらず、他者の援助を要する精神・身体機能の変化を伴う重症の事象である。本症例の45 mg/dLはレベル2に該当する。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "低血糖レベル1 vs レベル2 vs レベル3"
+    },
+    {
+      "points": "自律神経症状は発汗、振戦、動悸、空腹感、不安などで、アドレナリンなどのカウンターレギュレーション・ホルモンの上昇によるものである。神経糖欠乏症状は意識混濁、行動異常、痙攣、昏睡などで、脳のブドウ糖不足によるものである。自律神経症状は警告症状として先に現れることが多く、神経糖欠乏症状はより重症の段階を示す。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4"
+      ],
+      "topic": "自律神経症状 vs 神経糖欠乏症状"
+    },
+    {
+      "points": "意識があり安全に嚥下できる患者では、15 gの速効性炭水化物の経口投与が第一選択である。意識障害がある場合や絶食中の場合には、静脈路があれば高張ブドウ糖液を静注し、静脈路がなければグルカゴン1 mgを筋注する。グルカゴンは肝グリコーゲンからのブドウ糖放出によるため、グリコーゲンが枯渇している場合には効果が乏しい。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ],
+      "topic": "経口ブドウ糖 vs 静注ブドウ糖 vs グルカゴン"
+    },
+    {
+      "points": "15-15ルールは、意識のある患者に速効性炭水化物15 gを与え、15分後に血糖値を再検査し、低血糖が解消するまで繰り返す方法である。重症例では経口投与ができないため、静注ブドウ糖またはグルカゴンによる治療と、治療後の血糖値の再検査、再発の観察が必要となる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ],
+      "topic": "15-15ルール vs 重症低血糖の対応"
+    },
+    {
+      "points": "低血糖は片麻痺などの巣症状や意識障害、痙攣を呈することがあり、脳血管障害と誤認されうる[?]。脳血管障害では血糖値は通常低下しておらず、低血糖では血糖値の測定で診断が確定できる点が異なる。意識障害や巣症状を呈する患者では、血糖値の測定が鑑別の第一歩となる[?]。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "低血糖 vs 脳血管障害"
+    },
+    {
+      "points": "腸管洗浄前処置では、長時間の絶食と無カロリーの洗浄液摂取、血糖降下薬の継続などが低血糖リスクを高める。大腸内視鏡を受けた2型糖尿病患者では、受けなかった患者に比べて低血糖リスクが約2倍であった。一方、糖尿病治療中の低血糖の主因はインスリンやスルホニル尿素薬などの薬剤であり、絶食はそのリスクを増幅する要因となる。",
+      "sourceIds": [
+        "SRC3",
+        "SRC8"
+      ],
+      "topic": "絶食・腸管洗浄による低血糖 vs 薬剤による低血糖"
+    },
+    {
+      "points": "顕性上部消化管出血の入院例では、24時間以内の内視鏡が推奨される。対象は吐血、下血、血便などの顕性出血を呈する患者である。本症例のように出血の所見がなく、低血糖が原因として確認されている場合には、緊急内視鏡の適応はない。",
+      "sourceIds": [
+        "SRC7"
+      ],
+      "topic": "緊急内視鏡の適応あり vs 適応なし"
+    },
+    {
+      "points": "グルカゴンは肝グリコーゲンからのブドウ糖放出を促すため、グリコーゲンが保たれている場合に有効である。一方、低栄養、重症肝疾患、スルホニル尿素薬による低血糖、反復する低血糖ではグリコーゲンが枯渇していることがあり、グルカゴンの効果が乏しい。そのような場合には静注ブドウ糖による治療が必要となる。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "グルカゴンが有効な場合 vs 無効な場合"
+    },
+    {
+      "points": "スルホニル尿素薬による低血糖は、薬剤の作用がブドウ糖投与より長く続くため、遷延・再発しやすく、24〜48時間の血糖モニタリングが必要となる。インスリンによる低血糖も再発しうるが、原因薬剤の種類により観察期間と再発リスクが異なる。いずれの場合も、原因薬剤の見直しが再発予防に重要である。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "スルホニル尿素薬による低血糖 vs その他の原因による低血糖"
+    },
+    {
+      "points": "意識障害がある患者では、経口投与は誤嚥の危険があるため行わず、静注ブドウ糖またはグルカゴンを用いる。意識があり安全に嚥下できる患者では、速効性炭水化物の経口投与が第一選択である。投与経路の選択は意識レベルと嚥下の安全性で決まる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ],
+      "topic": "意識障害時の経口投与 vs 静注投与"
+    },
+    {
+      "points": "血糖値の再検査は、投与したブドウ糖が血糖値を回復させたかを確認するためのものである。バイタルサインの再評価は、心拍数・血圧・呼吸などの全身状態と、低血糖に伴う自律神経反応を把握するためのものである。両者は目的が異なり、どちらか一方で代用できるものではなく、急変後には両方を行う。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ],
+      "topic": "血糖値の再検査 vs バイタルサインの再評価"
+    },
+    {
+      "points": "一過性の低血糖は、ブドウ糖投与により血糖値が回復し、再発しなければ経過観察で対応できる。反復・遷延性の低血糖では、ブドウ糖投与後も血糖値が維持できず、ブドウ糖持続静注や原因薬剤の中止・減量が必要となる。スルホニル尿素薬や長時間作用型インスリンによる場合には、36〜48時間にわたり再発しうる。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "一過性低血糖 vs 反復・遷延性低血糖"
+    },
+    {
+      "points": "家族への説明は、患者の急変時に状態と対応を伝える適切な対応であり、本問の状況で不適切とする根拠はない[?]。一方、緊急内視鏡は顕性出血の所見がない本症例では適応がなく、適切でない対応である。両者の違いは、適応と必要性の有無にある。",
+      "sourceIds": [
+        "SRC7"
+      ],
+      "topic": "家族への説明 vs 緊急内視鏡"
+    }
+  ],
+  "eraConsiderations": [
+    "米国糖尿病学会のStandards of Care in Diabetes—2026では、低血糖は3レベルに分類され、15-15ルールとグルカゴンの処方が推奨されている。",
+    "英国のJBDS入院低血糖管理ガイドラインでは、血糖値4.0 mmol/L未満を治療閾値とし、10〜15分後の再検査と、スルホニル尿素薬や長時間作用型インスリンによる場合の24〜48時間のモニタリングが示されている。",
+    "米国消化器病学会の2021年版ガイドラインでは、顕性上部消化管出血の入院例に24時間以内の内視鏡が推奨されている。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Hypoglycemia (Standards of Care in Diabetes—2026, visual guide for professionals)",
+      "url": "https://professional.diabetes.org/sites/dpro/files/2026-10/hypoglycemia-hcp.pdf",
+      "publisher": "American Diabetes Association",
+      "kind": "guideline",
+      "points": "ADA Standards of Care in Diabetes—2026に基づく医療者向け低血糖インフォグラフィック。低血糖の3レベル分類（レベル1は54以上70未満、レベル2は54未満、レベル3は他者の援助を要する状態）、15-15ルール（速効性炭水化物15 g、15分後再検、解消まで繰り返す）、グルカゴンは経口摂取が不能な場合に適応、レベル2・3の後は治療計画の見直し"
+    },
+    {
+      "id": "SRC2",
+      "title": "What to Know with a Low (Standards of Care in Diabetes—2026)",
+      "url": "https://professional.diabetes.org/sites/dpro/files/2026-10/what-to-know-with-a-low.pdf",
+      "publisher": "American Diabetes Association",
+      "kind": "guideline",
+      "points": "ADA Standards of Care—2026に基づく患者向け低血糖インフォグラフィック。血糖値70 mg/dL未満が低血糖、レベル1は54以上70未満、レベル2は54未満、レベル3は意識・身体機能の変化を伴う重症例、15-15ルール、重症例ではグルカゴン投与と救急要請、15分以内に回復しなければ2回目のグルカゴン"
+    },
+    {
+      "id": "SRC3",
+      "title": "Hypoglycemia (StatPearls)",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK534841/",
+      "publisher": "StatPearls Publishing (NCBI Bookshelf)",
+      "kind": "review",
+      "points": "StatPearlsの低血糖の総説。低血糖は血糖値70 mg/dL未満と定義されること、Whippleの三徴、症状は血糖値55 mg/dL未満で現れやすいこと、自律神経症状と神経糖欠乏症状（意識混濁、痙攣、昏睡、巣症状）、最多原因はインスリン・スルホニル尿素薬・メグリチニド、非糖尿病患者での原因（薬剤、アルコール、重症疾患、ホルモン欠乏、腫瘍）"
+    },
+    {
+      "id": "SRC4",
+      "title": "Hypoglycemia (Endotext)",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK279137/",
+      "publisher": "NCBI Bookshelf (Endotext)",
+      "kind": "review",
+      "points": "Endotextの低血糖の章。血糖低下時の防御反応（インスリン分泌抑制、グルカゴン・アドレナリン分泌増加）、自律神経症状（発汗、振戦、動悸、空腹感、不安）、症状は血糖値55 mg/dL前後で現れること、糖尿病治療中の低血糖はインスリン分泌を高める治療が主因であること"
+    },
+    {
+      "id": "SRC5",
+      "title": "Brain Regulation of Cardiac Function during Hypoglycemia",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10608630/",
+      "publisher": "Metabolites (PMC)",
+      "kind": "review",
+      "points": "低血糖時の脳による心機能調節に関する総説。低血糖時の自律神経反応により心拍数と収縮期血圧が上昇すること、QTc延長や心拍数・心リズムの異常（洞性徐脈、心室性・心房性期外収縮など）が起こること、重症低血糖は致死的となりうること、不整脈が重症低血糖による突然死の主要な媒介因子と考えられること"
+    },
+    {
+      "id": "SRC6",
+      "title": "Inpatient Treatment of Hypoglycaemia in Adults with Diabetes",
+      "url": "https://sbuhb.nhs.wales/files/freedom-of-information-disclosure-log-2025/january/25-a-056-cid208-inpatient-treatment-of-hypoglycaemia-in-adults-with-diabetes-revised-august-2022-pdf/",
+      "publisher": "Swansea Bay University Health Board (NHS Wales)",
+      "kind": "guideline",
+      "points": "JBDS準拠の入院成人糖尿病患者の低血糖治療ガイドライン。血糖値4.0 mmol/L未満を治療閾値とすること、軽症は速効性炭水化物15〜20 g、重症は20%ブドウ糖100 mLまたは10%ブドウ糖200 mLを15分かけて静注、静脈路がなければグルカゴン1 mg筋注、10〜15分後の再検査と最大3回までの繰り返し、回復後の長時間作用型炭水化物、24〜48時間のモニタリング、スルホニル尿素薬による36〜48時間の遷延・再発への注意、グルカゴンが無効となりうる場合（低栄養、重症肝疾患、スルホニル尿素薬、反復する低血糖）"
+    },
+    {
+      "id": "SRC7",
+      "title": "ACG Clinical Guideline: Upper Gastrointestinal and Ulcer Bleeding (Am J Gastroenterol 2021;116:899-917)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33929377/",
+      "publisher": "American College of Gastroenterology",
+      "kind": "guideline",
+      "points": "米国消化器病学会の上部消化管・潰瘍出血臨床ガイドライン2021年版。顕性上部消化管出血は吐血、下血、血便で呈すること、入院例では24時間以内の内視鏡が推奨されること、内視鏡治療の適応は活動性出血と非出血性露出血管であること"
+    },
+    {
+      "id": "SRC8",
+      "title": "Associations of Colonoscopy and Risk of Hypoglycemia in Patients with Type 2 Diabetes",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10066886/",
+      "publisher": "Diabetes, Metabolic Syndrome and Obesity (PMC)",
+      "kind": "primary",
+      "points": "2型糖尿病患者1,016例の後ろ向き研究。大腸内視鏡を受けた患者の低血糖発生率は16.2%で、受けなかった患者の10.1%より高く、調整後オッズ比1.99であった。低血糖の32.4%は腸管洗浄開始から内視鏡前に発生し、食事変更、長時間絶食、下剤使用、血糖降下薬の変更が低血糖リスクを高めること"
+    },
+    {
+      "id": "SRC9",
+      "title": "Diabetes, Algorithm for Treatment of Hypoglycaemia in Adults with Diabetes",
+      "url": "https://rightdecisions.scot.nhs.uk/m/2067/diabetes-algorithm-for-treatment-of-hypoglycaemia-in-adults-with-diabetes.pdf",
+      "publisher": "NHS Scotland (Right Decisions)",
+      "kind": "guideline",
+      "points": "JBDS準拠の成人糖尿病患者の低血糖治療アルゴリズム。血糖値4 mmol/L未満を低血糖と定義すること、軽症は速効性糖質15〜20 g、中等症は経口摂取が困難な場合にグルカゴン1 mg筋注、10〜15分後の再検査、回復後は長時間作用型炭水化物20 g（ビスケット2枚、食パン1枚、牛乳200〜300 mLなど）を与え、グルカゴン使用時は40 gとすること、24〜48時間の血糖モニタリング"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; 2026-12-19)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

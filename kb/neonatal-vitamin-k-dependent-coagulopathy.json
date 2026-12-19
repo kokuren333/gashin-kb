@@ -1,0 +1,556 @@
+{
+  "conceptId": "neonatal-vitamin-k-dependent-coagulopathy",
+  "nameJa": "乳児のビタミンK依存性凝固障害",
+  "nameEn": "Neonatal vitamin K-dependent coagulopathy",
+  "questionIds": [
+    "medical-116-D-033"
+  ],
+  "sections": [
+    {
+      "type": "definition_pathophysiology",
+      "title": "定義・病態生理",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "ビタミンKは脂溶性ビタミンで、肝臓における凝固因子第II因子（プロトロンビン）、第VII因子、第IX因子、第X因子およびプロテインC・Sの合成と活性化に必須の補因子である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "ビタミンKはγ-グルタミルカルボキシラーゼの補因子として、ビタミンK依存性凝固因子のグルタミン酸残基をγ-カルボキシグルタミン酸残基へ変換する。このカルボキシル化がなければ凝固因子は不活性な前駆体（PIVKA）として放出される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "ビタミンK欠乏ではビタミンK依存性凝固因子の活性が低下し、出血傾向をきたす。これがビタミンK欠乏性出血症（VKDB、旧称：新生児メレナ・新生児出血性疾患）である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "ビタミンK依存性凝固因子の半減期は短いため、ビタミンK摂取が不足すると速やかに凝固障害が顕在化しうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "classification_epidemiology",
+      "title": "分類・疫学",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "VKDBは発症時期により、早期型（生後24時間以内）、古典型（生後2〜7日）、遅発型（生後2〜12週、6か月まで）に分類される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "予防投与を受けていない乳児における遅発型VKDBの負担は、中央値で出生10万人あたり35例と推定され、低・中所得国では80例、高所得国では8.8例と地域差が大きい。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "日本の1978〜1980年の第1回全国調査では遅発型VKDBの発生頻度は出生10万人あたり8.8例で、タイの72例より低かったが、欧米諸国より高かった。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "頭蓋内出血は遅発型VKDBの30〜60%を占める主たる症状である。ドイツの108例の調査では58%に頭蓋内出血がみられ、全体の死亡率は19%、神経学的後遺症は21%であった。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "risk_factors",
+      "title": "危険因子・背景",
+      "statements": [
+        {
+          "id": "C9",
+          "text": "新生児は胎盤を介したビタミンKの移行が乏しく、出生時の肝臓内ビタミンK貯蔵量が少なく、腸内細菌叢も未熟でビタミンK合成が不十分なため、ビタミンK欠乏を起こしやすい。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "母乳中のビタミンK含量は人工乳よりはるかに少なく、完全母乳栄養は遅発型VKDBの最も重要な危険因子の一つである。遅発型VKDBの97%が完全母乳栄養であったとの報告もある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "胆道閉鎖症、新生児肝炎、α1アンチトリプシン欠乏症、囊胞性線維症などの胆汁うっ滞性肝疾患は、脂肪吸収障害により脂溶性ビタミンであるビタミンKの吸収を障害し、遅発型VKDBの大多数の原因となりうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "早期型VKDBの主な原因は、ワルファリン、抗てんかん薬（カルバマゼピン、フェニトイン、バルビツール酸系）、抗結核薬（イソニアジド、リファンピシン）、一部の抗菌薬など、母体のビタミンK代謝に影響する薬剤の服用である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical_features",
+      "title": "臨床像",
+      "statements": [
+        {
+          "id": "C13",
+          "text": "遅発型VKDBは生後2週から6か月の乳児に発症し、頭蓋内出血が最も重篤な症状である。けいれん、意識障害、哺乳不良、ぐったり、嘔吐、大泉門膨隆などが受診の契機となる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "遅発型VKDBの34例の検討では97%に頭蓋内出血がみられ、発症年齢の中央値は54日であった。完全回復は67.6%、神経学的後遺症は17.6%、死亡は14.7%であった。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "皮膚出血、鼻出血、消化管出血などの軽微な出血は、頭蓋内出血に先行する警告出血となることがあり、これらを見逃さないことが重症化の予防につながる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "胆汁うっ滞を基礎にもつ乳児では、黄疸、肝腫大、直接ビリルビン上昇、γ-GT上昇などの胆汁うっ滞所見を伴いうる。本問の症例は直接ビリルビン6.8 mg/dL、γ-GT 410 U/L、肝を右肋骨弓下に6 cm触知と、これらの所見がそろっている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "検査・診断",
+      "statements": [
+        {
+          "id": "C17",
+          "text": "VKDBの典型的な検査所見は、プロトロンビン時間（PT）の延長（APTTより強く延長）、血小板数正常、フィブリノゲン正常、第V因子正常である。ビタミンK依存性因子（第II・VII・IX・X因子）のみが低下する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "PTの延長に血小板数とフィブリノゲンの正常が伴うことは、VKDBの診断にほぼ決定的な所見である。本問ではPT-INR 4.2と著明に延長し、APTTも45.4秒と延長している一方、血小板25万と正常である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "ビタミンK投与によりPTが速やかに是正されることは、VKDBの診断を確定する。静注ビタミンK投与後1時間以内にPTは正常値の30〜50%まで回復し、2時間以内にはほぼ正常範囲に達する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "PIVKA-II（ビタミンK欠乏時に産生される異常プロトロンビン）の上昇はVKDBの診断確認に有用で、ビタミンK投与後でも診断の確認ができる利点がある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "遅発型VKDBと診断された乳児では、胆道閉鎖症を含む胆汁うっ滞性肝疾患の検索が必須である。胆汁うっ滞はVKDBの基礎疾患として最も重要で、早期の外科的介入が予後を左右する疾患が含まれるためである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C22",
+          "text": "生命を脅かさない出血のVKDBには、ビタミンK1（フィトメナジオン）の緩徐な静注が用いられる。単回静注量として体重あたり250〜300 μg/kg、または1〜2 mgで6か月までの乳児のビタミンK欠乏を是正できるとされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "日本小児科学会2011年ガイドラインでは、ビタミンK2（メナキノン-4）0.3〜1.0 mgの静注が出生体重に応じて推奨されている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "頭蓋内出血などの重症出血では、ビタミンKの効果発現を待たずに新鮮凍結血漿10〜15 mL/kgまたはプロトロンビン複合体製剤50〜100単位/kgの投与が考慮される。これらは日本のガイドラインに示された重症例への対応である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "ビタミンK欠乏による出血が疑われる乳児では、血液製剤の準備と検査結果の確認を待ちながら、まずビタミンKを静注で投与する。静脈路が確保できない場合は皮下投与も可能だが、凝固障害がある場合の筋注は避ける。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "プロトロンビン複合体製剤は4つのビタミンK依存性因子をすべて含み、新鮮凍結血漿よりはるかに少ない容量負荷で凝固障害を速やかに是正できる。ただしVKDB乳児での用量に関する直接データはない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prevention",
+      "title": "予防",
+      "statements": [
+        {
+          "id": "C27",
+          "text": "米国小児科学会は、体重1500 gを超えるすべての新生児に出生6時間以内にビタミンK1を1 mg筋注すること、体重1500 g以下の早産児には0.3〜0.5 mg/kgを単回筋注することを推奨している。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "欧州小児消化器肝臓栄養学会は、健常正期産児には出生時のビタミンK1筋注1 mg、または経口2 mgを出生時・生後4〜6日・生後4〜6週に3回、または出生時2 mgに続く週1 mgの経口投与を3か月まで、のいずれかを推奨し、筋注を効率と確実性の点で優先としている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "経口予防は早産児、胆汁うっ滞や腸管吸収障害のある新生児、内服が困難なほど重症の新生児、ビタミンK代謝に影響する薬剤を服用した母から生まれた新生児には適さない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "日本ではビタミンK2シロップ2 mgの3回法（出生時・退院時・1か月健診時）が伝統的に用いられてきたが、胆道閉鎖症の乳児では3回法でもVKDBが発症しうることが全国調査で示され、出生時2 mgに続く週1回投与を3か月まで続ける方法が広がっている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "differential",
+      "title": "鑑別・出題のポイント",
+      "statements": [
+        {
+          "id": "C31",
+          "text": "VKDBはビタミンK依存性因子のみの低下で、PTがAPTTより強く延長し、血小板とフィブリノゲンが正常でビタミンKで是正される。一方、血友病はAPTTのみ延長しPTは正常、DICは血小板減少とフィブリノゲン低下を伴う。検査パターンの違いが鑑別の鍵である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "予防投与を受けた乳児でも、生後6か月までの出血ではVKDBを考慮すべきであり、特に完全母乳栄養児では注意が必要である。予防投与の既往があってもVKDBを否定できない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "日本のガイドライン通りの経口ビタミンK2予防を受けていても、11日齢で頭蓋内出血をきたした特発性VKDBの報告があり、予防法の完全性は絶対ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C34",
+          "text": "ビタミンK予防投与を受けていない、あるいは予防を拒否された乳児では遅発型VKDBの発症が増加し、発症年齢は平均10.3週で、7例中4例に頭蓋内出血がみられたとの報告がある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "遅発型は生後2〜12週（6か月まで）に発症し、主に二次性で、基礎に胆道閉鎖症などの胆汁うっ滞性肝疾患や慢性下痢、長期抗菌薬使用があることが多く、頭蓋内出血が主たる出血部位である。一方、古典型は生後2〜7日に発症し、主に特発性で、母乳栄養や予防投与の不足が関与し、消化管・臍部・皮膚などの出血が主である。発症時期と基礎疾患の有無、出血部位が異なる。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4"
+      ],
+      "topic": "遅発型VKDB vs 古典型VKDB"
+    },
+    {
+      "points": "早期型は生後24時間以内に発症し、母体のワルファリンや抗てんかん薬、抗結核薬などのビタミンK代謝に影響する薬剤服用が主な原因で、頭蓋内・頭蓋・胸腔内・腹腔内出血をきたし予後不良となりやすい。一方、遅発型は生後2週以降の発症で、母乳栄養と胆汁うっ滞などの吸収障害が主因である。発症時期と原因が根本的に異なる。",
+      "sourceIds": [
+        "SRC3",
+        "SRC1"
+      ],
+      "topic": "遅発型VKDB vs 早期型VKDB"
+    },
+    {
+      "points": "血友病は第VIII因子または第IX因子の先天性欠乏で、APTTのみが延長し、PTは正常である。一方、VKDBではビタミンK依存性凝固因子である第II・VII・IX・X因子が低下し、PTがAPTTより強く延長し、血小板数とフィブリノゲンは正常で、ビタミンK投与でPTが是正される。検査パターンと治療反応が異なる。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "VKDB vs 血友病"
+    },
+    {
+      "points": "DICでは血小板減少とフィブリノゲン低下を伴い、PTとAPTTがともに延長する。一方、VKDBでは血小板数とフィブリノゲンは正常ないし増加しており、PTの延長が主体である。本問でも血小板25万と正常で、PT-INR 4.2と著明に延長しており、DICよりVKDBが強く示唆される。",
+      "sourceIds": [
+        "SRC3",
+        "SRC8"
+      ],
+      "topic": "VKDB vs DIC"
+    },
+    {
+      "points": "肝不全による凝固障害では肝臓の合成能そのものが低下するため、ビタミンK非依存性因子である第V因子も低下し、フィブリノゲンも低下しうる。一方、VKDBでは第V因子とフィブリノゲンは正常で、ビタミンK依存性因子のみが低下し、ビタミンK投与で速やかに是正される。ビタミンKへの反応性が両者の鑑別の鍵である。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "VKDB vs 肝不全による凝固障害"
+    },
+    {
+      "points": "VKDBによる頭蓋内出血は凝固障害による自然出血で、凝固能の是正が最優先の治療であり、凝固障害が残る状態での開頭手術は術中・術後出血の危険が高い。一方、外傷性頭蓋内出血は外力による血管損傷が原因で、凝固能が正常であれば外科的血腫除去が第一選択となりうる。出血の機序と治療の順序が異なる。",
+      "sourceIds": [
+        "SRC3",
+        "SRC8"
+      ],
+      "topic": "VKDBによる頭蓋内出血 vs 外傷性頭蓋内出血"
+    },
+    {
+      "points": "胆道閉鎖症に伴う二次性VKDBでは、胆汁うっ滞による脂溶性ビタミン吸収障害が原因で、黄疸・肝腫大・直接ビリルビン上昇・γ-GT上昇などの胆汁うっ滞所見を伴い、予防投与を受けていても発症しうる。一方、特発性VKDBでは明らかな基礎疾患がなく、母乳栄養と予防投与の不足が主因である。本問は直接ビリルビン6.8 mg/dL、γ-GT 410 U/L、肝6 cm触知と胆汁うっ滞所見がそろっており、胆道閉鎖症を含む胆汁うっ滞性肝疾患の検索が必須である。",
+      "sourceIds": [
+        "SRC8",
+        "SRC7",
+        "SRC3"
+      ],
+      "topic": "胆道閉鎖症に伴う二次性VKDB vs 特発性VKDB"
+    },
+    {
+      "points": "治療としてのビタミンK静注は、凝固因子を数十分〜数時間で回復させ、意識障害のある乳児や胆汁うっ滞で吸収が不良な乳児でも確実に投与できる。一方、ビタミンK内服は吸収が不確実で効果発現が遅く、胆汁うっ滞がある乳児では吸収がさらに障害され、意識障害があれば内服自体が困難である。頭蓋内出血を伴う緊急時には内服は選択されない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC2"
+      ],
+      "topic": "ビタミンK静注 vs ビタミンK内服（治療）"
+    },
+    {
+      "points": "新鮮凍結血漿は全凝固因子を補充し、10〜15 mL/kgの投与が重症例で推奨されるが、容量負荷が大きい。一方、プロトロンビン複合体製剤は4つのビタミンK依存性因子をすべて含み、より少ない容量で速やかに凝固障害を是正できる。ただしVKDB乳児での用量に関する直接データはなく、日本のガイドラインでは50〜100単位/kgが挙げられている。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "新鮮凍結血漿 vs プロトロンビン複合体製剤"
+    },
+    {
+      "points": "頭蓋内出血を伴うVKDBでは、まず新鮮凍結血漿などで凝固能を是正することが最優先で、PT-INR 4.2のような高度の凝固障害が残る状態で開頭による血腫除去を行えば致死的な術中出血を招きうる。血腫除去は凝固能の是正後に検討されるもので、直ちに行うべき処置ではない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC8"
+      ],
+      "topic": "新鮮凍結血漿投与 vs 開頭による血腫除去（治療の順序）"
+    },
+    {
+      "points": "筋注による予防は1 mgの単回投与で古典型・遅発型のいずれにも有効性が高く、胆汁うっ滞のある乳児でも確実である。一方、経口予防は単回投与では遅発型の予防効果が筋注より劣り、複数回投与で改善するが、服薬遵守と吸収に依存する。日本ではビタミンK2シロップ2 mgの3回法（出生時・退院時・1か月健診時）が伝統的に用いられ、近年は出生時2 mgに続く週1回投与を3か月まで続ける方法も広がっている。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC3",
+        "SRC7"
+      ],
+      "topic": "筋注予防 vs 経口予防"
+    },
+    {
+      "points": "母乳はビタミンK含量が人工乳よりはるかに少なく、完全母乳栄養は遅発型VKDBの最も重要な危険因子の一つで、遅発型VKDBの97%が完全母乳栄養であったとの報告もある。一方、人工乳栄養の乳児ではビタミンK摂取量が多いため遅発型VKDBはまれである。ただし母乳栄養そのものは推奨されるべきで、予防投与で補うのが正しい対応である。",
+      "sourceIds": [
+        "SRC3",
+        "SRC5",
+        "SRC1"
+      ],
+      "topic": "母乳栄養 vs 人工乳栄養"
+    },
+    {
+      "points": "PIVKA-IIはビタミンK欠乏時に産生される異常プロトロンビンで、ビタミンK投与後でも診断の確認に有用である。一方、PT-INRは凝固障害の程度を示す最も鋭敏な指標だが、ビタミンK投与で速やかに正常化するため、投与後の診断には使いにくい。両者は役割が補完的である。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "PIVKA-II vs PT-INR"
+    },
+    {
+      "points": "頭蓋内出血は遅発型VKDBの30〜60%を占める主たる症状で、けいれん・意識障害・哺乳不良・大泉門膨隆などで発症し、死亡や神経学的後遺症の危険が高い。一方、皮膚出血・鼻出血・消化管出血などの軽微な出血は頭蓋内出血に先行する警告出血となることがあり、これを見逃さずビタミンK欠乏を疑うことが頭蓋内出血の予防につながる。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5",
+        "SRC6"
+      ],
+      "topic": "遅発型VKDBの頭蓋内出血 vs 警告出血（皮膚・消化管出血）"
+    }
+  ],
+  "eraConsiderations": [
+    "本問は第116回（2022年）出題であり、遅発型VKDBの基本的な知見（分類、母乳栄養と胆汁うっ滞が危険因子であること、PT延長・血小板正常・ビタミンKで是正される診断、重症出血への新鮮凍結血漿投与）は出題当時から現在まで変わっていない。",
+    "日本では2011年の日本小児科学会ガイドラインに基づくビタミンK2の3回法が長く用いられてきたが、胆道閉鎖症の乳児では3回法でもVKDBが発症しうることが2025年の全国調査で示されており、週1回投与を3か月まで続ける方法への移行が進んでいる。",
+    "本問の問題文テキストには頭部CT（別冊No. 10）の画像が含まれていないため、頭蓋内出血の部位・範囲・種類については本KBでは断定していない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Vitamin K and the Newborn Infant",
+      "url": "https://publications.aap.org/pediatrics/article/149/3/e2021056036/184866/Vitamin-K-and-the-Newborn-Infant",
+      "publisher": "American Academy of Pediatrics (AAP)",
+      "kind": "society",
+      "points": "体重1500 g超の新生児に出生6時間以内にビタミンK1を1 mg筋注、1500 g以下には0.3〜0.5 mg/kgを単回筋注すること。早期型VKDBは生後24時間以内に発症し母体の抗てんかん薬・抗結核薬・ワルファリンなどが原因となること。予防投与を受けていても生後6か月までの出血ではVKDBを考慮すべきで、特に完全母乳栄養児で注意すること。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Prevention of Vitamin K Deficiency Bleeding in Newborn Infants: A Position Paper by the ESPGHAN Committee on Nutrition",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27050049/",
+      "publisher": "European Society for Paediatric Gastroenterology, Hepatology and Nutrition (ESPGHAN) Committee on Nutrition",
+      "kind": "society",
+      "points": "すべての新生児にビタミンK予防投与を行うこと。健常正期産児には筋注1 mg、または経口2 mgを出生時・生後4〜6日・生後4〜6週に3回、または出生時2 mgに続く週1 mgの経口投与を3か月まで。筋注が効率と確実性の点で優先されること。経口は早産児、胆汁うっ滞や腸管吸収障害のある新生児、重症児、ビタミンK代謝に影響する薬剤を服用した母の児には適さないこと。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Vitamin K Deficiency Bleeding in Infancy",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7146284/",
+      "publisher": "Nutrients (MDPI)",
+      "kind": "primary",
+      "points": "ビタミンK依存性凝固因子（第II・VII・IX・X因子、プロテインC・S）とγ-カルボキシル化の機序、PIVKA。VKDBの3分類（早期・古典型・遅発型）と原因・出血部位。母乳と人工乳のビタミンK含量差、胎盤移行の乏しさ、腸内細菌叢の未熟さ。診断基準（PT延長、血小板・フィブリノゲン・第V因子正常、ビタミンK投与によるPT是正、PIVKA-II）。治療（静注ビタミンK 250〜300 μg/kgまたは1〜2 mg、1時間以内のPT回復、重症例へのFFP 10〜15 mL/kgまたはPCC 50〜100単位/kg、血液製剤準備中のビタミンK静注、凝固障害時の筋注回避、日本小児科学会2011年ガイドラインのビタミンK2 0.3〜1.0 mg静注）。予防法の各国比較と日本の3回法の有効性・限界。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Vitamin K prophylaxis for prevention of vitamin K deficiency bleeding: a systematic review",
+      "url": "https://www.nature.com/articles/jp201630",
+      "publisher": "Journal of Perinatology",
+      "kind": "primary",
+      "points": "遅発型VKDBの負担は予防なしで中央値35/10万人出生（低・中所得国80、高所得国8.8）。頭蓋内出血は遅発型VKDBの30〜60%を占める主症状であること。筋注予防は遅発型VKDBを有意に減少させる（統合RR 0.02）が、単回経口投与は筋注と比べVKDBリスクを上昇させる（RR 24.5）こと。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Late-onset vitamin K deficiency bleeding: a preventable yet prevailing cause of intracranial hemorrhage in young infants—an ambispective descriptive study",
+      "url": "https://link.springer.com/content/pdf/10.1007/s44253-024-00028-3.pdf?error=cookies_not_supported&code=90de6243-7c06-46c9-89ce-e22a6ae1dfc4",
+      "publisher": "Intensive Care Medicine – Paediatric and Neonatal (Springer)",
+      "kind": "primary",
+      "points": "遅発型VKDBの34例の検討。発症年齢中央値54日、97%が完全母乳栄養、97%に頭蓋内出血、完全回復67.6%、神経学的後遺症17.6%、死亡14.7%。ビタミンK依存性凝固因子（第II・VII・IX・X因子）の活性低下が原因であること。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Late form of vitamin K deficiency bleeding in Germany",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7623433/",
+      "publisher": "Klinische Pädiatrie",
+      "kind": "primary",
+      "points": "ドイツの108例の遅発型VKDBの調査。90%が完全母乳栄養、発症ピークは4週、58%に頭蓋内出血、死亡率19%、神経学的後遺症21%。PT延長とフィブリノゲン・血小板正常の組み合わせが診断指標となり、ビタミンK投与で速やかに是正されること。予防投与により発生頻度は10万人あたり5.13例から10分の1に減少すること。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Vitamin K deficiency bleeding and optimal prophylaxis methods in biliary atresia: A surveillance study in Japan",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/ped.70075?cookieSet=1",
+      "publisher": "Pediatrics International",
+      "kind": "primary",
+      "points": "日本の胆道閉鎖症レジストリに基づく調査。3回法は出生時・退院時・1か月健診時にビタミンK 2 mgを投与する方法、3か月法は出生時2 mgに続く週1回2 mgを3か月まで投与する方法であること。VKDB 21例はすべて3回法で、頭蓋内出血14例を含むこと。胆道閉鎖症の乳児では3回法でもVKDBが発症しうること。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Intracranial hemorrhages and late hemorrhagic disease associated cholestatic liver disease",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3549408/",
+      "publisher": "Neurological Sciences (Springer)",
+      "kind": "primary",
+      "points": "胆汁うっ滞性肝疾患（胆道閉鎖症、新生児肝炎など）が遅発型VKDBの大多数の原因となりうること。遅発型VKDBの診断基準（血小板正常、PT・APTT延長、ビタミンK投与12〜24時間以内の正常化）。遅発型VKDBの小児では胆道閉鎖症を含む胆汁うっ滞性肝疾患の評価が必要であること。頭蓋内出血例へのビタミンK・新鮮凍結血漿投与。"
+    },
+    {
+      "id": "SRC9",
+      "title": "No child should suffer from vitamin K deficiency-induced bleeding disorders",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9069365/",
+      "publisher": "Clinical Case Reports (Wiley)",
+      "kind": "primary",
+      "points": "日本ガイドライン通りの経口ビタミンK2予防を受けていた11日齢男児が頭蓋内出血をきたした特発性VKDBの症例報告。PIVKA-II 23 mAU/mL、PT-INR 1.54、APTTは測定範囲超過、血小板正常、フィブリノゲン227 mg/dL、静注ビタミンK 0.5 mg/kg投与の翌日にPT-INRとAPTTが正常化したこと。"
+    },
+    {
+      "id": "SRC10",
+      "title": "Rise in Late Onset Vitamin K Deficiency Bleeding in Young Infants Because of Omission or Refusal of Prophylaxis at Birth",
+      "url": "https://www.pedneur.com/article/S0887-8994(14)00141-6/abstract",
+      "publisher": "Pediatric Neurology",
+      "kind": "primary",
+      "points": "ビタミンK予防投与の拒否・省略により遅発型VKDBが増加した報告。7例の平均発症年齢10.3週、4例に頭蓋内出血、2例に緊急の脳神経外科的介入が必要であったこと。VKDBは第II・VII・IX・X因子の活性化不全による後天性凝固障害であること。"
+    },
+    {
+      "id": "SRC11",
+      "title": "Efficacy of the Triple-Dose Prophylactic Vitamin K Regimen in Healthy Neonates and Evaluation of the Utility of Vitamin K Deficiency Screening",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39735123/",
+      "publisher": "Cureus",
+      "kind": "primary",
+      "points": "日本で新生児に3回のビタミンK投与を行う予防法の有効性の検討。6075例の検討で、退院時（生後約1週）にヘパプラスチン値40%未満が4.5%にみられたが、1か月時には全例で40%超となったこと。健常新生児では3回投与で十分なヘパプラスチン値が維持されたこと。"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; 2026-12-19)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

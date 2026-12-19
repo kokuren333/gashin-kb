@@ -1,0 +1,526 @@
+{
+  "conceptId": "nutrition-support-team",
+  "nameJa": "栄養サポートチーム（NST）",
+  "nameEn": "Nutrition Support Team (NST)",
+  "questionIds": [
+    "medical-119-B-036"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・構成",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "栄養サポートチーム（NST）は、医師・看護師・薬剤師・管理栄養士を中心に、臨床検査技師、理学療法士、言語聴覚士、歯科医師・歯科衛生士など多職種で構成される栄養管理の専門チームである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "NSTの目的は、患者の栄養状態を評価し、その患者に最も適した栄養管理を指導・提言することで、治療、回復、退院および社会復帰を図ることである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "NSTは診療科の枠を越えて病院全体の栄養管理を担い、主治医や所属診療科と協働する横断的なチームである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "NSTの活動は、栄養スクリーニングによるリスク患者の抽出、栄養アセスメント、栄養療法の提案、モニタリングと再評価からなる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "対象・制度",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "NSTの主な対象は、低栄養またはそのリスクを抱えた入院患者であり、外来患者ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "栄養障害は疾患の治癒遷延や身体機能低下、生活機能障害につながるため、入院早期からの栄養サポートが推奨される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "診療報酬上の栄養サポートチーム加算は、2010年の診療報酬改定で新設された。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "栄養サポートチーム加算の対象には、栄養スクリーニングの結果、血中アルブミン値が3.0 g/dL以下であって栄養障害を有すると判断された患者が含まれる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "加算の対象には、経口摂取または経腸栄養への移行を目的として現に静脈栄養法を実施している患者、経口摂取への移行を目的として現に経腸栄養法を実施している患者、NSTが栄養療法により改善が見込めると判断した患者も含まれる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "スクリーニングとアセスメント",
+      "statements": [
+        {
+          "id": "C10",
+          "text": "入院患者では、妥当性が確認された簡便な栄養スクリーニング法で低栄養リスクを評価し、リスクのある患者では詳細なアセスメントを行って治療計画を作成する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "GLIM基準では、低栄養の診断に表現型基準（意図しない体重減少、低BMI、筋肉量減少）と病因基準（摂取量または吸収の減少、炎症・疾患負担）の各1つ以上を要する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "GLIM基準の低BMIは70歳以上では22 kg/m2未満であり、重度は20 kg/m2未満とされる。本症例のBMI 16.0 kg/m2は重度の低栄養の範囲に相当する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "血清アルブミンは炎症や体液量の影響を受けるため、GLIM基準では低栄養の診断指標として用いない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "がん患者では、診断時から摂取量、体重変化、BMIを定期的に評価し、スクリーニングで異常があれば摂取量、摂食に影響する症状、筋肉量、身体機能、炎症の程度を客観的かつ定量的に評価する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "栄養療法の開始を体重が一定量減少してからまで待つ基準はなく、摂取量の減少や低栄養リスクを認めた時点で早期に介入する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "栄養療法の進め方",
+      "statements": [
+        {
+          "id": "C16",
+          "text": "栄養療法は経口摂取を第一とし、経口で不足する分を経口栄養補助食品で補い、それでも不十分な場合に経腸栄養、経腸で不十分または不可能な場合に静脈栄養を用いる段階的な選択である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "消化管が機能している場合は、経腸栄養を静脈栄養より優先する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "がん患者のエネルギー必要量は、測定できない場合は健常者と同様に25〜30 kcal/kg/日を目安とし、蛋白質は1 g/kg/日以上、可能であれば1.5 g/kg/日までとする。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "栄養療法は医療行為であり、適応、治療目標、患者の意思（同意）を要する。NSTは栄養処方について主治医に提言する形でコンサルトし、栄養治療実施計画は主治医・担当看護師と共同で作成する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "NSTの介入では週1回程度のカンファレンスと回診を行い、栄養治療実施計画に基づいて治療とフォローアップを行う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10",
+            "SRC11"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical-features",
+      "title": "口腔ケア",
+      "statements": [
+        {
+          "id": "C21",
+          "text": "口腔の衛生状態不良や乾燥は摂食・嚥下を妨げ、経口摂取量の低下や誤嚥・感染のリスクを高めるため、NST介入では口腔ケアが重要な提案項目となる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "低栄養の高齢入院患者に対するNSTを介した多職種の口腔健康管理は、摂食方法、嚥下機能、口腔衛生状態の改善と関連した。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "NSTには歯科医師・歯科衛生士が参加し、口腔ケアや義歯調整、食形態の提案など、摂食嚥下に関する情報提供を行う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC11"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "follow-up",
+      "title": "緩和ケアと終末期",
+      "statements": [
+        {
+          "id": "C24",
+          "text": "緩和ケア病棟の終末期がん患者では、悪液質により栄養補給だけでは筋肉量や体重を回復させることは難しく、栄養療法の目標はQOLの維持と苦痛の軽減に置かれる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "終末期では人工的な栄養・水分補給は患者の予後、利益、負担を患者とともに検討して個別に判断し、死が近い時期には快適さを中心とした対応とする。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "緩和ケアの終末期がん患者に胃瘻造設を安易に提案することは適切でなく、侵襲的な経管栄養は経口摂取が可能で予後が限られる場合には利益が乏しい。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC8",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "NSTは緩和ケアチーム、褥瘡対策チーム、感染対策チーム、摂食嚥下支援チームなど他のチームと合同カンファレンスを開き、連携して活動する。独立して活動するものではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "monitoring",
+      "title": "モニタリングと再評価",
+      "statements": [
+        {
+          "id": "C28",
+          "text": "栄養療法の実施中は、栄養状態、摂取量、体重、身体機能などを定期的に評価し、計画を見直す。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "NSTは院内スタッフへの栄養管理に関する知識の修得と啓発も担う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "栄養療法の終了時または退院・転院時には、治療の評価を行い、終了時指導を実施する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "NSTは医師・看護師・薬剤師・管理栄養士を中心とした多職種チームで、栄養スクリーニング、アセスメント、栄養療法の提案、モニタリングと再評価まで栄養管理全体を担う。摂食嚥下支援チームは嚥下機能の評価と訓練、食形態の調整に特化したチームである。両者は役割が重なる部分で連携するが、NSTが嚥下訓練そのものを行うわけではなく、摂食嚥下支援チームが栄養処方の全体設計を行うわけでもない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC10",
+        "SRC11"
+      ],
+      "topic": "NST vs 摂食嚥下支援チーム"
+    },
+    {
+      "points": "NSTは栄養状態の改善と栄養療法の実施を目的とするチームであり、緩和ケアチームは痛みや苦痛の緩和とQOLの維持を目的とするチームである。終末期がん患者では両者の目標が重なり、NSTは緩和ケアチームと合同カンファレンスを開いて連携する。NSTが緩和ケアチームから独立して栄養療法を進めることはなく、患者の予後や負担を踏まえた方針は両チームで共有する。",
+      "sourceIds": [
+        "SRC2",
+        "SRC9",
+        "SRC10"
+      ],
+      "topic": "NST vs 緩和ケアチーム"
+    },
+    {
+      "points": "栄養療法は経口摂取を第一とし、経口で不足する分を経口栄養補助食品で補い、それでも不十分な場合に経腸栄養、経腸が不十分または不可能な場合に静脈栄養を用いる段階的な選択である。消化管が機能していれば経腸栄養を静脈栄養より優先する。いきなり静脈栄養や胃瘻を選ぶのではなく、まず経口摂取の維持・改善を図るのが原則である。",
+      "sourceIds": [
+        "SRC3",
+        "SRC5",
+        "SRC8"
+      ],
+      "topic": "経口栄養 vs 経腸栄養 vs 静脈栄養の段階的選択"
+    },
+    {
+      "points": "胃瘻（PEG）は長期の経管栄養が見込まれる場合に造設する侵襲的な経路であり、終末期で予後が限られ経口摂取が可能な患者には通常適応とならない。経鼻胃管は短期間の経腸栄養に用いる非侵襲的な経路である。経管栄養の経路選択では、必要な期間と患者の予後・負担を踏まえ、まず経口摂取の可能性を検討する。",
+      "sourceIds": [
+        "SRC4",
+        "SRC8",
+        "SRC9"
+      ],
+      "topic": "胃瘻（PEG） vs 経鼻胃管"
+    },
+    {
+      "points": "低栄養は摂取不足や吸収不良によるエネルギー・蛋白質の欠乏状態であり、栄養補給で改善しうる。悪液質はがんなどによる全身性炎症を伴う筋肉量の進行性減少であり、従来の栄養補給だけでは完全には改善しない。終末期がん患者では両者が重なることが多く、悪液質がある場合は栄養量を増やすことよりもQOLと苦痛の軽減を目標とする。",
+      "sourceIds": [
+        "SRC3",
+        "SRC6",
+        "SRC9"
+      ],
+      "topic": "低栄養 vs がん悪液質"
+    },
+    {
+      "points": "血清アルブミンは炎症や体液量の影響を受けるため、GLIM基準では低栄養の診断指標として用いない。GLIM基準では意図しない体重減少、低BMI、筋肉量減少という表現型基準と、摂取量・吸収の減少、炎症・疾患負担という病因基準で診断する。アルブミン値3.0 g/dL以下はNST加算の対象患者を抽出する算定上の基準であり、低栄養の診断そのものとは別である。",
+      "sourceIds": [
+        "SRC6",
+        "SRC10"
+      ],
+      "topic": "血清アルブミン vs GLIM基準による低栄養診断"
+    },
+    {
+      "points": "NSTの介入は体重が一定量（例えば4 kg）減少してから開始するものではなく、摂取量の減少や低栄養リスクを認めた時点で早期に開始する。ESPENの基準では低栄養がすでにある場合や、摂取量が著しく減少した状態が7〜10日以上続く場合に栄養療法を開始する。体重減少を待つ間に筋肉量や身体機能が失われるため、スクリーニングでリスクを早期に拾い上げることが重要である。",
+      "sourceIds": [
+        "SRC3",
+        "SRC5",
+        "SRC8"
+      ],
+      "topic": "体重減少を待ってからの介入 vs 早期介入"
+    },
+    {
+      "points": "NSTは栄養療法の方針を主治医に提言する立場であり、栄養処方そのものは医師の指示・許諾のもとで行われる。人工的な栄養・水分補給は適応・治療目標・患者の意思（同意）を要する医療行為である。NSTが主治医の許諾なしに栄養療法を実施することはなく、栄養治療実施計画は主治医・担当看護師と共同で作成する。",
+      "sourceIds": [
+        "SRC4",
+        "SRC10",
+        "SRC11"
+      ],
+      "topic": "NSTの提言 vs 主治医の処方・指示"
+    },
+    {
+      "points": "口腔ケアは口腔内を清潔に保ち、乾燥や不快感、感染を予防・軽減するケアであり、経口摂取の維持につながる。経管栄養は経口摂取が不十分な場合の代替手段である。口腔衛生状態が不良で乾燥している患者では、まず口腔ケアや食形態の工夫で経口摂取の改善を図ることが、侵襲的な経管栄養の導入より優先される。",
+      "sourceIds": [
+        "SRC7",
+        "SRC11"
+      ],
+      "topic": "口腔ケア vs 経管栄養"
+    },
+    {
+      "points": "終末期の人工栄養は、患者の予後・利益・負担を患者とともに検討し、個別に判断する。死が近い時期には快適さを中心とした対応とし、栄養量の確保を目標としない。一方、治癒や回復が見込める時期の栄養療法は、合併症の予防や身体機能の維持を目標として積極的に行う。同じ栄養療法でも、病期によって目標と判断が大きく異なる。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4",
+        "SRC9"
+      ],
+      "topic": "終末期の人工栄養 vs 回復期の積極的栄養療法"
+    },
+    {
+      "points": "栄養スクリーニングは妥当性が確認された簡便な方法で低栄養リスクのある患者を抽出する一段階目であり、NST加算の対象抽出にも用いられる。栄養アセスメントはリスクのある患者に対して摂取量・体重変化・身体計測・検査値・身体所見を総合して行う詳細な評価である。スクリーニングで異常があればアセスメントへ進み、治療計画を作成するという二段階の流れである。",
+      "sourceIds": [
+        "SRC5",
+        "SRC6"
+      ],
+      "topic": "栄養スクリーニング vs 栄養アセスメント"
+    },
+    {
+      "points": "NST加算の算定対象は、栄養管理計画を算定している入院患者のうち、アルブミン3.0 g/dL以下で栄養障害と判断された患者、経口・経腸への移行を目的に静脈栄養中の患者、経口への移行を目的に経腸栄養中の患者、NSTが栄養療法により改善が見込めると判断した患者である。すべての入院患者が対象ではなく、栄養障害の状態にあるかそのおそれがある患者に限られる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC10"
+      ],
+      "topic": "NST加算の対象患者 vs 全入院患者"
+    },
+    {
+      "points": "経腸栄養は消化管が機能している場合に第一選択となり、腸管粘膜の維持や感染リスクの低減につながる。静脈栄養は消化管が使えない場合や経腸栄養だけでは不足する場合に用いる。消化管が機能しているのに安易に静脈栄養を選ぶことはせず、経口・経腸でまかなえる範囲をまず検討する。",
+      "sourceIds": [
+        "SRC5",
+        "SRC8"
+      ],
+      "topic": "経腸栄養の適応 vs 静脈栄養の適応"
+    },
+    {
+      "points": "回復期や周術期の栄養療法の目標は、体重・筋肉量の維持、創傷治癒や合併症の予防、身体機能の回復である。緩和ケア期の栄養療法の目標は、食べる楽しみやQOLの維持、口腔の不快感の軽減であり、体重増加そのものではない。病期が変われば同じNSTでも提案する内容と評価の軸が変わる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3",
+        "SRC9"
+      ],
+      "topic": "栄養療法の目標：回復期 vs 緩和ケア期"
+    }
+  ],
+  "eraConsiderations": [
+    "第119回（2025年）出題時、ESPENがん栄養ガイドライン2021、GLIM基準2019、栄養サポートチーム加算の制度枠組みはいずれも現行であり、2026年のGLIM 5年アップデートでも診断の枠組みは維持されているため、本問の正答は変わらない。",
+    "第119回出題時、終末期がん患者の人工栄養はESPEN倫理ガイドラインの個別判断の枠組みのもとで運用されており、緩和ケア病棟での胃瘻造設の位置づけやNSTと緩和ケアチームの連携の考え方に変更はないため、本問の正答は変わらない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "令和8年度診療報酬改定の概要（栄養関連項目）",
+      "url": "https://www.mhlw.go.jp/content/10900000/001727521.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "厚生労働省、令和8年度診療報酬改定の概要（栄養関連項目）。栄養サポートチーム加算の変遷（平成24年・令和2年・令和4年に対象拡大）、早期栄養介入管理加算など栄養管理に関する診療報酬上の評価の位置づけ。"
+    },
+    {
+      "id": "SRC2",
+      "title": "急性期病床におけるNST",
+      "url": "https://www.jstage.jst.go.jp/article/jspen/34/4/34_237/_article/-char/ja",
+      "publisher": "日本静脈経腸栄養学会（JSPEN）",
+      "kind": "society",
+      "points": "日本静脈経腸栄養学会誌、急性期病床におけるNST（2019）。NSTは栄養障害に対する介入やリスクマネジメントを行い、早期からの栄養サポートは栄養管理の遵守につながり、栄養障害が引き起こす疾患の治癒遷延や身体機能低下・生活機能障害の予防・改善につながる。"
+    },
+    {
+      "id": "SRC3",
+      "title": "ESPEN practical guideline: Clinical Nutrition in cancer",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33946039/",
+      "publisher": "European Society for Clinical Nutrition and Metabolism (ESPEN)",
+      "kind": "guideline",
+      "points": "ESPEN practical guideline: Clinical Nutrition in cancer, Clin Nutr 2021;40:2898-2913（43推奨）。診断時からの摂取量・体重変化・BMIの定期的評価、異常時の客観的・定量的アセスメント、エネルギー25〜30 kcal/kg/日、蛋白質1 g/kg/日以上〜1.5 g/kg/日、経口→ONS→経腸→静脈の段階的介入、経口摂取が50%未満で1週間超の場合に医療栄養の適応。"
+    },
+    {
+      "id": "SRC4",
+      "title": "ESPEN guideline on ethical aspects of artificial nutrition and hydration",
+      "url": "https://www.clinicalnutritionjournal.com/article/S0261-5614(16)00063-7/fulltext",
+      "publisher": "European Society for Clinical Nutrition and Metabolism (ESPEN)",
+      "kind": "guideline",
+      "points": "ESPEN guideline on ethical aspects of artificial nutrition and hydration, Clin Nutr 2016（全文確認）。人工的な栄養・水分補給は適応・治療目標・患者の意思（同意）を要する医療行為であること、終末期・緩和ケアにおける特別な配慮、死が近い時期の栄養介入は個別に判断すること。"
+    },
+    {
+      "id": "SRC5",
+      "title": "ESPEN guidelines on nutritional support for polymorbid internal medicine patients",
+      "url": "https://www.clinicalnutritionjournal.com/article/S0261-5614(17)30236-4/fulltext",
+      "publisher": "European Society for Clinical Nutrition and Metabolism (ESPEN)",
+      "kind": "guideline",
+      "points": "ESPEN guidelines on nutritional support for polymorbid internal medicine patients, Clin Nutr 2018。妥当性が確認された簡便なスクリーニング法による低栄養リスクの同定、リスク患者での詳細アセスメントと治療計画、経腸栄養の静脈栄養に対する優先、蛋白質1.0 g/kg/日以上の推奨、多職種による栄養サポートチームの組織化。"
+    },
+    {
+      "id": "SRC6",
+      "title": "The GLIM consensus approach to diagnosis of malnutrition: A 5-year update",
+      "url": "https://www.clinicalnutritionjournal.com/article/S0261-5614(25)00086-X/fulltext",
+      "publisher": "Clinical Nutrition (GLIM consortium)",
+      "kind": "primary",
+      "points": "GLIM基準の5年アップデート、Clin Nutr 2025。スクリーニング後の2段階診断、表現型基準（意図しない体重減少、低BMI、筋肉量減少）と病因基準（摂取量・吸収の減少、炎症・疾患負担）の各1つ以上で診断、低BMIは70歳以上で22未満・重度20未満、アルブミンを低栄養の診断指標として用いないこと。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Changes in Nutrition-Intake Method and Oral Health through a Multidisciplinary Team Approach in Malnourished Older Patients Admitted to an Acute Care Hospital",
+      "url": "https://doi.org/10.3390/ijerph19169784",
+      "publisher": "International Journal of Environmental Research and Public Health (MDPI)",
+      "kind": "primary",
+      "points": "Suzuki et al., Int J Environ Res Public Health 2022;19:9784。低栄養の高齢入院患者117名に対するNSTを介した多職種の口腔健康管理で、摂食方法（FOIS）、嚥下機能（DSS）、口腔衛生状態（OHAT）が有意に改善し、NST介入期間と関連した。"
+    },
+    {
+      "id": "SRC8",
+      "title": "ESPEN Guidelines on Enteral Nutrition: Non-surgical oncology",
+      "url": "https://www.clinicalnutritionjournal.com/article/S0261-5614(06)00040-9/fulltext",
+      "publisher": "European Society for Clinical Nutrition and Metabolism (ESPEN)",
+      "kind": "guideline",
+      "points": "ESPEN Guidelines on Enteral Nutrition: Non-surgical oncology, Clin Nutr 2006。低栄養がすでにある場合や食事摂取が7〜10日以上著しく減少する場合に経腸栄養を開始すること、摂取量が推定必要量の60%未満で10日超の場合に経腸栄養で差分を補うこと、標準製剤の推奨。"
+    },
+    {
+      "id": "SRC9",
+      "title": "The Role of Nutritional Support for Cancer Patients in Palliative Care",
+      "url": "https://doi.org/10.3390/nu13020306",
+      "publisher": "Nutrients (MDPI)",
+      "kind": "primary",
+      "points": "Cotogni et al., Nutrients 2021;13:306。緩和ケアにおけるがん患者の栄養サポートの総説。ガイドラインは全患者の栄養欠乏の評価を推奨し、経口摂取がカウンセリングとONSでも不十分な場合は在宅経腸栄養、次に在宅静脈栄養を検討すること、人工栄養はQOLへの好影響が見込める場合に緩和ケアに統合すること。"
+    },
+    {
+      "id": "SRC10",
+      "title": "NST NEWS 第84号 NSTミニレクチャー第56回〜NSTについて〜",
+      "url": "https://nishiniigata-hosp.com-m-test.com/assets/pdf/dept-list/nut/nstnews84.pdf",
+      "publisher": "西新潟中央病院（NST NEWS）",
+      "kind": "reference",
+      "points": "西新潟中央病院 NST NEWS第84号（2021）。栄養サポートチーム加算は2010年新設、対象はアルブミン3.0 g/dL以下で栄養障害と判断された患者、経口・経腸への移行目的の静脈栄養中患者、経口への移行目的の経腸栄養中患者、NSTが改善が見込めると判断した患者。週1回のカンファレンスと回診、主治医・担当看護師と共同での栄養治療実施計画の作成、他チーム（褥瘡・感染対策・緩和ケア・摂食嚥下支援）との合同カンファレンスによる連携。診療報酬通知の引用を含む院内報。"
+    },
+    {
+      "id": "SRC11",
+      "title": "栄養サポートチーム（NST）規約",
+      "url": "https://www.nk-hospital.or.jp/noge/effort/pdf/kiyaku_nst.pdf",
+      "publisher": "医療機関のNST規約（nk-hospital.or.jp）",
+      "kind": "official",
+      "points": "病院の栄養サポートチーム（NST）規約。NSTの目的（適切な栄養評価、栄養管理の指導・提言、合併症の予防・早期発見・治療、各医療チームとの相互協力、スタッフへの知識の修得）、構成員と役割（医師・管理栄養士・薬剤師・看護師・臨床検査技師・言語聴覚士・理学療法士・作業療法士・歯科医師・歯科衛生士）、栄養処方は主治医に提言する形でコンサルトすること、週1回の病棟回診。"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

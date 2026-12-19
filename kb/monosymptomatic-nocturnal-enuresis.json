@@ -1,0 +1,583 @@
+{
+  "conceptId": "monosymptomatic-nocturnal-enuresis",
+  "nameJa": "単一症候性夜尿症",
+  "nameEn": "Monosymptomatic Nocturnal Enuresis",
+  "questionIds": [
+    "medical-114-F-038"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・分類",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "夜尿症は5歳以上の小児が睡眠中に間欠的に尿失禁を繰り返す状態で、ICCSの定義では5歳以上で月1回以上の睡眠中の不随意排尿が3か月以上続くものをいう。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "単一症候性夜尿症は日中の下部尿路症状（頻尿・尿意切迫感・日中尿失禁・排尿困難など）や膀胱機能障害の既往を伴わない夜尿症である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "非単一症候性夜尿症は夜尿に加えて日中の下部尿路症状を伴うもので、単一症候性とは区別し、日中の症状の評価と治療を先に行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "一次性夜尿症は6か月以上の連続した乾燥期間が一度もない場合で、二次性夜尿症は6か月以上乾燥していた期間の後に再発した場合をいう。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "夜尿症は間欠性尿失禁であり、連続性尿失禁（解剖学的・神経学的欠損を示唆する持続的な尿漏れ）とは区別する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "疫学・自然経過",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "夜尿症は5歳で約15%の小児にみられ、年齢とともに減少し、10歳で約5%、15歳で1〜2%程度となる。男児は女児の約2倍多い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "夜尿症は自然に治ることが多く、年間約15%の児が治療なしに乾燥するようになる。頻度が低いほど、また年齢が低いほど自然治癒しやすい。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "一次性夜尿症が全体の約80%を占め、夜尿症の約20%は日中の下部尿路症状を伴う非単一症候性である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "夜尿症には家族集積性があり、片親に夜尿症の既往がある場合の児の発症リスクは高くなるとされる[?]。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態生理",
+      "statements": [
+        {
+          "id": "C10",
+          "text": "単一症候性夜尿症の病態は主に3つの因子からなる。夜間多尿、夜間の膀胱容量低下・排尿筋過活動、覚醒閾値の高さである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "夜間多尿は夜間のバソプレシン（抗利尿ホルモン）分泌の不足により夜間尿量が過剰になることで生じる。夜間尿量が年齢別の期待膀胱容量の130%を超える場合に夜間多尿と定義される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "夜間の機能的膀胱容量の低下や夜間排尿筋過活動があると、夜間尿量が正常でも膀胱が満たされて失禁する。日中の最大排尿量が小さい児ではデスモプレシンが効きにくい。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "覚醒閾値が高いと、膀胱が満杯になっても睡眠から覚醒できず失禁する。夜尿症の児は睡眠が深いというより、膀胱からの信号で目覚めにくいことが特徴である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical-features",
+      "title": "臨床症状・評価",
+      "statements": [
+        {
+          "id": "C14",
+          "text": "本症例は5歳男児で毎晩夜尿があり、これまでに夜間おむつがとれたことがなく、日中の尿失禁がないことから、一次性単一症候性夜尿症に合致する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "夜尿症の評価では、夜尿の頻度・回数・尿量、日中の下部尿路症状、排尿・排便パターン、水分摂取、6か月以上の乾燥期間の有無、便秘や併存症を問診する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "夜尿が最近始まった場合や日中症状・全身症状がある場合は、全身疾患の合併を考える。便秘は夜尿症のしばしばみられる併存症で、治療前に評価する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "夜尿は子どもの過失ではなく、叱責や罰は症状を悪化させうるため用いない。家族には病態と自然経過を説明し、安心させることが治療の第一歩である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "検査・診断",
+      "statements": [
+        {
+          "id": "C18",
+          "text": "典型的な一次性単一症候性夜尿症では、尿検査はルーチンには行わず、夜尿が最近始まった場合、日中症状がある場合、体調不良の徴候がある場合、尿路感染症や糖尿病が疑われる場合に限って行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "本症例の尿所見は比重1.030、蛋白陰性、糖陰性、潜血陰性、沈渣は赤血球0〜1/HPF・白血球1〜4/HPFとほぼ正常で、糖尿病や尿路感染症、腎疾患を示唆しない。尿比重1.030は尿の濃縮能が保たれていることを示唆する[?]。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "排尿日誌（排尿・飲水・夜尿の記録）は夜間尿量と最大排尿量を評価し、夜間多尿型か膀胱容量低下型かを区別して治療選択に役立てる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "腹部超音波検査で腎・膀胱に異常がないことは、器質的泌尿器疾患の可能性が低いことを支持する。本症例では両側の腎と膀胱に異常を認めない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療：生活指導",
+      "statements": [
+        {
+          "id": "C22",
+          "text": "日中の十分な水分摂取は夜尿の管理に重要で、NICEは4〜8歳で1日1000〜1400mLの飲料を目安としている。終日の水分制限は治療にならず、膀胱容量の発達を妨げうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "就寝前の過剰な水分摂取は控え、カフェインを含む飲料は避ける。就寝前に完全に排尿させ、日中は4〜7回の規則的な排尿を促す。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "夜尿は子どもの過失ではなく、罰を用いてはならない。報酬は乾燥した夜そのものではなく、十分な飲水・就寝前排尿・治療への協力など合意した行動に対して与える。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "低温は夜尿エピソードの増加と関連し、冬季に夜尿が増悪するという報告がある。寒冷による利尿や膀胱収縮の亢進が関与するとされ、睡眠中の保温は合理的な生活指導である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "夜間に定期的または無作為に起こしたり抱きかかえて排尿させたりしても、長期的な乾燥は促されない。起こす方法は短期的な実用的手段にとどまり、治療にはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療：アラーム・薬物療法",
+      "statements": [
+        {
+          "id": "C27",
+          "text": "夜尿アラームは、生活指導や報酬システムで改善しない場合の第一選択治療で、濡れを感知して鳴り、満杯の膀胱に覚醒する条件づけを行う。4週間で反応を評価し、反応があれば最低2週間の連続した乾燥夜が得られるまで続ける。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "デスモプレシンはバソプレシンの類似体で夜間尿量を減らす薬であり、迅速な改善が優先される場合やアラームが不適・不希望の場合の第一選択である。7歳以上に用い、5〜7歳でも治療が必要な場合に検討する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "デスモプレシン服用時は服用1時間前から服用後8時間まで水分を制限する。水分制限を守れない児には用いない。低ナトリウム血症の危険があるためである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "アラームとデスモプレシンは治療終了時点の有効性に大きな差はないが、アラームは中止後の再発が少なく、長期的な乾燥が得られやすい。デスモプレシンは中止後の再発が多い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "アラームとデスモプレシンのいずれも無効な場合や部分的な反応しかない場合は、両者の併用や抗コリン薬の追加を検討する。抗コリン薬は日中症状のない単一症候性夜尿症には単独で用いない。イミプラミンはすべての治療に抵抗性の場合の最終手段で、心臓への危険に注意する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pitfalls",
+      "title": "鑑別・誤りやすい点",
+      "statements": [
+        {
+          "id": "C32",
+          "text": "夜間に起こして排尿させる方法と、夜尿アラーム療法は異なる。起こす方法は親が決めた時間に起こす受動的な対応で長期的な乾燥を促さないが、アラーム療法は排尿の瞬間に子ども自身が覚醒する条件づけである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "積極的な治療は通常6歳以降に検討される。5歳の本症例ではまず生活指導と安心させる説明を行い、アラームや薬物療法は子どもの困り感や家族の希望、夜尿の頻度をみて判断する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C34",
+          "text": "夜尿が最近始まった場合、日中症状がある場合、多飲・多尿・体重減少がある場合は、糖尿病・尿路感染症・便秘などの原因検索と専門的評価を要する。本症例にはこれらの所見はない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C35",
+          "text": "睡眠時無呼吸は夜尿と関連するとされる併存症の一つであるが、その機序や治療による夜尿改善の程度は確立していない[?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "単一症候性夜尿症は日中の下部尿路症状を伴わない睡眠中の間欠的尿失禁である。非単一症候性夜尿症は頻尿・尿意切迫感・日中尿失禁・排尿困難などの日中下部尿路症状を伴う。両者の区別は治療方針を決める最初の分岐点で、非単一症候性の場合は日中の症状や膀胱機能障害の評価・治療を先に行う。本症例は日中尿失禁がなく単一症候性にあたる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3",
+        "SRC6"
+      ],
+      "topic": "単一症候性夜尿症 vs 非単一症候性夜尿症"
+    },
+    {
+      "points": "一次性夜尿症は6か月以上の連続した乾燥期間が一度もない場合で、二次性夜尿症は6か月以上乾燥していた期間の後に再発した場合をいう。二次性では糖尿病・尿路感染症・便秘・心理的ストレスなどの誘因を探る。本症例はこれまでに夜間おむつがとれたことがなく一次性にあたる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3",
+        "SRC5"
+      ],
+      "topic": "一次性夜尿症 vs 二次性夜尿症"
+    },
+    {
+      "points": "夜間多尿型は夜間のバソプレシン分泌不足により夜間尿量が過剰になる型で、デスモプレシンが有効である。膀胱容量低下型は夜間の機能的膀胱容量が小さく、夜間排尿筋過活動を伴うことが多く、アラーム療法が有効である。両者の区別には排尿日誌による夜間尿量と最大排尿量の評価が有用で、混合型には併用療法を用いる。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4",
+        "SRC10"
+      ],
+      "topic": "夜間多尿型 vs 膀胱容量低下型"
+    },
+    {
+      "points": "夜尿症は睡眠中の間欠的尿失禁で5歳以上で診断する。日中尿失禁は覚醒時の尿失禁で、過活動膀胱や膀胱機能障害など別の病態を反映することが多い。日中の失禁がある場合は非単一症候性として扱い、日中の症状の評価と治療が優先される。夜尿だけの場合は単一症候性として生活指導から始める。",
+      "sourceIds": [
+        "SRC2",
+        "SRC6"
+      ],
+      "topic": "夜尿症 vs 日中尿失禁"
+    },
+    {
+      "points": "夜尿症は発達性の夜間尿失禁で、尿検査や超音波検査は通常正常である。糖尿病では多飲・多尿・体重減少を伴い、夜間だけでなく日中も頻尿となり、尿糖陽性や高血糖を認める。夜尿が新しく出現した場合や多飲・多尿・体重減少がある場合は糖尿病を除外する。本症例の尿糖は陰性である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "夜尿症 vs 糖尿病による多尿"
+    },
+    {
+      "points": "尿路感染症は排尿時痛・頻尿・発熱・尿混濁や膿尿を伴うことが多く、尿検査で白血球・細菌を認める。単一症候性夜尿症では尿検査は正常で、排尿時痛や発熱を伴わない。本症例の尿沈渣は赤血球0〜1/HPF・白血球1〜4/HPFとほぼ正常で、尿路感染症を示唆しない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "夜尿症 vs 尿路感染症"
+    },
+    {
+      "points": "神経因性膀胱や脊髄病変では連続性尿失禁や日中の失禁、便失禁、神経学的所見を伴うことが多い。単一症候性夜尿症は間欠的な夜間のみの失禁で、神経学的異常や日中症状を伴わない。連続性失禁・日中失禁・神経学的異常がある場合は画像検査や専門的評価を要する。",
+      "sourceIds": [
+        "SRC2",
+        "SRC6"
+      ],
+      "topic": "夜尿症 vs 神経因性膀胱・脊髄病変"
+    },
+    {
+      "points": "夜尿アラームは濡れを感知して鳴り、満杯の膀胱に覚醒する条件づけを行う治療で、長期的な治癒率が高く再発が少ない。デスモプレシンは夜間尿量を減らす薬で、速効性があり短期間の乾燥には有効だが、中止後の再発が多い。両者は治療終了時点の有効性に大きな差はなく、家族の動機づけや迅速な効果の必要性で選ぶ。",
+      "sourceIds": [
+        "SRC1",
+        "SRC8",
+        "SRC11"
+      ],
+      "topic": "夜尿アラーム vs デスモプレシン"
+    },
+    {
+      "points": "夜間に決めた時間に起こして排尿させる方法は、短期的には夜を乾いた状態に保つ実用的な手段にはなるが、長期的な乾燥を促さず、膀胱にためる訓練にもならない。アラーム療法は排尿の瞬間に鳴って子ども自身が覚醒する条件づけであり、治療として長期的な乾燥を目指す点が異なる。起こして排尿させるだけでは治療にはならない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "夜間に起こして排尿させる方法 vs 夜尿アラーム療法"
+    },
+    {
+      "points": "便秘は夜尿症にしばしば併存し、直腸内の便塊が膀胱を圧迫して膀胱容量を減らし、夜尿を悪化させうるため、治療前に評価して治療する。睡眠時無呼吸も夜尿と関連するとされるが、その機序や治療効果の詳細は確立していない[?]。いずれも夜尿そのものではなく併存症として扱う。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ],
+      "topic": "夜尿症と併存症：便秘 vs 睡眠時無呼吸"
+    },
+    {
+      "points": "夜尿は子どもの過失ではなく、叱ることや罰は治療にならず、むしろ自尊心を損ない症状を悪化させうる。報酬システムは乾燥した夜そのものではなく、十分な飲水・就寝前排尿・治療への協力など合意した行動に対して与える。行動への報酬は治療の動機づけとなり、罰とは正反対の対応である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "叱る・罰 vs 行動への報酬システム"
+    },
+    {
+      "points": "日中の水分制限は膀胱容量の発達を妨げ、夜尿の治療にはならない。適切なのは日中に十分な水分を摂り、就寝前の過剰な水分摂取を控えることである。NICEは4〜8歳で1日1000〜1400mLの飲料を目安として示している。水分を昼過ぎまでに多めに摂らせる指導はこの考え方に沿う。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "終日の水分制限 vs 日中十分・就寝前制限"
+    },
+    {
+      "points": "デスモプレシンは夜間多尿型の単一症候性夜尿症の第一選択薬の一つである。抗コリン薬は日中症状のない単一症候性夜尿症には単独で用いず、デスモプレシンとの併用で用いる。抗コリン薬単独は膀胱容量低下型でも第一選択ではなく、アラーム療法やデスモプレシンとの併用が検討される。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "デスモプレシン vs 抗コリン薬単独"
+    },
+    {
+      "points": "夜尿症は睡眠中の不随意の排尿で、子どもは気づかずに失禁する。夜間頻尿は夜間に尿意で目覚めて排尿する状態で、成人に多く、夜尿症とは異なる。夜尿症の子どもは膀胱が満杯でも覚醒できないことが病態の中心であり、覚醒閾値の高さが関与する。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "夜尿症 vs 夜間頻尿"
+    },
+    {
+      "points": "夜尿症は自然に治ることが多く、年間約15%が自然に乾燥するようになるため、5歳ではまず生活指導と経過観察でよいことが多い。積極的な治療（アラームやデスモプレシン）は通常6歳以降に検討され、子どもの困り感や家族の希望、夜尿の頻度で判断する。5歳の本症例では生活指導と安心させる説明が中心となる。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5",
+        "SRC7"
+      ],
+      "topic": "経過観察 vs 積極的治療の開始時期"
+    }
+  ],
+  "eraConsiderations": [
+    "第114回（2020年）出題時、NICE CG111（2010年）はすでに公表されており、夜間に起こして排尿させる方法が長期的な乾燥を促さないこと、叱らないこと、日中の十分な水分摂取と就寝前排尿の指導はすでに確立しており、本問の正答は変わらない。",
+    "ICCSの用語標準化は2014年・2016年の改訂で現在の定義（5歳以上・月1回以上・3か月以上、日中下部尿路症状の有無による単一症候性・非単一症候性の区別）となったが、第114回出題時の単一症候性の考え方と本質は同じで、本問の正答は変わらない。",
+    "日本の夜尿症診療ガイドラインは2016年版が第114回出題時に現行で、2021年版への改訂後も生活指導を土台にアラームとデスモプレシンを第一選択とする枠組みは変わらず、本問の正答は変わらない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Bedwetting in under 19s (CG111)",
+      "url": "https://www.nice.org.uk/guidance/cg111",
+      "publisher": "National Institute for Health and Care Excellence (NICE)",
+      "kind": "guideline",
+      "points": "NICE CG111（2010年、更新あり）。夜尿は子どもの過失ではなく罰を用いないこと（1.1.1）、日中の十分な水分摂取（4〜8歳で1日1000〜1400mL）と就寝前排尿・規則的排尿（1.5）、起こす・抱きかかえる方法は長期的な乾燥を促さず短期的実用手段にとどまること（1.6.1）、報酬は行動に対して与えること（1.7）、アラーム第一選択と4週間での評価・2週間の連続乾燥夜まで継続（1.8）、デスモプレシンと服用前1時間〜服用後8時間の水分制限（1.10）、抗コリン薬単独は日中症状のない例に用いないこと（1.13）、イミプラミンは最終手段（1.14）"
+    },
+    {
+      "id": "SRC2",
+      "title": "The management of childhood urinary incontinence",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4240910/",
+      "publisher": "Pediatric Nephrology (PMC4240910)",
+      "kind": "primary",
+      "points": "ICCS用語標準化の総説（Pediatr Nephrol 2015、PMC4240910）。間欠性尿失禁は5歳以上、夜尿症は睡眠中の間欠的尿失禁、単一症候性は日中下部尿路症状なし、非単一症候性は日中症状あり、一次性・二次性は6か月以上の乾燥期間の有無で区別、夜間多尿と膀胱容量低下が主な病態"
+    },
+    {
+      "id": "SRC3",
+      "title": "Nocturnal enuresis—theoretic background and practical guidelines",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3119803/",
+      "publisher": "Pediatric Nephrology (PMC3119803)",
+      "kind": "primary",
+      "points": "Nevéus 2011（Pediatr Nephrol、PMC3119803）。夜尿症の理論的背景と実践ガイドライン。病態の3因子（夜間多尿・夜間排尿筋過活動・覚醒閾値の高さ）、アラーム第一選択、デスモプレシン、便秘の除外、抗コリン薬併用、イミプラミンは心臓リスクを考慮した最終手段"
+    },
+    {
+      "id": "SRC4",
+      "title": "EAU Guidelines on Paediatric Urology: Monosymptomatic Nocturnal Enuresis – Bedwetting",
+      "url": "https://uroweb.org/guidelines/paediatric-urology/chapter/monosymptomatic-nocturnal-enuresis-bedwetting",
+      "publisher": "European Association of Urology / European Society for Paediatric Urology",
+      "kind": "guideline",
+      "points": "EAU/ESPU小児泌尿器科ガイドラインの単一症候性夜尿症の章。病態の3因子（覚醒閾値の高さ・夜間尿量過多・夜間膀胱過活動）、アラームとデスモプレシンの同等の有効性、抗コリン薬単独の適応なし、夜間多尿は期待膀胱容量の130%超で定義"
+    },
+    {
+      "id": "SRC5",
+      "title": "Nocturnal enuresis: A topic review and institution experience",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4251068/",
+      "publisher": "Indian Journal of Urology (PMC4251068)",
+      "kind": "primary",
+      "points": "Nocturnal enuresisの総説（PMC4251068）。5歳で約15%、10歳で約5%、12〜14歳で2〜3%、15歳以上で1〜2%、男児は女児の約2倍、一次性が約80%、自然治癒率は年約15%、約20%が日中症状を伴う"
+    },
+    {
+      "id": "SRC6",
+      "title": "Expert consensus on the management of nocturnal enuresis in children",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13578046/",
+      "publisher": "World Journal of Pediatrics (PMC13578046)",
+      "kind": "primary",
+      "points": "小児夜尿症の管理に関する専門家コンセンサス2026（World J Pediatr、PMC13578046）。5歳以上・月1回以上・3か月以上の診断基準、日中下部尿路症状の有無による単一症候性・非単一症候性の分類、18の主要推奨"
+    },
+    {
+      "id": "SRC7",
+      "title": "Clinical Practice Guidelines: Enuresis – Bed wetting and Monosymptomatic Enuresis",
+      "url": "https://www.rch.org.au/clinicalguide/guideline_index/Enuresis_-_Bed_wetting_and_Monosymptomatic_Enuresis/",
+      "publisher": "The Royal Children's Hospital Melbourne",
+      "kind": "official",
+      "points": "Royal Children's Hospital Melbourne臨床実践ガイドライン。単一症候性夜尿症の定義、6歳未満では治療を開始しないことが多いこと、アラームが最も有効な治療法で6〜8週間かかること、日中の規則的な水分・排尿と就寝前排尿、水分制限をしないこと、三環系抗うつ薬は推奨されないこと"
+    },
+    {
+      "id": "SRC8",
+      "title": "Desmopressin for nocturnal enuresis in children",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40728007/",
+      "publisher": "Cochrane Database of Systematic Reviews",
+      "kind": "primary",
+      "points": "Cochraneレビュー Desmopressin for nocturnal enuresis in children（2025年更新、PMID 40728007）。95試験・8473例。デスモプレシンはプラセボより週あたりの湿った夜を減らし、14夜連続乾燥の達成を増やす。アラームとの有効性に大きな差はない"
+    },
+    {
+      "id": "SRC9",
+      "title": "Nonlinear effects of ambient temperature and treatment days on nocturnal enuresis using generalized additive models",
+      "url": "https://www.nature.com/articles/s41598-025-28240-x",
+      "publisher": "Scientific Reports (Nature Portfolio)",
+      "kind": "primary",
+      "points": "Scientific Reports 2025（s41598-025-28240-x）。原発性夜尿症における気温の非線形効果。冬季に夜尿エピソードが多く、デスモプレシン治療の失敗率も冬季に高い。低温が抗利尿ホルモン分泌低下・膀胱容量減少・膀胱収縮亢進に関与するとされる"
+    },
+    {
+      "id": "SRC10",
+      "title": "Enuresis: practical guidelines for primary care",
+      "url": "https://bjgp.org/content/67/660/328.full.txt",
+      "publisher": "British Journal of General Practice",
+      "kind": "primary",
+      "points": "Enuresis: practical guidelines for primary care（Br J Gen Pract 2017）。ICCSに基づく実践ガイドライン。日中の十分な飲水（10kgの児で約1000mL/日、20kgの児で約1500mL/日）と就寝前の水分制限、夜間多尿にはデスモプレシン、膀胱容量低下と覚醒の問題にはアラーム、混合型には併用"
+    },
+    {
+      "id": "SRC11",
+      "title": "What do Cochrane systematic reviews say about interventions for enuresis in children and adolescents? An overview of systematic reviews",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35661613/",
+      "publisher": "Jornal de Pediatria (PMID 35661613)",
+      "kind": "primary",
+      "points": "Cochraneシステマティックレビューの概要2022（J Pediatr (Rio J)、PMID 35661613）。アラームとデスモプレシンで治療終了時の完全奏効率に差はなく、アラームは有害事象が少ない"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

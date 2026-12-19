@@ -1,0 +1,465 @@
+{
+  "conceptId": "intravenous-fluid-sodium-chloride-calculation",
+  "nameJa": "輸液中ナトリウム量と食塩換算",
+  "nameEn": "Intravenous Fluid Sodium Content and Sodium Chloride Equivalent Calculation",
+  "questionIds": [
+    "medical-111-H-014"
+  ],
+  "sections": [
+    {
+      "type": "definition_diagnosis",
+      "title": "定義・単位",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "ミリ当量はミリモルにイオンの価数を掛けたものであり、当量は分子量を価数で割ったものに等しい。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "ナトリウムイオンや塩化物イオンのような1価のイオンでは、1ミリモルが1ミリ当量に等しい。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "塩化ナトリウムの分子量は58.443であり、添付文書上は58.44と記載される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "塩化ナトリウム1ミリモルは58.44 mgであり、1ミリ当量の塩化ナトリウムも58.44 mgである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "塩化ナトリウム1 gは約17.1ミリ当量のナトリウムイオンに相当する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "etiology",
+      "title": "問題の輸液の組成",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "本問の電解質組成は、ソルデム3A輸液1000 mLあたりの電解質量と一致する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "ソルデム3A輸液はブドウ糖-電解質液であり、維持液として経口摂取不能又は不十分な場合の水分・電解質の補給・維持に用いられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "ソルデム3A輸液1000 mL中には塩化ナトリウム0.90 g、塩化カリウム1.490 g、L-乳酸ナトリウム液4.480 gが含まれる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "ナトリウムイオン35 mEq/Lのうち、塩化ナトリウム0.90 g/L由来は約15.4 mEq/Lであり、残りの約20 mEq/Lは乳酸ナトリウム由来である[?]。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "ソルデム3A輸液の浸透圧比は生理食塩液に対して約1であり、pHは5.0〜6.5である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "計算手順",
+      "statements": [
+        {
+          "id": "C11",
+          "text": "まず輸液中のナトリウムイオン総量を求める。35 mEq/Lに2 Lを掛けると70 mEqになる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "ナトリウムイオンは1価なので、70 mEqは70ミリモルに等しく、食塩に換算すると70ミリモルの塩化ナトリウムに相当する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "70ミリモルに塩化ナトリウムの分子量58.44 mg/ミリモルを掛けると約4091 mg、すなわち約4.1 gになる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "検算として、塩化ナトリウム1 gあたり約17.1 mEqを用いると、70 mEqを17.1 mEq/gで割って約4.09 gが得られる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "別の検算として、0.9%食塩液は9 g/Lがナトリウムイオン154 mEq/Lに相当するので、70 mEqはその70/154倍、すなわち約4.09 gの食塩に相当する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "さらに、ナトリウムイオン70ミリモルの質量は約1610 mgであり、これに食塩相当量への換算係数約2.54を掛けると約4090 mg、すなわち約4.1 gになる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical_features",
+      "title": "維持輸液の位置づけ",
+      "statements": [
+        {
+          "id": "C17",
+          "text": "成人の維持輸液では、水分25〜30 mL/kg/日、ナトリウム・カリウム・塩化物イオン各約1 mmol/kg/日、ブドウ糖約50〜100 g/日が目安とされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "本問の2000 mL、ナトリウムイオン70 mEq、ブドウ糖86 gは、体重約70 kgの成人の1日維持量の目安とおおむね整合する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "輸液療法は蘇生・維持・喪失補填・再分布・再評価の5つの観点で考えることが推奨されており、維持輸液はそのうちの1つの局面である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "小児の維持輸液では等張液に適切な塩化カリウムとブドウ糖を加えたものが推奨されており、低張液による医原性低ナトリウム血症を避けることが重視されている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "differential",
+      "title": "誤りやすい点",
+      "statements": [
+        {
+          "id": "C21",
+          "text": "問いは輸液に実際に含まれる塩化ナトリウムの量ではなく、ナトリウムイオン総量に相当する食塩量を問うている。実際の塩化ナトリウム含量は2000 mLで1.8 gである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "1000 mL分だけ計算するとナトリウムイオンは35 mEqとなり約2 gと誤る。輸液量2000 mLを掛けることが必要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "ナトリウムの原子量約23を塩化ナトリウムの分子量と取り違えると、70ミリモルに23 mg/ミリモルを掛けて約1.6 gとなり誤る。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "塩化物イオン35 mEq/Lは塩化ナトリウム由来の約15.4 mEq/Lと塩化カリウム由来の約20 mEq/Lの合計であり、塩化物イオン量だけから塩化ナトリウム量を求めることはできない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "カリウムイオン20 mEq/Lは本問の計算には用いない。問いはナトリウムイオン量の食塩換算のみを求めている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "laboratory_imaging",
+      "title": "他の輸液との比較・検算",
+      "statements": [
+        {
+          "id": "C26",
+          "text": "0.9%食塩液は1 Lあたり塩化ナトリウム9 gを含み、ナトリウムイオン154 mEq/L、塩化物イオン154 mEq/L、浸透圧は308 mOsmol/Lである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "本問の維持液はナトリウムイオン35 mEq/Lと低ナトリウムであり、0.9%食塩液の154 mEq/Lより大幅にナトリウム濃度が低い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "本問の輸液2000 mL中のナトリウムイオン70 mEqは、0.9%食塩液約455 mL分に相当する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "ソルデム3A輸液はブドウ糖43 g/Lを含むため、2000 mLでブドウ糖86 gが供給され、維持輸液のブドウ糖の目安である1日50〜100 gの範囲に入る。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "2000 mLの維持液に実際に含まれる塩化ナトリウムは、1000 mLあたり0.90 gであるため1.8 gである。一方、ナトリウムイオン総量70 mEqを食塩に換算すると約4.1 gになる。問いの「に相当する」は換算量を指しており、実際の含有量ではない。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "実際の塩化ナトリウム含量 vs 食塩換算量"
+    },
+    {
+      "points": "1価のナトリウムイオンでは1 mEqが1 mmolに等しいが、カルシウムイオンやマグネシウムイオンのような2価のイオンでは1 mmolが2 mEqとなる。価数を無視してmEqとmmolを同一視すると、2価イオンの計算では2倍の誤りが生じる。",
+      "sourceIds": [
+        "SRC6",
+        "SRC7"
+      ],
+      "topic": "mEq vs mmol：1価イオンと2価イオン"
+    },
+    {
+      "points": "本問の維持液はナトリウムイオン35 mEq/Lの低ナトリウム液であるのに対し、0.9%食塩液はナトリウムイオン154 mEq/Lである。同じ2000 mLでも食塩相当量は約4.1 gと約18 gで大きく異なり、輸液の種類によってナトリウム量が大きく変わる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "維持液 vs 0.9%食塩液"
+    },
+    {
+      "points": "維持輸液は日常的な水分・電解質の補給を目的とするものである。蘇生は循環血液量の急速な回復、喪失補填は既存の欠乏や持続する喪失への対応であり、目的と用いる輸液の組成・速度が異なる。輸液療法は蘇生・維持・喪失補填・再分布・再評価の5つの観点で考えることが推奨されている。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "維持 vs 蘇生・喪失補填"
+    },
+    {
+      "points": "食塩相当量は、食品や輸液に含まれるナトリウム量を、すべて食塩だった場合の質量に直した値である。実際にその量の食塩が含まれていることを意味するものではなく、ナトリウムイオンの供給源が塩化ナトリウム以外の塩であっても同じ換算が成り立つ。",
+      "sourceIds": [
+        "SRC1",
+        "SRC7"
+      ],
+      "topic": "食塩相当量 vs 食塩そのもの"
+    },
+    {
+      "points": "2 gは約34 mEqのナトリウムイオンに相当し、1000 mL分だけの計算で得られる値である。2000 mL分はその2倍の70 mEqであり、約4.1 gとなるため、4 gが最も近い。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "選択肢a（2 g） vs 正答b（4 g）"
+    },
+    {
+      "points": "6 gは約103 mEqのナトリウムイオンに相当し、本問の70 mEqより約1.5倍多い。6 gを選ぶとナトリウム量を大幅に過大評価することになる。",
+      "sourceIds": [
+        "SRC7"
+      ],
+      "topic": "選択肢c（6 g） vs 正答b（4 g）"
+    },
+    {
+      "points": "8 gは約137 mEqのナトリウムイオンに相当し、0.9%食塩液約890 mL分のナトリウムイオン量に近い。本問の維持液2000 mL分の70 mEqとはほぼ2倍の開きがある。",
+      "sourceIds": [
+        "SRC2",
+        "SRC7"
+      ],
+      "topic": "選択肢d（8 g） vs 正答b（4 g）"
+    },
+    {
+      "points": "10 gは約171 mEqのナトリウムイオンに相当し、0.9%食塩液1 L分の154 mEqを上回る。本問の70 mEqの2倍以上であり、最も遠い選択肢である。",
+      "sourceIds": [
+        "SRC2",
+        "SRC7"
+      ],
+      "topic": "選択肢e（10 g） vs 正答b（4 g）"
+    },
+    {
+      "points": "ソルデム3A輸液のナトリウムイオンのうち、約15.4 mEq/Lは塩化ナトリウム由来であり、残りの約20 mEq/Lは乳酸ナトリウム由来である[?]。食塩換算では両者を合算した70 mEqを用いるため、塩化ナトリウム由来の分だけでは約1.8 gと過小になる。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "ナトリウムの供給源：塩化ナトリウム vs 乳酸ナトリウム"
+    },
+    {
+      "points": "塩化物イオン35 mEq/Lは、塩化ナトリウム由来の約15.4 mEq/Lと塩化カリウム由来の約20 mEq/Lの合計である。塩化物イオン量だけから塩化ナトリウム量を求めることはできない。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "塩化物イオンの由来：塩化ナトリウム vs 塩化カリウム"
+    },
+    {
+      "points": "ナトリウム1ミリモルは約23 mgだが、塩化ナトリウム1ミリモルは約58.44 mgである。ナトリウムの原子量を塩化ナトリウムの分子量と取り違えると、70ミリモルに23 mg/ミリモルを掛けて約1.6 gとなり、2 gの選択肢に引き寄せられる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC7"
+      ],
+      "topic": "ナトリウム原子量 vs 塩化ナトリウム分子量"
+    },
+    {
+      "points": "従来の小児維持液は低張液が標準だったが、2018年の米国小児科学会ガイドラインは等張液に適切な塩化カリウムとブドウ糖を加えたものを強く推奨している。本問の液はナトリウム35 mEq/Lの低張性維持液であり、等張液とは組成が異なる。",
+      "sourceIds": [
+        "SRC5"
+      ],
+      "topic": "低張維持液 vs 等張維持液"
+    },
+    {
+      "points": "分子量を用いる方法、塩化ナトリウム1 gあたり約17.1 mEqを用いる方法、0.9%食塩液との比例を用いる方法のいずれでも約4.1 gとなり、3つの経路が互いに一致する。異なる経路で同じ答えになることが計算の正しさを裏付ける。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC7"
+      ],
+      "topic": "検算の3経路"
+    }
+  ],
+  "eraConsiderations": [
+    "NICEの成人輸液療法ガイドライン（NG29、旧CG174）は2017年に更新されており、維持輸液の目安として水分25〜30 mL/kg/日、ナトリウム・カリウム・塩化物イオン各約1 mmol/kg/日などが示されている。",
+    "ソルデム3A輸液の組成は、2023年5月改訂（第1版）の添付文書の内容を用いた。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Sodium chloride — NIST Chemistry WebBook",
+      "url": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C7647145&Units=SI&Mask=24",
+      "publisher": "National Institute of Standards and Technology (NIST)",
+      "kind": "official",
+      "points": "塩化ナトリウムの化学式ClNa、分子量58.443、CAS登録番号7647-14-5。NIST Standard Reference Database 69（NIST Chemistry WebBook）のデータ。"
+    },
+    {
+      "id": "SRC2",
+      "title": "0.9% Sodium Chloride Injection, USP — DailyMed",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e5247ed5-6170-c13f-e053-2a95a90a4101",
+      "publisher": "U.S. National Library of Medicine (DailyMed)",
+      "kind": "official",
+      "points": "0.9%塩化ナトリウム注射液は9 g/Lの塩化ナトリウムを含み、ナトリウムイオン154 mEq/L、塩化物イオン154 mEq/L、浸透圧308 mOsmol/L（計算値）であること。成分表に塩化ナトリウムの分子量58.44の記載があること。"
+    },
+    {
+      "id": "SRC3",
+      "title": "ソルデム3A輸液 添付文書（2023年5月改訂 第1版）",
+      "url": "https://pins.japic.or.jp/pdf/newPINS/00054934.pdf",
+      "publisher": "日本医薬情報センター（JAPIC）／テルモ株式会社",
+      "kind": "official",
+      "points": "ソルデム3A輸液（ブドウ糖-電解質液、維持液）の添付文書。1000 mL中の組成：ブドウ糖43.0 g、塩化ナトリウム0.90 g、塩化カリウム1.490 g、L-乳酸ナトリウム液4.480 g（乳酸ナトリウムとして2.240 g）。電解質量：Na+ 35 mEq、K+ 20 mEq、Cl- 35 mEq、L-乳酸20 mEq。浸透圧比は生理食塩液に対して約1、pH 5.0〜6.5。効能・効果は経口摂取不能又は不十分な場合の水分・電解質の補給・維持。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Intravenous fluid therapy in adults in hospital (NG29, formerly CG174) — Recommendations",
+      "url": "https://www.nice.org.uk/guidance/cg174/chapter/recommendations",
+      "publisher": "National Institute for Health and Care Excellence (NICE)",
+      "kind": "guideline",
+      "points": "成人の維持輸液の目安：水分25〜30 mL/kg/日、ナトリウム・カリウム・塩化物イオン各約1 mmol/kg/日、ブドウ糖約50〜100 g/日。輸液処方の5つの観点（蘇生・維持・喪失補填・再分布・再評価）。塩化物イオン濃度が120 mmol/Lを超える輸液では血清塩化物イオン濃度を毎日監視すること。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Clinical Practice Guideline: Maintenance Intravenous Fluids in Children (Pediatrics 2018;142(6):e20183083)",
+      "url": "https://doi.org/10.1542/peds.2018-3083",
+      "publisher": "American Academy of Pediatrics (AAP)",
+      "kind": "guideline",
+      "points": "米国小児科学会の維持輸液ガイドライン。生後28日から18歳の維持輸液を要する患者には、適切な塩化カリウムとブドウ糖を含む等張液を用いることが強く推奨される（エビデンスの質A、推奨の強さ：強い）。低張液による低ナトリウム血症のリスク低減が目的。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Table 4: Units and symbols — equivalent weight = molecular weight/valence",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3008667/table/T4/",
+      "publisher": "PubMed Central (PMC3008667)",
+      "kind": "primary",
+      "points": "当量の定義：当量＝分子量／価数。1当量は9.65×10^4 Cの電荷を運ぶ。単位・記号の表。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Fundamentals of Pharmacy Calculations — Equivalents and milliequivalents",
+      "url": "https://oercommons.org/courseware/lesson/115797/student/?section=24",
+      "publisher": "OER Commons — Fundamentals of Pharmacy Calculations (open textbook)",
+      "kind": "primary",
+      "points": "ミリ当量＝ミリモル×価数。1価のイオンでは1 mmol = 1 mEq、2価のイオンでは1 mmol = 2 mEq。塩化ナトリウム1 mmolは58 mgで、ナトリウムイオン1 mEq（23 mg）と塩化物イオン1 mEq（35.45 mg）を供給する。塩化ナトリウム1 gは17.1 mEq/gに相当する。"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; 2026-12-19)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

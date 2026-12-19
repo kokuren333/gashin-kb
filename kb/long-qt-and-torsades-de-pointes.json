@@ -1,0 +1,568 @@
+{
+  "conceptId": "long-qt-and-torsades-de-pointes",
+  "nameJa": "QT延長症候群・トルサード・ド・ポアント",
+  "nameEn": "Long QT syndrome and torsades de pointes",
+  "questionIds": [
+    "medical-111-I-069",
+    "medical-113-D-034",
+    "medical-117-A-071"
+  ],
+  "sections": [
+    {
+      "type": "definition_and_ecg",
+      "title": "定義と心電図所見",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "トルサード・ド・ポアントはQT延長を背景に生じる多形性心室頻拍で、QRS波形の振幅と軸が基線を中心にねじれるように周期的に変化するのが特徴である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "QT間隔はQRS開始からT波終了までで、心拍数で補正したQTcは男性450ms以上、女性460ms以上で延長とされる。QTcが500msを超えるとトルサードのリスクは2〜3倍に上昇する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "トルサードの発作は短-長-短のRR間隔の並びの後に、T波頂点付近に重なる心室期外収縮で始まることが多く、発作の最初の数拍は徐々に加速するウォームアップ現象を示す。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "トルサードはしばしば自然停止するが、持続すれば失神や脈拍消失を来し、心室細動へ移行して突然死に至ることがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "QT延長の前兆として、休止後に著明になるQT延長とT-U波の変形、T波の平坦化・二峰化・著明なU波、巨視的T波交互脈があり、認めれば原因薬の中止とマグネシウム投与で心停止を防ぎうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態生理：IKr阻害と早期後脱分極",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "心室再分極は主に外向きカリウム電流（急速成分IKrと緩徐成分IKs）で決まり、QT延長薬の多くはKCNH2遺伝子がコードするhERGカリウムチャネルを介するIKrを阻害して活動電位を延長させる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "活動電位の延長により再分極の第2相・第3相に早期後脱分極が生じ、閾値に達すると期外収縮を誘発する。長い休止の後に早期後脱分極は増大しやすい。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "心筋層間の再分極のばらつき（貫壁性再分極分散）の増大がリエントリーの基質となり、トルサードの開始と維持に関与する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "先天性QT延長症候群では、カリウムチャネル機能低下による外向き電流の減少、またはナトリウムチャネル機能亢進による持続性内向きナトリウム電流の増加が、同じく活動電位延長と早期後脱分極を来す。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "acquired_causes",
+      "title": "後天性QT延長：原因薬剤と電解質異常",
+      "statements": [
+        {
+          "id": "C10",
+          "text": "後天性QT延長の最も多い原因は薬剤で、抗不整脈薬（Ia群・III群）、マクロライド系・フルオロキノロン系抗菌薬、抗精神病薬、三環系抗うつ薬、制吐薬（オンダンセトロンなど）、アゾール系抗真菌薬などが挙げられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "複数のQT延長薬の併用や、シトクロムP450（特にCYP3A4）を阻害する薬剤との併用は、QT延長薬の血中濃度を上昇させてトルサードのリスクを高める。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "低カリウム血症、低マグネシウム血症、低カルシウム血症はいずれもQTを延長させる。低カリウム血症はIKrを減弱させて薬剤によるIKr阻害を増強する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "サイアザイド系利尿薬やループ利尿薬はカリウムとマグネシウムの尿中排泄を増やして低カリウム血症・低マグネシウム血症を来し、間接的にQT延長とトルサードのリスクを高める。ループ利尿薬の投与は低カリウム血症を悪化させるため、トルサード発症時の対応として適切でない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "甘草（グリチルリチン）は腎の11β-ヒドロキシステロイド脱水素酵素2型を阻害してコルチゾールによるミネラルコルチコイド受容体刺激を増やし、偽性アルドステロン症（高血圧・低カリウム血症・代謝性アルカローシス）を来してQT延長とトルサードを引き起こすことがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "後天性トルサードの危険因子には高齢、女性、低カリウム血症、低マグネシウム血症、徐脈や長い休止、構造的心疾患、心不全、腎・肝機能障害、利尿薬使用があり、複数の因子が重なると再分極予備能が低下して感受性が著しく高まる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "congenital_lqts",
+      "title": "先天性QT延長症候群：遺伝子・誘因・診断",
+      "statements": [
+        {
+          "id": "C16",
+          "text": "先天性QT延長症候群の有病率は約2,000〜2,500人に1人で、多くは常染色体優性遺伝（従来Romano-Ward症候群と呼ばれたもの）である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "原因遺伝子の大半はKCNQ1（LQT1）、KCNH2（LQT2）、SCN5A（LQT3）の3遺伝子で、遺伝学的に診断された症例の約90%を占める。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "LQT1は運動（特に水泳）で、LQT2は情動ストレスや突然の聴覚刺激で、LQT3は安静時や睡眠中に発作が起こりやすい。T波形もLQT1で幅広く、LQT2で低く小さく、LQT3でSTが長く平坦でT波が遅れて始まる傾向がある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "Jervell and Lange-Nielsen症候群はKCNQ1またはKCNE1の両アレル変異による常染色体劣性遺伝で、先天性感音難聴を伴い、QTcはしばしば500msを超えて重症である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "2022年ESCガイドラインでは、繰り返しの12誘導心電図でQTc 480ms以上、またはSchwartz診断スコア3.5以上、または病原性遺伝子変異の確認のいずれかで先天性QT延長症候群と診断する。QTcが正常の遺伝子保有者もいるため、正常QTcは診断を除外しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "acute_management",
+      "title": "トルサードの急性期治療",
+      "statements": [
+        {
+          "id": "C21",
+          "text": "2017年AHA/ACC/HRSガイドラインおよび2022年ESCガイドラインは、トルサードに対する静注マグネシウムをクラスIの推奨としており、血清マグネシウム値が正常でも有効である。成人の典型量は硫酸マグネシウム2g静注で、再発時は繰り返し投与する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "マグネシウムはQT間隔を短縮しなくても早期後脱分極を抑制してトルサードを終止させ、再発を予防する。無脈性トルサードではまず非同期除細動と心肺蘇生を行い、血行動態不安定な場合も直ちに電気的除細動を行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "原因となるQT延長薬はすべて中止し、血清カリウムは4.5〜5.0 mmol/Lの高めの正常範囲に維持し、マグネシウムとカルシウムも補正する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "後天性QT延長による再発性トルサードはしばしば休止・徐脈依存性で、マグネシウムと電解質補正でも再発する場合は心拍数を上げる。経静脈的一時ペーシング（90〜110/分）またはイソプロテレノール持続静注が用いられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "イソプロテレノールなどの交感神経刺激は先天性QT延長症候群では避けるべきで、先天性例ではβ遮断が治療の中心となる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "QTをさらに延長させる抗不整脈薬（Ia群・III群など）はトルサードの治療に用いてはならず、トルサードを悪化させる。ヘパリンやジゴキシンはトルサードの治療薬ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "congenital_longterm",
+      "title": "先天性QT延長症候群の長期管理と予防",
+      "statements": [
+        {
+          "id": "C27",
+          "text": "2022年ESCガイドラインは、QT延長のある先天性QT延長症候群患者全例に、非選択的β遮断薬（ナドロールまたはプロプラノロール）の投与をクラスIで推奨している。β遮断薬は発作の再発予防の中心である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "LQT3ではナトリウムチャネル遮断薬メキシレチンがQT短縮と発作予防に用いられ、2022年ESCガイドラインでクラスIの推奨となっている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "心停止の既往がある患者にはβ遮断薬に加えて植込み型除細動器がクラスIで推奨され、β遮断薬下での再発例や植込み型除細動器が困難な例では左心臓交感神経切除術が検討される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "全例でQT延長薬（CredibleMedsのQTdrugsリストを参照）と低カリウム・低マグネシウム・低カルシウムを避け、遺伝子型特異的な誘因（LQT1の激しい水泳、LQT2の大きな音）を避ける。家族スクリーニングと遺伝カウンセリングも行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5",
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnostic_approach",
+      "title": "診断アプローチと失神の鑑別",
+      "statements": [
+        {
+          "id": "C31",
+          "text": "動悸とほぼ同時に起こる数秒間の反復性失神で、モニター心電図に多形性心室頻拍が確認された場合、失神の原因は不整脈であり、脳波や頭部CT、起立試験、血糖測定より先に不整脈の原因検索を行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "反復性失神と多形性心室頻拍を認め、サイアザイド系利尿薬・甘草含有漢方薬・刺激性下剤・三環系または四環系抗うつ薬などの内服がある場合、まず血清カリウム測定を行い、低カリウム血症の有無を確認する。低カリウム血症は最も是正可能なトルサードの誘因である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC9",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "先天性QT延長症候群を疑う場合は、若年からの心電図異常、運動・情動・聴覚刺激による失神、若年突然死や失神の家族歴、先天性難聴を聴取し、繰り返しの12誘導心電図、薬歴、電解質、遺伝学的検査で評価する。てんかんと誤診されやすいが、失神前の動悸と心電図所見が鑑別の鍵になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5",
+            "SRC6"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "先天性QT延長症候群は遺伝子変異による生涯にわたる再分極異常で、β遮断薬による長期予防が中心となり、QT延長薬と電解質異常の回避が一生必要である。後天性QT延長は薬剤や電解質異常が原因で、原因除去と電解質補正によりQTは正常化しうる。ただしQT延長薬は潜在する先天性QT延長症候群を顕在化させることがあり、両者は重なりうる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ],
+      "topic": "先天性QT延長症候群 vs 後天性QT延長"
+    },
+    {
+      "points": "トルサードはQT延長を背景に生じる多形性心室頻拍で、QRSが基線を中心にねじれるのが特徴である。QT延長を伴わない多形性心室頻拍は急性心筋虚血で起こることが多く、QTは著明に延長しない。両者の治療は異なり、トルサードではマグネシウムと原因除去が中心で、虚血性多形性心室頻拍では虚血の治療と除細動が中心になる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "トルサード vs QT延長を伴わない多形性心室頻拍（虚血性）"
+    },
+    {
+      "points": "単形性心室頻拍はQRS波形が一定で、多くは心筋梗塞後の瘢痕などの固定したリエントリー回路による。トルサードはQRSの振幅と軸が周期的に変化する多形性で、QT延長と早期後脱分極が基盤にある。単形性心室頻拍にはアミオダロンやプロカインアミドが用いられるが、トルサードではQT延長性抗不整脈薬は禁忌である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "トルサード vs 単形性心室頻拍"
+    },
+    {
+      "points": "トルサードはしばしば自然停止し、発作の末期には頻拍が減速する。心室細動は無秩序で自然停止せず、除細動なしには回復しない。トルサードが持続すれば心室細動へ移行しうるため、両者は連続した病態として捉えられるが、初期対応はトルサードではマグネシウムと原因除去、無脈性ではいずれも非同期除細動である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "トルサード vs 心室細動"
+    },
+    {
+      "points": "LQT1はKCNQ1変異によるIKs減少で、運動（特に水泳）で発作が起こりやすく、T波は幅広い。LQT2はKCNH2変異によるIKr減少で、情動ストレスや突然の聴覚刺激が誘因となり、T波は低く小さい。LQT3はSCN5A変異による持続性ナトリウム電流の増加で、安静時や睡眠中に発作が起こりやすく、STが長く平坦でT波が遅れて始まる。LQT3にはメキシレチンが有効である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ],
+      "topic": "LQT1 vs LQT2 vs LQT3"
+    },
+    {
+      "points": "Romano-Ward症候群は常染色体優性遺伝で聴力は正常であり、先天性QT延長症候群の大多数を占める。Jervell and Lange-Nielsen症候群はKCNQ1またはKCNE1の両アレル変異による常染色体劣性遺伝で、先天性感音難聴を伴い、QTcはしばしば500msを超えて重症である。難聴の有無が両者の鑑別の手がかりになる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5",
+        "SRC6"
+      ],
+      "topic": "Romano-Ward症候群 vs Jervell and Lange-Nielsen症候群"
+    },
+    {
+      "points": "QT延長症候群は再分極の遅延で、トルサードのリスクが高い。QT短縮症候群はQTcが短く（一般に390ms以下）、心房細動や心室細動のリスクが高い別のチャネル病である。両者はQT間隔の異常という点では対照的で、治療も異なり、QT短縮症候群ではキニジンなどが用いられる。",
+      "sourceIds": [
+        "SRC5",
+        "SRC10"
+      ],
+      "topic": "QT延長症候群 vs QT短縮症候群"
+    },
+    {
+      "points": "低カリウム血症はIKrを減弱させて薬剤によるIKr阻害を増強し、T-U波の変形とトルサードを来す。低カルシウム血症は主にST部分（ plateau相）を延長させてQTを延長させるが、トルサードとの関連は低カリウム血症ほど強くない。両者ともQT延長薬と合わさるとリスクが高まるため、いずれも補正する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC10"
+      ],
+      "topic": "低カリウム血症性QT延長 vs 低カルシウム血症性QT延長"
+    },
+    {
+      "points": "トルサードによる失神は動悸とほぼ同時に起こり、数秒間で回復し、後遺症を残さないことが多い。てんかん発作による意識消失は前兆や強直間代性けいれん、咬舌、失禁、発作後のもうろう状態を伴うことが多い。心電図モニターで失神に一致する多形性心室頻拍が確認されれば不整脈性失神であり、脳波検査より不整脈の原因検索が優先される。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "トルサードによる失神 vs てんかん発作"
+    },
+    {
+      "points": "起立性低血圧による失神は起立直後に起こり、血圧低下とともに徐々に意識が遠のく。トルサードによる失神は動悸とほぼ同時に突然起こり、臥位でも起こる。起立試験は起立性低血圧の検索に有用だが、モニターで多形性心室頻拍が確認されている場合は不整脈の原因検索が優先される。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC10"
+      ],
+      "topic": "トルサードによる失神 vs 起立性低血圧による失神"
+    },
+    {
+      "points": "マグネシウムは早期後脱分極を抑制してトルサードを終止させ、血清マグネシウム値が正常でも有効である。アミオダロンやプロカインアミドなどのQT延長性抗不整脈薬はQTをさらに延長させてトルサードを悪化させるため、トルサードの治療には用いない。単形性心室頻拍とトルサードで抗不整脈薬の選択が正反対になる点に注意する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC7"
+      ],
+      "topic": "マグネシウム vs QT延長性抗不整脈薬（アミオダロン・プロカインアミド）"
+    },
+    {
+      "points": "後天性トルサードが休止・徐脈依存性の場合は、心拍数を上げること（経静脈的一時ペーシング90〜110/分、またはイソプロテレノール持続静注）で再発を抑制する。先天性QT延長症候群では交感神経刺激が発作を誘発するため、イソプロテレノールは避けてβ遮断薬を用いる。同じトルサードでも先天性か後天性かで交感神経刺激への対応が正反対になる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC10"
+      ],
+      "topic": "イソプロテレノール・ペーシング（後天性） vs β遮断薬（先天性）"
+    },
+    {
+      "points": "アミオダロンはQTを著明に延長させるが、ナトリウム電流やL型カルシウム電流も遮断して早期後脱分極を抑制し、再分極を均一化するため、トルサードはまれである。ソタロールやドフェチリドなどの純粋なIKr遮断薬はQT延長とともにトルサードのリスクが高い。QT延長の程度だけではトルサードのリスクは決まらず、再分極の不均一性も関与する。",
+      "sourceIds": [
+        "SRC2",
+        "SRC7"
+      ],
+      "topic": "アミオダロンによるQT延長 vs 高リスクQT延長薬（ソタロール・ドフェチリド）"
+    },
+    {
+      "points": "Brugada症候群は右側胸部誘導のcoved型ST上昇と右脚ブロック様波形を特徴とするナトリウムチャネル病で、発熱や徐脈、ナトリウムチャネル遮断薬で顕在化し、夜間・安静時に心室細動を起こす。QT延長症候群はQTc延長とトルサードが特徴で、誘因や心電図所見が異なる。両者とも若年突然死の原因となるチャネル病であり、家族スクリーニングが重要である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC7",
+        "SRC10"
+      ],
+      "topic": "Brugada症候群 vs QT延長症候群"
+    },
+    {
+      "points": "カテコラミン誘発性多形性心室頻拍は運動や情動で誘発される双方向性心室頻拍で、安静時心電図のQTcは正常である。QT延長症候群は安静時QTcが延長し、トルサードを起こす。両者とも運動時の失神を来すが、QTcの所見と頻拍の波形（双方向性かトルサードか）が異なり、治療もカテコラミン誘発性多形性心室頻拍ではβ遮断薬とフレカイニドが中心となる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4",
+        "SRC10"
+      ],
+      "topic": "カテコラミン誘発性多形性心室頻拍 vs QT延長症候群"
+    }
+  ],
+  "eraConsiderations": [
+    "トルサードの名称は1966年にDessertenneが提唱し、QT延長を背景とする多形性心室頻拍として概念が確立した。第111回（2017年）・第113回（2019年）・第117回（2023年）のいずれの時点でも、トルサードの心電図診断とマグネシウムによる治療は確立した概念である。",
+    "先天性QT延長症候群の原因遺伝子は1995年にKCNQ1、KCNH2、SCN5Aが同定され、チャネル病としての理解が進んだ。2009年のSchwartzらによる診断スコアと、2022年ESCガイドラインの診断基準（QTc 480ms以上、Schwartzスコア3.5以上、病原性遺伝子変異）が現在の診断の骨格である。",
+    "2010年のAHA/ACCFによる院内トルサード予防の科学声明、2017年のAHA/ACC/HRS心室性不整脈ガイドライン、2022年のESC心室性不整脈ガイドラインと、ガイドラインは段階的に整備された。第111回（2017年）は2017年ガイドライン公表の年、第117回（2023年）はESC 2022ガイドライン公表後の出題である。",
+    "QT延長薬の情報はCredibleMedsのQTdrugsリストとして動的に更新されており、薬剤のリスク分類は新しいエビデンスで変わりうる。診療では最新のリストを確認することが推奨される。",
+    "甘草による偽性アルドステロン症とトルサードは症例報告として蓄積されてきた知見で、日本の漢方薬に甘草が広く含まれることから、薬歴聴取では漢方薬・サプリメント・健康食品まで確認することが重要である。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Torsade de Pointes",
+      "url": "https://www.statpearls.com/point-of-care/30274",
+      "publisher": "StatPearls (NCBI Bookshelf)",
+      "kind": "review",
+      "points": "トルサード総説。定義（QT延長を背景とする多形性心室頻拍、QRSのねじれ）、QTc 500ms超でリスク2〜3倍、原因薬剤群（Ia・III群抗不整脈薬、マクロライド、フルオロキノロン、抗精神病薬、三環系抗うつ薬、オンダンセトロン、アゾール系）、CYP阻害による血中濃度上昇、危険因子（高齢、女性、低K、低Mg、徐脈・休止、構造的心疾患、利尿薬）、IKr阻害と早期後脱分極の機序、先天性QT延長症候群の遺伝子（KCNQ1・KCNH2・SCN5Aが約90%、Romano-WardとJervell and Lange-Nielsen症候群）、有病率1/2000〜2500人、治療（硫酸マグネシウム2g静注が第一選択で血清Mg正常でも有効、K 4.5〜5.0 mmol/L維持、無脈性は非同期除細動、休止依存性はペーシング90〜110/分またはイソプロテレノール、先天性例ではイソプロテレノール回避、β遮断薬・メキシレチン・ICD・左心臓交感神経切除術）。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Prevention of Torsade de Pointes in Hospital Settings",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3056123/",
+      "publisher": "American Heart Association / American College of Cardiology Foundation (Circulation 2010;121:1047-1060)",
+      "kind": "guideline",
+      "points": "AHA/ACCF科学声明。トルサードの用語はDessertenne 1966年、短-長-短配列とR-on-Tによる開始、ウォームアップ現象、自然停止と心室細動への移行、QTc 500ms超でリスク2〜3倍、T-U波変形・T波交互脈などの前兆、IKr阻害と早期後脱分極・貫壁性再分極分散の機序、QT延長薬の中止と電解質補正、マグネシウム投与の推奨。"
+    },
+    {
+      "id": "SRC3",
+      "title": "2017 AHA/ACC/HRS Guideline for Management of Patients With Ventricular Arrhythmias and the Prevention of Sudden Cardiac Death",
+      "url": "https://professional.heart.org/en/science-news/2017-guideline-for-management-of-patients-with-ventricular-arrhythmias-and-the-prevention-of-scd/top-things-to-know",
+      "publisher": "American Heart Association / American College of Cardiology / Heart Rhythm Society",
+      "kind": "guideline",
+      "points": "2017年AHA/ACC/HRS心室性不整脈・突然死予防ガイドライン。トルサードに対する静注マグネシウムはクラスI推奨、先天性QT延長症候群へのβ遮断薬（ナドロール・プロプラノロール）、LQT3へのメキシレチン追加、ハイリスク・再発例への左心臓交感神経切除術またはICD。"
+    },
+    {
+      "id": "SRC4",
+      "title": "2022 ESC Guidelines for Ventricular Arrhythmias: Key Points",
+      "url": "https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2022/09/02/14/23/2022-esc-guidelines-for-vas-esc-2022",
+      "publisher": "European Society of Cardiology (ACC Ten Points to Remember, Eur Heart J 2022; doi:10.1093/eurheartj/ehac262)",
+      "kind": "guideline",
+      "points": "2022年ESC心室性不整脈・突然死予防ガイドラインの要点。先天性QT延長症候群では遺伝学的検査とカウンセリングが推奨され、QT延長のある患者への非選択的β遮断薬（ナドロールまたはプロプラノロール）が推奨される。ECGpediaによる同ガイドラインの先天性QT延長症候群の診断基準（QTc 480ms以上、Schwartzスコア3.5超、病原性遺伝子変異）と治療推奨（β遮断薬クラスI、LQT3へのメキシレチンクラスI、心停止後のICDクラスI、左心臓交感神経切除術クラスI）も併せて確認した。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Long QT syndrome ECG: LQTS types, QTc and drug-induced long QT",
+      "url": "https://en.ecgpedia.org/wiki/Lqts",
+      "publisher": "ECGpedia",
+      "kind": "reference",
+      "points": "先天性QT延長症候群のECG総説。QTcの基準（男性450ms以上、女性460ms以上、500ms超でトルサードリスク2〜3倍）、QT測定のタンジェント法（II誘導またはV5）、2022年ESC診断基準とSchwartzスコアの内訳、LQT1〜LQT3の遺伝子・T波形・誘因（LQT1は運動・水泳、LQT2は情動・聴覚刺激、LQT3は安静・睡眠時）、有病率約1/2500人、治療（QT延長薬回避、β遮断薬、LQT3にメキシレチン、ICD、左心臓交感神経切除術）、正常QTcは診断を除外しないこと。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Long QT Syndrome",
+      "url": "https://emedicine.medscape.com/article/157826-print",
+      "publisher": "Medscape eMedicine",
+      "kind": "review",
+      "points": "先天性QT延長症候群の総説。β遮断薬が第一選択薬（ナドロールが望ましく1〜1.5 mg/kg/日）、左胸頸部星状神経節切除術とICD、回避すべき薬剤群（QT延長薬、カリウム喪失薬として利尿薬など）、低カリウム血症・低カルシウム血症とループ利尿薬がQTc延長リスクであること、Romano-Ward症候群とJervell and Lange-Nielsen症候群の遺伝形式、LQT1〜LQT3の遺伝子と頻度。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Drug-Induced Arrhythmias: A Scientific Statement From the American Heart Association",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32929996/",
+      "publisher": "American Heart Association (Circulation 2020;142:e214-e233)",
+      "kind": "guideline",
+      "points": "AHA薬剤性不整脈に関する科学声明。多数の薬剤がQT延長とトルサードを起こしうること（抗不整脈薬、抗菌薬、向精神薬、メトトレキサートなど200超の薬剤）、管理は原因薬の中止と危険因子の是正が中心であること。"
+    },
+    {
+      "id": "SRC8",
+      "title": "QTdrugs List and List of Drugs to Avoid in Congenital Long QT Syndrome",
+      "url": "https://crediblemeds.org/blog/april-2024-changes-qtdrugs-list-and-list-drugs-avoid-clqts",
+      "publisher": "CredibleMeds / AZCERT",
+      "kind": "official",
+      "points": "CredibleMeds（AZCERT）のQTdrugsリスト。QT延長とトルサードのリスクに基づく薬剤分類（Known Risk / Possible Risk / Conditional Risk）と、先天性QT延長症候群の患者が避けるべき薬剤のリスト。リストは新しいエビデンスに応じて動的に更新される。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Close Call From a Sweet Twist: A Case of Licorice-Induced Torsades De Pointes",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9949741/",
+      "publisher": "Cureus (PMC)",
+      "kind": "journal",
+      "points": "甘草によるトルサードの症例報告。グリチルリチンが腎11β-ヒドロキシステロイド脱水素酵素2型を阻害して偽性アルドステロン症（高血圧、低カリウム血症、代謝性アルカローシス、レニン・アルドステロン低値）を来し、重症低カリウム血症とQT延長からトルサードを発症した。甘草含有食品の過剰摂取が原因で、カリウム補正と甘草中止でQTは正常化した。"
+    },
+    {
+      "id": "SRC10",
+      "title": "QT prolongation",
+      "url": "https://wikem.org/wiki/Long_QT_syndrome",
+      "publisher": "WikEM",
+      "kind": "reference",
+      "points": "QT延長の臨床要約。QT延長薬の一覧（抗不整脈薬、抗菌薬、抗うつ薬、制吐薬、抗真菌薬、抗精神病薬、メトトレキサート、利尿薬としてインダパミドなど）、低カリウム血症の三徴（QT延長、ST低下、心室期外収縮）、休止依存性（薬剤性、電解質異常、重症徐脈・房室ブロック）とアドレナリン依存性（先天性）の分類、治療（不安定・持続性は非同期除細動、安定例は原因治療・心拍数上昇・硫酸マグネシウム静注、アドレナリン依存性はβ遮断薬）。"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research 2026-12-19)",
+  "researchedAt": "2026-12-19T02:14:00+09:00",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

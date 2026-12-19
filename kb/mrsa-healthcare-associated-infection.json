@@ -1,0 +1,517 @@
+{
+  "conceptId": "mrsa-healthcare-associated-infection",
+  "nameJa": "MRSA医療関連感染症",
+  "nameEn": "MRSA Healthcare-Associated Infection",
+  "questionIds": [
+    "medical-120-F-031"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・病原体",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "MRSAはメチシリン耐性黄色ブドウ球菌で、SCCmecにコードされるmecAまたはmecC遺伝子が産生するPBP2aにより、β-ラクタム系抗菌薬への親和性が低下して耐性を示す。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "黄色ブドウ球菌はグラム陽性球菌でブドウ状に配列し、カタラーゼ陽性である。成人の約3人に1人が皮膚や鼻腔に黄色ブドウ球菌を保菌しているが、多くは無症状である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "MRSA感染症は医療関連（HA-MRSA）と市中発症（CA-MRSA）に分けられ、臨床像・分子生物学的背景・抗菌薬感受性・治療が異なる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "MRSAの耐性判定はCLSI基準で、オキサシリンMIC 4µg/mL以上またはセフォキシチンに対する耐性で定義される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "疫学・感染経路",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "MRSAは感染した創傷や皮膚との直接接触、および汚染した医療従事者の手を介して患者から患者へ伝播する。汚染した表面や器具を介した間接接触でも伝播する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "医療関連病原体が一人の患者から別の患者へ医療従事者の手を介して伝播するには、患者皮膚や周囲環境への菌の存在、手への移行、手上での生存、不十分な手指衛生、汚染した手による次の患者への接触という5段階が連なる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "MRSAは表面で数時間から数日、場合によっては数週間生存しうるため、ベッド柵・ドアノブ・血圧計などの高頻度接触部位が伝播の媒介となりうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "MRSA感染の危険因子は長期入院、ICU入室、最近の入院や抗菌薬使用、MRSA保菌、侵襲的手技、透析、老人ホーム入所、開放創である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態生理",
+      "statements": [
+        {
+          "id": "C9",
+          "text": "黄色ブドウ球菌は皮膚の常在菌として定着し、皮膚のバリア破綻や異物・デバイスを介して組織に侵入し、局所感染から血流感染へ進展しうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "MRSAの病原性は細胞壁構造・毒素・酵素などの病原因子により、皮膚軟部組織から骨・関節・心内膜・肺・中枢神経まで多臓器の感染症を起こしうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "MRSA感染症は治療せず放置すると肺炎・血流感染症・手術部位感染症・敗血症を起こし、死に至ることもある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical-features",
+      "title": "臨床症状",
+      "statements": [
+        {
+          "id": "C12",
+          "text": "MRSA感染症で最も多いのは皮膚および軟部組織感染症で、発赤・腫脹・疼痛・熱感を伴う膿を伴う病変として現れ、しばしば発熱を伴う。皮膚所見だけではMRSAかどうかは判別できない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "MRSAは皮膚軟部組織感染症のほか、菌血症・感染性心内膜炎・肺炎・骨髄炎・髄膜炎・肺膿瘍・膿胸などの侵襲性感染症を起こしうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "MRSA皮膚感染症はしばしばクモの咬傷と誤認されるが、実際にクモを見ていない限り咬傷である可能性は低い。破れた皮膚（擦過傷や切創）がMRSA感染の好発部位である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "MRSA感染症は入院期間の延長・死亡率の上昇・医療費の増加と関連する代表的な医療関連感染症の一つである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "検査・診断",
+      "statements": [
+        {
+          "id": "C16",
+          "text": "MRSAの診断は臨床検体の培養で黄色ブドウ球菌を分離し、オキサシリンまたはセフォキシチンに対する耐性を確認することで行う。グラム染色でブドウ状の球菌を認めることは黄色ブドウ球菌を示唆する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "MRSAのDNA PCRは培養が不確定な場合の最も感度の高い検査で、鼻腔PCRはMRSA保菌の除外にしばしば用いられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "MRSA菌血症では初回陽性培養の2～4日後にフォローアップ血液培養を行い、菌血症の消失を確認することが推奨される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "MRSA感染が疑われる場合、医療従事者が臨床検体を検査室に送り、原因菌がMRSAかどうかを判定する。皮膚所見のみでは診断できない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C20",
+          "text": "すべてのMRSA感染症の管理には、感染源の同定・除去・ドレナージ（膿瘍の切開排膿、中心静脈カテーテルの抜去、骨髄炎のデブリードマンなど）を含めるべきである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "単純な膿瘍や癤では切開排膿のみで十分なことが多く、抗菌薬は不要な場合がある。重症・広範・急速進行例や全身症状を伴う例では抗菌薬を追加する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "重症MRSA感染症の第一選択薬はバンコマイシンで、成人の用量は15～20mg/kgを8～12時間ごとに投与する。2020年の改訂コンセンサスではAUC/MIC比400～600を目標とし、トラフ濃度のみによるモニタリングは推奨されなくなった。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "非複雑性MRSA菌血症の治療期間は2週間、複雑性菌血症や感染性心内膜炎では4～6週間が推奨される。バンコマイシン以外の選択肢としてダプトマイシンやリネゾリドがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prevention-public-health",
+      "title": "予防・公衆衛生",
+      "statements": [
+        {
+          "id": "C24",
+          "text": "手指衛生は医療関連感染症を防ぐ最も効果的な単一の対策で、WHOの5モーメント（患者接触前・清潔操作前・体液曝露後・患者接触後・患者周囲接触後）に実施する。手袋は手指衛生の代わりにならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "MRSAの伝播防止には、手指衛生の遵守率向上がMRSA伝播の減少と関連し、接触予防策として個室またはコホーティング、手袋・ガウンの着用、器具の専用化・共有器具の使用前清拭が行われる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "日本ではMRSA感染症は感染症法上の5類定点把握対象疾患で、基幹定点医療機関（全国約500定点）の医師が月単位で届出る。保菌しているだけの者は届出対象外である。2024年の報告は15,744例で、定点当たり32.8であった。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "MRSA保菌の除菌（ムピロシン鼻腔内塗布とクロルヘキシジン清拭など）は選択的に行われる[?]。除菌の適応と方法は施設の方針と患者背景により異なる[?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pitfalls",
+      "title": "鑑別・誤りやすい点",
+      "statements": [
+        {
+          "id": "C28",
+          "text": "破傷風は土壌中のClostridium tetaniの芽胞が創傷から侵入して発症し、ヒトからヒトへの感染はない。予防はワクチン接種と創傷管理であり、手指衛生による伝播防止の対象ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "C型肝炎は血液媒介性で、注射器具の共有が現在の主な感染経路であり、握手・抱擁・食器の共有・咳やくしゃみなどの日常的接触では感染しない。医療現場での曝露は針刺し事故や粘膜曝露による。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "プリオン病（クロイツフェルト・ヤコブ病）の約85%は孤発性で、医原性は汚染手術器具・硬膜移植片・角膜移植・死体由来成長ホルモンなど特殊な経路に限られる。日常的な手の接触では感染しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC12"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "MRSAはメチシリン（および他のβ-ラクタム系抗菌薬）に耐性の黄色ブドウ球菌で、mecAまたはmecC遺伝子がコードするPBP2aによりβ-ラクタムへの親和性が低下している。MSSAはメチシリン感受性で、β-ラクタム系抗菌薬が第一選択となる。見た目や培養のコロニー形態だけでは区別できず、オキサシリンまたはセフォキシチンに対する感受性試験で判定する。",
+      "sourceIds": [
+        "SRC5"
+      ],
+      "topic": "MRSA vs MSSA（メチシリン感受性黄色ブドウ球菌）"
+    },
+    {
+      "points": "HA-MRSAは長期入院・ICU入室・最近の入院や抗菌薬使用・侵襲的デバイス・透析・老人ホーム入所など医療曝露に関連し、多剤耐性で侵襲性感染症を起こしやすい。CA-MRSAは医療曝露のない市中発症で、皮膚軟部組織感染症が多く、感受性パターンや分子生物学的背景が異なる。両者の区別は臨床像・感受性・疫学的背景を総合して行う。",
+      "sourceIds": [
+        "SRC5"
+      ],
+      "topic": "HA-MRSA vs CA-MRSA"
+    },
+    {
+      "points": "保菌はMRSAが皮膚や鼻腔に定着しているが感染症状がない状態で、感染症法上のMRSA感染症の届出対象にはならない。感染症はMRSAが組織に侵入して発症した状態で、皮膚軟部組織感染症・菌血症・肺炎などを起こす。保菌者も他者への伝播源となりうるため、保菌の有無にかかわらず手指衛生と接触予防策が重要である。",
+      "sourceIds": [
+        "SRC5",
+        "SRC8"
+      ],
+      "topic": "MRSA保菌 vs MRSA感染症"
+    },
+    {
+      "points": "接触感染は汚染した手・皮膚・器具や環境表面を介して伝播し、MRSA・VRE・C. difficileなどが代表で、対策は手指衛生と接触予防策（手袋・ガウン・個室）である。飛沫感染は咳や会話の飛沫が短距離で粘膜に到達するもので、サージカルマスクを用いる。空気感染は飛沫核が長時間空気中を漂うもので、N95マスクと陰圧個室が必要である。感染経路を誤ると予防策が的外れになる。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4"
+      ],
+      "topic": "接触感染 vs 飛沫感染 vs 空気感染"
+    },
+    {
+      "points": "MRSAとVREはいずれも多剤耐性菌で接触感染により伝播し、手指衛生と接触予防策（手袋・ガウン・個室・専用器具）が共通の対策である。違いは菌種と治療薬で、MRSAにはバンコマイシンなどが、VREにはリネゾリドやダプトマイシンなどが用いられる。両者とも環境表面で生存しうるため、環境清掃も対策に含まれる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "MRSA vs VRE（バンコマイシン耐性腸球菌）"
+    },
+    {
+      "points": "アルコール擦式手指消毒はMRSAを含む多くの病原体に有効で、WHOの5モーメントの基本手段である。石けんと流水による手洗いは、手が目に見えて汚れている場合や芽胞形成菌（C. difficileなど）への曝露時に必要である。MRSA自体はアルコール消毒で除去できるため、MRSA対策では擦式消毒が中心でよい。手袋は手指衛生の代わりにならない。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "手指衛生：アルコール擦式消毒 vs 石けんによる手洗い"
+    },
+    {
+      "points": "破傷風は土壌中のClostridium tetaniの芽胞が創傷から侵入して発症し、ヒトからヒトへの感染はない。MRSAは医療従事者の汚染した手を介して患者から患者へ伝播する接触感染症である。破傷風の予防はワクチンと創傷管理、MRSAの予防は手指衛生と接触予防策と、対策の軸がまったく異なる。",
+      "sourceIds": [
+        "SRC9",
+        "SRC4"
+      ],
+      "topic": "MRSA vs 破傷風"
+    },
+    {
+      "points": "C型肝炎は血液媒介性ウイルス感染症で、注射器具の共有や針刺し事故などが主経路であり、握手・抱擁・食器の共有などの日常的接触では感染しない。MRSAは汚染した手や環境表面を介する接触感染で、日常的な手の接触そのものが伝播経路となる。両者とも医療現場で問題になるが、経路と予防策が異なる。",
+      "sourceIds": [
+        "SRC10",
+        "SRC2"
+      ],
+      "topic": "MRSA vs C型肝炎"
+    },
+    {
+      "points": "プリオン病（クロイツフェルト・ヤコブ病）の大部分は孤発性で、医原性は汚染手術器具・硬膜移植片・角膜移植・死体由来成長ホルモンなど特殊な経路に限られる。日常的な手の接触や空気感染では伝播しない。MRSAは医療従事者の手を介した日常的な接触で広がる点で対照的である。",
+      "sourceIds": [
+        "SRC12",
+        "SRC4"
+      ],
+      "topic": "MRSA vs プリオン病"
+    },
+    {
+      "points": "レジオネラ症は汚染された水のミストを吸入することで発症し、ヒトからヒトへの感染は原則ない。MRSAは汚染した手を介して患者間で伝播する。レジオネラ症の予防は給水設備の管理、MRSAの予防は手指衛生と接触予防策であり、感染経路の理解が対策を決める。",
+      "sourceIds": [
+        "SRC11",
+        "SRC2"
+      ],
+      "topic": "MRSA vs レジオネラ症"
+    },
+    {
+      "points": "2009年のコンセンサスではトラフ濃度15～20mg/LをAUCの代理指標としていたが、2020年の改訂コンセンサスではAUC/MIC比400～600を目標とし、トラフのみのモニタリングは推奨されなくなった。AUCガイド下では治療開始24～48時間以内の目標達成が求められ、腎毒性の軽減も期待される。日本の現場でもAUCガイド下の投与設計が広がっている。",
+      "sourceIds": [
+        "SRC7"
+      ],
+      "topic": "バンコマイシン：トラフモニタリング vs AUCガイドモニタリング"
+    },
+    {
+      "points": "単純な膿瘍や癤では切開排膿のみで十分なことが多く、抗菌薬は不要な場合がある。重症・広範・急速進行例や全身症状を伴う例では抗菌薬を追加する。いずれの場合も感染源の同定・除去・ドレナージが治療の基本であり、抗菌薬だけに頼らない。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "皮膚軟部組織感染症：切開排膿 vs 抗菌薬"
+    },
+    {
+      "points": "MRSA肺炎は市中肺炎の原因としてはまれで、主に医療関連肺炎や人工呼吸器関連肺炎、インフルエンザ後の二次性肺炎として問題になる。MRSAが疑われる肺炎ではバンコマイシンやリネゾリドが経験的治療の選択肢となる。市中肺炎の一般的な起因菌（肺炎球菌など）とは治療薬が異なるため、MRSAのリスク評価が重要である。",
+      "sourceIds": [
+        "SRC5",
+        "SRC6"
+      ],
+      "topic": "MRSA肺炎：市中肺炎 vs 医療関連肺炎"
+    },
+    {
+      "points": "標準予防策はすべての患者・すべての場面に適用される基本で、手指衛生・血液体液曝露に応じたPPE・安全な注射手技などを含む。接触予防策はMRSAなど接触感染する病原体が判明・疑われる場合に上乗せされる追加策で、入室時の手袋・ガウン着用、個室またはコホーティング、器具の専用化が加わる。接触予防策を実施しても標準予防策は省略できない。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "接触予防策 vs 標準予防策"
+    }
+  ],
+  "eraConsiderations": [
+    "2020年のバンコマイシン改訂コンセンサスで、重症MRSA感染症のモニタリングはトラフ濃度からAUC/MIC比400～600へ移行した。本問の正答（医療従事者の手を介した感染が多いのはMRSA）には影響しない。",
+    "日本の感染症法上のMRSA感染症は5類定点把握対象疾患で、2024年の報告は15,744例（定点当たり32.8）であり、2011～2021年の減少傾向の後に2022年以降は微増している。本問の正答には影響しない。",
+    "WHOの手指衛生ガイドラインは2009年発行で、5モーメントの枠組みは現在も世界の標準である。本問の正答には影響しない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Methicillin-resistant Staphylococcus aureus (MRSA) Basics",
+      "url": "https://www.cdc.gov/mrsa/about/",
+      "publisher": "Centers for Disease Control and Prevention",
+      "kind": "official",
+      "points": "CDC MRSA基礎情報。黄色ブドウ球菌は約3人に1人が皮膚・鼻腔に保菌、MRSAは複数の抗菌薬に耐性、未治療では敗血症・死亡、合併症として肺炎・血流感染症・手術部位感染症・敗血症、皮膚所見だけではMRSAと判別できないこと、診断は臨床検体の検査室検査によること"
+    },
+    {
+      "id": "SRC2",
+      "title": "Preventing Methicillin-resistant Staphylococcus aureus (MRSA)",
+      "url": "https://www.cdc.gov/mrsa/prevention/index.html",
+      "publisher": "Centers for Disease Control and Prevention",
+      "kind": "official",
+      "points": "CDC MRSA予防情報。MRSAは表面で数時間～数週間生存、手指衛生・創傷被覆・物品共有回避、手指衛生遵守の向上がMRSA伝播の減少と医療関連感染症の減少と関連（Pittet, Lancet 2000）、医療従事者の手の汚染による交差伝播、接触予防策（手袋・ガウン・個室・専用器具）、環境清掃"
+    },
+    {
+      "id": "SRC3",
+      "title": "Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings (2007)",
+      "url": "https://www.cdc.gov/infection-control/media/pdfs/Guideline-Isolation-H.pdf",
+      "publisher": "Centers for Disease Control and Prevention / Healthcare Infection Control Practices Advisory Committee (HICPAC)",
+      "kind": "guideline",
+      "points": "CDC/HICPAC 2007年隔離予防策ガイドライン（2024年9月更新版）。標準予防策と感染経路別予防策（接触・飛沫・空気）の二層構造、接触予防策は直接・間接接触で伝播する病原体（MRSAを含む多剤耐性菌など）が対象で、入室時の手袋・ガウン着用、個室またはコホーティング、器具の専用化"
+    },
+    {
+      "id": "SRC4",
+      "title": "WHO Guidelines on Hand Hygiene in Health Care: First Global Patient Safety Challenge — Clean Care is Safer Care (2009)",
+      "url": "https://iris.who.int/handle/10665/44102",
+      "publisher": "World Health Organization",
+      "kind": "guideline",
+      "points": "WHO手指衛生ガイドライン（2009年、WHO/IER/PSP/2009/01）。汚染された医療従事者の手による医療関連病原体の伝播の5段階モデル、手指衛生は医療関連感染症予防の最も効果的な単一の対策、My Five Moments for Hand Hygiene（患者接触前・清潔操作前・体液曝露後・患者接触後・患者周囲接触後）、アルコール擦式消毒が基本手段、手袋は手指衛生の代わりにならないこと"
+    },
+    {
+      "id": "SRC5",
+      "title": "Methicillin-Resistant Staphylococcus aureus",
+      "url": "https://www.statpearls.com/point-of-care/25074",
+      "publisher": "StatPearls (NCBI Bookshelf)",
+      "kind": "primary",
+      "points": "StatPearls。mecA/mecC・SCCmec・PBP2aによるβ-ラクタム耐性機序、CLSI定義（オキサシリンMIC 4µg/mL以上）、HA-MRSAとCA-MRSAの区別、直接・間接接触による伝播、危険因子（長期入院・ICU・抗菌薬使用・侵襲的手技・透析など）、皮膚軟部組織感染症が最多で菌血症・心内膜炎・肺炎・骨髄炎など、PCRが最も感度の高い検査、鼻腔PCRによる保菌除外"
+    },
+    {
+      "id": "SRC6",
+      "title": "Clinical Practice Guidelines by the Infectious Diseases Society of America for the Treatment of Methicillin-Resistant Staphylococcus aureus Infections in Adults and Children",
+      "url": "https://academic.oup.com/cid/article/52/3/e18/306145",
+      "publisher": "Infectious Diseases Society of America",
+      "kind": "guideline",
+      "points": "IDSA MRSA治療ガイドライン（Liu et al., Clin Infect Dis 2011;52:e18–e55、DOI 10.1093/cid/ciq146）。感染源の同定・除去・ドレナージが全MRSA感染症管理の基本、単純膿瘍は切開排膿のみで十分なことが多い、バンコマイシン15～20mg/kg 8～12時間ごと、非複雑性菌血症2週間・複雑性菌血症/心内膜炎4～6週間、フォローアップ血液培養2～4日後"
+    },
+    {
+      "id": "SRC7",
+      "title": "Therapeutic Monitoring of Vancomycin for Serious Methicillin-Resistant Staphylococcus aureus Infections: A Revised Consensus Guideline and Review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32227354/",
+      "publisher": "American Society of Health-System Pharmacists / Infectious Diseases Society of America / Pediatric Infectious Diseases Society / Society of Infectious Diseases Pharmacists",
+      "kind": "guideline",
+      "points": "ASHP/PIDS/SIDP/IDSA バンコマイシン改訂コンセンサスガイドライン（Rybak et al., Am J Health-Syst Pharm 2020;77:835–864）。重症MRSA感染症の目標はAUC/MIC比400～600（MIC 1mg/Lを想定）、治療開始24～48時間以内の目標達成、トラフ濃度15～20mg/Lのみによるモニタリングはもはや推奨されない"
+    },
+    {
+      "id": "SRC8",
+      "title": "感染症法に基づくメチシリン耐性黄色ブドウ球菌（MRSA）感染症の届出状況、2024年",
+      "url": "https://id-info.jihs.go.jp/surveillance/idss/target-diseases/mrsa-infection/2024/MRSA2024_20260508.pdf",
+      "publisher": "国立感染症研究所 応用疫学研究センター（IASR）",
+      "kind": "official",
+      "points": "国立感染症研究所（現・国立健康危機管理研究機構）による感染症法に基づくMRSA感染症の届出状況（2024年）。1999年4月に四類定点、2003年11月改正で五類定点把握対象疾患、基幹定点医療機関（全国約500定点）から月単位届出、保菌のみは届出対象外、2024年報告15,744例・定点当たり32.8、2011～2021年は概ね減少し2022年以降は微増"
+    },
+    {
+      "id": "SRC9",
+      "title": "Tetanus (health professionals)",
+      "url": "https://www.canada.ca/en/public-health/services/immunization/vaccine-preventable-diseases/tetanus/health-professionals.html",
+      "publisher": "Public Health Agency of Canada",
+      "kind": "official",
+      "points": "カナダ公衆衛生庁。破傷風はClostridium tetaniの神経毒素による疾患で、芽胞は土壌・塵・糞便中に広く分布し、刺創・裂傷・熱傷などの創傷から侵入して発症する。ヒトからヒトへの感染はない"
+    },
+    {
+      "id": "SRC10",
+      "title": "Hepatitis C Prevention and Control",
+      "url": "https://www.cdc.gov/hepatitis-c/prevention/index.html",
+      "publisher": "Centers for Disease Control and Prevention",
+      "kind": "official",
+      "points": "CDC C型肝炎の予防と管理。C型肝炎は感染者の血液に接触することで感染し、現在は注射器具の共有が主な感染経路である。握手・抱擁・キス・食器の共有・咳やくしゃみなどの日常的接触では感染しない。医療現場での曝露は針刺し・鋭利物・粘膜曝露による"
+    },
+    {
+      "id": "SRC11",
+      "title": "How Legionella Spreads",
+      "url": "https://www.cdc.gov/legionella/causes/index.html",
+      "publisher": "Centers for Disease Control and Prevention",
+      "kind": "official",
+      "points": "CDC レジオネラの感染経路。レジオネラ症・ポンティアック熱は、汚染された水を含むミストの吸入が最も一般的な感染経路である。ヒトからヒトへの感染は原則ない。建物の給水設備（冷却塔・温水タンク・配管・装飾噴水など）が発生源となる"
+    },
+    {
+      "id": "SRC12",
+      "title": "Classic Creutzfeldt-Jakob Disease",
+      "url": "https://www.cdc.gov/creutzfeldt-jakob/about/index.html",
+      "publisher": "Centers for Disease Control and Prevention",
+      "kind": "official",
+      "points": "CDC 古典的クロイツフェルト・ヤコブ病。プリオン蛋白の誤折り畳みによる致死性神経変性疾患で、約85%が孤発性、5～15%が家族性、医原性は汚染手術器具（1976年以降の報告なし）・死体由来成長ホルモン・硬膜移植片・角膜移植による。日常的な手の接触や空気感染では伝播しない"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

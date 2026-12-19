@@ -1,0 +1,571 @@
+{
+  "conceptId": "non-st-elevation-acs-management",
+  "nameJa": "非ST上昇型急性冠症候群の管理",
+  "nameEn": "Non-ST-elevation acute coronary syndrome management",
+  "questionIds": [
+    "medical-113-C-061",
+    "medical-113-C-062",
+    "medical-119-A-031"
+  ],
+  "sections": [
+    {
+      "type": "definition_and_diagnosis",
+      "title": "定義と診断",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "急性冠症候群は、持続性ST上昇の有無でSTEMIと非ST上昇型急性冠症候群に分けられ、非ST上昇型はNSTEMIと不安定狭心症からなる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "NSTEMIは、虚血の臨床的証拠とともに心筋トロポニンの上昇・下降パターンがあり、少なくとも1値が99パーセンタイル上限を超え、持続性ST上昇を伴わないものと診断される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "不安定狭心症は、安静時または軽労作時の虚血症状がありながら、トロポニンが正常範囲にとどまり急性の心筋細胞障害を認めないものである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "疑われる急性冠症候群では初回医療接触から10分以内に12誘導心電図を記録し、STEMIか非ST上昇型かを区別する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "高感度トロポニンを用いた0時間・1時間アルゴリズムが推奨され、初回値と1時間後の変化量から除外・確定・観察の3群に振り分ける。0時間・2時間アルゴリズムは代替法である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "risk_stratification",
+      "title": "リスク層別化",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "GRACEリスクスコアは年齢、Killip分類、心拍数、収縮期血圧、クレアチニン、来院時の心停止、ST偏位、トロポニン上昇の8項目から院内・長期死亡リスクを予測する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "GRACEスコア140超は高リスクであり、24時間以内の早期侵襲的戦略の適応となる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "TIMIリスクスコアやHEARTスコアも胸痛患者の層別化に用いられるが、侵襲的戦略のタイミング決定ではGRACEスコアがESCガイドラインで重視される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "動的なST低下やT波変化、一過性ST上昇は高リスク所見であり、侵襲的戦略を早める根拠になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "antithrombotic_therapy",
+      "title": "抗血栓療法",
+      "statements": [
+        {
+          "id": "C10",
+          "text": "アスピリンは150〜300 mgをできるだけ早期に負荷投与し、その後75〜100 mg/日を生涯継続する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "急性冠症候群では原則としてアスピリンにP2Y12阻害薬を併せた二剤抗血小板療法を12か月間継続する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "PCIを受ける患者ではプラスグレルがチカグレロルより優先されることがあり、クロピドグレルは出血リスクが高い場合や経口抗凝固薬併用時に用いられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "冠動脈解剖が不明で24時間以内の早期侵襲的管理が予定される非ST上昇型急性冠症候群では、P2Y12阻害薬のルーチンの前投与は推奨されない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "診断時点で全例に非経口抗凝固療法を開始する。未分画ヘパリン、エノキサパリン、フォンダパリヌクス、ビバリルジンが選択肢となる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "フォンダパリヌクスは保存的管理で出血を減らす利点があるが、PCI施行時にはカテーテル血栓予防のため未分画ヘパリンの追加投与が必要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "血栓溶解療法は非ST上昇型急性冠症候群では利益がなく出血を増やすため禁忌である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "invasive_strategy_timing",
+      "title": "侵襲的戦略のタイミング",
+      "statements": [
+        {
+          "id": "C17",
+          "text": "超高リスク例では、血行動態不安定、心原性ショック、薬物治療抵抗性の反復胸痛、生命を脅かす不整脈、心筋梗塞の機械的合併症、急性冠症候群に起因する急性心不全、反復する動的ST・T変化のいずれかがあり、できるだけ速やかな緊急冠動脈造影が推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "高リスク例では、確定したNSTEMI、動的ST・T変化、一過性ST上昇、GRACEスコア140超のいずれかがあり、24時間以内の早期侵襲的戦略が推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "低リスク例では非侵襲的虚血評価を先行させる選択的侵襲的戦略が許容される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "早期侵襲的戦略の全体的な死亡・心筋梗塞抑制効果は限定的だが、高リスク例では心血管イベント減少が示されており、タイミングはリスクに応じて決める。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "冠動脈造影は急性冠症候群における冠動脈評価の基本であり、血行再建の適応判断に用いられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "coronary_anatomy_angiography",
+      "title": "冠動脈解剖と造影",
+      "statements": [
+        {
+          "id": "C22",
+          "text": "左冠動脈主幹部は短い幹で、左前下行枝と左回旋枝に分岐する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "左前下行枝は前室間溝を心尖部へ向かって走行し、左室前壁と心室中隔の前3分の2、心尖部を灌流する。対角枝は左室前側壁へ、中隔枝は心室中隔前部へ分枝する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "左回旋枝は左房室溝を走行して左室側壁・後壁を灌流し、右冠動脈は右房室溝を走行して右室と、右優位では左室下壁を灌流する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "冠動脈の優位性は後下行枝の起始で決まり、約85%は右冠動脈由来の右優位である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC11"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "secondary_prevention_post_pci",
+      "title": "PCI後の二次予防",
+      "statements": [
+        {
+          "id": "C26",
+          "text": "ステント留置後は二剤抗血小板療法に加え、高強度スタチンをできるだけ早期に、理想的にはPCI前に開始する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "急性冠症候群後のLDLコレステロール目標は55 mg/dL未満かつベースラインから50%以上の低下であり、4〜6週間後に脂質を再評価して未達成ならエゼチミブやPCSK9阻害薬を追加する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "抗凝固薬の非経口投与はPCI後に長期経口抗凝固の適応がなければ中止し、慢性期の追加投与は行わない。心房細動など経口抗凝固の適応がある場合のみ別途検討する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "経口強心薬や尿酸降下薬は、ステント留置後の標準的な追加治療ではなく、心不全や高尿酸血症など個別の適応がある場合にのみ用いる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "differential_diagnosis_tests",
+      "title": "鑑別と検査の選択",
+      "statements": [
+        {
+          "id": "C30",
+          "text": "持続する胸痛とST低下、トロポニン陽性を呈するNSTEMIでは、冠動脈カテーテル検査が適切な次の検査である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "運動負荷心電図検査は、発症48時間以内の急性心筋梗塞やコントロール不良の不安定狭心症では絶対禁忌である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "冠動脈CTは低〜中等リスクの疑い例での除外診断に有用だが、確定した高リスクNSTEMIで持続する虚血がある場合の検査としては適切でない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "心臓MRIは心筋炎やたこつぼ型心筋症などMINOCAの鑑別に有用だが、持続する虚血を伴う確定NSTEMIの緊急対応としては冠動脈造影が優先される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "NSTEMIは虚血の臨床的証拠とともに心筋トロポニンの上昇・下降パターンがあり、少なくとも1値が99パーセンタイル上限を超えるものである。不安定狭心症は安静時または軽労作時の虚血症状がありながらトロポニンが正常範囲にとどまり、急性の心筋細胞障害を認めない。両者の症状や心電図所見は似るため、鑑別はトロポニンの動態で行う。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "NSTEMI vs 不安定狭心症"
+    },
+    {
+      "points": "STEMIは持続性ST上昇またはそれに相当する心電図所見を伴い、閉塞した冠動脈の緊急再灌流が最優先となる。NSTEMIは持続性ST上昇を伴わず、血栓は非閉塞性であることが多く、リスク層別化に基づいた侵襲的戦略のタイミング決定が中心となる。トロポニン上昇は両者にみられるため、ST上昇の有無が治療方針を分ける。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "NSTEMI vs STEMI"
+    },
+    {
+      "points": "1型心筋梗塞は粥腫の破綻・びらんに伴う冠動脈血栓によるもので、NSTE-ACSの典型的な機序である。2型心筋梗塞は重症貧血、頻脈性不整脈、呼吸不全などによる酸素需給ミスマッチで起こり、冠動脈血栓が主因ではない。2型では原因となる全身状態の是正が優先され、抗血栓療法や侵襲的戦略の適応は1型と異なる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "1型心筋梗塞 vs 2型心筋梗塞"
+    },
+    {
+      "points": "慢性冠症候群は安定した労作性狭心症など慢性の虚血性心疾患で、症状は予測可能で安静により改善する。NSTE-ACSは安静時や軽労作時の胸痛、新規発症や増悪する狭心症など急性の病態で、プラーク破綻と血栓形成が背景にある。慢性冠症候群では負荷試験による虚血評価が中心だが、NSTE-ACSでは急性期の負荷試験は禁忌である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3",
+        "SRC10"
+      ],
+      "topic": "NSTE-ACS vs 慢性冠症候群（安定狭心症）"
+    },
+    {
+      "points": "超高リスク例では血行動態不安定、心原性ショック、薬物治療抵抗性の反復胸痛、生命を脅かす不整脈、機械的合併症、急性心不全、反復する動的ST・T変化のいずれかがあり、できるだけ速やかな緊急冠動脈造影が推奨される。高リスク例では確定したNSTEMI、動的ST・T変化、一過性ST上昇、GRACEスコア140超があり、24時間以内の早期侵襲的戦略が推奨される。",
+      "sourceIds": [
+        "SRC1",
+        "SRC7"
+      ],
+      "topic": "超高リスク vs 高リスク：侵襲的戦略のタイミング"
+    },
+    {
+      "points": "早期侵襲的戦略は高リスク例を中心にルーチンの冠動脈造影と血行再建を行う方針で、心血管イベントの減少が示されている。選択的侵襲的戦略は低リスク例で非侵襲的虚血評価を先行させ、再発虚血や誘発虚血がある場合にのみ造影を行う方針である。全体として早期戦略の死亡抑制効果は限定的であり、リスクに応じた使い分けが重要である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC7"
+      ],
+      "topic": "早期侵襲的戦略 vs 選択的侵襲的戦略"
+    },
+    {
+      "points": "プラスグレルはPCIを受ける患者でチカグレロルより優先されることがあり、強力な血小板凝集抑制を示すが、脳卒中・一過性脳虚血発作の既往では禁忌である。チカグレロルはPCIの有無を問わず使用でき、息切れや徐脈を起こすことがある。クロピドグレルは効果が弱いが、出血リスクが高い場合や経口抗凝固薬併用時に選択される。",
+      "sourceIds": [
+        "SRC1",
+        "SRC8"
+      ],
+      "topic": "プラスグレル vs チカグレロル vs クロピドグレル"
+    },
+    {
+      "points": "P2Y12阻害薬の前投与は、冠動脈解剖が判明する前に抗血小板薬を投与する方法で、従来は広く行われていた。2023年ESCガイドラインでは、解剖不明で24時間以内の早期侵襲的管理が予定される例でのルーチン前投与は推奨されず、造影でPCI適応が確認されてからの投与が基本となった。",
+      "sourceIds": [
+        "SRC1",
+        "SRC8"
+      ],
+      "topic": "P2Y12阻害薬の前投与 vs 造影後の投与"
+    },
+    {
+      "points": "未分画ヘパリンは静注で速やかに効果を発揮し、重度腎機能障害でも使用できる。エノキサパリンは皮下注で1日2回投与し、侵襲的戦略の例で用いられる。フォンダパリヌクスは1日1回皮下注で出血が少ないが、PCI時にはカテーテル血栓予防のため未分画ヘパリンの追加が必要である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC9"
+      ],
+      "topic": "未分画ヘパリン vs エノキサパリン vs フォンダパリヌクス"
+    },
+    {
+      "points": "血栓溶解療法はSTEMIでは閉塞冠動脈の再灌流に有効な治療である。NSTE-ACSでは血栓は非閉塞性であることが多く、血栓溶解療法は利益がなく出血を増やすため禁忌である。NSTE-ACSの治療は抗血小板薬、抗凝固薬、リスクに応じた侵襲的戦略が中心となる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "血栓溶解療法：STEMIで有効 vs NSTE-ACSで禁忌"
+    },
+    {
+      "points": "左前下行枝は前室間溝を走行し左室前壁と心室中隔前3分の2、心尖部を灌流する。左回旋枝は左房室溝を走行し左室側壁・後壁を灌流する。右冠動脈は右房室溝を走行し右室と、右優位では左室下壁を灌流する。心電図では前壁の変化が左前下行枝、側壁の変化が左回旋枝、下壁の変化が右冠動脈の病変を示唆する。",
+      "sourceIds": [
+        "SRC4",
+        "SRC11"
+      ],
+      "topic": "左前下行枝 vs 左回旋枝 vs 右冠動脈"
+    },
+    {
+      "points": "左冠動脈主幹部は左冠動脈起始部の短い幹で、左前下行枝と左回旋枝に分岐する前の部分である。左前下行枝は分岐後の主要分枝の一つで、前室間溝に沿って心尖部まで長く走行する。造影上、主幹部は短い幹として、分岐後の前下行枝は末梢へ伸びる長い血管として区別される。",
+      "sourceIds": [
+        "SRC4",
+        "SRC11"
+      ],
+      "topic": "左冠動脈主幹部 vs 左前下行枝"
+    },
+    {
+      "points": "中隔枝は左前下行枝から心室中隔へ分枝する細い枝で、心室中隔の前部を灌流する。対角枝は左前下行枝から左室前側壁へ分枝する枝である。両者とも左前下行枝の分枝だが、灌流領域が異なり、中隔枝の閉塞では中隔の壁運動異常と伝導障害が、対角枝の閉塞では前側壁の壁運動異常が問題になる。",
+      "sourceIds": [
+        "SRC4",
+        "SRC11"
+      ],
+      "topic": "中隔枝 vs 対角枝"
+    },
+    {
+      "points": "冠動脈CTは非侵襲的に冠動脈を評価でき、低〜中等リスクの疑い例での除外診断に有用である。侵襲的冠動脈造影はカテーテルによる直接評価で、血行再建の適応判断と同時にPCIを行える。確定した高リスクNSTEMIで持続する虚血がある場合には、冠動脈CTではなく侵襲的冠動脈造影が選択される。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ],
+      "topic": "冠動脈CT vs 侵襲的冠動脈造影"
+    },
+    {
+      "points": "運動負荷試験は心筋の酸素需要を増やして虚血を誘発する検査で、安定した慢性冠症候群の評価に用いられる。薬物負荷試験は運動が困難な患者で血管拡張薬や変時性薬を用いて虚血を評価する。いずれも急性心筋梗塞の発症48時間以内やコントロール不良の不安定狭心症では禁忌であり、急性期のNSTE-ACSには実施できない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC10"
+      ],
+      "topic": "運動負荷試験 vs 薬物負荷試験"
+    }
+  ],
+  "eraConsiderations": [
+    "第4次心筋梗塞の普遍的定義（2018年）と高感度トロポニンの普及により、従来は不安定狭心症と診断されていた例の一部がNSTEMIに分類されるようになった。第113回（2019年）の時点でもこの定義は確立していた。",
+    "JCS 2018ガイドラインが第113回・第119回の出題当時の日本の標準であり、ESC 2023ガイドラインはSTEMIとNSTE-ACSを統合した初のガイドラインとして侵襲的戦略のタイミングとP2Y12阻害薬の前投与の扱いを改めた。",
+    "P2Y12阻害薬の前投与は従来は広く行われていたが、2023年ESCガイドラインで冠動脈解剖不明例でのルーチン前投与は推奨されないとされた。",
+    "LDLコレステロール目標は2019年ESC/EAS脂質異常症ガイドラインで55 mg/dL未満へ引き下げられ、急性冠症候群後の早期からの強力な脂質低下が重視されるようになった。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "2023 ESC Guidelines for the management of acute coronary syndromes",
+      "url": "https://orbi.uliege.be/bitstream/2268/329460/1/ehad191.pdf",
+      "publisher": "European Society of Cardiology (European Heart Journal 2023;44:3720-3826)",
+      "kind": "guideline",
+      "points": "ESC初のSTEMI・NSTE-ACS統合ガイドライン。NSTE-ACSの定義（NSTEMIと不安定狭心症）、10分以内の12誘導心電図、高感度トロポニン0時間・1時間アルゴリズム、超高リスク（即時侵襲的戦略）と高リスク（24時間以内、GRACE 140超など）の基準、DAPT 12か月、アスピリン150〜300 mg負荷、P2Y12ルーチン前投与は非推奨、非経口抗凝固療法、血栓溶解療法はNSTE-ACSで非推奨、高強度スタチン早期開始、冠動脈造影が基本評価法。"
+    },
+    {
+      "id": "SRC2",
+      "title": "JCS 2018 Guideline on Diagnosis and Treatment of Acute Coronary Syndrome",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30930428",
+      "publisher": "Japanese Circulation Society (Circ J 2019;83:1085-1196)",
+      "kind": "guideline",
+      "points": "日本の急性冠症候群診療ガイドライン。第113回・第119回出題当時の日本の標準。NSTE-ACSの診断、リスク層別化、早期侵襲的戦略、抗血栓療法、二次予防を規定する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Non-ST-Segment Elevation Myocardial Infarction (NSTEMI)",
+      "url": "https://www.statpearls.com/point-of-care/25943",
+      "publisher": "StatPearls (NCBI Bookshelf)",
+      "kind": "review",
+      "points": "NSTEMIの総説。ACSはSTEMI、NSTEMI、不安定狭心症に分類される。NSTEMIと不安定狭心症の違いは心筋バイオマーカー陽性の有無。心電図所見（ST低下、一過性ST上昇、T波逆転）、トロポニンが中心的なバイオマーカー、TIMI・GRACE・HEARTスコアなどのリスク評価ツール。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Anatomy, Thorax, Heart Left Anterior Descending (LAD) Artery",
+      "url": "https://preview.ncbi.nlm.nih.gov/books/NBK482375/",
+      "publisher": "StatPearls (NCBI Bookshelf)",
+      "kind": "review",
+      "points": "左前下行枝の解剖。左冠動脈主幹部は左前下行枝と左回旋枝に分岐する。左前下行枝は前室間溝を心尖部へ走行し、左室前壁と心室中隔の大部分を灌流する。左室の50〜60%を灌流する最大の冠動脈。中隔枝は中隔前3分の2、対角枝は左室前側壁を灌流する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Non-ST-elevation myocardial infarction — Diagnosis recommendations",
+      "url": "https://bestpractice.bmj.com/topics/en-gb/151/diagnosis-recommendations",
+      "publisher": "BMJ Best Practice",
+      "kind": "reference",
+      "points": "NSTEMIの診断推奨。12誘導心電図を初回接触から10分以内に実施すること。ESCの0時間・1時間または0時間・2時間アルゴリズムによる迅速な除外・確定。99パーセンタイルを超えるトロポニンの動的上昇がNSTEMIを確定し、正常にとどまれば不安定狭心症を示唆する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Combination Lipid-Lowering Therapy After ACS: Should this be the New Standard of Care?",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12868019/",
+      "publisher": "Current Cardiology Reports (PMC)",
+      "kind": "journal",
+      "points": "ACS後の脂質低下療法の総説。ESC 2023ガイドラインは高強度スタチンをできるだけ早期に（理想的にはPCI前に）開始し、4〜6週間ごとに脂質を再評価することを推奨する。LDLコレステロール目標は55 mg/dL未満かつ50%以上の低下で、未達成ならエゼチミブ、さらにPCSK9阻害薬を追加する。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Early Invasive Strategy in Non-ST-Elevation Acute Coronary Syndrome With Congestive Heart Failure — A Systematic Review and Meta-Analysis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12421134/",
+      "publisher": "Circulation Reports (PMC)",
+      "kind": "journal",
+      "points": "NSTE-ACSにおける早期侵襲的戦略の系統的レビュー・メタ解析。ガイドラインはGRACE 140超、動的ST・T変化、一過性ST上昇などの高リスク例で24時間以内の早期侵襲的戦略を推奨する。早期戦略の全体的死亡・心筋梗塞抑制効果は限定的だが、高リスク例では心血管イベント減少のエビデンスがある。"
+    },
+    {
+      "id": "SRC8",
+      "title": "2023 ESC Guidelines — Acute Coronary Syndromes — Quick Reference",
+      "url": "https://www.sattimd.com/guidelines/esc-acs-2023.html",
+      "publisher": "Satti MD (ESC 2023 ACS guideline summary)",
+      "kind": "reference",
+      "points": "ESC 2023ガイドラインの要約。DAPTの用量（アスピリン負荷150〜300 mg、維持75〜100 mg、チカグレロル負荷180 mg・維持90 mg 1日2回、プラスグレル負荷60 mg・維持10 mg/日、クロピドグレル負荷300〜600 mg・維持75 mg/日）、標準期間12か月、PCIではプラスグレルがチカグレロルより優先されること、ルーチン前投与は非推奨であること。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Anticoagulation in the cardiac patient: a concise review",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/ejh.13171",
+      "publisher": "European Journal of Haematology (Wiley)",
+      "kind": "journal",
+      "points": "心疾患における抗凝固療法の総説。NSTE-ACSでは抗血小板療法に加えて抗凝固療法が中心となる。エノキサパリン1 mg/kg 12時間ごと、未分画ヘパリン60 IU/kg負荷、フォンダパリヌクス2.5 mg/日、ビバリルジンが選択肢。フォンダパリヌクスはOASIS-5でエノキサパリンと非劣性で大出血が少なく、PCI時には未分画ヘパリンの追加が必要。"
+    },
+    {
+      "id": "SRC10",
+      "title": "Cardiac Stress Testing",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/cardiovascular-tests-and-procedures/cardiac-stress-testing",
+      "publisher": "MSD Manual Professional Version",
+      "kind": "reference",
+      "points": "心臓負荷試験の総説。絶対禁忌は発症48時間以内の急性心筋梗塞、コントロール不良の不安定狭心症、急性大動脈解離、症候性重症大動脈弁狭窄症、代償不全の心不全、急性肺塞栓など。運動負荷は虚血を誘発する検査で、急性期には実施できない。"
+    },
+    {
+      "id": "SRC11",
+      "title": "Anatomy and physiology of coronary circulation",
+      "url": "https://johnsonfrancis.org/professional/anatomy-and-physiology-of-coronary-circulation/",
+      "publisher": "Johnson Francis (All About Cardiovascular System and Disorders)",
+      "kind": "reference",
+      "points": "冠循環の解剖。左冠動脈主幹部は左前下行枝と左回旋枝に分岐する。左前下行枝は左室前壁、心室中隔前3分の2、心尖部を灌流する。左回旋枝は左室側壁・後壁を灌流する。右冠動脈は右室と、右優位では左室下壁を灌流する。後下行枝の起始で優位性が決まり、右優位が約85%。"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-19)",
+  "researchedAt": "2026-12-19T02:27:00+09:00",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

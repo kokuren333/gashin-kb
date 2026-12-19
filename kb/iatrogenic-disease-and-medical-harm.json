@@ -1,0 +1,544 @@
+{
+  "conceptId": "iatrogenic-disease-and-medical-harm",
+  "nameJa": "医原性疾患と医療行為による有害事象",
+  "nameEn": "Iatrogenic Disease and Adverse Events from Medical Care",
+  "questionIds": [
+    "medical-115-C-016",
+    "medical-120-C-022"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "医原性疾患とは、診断・治療などの医療行為そのものによって生じた疾患・有害事象であり、原疾患の自然経過によるものではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "医原性疾患は、薬剤の有害反応だけでなく、手術・処置・検査・入院管理など非薬剤性の医療介入による合併症も含む。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "有害事象は医療との因果関係が不確かな出来事も含む広い概念であるのに対し、医原性疾患は医療行為が原因となって生じた有害な転帰を指す。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "医原性疾患は医療過誤がなくても生じうる。適正に行われた治療に固有のリスクによるものも医原性疾患に含まれる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態生理",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "輸血される赤血球1単位には約200〜250 mgの鉄が含まれており、反復輸血により体内に鉄が蓄積する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "総腓骨神経は腓骨頭の周囲を表層に走行するため、副木やギプスによる外からの圧迫で障害を受けやすい。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "グルココルチコイドは骨芽細胞の増殖・分化を抑制し、骨芽細胞および骨細胞のアポトーシスを促進して骨形成を低下させる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "グルココルチコイドはRANKLを増加させオステオプロテゲリンを抑制し、投与早期には骨吸収を一過性に亢進させる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "長期のグルココルチコイド投与は視床下部-下垂体-副腎系を抑制し、内因性コルチゾールの分泌を低下させる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "クロイツフェルト・ヤコブ病は、異常型プリオン蛋白の蓄積による致死的な神経変性疾患である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "疫学",
+      "statements": [
+        {
+          "id": "C11",
+          "text": "世界保健機関によれば、高所得国では入院患者の約10人に1人が医療中に何らかの害を受け、そのうち約半数は予防可能とされる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "日本では1975〜2017年に硬膜移植関連クロイツフェルト・ヤコブ病が154例確認され、世界の硬膜移植関連症例の60％超を占めた。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "硬膜移植関連クロイツフェルト・ヤコブ病の潜伏期間は中央値13年、範囲は1〜30年である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "1980年代初頭の日本では、検査を受けた血友病患者の約29％がHIV抗体陽性であり、非加熱血液製剤が感染源となった。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "グルココルチコイドによる骨折リスクは投与開始後3〜6か月以内に上昇し、用量依存性である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC12"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症状",
+      "statements": [
+        {
+          "id": "C16",
+          "text": "輸血性鉄過剰では、心不全・肝硬変・糖尿病・内分泌機能低下・皮膚色素沈着などが生じる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "総腓骨神経麻痺では、足関節背屈・外反の筋力低下による下垂足と、下腿外側から足背の感覚障害がみられる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "ステロイド性骨粗鬆症では椎体骨折が特徴的であり、骨密度が比較的保たれていても骨折が起こりうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "グルココルチコイド性副腎機能不全では倦怠感・食欲不振・体重減少・低血圧などがみられ、ストレス時に副腎クリーゼに至ることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "硬膜移植関連クロイツフェルト・ヤコブ病は、移植から長期間を経て発症する致死的な神経変性疾患である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断",
+      "statements": [
+        {
+          "id": "C21",
+          "text": "輸血性鉄過剰の評価には、血清フェリチン・トランスフェリン飽和度の測定と、肝・心臓MRIによる鉄沈着の評価が用いられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "鉄キレート療法の開始の目安として、10単位を超える輸血後、または血清フェリチン1000 μg/L超が挙げられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "グルココルチコイドの長期投与では、開始後できるだけ早期に臨床的骨折リスク評価と骨密度測定・椎体評価を行い、40歳以上ではFRAXによる評価も行うことが推奨される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "グルココルチコイド性副腎機能不全の視床下部-下垂体-副腎系の回復確認には、早朝血清コルチゾールが第一選択の検査である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C25",
+          "text": "輸血性鉄過剰の治療は鉄キレート療法が中心であり、デフェロキサミン・デフェリプロン・デフェラシロクスが用いられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "ステロイド性骨粗鬆症では、骨折リスクが中等度以上の成人に薬物治療が強く推奨され、経口ビスホスホネートが第一選択とされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "長期グルココルチコイド投与の中止は漸減して行い、生理的用量付近では緩徐に減量する。3〜4週間未満の短期投与では漸減せずに中止できることが多い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "副腎クリーゼが疑われる場合は、速やかにヒドロコルチゾンによる補充を開始する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "総腓骨神経麻痺では、圧迫の原因となっている副木やギプスの調整・除去と、足関節装具やリハビリテーションによる対応が基本である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prognosis",
+      "title": "予後",
+      "statements": [
+        {
+          "id": "C30",
+          "text": "輸血性鉄過剰による心・肝障害は主要な罹患および死亡の原因であり、早期の鉄負荷評価とキレート療法が予後を左右する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "硬膜移植関連クロイツフェルト・ヤコブ病は致死的であり、1993年以降の手術例からの新規発症は確認されていないが、長期潜伏のため監視が続けられている。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "制度・医療安全",
+      "statements": [
+        {
+          "id": "C32",
+          "text": "日本の医療事故調査制度では、医療に起因し、または起因すると疑われる予期しなかった死亡・死産について、医療機関の管理者が医療事故調査・支援センターへ報告し、院内調査を行うことが医療法で定められている。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "医療事故調査制度の目的は、原因究明と再発防止による医療安全の確保であり、個人の責任追及ではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC11"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "有害事象は医療との因果関係が不確かな出来事も含む広い概念であり、医原性疾患は医療行為が原因となって生じた有害な転帰を指す。すべての有害事象が医原性疾患というわけではない。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "医原性疾患と有害事象"
+    },
+    {
+      "points": "医原性疾患は医療過誤がなくても生じる。適正な治療に固有のリスクによる有害転帰も医原性疾患であり、過誤によるものだけを指すのではない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "医原性疾患と医療過誤"
+    },
+    {
+      "points": "有害薬物反応は通常用量の薬剤に対する有害で意図しない反応であり、医原性疾患の一部である。手術合併症や院内感染など非薬剤性の医原性疾患は有害薬物反応には含まれない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "医原性疾患と有害薬物反応"
+    },
+    {
+      "points": "癌の化学療法中に生じた遠隔転移は原疾患の進行であり、治療行為によって新たに生じた疾患ではないため医原病ではない。化学療法による骨髄抑制や脱毛は医原性である。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "医原性疾患と原疾患の進行（癌の化学療法中の遠隔転移）"
+    },
+    {
+      "points": "通信販売で購入した健康食品による肝障害は、患者自身の購入・摂取によるもので、医療行為によるものではないため医原病ではない。医師の処方薬による肝障害は医原性となりうる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "医原性疾患と市販健康食品による肝障害"
+    },
+    {
+      "points": "妊娠中の風疹感染による子どもの難聴は、ウイルス感染による先天異常であり、医療行為が原因ではないため医原病ではない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "医原性疾患と先天性風疹症候群"
+    },
+    {
+      "points": "市民によるAED使用後の死亡は、救命処置の過程で生じた転帰であり、医療行為によって新たに疾患が生じたものではないため医原病ではない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "医原性疾患と市民によるAED使用後の死亡"
+    },
+    {
+      "points": "輸血性鉄過剰は反復輸血による後天性の鉄蓄積であり、遺伝性ヘモクロマトーシスはHFE遺伝子変異などによる鉄吸収亢進が原因である。輸血性鉄過剰では患者は貧血を伴うため瀉血ではなく鉄キレート療法が中心となる。",
+      "sourceIds": [
+        "SRC7"
+      ],
+      "topic": "輸血性鉄過剰と遺伝性ヘモクロマトーシス"
+    },
+    {
+      "points": "生物学的製剤（TNF阻害薬など）の感染リスクは、潜在性結核やB型肝炎の再活性化など免疫抑制に伴うものであり、製剤自体がHIVを伝播するわけではない。HIV感染は1980年代の非加熱血液製剤による歴史的事例である。",
+      "sourceIds": [
+        "SRC9",
+        "SRC10"
+      ],
+      "topic": "生物学的製剤による感染リスクと血液製剤によるHIV感染"
+    },
+    {
+      "points": "硬膜移植関連CJDはプリオンに汚染されたヒト乾燥硬膜の移植による医原性感染であり、孤発性CJDは原因不明の自然発生である。両者は病理学的には類似するが、感染経路と疫学が異なる。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "硬膜移植関連CJDと孤発性CJD"
+    },
+    {
+      "points": "グルココルチコイド性骨粗鬆症は骨形成抑制が主体で、骨密度が比較的保たれていても骨折しやすく、投与開始後数か月で骨折リスクが上昇する。閉経後骨粗鬆症はエストロゲン欠乏による骨吸収亢進が主体で、より緩徐に進行する。",
+      "sourceIds": [
+        "SRC4",
+        "SRC12"
+      ],
+      "topic": "グルココルチコイド性骨粗鬆症と閉経後骨粗鬆症"
+    },
+    {
+      "points": "グルココルチコイド長期投与による二次性副腎機能不全は視床下部-下垂体-副腎系の抑制によるもので、鉱質コルチコイド系は保たれる。原発性副腎機能不全は副腎自体の障害によるもので、鉱質コルチコイド欠乏も伴う。",
+      "sourceIds": [
+        "SRC5"
+      ],
+      "topic": "二次性副腎機能不全と原発性副腎機能不全"
+    },
+    {
+      "points": "副木・ギプス固定による総腓骨神経麻痺は腓骨頭での外からの圧迫による医原性麻痺であり、外傷性麻痺は骨折・脱臼など外力による神経損傷である。予防は副木の近位端を腓骨頭より遠位に留め、腓骨頭部を圧迫しないことである。",
+      "sourceIds": [
+        "SRC8"
+      ],
+      "topic": "医原性総腓骨神経麻痺と外傷性腓骨神経麻痺"
+    },
+    {
+      "points": "医原性CJDは医療行為（硬膜移植・成長ホルモン製剤など）によるプリオン感染であり、変異型CJDはBSEに汚染された牛肉の摂取による感染である。いずれもプリオン病だが感染経路が異なる。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "医原性CJDと変異型CJD"
+    }
+  ],
+  "eraConsiderations": [
+    "1980年代の非加熱血液製剤によるHIV感染（薬害エイズ）を契機に、血液製剤の加熱処理と献血血液のHIVスクリーニングが導入され、現在の輸血・血液製剤によるHIV感染リスクは極めて低い。",
+    "硬膜移植関連CJDでは、1987年5月にLyoduraの製造工程が変更され、1993年以降の手術例からの新規発症は確認されていない。ただし潜伏期間が最長30年に及ぶため、長期の監視が必要とされている。",
+    "ステロイド性骨粗鬆症の診療は2022年の米国リウマチ学会ガイドライン改訂で骨折リスク層別化が拡充され、2024年には欧州内分泌学会と米国学会の合同によるグルココルチコイド性副腎機能不全ガイドラインが初めて策定された。",
+    "日本の医療事故調査制度は2014年の医療法改正で創設され、2015年10月1日に施行された。目的は再発防止と医療安全の確保であり、個人の責任追及ではない。",
+    "生物学的製剤は1990年代末以降に普及し、TNF阻害薬などでは投与前の潜在性結核・B型肝炎スクリーニングが標準化された。HIV感染は生物学的製剤のリスクとして位置づけられていない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Patient safety",
+      "url": "https://www.who.int/health-topics/patient-safety/",
+      "publisher": "World Health Organization",
+      "kind": "official",
+      "points": "入院患者の約10人に1人が医療中に害を受け、その約半数が予防可能であるという患者安全の疫学。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Iatrogenic disease in the elderly: risk factors, consequences, and prevention",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3066256/",
+      "publisher": "PubMed Central",
+      "kind": "review",
+      "points": "医原性疾患の定義（WHO定義を含む）、薬剤性・非薬剤性を含む分類、疫学。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Iatrogenic Disorders",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4923397/",
+      "publisher": "PubMed Central",
+      "kind": "review",
+      "points": "医原性疾患の定義、有害薬物反応の定義、診断・治療行為による医原性障害の全体像。"
+    },
+    {
+      "id": "SRC4",
+      "title": "2022 American College of Rheumatology Guideline for the Prevention and Treatment of Glucocorticoid-Induced Osteoporosis",
+      "url": "https://assets.contentstack.io/v3/assets/bltee37abb6b278ab2c/blt819db9d198ddff2f/giop-guideline-manuscript-2022.pdf",
+      "publisher": "American College of Rheumatology",
+      "kind": "guideline",
+      "points": "グルココルチコイド2.5 mg/日以上・3か月超の投与における骨折リスク評価、リスク層別化、ビスホスホネートを中心とする治療推奨。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Glucocorticoid-Induced Adrenal Insufficiency",
+      "url": "https://www.endocrine.org/clinical-practice-guidelines/glucocorticoid-induced-adrenal-insufficiency",
+      "publisher": "Endocrine Society",
+      "kind": "guideline",
+      "points": "欧州内分泌学会・米国学会合同ガイドライン。HPA軸抑制のリスク閾値（3〜4週間以上）、漸減法、早朝コルチゾールによる回復確認、副腎クリーゼ対応。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Update: Dura Mater Graft-Associated Creutzfeldt-Jakob Disease — Japan, 1975-2017",
+      "url": "https://www.cdc.gov/mmwr/volumes/67/wr/mm6709a3.htm",
+      "publisher": "Centers for Disease Control and Prevention (MMWR)",
+      "kind": "official",
+      "points": "日本における硬膜移植関連CJD 154例の疫学、Lyoduraが感染源、潜伏期間中央値13年・最長30年、1993年以降の手術例からの発症なし。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Guidelines for the monitoring and management of iron overload in patients with haemoglobinopathies and rare anaemias",
+      "url": "https://selsehcc.org.uk/wp-content/uploads/2026/05/Br-J-Haematol-2021-Shah-Guidelines-for-the-monitoring-and-management-of-iron-overload-in-patients-with.pdf",
+      "publisher": "British Society for Haematology",
+      "kind": "guideline",
+      "points": "輸血性鉄過剰のモニタリングと管理。10単位超の輸血またはフェリチン1000 μg/L超でのキレート開始、鉄キレート薬、MRIによる鉄評価。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Evaluation and treatment of peroneal neuropathy",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2684217/",
+      "publisher": "PubMed Central",
+      "kind": "review",
+      "points": "総腓骨神経の解剖（腓骨頭での表層走行）、ギプス・副木による腓骨頭部圧迫での神経障害、臨床像と対応。"
+    },
+    {
+      "id": "SRC9",
+      "title": "ESCMID Study Group for Infections in Compromised Hosts (ESGICH) Consensus Document on the safety of targeted and biological therapies: anti-tumor necrosis factor-α agents",
+      "url": "https://www.clinicalmicrobiologyandinfection.org/article/S1198-743X(18)30030-2/fulltext",
+      "publisher": "European Society of Clinical Microbiology and Infectious Diseases",
+      "kind": "society",
+      "points": "抗TNF-α生物学的製剤の感染リスクは潜在性結核の再活性化やB型肝炎再活性化などであり、投与前のスクリーニングが推奨される。"
+    },
+    {
+      "id": "SRC10",
+      "title": "Pathogenesis, clinical course, and recent issues in HIV-1-infected Japanese hemophiliacs: a three-decade follow-up",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7731362/",
+      "publisher": "PubMed Central",
+      "kind": "primary",
+      "points": "1980年代初頭の日本血友病患者の約29％がHIV抗体陽性、非加熱血液製剤による感染、加熱製剤承認は1985年。"
+    },
+    {
+      "id": "SRC11",
+      "title": "医療事故調査制度について",
+      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/newpage_75217.html",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "医療事故調査制度の概要。2014年医療法改正で創設、2015年10月1日施行。院内調査と医療事故調査・支援センターへの報告、目的は再発防止と医療安全の確保。"
+    },
+    {
+      "id": "SRC12",
+      "title": "Glucocorticoid-induced osteoporosis: an update",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5997116/",
+      "publisher": "PubMed Central",
+      "kind": "review",
+      "points": "ステロイド性骨粗鬆症の病態（骨形成抑制と早期の一過性骨吸収亢進）、投与開始後3〜6か月での骨折リスク上昇、用量依存性、椎体骨折の特徴。"
+    }
+  ],
+  "researchedBy": "Muse survey (wave42)",
+  "researchedAt": "",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

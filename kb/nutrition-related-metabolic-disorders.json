@@ -1,0 +1,509 @@
+{
+  "conceptId": "nutrition-related-metabolic-disorders",
+  "nameJa": "栄養に関連する代謝異常",
+  "nameEn": "Nutrition-Related Metabolic Disorders",
+  "questionIds": [
+    "medical-115-F-029"
+  ],
+  "sections": [
+    {
+      "type": "definition_diagnosis",
+      "title": "エネルギー収支と体重の基本",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "体重の増減は摂取エネルギーと消費エネルギーの収支で決まり、エネルギー摂取が正のエネルギーバランスになることが体重増加に寄与する。糖質そのものが他の栄養素より体重を増やしやすいわけではなく、総カロリーが体重変化の主な決定因子である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC11",
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "糖質は1gあたり4kcalのエネルギーを供給し、許容多量栄養素分布範囲は総エネルギーの45-65%とされる。糖質摂取割合が高いこと自体は体重減少を意味せず、むしろ高糖質・低脂肪の食事はエネルギー制限的で栄養価が高い傾向があることが報告されている。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC11",
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "糖質のうち遊離糖・添加糖の過剰摂取は総エネルギー摂取を増やし、体重増加や肥満につながりうる。等カロリーで糖質を他の糖質や栄養素と交換した場合は体重変化に差が出にくいとされる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC12",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "体重減少には総エネルギー摂取を消費エネルギーより少なくすることが必要で、糖質・脂質・タンパク質のいずれか一つの割合だけを変えても、総カロリーが変わらなければ体重は減らない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC11",
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "肥満は血清尿酸値を上昇させる主要な因子の一つであり、適切な方法による減量は血清尿酸値を低下させ、痛風発症リスクを軽減させる。体重管理は高尿酸血症・痛風の生活指導の基本である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "急速な体重減少は胆石形成の危険因子であり、体重減少の速度が速いほど、また減少幅が大きいほどリスクが上がる。低カロリー食後の新規胆石の発生は8-16週で10-12%に達すると報告されている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "etiology",
+      "title": "アルコールと尿酸",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "アルコールの摂取は血清尿酸値を上昇させ、痛風の発症リスクと発作リスクを上げる。重い飲酒はアデニン核酸の分解亢進と乳酸産生を介して尿酸値を上げる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "アルコール代謝で生じる乳酸は近位尿細管での尿酸クリアランスを競合的に阻害し、尿酸の腎排泄を低下させる。これがアルコールによる高尿酸血症の排泄低下の機序である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "アルコールは尿酸の排泄低下だけでなく、ATP分解によるアデニン核酸代謝の亢進を介して尿酸の産生も増加させる。すなわち産生増加と排泄低下の両方が高尿酸血症に関与する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "ビールはアルコールに加えてプリン体（グアノシンなど）を含むため、痛風リスクとの関連が特に強いとされる。蒸留酒もリスクを上げ、ワインは比較的関連が弱いとされる報告があるが、痛風患者ではいずれの酒類も制限が勧められる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "絶食や飢餓状態も尿酸排泄を低下させ、血清尿酸値を上昇させて痛風発作の誘因になりうる。脱水も同様に尿酸値を上げる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "果糖の過剰摂取は、フルクトキナーゼによるATP枯渇とAMP増加を介して尿酸産生を促し、長期的には尿酸の腎排泄も抑制して血清尿酸値を上げる。ただし等カロリーで果糖を他の糖質と交換した試験では尿酸への影響は認められにくく、過剰なエネルギー摂取との交絡が指摘されている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7",
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical_features",
+      "title": "糖質摂取割合と体重",
+      "statements": [
+        {
+          "id": "C13",
+          "text": "高い糖質摂取割合が体重減少をもたらすという関係はなく、むしろ総エネルギーの55%超を糖質から摂る群ではエネルギー制限的でBMI 25未満の者が多いという調査結果がある。高糖質食は低脂肪食と組み合わさることが多く、その場合は総カロリーが抑えられやすい。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "糖質摂取割合が高い食事が体重を増やすかどうかは、糖質の種類と総エネルギー量による。食物繊維の多い複合糖質中心の食事は体重管理に役立ちうる一方、添加糖・清涼飲料水などによる過剰なエネルギー摂取は体重増加につながる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC11",
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "低糖質食と低脂肪食の体重減少効果を比較した試験では、両群とも体重が減少し、その差は小さく有意でないことが多い。体重減少の成否は糖質割合そのものより、総エネルギー制限とその継続にある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "糖質は脳と筋肉の主要なエネルギー源であり、1日50-100g未満の極端な糖質制限では体タンパク質の異化やケトーシスを防げないとされる。 [?]",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "肥満者ではコレステロール胆石の有病率が高く、BMIが最も高い群では相対リスクが5-6倍に達すると報告されている。体重そのものが胆石リスクと関係し、糖質割合単独では胆石リスクは説明できない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "laboratory",
+      "title": "絶食・リフィーディング症候群とタンパク質・エネルギー栄養不良",
+      "statements": [
+        {
+          "id": "C18",
+          "text": "マラスムスは総エネルギー（カロリー）不足による重度の消耗を特徴とするタンパク質・エネルギー栄養不良の一型で、筋肉量と皮下脂肪の著明な喪失により骨格様の外観を呈し、浮腫を伴わない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "クワシオルコルはタンパク質不足がエネルギー不足より相対的に大きい病態で、両側性の浮腫、変色した脆い毛髪、光沢のある皮膚、肝腫大、低アルブミン血症を特徴とする。エネルギー摂取がほぼ保たれていても発症しうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "マラスムスとクワシオルコルはタンパク質・エネルギー栄養不良の両端の病型であり、両者の特徴を併せ持つマラスムス・クワシオルコルもある。鑑別の鍵は浮腫の有無である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "重症急性栄養不良の診断基準は、6-59か月児では上腕周囲径115mm未満、体重身長比のZスコア-3未満、または両側性浮腫のいずれかである。成人の絶食後の評価ではこの小児基準はそのまま用いない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "2週間の絶食後に輸液・栄養を再開するときに問題になるのはマラスムスそのものではなく、リフィーディング症候群である。飢餓状態でインスリンが低下しリン・カリウム・マグネシウムなどの体内貯蔵が枯渇したところへ糖質が再導入されると、インスリン上昇によりこれらの電解質が細胞内に移動して血清値が急低下する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "リフィーディング症候群は、カロリー再導入後5日以内に血清リン・カリウム・マグネシウムのいずれかが10-20%低下すれば軽症、20-30%低下すれば中等症、30%超の低下または臓器障害・チアミン欠乏を伴えば重症と定義される。低リン血症が代表的な所見である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "リフィーディング症候群の高リスク者は、栄養再開前にリスク評価を行い、低用量から緩徐に栄養を開始し、チアミンを栄養開始前に投与し、リン・カリウム・マグネシウムを補充しながら血清電解質を頻回に監視する。急速な全量投与は避ける。チアミンの具体的な投与量は指針により異なり、ここでは用量を断定しない。 [?]",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment_management",
+      "title": "タンパク質・動物性脂肪と胆石・LDLコレステロール",
+      "statements": [
+        {
+          "id": "C25",
+          "text": "コレステロール胆石は、胆汁がコレステロールで過飽和になり、胆汁酸塩とレシチンで溶解しきれなくなってコレステロール結晶が析出し、胆囊の運動低下による停滞とムチンによる核形成が加わって形成される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "胆石の危険因子は女性、加齢、肥満、糖尿病、急速な体重減少、胆囊運動低下、エストロゲンなどの薬剤であり、タンパク質の過剰摂取そのものが胆石形成の確立した直接原因ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "総タンパク質摂取量と胆石症リスクの関連を調べた症例対照研究では、総タンパク質摂取はむしろ保護的に働く可能性が示され、中等量の摂取で最も強い関連がみられた。植物性タンパク質は保護因子、動物性タンパク質は危険因子とされた。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "高タンパク質摂取は尿中カルシウム排泄の増加や尿pHの低下など腎機能関連指標を生理的に上昇させるが、推奨量を超える摂取が特異的に結石や腎疾患を引き起こすというエビデンスは見いだされなかったとする包括的レビューがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "動物性脂肪の過剰摂取は血中LDLコレステロールを低下させるのではなく、上昇させる。飽和脂肪酸は牛肉・豚肉・鶏肉・全脂肪乳製品など動物性食品に多く、過剰摂取は血中LDLコレステロールを上げる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "飽和脂肪酸を不飽和脂肪酸、特に多価不飽和脂肪酸に置き換えるとLDLコレステロールが下がり、無作為化比較試験では心血管疾患が約30%減少した。米国心臓協会は飽和脂肪酸を総カロリーの6%未満に抑えることを推奨し、LDLコレステロール上昇者では5-6%が目安とされる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "アルコールと尿酸：排泄低下 vs 産生増加",
+      "points": "アルコールは乳酸による尿酸排泄の競合的阻害で排泄を低下させると同時に、ATP分解亢進で尿酸産生も増加させる。排泄低下だけが機序ではなく両方が関与する。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "高糖質食と体重：割合 vs 総カロリー",
+      "points": "糖質摂取割合が高いこと自体は体重減少をもたらさず、体重を決めるのは総エネルギー収支である。高糖質・低脂肪食は総カロリーが抑えられやすいが、添加糖による過剰摂取では体重が増える。",
+      "sourceIds": [
+        "SRC11",
+        "SRC12"
+      ]
+    },
+    {
+      "topic": "絶食後の輸液：マラスムス vs リフィーディング症候群",
+      "points": "2週間の絶食後に輸液・栄養を再開して警戒すべきはマラスムスではなくリフィーディング症候群で、低リン・低カリウム・低マグネシウム血症とチアミン欠乏が特徴である。マラスムスは慢性的な総エネルギー不足による消耗そのものを指す。",
+      "sourceIds": [
+        "SRC2",
+        "SRC10"
+      ]
+    },
+    {
+      "topic": "マラスムス vs クワシオルコル",
+      "points": "マラスムスは総エネルギー不足による重度の消耗で浮腫なし、クワシオルコルはタンパク質不足が相対的に大きく両側性浮腫・低アルブミン血症・肝腫大を伴う。両者の鑑別の鍵は浮腫の有無である。",
+      "sourceIds": [
+        "SRC10",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "タンパク質過剰と胆石：直接原因 vs 関連因子",
+      "points": "タンパク質の過剰摂取そのものが胆石形成の確立した直接原因ではなく、症例対照研究では総タンパク質摂取はむしろ保護的に働く可能性が示された。胆石の主因は胆汁のコレステロール過飽和と胆囊運動低下で、肥満や急速な体重減少が危険因子である。",
+      "sourceIds": [
+        "SRC8",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "動物性脂肪とLDL：低下 vs 上昇",
+      "points": "動物性脂肪に多い飽和脂肪酸の過剰摂取はLDLコレステロールを低下させるのではなく上昇させる。飽和脂肪酸を不飽和脂肪酸に置き換えるとLDLコレステロールは下がる。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "胆石の種類：コレステロール結石 vs 色素結石",
+      "points": "コレステロール結石は胆汁のコレステロール過飽和が主因で肥満・急速な体重減少と関連する。色素結石はビリルビン過剰や溶血・感染が背景にあり、機序が異なる。",
+      "sourceIds": [
+        "SRC6",
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "体重減少と胆石：緩徐な減量 vs 急速な減量",
+      "points": "緩徐な体重減少は長期的には胆石リスクを下げる方向に働くが、急速な体重減少（1.5kg/週超や24%超の減少）は胆汁のコレステロール過飽和と胆囊運動低下を介して胆石リスクを上げる。",
+      "sourceIds": [
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "尿酸上昇の機序：アルコール vs 果糖",
+      "points": "アルコールは乳酸による排泄低下とATP分解による産生増加の両方で尿酸を上げる。果糖はフルクトキナーゼによるATP枯渇で尿酸産生を促し、長期には腎排泄も抑制するが、等カロリー交換では尿酸への影響は認められにくい。",
+      "sourceIds": [
+        "SRC1",
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "リフィーディング症候群の重症度：低下率で分ける",
+      "points": "カロリー再導入後5日以内のリン・カリウム・マグネシウムの低下率で軽症10-20%、中等症20-30%、重症は30%超または臓器障害・チアミン欠乏と分ける。絶対値だけでなく再導入前からの低下率が定義の中心である。",
+      "sourceIds": [
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "栄養不良の診断：小児のSAM基準 vs 成人の絶食評価",
+      "points": "小児の重症急性栄養不良はMUAC 115mm未満・WHZ -3未満・両側性浮腫で診断するが、成人の2週間絶食後の評価ではこの基準はそのまま用いず、リフィーディング症候群のリスク評価（BMI・体重減少率・摂取途絶期間・電解質）が中心になる。",
+      "sourceIds": [
+        "SRC10",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "タンパク質過剰の影響：胆石 vs 腎・骨への影響",
+      "points": "タンパク質過剰が胆石を直接作るという確立した関係はない一方、高タンパク質摂取は尿中カルシウム排泄増加や尿pH低下など腎・骨関連指標を生理的に変動させる。ただしそれが結石や腎疾患を特異的に引き起こすエビデンスは見いだされていない。",
+      "sourceIds": [
+        "SRC9",
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "飽和脂肪酸 vs 不飽和脂肪酸",
+      "points": "飽和脂肪酸はLDLコレステロールを上げ、動物性食品とトロピカルオイルに多い。不飽和脂肪酸への置き換えはLDLコレステロールを下げ、心血管疾患を減らす。コレステロール摂取量そのものより飽和脂肪酸の影響が大きい。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "糖質制限 vs 脂質制限：体重減少効果",
+      "points": "低糖質食と低脂肪食の体重減少効果の差は小さく有意でないことが多く、どちらが優れるかより総エネルギー制限の継続が重要である。糖質割合の高低だけでは体重減少の成否は決まらない。",
+      "sourceIds": [
+        "SRC12",
+        "SRC11"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第115回（2021年）の出題時点では、ASPENのリフィーディング症候群コンセンサス（2020年）とACR痛風ガイドライン（2020年）が最新の枠組みであった。WHOの消耗症・栄養性浮腫ガイドラインは2023年版で本問の出題後に更新されており、小児の重症急性栄養不良の診断・管理の記述は出題当時の2013年版とは一部異なる。",
+    "飽和脂肪酸とLDLコレステロールの関係は米国心臓協会の2017年大統領勧告で確立されており、出題当時も現在も枠組みは変わっていない。",
+    "高タンパク質摂取と結石・腎疾患の関係は、ドイツ栄養学会の包括的レビュー（2023年）でエビデンスの確実性が整理されたが、出題当時はこの結論は存在しなかった。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Nonpharmacological Management of Gout and Hyperuricemia: Hints for Better Lifestyle",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30202351/",
+      "publisher": "PubMed / American Journal of Medicine (review)",
+      "kind": "review",
+      "points": "重い飲酒はアデニン核酸分解と乳酸産生を介して尿酸値を上げ痛風リスクを上げる、絶食は尿酸排泄を下げ、果糖は尿酸産生増加・排泄低下で尿酸を上げる、肥満と体重増加は尿酸と痛風リスクを上げる"
+    },
+    {
+      "id": "SRC2",
+      "title": "ASPEN Consensus Recommendations for Refeeding Syndrome (Nutr Clin Pract 2020;35:178-195)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32115791/",
+      "publisher": "American Society for Parenteral and Enteral Nutrition",
+      "kind": "society",
+      "points": "リフィーディング症候群の定義はカロリー再導入後5日以内の血清リン・カリウム・マグネシウム低下10-20%軽症、20-30%中等症、30%超または臓器障害・チアミン欠乏で重症、リスク層別化とスクリーニング・治療戦略"
+    },
+    {
+      "id": "SRC3",
+      "title": "WHO guideline on the prevention and management of wasting and nutritional oedema (acute malnutrition) in infants and children under 5 years (2023)",
+      "url": "https://www.who.int/publications/i/item/9789240082830",
+      "publisher": "World Health Organization",
+      "kind": "guideline",
+      "points": "消耗症と栄養性浮腫（急性栄養不良）の予防と管理に関する世界的規範ガイドライン、2013年版を置き換える、重症消耗症・栄養性浮腫への治療食による栄養治療"
+    },
+    {
+      "id": "SRC4",
+      "title": "Saturated Fats",
+      "url": "https://www.heart.org/en/healthy-living/healthy-eating/eat-smart/fats/saturated-fats",
+      "publisher": "American Heart Association",
+      "kind": "society",
+      "points": "飽和脂肪酸の過剰摂取は血中LDLコレステロールを上げる、飽和脂肪酸は牛肉・豚肉・鶏肉・全脂肪乳製品など動物性食品に多い、総カロリーの6%未満を目標とする"
+    },
+    {
+      "id": "SRC5",
+      "title": "Dietary Fats and Cardiovascular Disease: A Presidential Advisory From the American Heart Association (Circulation 2017)",
+      "url": "https://www.ahajournals.org/doi/10.1161/cir.0000000000000510",
+      "publisher": "American Heart Association",
+      "kind": "society",
+      "points": "飽和脂肪酸がLDLコレステロールを上げることは確立した知見、飽和脂肪酸を不飽和脂肪酸（特に多価不飽和脂肪酸）に置き換えるとLDLコレステロールが下がり心血管疾患が約30%減る、LDLコレステロール上昇者では飽和脂肪酸を総エネルギーの5-6%へ"
+    },
+    {
+      "id": "SRC6",
+      "title": "Gallstones in obesity and weight loss (Eur J Gastroenterol Hepatol 2000;12:1347-1352)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11192327/",
+      "publisher": "PubMed",
+      "kind": "review",
+      "points": "肥満者でコレステロール胆石の有病率が上がる、体重減少でさらにリスクが上がる、機序は胆汁のコレステロール過飽和で肝臓での合成増加と胆汁への分泌増加による、急速な体重減少・1.5kg/週超・24%超の体重減少が危険因子"
+    },
+    {
+      "id": "SRC7",
+      "title": "Fructose Intake, Serum Uric Acid, and Cardiometabolic Disorders: A Critical Review (Nutrients 2017;9:395)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5409734/",
+      "publisher": "MDPI / PubMed Central",
+      "kind": "review",
+      "points": "果糖摂取と血清尿酸には直接の関係があり、果糖代謝はフルクトキナーゼによるATP枯渇とAMP増加を介して尿酸産生を促す、長期の果糖投与は尿酸の腎排泄を抑制する、等カロリーでの果糖交換では尿酸への影響は認められにくい"
+    },
+    {
+      "id": "SRC8",
+      "title": "The Association Between Dietary Protein Intake and Gallstone Disease: A Case-Control Study",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12660632/",
+      "publisher": "PubMed Central",
+      "kind": "primary",
+      "points": "総タンパク質摂取は胆石症リスクに保護的に働く可能性があり中等量摂取で最も強い、植物性タンパク質は保護因子、動物性タンパク質は危険因子、胆石の90%超はコレステロール結石、肥満・脂質異常・急速な体重減少が修飾可能な危険因子"
+    },
+    {
+      "id": "SRC9",
+      "title": "Protein intake and risk of urolithiasis and kidney diseases: an umbrella review of systematic reviews for the evidence-based guideline of the German Nutrition Society (Eur J Nutr 2023)",
+      "url": "https://link.springer.com/article/10.1007/s00394-023-03143-7",
+      "publisher": "German Nutrition Society / Springer",
+      "kind": "review",
+      "points": "推奨量を超える高タンパク質摂取が結石リスクと関連しないとするエビデンスの確実性はpossible、尿中カルシウム排泄・尿pH・血清尿素などの腎機能関連指標は生理的に上昇する、タンパク質過剰が特異的に結石や腎疾患を引き起こすエビデンスは見いだされなかった"
+    },
+    {
+      "id": "SRC10",
+      "title": "Severe acute malnutrition (MSF Clinical Guidelines, updated February 2024)",
+      "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/severe-acute-malnutrition-16689141.html",
+      "publisher": "Medecins Sans Frontieres",
+      "kind": "guideline",
+      "points": "重症急性栄養不良はエネルギー・脂肪・タンパク質・微量栄養素の不足による、マラスムスは筋肉量と皮下脂肪の著明な喪失による骨格様の外観、クワシオルコルは両側性浮腫・変色した脆い毛髪・光沢のある皮膚、診断基準はMUAC 115mm未満またはWHZ -3未満または両側性浮腫、治療はF-75・F-100・RUTFによる段階的栄養治療"
+    },
+    {
+      "id": "SRC11",
+      "title": "Are high carbohydrate diets energy-restrictive? How nutritious are they? (USDA ARS)",
+      "url": "https://www.ars.usda.gov/research/publications/publication/?seqNo115=126800",
+      "publisher": "United States Department of Agriculture, Agricultural Research Service",
+      "kind": "primary",
+      "points": "エネルギー摂取が正のエネルギーバランスになることが体重増加に寄与する、低脂肪食は一般にエネルギー制限的で肥満リスクを下げうる、高脂肪食はリスクを上げる、総エネルギーの55%超を糖質から摂る高糖質食群はエネルギー制限的で栄養価の高い食事でBMI 25未満が多い"
+    },
+    {
+      "id": "SRC12",
+      "title": "Two more pieces to the 1000-piece carbohydrate puzzle (Am J Clin Nutr)",
+      "url": "https://ajcn.nutrition.org/article/S0002-9165(23)04667-1/fulltext",
+      "publisher": "American Journal of Clinical Nutrition",
+      "kind": "review",
+      "points": "糖質の許容多量栄養素分布範囲は45-65%、添加糖は25%以下が提案される、糖質は1gあたり4kcalで他のカロリー源と同様に体重増加のしやすさは変わらない、体重の増減を決めるのは総カロリーである"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

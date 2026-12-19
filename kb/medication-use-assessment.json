@@ -1,0 +1,501 @@
+{
+  "conceptId": "medication-use-assessment",
+  "nameJa": "薬物治療前の患者情報評価",
+  "nameEn": "Medication Use Assessment",
+  "questionIds": [
+    "medical-111-B-058"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・目的",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "薬物治療前の患者情報評価とは、処方に先立って、患者の服用薬・アレルギー歴・服薬能力・治療への希望などを把握し、安全で実行可能な薬物治療を選択するための情報収集である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "薬物治療の検討に有用な情報は、薬の有効性・安全性・服薬の実行可能性のいずれかに影響するものであり、それ以外の情報は処方判断には寄与しない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "高齢者では加齢による薬物動態・薬力学の変化と多剤服用が薬物有害事象の二大要因であり、薬物治療前の評価がとくに重要になる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "包括的な薬物レビューでは、患者とともに各薬剤のリスクとベネフィットを検討し、今後の治療方針を決定する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "薬物治療の決定は、エビデンスだけでなく患者個人の希望・価値観・生活状況を踏まえて行う person-centred な過程である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical",
+      "title": "服用薬の把握・レコンシリエーション",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "メディケーション・レコンシリエーションは、患者が実際に服用している薬の正確なリストを作成し、現在の処方と照合して不一致を解消する正式な手続きである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "最良の服薬歴（best possible medication history）は、患者への聞き取りを出発点とし、少なくとも1つの信頼できる情報源（お薬手帳・薬局記録・他院の処方記録など）で裏付けて作成する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "服用薬の把握には、処方薬だけでなく市販薬・サプリメント・頓用薬・吸入薬・点眼薬・貼付剤なども含める。これらは処方記録だけでは把握できない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "服用薬のリストには、薬剤名・用量・剤形・用法・服用期間・適応を記録し、最近の変更や中止した薬も確認する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "複数の医療機関から処方を受けている高齢者では、処方全体が把握されず重複処方や薬物相互作用が起きやすいため、服用薬全体像の把握が処方見直しの前提になる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "お薬手帳は患者の服用歴を経時的に管理するもので、医師・薬剤師が確認することで相互作用防止や副作用回避に資する。手帳にはアレルギー歴・副作用歴・主な既往歴も記録される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical",
+      "title": "薬物アレルギー・副作用歴",
+      "statements": [
+        {
+          "id": "C12",
+          "text": "薬物アレルギーが疑われる人を評価する際は、病歴聴取と身体診察を行い、反応の徴候・パターンと発現時期から薬物アレルギーを疑うかどうかを判断する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "薬物アレルギーの状態は診療記録に「drug allergy」「none known」「unable to ascertain」のいずれかで文書化し、確認できた場合は薬剤名・反応の徴候と重症度・発現日を最低限記録する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "新たな薬物アレルギー反応が疑われる場合は、薬剤名（一般名・商品名）と剤形・用量、反応の内容、適応、発現日時、服用回数・日数、投与経路、将来避けるべき薬剤を構造化して記録する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "薬物アレルギーと、免疫学的機序を伴わない副作用や不耐性は区別して記録する。区別がつかないまま「アレルギーあり」とだけ記録すると、必要な薬が不必要に避けられる原因になる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "医療機関を受診する際などに共有すべき医薬品情報には、既知の薬物アレルギーと反応の種類が含まれ、NICE NG5は薬物アレルギーのガイドラインを参照するよう求めている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical",
+      "title": "剤形・服薬能力・アドヒアランス",
+      "statements": [
+        {
+          "id": "C17",
+          "text": "患者によって飲みやすい剤形や使用しやすい剤形が異なるため、患者が正しく使用できる剤形かを確認する必要がある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "剤形の選択では、患者の日常生活動作（ADL）の低下に適した剤形を選ぶ。嚥下障害がある患者には剤形変更や簡易懸濁法・服薬補助ゼリーなどの服用方法の提案も行う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "一包化を行うことが必ずしも服薬アドヒアランスを向上させる方法ではないことに注意する。服薬セットケースや服薬カレンダーなど、患者に適した調剤方法を検討する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "服薬アドヒアランスの低下には、服用管理能力の低下（認知機能・視力・手指機能・ADLの低下）、嚥下機能障害、処方の複雑さ、自己判断による服薬中止などが関与する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "処方の工夫として、服用回数を減らす長時間作用型薬剤の使用、服用方法の統一、配合剤の使用などがあり、患者が継続しやすい処方を目指す。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical",
+      "title": "患者の希望・共有意思決定",
+      "statements": [
+        {
+          "id": "C22",
+          "text": "共有意思決定は、患者と医療者がともに治療の選択を行う協働的な過程で、エビデンスと患者個人の希望・信念・価値観の両方に基づいて選択肢を選ぶ。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "共有意思決定では、治療を受けないことや現状を変えないことも常に選択肢に含まれ、患者は意思決定への関与の度合いを自分で選ぶことができる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "構造化された薬物レビューでは、患者本人の見解・懸念・問題点を確認し、患者と合意して治療を最適化することを目的とする。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "患者が薬物の処方を希望しているかどうかを確認することは、治療への同意と、その後の服薬アドヒアランスを左右するため、薬物治療の検討に有用である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "患者の希望を確認せずに処方だけを決めると、患者の価値観に合わない治療となり、服用されずに治療が成立しないおそれがある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical",
+      "title": "有用でない情報と処方判断の境界",
+      "statements": [
+        {
+          "id": "C27",
+          "text": "民間医療保険への加入状況は、薬の有効性・安全性・相互作用・服薬能力のいずれにも影響しないため、薬物治療を検討するうえで有用な情報ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "医薬品医療機器等法の目的は、医薬品の品質・有効性・安全性の確保と、医薬品の使用による保健衛生上の危害の発生・拡大の防止であり、処方の判断は医学的必要性と安全性に基づくものである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "処方にあたって共有すべき情報は、患者の連絡先・アレルギー・現在服用中の薬剤・薬剤の変更・モニタリングの必要性などであり、保険加入の有無はその中に含まれない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "日本では処方薬の費用は公的医療保険の給付対象であり、民間医療保険の加入は処方内容の決定に影響しない。[?]",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC10"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "薬物治療前の評価は「何を処方するか」を決めるための医学的・服薬上の情報収集であり、診断そのものではない。診断は病歴・身体所見・検査で行い、薬物評価はその後の処方選択の安全性と実行可能性を支える。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "診断のための情報 vs 処方のための情報"
+    },
+    {
+      "points": "服用薬の把握は「処方された薬のリスト」ではなく「実際に服用している薬のリスト」である。市販薬・サプリメント・頓用薬・吸入薬・点眼薬など処方箋に載らないものも含める。",
+      "sourceIds": [
+        "SRC2",
+        "SRC5",
+        "SRC9"
+      ],
+      "topic": "処方リスト vs 実際の服用リスト"
+    },
+    {
+      "points": "薬物アレルギーは「薬が合わなかった」という曖昧な記憶では不十分で、薬剤名・症状・重症度・発現時期を記録する。アレルギーと副作用（不耐性）は区別して記録し、回避すべき薬剤を明確にする。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "薬物アレルギー vs 副作用・不耐性"
+    },
+    {
+      "points": "アレルギー歴が「なし」と確認できた場合も「none known」として記録する価値がある。「不明」のまま処方することと、確認済みで「なし」であることは安全性の意味が違う。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "アレルギーなしの確認 vs 未確認"
+    },
+    {
+      "points": "剤形の選択は薬効の強さの問題ではなく、患者が正しく使用できるかの問題である。錠剤が飲めなければ散剤・液剤・貼付剤などへの変更を検討し、嚥下機能や手指の機能も併せて評価する。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "剤形の選択 vs 薬効の選択"
+    },
+    {
+      "points": "一包化は服薬支援の一手段だが、必ずしもアドヒアランスを向上させるわけではない。患者の服用管理能力・認知機能・生活環境に合わせて、服薬カレンダーや家族による介助など別の方法も検討する。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "一包化 vs その他の服薬支援"
+    },
+    {
+      "points": "ポリファーマシーは単に薬剤数が多いことではなく、薬物有害事象・服用過誤・アドヒアランス低下につながる状態を指す。6剤以上で有害事象が増える傾向があるが、剤数だけで適否は決まらない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "多剤服用 vs ポリファーマシー"
+    },
+    {
+      "points": "処方カスケードは、ある薬の有害事象を新たな症状と誤認してさらに薬を追加する悪循環である。新しい症状が出たときは、まず服用中の薬が原因でないかを疑う。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "処方カスケード vs 新規疾患の発症"
+    },
+    {
+      "points": "患者が処方を希望しているかは、治療の必要性とは別の軸である。医学的に必要でも患者が望まなければ共有意思決定で合意形成を図り、希望がなければ処方しない選択肢も含めて話し合う。",
+      "sourceIds": [
+        "SRC6",
+        "SRC2"
+      ],
+      "topic": "処方の希望 vs 処方の医学的必要性"
+    },
+    {
+      "points": "民間医療保険への加入状況は、薬の有効性・安全性・相互作用・服薬能力のいずれにも影響しないため、薬物治療の検討には有用でない。処方の可否は医学的必要性と安全性で判断される。",
+      "sourceIds": [
+        "SRC2",
+        "SRC10"
+      ],
+      "topic": "民間医療保険の加入 vs 処方判断"
+    },
+    {
+      "points": "公的医療保険の資格確認は受診・請求の手続き上の情報であり、どの薬を選ぶかという処方内容の判断とは別である。保険の種類が薬の適応を変えることはない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC10"
+      ],
+      "topic": "保険資格の確認 vs 処方内容の決定"
+    },
+    {
+      "points": "お薬手帳は患者が携帯する服用歴の記録で、複数の医療機関・薬局にまたがる処方を一元化する。電子カルテの処方歴だけでは他院の処方や市販薬は把握できないため、両者を突き合わせて確認する。",
+      "sourceIds": [
+        "SRC7",
+        "SRC5"
+      ],
+      "topic": "お薬手帳 vs 院内の処方記録"
+    },
+    {
+      "points": "メディケーション・レコンシリエーションは入院・転院・退院などの移行期に行う照合の手続きで、平時の処方見直し（メディケーション・レビュー）とは目的が違う。前者はリストの正確さ、後者は各薬の適正さの評価である。",
+      "sourceIds": [
+        "SRC5",
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "レコンシリエーション vs メディケーション・レビュー"
+    },
+    {
+      "points": "高齢者では加齢による薬物動態・薬力学の変化と多剤服用が薬物有害事象の二大要因である。若年成人と同じ用量・同じ薬剤選択では安全性が確保できないことがあり、腎機能や併存疾患を踏まえた見直しが必要になる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC8"
+      ],
+      "topic": "高齢者の薬物療法 vs 若年成人の薬物療法"
+    }
+  ],
+  "eraConsiderations": [
+    "第111回医師国家試験（2017年）出題時は、NICE NG5（2015年）やNICE CG183（2014年）は既に公表されており、服用薬の照合・構造化された薬物レビュー・薬物アレルギーの記録という枠組みは確立していた。",
+    "厚生労働省「高齢者の医薬品適正使用の指針（総論編）」は2018年5月に公表されたため第111回出題時には存在しなかったが、その内容は日本老年医学会「高齢者の安全な薬物療法ガイドライン2015」など既存の知見を引き継いだものであり、薬物治療前の評価という概念自体は出題当時から変わっていない。",
+    "AGS Beers Criteriaは出題当時は2015年版が用いられており、2023年版はその後の改訂である。高齢者で避けるべき薬剤の考え方は共通だが、個別の薬剤リストは版によって異なる。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "高齢者の医薬品適正使用の指針（総論編）",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc3422&dataType=1",
+      "publisher": "厚生労働省",
+      "kind": "guideline",
+      "points": "ポリファーマシーの概念、処方見直しのフローチャート、服薬支援（剤形の選択・一包化の注意点・服用管理能力低下の要因）、処方カスケード"
+    },
+    {
+      "id": "SRC2",
+      "title": "Medicines optimisation: the safe and effective use of medicines to enable the best possible outcomes (NG5)",
+      "url": "https://www.nice.org.uk/guidance/ng5",
+      "publisher": "National Institute for Health and Care Excellence (NICE)",
+      "kind": "guideline",
+      "points": "共有すべき医薬品情報（既知の薬物アレルギー・現在服用中の薬剤・剤形を含む）、24時間以内のレコンシリエーション、構造化された薬物レビュー、患者の見解の確認、患者決定支援"
+    },
+    {
+      "id": "SRC3",
+      "title": "Drug allergy: diagnosis and management (CG183)",
+      "url": "https://www.nice.org.uk/guidance/cg183/chapter/recommendations#assessment-2",
+      "publisher": "National Institute for Health and Care Excellence (NICE)",
+      "kind": "guideline",
+      "points": "薬物アレルギーの評価（病歴・診察・発現時期）、アレルギー状態の文書化（drug allergy / none known / unable to ascertain）、記録すべき最小項目、新規反応の構造化記録"
+    },
+    {
+      "id": "SRC4",
+      "title": "Medication Safety in Polypharmacy: Technical Report (WHO/UHC/SDS/2019.11)",
+      "url": "https://www.who.int/publications/i/item/WHO-UHC-SDS-2019.11",
+      "publisher": "World Health Organization (WHO)",
+      "kind": "official",
+      "points": "ポリファーマシーにおける包括的薬物レビュー、患者中心のアプローチ、処方カスケード、患者の関与と医薬品情報の共有"
+    },
+    {
+      "id": "SRC5",
+      "title": "Medications at Transitions and Clinical Handoffs (MATCH) Toolkit for Medication Reconciliation",
+      "url": "https://www.ahrq.gov/patient-safety/settings/hospital/match/index.html",
+      "publisher": "Agency for Healthcare Research and Quality (AHRQ)",
+      "kind": "official",
+      "points": "メディケーション・レコンシリエーションの定義と手順、最良の服薬歴の作成、移行期における照合の重要性"
+    },
+    {
+      "id": "SRC6",
+      "title": "Shared decision making (NG197)",
+      "url": "https://www.nice.org.uk/guidance/ng197/chapter/Context",
+      "publisher": "National Institute for Health and Care Excellence (NICE)",
+      "kind": "guideline",
+      "points": "共有意思決定の定義（エビデンスと患者の希望・信念・価値観に基づく共同決定）、治療を受けない選択肢の包含、関与の度合いを患者が選ぶこと"
+    },
+    {
+      "id": "SRC7",
+      "title": "お薬手帳について",
+      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/e-okusuritecho.html",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "お薬手帳の定義（服用歴を経時的に管理）、相互作用防止・副作用回避への寄与、記録項目（アレルギー歴・副作用歴・既往歴）、薬機法施行規則上の位置づけ"
+    },
+    {
+      "id": "SRC8",
+      "title": "American Geriatrics Society 2023 updated AGS Beers Criteria for potentially inappropriate medication use in older adults (J Am Geriatr Soc 2023;71:2052-2081)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568/",
+      "publisher": "American Geriatrics Society",
+      "kind": "primary",
+      "points": "高齢者で避けるべき潜在的に不適切な薬剤の明示的リスト、薬物相互作用・腎機能に応じた用量調整、65歳以上への適用"
+    },
+    {
+      "id": "SRC9",
+      "title": "How to take a best possible medication history (MATCH UP medicines)",
+      "url": "https://www.safetyandquality.gov.au/sites/default/files/2021-12/matchup_brochure.pdf",
+      "publisher": "Australian Commission on Safety and Quality in Health Care",
+      "kind": "official",
+      "points": "最良の服薬歴の取り方（処方薬・市販薬・補完薬、用量・剤形・頻度・期間・適応、最近の変更、既往の副作用）、移行期の照合"
+    },
+    {
+      "id": "SRC10",
+      "title": "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律（昭和35年法律第145号）",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=81004000&dataType=0&pageNo=1",
+      "publisher": "厚生労働省（法令）",
+      "kind": "law",
+      "points": "第1条の目的（医薬品の品質・有効性・安全性の確保、保健衛生上の危害の発生・拡大の防止）、医薬品の定義"
+    }
+  ],
+  "researchedBy": "muse-lane",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

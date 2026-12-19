@@ -1,0 +1,528 @@
+{
+  "conceptId": "malignant-hyperthermia",
+  "nameJa": "悪性高熱症",
+  "nameEn": "Malignant Hyperthermia",
+  "questionIds": [
+    "medical-113-F-056"
+  ],
+  "sections": [
+    {
+      "type": "definition_diagnosis",
+      "title": "定義・病因",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "悪性高熱症は揮発性吸入麻酔薬や脱分極性筋弛緩薬サクシニルコリンへの曝露で発症する、骨格筋の遺伝性・薬理遺伝学的高代謝性疾患である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "原因は主にリアノジン受容体遺伝子RYR1の変異であり、常染色体優性遺伝が典型的である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "その他の原因遺伝子としてCACNA1SやSTAC3が知られている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "トリガー薬により筋小胞体からカルシウムが制御不能に放出され、持続的な筋収縮とATP消費亢進が起こる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "発症頻度は麻酔1万〜25万件に1件程度とされるが、報告により幅があり、Orphanetでは5,000〜5万〜10万件に1件とされている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "etiology",
+      "title": "誘因薬・安全な薬剤",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "トリガーとなるのはすべての揮発性吸入麻酔薬（セボフルラン、デスフルラン、イソフルラン、ハロタンなど）である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "脱分極性筋弛緩薬サクシニルコリン（スキサメトニウム）もトリガーである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "亜酸化窒素、プロポフォールなどの静脈麻酔薬、非脱分極性筋弛緩薬、局所麻酔薬はトリガーにならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "既知の易罹患性がある場合はトリガー薬を避け、全静脈麻酔や区域麻酔を用いる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "まれに激しい運動や熱ストレスが発症の引き金になることがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical_features",
+      "title": "臨床像",
+      "statements": [
+        {
+          "id": "C11",
+          "text": "最も早期の徴候は原因不明の呼気終末二酸化炭素の上昇であり、換気を増やしても下がらない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "頻脈、頻呼吸、低酸素血症、高炭酸ガス血症がみられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "咬筋痙攣（開口障害）や全身の筋強直がみられることがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "体温上昇は遅れて現れることが多く、発熱を待って診断してはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "混合性（呼吸性と代謝性）アシドーシス、高カリウム血症、不整脈、低血圧を来す。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "横紋筋融解によりミオグロビン尿（赤褐色尿）とクレアチンキナーゼ上昇を来し、急性腎障害に至ることがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "laboratory_imaging",
+      "title": "診断・検査",
+      "statements": [
+        {
+          "id": "C17",
+          "text": "診断は臨床像に基づくもので、確定検査を待って治療を遅らせてはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "易罹患性の確定診断の標準は筋生検によるカフェイン・ハロタン拘縮試験（CHCT／IVCT）である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "カフェイン・ハロタン拘縮試験は感度97%、特異度78%程度と報告されている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "易罹患性の臨床的可能性の評価にはLarachらの臨床グレーディングスケールが用いられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "遺伝子検査はRYR1などの病的バリアントを検出することで易罹患性の評価に用いられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C22",
+          "text": "疑ったら直ちにトリガー薬を中止し、手術の中止・延期を検討し、非トリガー麻酔（全静脈麻酔）に切り替える。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "100%酸素で高流量・分時換気量2〜3倍で過換気する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "ダントロレン静注が唯一の特異的治療である。MHAUS・EMHGでは初回2〜2.5 mg/kgを速やかに投与し、症状が改善するまで繰り返すが、JSA 2025ガイドラインでは日本の添付文書用量（1 mg/kg）に配慮して初回1〜2 mg/kgとしている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "冷却は体温39℃超または急速に上昇する場合に行い、38℃を下回ったら中止する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "高カリウム血症はカルシウム製剤・重炭酸・グルコース・インスリンなどで治療し、ダントロレンとの併用でカルシウム拮抗薬は避ける。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "危機後は少なくとも24時間はICUで監視し、再燃に注意する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "differential",
+      "title": "本問の要点",
+      "statements": [
+        {
+          "id": "C28",
+          "text": "本問は揮発性吸入麻酔薬による緩徐導入後にサクシニルコリン投与で頻脈、開口障害（咬筋痙攣）、赤褐色尿（ミオグロビン尿）、急速な体温上昇、代謝性アシドーシスが出現した悪性高熱症の典型像である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "赤褐色尿は横紋筋融解によるミオグロビン尿であり、尿路出血による血尿とは機序が異なる。ミオグロビン尿では尿試験紙でヘム陽性となるが顕微鏡で赤血球を認めない[?]。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "本問の正答はd（悪性高熱症）である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "悪性高熱症は揮発性吸入麻酔薬やサクシニルコリンへの曝露で発症するのに対し、悪性症候群は抗精神病薬などのドパミン受容体拮抗薬への反応、またはドパミン作動薬の急な中止で発症する。誘因薬が全く異なる。",
+      "sourceIds": [
+        "SRC4",
+        "SRC8"
+      ],
+      "topic": "悪性高熱症 vs 悪性症候群（誘因薬）"
+    },
+    {
+      "points": "悪性高熱症の特異的治療はダントロレン静注である。一方、悪性症候群の治療は原因薬の中止と支持療法が中心であり、重症例ではブロモクリプチンやダントロレンが用いられる。ダントロレンは両者に使われるが、悪性症候群ではドパミン作動薬の回復が治療の柱の一つである。",
+      "sourceIds": [
+        "SRC3",
+        "SRC8"
+      ],
+      "topic": "悪性高熱症 vs 悪性症候群（治療）"
+    },
+    {
+      "points": "敗血症は感染に対する宿主反応の失調による生命を脅かす臓器機能障害であり、SOFAスコア2点以上の上昇で定義される。悪性高熱症は感染巣を伴わず、麻酔薬曝露直後に急速に進行する点で異なる。敗血症では感染巣の同定と抗菌薬投与が中心となる。",
+      "sourceIds": [
+        "SRC4",
+        "SRC9"
+      ],
+      "topic": "悪性高熱症 vs 敗血症"
+    },
+    {
+      "points": "腎盂腎炎は細菌による腎盂・腎実質の感染症で、発熱・側腹部痛・排尿時痛・膿尿が典型像であり、尿培養で診断する。悪性高熱症では側腹部痛や排尿症状はみられず、麻酔薬曝露が契機である点で異なる。",
+      "sourceIds": [
+        "SRC4",
+        "SRC11"
+      ],
+      "topic": "悪性高熱症 vs 腎盂腎炎"
+    },
+    {
+      "points": "赤褐色尿は横紋筋融解によるミオグロビン尿であり、尿路出血による血尿とは機序が異なる。ミオグロビン尿では尿試験紙でヘム陽性となるが、尿沈渣に赤血球を認めない[?]。",
+      "sourceIds": [
+        "SRC10"
+      ],
+      "topic": "ミオグロビン尿 vs 血尿（尿路出血）"
+    },
+    {
+      "points": "EMHGの2024年改訂ガイドラインでは、悪性高熱症の鑑別診断としてセロトニン症候群が追加された。両者は高体温と筋強直を来しうる点で類似するが、誘因薬が異なる[?]。",
+      "sourceIds": [
+        "SRC12"
+      ],
+      "topic": "悪性高熱症 vs セロトニン症候群"
+    },
+    {
+      "points": "原因不明の呼気終末二酸化炭素の上昇が最も早期の徴候であり、換気を増やしても下がらない。一方、体温上昇は遅れて現れることが多いため、発熱を待って診断してはならない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "呼気終末CO2上昇（早期徴候） vs 体温上昇（遅い徴候）"
+    },
+    {
+      "points": "サクシニルコリン投与後の咬筋痙攣（開口障害）は悪性高熱症易罹患性の警告徴候であるが、それだけで悪性高熱症の確定診断にはならない。代謝性・呼吸性アシドーシスや体温上昇などの高代謝の徴候を伴えば、悪性高熱症を強く疑う。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "咬筋痙攣の意義"
+    },
+    {
+      "points": "ダントロレンの初回量はMHAUS・EMHGでは2〜2.5 mg/kgとされるのに対し、JSA 2025ガイドラインでは初回1〜2 mg/kgとしている。これは日本の添付文書用量（1 mg/kg）に配慮したものであり、いずれの指針も十分量を早期に投与することの重要性を強調している。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "ダントロレン初回量：MHAUS・EMHG vs JSA 2025"
+    },
+    {
+      "points": "冷却は体温を下げる対症療法であり、ダントロレンによる筋小胞体からのカルシウム放出抑制が唯一の特異的治療である。冷却だけで高代謝の危機を止めることはできない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "ダントロレン vs 冷却のみ"
+    },
+    {
+      "points": "カフェイン・ハロタン拘縮試験（CHCT/IVCT）は大腿筋の生検を要するが感度が高く、易罹患性の確定診断の標準である。遺伝子検査は血液検体でRYR1などの病的バリアントを調べる方法であり侵襲が少ないが、CHCTが確定診断の標準とされる。",
+      "sourceIds": [
+        "SRC4",
+        "SRC7"
+      ],
+      "topic": "CHCT/IVCT vs 遺伝子検査"
+    },
+    {
+      "points": "危機が一度収まっても再燃が起こりうるため、安定後も少なくとも24時間はICUで監視する。心拍数・体温・呼気終末CO2・筋強直の改善を確認してから監視を緩める。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "悪性高熱症の再燃と危機後の監視"
+    },
+    {
+      "points": "激しい運動後に横紋筋融解を来す患者の一部に悪性高熱症易罹患性が隠れていることがあり、運動誘発性横紋筋融解の既往は易罹患性の評価対象となる[?]。",
+      "sourceIds": [
+        "SRC5"
+      ],
+      "topic": "悪性高熱症 vs 運動誘発性横紋筋融解"
+    },
+    {
+      "points": "悪性高熱症は麻酔中だけでなく麻酔終了後数時間以内にも発症しうるため、術後の原因不明の発熱・頻脈でも悪性高熱症を鑑別に入れる。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "麻酔中の発症 vs 麻酔終了後数時間以内の発症"
+    }
+  ],
+  "eraConsiderations": [
+    "日本麻酔科学会の悪性高熱症管理ガイドラインは2025年3月に日本語版が公表され、英語版はJournal of Anesthesia 2026年40巻4–12頁に掲載された。",
+    "欧州悪性高熱症グループ（EMHG）の危機対応ガイドラインは2024年に改訂され、セロトニン症候群が鑑別診断に追加されたほか、活性炭フィルターの使用などが盛り込まれた。",
+    "MHAUSの危機対応指針ではダントロレン初回2.5 mg/kgが推奨されており、JSA 2025ガイドラインは日本の添付文書用量（1 mg/kg）に配慮して初回1〜2 mg/kgとしている。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "JSA guideline for management of malignant hyperthermia in 2025",
+      "url": "https://link.springer.com/article/10.1007/s00540-025-03647-y",
+      "publisher": "Japanese Society of Anesthesiologists (JSA), Journal of Anesthesia",
+      "kind": "guideline",
+      "points": "JSA 2025ガイドライン。早期認識と即時介入、トリガー薬の中止、ダントロレン初回1〜2 mg/kg（日本の添付文書用量1 mg/kgに配慮、EMHGは2〜2.5 mg/kg）、積極的冷却、高カリウム血症とアシドーシスの管理、術前評価（麻酔合併症・家族歴・先天性ミオパチー）、非トリガー薬による麻酔計画"
+    },
+    {
+      "id": "SRC2",
+      "title": "Recognizing and managing a malignant hyperthermia crisis: guidelines from the European Malignant Hyperthermia Group",
+      "url": "https://www.bjanaesthesia.org/article/S0007-0912(17)33466-9/fulltext",
+      "publisher": "European Malignant Hyperthermia Group (EMHG), British Journal of Anaesthesia",
+      "kind": "guideline",
+      "points": "EMHG 2010ガイドライン。早期徴候（原因不明のEtCO2上昇、頻脈、筋強直）、体温上昇は遅い徴候、トリガー薬はすべての揮発性吸入麻酔薬とサクシニルコリン、100%酸素で分時換気量2〜3倍の過換気、ダントロレン2 mg/kg、少なくとも24時間のICU監視"
+    },
+    {
+      "id": "SRC3",
+      "title": "Managing a Crisis: Emergency Treatment for an Acute MH Event",
+      "url": "https://www.mhaus.org/healthcare-professionals/managing-a-crisis/",
+      "publisher": "Malignant Hyperthermia Association of the United States (MHAUS)",
+      "kind": "official",
+      "points": "MHAUS危機対応指針。トリガー薬の中止、100%酸素10 L/minでの過換気、ダントロレン2.5 mg/kgの速やかな静注と反応が得られるまでの繰り返し（10 mg/kg超を要することもある）、体温39℃超での冷却と38℃での中止、高カリウム血症の治療（カルシウム製剤・重炭酸・グルコース・インスリン）、カルシウム拮抗薬の回避、尿量1 mL/kg/h超の維持、危機後少なくとも24時間のICU監視"
+    },
+    {
+      "id": "SRC4",
+      "title": "Malignant Hyperthermia",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK430828/",
+      "publisher": "StatPearls Publishing (NCBI Bookshelf)",
+      "kind": "primary",
+      "points": "悪性高熱症の定義（ハロゲン化麻酔ガス・サクシニルコリンへの高代謝反応）、常染色体優性遺伝とRYR1変異、筋小胞体からのカルシウム放出亢進による持続的筋収縮・ATP枯渇・酸素消費とCO2産生・発熱、頻脈・頻呼吸・低酸素血症・高炭酸ガス血症・代謝性および呼吸性アシドーシス・高カリウム血症・不整脈・筋強直・高体温、咬筋痙攣と高代謝徴候の併存、CHCTが標準検査、遺伝子検査の進歩、発症頻度1万〜25万件に1件"
+    },
+    {
+      "id": "SRC5",
+      "title": "Nonsyndromic Malignant Hyperthermia Susceptibility",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK1146/",
+      "publisher": "GeneReviews (NCBI Bookshelf)",
+      "kind": "primary",
+      "points": "非症候性悪性高熱症易罹患性（GeneReviews）。揮発性麻酔薬（ハロタン・イソフルラン・セボフルラン・デスフルラン・エンフルラン）とサクシニルコリンが誘因、筋小胞体からのカルシウム放出亢進と細胞外カルシウムの流入、熱と乳酸の産生、ダントロレン初回2.5 mg/kgの早期投与、トリガー中止・分時換気増加・MHAUSホットライン・体温38.5℃超での冷却・不整脈治療（カルシウム拮抗薬はダントロレンと併用禁忌）、安全な薬剤（非トリガー麻酔）"
+    },
+    {
+      "id": "SRC6",
+      "title": "Malignant hyperthermia of anesthesia",
+      "url": "https://www.orpha.net/en/disease/detail/423",
+      "publisher": "Orphanet (INSERM)",
+      "kind": "official",
+      "points": "Orphanetの悪性高熱症の記載。発症頻度1/5,000〜1/50,000-100,000、RYR1遺伝子（19q13.1）の400超のバリアントと少なくとも34の原因性バリアント、筋小胞体カルシウムの制御不能な上昇、ATP枯渇による高カリウム血症と横紋筋融解、揮発性麻酔薬とサクシニルコリンが誘因でまれに激しい運動や熱ストレスも誘因、ダントロレン2.5 mg/kgを5〜10分ごとに投与"
+    },
+    {
+      "id": "SRC7",
+      "title": "The sensitivity and specificity of the caffeine-halothane contracture test: a report from the North American Malignant Hyperthermia Registry",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9523799/",
+      "publisher": "Anesthesiology (PubMed)",
+      "kind": "primary",
+      "points": "北米悪性高熱症レジストリによるCHCTの感度・特異度の報告。感度97%（3%ハロタンで0.5 g以上、2 mMカフェインで0.3 g以上の拘縮を陽性とした2成分試験）、特異度78%。MH臨床グレーディングスケールを用いた症例選定"
+    },
+    {
+      "id": "SRC8",
+      "title": "Neuroleptic Malignant Syndrome: A Review for Neurohospitalists",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3726098/#:~:text=Abstract,muscle%20rigidity%2C%20and%20autonomic%20dysfunction.",
+      "publisher": "The Neurohospitalist (PMC)",
+      "kind": "primary",
+      "points": "悪性症候群の総説。抗精神病薬への生命を脅かす特異体質反応で発熱・意識変容・筋強直・自律神経機能障害を来すこと、ドパミン受容体拮抗薬またはドパミン作動薬の急な中止が原因、治療は原因薬の中止と支持療法、重症例ではブロモクリプチンやダントロレンを用いること"
+    },
+    {
+      "id": "SRC9",
+      "title": "The Third International Consensus Definitions for Sepsis and Septic Shock (Sepsis-3)",
+      "url": "https://doi.org/10.1001/jama.2016.0287",
+      "publisher": "JAMA",
+      "kind": "primary",
+      "points": "Sepsis-3定義。敗血症は感染に対する宿主反応の失調による生命を脅かす臓器機能障害であり、SOFAスコア2点以上の上昇で表されること。敗血症性ショックは血管作動薬を要し乳酸2 mmol/L超の状態であること。qSOFAは呼吸数22/分以上、意識変容、収縮期血圧100 mmHg以下"
+    },
+    {
+      "id": "SRC10",
+      "title": "Rhabdomyolysis",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK448168/",
+      "publisher": "StatPearls Publishing (NCBI Bookshelf)",
+      "kind": "primary",
+      "points": "横紋筋融解の総説。骨格筋の崩壊によりミオグロビン・CK・電解質が血中に放出され、暗赤色尿（ミオグロビン尿）、筋痛・筋力低下、CK上昇（多くは正常上限の5倍以上）、急性腎障害・電解質異常・DIC・不整脈を来すこと"
+    },
+    {
+      "id": "SRC11",
+      "title": "Acute Pyelonephritis",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK519537/",
+      "publisher": "StatPearls Publishing (NCBI Bookshelf)",
+      "kind": "primary",
+      "points": "急性腎盂腎炎の総説。腎盂・腎実質の細菌感染症で、発熱・側腹部痛・悪心嘔吐・排尿時痛・頻尿・尿意切迫が典型像であること、最も多い症状は発熱と側腹部痛であること"
+    },
+    {
+      "id": "SRC12",
+      "title": "Recommendations — European Malignant Hyperthermia Group (updated 2024 guideline)",
+      "url": "https://www.emhg.org/recommendations-1",
+      "publisher": "European Malignant Hyperthermia Group (EMHG)",
+      "kind": "society",
+      "points": "EMHG 2024年改訂ガイドラインの概要。2010年ガイドラインの改訂、セロトニン症候群の鑑別診断への追加、活性炭フィルターの使用、高カリウム血症の管理、尿量管理、ダントロレン用量の更新（EMHGのダントロレン availability ガイドラインに整合）"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; 2026-12-19)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

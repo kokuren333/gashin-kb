@@ -1,0 +1,539 @@
+{
+  "conceptId": "lupus-nephritis",
+  "nameJa": "ループス腎炎",
+  "nameEn": "Lupus Nephritis",
+  "questionIds": [
+    "medical-115-D-063"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・疫学",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "ループス腎炎は全身性エリテマトーデスによる腎障害で、主として免疫複合体型糸球体腎炎である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "全身性エリテマトーデスは女性に多く、10人のうち9人が女性で、多くは妊娠可能年齢に発症する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "成人の全身性エリテマトーデス患者のうち約半数に腎病変がみられ、小児では約8割に腎病変がみられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "ループス腎炎の患者の10〜30%が腎不全に進行する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "ループス腎炎は全身性エリテマトーデスの経過早期に現れることが多く、腎病変が最初の徴候になることもある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "classification",
+      "title": "全身性エリテマトーデスの全身所見と分類基準",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "2019年EULAR/ACR分類基準では、ANAが1:80以上陽性であることが必須のエントリー基準で、加算式の重み付け項目の合計が10点以上で全身性エリテマトーデスに分類される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "急性皮膚ループスによる頰部紅斑や日光過敏は粘膜皮膚ドメインの項目で、頰部紅斑は急性皮膚ループスとして6点に相当する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "血液ドメインでは白血球数4000/μL未満の白血球減少が3点、血小板数10万/μL未満の血小板減少が4点に相当する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "免疫ドメインでは抗dsDNA抗体または抗Sm抗体が6点、C3とC4の両方の低下が4点、いずれか一方の低下が3点に相当する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "腎ドメインでは24時間尿蛋白0.5g超の蛋白尿が4点、II型またはV型ループス腎炎が8点、III型またはIV型ループス腎炎が10点に相当する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathogenesis",
+      "title": "病態・免疫複合体と補体",
+      "statements": [
+        {
+          "id": "C11",
+          "text": "ループス腎炎の病態はIII型アレルギーで、抗dsDNA抗体などが核抗原と免疫複合体を形成し、糸球体に沈着する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "免疫複合体はメサンギウム、内皮下、上皮下に沈着し、沈着部位によって組織型と臨床像が変わる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "沈着した免疫複合体にC1qが結合して古典的経路が活性化され、C4とC3が消費されて血清C3・C4が低下する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "抗dsDNA抗体価の上昇とC3・C4の低下は活動性ループス腎炎を示唆し、疾患活動性の目安になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "蛍光抗体法ではIgG・IgA・IgM・C3・C1qが全て陽性になるフルハウス像がループス腎炎に特徴的で、C1qの沈着がとくに多い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical",
+      "title": "臨床像・尿所見・検査",
+      "statements": [
+        {
+          "id": "C16",
+          "text": "ループス腎炎で最もよくみられる異常は蛋白尿で、顕微鏡的血尿、赤血球円柱を伴う活動性尿沈渣、腎機能障害、ネフローゼ域蛋白尿、高血圧もみられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "活動性尿沈渣とは血尿に加えて変形赤血球や赤血球円柱がみられる尿所見で、糸球体の炎症を反映する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "ネフローゼ域蛋白尿は1日3.5gを超える蛋白尿で、ネフローゼ症候群では大量蛋白尿と低アルブミン血症が必須の所見である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "成人ネフローゼ症候群の臨床的定義は蛋白尿1日3.5g以上と血清アルブミン3.0g/dL以下で、浮腫や高LDLコレステロール血症を伴うことが多い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "血清クレアチニンが正常でも活動性ループス腎炎は否定できず、蛋白尿がある状態でクレアチニンが正常のこともある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "活動性全身性エリテマトーデスでは蛋白尿と血尿のスクリーニングを3か月ごとに行うことが推奨される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathology",
+      "title": "腎生検とISN/RPS分類",
+      "statements": [
+        {
+          "id": "C22",
+          "text": "腎生検はループス腎炎の診断を確定し、組織学的に分類するために通常行われ、治療方針を決める鍵になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "ISN/RPS分類では、I型は光学顕微鏡で正常でメサンギウム沈着のみ、II型はメサンギウム増殖とメサンギウム沈着を示す。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "III型は50%未満の糸球体に病変がある限局性増殖型、IV型は50%以上の糸球体に病変があるびまん性増殖型で、両者とも内皮下沈着を伴う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "IV型は最もよくみられる最も重い組織型で、広範な内皮下沈着によるwire-loop病変、内皮細胞増殖、半月体形成を伴いうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "V型は上皮下沈着による膜型ループス腎炎で、糸球体基底膜の肥厚とネフローゼ域蛋白尿を示し、III型・IV型と合併しうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "VI型は90%以上の糸球体が全体に硬化した進行性硬化型で、残存する活動性がなく、免疫抑制療法の対象にはならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "本問の生検像が増殖型か膜型のいずれかは、問題文の記載とPAS像・C1q像の画像そのものを確認しない限り本調査からは断定できない[?]。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療・経過・予後",
+      "statements": [
+        {
+          "id": "C29",
+          "text": "ヒドロキシクロロキンは禁忌がなければ全てのループス腎炎患者に推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "活動性III型・IV型ループス腎炎の初期治療はグルココルチコイドにミコフェノール酸製剤または低用量静注シクロホスファミドを組み合わせ、ベリムマブやカルシニューリン阻害薬の追加も選択肢になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "ネフローゼ域蛋白尿を伴う純粋なV型ループス腎炎は、グルココルチコイドにミコフェノール酸製剤、カルシニューリン阻害薬、またはシクロホスファミドを組み合わせて治療しうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "腎反応の後も維持療法を少なくとも3年間続け、ミコフェノール酸またはアザチオプリンが維持療法の中心になる。血圧管理とACE阻害薬またはARBによる腎保護も行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "活動性ループス腎炎の早期診断と速やかな治療は腎単位を温存するために重要で、慢性腎臓病への進行を遅らせるために血圧管理、レニン・アンジオテンシン系阻害、再燃予防、腎毒性物質の回避を行う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "ループス腎炎では古典的経路の活性化でC3とC4の両方が低下する。急性糸球体腎炎（連鎖球菌感染後）では代替経路の活性化でC3が低下しC4は通常保たれる。両方の補体低下はループス腎炎や免疫複合体型膜性増殖性糸球体腎炎を示唆する。",
+      "sourceIds": [
+        "SRC11",
+        "SRC3"
+      ],
+      "topic": "ループス腎炎 vs 急性糸球体腎炎（C3・C4のパターン）"
+    },
+    {
+      "points": "ループス腎炎は免疫複合体型で、蛍光抗体法でIgG・IgA・IgM・C3・C1qのフルハウス像を示す。顕微鏡的多発血管炎はMPO-ANCA関連のpauci-immune型で、蛍光抗体法では免疫沈着がほとんどみられない。沈着の有無が両者を分ける。",
+      "sourceIds": [
+        "SRC3",
+        "SRC9"
+      ],
+      "topic": "ループス腎炎 vs 顕微鏡的多発血管炎（フルハウス vs pauci-immune）"
+    },
+    {
+      "points": "膜性増殖性糸球体腎炎は糸球体基底膜の二重輪郭（tram-track像）と内皮下沈着を特徴とし、低C3を伴う混合型のネフローゼ・ネフリティック像をとる。ループス腎炎IV型も膜性増殖性様のパターンを示すことがあるため、SLEの全身所見とフルハウス像の有無で区別する。",
+      "sourceIds": [
+        "SRC8",
+        "SRC5"
+      ],
+      "topic": "ループス腎炎 vs 膜性増殖性糸球体腎炎（tram-track像とSLE所見）"
+    },
+    {
+      "points": "微小変化型ネフローゼ症候群は光学顕微鏡で糸球体が正常で蛍光抗体法も陰性、電子顕微鏡で足突起の消失のみを示し、補体は正常で血尿は通常ないか軽微である。ループス腎炎は活動性沈渣と血尿、赤血球円柱、低補体、蛍光抗体法の沈着を伴う。",
+      "sourceIds": [
+        "SRC10",
+        "SRC3"
+      ],
+      "topic": "ループス腎炎 vs 微小変化型ネフローゼ症候群（血尿・補体・蛍光抗体法）"
+    },
+    {
+      "points": "ループス腎炎ではネフリティック所見（血尿・赤血球円柱・活動性沈渣）とネフローゼ所見（ネフローゼ域蛋白尿・低アルブミン血症・浮腫・高脂血症）が同じ患者に併存しうる。増殖型ではネフリティック像が、膜型（V型）ではネフローゼ像が前面に出やすい。",
+      "sourceIds": [
+        "SRC3",
+        "SRC12"
+      ],
+      "topic": "ループス腎炎におけるネフリティック像 vs ネフローゼ像"
+    },
+    {
+      "points": "III型は50%未満の糸球体に病変がある限局性増殖型、IV型は50%以上の糸球体に病変があるびまん性増殖型である。境界は糸球体の割合であり、IV型のほうが重症で腎不全のリスクが高い。",
+      "sourceIds": [
+        "SRC5",
+        "SRC3"
+      ],
+      "topic": "III型（限局性・50%未満）vs IV型（びまん性・50%以上）"
+    },
+    {
+      "points": "IV型は内皮下沈着と内皮細胞増殖が主体の増殖型で、血尿・蛋白尿・腎機能障害をきたす。V型は上皮下沈着による膜型で、糸球体基底膜の肥厚とネフローゼ域蛋白尿が主体で、血尿は比較的軽い。III型・IV型とV型は合併しうる。",
+      "sourceIds": [
+        "SRC5",
+        "SRC3"
+      ],
+      "topic": "IV型（増殖型）vs V型（膜型）"
+    },
+    {
+      "points": "I型は光学顕微鏡で正常でメサンギウム沈着のみ、II型はメサンギウム増殖と軽度の蛋白尿・血尿で、全身性SLEの治療や支持療法が中心である。III型・IV型は活動性増殖型で、副腎皮質ステロイドとミコフェノール酸またはシクロホスファミドによる導入療法が必要である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ],
+      "topic": "I・II型 vs III・IV型（治療強度の違い）"
+    },
+    {
+      "points": "フルハウス像はIgG・IgA・IgM・C3・C1qの全てが陽性になるループス腎炎に特徴的な蛍光抗体所見である。pauci-immune型では沈着がほとんどなく、抗糸球体基底膜病ではIgGの線状染色になる。蛍光抗体パターンが急速進行性糸球体腎炎の型分けの鍵である。",
+      "sourceIds": [
+        "SRC3",
+        "SRC9"
+      ],
+      "topic": "フルハウス像 vs pauci-immune像 vs 線状染色"
+    },
+    {
+      "points": "C3とC4の両方の低下は古典的経路の消費を示し、ループス腎炎の活動性を反映する。C3のみの低下は代替経路の活性化を示し、連鎖球菌感染後腎炎やC3糸球体症でみられる。C4が保たれているかどうかが経路の区別になる。",
+      "sourceIds": [
+        "SRC11",
+        "SRC3"
+      ],
+      "topic": "C3・C4両低下（古典的経路）vs C3のみ低下（代替経路）"
+    },
+    {
+      "points": "頰部紅斑や日光過敏などの皮膚所見と発熱・白血球減少はSLEの全身性を示す。腎病変だけをみると他の糸球体腎炎と似るが、皮膚・血液・免疫血清学の全身所見がそろうことがループス腎炎を強く示唆する。",
+      "sourceIds": [
+        "SRC7",
+        "SRC3"
+      ],
+      "topic": "SLEの全身所見あり vs 腎限局性の糸球体腎炎"
+    },
+    {
+      "points": "活動性沈渣とは変形赤血球・赤血球円柱・白血球を含む尿沈渣で、糸球体の炎症を反映する。微小変化型のようなblandな沈渣では細胞性円柱はほとんどみられず、大量蛋白尿だけが目立つ。沈渣の性状が炎症の有無を教える。",
+      "sourceIds": [
+        "SRC3",
+        "SRC10"
+      ],
+      "topic": "活動性沈渣 vs blandな沈渣"
+    },
+    {
+      "points": "導入療法は活動性増殖型ループス腎炎で炎症を速やかに抑えるためのグルココルチコイドと免疫抑制薬の組み合わせである。維持療法は腎反応の後に再燃を防ぎながら薬を減らす段階で、ミコフェノール酸またはアザチオプリンを少なくとも3年間続ける。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "導入療法 vs 維持療法"
+    },
+    {
+      "points": "血清学（ANA・抗dsDNA抗体・C3・C4）だけではループス腎炎の組織型は決まらない。腎生検でISN/RPS分類と活動性・慢性度を評価して初めて治療方針が決まる。血清学は活動性の目安、生検は組織型の決定という役割分担である。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5"
+      ],
+      "topic": "血清学（活動性の目安）vs 腎生検（組織型の決定）"
+    }
+  ],
+  "eraConsiderations": [
+    "2019年のEULAR/ACR分類基準ではANA陽性が必須のエントリー基準となり、抗dsDNA抗体と低補体に重みが置かれた。",
+    "2018年のISN/RPS分類改訂でIV型のS・G細分類が廃止され、全クラスに活動性・慢性度指数が適用されるようになった。",
+    "KDIGO 2024ガイドラインでベリムマブやボクロスポリンなどの追加療法が増殖型ループス腎炎の初期治療の選択肢に加わった。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Executive summary of the KDIGO 2024 Clinical Practice Guideline for the Management of Lupus Nephritis",
+      "url": "https://www.kidney-international.org/article/S0085-2538(23)00626-9/fulltext",
+      "publisher": "Kidney Disease: Improving Global Outcomes (KDIGO)",
+      "kind": "guideline",
+      "points": "KDIGO 2024ループス腎炎ガイドライン要約：早期診断・速やかな治療の重要性、全例へのヒドロキシクロロキン、活動性III/IV型の初期治療（GC＋MMF／低用量CYC／ベリムマブ併用／CNI併用）、純粋V型の治療、維持療法とCKD進行抑制"
+    },
+    {
+      "id": "SRC2",
+      "title": "EULAR recommendations for the management of systemic lupus erythematosus: 2023 update",
+      "url": "https://ard.eular.org/article/S0003-4967(24)00386-8/fulltext",
+      "publisher": "European Alliance of Associations for Rheumatology (EULAR)",
+      "kind": "guideline",
+      "points": "EULAR 2023 SLE推奨：ヒドロキシクロロキン5mg/kg/日を全例に、活動性増殖型ループス腎炎に低用量CYCまたはミコフェノール酸＋GC、ベリムマブ・CNI追加の検討、維持療法は少なくとも3年間、ACEi/ARBとSGLT2阻害薬による腎保護"
+    },
+    {
+      "id": "SRC3",
+      "title": "Lupus Nephritis",
+      "url": "https://www.statpearls.com/articlelibrary/viewarticle/25699/",
+      "publisher": "StatPearls (NCBI Bookshelf)",
+      "kind": "primary",
+      "points": "ループス腎炎の病態（III型アレルギー、抗dsDNA免疫複合体）、フルハウス像とC1q、古典的経路によるC3・C4低下、蛋白尿・血尿・赤血球円柱、ネフローゼ域蛋白尿3.5g/日、正常クレアチニンでも活動性あり、3か月ごとのスクリーニング、I〜VI型の臨床像"
+    },
+    {
+      "id": "SRC4",
+      "title": "Lupus Nephritis",
+      "url": "https://www.msdmanuals.com/professional/nephrology/glomerular-disorders/lupus-nephritis",
+      "publisher": "MSD Manual Professional Edition",
+      "kind": "official",
+      "points": "ループス腎炎の診断：尿検査・血清クレアチニン・抗dsDNA抗体・C3/C4測定、腎生検による確定と組織分類、抗dsDNA上昇と低補体が活動性を示す"
+    },
+    {
+      "id": "SRC5",
+      "title": "Revision of the International Society of Nephrology/Renal Pathology Society classification for lupus nephritis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29459092/",
+      "publisher": "PubMed (Bajema et al., Kidney Int 2018)",
+      "kind": "primary",
+      "points": "ISN/RPS 2018改訂：I〜VI型の定義（III型は50%未満、IV型は50%以上、V型は上皮下沈着、VI型は90%以上硬化）、IV-S/G細分類の廃止、全クラスへの活動性・慢性度指数の適用"
+    },
+    {
+      "id": "SRC6",
+      "title": "Lupus & Kidney Disease (Lupus Nephritis)",
+      "url": "https://www.niddk.nih.gov/health-information/kidney-disease/lupus-nephritis",
+      "publisher": "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)",
+      "kind": "official",
+      "points": "ループスは10人のうち9人が女性で妊娠可能年齢に多い、成人SLEの約半数・小児の約8割に腎病変、ループス腎炎の10〜30%が腎不全に進行、尿・血液検査と腎生検で診断"
+    },
+    {
+      "id": "SRC7",
+      "title": "2019 European League Against Rheumatism/American College of Rheumatology classification criteria for systemic lupus erythematosus",
+      "url": "https://ard.eular.org/article/S0003-4967(24)02190-3/fulltext",
+      "publisher": "Annals of the Rheumatic Diseases (Aringer et al., 2019)",
+      "kind": "primary",
+      "points": "EULAR/ACR 2019 SLE分類基準：ANA≥1:80が必須エントリー、合計10点以上で分類、抗dsDNA・抗Sm 6点、低C3・C4 4点、蛋白尿0.5g超 4点、II/V型 8点、III/IV型 10点、白血球減少 3点、急性皮膚ループス 6点、感度96.1%・特異度93.4%"
+    },
+    {
+      "id": "SRC8",
+      "title": "Membranoproliferative Glomerulonephritis",
+      "url": "https://www.ajkd.org/article/S0272-6386(15)00947-6/pdf",
+      "publisher": "American Journal of Kidney Diseases (AJKD Atlas of Renal Pathology)",
+      "kind": "primary",
+      "points": "膜性増殖性糸球体腎炎の特徴：内皮下沈着、メサンギウム・内皮細胞増殖、銀染色での糸球体基底膜の二重輪郭、混合型ネフローゼ・ネフリティック像、低C3、10年腎生存率約50%"
+    },
+    {
+      "id": "SRC9",
+      "title": "Microscopic Polyangiitis",
+      "url": "https://www.statpearls.com/point-of-care/25111",
+      "publisher": "StatPearls (NCBI Bookshelf)",
+      "kind": "primary",
+      "points": "顕微鏡的多発血管炎：ANCA関連小血管壊死性血管炎、MPO-ANCAが約70%、pauci-immune型壊死性半月体形成性糸球体腎炎、肉芽腫なし、肺腎症候群をきたす"
+    },
+    {
+      "id": "SRC10",
+      "title": "Minimal change disease / Minimal change glomerulopathy",
+      "url": "https://www.pathologyoutlines.com/topic/kidneyminchange.html",
+      "publisher": "PathologyOutlines.com",
+      "kind": "primary",
+      "points": "微小変化型：光学顕微鏡・蛍光抗体法で異常なし、電子顕微鏡で足突起の消失、選択的蛋白尿（主にアルブミン）、通常は高血圧・血尿・腎機能障害なし、補体正常"
+    },
+    {
+      "id": "SRC11",
+      "title": "Serial complement component alterations in acute glomerulonephritis and systemic lupus erythematosus",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1578936/",
+      "publisher": "PubMed Central (Clin Sci 1969)",
+      "kind": "primary",
+      "points": "急性糸球体腎炎とSLEでの補体成分の推移：急性糸球体腎炎ではC1q正常・C4は初期のみ低下・C3の低下が遷延、活動性SLEではC1q・C4・C3が低下しC4低下が最も持続的"
+    },
+    {
+      "id": "SRC12",
+      "title": "Evidence-based clinical practice guidelines for nephrotic syndrome 2014",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4891386/",
+      "publisher": "Japanese Society of Nephrology (PMC)",
+      "kind": "guideline",
+      "points": "成人ネフローゼ症候群の定義：蛋白尿1日3.5g以上と血清アルブミン3.0g/dL以下が必須、浮腫・脂質異常症を伴う"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

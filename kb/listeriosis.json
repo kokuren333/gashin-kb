@@ -1,0 +1,514 @@
+{
+  "conceptId": "listeriosis",
+  "nameJa": "リステリア症",
+  "nameEn": "Listeriosis",
+  "questionIds": [
+    "medical-114-A-026"
+  ],
+  "sections": [
+    {
+      "type": "definition_diagnosis",
+      "title": "定義・病原体",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "リステリア症はListeria monocytogenesによる感染症であり、ヒトへの感染は主に汚染食品の摂取による。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "Listeria monocytogenesはグラム陽性、通性嫌気性、細胞内寄生性の非芽胞形成性短桿菌である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "30℃未満では周毛性鞭毛により特徴的なtumbling運動を示すが、37℃では鞭毛が発現せず運動性を失う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "インターナリン（InlA・InlB）により腸管上皮を侵入し、リステリオリジンOによりファゴソームから脱出して細胞質内で増殖し、ActAによるアクチン重合で細胞から細胞へ直接拡散する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "血液寒天培地上で狭いβ溶血帯を示す小さな灰白色コロニーを形成し、カタラーゼ陽性である[?]。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "etiology",
+      "title": "感染経路・食品と低温増殖",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "4℃以下の冷蔵温度でも増殖できる低温増殖性であり、冷蔵庫を過信できない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "高塩分濃度（10〜12%）や広いpH範囲（4.4〜9.6）にも耐え、加工食品中で長く生存する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "主な原因食品は未殺菌乳・ナチュラルチーズ、生ハムなどの食肉加工品、スモークサーモンなどの魚介加工品、冷蔵のまま食べる調理済み食品である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "土壌・水・腐敗植物など環境中に広く分布し、食品や食品加工施設を汚染する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical_features",
+      "title": "妊娠とリステリア症",
+      "statements": [
+        {
+          "id": "C10",
+          "text": "妊婦は非妊婦に比べてリステリア症にかかりやすく、WHOは約20倍、SMFM声明は約18倍としている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "妊婦では発熱・悪寒・筋肉痛などのインフルエンザ様の軽い症状で経過することが多く、無症状の場合もある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "妊婦の侵襲性リステリア症は流産、早産、死産、胎児死亡の原因となり、新生児に敗血症や髄膜炎を来す。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "妊娠関連症例の約25%で胎児喪失または新生児死亡に至る。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "妊娠中の潜伏期間は非妊娠時より長く、中央値は19〜28日である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "胎盤感染は母体症状が軽くても起こり、絨毛膜羊膜炎や早産、胎児心拍異常を来すことがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "laboratory_imaging",
+      "title": "診断",
+      "statements": [
+        {
+          "id": "C16",
+          "text": "診断は血液・髄液・羊水・胎盤などの無菌部位からの培養により確定する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "妊娠中の診断では血液培養と胎盤培養が最も信頼できる方法である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "髄液のGram染色の感度は低く（約24%）、陰性でもリステリア症を否定できない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "便培養ではリステリアをルーチンに検出できないため、便培養は診断に用いない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "侵襲性リステリア症の致死率は約20%で、ほぼ全例が入院を要する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C21",
+          "text": "第一選択は高用量アンピシリン静注（2gを4〜6時間ごと）で、妊娠中は少なくとも14日間投与する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "Listeria monocytogenesはセファロスポリンに自然耐性であり、セフトリアキソンを含むセファロスポリンは無効である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "重症例や髄膜炎ではゲンタマイシンなどのアミノグリコシド系薬をアンピシリンに併用し、相乗効果を期待する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "ペニシリンアレルギーの場合はトリメトプリム・スルファメトキサゾールが代替薬となる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "リステリア髄膜炎ではアンピシリン治療を少なくとも21日間継続する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "診断・治療の遅れは髄膜炎・敗血症・胎児喪失などの重篤な転帰につながるため、疑った時点で速やかに治療を開始する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "severity_prognosis",
+      "title": "新生児リステリア症",
+      "statements": [
+        {
+          "id": "C27",
+          "text": "新生児リステリア症は早期発症（生後6日以内）と晩期発症（生後7〜28日）に分けられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "早期発症は経胎盤感染によることが多く、敗血症や肺炎で発症する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "一部の新生児では全身の臓器と皮膚に微小膿瘍・肉芽腫を生じるgranulomatosis infantisepticaを来す。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "differential",
+      "title": "本問の要点",
+      "statements": [
+        {
+          "id": "C30",
+          "text": "本問は妊娠30週の発熱・悪寒・腹部緊満に血液培養2セット陽性という、侵襲性リステリア症による菌血症の像である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "セフトリアキソンはリステリアに無効であるため、血液培養陽性判明時点でアンピシリンへ変更するのが適切であり、感受性結果を待ってセフトリアキソンを継続してはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "本問の正答はa（アンピシリンに変更する）である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "発熱・腹部緊満・胎児頻脈は絨毛膜羊膜炎でもみられる所見であるが、リステリア症では血液培養陽性が診断の鍵となる。リステリアによる胎盤感染は破水がなくても起こりうるため、絨毛膜羊膜炎のみで説明せず菌血症の原因菌を同定することが重要である。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "リステリア症 vs 絨毛膜羊膜炎"
+    },
+    {
+      "points": "アンピシリンはリステリアに有効な第一選択薬である。一方、セフトリアキソンを含むセファロスポリンはリステリアに自然耐性のため無効であり、セファロスポリン単独の経験的治療ではリステリアはカバーされない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "アンピシリン vs セフトリアキソン"
+    },
+    {
+      "points": "メロペネムはIDSAガイドラインでリステリア髄膜炎の代替療法として挙げられているが、第一選択ではなく、妊婦のリステリア症の標準治療でもない。標準治療は高用量アンピシリンである。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ],
+      "topic": "アンピシリン vs メロペネム"
+    },
+    {
+      "points": "レボフロキサシンはSMFM声明やIDSAガイドラインでリステリア症の第一選択薬として挙げられておらず、妊婦のリステリア症の標準治療ではない。第一選択はアンピシリンである。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5"
+      ],
+      "topic": "アンピシリン vs レボフロキサシン"
+    },
+    {
+      "points": "トリメトプリム・スルファメトキサゾールはペニシリンアレルギー時の代替薬である。真のペニシリンアレルギーがなければアンピシリンが第一選択であり、代替薬を第一選択として用いることはない。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5"
+      ],
+      "topic": "アンピシリン vs トリメトプリム・スルファメトキサゾール"
+    },
+    {
+      "points": "重症例や髄膜炎ではゲンタマイシンなどのアミノグリコシド系薬をアンピシリンに併用し、相乗効果を期待する。一方、妊娠中はゲンタマイシンの胎児への影響への懸念も指摘されており、併用の意義は症例ごとに判断される。",
+      "sourceIds": [
+        "SRC4",
+        "SRC7"
+      ],
+      "topic": "アンピシリン単独 vs アンピシリン＋ゲンタマイシン"
+    },
+    {
+      "points": "非侵襲性リステリア症は発熱性胃腸炎のみで自然軽快することが多い。一方、侵襲性リステリア症は菌血症・髄膜炎・胎盤感染を来し、抗菌薬治療を要する重篤な疾患である。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "侵襲性 vs 非侵襲性リステリア症"
+    },
+    {
+      "points": "妊婦では母体症状はインフルエンザ様の軽症にとどまることが多いが、胎盤感染により流産・早産・死産の危険が高い。非妊娠成人では敗血症・髄膜炎・髄膜脳炎が主な病型である。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "妊娠中のリステリア症 vs 非妊娠成人のリステリア症"
+    },
+    {
+      "points": "早期発症の新生児リステリア症は生後6日以内に発症し、経胎盤感染による敗血症や肺炎で発症することが多い。一方、晩期発症は生後7〜28日に発症し、分娩時や出生後の曝露が想定される。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "早期発症 vs 晩期発症の新生児リステリア症"
+    },
+    {
+      "points": "リステリアはGram染色で短いグラム陽性桿菌としてみられ、ジフテロイドと誤認されうる[?]。血液や髄液の培養でジフテロイドと同定された場合は、リステリアである可能性を疑う必要がある[?]。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "リステリア vs ジフテロイド（Gram染色での誤認）"
+    },
+    {
+      "points": "リステリアとB群レンサ球菌はいずれもグラム陽性で血液寒天培地上にβ溶血を示すが、リステリアはカタラーゼ陽性でB群レンサ球菌は陰性であり、またリステリアは冷蔵温度でも増殖する[?]。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "リステリア vs B群レンサ球菌"
+    },
+    {
+      "points": "診断は血液・髄液・羊水・胎盤などの無菌部位からの培養によるものである。一方、便培養ではリステリアをルーチンに検出できないため、便培養は診断に用いない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "血液培養 vs 便培養（診断法の違い）"
+    },
+    {
+      "points": "リステリアは4℃以下の冷蔵温度でも増殖するため、冷蔵保存だけでは予防にならない。一方、加熱には弱いため、リスクの高い食品は十分に加熱して食べることが予防になる。",
+      "sourceIds": [
+        "SRC6",
+        "SRC8"
+      ],
+      "topic": "冷蔵 vs 加熱（予防の考え方）"
+    },
+    {
+      "points": "リステリア髄膜炎は亜急性に経過し、脳幹症状を伴う菱脳炎を来すことがある点で、肺炎球菌性髄膜炎などの典型的な急性細菌性髄膜炎と異なる。セフトリアキソンとバンコマイシンの経験的治療ではリステリアはカバーされないため、アンピシリンの追加が必要である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ],
+      "topic": "リステリア髄膜炎 vs 肺炎球菌性髄膜炎"
+    }
+  ],
+  "eraConsiderations": [
+    "SMFM（米国母体胎児医学会）のリステリア声明は2026年10月19日に改訂され、2015年の声明を置き換えた。",
+    "リステリア症は1981年に食中毒として確立され、現在も米国における食品由来の死亡原因の上位を占める。",
+    "国内のリステリア感染症の推定患者数は年間約200人（平成23年、食品安全委員会評価書）とされている。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Listeria monocytogenes Infection (Listeriosis)",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK534838/",
+      "publisher": "StatPearls Publishing (NCBI Bookshelf)",
+      "kind": "primary",
+      "points": "リステリア症の定義（グラム陽性、通性嫌気性、細胞内寄生性桿菌）、4℃での増殖、低温・高塩分・低pHへの耐性、食品由来感染、セファロスポリンへの自然耐性とアンピシリン・ペニシリンの確実な活性、髄膜炎では少なくとも21日間の治療、髄液Gram染色感度約24%、妊婦の発症リスクが10〜100倍、胎児喪失25%以上、胎盤感染と菱脳炎、granulomatosis infantiseptica、治療の遅れによる重篤な転帰"
+    },
+    {
+      "id": "SRC2",
+      "title": "Clinical Overview of Listeriosis",
+      "url": "https://www.cdc.gov/listeria/hcp/clinical-overview/index.html",
+      "publisher": "U.S. Centers for Disease Control and Prevention (CDC)",
+      "kind": "official",
+      "points": "通性嫌気性グラム陽性桿菌、12血清型のうち1/2a・1/2b・4bがヒト疾患の95%、高齢者・免疫低下者・妊婦と新生児が高リスク、食品由来感染、致死率約20%、妊娠関連症例の約25%で胎児喪失または新生児死亡、妊娠中は軽いインフルエンザ様症状でも流産・死産・早産・新生児敗血症/髄膜炎、granulomatosis infantiseptica、早期発症（生後6日以内）・晩期発症（生後7〜28日）、便培養ではルーチンに検出できないこと"
+    },
+    {
+      "id": "SRC3",
+      "title": "Listeriosis (Fact sheet)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/listeriosis",
+      "publisher": "World Health Organization (WHO)",
+      "kind": "official",
+      "points": "侵襲性リステリア症の致死率20〜30%、潜伏期間は通常1〜2週間で数日〜90日、妊婦は約20倍かかりやすく流産・死産の原因となること、新生児の低出生体重・敗血症・髄膜炎、妊娠中の血液・胎盤培養が最も信頼できる診断法であること、早期の抗菌薬投与が胎児・新生児への感染を防ぐこと"
+    },
+    {
+      "id": "SRC4",
+      "title": "Society for Maternal-Fetal Medicine Statement: Diagnosis and Management of Infections due to Listeria monocytogenes During Pregnancy",
+      "url": "https://www.smfm.org/listeria",
+      "publisher": "Society for Maternal-Fetal Medicine (SMFM)",
+      "kind": "society",
+      "points": "SMFM声明（2026年10月19日、2015年声明を置き換え）。妊婦のリステリア症は約18倍のリスク、診断は血液培養が中心で髄液培養・羊水培養・胎盤培養も有用、第一選択は高用量アンピシリン静注2gを4〜6時間ごとで少なくとも14日間、ゲンタマイシン併用は相乗効果目的、妊娠中の潜伏期間中央値19〜28日、破水がなくても絨毛膜羊膜炎を来すこと、胎児心拍異常・早産、胎児・新生児死亡約25%、原因食品と予防法"
+    },
+    {
+      "id": "SRC5",
+      "title": "Practice Guidelines for the Management of Bacterial Meningitis",
+      "url": "https://academic.oup.com/cid/article/39/9/1267/402080",
+      "publisher": "Infectious Diseases Society of America (IDSA)",
+      "kind": "guideline",
+      "points": "IDSA細菌性髄膜炎ガイドライン。リステリア髄膜炎の推奨治療はアンピシリンまたはペニシリンG、代替療法はトリメトプリム・スルファメトキサゾールとメロペネム。50歳超・免疫低下・妊婦などリステリアのリスクがある場合は経験的治療にアンピシリンを追加すること。グラム陽性桿菌のGram染色所見でアンピシリンを追加すること"
+    },
+    {
+      "id": "SRC6",
+      "title": "リステリアによる食中毒",
+      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000055260.html",
+      "publisher": "厚生労働省 (Ministry of Health, Labour and Welfare, Japan)",
+      "kind": "official",
+      "points": "リステリアは河川水や動物の腸管内など環境中に広く分布、4℃以下の低温や12%食塩濃度下でも増殖、加熱により死滅、国内推定患者数年間約200人（平成23年）、妊婦・高齢者・免疫機能低下者は注意が必要、原因食品（生ハムなどの食肉加工品、未殺菌乳・ナチュラルチーズ、スモークサーモンなどの魚介加工品）、冷蔵庫を過信しない予防法"
+    },
+    {
+      "id": "SRC7",
+      "title": "Treatment of Listeriosis in First Trimester of Pregnancy",
+      "url": "https://wwwnc.cdc.gov/eid/article/19/5/12-1397_article",
+      "publisher": "U.S. Centers for Disease Control and Prevention (Emerging Infectious Diseases)",
+      "kind": "primary",
+      "points": "妊娠初期のリステリア症の治療例。アンピシリン静注2gを4時間ごとにゲンタマイシン併用で治療し良好な転帰を得たこと、ゲンタマイシン併用の意義は議論があり胎児への耳毒性への懸念も指摘されていること、妊娠初期の最適な治療期間は不明であること"
+    },
+    {
+      "id": "SRC8",
+      "title": "Listeria in Pregnancy—The Forgotten Culprit",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11510352/",
+      "publisher": "Microorganisms (MDPI, PMC)",
+      "kind": "primary",
+      "points": "グラム陽性桿菌、通性嫌気性、非芽胞形成性、0.5〜2μm、30℃未満での周毛性鞭毛によるtumbling運動と37℃での非運動性、0〜4℃での増殖、pH 4.4〜9.6・10〜12%の高塩分への耐性、細胞内寄生とInlA/InlB・リステリオリジンO・ActAによる細胞間拡散、胎盤への親和性と垂直感染、妊婦の高リスクと流産・死産・早産、アンピシリン・ゲンタマイシンによる早期治療の重要性"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; 2026-12-19)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

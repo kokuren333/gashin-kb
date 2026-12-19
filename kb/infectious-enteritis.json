@@ -1,0 +1,441 @@
+{
+  "conceptId": "infectious-enteritis",
+  "nameJa": "感染性腸炎（ノロウイルス腸炎）",
+  "nameEn": "Infectious enteritis including norovirus and hypovolemic shock management",
+  "questionIds": [
+    "medical-111-G-061",
+    "medical-114-A-040",
+    "medical-114-D-074",
+    "medical-115-E-047",
+    "medical-115-E-048",
+    "medical-116-C-065",
+    "medical-119-C-037",
+    "medical-120-B-022",
+    "medical-120-E-047",
+    "medical-120-E-048"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "ノロウイルス感染症は、経口感染したノロウイルスが腸管で増殖し、嘔吐、下痢、腹痛などを起こす感染性胃腸炎である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "疫学・感染経路",
+      "statements": [
+        {
+          "id": "C2",
+          "text": "ノロウイルスによる感染性胃腸炎や食中毒は一年を通して発生するが、特に冬季に流行する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "ノロウイルスは手指や食品などを介して経口感染し、牡蠣などの食品が感染源となることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症状・重症化",
+      "statements": [
+        {
+          "id": "C4",
+          "text": "主な症状は嘔吐、下痢、腹痛であり、通常は軽症で自然軽快することが多い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "乳幼児や高齢者では脱水や体力消耗により重症化しやすい。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "頻回の嘔吐と水様下痢が続くと、体液喪失による脱水を来し、重症例では循環不全に至り得る。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "examinations",
+      "title": "検査",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "便中ノロウイルス抗原検査は、便中のノロウイルスを検出する診断補助検査である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "ノロウイルス抗原検査は感染していても陰性となる場合があり、陰性結果だけで感染を否定することはできない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "発熱を伴う急性下痢では、肉眼的血便がなくても、発熱・腹痛・食肉（鳥刺しを含む）摂取歴から細菌性腸炎を疑う場合があり、便培養または病原体を対象とする便検査を選択する。便潜血は出血の有無、便脂肪染色は脂肪便・吸収障害、便中ロタウイルス抗原はロタウイルス、C. difficile検査は抗菌薬曝露などを伴う症候性の疑いを評価する検査であり、この症例の第一選択を置き換えない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "第114回の帰国後発熱性水様下痢では、選択肢の中から便Gram染色を選ぶ設問構成である。ただし、便Gram染色が炎症性変化を迅速に評価する、細菌の形態から原因病原体を推定する、または単独で病原体を確定するという一般的な根拠は本ファイルで確認できない。IDSA 2017は、発熱、血便・粘液便、強い腹痛・圧痛、敗血症所見を伴う下痢では、Salmonella、Shigella、Campylobacter、Yersinia、C. difficile、STECなどを対象に便培養、毒素検出または核酸検査を行うとしている。したがって、この設問の正答を便Gram染色単独の標準的な確定検査と一般化しない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "食肉摂取後の小児の発熱・血便では、下痢原性大腸菌（腸管出血性大腸菌を含む）、Campylobacter jejuni、Salmonella属菌を鑑別する。選択肢のEscherichia coliは菌種名だけでは病原型を特定しないが、腸管出血性などの下痢原性大腸菌を含み得る。Helicobacter pyloriはこの急性食肉関連血性下痢の典型的原因ではなく、Pseudomonas aeruginosaも一般的な市中食肉関連腸炎の代表原因ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "抗菌薬投与後の入院患者で新規に頻回の水様下痢、発熱、腹痛を呈した場合はC. difficile感染症を疑い、症状があり原因不明の未成形便を対象に便中毒素検査を含む検査アルゴリズムを行う。毒素検査単独は感度に限界があり、GDH抗原と毒素、または核酸増幅検査を組み合わせる方法があり、NAAT陽性だけでは無症候性保菌を含み得る。通常の便培養単独は毒素産生性と症候性発症を判定できず、診断検査として代用しない。下剤、便軟化薬、経腸栄養など他の下痢原因が明らかな場合は検査適応を再評価し、無症候者の検査や治癒確認検査は行わない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "medical-116-C-065では、初診時の発熱・右腰部叩打痛・血尿、白血球尿、亜硝酸陽性と、単純CTで示唆される右腎盂腎杯拡張および尿管膀胱移行部近傍の結石を合わせ、結石による閉塞性腎盂腎炎を示唆する。抗菌薬後に腰部叩打痛が消失した後、入院7日目の頻回水様下痢と入院8日目の発熱・腹痛・腹部膨隆・腸雑音低下が新たに出現した時点では、初診時尿路感染の再評価ではなく抗菌薬関連C. difficile感染症を疑って便中CDトキシン検査を選ぶ。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "C. difficile感染症が疑われる患者で低血圧、腹部膨隆、腸雑音低下などがあれば、重症化・劇症化やイレウスを評価する。イレウスを伴う劇症例では下痢が乏しくなり得るため、通常の「未成形便3回以上」という検査対象を機械的に適用せず、臨床状況に基づき専門的評価を行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断",
+      "statements": [
+        {
+          "id": "C15",
+          "text": "ノロウイルス感染症の診断は、嘔吐・下痢などの臨床症状、周囲の感染状況、必要に応じた便中抗原検査などを総合して行う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C16",
+          "text": "ノロウイルスに対する有効な抗ウイルス薬はなく、治療は輸液などの対症療法が中心である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "脱水が高度な場合は、医療機関で静脈内輸液を行う必要がある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "本症例では頻回の嘔吐・水様下痢に加え、低血圧、頻脈、意識障害、皮膚・口腔粘膜乾燥、毛細血管再充満遅延があり、脱水による循環血液量減少性ショックが疑われるため、まず細胞外液を投与する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "management",
+      "title": "管理",
+      "statements": [
+        {
+          "id": "C19",
+          "text": "重症例では循環動態、意識状態、尿量、腎機能などを再評価しながら輸液の効果と過剰負荷を確認する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "敗血症性ショックのガイドラインでは、初期蘇生に晶質液を用いることが扱われているが、ノロウイルス腸炎による脱水性ショックへそのまま治療量を外挿することはできない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "感染性下痢症による高度脱水・ショックでは、等張晶質液による初期蘇生が推奨される（IDSAガイドライン推奨41〜42）。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "経口摂取が可能で脱水が軽度〜中等度なら経口補水を基本とする一方、高度脱水・ショック、意識障害、持続する嘔吐による経口補水不成功、またはイレウスなどで腸管からの補水が期待できない場合は静脈内輸液を選ぶ。本症例はmedical-120-E-047の共有症例で、意識障害、低血圧、頻脈、毛細血管再充満遅延、経口摂取困難があり、静脈内の細胞外液を優先する状況である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "解熱薬",
+      "points": "発熱や疼痛の対症療法にはなり得るが、本症例の最優先病態である循環血液量減少とショックを改善しないため、初手ではない。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "止痢薬",
+      "points": "厚生労働省は、止痢薬が回復を遅らせることがあるため使用しないことが望ましいとしている。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "昇圧薬",
+      "points": "血管収縮薬は血管内容量の不足を補わないため、脱水性ショックではまず輸液による循環血液量補充を考える。敗血症性ショックに対する血管収縮薬の推奨を、本症例の初期治療へ直接適用しない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "抗ウイルス薬",
+      "points": "ノロウイルスに有効な抗ウイルス薬はなく、抗ウイルス薬は本症例の初期治療として選択しない。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "細胞外液",
+      "points": "高度脱水では輸液が必要であり、本症例では低血圧・頻脈・末梢循環不全所見を伴うため、選択肢では細胞外液が最も適切である。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "C. difficile感染対策",
+      "points": "疑い段階から個室または患者専用の区域と接触予防策を開始し、入室時は手袋・ガウンを着用する。便や吐物の飛散が予想される処置ではマスクと眼の防護を加える。次亜塩素酸ナトリウムは環境表面や吐物処理に用いる消毒薬であり、手指には使用せず、手袋を外した後は石鹸と流水または施設手順に沿う手指衛生を行う。",
+      "sourceIds": [
+        "SRC7",
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "ノロウイルスの吐物処理",
+      "points": "吐物処理では使い捨て手袋・マスク・ガウン（必要に応じて眼の防護）を着用し、ペーパータオル等で静かに拭き取り、袋に密封して所定の感染性廃棄物手順で廃棄する。汚染面は材質と施設手順に適合する塩素系消毒等で処理し、アルコール綿だけで代用しない。処理後は石鹸と流水で手洗いする。",
+      "sourceIds": [
+        "SRC1",
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "ノロウイルスの手指衛生",
+      "points": "ノロウイルス患者の診察後は、環境表面の消毒とは別に、石鹸と流水による手洗いを行い、アルコール手指消毒だけで代用しない。手袋を着用していても、脱衣後の手指衛生を省略しない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "ノロウイルス院内感染対策の誤選択肢",
+      "points": "個室・接触予防策と患者専用トイレ等の運用、高頻度接触面（ドアノブ等）の清掃・消毒は適切である。通常診察でN95マスクを一律に要するわけではなく、吐物飛散が予想される処置では顔面防護を追加する。食器は洗浄・熱水等の施設手順で処理し、アルコール消毒を標準としない。汚染手袋は一般廃棄物ではなく、施設の感染性廃棄物手順に従う。",
+      "sourceIds": [
+        "SRC9",
+        "SRC10"
+      ]
+    },
+    {
+      "topic": "感染性下痢の検査選択",
+      "points": "便培養・毒素検出・核酸増幅検査などは、発熱、血便・粘液便、強い腹痛・圧痛、敗血症所見、渡航や食事曝露などに応じた病原体別の検査として用いる。便Gram染色は本ファイルで、炎症性変化を迅速に評価する検査、細菌の形態から原因病原体を推定する検査、または単独の病原体確定検査とは位置付けない。",
+      "sourceIds": [
+        "SRC5",
+        "SRC11"
+      ]
+    },
+    {
+      "topic": "第114回の検査選択肢の対比",
+      "points": "腹部造影CTや腹部超音波検査は、急性下痢の原因病原体を確定する便検査ではない。便の抗酸菌染色は抗酸菌感染を疑う特定の臨床状況で検討する検査であり、一般的な急性旅行者下痢の第一選択ではない。C. difficile毒素検査は、抗菌薬曝露や医療関連下痢などC. difficile感染症を疑う状況で行うもので、本症例の帰国直後の発熱性下痢にそのまま適用しない。",
+      "sourceIds": [
+        "SRC6",
+        "SRC7",
+        "SRC11"
+      ]
+    },
+    {
+      "topic": "ショック時の初期輸液・再評価・昇圧薬",
+      "points": "感染性下痢症による高度脱水・ショックの初期蘇生には等張晶質液を用い、循環動態・意識・尿量・腎機能などを再評価する。輸液で循環血液量を補正しても低血圧が持続する場合の血管収縮薬は、敗血症性ショックのガイドラインの対象・条件を確認して適用し、単純な脱水性ショックに初手から外挿しない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "厚生労働省のノロウイルスQ&Aは2021年11月19日最終改定であり、ノロウイルスに対する有効な抗ウイルス薬はなく、輸液などの対症療法を行うという基本方針を示している。",
+    "日本版敗血症診療ガイドライン2024は敗血症・敗血症性ショックを対象とする資料であり、ノロウイルス腸炎による脱水性ショックに対して、同ガイドラインの具体的な輸液量や昇圧薬使用基準をそのまま適用してはならない。",
+    "本ファイルでは、確認できたガイドライン・公的資料に基づき、用量、投与速度、血圧閾値などの具体的数値は記載していない。",
+    "第111回（2017年）の鳥刺し後発熱性下痢の便培養、第114回（2020年頃）の便Gram染色は、出題当時の選択肢比較の文脈で記録した。現行のIDSA 2017感染性下痢症ガイドラインは、発熱、血便・粘液便、強い腹痛・圧痛、敗血症所見などでSalmonella、Shigella、Campylobacter、Yersinia、C. difficile、STEC等を対象とした便培養、毒素検出または核酸検査を推奨するが、便Gram染色が炎症性変化を迅速に評価すること、細菌形態から原因病原体を推定すること、便Gram染色単独で病原体を確定することは支持していない。日本の当時の試験出題根拠の原文を確認できないため、便Gram染色の設問上の正答を現行標準の単独確定検査へ一般化しない。",
+    "第114回の食肉関連血便、第115〜116回のC. difficile検査は、出題時点では便培養・便中毒素検出を中心に問う構成だった。現行のIDSA/SHEA 2017ガイドラインは、原因不明の新規未成形便3回以上を対象とし、GDH＋毒素、GDH＋毒素をNAATで裁定、またはNAAT＋毒素などの多段階法を提示する。NAAT単独の解釈、無症候者検査を避ける点、イレウス・低血圧等の劇症例の例外を追記した。",
+    "第115回および第119〜120回のノロウイルス手指衛生・吐物処理・環境消毒の基本（石鹸と流水、塩素系の環境消毒、飛散時の防護具）は、厚生労働省の2021年改定Q&Aおよび公開手順資料でも基本的に維持されている。通常診察でのN95一律着用、食器のアルコール消毒、次亜塩素酸ナトリウムの手指使用は現行資料の標準とは区別した。",
+    "medical-116-C-065の初診時所見は、現行の尿路感染症・尿路結石ガイドラインが示す発熱・側腹部痛・尿所見と閉塞性腎盂腎炎の評価に照らして限定的に記載した。画像そのものの読影は設問添付CTに基づくため、結石の正確な部位・大きさを一般化していない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "ノロウイルスに関するQ&A",
+      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/syokuchu/kanren/yobou/040204-1.html",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "ノロウイルスの感染経路、症状、重症化、便中抗原検査の位置付け、抗ウイルス薬がないこと、脱水時の輸液、止痢薬を避ける考え方を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "日本版敗血症診療ガイドライン2024",
+      "url": "https://www.jsicm.org/pdf/cq/J-SSCG2024/J-SSCG2024_Main.pdf",
+      "publisher": "日本集中治療医学会・日本救急医学会",
+      "kind": "guideline",
+      "points": "敗血症性ショックにおける初期蘇生、晶質液、循環血液量評価、血管収縮薬の位置付けを示す。ただし、対象は敗血症であり、ノロウイルス性脱水性ショックへの直接適用には限界がある。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Clinical Practice Guidelines for the Diagnosis and Management of Infectious Diarrhea (IDSA 2017)",
+      "url": "https://www.idsociety.org/practice-guideline/infectious-diarrhea/",
+      "publisher": "Infectious Diseases Society of America",
+      "kind": "guideline",
+      "points": "感染性下痢症の高度脱水・ショックに対する等張晶質液による初期蘇生（推奨41〜42、表7）を支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "腸管出血性大腸菌Q&A／食中毒予防関連資料",
+      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000177609.html",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "腸管出血性大腸菌を含む食中毒性腸炎と血便、水様便、食品・食肉曝露の関係を支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "2017 Infectious Diseases Society of America Clinical Practice Guidelines for the Diagnosis and Management of Infectious Diarrhea",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5850553/",
+      "publisher": "Infectious Diseases Society of America",
+      "kind": "guideline",
+      "points": "発熱・血便・強い腹痛・敗血症所見でのSalmonella、Campylobacter、STEC等の便検査、渡航・食事曝露に応じた病原体別検査、細菌性下痢の検査方針を支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "SHEA/IDSA 2017 Clinical Practice Guideline Update for Clostridium difficile Infection in Adults and Children",
+      "url": "https://www.idsociety.org/practice-guideline/clostridium-difficile/",
+      "publisher": "Infectious Diseases Society of America・Society for Healthcare Epidemiology of America",
+      "kind": "guideline",
+      "points": "症状のあるCDIの定義、原因不明の新規未成形便3回以上という検査対象、多段階検査、無症候者検査回避、イレウス・低血圧・ショックを伴う劇症例を支持する。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Clinical Testing and Diagnosis for C. diff / Clinical Guidance for C. diff Infection Prevention in Acute Care Facilities",
+      "url": "https://www.cdc.gov/c-diff/hcp/diagnosis-testing/index.html",
+      "publisher": "Centers for Disease Control and Prevention",
+      "kind": "official",
+      "points": "未成形便のみを検査対象とすること、毒素・GDH・NAATの解釈、無症候性陽性、他の下痢原因の確認を支持する。"
+    },
+    {
+      "id": "SRC8",
+      "title": "EAU Guidelines on Urological Infections / EAU Guidelines on Urolithiasis",
+      "url": "https://uroweb.org/guidelines/urological-infections/chapter/the-guideline",
+      "publisher": "European Association of Urology",
+      "kind": "guideline",
+      "points": "発熱・側腹部痛・尿所見を伴う腎盂腎炎の評価、閉塞性腎盂腎炎と結石性閉塞の画像評価・緊急性を支持する。"
+    },
+    {
+      "id": "SRC9",
+      "title": "ノロウイルスに関するQ&A／ノロウイルス対策資料",
+      "url": "https://www.mhlw.go.jp/content/11130500/000785942.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "吐物処理時の手袋・マスク・ガウン、密封廃棄、次亜塩素酸ナトリウムによる環境消毒、処理後の手洗いを支持する。"
+    },
+    {
+      "id": "SRC10",
+      "title": "Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings",
+      "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/appendix-a.html",
+      "publisher": "Centers for Disease Control and Prevention",
+      "kind": "official",
+      "points": "接触予防策、個室・患者専用物品、手袋・ガウン、飛散時の顔面防護、呼吸用防護具の適応を区別する根拠として用いる。"
+    },
+    {
+      "id": "SRC11",
+      "title": "Clinical Practice Guidelines for the Diagnosis and Management of Infectious Diarrhea (IDSA 2017) — official guideline page",
+      "url": "https://www.idsociety.org/practice-guideline/infectious-diarrhea/",
+      "publisher": "Infectious Diseases Society of America",
+      "kind": "guideline",
+      "points": "IDSA公式本文を実取得して、発熱、血便・粘液便、強い腹痛・圧痛、敗血症所見などでSalmonella、Shigella、Campylobacter、Yersinia、C. difficile、STEC等の便検査を行うこと、STECでは培養・志賀毒素検出または核酸検査を使い分けること、渡航歴に応じて病原体を追加することを確認した。便中白血球検査や便中ラクトフェリンは急性感染性下痢の原因確定に用いない。取得本文には、便Gram染色が炎症性変化を迅速に評価する、細菌形態から原因病原体を推定する、または単独で病原体を確定するとの記載は確認できない。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-10",
+  "verificationState": "AI生成・AI検証（出典照合は決定論チェック＋査読段で実施）"
+}

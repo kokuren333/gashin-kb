@@ -1,0 +1,543 @@
+{
+  "conceptId": "myxedema-coma",
+  "nameJa": "粘液水腫性昏睡",
+  "nameEn": "Myxedema Coma",
+  "questionIds": [
+    "medical-112-A-009",
+    "medical-115-A-074",
+    "medical-117-D-065"
+  ],
+  "sections": [
+    {
+      "type": "definition_epidemiology",
+      "title": "定義・疫学",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "粘液水腫性昏睡は、甲状腺機能低下症を基盤に感染症・寒冷・薬剤などの他因子が重層して代償が破綻し、意識障害を中心とする脳機能不全と多臓器障害を来す内分泌緊急症である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "日本のDPC全国入院データ（149例）では平均年齢77歳、約3分の2が女性、推定発症率は人口100万人あたり年1.08人、在院死亡率は29.5%であった。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "発症は冬季に最も多く、寒冷曝露は誘因の一つである。夏季に多い疾患ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "基礎疾患は原発性甲状腺機能低下症が大半で、慢性甲状腺炎（橋本病）は原発性甲状腺機能低下症の原因として最も多い。中枢性（二次性）甲状腺機能低下症の区分もある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "治療が遅れると致死的であり、死亡率は高い（日本のDPC研究の在院死亡率は29.5%）。早期に適切な治療を開始することが予後を左右する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "precipitants_pathophysiology",
+      "title": "誘因・病態",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "誘因・増悪因子には感染症（肺炎・尿路感染症・菌血症）、脳卒中、心不全、消化管出血、寒冷曝露、鎮痛薬・抗うつ薬・抗精神病薬・アミオダロン・鎮静薬などがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "甲状腺ホルモンの著しい欠乏で代謝・心拍出量が低下し、低体温、徐脈・低血圧、低換気による低酸素血症・高CO2血症、意識障害が連鎖する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "鎮静薬・麻酔薬などの中枢抑制薬は誘因として挙げられるため、使用時は慎重を要する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "副腎不全を合併しうる。甲状腺機能低下症の治療はコルチゾール代謝を促進しうるため、副腎不全が潜在している例では甲状腺ホルモン投与で副腎クリーゼを招く恐れがあり、ステロイドの併用が必要になる（症例報告あり）。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical_features",
+      "title": "臨床像",
+      "statements": [
+        {
+          "id": "C10",
+          "text": "典型像は高齢女性の意識障害に、低体温、徐脈・低血圧、低換気が組み合わさるもの。これらの数値は症例により異なり、診断の閾値として用いない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "甲状腺機能低下症の身体所見として、寒がり・便秘・動作緩慢・嗄声・眼瞼浮腫、圧痕を残さない浮腫（non-pitting、眼周囲・口唇・舌の腫大を含む）、アキレス腱反射の弛緩相遅延がみられる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC7",
+            "SRC3",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "心血管系では心拍出量低下、徐脈、拡張期低血圧がみられ、心室拡大や心嚢液貯留による心陰影拡大を来しうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "呼吸器系では低換気により低酸素血症と高CO2血症（呼吸性アシドーシス）を来す。舌の腫大も見られる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "laboratory",
+      "title": "検査所見",
+      "statements": [
+        {
+          "id": "C14",
+          "text": "原発性では遊離T4低値とTSH高値が診断基準の検査所見である。中枢性では遊離T4低値でもTSHは低値〜基準範囲内にとどまり、重症疾患合併例やドーパミン・ドブタミン・グルココルチコイド投与中は除外規定に該当するため、TSH正常だけでは否定できない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "CK（クレアチンキナーゼ）は甲状腺機能低下性ミオパチーなどでしばしば高値を示す。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "総コレステロールは高値のことが多い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "血清Naは自由水排泄障害（ADH増加・腎機能低下）により低値を示すことが多く、低Na血症は支持療法の対象である。典型的所見として挙げられるのは低Na血症であり、高Na血症ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "血糖は副腎不全・低コルチゾール血症や摂食低下に伴い低血糖を来しうる。関連する代謝異常として挙げられるのは低血糖である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "カルシトニンはC細胞由来の髄様癌の腫瘍マーカーであり、甲状腺機能低下そのものでの上昇の根拠はない。腎不全・副甲状腺機能亢進症・自己免疫性甲状腺炎などでは上昇しうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "橋本病が基礎にある場合、抗TPO抗体（TPOAb）または抗サイログロブリン抗体（TgAb）が陽性となる。どちらか一方の陽性でも慢性甲状腺炎の検査所見を満たす。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "TSH受容体刺激抗体（TSAb）はバセドウ病の診断項目であり、機能低下症の所見ではない。阻害型抗TSH受容体抗体は機能低下の原因になりうるが、刺激型とは別物である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "BNPは心不全・心嚢液貯留・腎機能低下・貧血などの心負荷や合併で重症例では高値をとりうる。甲状腺中毒症では上昇する一方、顕性・潜在性の機能低下症単独では上昇しないとする報告がある。BNP高値は機能低下そのものの直接指標ではなく、心負荷の合併を示す所見として読む。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC11",
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis_differential",
+      "title": "診断・鑑別",
+      "statements": [
+        {
+          "id": "C23",
+          "text": "日本甲状腺学会の甲状腺疾患診断ガイドライン2024には粘液水腫性昏睡の診断基準は含まれない。粘液水腫性昏睡の治療指針は案の段階の資料が引用されてきた。診断は症候・甲状腺機能・誘因を総合して行う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "Popoveniucらの診断スコアは体温・中枢神経・消化器・循環・代謝異常と誘因の有無を点数化し、60点以上で粘液水腫性昏睡が強く示唆される（原著抄録：感度100%、特異度85.7%）。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "症状が非特異的なため診断が遅れやすい。疑った時点で治療を開始することが重要で、初期治療が決定的である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "橋本脳症は粘液水腫性昏睡の別名ではなく、自己免疫機序による脳症である。甲状腺機能は正常なことが多く、抗TG・抗TPO抗体が陽性で、抗NAE（αエノラーゼN末端）抗体が約半数で陽性となり、ステロイドが奏効する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC12"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C27",
+          "text": "治療の柱は甲状腺ホルモン投与であり必須である。これに副腎皮質ステロイド、呼吸・循環・体温・電解質の全身管理、誘因の治療・除去を並行する。基本はICUでの管理とされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "副腎不全の合併に備え、甲状腺ホルモン投与の前に静注で副腎皮質ステロイドを開始する（ATA 2014、強い推奨・低品質エビデンス）。用量は重症ストレス状態に見合う量とされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "ATA 2014では、初回の甲状腺ホルモンはレボチロキシンの静注が推奨され、負荷量は200〜400μgとされる。高齢者・冠動脈疾患・不整脈の既往では低用量を用いる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "日本ではレボチロキシン静注製剤（チラーヂンS静注液200μg）が2020年6月に発売され、添付文書の粘液水腫性昏睡の用法は1日目50〜400μgを緩徐に静注、2日目以降50〜100μgを1日1回緩徐に静注である。それ以前は治療指針（案）でも経鼻胃管等による経口投与が用いられた。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "リオチロニン（T3）の併用は選択肢になりうるが（弱い推奨）、高用量は血中T3高値と死亡率の関連から避ける。心疾患の既往では特に慎重に用いる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "低体温・低換気・低Na血症・低血糖は支持療法の対象であり（ATA 2014）、呼吸・循環・体温・電解質異常の補正を含む全身管理を行う（治療指針（案））。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC2",
+            "SRC10"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "前者は甲状腺ホルモンの欠乏による脳機能不全で、ホルモン補充と全身管理が治療の柱。後者は自己免疫性脳症で甲状腺機能は正常なことが多く、抗NAE抗体が約半数で陽性、ステロイドが奏効する。別名ではない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3",
+        "SRC12"
+      ],
+      "topic": "粘液水腫性昏睡 vs 橋本脳症"
+    },
+    {
+      "points": "どちらも基礎疾患に誘因が重なって発症する内分泌緊急症だが、クリーゼは甲状腺中毒症の増悪で、発熱38℃以上・頻脈130/分以上などが診断基準の症状項目になる。粘液水腫性昏睡は機能低下の増悪で、低体温・徐脈・低換気を示す。",
+      "sourceIds": [
+        "SRC8",
+        "SRC3",
+        "SRC10"
+      ],
+      "topic": "粘液水腫性昏睡 vs 甲状腺クリーゼ"
+    },
+    {
+      "points": "原発性はFT4低値＋TSH高値、中枢性はFT4低値でもTSHは低値〜基準範囲内。中枢性では重症疾患合併やドーパミン・ドブタミン・グルココルチコイド投与などの除外規定があり、TSHの正常だけでは判定できない。粘液水腫性昏睡の多くは原発性だが、中枢性では副腎不全の合併評価が特に重要。",
+      "sourceIds": [
+        "SRC7",
+        "SRC3"
+      ],
+      "topic": "原発性 vs 中枢性甲状腺機能低下症"
+    },
+    {
+      "points": "TPOAb・TgAbは橋本病の自己抗体で、どちらか一方の陽性でも慢性甲状腺炎の検査所見を満たす。TSAb（TSH受容体刺激抗体）はバセドウ病の診断項目で機能亢進の原因。阻害型TSH受容体抗体は機能低下の原因になりうるが、刺激型とは区別する。",
+      "sourceIds": [
+        "SRC7"
+      ],
+      "topic": "抗TPO抗体・抗サイログロブリン抗体 vs TSAb"
+    },
+    {
+      "points": "高値になるのは原発性のTSH、CK、総コレステロール。低値になるのはFT4、Na、血糖（低血糖）。カルシトニンは髄様癌マーカーで、甲状腺機能低下そのものでは上昇の根拠がない。",
+      "sourceIds": [
+        "SRC7",
+        "SRC10",
+        "SRC9"
+      ],
+      "topic": "高値になる検査 vs 低値になる検査"
+    },
+    {
+      "points": "本症で代謝異常として挙げられるのは低Na血症と低血糖で、高Na血症・高血糖は典型所見として挙げられない。",
+      "sourceIds": [
+        "SRC10",
+        "SRC3"
+      ],
+      "topic": "低Na血症・低血糖の位置づけ"
+    },
+    {
+      "points": "甲状腺中毒症ではBNPは上昇する一方、顕性機能低下症のBNPは対照と同等とする報告がある。機能低下症でも心不全・心嚢液などの心負荷が合併すれば上昇しうるため、BNP高値は機能低下そのものの指標ではなく、合併の所見として読む。",
+      "sourceIds": [
+        "SRC6",
+        "SRC11",
+        "SRC10"
+      ],
+      "topic": "BNP高値の読み方"
+    },
+    {
+      "points": "胸部X線の心陰影拡大は心室拡大によるほか、心嚢液貯留によることがある。所見は他の所見と組み合わせて読む。",
+      "sourceIds": [
+        "SRC10"
+      ],
+      "topic": "心陰影拡大の原因"
+    },
+    {
+      "points": "粘液水腫の浮腫は圧痕を残さない（non-pitting）浮腫で、眼周囲・口唇・舌などに目立つ。圧痕性浮腫とは性質が異なる。",
+      "sourceIds": [
+        "SRC10",
+        "SRC7"
+      ],
+      "topic": "浮腫の性質"
+    },
+    {
+      "points": "甲状腺ホルモンだけを投与すると、コルチゾール代謝が促進されて未治療の副腎不全が顕在化しうる（症例報告あり）。ステロイドはホルモン投与の前に開始する。",
+      "riskLevel": "high",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "甲状腺ホルモン投与の順序"
+    },
+    {
+      "points": "低体温は支持療法の対象として全身管理の中で扱う（低換気・低Na血症・低血糖と同列）。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "低体温への対応"
+    },
+    {
+      "points": "感染症（肺炎・尿路感染症・菌血症）は主要な誘因で、症状が非特異的なため診断が遅れやすい。",
+      "sourceIds": [
+        "SRC10"
+      ],
+      "topic": "感染症の位置づけ"
+    },
+    {
+      "points": "高齢女性に多く、冬季に最も多い。寒冷曝露は誘因の一つ。男性に多い・夏季に多いという選択肢は逆である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC10"
+      ],
+      "topic": "性別・季節の好発"
+    }
+  ],
+  "eraConsiderations": [
+    "第112回（2018年）・第115回（2021年）・第117回（2023年）の出題時点で、日本甲状腺学会の粘液水腫性昏睡の診断基準と治療指針は案の段階の資料として扱われており（治療指針（案）は厚生労働省の要望書に引用）、正式な診療ガイドラインとして確定した版は確認できない。2024年の甲状腺疾患診断ガイドライン（2024年11月21日改定）にも粘液水腫性昏睡の診断基準は含まれない。機能低下症の旧版（2008年の第7次案の引用を含む版など）の本文は今回未確認。",
+    "レボチロキシン静注製剤は日本では長く未発売で、2020年6月にチラーヂンS静注液200μgが発売された。第112回（2018年）当時は経鼻胃管等からの経口製剤投与が国内の現実的な投与法であり、静注を前提とした用量の出題は2020年以降の話になる。",
+    "ATA 2014（甲状腺機能低下症治療ガイドライン）は出題期間を通じた国際的な参照基準として扱った。2026年の欧州・英国甲状腺学会の合同声明（PubMed記録 PMID 42466568、DOI 10.1530/ETJ-26-0044）は、出版社ページが403、Europe PMCも取得できず、本文を確認できなかったため根拠に用いていない。111〜120回の出題時点の根拠ではない。",
+    "甲状腺クリーゼ診療ガイドラインは2017年版（Digest版）の内容を確認した。2017年以降の改訂版の本文は今回未確認。",
+    "橋本脳症の抗NAE抗体は日本から報告された診断マーカーで（Yoneda 2013の総説）、甲状腺機能正常が多くステロイド反応性であるという鑑別の枠組みは、出題期間を通じて大きく変わらないと確認できた範囲で記載した。",
+    "Popoveniucスコアの原著は2014年。今回確認できたのは原著の抄録のみで、二次総説（2026年）は閾値の下限を29点と記載しており原著と一致しない。本文での閾値確認が必要。",
+    "甲状腺疾患診断ガイドライン（日本甲状腺学会）は改定が続いており、抗TPO抗体・抗サイログロブリン抗体陽性を橋本病の検査所見とする位置づけは2024年版で確認した。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Ono Y et al. Clinical characteristics and outcomes of myxedema coma: Analysis of a national inpatient database in Japan. J Epidemiol 2017;27:117-122",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5350620/",
+      "publisher": "Journal of Epidemiology / PMC",
+      "kind": "primary",
+      "points": "DPC149例：平均77歳、女性約3分の2、冬季に最多、在院死亡率29.5%、推定発症率100万人あたり年1.08人（本文確認済み）"
+    },
+    {
+      "id": "SRC2",
+      "title": "未承認薬・適応外薬の要望書（レボチロキシンナトリウム、粘液水腫性昏睡）日本甲状腺学会ほか4学会共同要望",
+      "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-11120000-Iyakushokuhinkyoku/0000052888.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "厚生労働省要望書に引用された治療指針（案）（日本甲状腺学会雑誌2013）：ICU管理・全身管理、副腎皮質ステロイド、T4 50〜200μg/日を経鼻胃管等で投与（当時は静注製剤なし）、誘因除去"
+    },
+    {
+      "id": "SRC3",
+      "title": "Jonklaas J et al. Guidelines for the Treatment of Hypothyroidism: American Thyroid Association Task Force. Thyroid 2014;24:1670-1751",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4267409/",
+      "publisher": "American Thyroid Association / PMC",
+      "kind": "guideline",
+      "points": "粘液水腫性昏睡：LT4静注負荷200〜400μg（高齢・冠動脈疾患・不整脈で低用量）、ステロイドを甲状腺ホルモン前に静注（強い推奨）、T3は弱い推奨で高用量回避、低体温・低換気・低Na・低血糖の支持療法、ホルモン投与によるコルチゾール代謝促進と副腎不全顕在化の症例報告（本文確認済み）"
+    },
+    {
+      "id": "SRC4",
+      "title": "チラーヂンS静注液200μg 添付文書（商品詳細情報）",
+      "url": "https://www.kegg.jp/medicus-bin/japic_med_product?id=00068744",
+      "publisher": "KEGG MEDICUS（添付文書情報、あすか製薬）",
+      "kind": "official",
+      "points": "販売開始2020年6月。用法（粘液水腫性昏睡）：1日目50〜400μgを緩徐に静注、2日目以降50〜100μgを1日1回緩徐に静注（添付文書情報の掲載）"
+    },
+    {
+      "id": "SRC5",
+      "title": "Popoveniuc G et al. A diagnostic scoring system for myxedema coma. Endocr Pract 2014;20:808-817",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24518183/",
+      "publisher": "PubMed",
+      "kind": "primary",
+      "points": "抄録：60点以上で粘液水腫性昏睡を強く示唆（感度100%、特異度85.7%）。配点の詳細・下限閾値は本文未確認"
+    },
+    {
+      "id": "SRC6",
+      "title": "Ohba K et al. Influence of thyroid dysfunction on brain natriuretic peptide level in health examination participants. Endocr J 2020;67:449-454",
+      "url": "https://www.jstage.jst.go.jp/article/endocrj/67/4/67_EJ19-0380/_article",
+      "publisher": "日本内分泌学会 / J-STAGE",
+      "kind": "primary",
+      "points": "健診受診者（n=2807）：甲状腺中毒症でBNP上昇、甲状腺ホルモンはBNP分泌を直接刺激、潜在性機能低下症では有意差なし"
+    },
+    {
+      "id": "SRC7",
+      "title": "甲状腺疾患診断ガイドライン2024（機能低下症・慢性甲状腺炎・バセドウ病の各診断ガイドライン）",
+      "url": "https://www.japanthyroid.jp/doctor/guideline/japanese.html",
+      "publisher": "日本甲状腺学会",
+      "kind": "guideline",
+      "points": "甲状腺疾患診断ガイドライン2024（2024年11月21日改定）：原発性（TSH高値・FT4低値、CK・コレステロール高値、橋本病で抗TPO/TgAb陽性、阻害型TSAb）、中枢性（FT4低値・TSH低値〜正常、除外規定：重症疾患、ドーパミン・ドブタミン・グルココルチコイド等）、橋本病（TPOAb・TgAb陽性）、バセドウ病（TRAb・TSAb陽性）。粘液水腫性昏睡の基準は含まない"
+    },
+    {
+      "id": "SRC8",
+      "title": "甲状腺クリーゼ診療ガイドライン2017 Digest版",
+      "url": "https://www.japanthyroid.jp/doctor/img/thyroid_storm_or_crisis.pdf",
+      "publisher": "日本甲状腺学会・日本内分泌学会",
+      "kind": "guideline",
+      "points": "甲状腺クリーゼ診断基準（第2版）の症状項目：発熱38℃以上、頻脈130/分以上、中枢神経症状など（鑑別対比用）"
+    },
+    {
+      "id": "SRC9",
+      "title": "Wells SA Jr et al. Revised American Thyroid Association guidelines for the management of medullary thyroid carcinoma. Thyroid 2015;25:567-610",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4490627/",
+      "publisher": "American Thyroid Association / PMC",
+      "kind": "guideline",
+      "points": "カルシトニン・CEAは髄様癌の腫瘍マーカーでC細胞量と相関。腎不全・副甲状腺機能亢進症・自己免疫性甲状腺炎などでもカルシトニンが上昇しうる（本文確認済み）"
+    },
+    {
+      "id": "SRC10",
+      "title": "Valerio Aguirre RA. From the Popoveniuc Score to Therapeutic Protocols: A Comprehensive Review of Myxedema Coma. Cureus 2026;18(1):e101023",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12880790/",
+      "publisher": "Cureus / PMC",
+      "kind": "review",
+      "points": "誘因（感染・肺炎・尿路感染・菌血症、脳卒中、心不全、消化管出血、寒冷、鎮痛・抗うつ・抗精神病薬、アミオダロン、鎮静薬）、non-pitting浮腫（眼周囲・口唇・舌）、低Na血症（ADH増加・腎機能低下）、低血糖、CK上昇、心室拡大・心嚢液による心陰影拡大、低換気・低酸素・高CO2、診断の遅れ。Popoveniucの閾値は本総説で原著抄録と一致しない（二次資料）"
+    },
+    {
+      "id": "SRC11",
+      "title": "Ertugrul DT et al. Evaluation of brain natriuretic peptide levels in hyperthyroidism and hypothyroidism. J Natl Med Assoc 2008;100:401-405",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18481478/",
+      "publisher": "J Natl Med Assoc / PubMed",
+      "kind": "primary",
+      "points": "顕性機能低下症13例のBNPは対照と同等。甲状腺ホルモン（FT4・FT3）とBNPの関連（甲状腺機能亢進症で高値）"
+    },
+    {
+      "id": "SRC12",
+      "title": "Yoneda M. [Hashimoto's encephalopathy and autoantibodies]. Brain Nerve 2013;65:365-376",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23568984/",
+      "publisher": "Brain and Nerve / PubMed",
+      "kind": "review",
+      "points": "橋本脳症：甲状腺機能正常が多い、抗TG・抗TPO抗体陽性、抗NAE抗体は約半数、ステロイドが奏効。粘液水腫性脳症とは区別して記載"
+    }
+  ],
+  "researchedBy": "muse (Haiku調査担当 再調査 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

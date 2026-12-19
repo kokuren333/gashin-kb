@@ -1,0 +1,214 @@
+{
+  "conceptId": "mri-t2-signal-of-fluid",
+  "nameJa": "MRI T2強調像における液体の信号",
+  "nameEn": "Fluid Signal on T2-weighted MRI",
+  "questionIds": [
+    "medical-118-B-007"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "T2強調像の基本",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "T2強調像では、同じ撮像条件で比較すればT2緩和時間が長い成分ほど横磁化の減衰が遅く信号が保たれやすい。ただし、組織間の実際の信号強度の順位はT2緩和時間だけで決まらず、プロトン密度、TR・TEなどの撮像条件、脂肪抑制や装置・コイル条件にも依存する。自由水を多く含む液体はT2緩和時間が長いため、通常のT2強調像で高信号（白色）に描出されやすい。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "膝MRIでは、T2強調脂肪抑制像などのfluid-sensitive sequenceが一般的に用いられ、関節液や浮腫などの液体成分を高信号として目立たせる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "正常骨格筋を比較対象とする通常の臨床用膝T2強調像では、膝関節液は筋肉より高信号となるため、本問題では関節液が正しい。筋浮腫などで筋肉自体のT2信号が上昇している場合には、この正常筋を基準とする比較をそのまま適用しない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "組織成分による信号差",
+      "statements": [
+        {
+          "id": "C4",
+          "text": "腱・靱帯・半月板はコラーゲン線維を主体とする線維性組織で、可動性のある水分が少なくT2緩和時間が短いため、膝MRIでは一般に低信号（暗色）となる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "通常の臨床用膝MRIのT2強調像では、骨皮質は密な石灰化組織で可動プロトンが少なくT2*が非常に短いため低信号または無信号となる。ただし、超短エコー時間（UTE）などの特殊撮像では、通常撮像で捉えにくい短T2成分の信号を取得できる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "正常骨格筋は通常のT2強調像で一定の軟部組織信号を示すが、自由液ほど高信号ではないため、関節液は通常筋肉より明るく描出される。ただし、筋浮腫などでは筋肉のT2信号自体が上昇し、正常筋を前提とした順位比較は成立しないことがある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "膝関節MRIにおける選択肢の判定",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "通常の臨床用膝MRI（T2強調像やプロトン密度強調像など）では、正常半月板は線維軟骨を主体とし暗く描出される。半月板内の高信号は変性や断裂などの病的変化を示すことがあるが、正常半月板そのものは関節液のような高信号ではない。UTEなど短T2成分を対象とする特殊撮像の所見をこの一般論に含めない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "正常前十字靱帯は連続した低信号の線維束として描出される。靱帯損傷や粘液変性では信号上昇を認め得るが、選択肢の一般的な靱帯は関節液より低信号である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "正常骨格筋を比較対象とする通常の臨床用膝T2強調像では、正常な腱・靱帯・骨皮質・半月板はいずれも筋肉より高信号を示す組織ではない。したがって、これらの正常構造を『筋肉より高信号』とする選択肢は、関節液の比較とは異なり不適切である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "腱はコラーゲン線維に富むため、正常ではT2強調像で低信号となる。腱炎、腱断裂、浮腫などではT2信号が上昇し得るが、正常腱の基本信号は液体の高信号とは異なる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "通常の臨床用膝T2強調像では、骨皮質は低信号または無信号であり、関節液のような高信号にはならない。骨髄浮腫は高信号となり得るが、それは骨皮質とは異なる病変成分であり、UTEなど特殊撮像で短T2成分の信号が見える場合もこの一般論とは別である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "腱",
+      "points": "正常腱はコラーゲン線維主体で水分の可動性が乏しく、T2強調像では低信号。腱炎・腱断裂・浮腫では高信号化し得るため、病変の有無を区別する必要がある。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "靱帯",
+      "points": "正常靱帯は連続した低信号の線維束として描出される。急性損傷、断裂、粘液変性では靱帯内信号が上昇し得るが、正常靱帯は関節液より低信号である。",
+      "sourceIds": [
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "骨皮質",
+      "points": "骨皮質は可動プロトンが少なくT2緩和時間が短いため低信号または無信号。骨髄浮腫や関節液などの高信号成分と混同しない。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "半月板",
+      "points": "正常半月板は線維軟骨であり、MRIでは暗色に描出される。半月板断裂や変性では内部高信号を認めることがあるが、正常半月板は関節液のような高信号ではない。",
+      "sourceIds": [
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "筋肉",
+      "points": "正常骨格筋は通常の膝T2強調像で自由液ほど高信号ではなく、正常筋より高信号という比較では関節液が該当する。一方、筋浮腫などでは筋肉自体がT2高信号となるため、病変筋を比較対象にして同じ順位を断定しない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第118回医師国家試験は2024年頃の標準的MRI知識に基づくと考えられる。2017〜2026年頃の出題範囲では、自由液がT2強調像で高信号、正常腱・靱帯・半月板・骨皮質が通常撮像で低信号という基本原理に実質的な変更はない。ただし、信号強度の順位はT2だけでなくプロトン密度と撮像条件に依存し、病変筋では例外となる。",
+    "現在の膝MRIでは、T2強調脂肪抑制像に加えてプロトン密度強調脂肪抑制像なども広く用いられるため、実臨床では『T2強調像』という表現が必ずしも単一の撮像条件を意味しない。ただし、液体を高信号として目立たせるfluid-sensitive sequenceという基本的理解は共通する。",
+    "UTEに関する査読研究では、通常の臨床シーケンスで皮質骨が信号欠損となる一方、UTEで短T2成分の信号を取得できることが示されているため、正常半月板・骨皮質の『暗い』という記述は通常の臨床用膝MRIに限定する。2026年時点の最新版の日本語診療ガイドライン本文で本設問の基本信号原理を直接扱う資料は確認できなかったため、信号原理、膝MRIレビュー、筋浮腫およびUTE研究の範囲に主張を限定した。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Magnetic resonance imaging: Physics basics for the cardiologist",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6093143/",
+      "publisher": "SAGE / Journal of Cardiovascular Magnetic Resonance",
+      "kind": "review",
+      "points": "T1・T2緩和、T2緩和時間、横磁化の信号減衰、およびMRI信号の物理的基礎。T2緩和時間が長い成分ほどT2強調像で信号が保たれるという説明の基礎。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Magnetic resonance imaging of the knee",
+      "url": "https://doi.org/10.5114/pjr.2020.99415",
+      "publisher": "Polish Journal of Radiology",
+      "kind": "review",
+      "points": "膝MRIで用いられるfluid-sensitive sequence、正常半月板の暗色信号、正常前十字靱帯の低信号線維束、および半月板・靱帯・腱のMRI評価。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Skeletal Muscle MRI in Complex Regional Pain Syndrome",
+      "url": "https://www.jstage.jst.go.jp/article/internalmedicine/48/4/48_4_209/_article",
+      "publisher": "Internal Medicine / Japanese Society of Internal Medicine (J-STAGE)",
+      "kind": "primary-study",
+      "points": "急性期の筋浮腫・間質性浮腫に一致してT2強調像で筋の高信号を認め、臨床改善後に高信号がほぼ正常化したことを報告。病変筋では正常筋を前提とする信号比較が成立しない例の根拠。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Ultrashort echo time magnetic resonance imaging (UTE-MRI) of cortical bone correlates well with histomorphometric assessment of bone microstructure",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6504977/",
+      "publisher": "Bone / PMC (NIH manuscript archive)",
+      "kind": "original-study",
+      "points": "通常の臨床MRIでは皮質骨が信号欠損となる一方、UTE-MRIは励起後数十マイクロ秒で信号を取得し、皮質骨を画像化・定量評価できることを記載。短T2成分を捉える特殊撮像の根拠。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Evaluating T1, T2 Relaxation, and Proton Density in Normal Brain Using Synthetic MRI with Fast Imaging Protocol",
+      "url": "https://www.jstage.jst.go.jp/article/mrms/23/4/23_tn.2022-0161/_article",
+      "publisher": "Magnetic Resonance in Medical Sciences / Japanese Society for Magnetic Resonance in Medicine (J-STAGE)",
+      "kind": "original-study",
+      "points": "MRIでT1・T2緩和時間とプロトン密度を別個の定量値として扱い、撮像プロトコルが定量値に影響することを検討。T2緩和時間だけで画像信号の順位を決めないという限定の根拠。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-10",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

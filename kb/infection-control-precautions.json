@@ -1,0 +1,527 @@
+{
+  "conceptId": "infection-control-precautions",
+  "nameJa": "感染経路別予防策",
+  "nameEn": "Infection-Control Precautions (Standard and Transmission-Based)",
+  "questionIds": [
+    "medical-113-B-004"
+  ],
+  "sections": [
+    {
+      "type": "definition_diagnosis",
+      "title": "定義・枠組み",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "感染予防策は、すべての患者に適用する標準予防策を土台とし、特定の病原体に対して接触・飛沫・空気の感染経路別予防策を追加する二層構造である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "感染経路別予防策は標準予防策に代わるものではなく、標準予防策に加えて実施する。追加の予防策を実施する場合でも、標準予防策は常に継続する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "標準予防策は手指衛生、予想される曝露に応じた個人防護具の使用、呼吸器衛生・咳エチケット、安全な注射手技、鋭利器材の安全な取扱い、環境清掃を含む。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "標準予防策では血液・体液・汗以外の分泌物・排泄物・傷のある皮膚・粘膜を、診断にかかわらず感染の可能性があるものとして扱う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "etiology",
+      "title": "感染経路と予防策の対応",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "感染経路別予防策の区分は、病原体の主な伝播様式によって決まる。接触は直接・間接接触、飛沫は大きな呼吸器飛沫、空気は空気中に浮遊する小さな飛沫核による伝播に対応する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "血液媒介病原体（B型・C型肝炎ウイルス、HIVなど）には標準予防策が割り当てられ、追加の感染経路別予防策は原則として不要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "飛沫は咳・くしゃみ・会話などで生じる5µmを超える大きな粒子で、短距離で落下して近くの人の目・鼻・口の粘膜に到達する[?]。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "空気感染では小さな飛沫核が空気中に浮遊したまま残り、気流に乗って遠方まで到達しうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "疥癬はヒゼンダニ（Sarcoptes scabiei）が皮膚に寄生する疾患で、主に長時間の直接的な皮膚と皮膚の接触で伝播し、飛沫による伝播は主な経路ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical_features",
+      "title": "接触予防策",
+      "statements": [
+        {
+          "id": "C10",
+          "text": "接触予防策では入室時にガウンと手袋を着用し、個室への収容が望ましく、専用または使い捨ての器材を用いる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "Clostridioides difficile（旧名Clostridium difficile）感染症では接触予防策を実施し、下痢が消失してから少なくとも48時間は継続する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC7",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "C. difficileの芽胞はアルコールでは殺滅できないため、手指衛生は石けんと水による手洗いを優先し、環境清掃には芽胞殺滅作用のある消毒薬を用いる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "疥癬には接触予防策を実施し、皮膚と皮膚の直接接触を避け、手袋・ガウンを用いてケアを行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "通常の疥癬では有効な治療開始から24時間後まで接触予防策を継続し、角化型疥癬では皮膚掻爬物の検査が陰性になるまで継続する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC11"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "laboratory_imaging",
+      "title": "飛沫予防策",
+      "statements": [
+        {
+          "id": "C15",
+          "text": "飛沫予防策では入室時にサージカルマスクを着用し、個室への収容が望ましく、患者の搬送時には患者にもマスクを着用させる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "季節性インフルエンザが疑われる患者・確定患者には飛沫予防策を実施する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "インフルエンザの飛沫予防策は、発症から7日間、または解熱薬を使わずに解熱してから少なくとも24時間経過するまでのいずれか長い方まで継続する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "免疫不全の患者などではインフルエンザウイルスの排出が長引くことがあり、飛沫予防策をより長く継続する場合がある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "severity_prognosis",
+      "title": "空気予防策",
+      "statements": [
+        {
+          "id": "C19",
+          "text": "空気予防策では陰圧の空気感染隔離室に収容し、ドアを閉め、入室者はフィットテスト済みのN95以上の呼吸用防護具を着用する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "麻疹が疑われる患者・確定患者には標準予防策に加えて空気予防策を実施し、速やかに空気感染隔離室に収容する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "麻疹ウイルスは空気中で最長2時間程度感染性を保つとされ、感染性のある患者が退出した後の共有空間にいた人も曝露とみなされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "麻疹患者のケアは麻疹に対する免疫があると推定される医療従事者が行い、免疫のない医療従事者は曝露後に勤務から除外される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "麻疹患者の隔離は発疹出現後4日間とされる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC12"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "期間・解除と環境対策",
+      "statements": [
+        {
+          "id": "C24",
+          "text": "C. difficile感染症では、施設内の発生率が高い状態が続く場合は接触予防策を退院まで延長することが検討される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "C. difficile感染症の環境清掃には次亜塩素酸ナトリウムなどの芽胞殺滅作用のある消毒薬が用いられ、日常清掃と退院時清掃の両方が対象となる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "疥癬患者の寝具・衣類は50℃を超える温水で洗濯し高温で乾燥させることでダニと卵を殺滅でき、洗濯できない物品は密閉袋に数日間保管する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "麻疹ウイルスに対する環境対策は通常の清掃・消毒手順で十分とされ、特別な環境消毒は不要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "differential",
+      "title": "鑑別・誤りやすい組合せ",
+      "statements": [
+        {
+          "id": "C28",
+          "text": "ヒゼンダニは皮膚接触で伝播するため飛沫予防策は適切でなく、接触予防策が正しい対応である。これが本問の誤った組合せである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "麻疹ウイルスは空気感染するため飛沫予防策では不十分であり、空気予防策が必要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "インフルエンザウイルスは主に飛沫で伝播するため飛沫予防策が適切である。エアロゾル発生手技では空気予防策が追加されることがある[?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "標準予防策はすべての患者・すべての場面に適用される土台であり、手指衛生や個人防護具などを含む。一方、感染経路別予防策は特定の病原体に対して標準予防策に追加して実施するもので、標準予防策に代わるものではない。追加の予防策を実施する場合でも、標準予防策は常に継続する。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "標準予防策 vs 感染経路別予防策"
+    },
+    {
+      "points": "HIVは血液媒介病原体であり、標準予防策のみで対応し、追加の感染経路別予防策は原則として不要である。一方、結核菌は空気感染するため、標準予防策に加えて空気予防策（陰圧隔離室とN95以上の呼吸用防護具）が必要である。血液で伝播する病原体と、空気中の飛沫核で伝播する病原体では、求められる追加策が根本的に異なる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "HIV vs 結核"
+    },
+    {
+      "points": "疥癬はヒゼンダニが皮膚に寄生し、主に長時間の直接的な皮膚と皮膚の接触で伝播するため、接触予防策が正しい対応である。インフルエンザウイルスは咳・くしゃみによる大きな呼吸器飛沫で伝播するため、飛沫予防策が正しい対応である。疥癬に飛沫予防策を当てはめるのは誤りであり、本問の適切でない組合せである。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5"
+      ],
+      "topic": "疥癬 vs インフルエンザウイルス"
+    },
+    {
+      "points": "麻疹ウイルスは空気中に浮遊する小さな飛沫核で伝播し、空気中で最長2時間程度感染性を保つため、空気予防策が必要である。インフルエンザウイルスは大きな呼吸器飛沫による短距離の伝播が主であるため、飛沫予防策で対応する。いずれも呼吸器系のウイルスであるが、粒子の大きさと滞空性の違いが予防策の区分を分ける。",
+      "sourceIds": [
+        "SRC3",
+        "SRC5"
+      ],
+      "topic": "麻疹ウイルス vs インフルエンザウイルス"
+    },
+    {
+      "points": "麻疹ウイルスは空気予防策を要するのに対し、風疹ウイルスは飛沫予防策が割り当てられるとされる[?]。いずれも発疹を伴うウイルス感染症であるが、伝播様式の違いにより予防策が異なる。麻疹では陰圧隔離室とN95以上の呼吸用防護具が必要であるのに対し、風疹ではサージカルマスクと個室での対応となる[?]。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "麻疹ウイルス vs 風疹ウイルス"
+    },
+    {
+      "points": "飛沫は5µmを超える大きな粒子で、咳・くしゃみ・会話により生じ、短距離で落下して近くの人の粘膜に到達する[?]。空気感染の飛沫核は小さく、空気中に浮遊したまま気流に乗って遠方まで到達しうる。飛沫予防策ではサージカルマスクと個室で対応するのに対し、空気予防策では陰圧隔離室とフィットテスト済みのN95以上の呼吸用防護具が必要である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "飛沫予防策 vs 空気予防策"
+    },
+    {
+      "points": "接触予防策は患者やその環境への直接・間接接触による伝播を防ぐもので、入室時にガウンと手袋を着用する。飛沫予防策は咳・くしゃみによる大きな呼吸器飛沫の短距離伝播を防ぐもので、入室時にサージカルマスクを着用する。接触予防策の対象は多剤耐性菌・C. difficile・疥癬など、飛沫予防策の対象はインフルエンザ・百日咳・髄膜炎菌感染症などである。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ],
+      "topic": "接触予防策 vs 飛沫予防策"
+    },
+    {
+      "points": "C. difficile感染症とMRSA感染症はいずれも接触予防策の対象である。しかしC. difficileの芽胞はアルコールでは殺滅できないため、手指衛生は石けんと水による手洗いを優先し、環境清掃には芽胞殺滅作用のある消毒薬を用いる。MRSAではアルコール製剤による手指衛生が有効とされる[?]。同じ接触予防策でも、病原体の性状により手指衛生と環境清掃の具体策が異なる。",
+      "sourceIds": [
+        "SRC6",
+        "SRC7"
+      ],
+      "topic": "C. difficile vs MRSA"
+    },
+    {
+      "points": "通常の疥癬では有効な治療開始から24時間後まで接触予防策を継続する。一方、角化型疥癬では皮膚に多数のダニが存在し、短時間の接触や寝具・衣類などの媒介物を介しても伝播しやすいため、皮膚掻爬物の検査が陰性になるまで接触予防策を継続する。角化型疥癬では通常の疥癬より厳重かつ長期の対応が必要である。",
+      "sourceIds": [
+        "SRC4",
+        "SRC11"
+      ],
+      "topic": "通常の疥癬 vs 角化型疥癬"
+    },
+    {
+      "points": "C. difficile感染症とノロウイルス感染症はいずれも接触予防策の対象である。C. difficileでは芽胞への対策として石けんと水による手洗いと芽胞殺滅作用のある消毒薬が要点となる。ノロウイルスも環境表面を介した間接接触で伝播しやすく、接触予防策と環境清掃が重要である[?]。いずれも下痢を伴う感染症で、排泄物・汚染環境を介した伝播を断つことが共通の要点である。",
+      "sourceIds": [
+        "SRC6",
+        "SRC8"
+      ],
+      "topic": "C. difficile vs ノロウイルス"
+    },
+    {
+      "points": "インフルエンザの飛沫予防策は、発症から7日間、または解熱薬を使わずに解熱してから少なくとも24時間経過するまでのいずれか長い方まで継続する。麻疹患者の隔離は発疹出現後4日間とされる。ウイルスの排出期間の違いが、予防策・隔離の継続期間の違いに反映される。",
+      "sourceIds": [
+        "SRC5",
+        "SRC12"
+      ],
+      "topic": "インフルエンザ vs 麻疹（隔離・予防策の期間）"
+    },
+    {
+      "points": "HIV、B型肝炎ウイルス、C型肝炎ウイルスはいずれも血液媒介病原体であり、標準予防策が割り当てられる。これらの病原体に対しては、診断にかかわらず血液・体液を感染の可能性があるものとして扱う標準予防策で対応し、追加の感染経路別予防策は原則として不要である。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "HIV vs B型・C型肝炎ウイルス"
+    },
+    {
+      "points": "標準予防策の対象はすべての患者であり、診断名によらない。一方、感染経路別予防策の対象は、伝播性の高い病原体や疫学的に重要な病原体に感染・保菌していることが判明または疑われる患者に限られる。追加の予防策が必要かどうかは、病原体の伝播様式と患者の状態から判断する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "全患者への標準予防策 vs 特定患者への追加予防策"
+    },
+    {
+      "points": "飛沫予防策でも空気予防策でも、患者を搬送する際には患者にマスクを着用させる。飛沫予防策では入室時にサージカルマスクを着用すれば足りるのに対し、空気予防策では陰圧隔離室への収容と、入室者のフィットテスト済みN95以上の呼吸用防護具が追加で必要となる[?]。搬送時の患者へのマスク着用は共通するが、職員の防護具と隔離室の要件が異なる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3",
+        "SRC5"
+      ],
+      "topic": "患者搬送時の対応：飛沫予防策 vs 空気予防策"
+    }
+  ],
+  "eraConsiderations": [
+    "CDCの2007年隔離予防策ガイドラインは、その後の更新を経て現行の基準として用いられており、標準予防策と3つの感染経路別予防策の二層構造が維持されている。",
+    "CDCの麻疹の医療機関向け感染予防策の暫定推奨は2026年11月23日付けで更新されており、標準予防策と空気予防策の遵守、空気感染隔離室への速やかな収容が求められている。",
+    "Clostridium difficile は近年 Clostridioides difficile へ学名が変更され、現行のガイドラインでは Clostridioides difficile と表記される。国家試験では旧名の Clostridium difficile が用いられることがある。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings (2007) — Summary of Recommendations",
+      "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/summary-recommendations.html",
+      "publisher": "Centers for Disease Control and Prevention (CDC/HICPAC)",
+      "kind": "guideline",
+      "points": "CDC/HICPAC 2007年隔離予防策ガイドラインの推奨要約。標準予防策を土台とし、感染経路別予防策（接触・飛沫・空気）を追加する二層構造、標準予防策の構成要素（手指衛生、個人防護具、呼吸器衛生・咳エチケット、安全な注射手技、鋭利器材の安全な取扱い）、接触予防策（入室時にガウン・手袋）・飛沫予防策（入室時にマスク）・空気予防策（陰圧隔離室、N95以上の呼吸用防護具）の具体策"
+    },
+    {
+      "id": "SRC2",
+      "title": "Guideline for Isolation Precautions (2007) — Appendix A: Type and Duration of Precautions Recommended for Selected Infections and Conditions (preamble)",
+      "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/appendix-a.html",
+      "publisher": "Centers for Disease Control and Prevention (CDC/HICPAC)",
+      "kind": "guideline",
+      "points": "CDC 2007年隔離予防策ガイドライン付録Aの前文。感染経路別予防策の割当て基準（主な伝播様式を反映）、血液媒介病原体（B型・C型肝炎ウイルス、HIV）に標準予防策が割り当てられること、標準予防策の有効性がその後の経験で確認されたこと"
+    },
+    {
+      "id": "SRC3",
+      "title": "Interim Infection Prevention and Control Recommendations for Measles in Healthcare Settings",
+      "url": "https://www.cdc.gov/infection-control/hcp/measles/",
+      "publisher": "Centers for Disease Control and Prevention (CDC)",
+      "kind": "official",
+      "points": "CDCの麻疹の医療機関向け感染予防策の暫定推奨（2026年11月23日更新）。麻疹の疑い・確定患者には標準予防策と空気予防策を遵守すること、速やかな空気感染隔離室への収容、フィットテスト済みN95以上の呼吸用防護具、麻疹ウイルスは空気中で最長2時間感染性を保つこと、免疫があると推定される医療従事者のみが対応すること、免疫のない医療従事者は曝露後に勤務から除外されること"
+    },
+    {
+      "id": "SRC4",
+      "title": "Clinical Overview of Crusted Scabies",
+      "url": "https://www.cdc.gov/scabies/hcp/clinical-overview/index.html",
+      "publisher": "Centers for Disease Control and Prevention (CDC)",
+      "kind": "official",
+      "points": "CDCの疥癬の臨床概要。疥癬はヒゼンダニ（Sarcoptes scabiei）の寄生による疾患で、直接的な皮膚と皮膚の接触で伝播すること、角化型疥癬は多数のダニを含み短時間の接触や寝具・衣類などの媒介物を介しても伝播しやすいこと、寝具・衣類の50℃超の温水洗濯と高温乾燥でダニと卵を殺滅できること、角化型疥癬では皮膚掻爬物が陰性になるまで接触予防策を維持すること"
+    },
+    {
+      "id": "SRC5",
+      "title": "Interim Guidance for the Use of Masks to Control Seasonal Influenza Virus Transmission",
+      "url": "https://www.cdc.gov/flu/hcp/infection-control/mask-guidance.html",
+      "publisher": "Centers for Disease Control and Prevention (CDC)",
+      "kind": "official",
+      "points": "CDCの季節性インフルエンザのマスク使用に関する暫定ガイダンス。インフルエンザが疑われる患者・確定患者には標準予防策に加えて飛沫予防策を用いること、飛沫予防策は発症から7日間または解熱薬を使わずに解熱してから少なくとも24時間経過するまでのいずれか長い方まで継続すること、免疫不全患者ではウイルス排出が長引くことがあること"
+    },
+    {
+      "id": "SRC6",
+      "title": "Strategies to Prevent Clostridioides difficile Infections in Acute-Care Hospitals (Compendium of Strategies to Prevent Healthcare-Associated Infections)",
+      "url": "https://www.guidelinecentral.com/guideline/2737415/pocket-guide/3305359/",
+      "publisher": "Society for Healthcare Epidemiology of America (SHEA)",
+      "kind": "guideline",
+      "points": "SHEAの急性期病院におけるC. difficile感染症予防戦略（コンペンディウム）。感染患者への接触予防策の実施、個室への収容、手袋・ガウンの着用、C. difficileのケア後には石けんと水による手指衛生を優先すること、EPA承認の芽胞殺滅作用のある消毒薬による環境清掃、下痢が疑われる患者は検査結果判明前から接触予防策の対象とすること"
+    },
+    {
+      "id": "SRC7",
+      "title": "Clinical Practice Guidelines for Clostridium difficile Infection in Adults and Children: 2017 Update (pocket guide)",
+      "url": "https://www.guidelinecentral.com/guideline/12846/pocket-guide/16541/",
+      "publisher": "Infectious Diseases Society of America (IDSA) / Society for Healthcare Epidemiology of America (SHEA)",
+      "kind": "guideline",
+      "points": "IDSA/SHEAのC. difficile感染症臨床診療ガイドラインのポケットガイド。接触予防策を下痢消失後少なくとも48時間継続すること、発生率が高い場合は退院まで延長すること、日常的には石けんと水またはアルコール製剤による手指衛生を行い、流行時・高発生率時には石けんと水を優先すること、使い捨て器材の使用と芽胞殺滅作用のある消毒薬による清掃"
+    },
+    {
+      "id": "SRC8",
+      "title": "医療機関における院内感染対策マニュアル作成のための手引き（研究班更新案）",
+      "url": "https://www.med.nagoya-u.ac.jp/kansenseigyo/kousei/kousei4/1.pdf",
+      "publisher": "厚生労働科学研究班（長尾能雅ほか）",
+      "kind": "official",
+      "points": "厚生労働科学研究「医療機関における院内感染対策マニュアル作成のための手引き」。標準予防策（血液・体液・汗以外の分泌物・排泄物・傷のある皮膚・粘膜を感染の可能性があるものとみなす）と3つの感染経路別予防策の規定、空気予防策の対象（結核菌、水痘・帯状疱疹ウイルス、麻疹ウイルスなど）、接触予防策の対象（多剤耐性菌、ノロウイルス、ロタウイルス、流行性角結膜炎、角化型疥癬など）"
+    },
+    {
+      "id": "SRC9",
+      "title": "Guideline for Isolation Precautions (2007) — I. Review of Scientific Data Regarding Transmission of Infectious Agents in Healthcare Settings",
+      "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/scientific-review.html",
+      "publisher": "Centers for Disease Control and Prevention (CDC/HICPAC)",
+      "kind": "guideline",
+      "points": "CDC 2007年隔離予防策ガイドラインの科学的根拠のレビュー。標準予防策をすべての医療現場における感染伝播予防の基盤として再確認すること、感染経路別予防策を臨床像と推定病原体に基づいて実施すること、呼吸器衛生・咳エチケットと安全な注射手技が標準予防策への新たな追加であること"
+    },
+    {
+      "id": "SRC10",
+      "title": "Clinical Practice Guideline by IDSA and SHEA: 2021 Focused Update Guidelines on Management of Clostridioides difficile Infection in Adults",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34164674/",
+      "publisher": "Infectious Diseases Society of America (IDSA) / Society for Healthcare Epidemiology of America (SHEA)",
+      "kind": "guideline",
+      "points": "IDSA/SHEAの2021年C. difficile感染症管理ガイドライン重点更新版。フィダキソマイシンとベズロトクスマブに関する推奨を中心とした更新であり、Clostridioides difficile の現行の学名での表記を確認できる書誌情報（Clin Infect Dis 2021;73(5):e1029-e1044、doi:10.1093/cid/ciab549、PMID 34164674）"
+    },
+    {
+      "id": "SRC11",
+      "title": "Infection Prevention Quick Guide: Scabies",
+      "url": "https://vdh.virginia.gov/content/uploads/sites/174/2024/02/Quick-Guide_Scabies_FINAL.pdf",
+      "publisher": "Virginia Department of Health",
+      "kind": "official",
+      "points": "バージニア州保健局の疥癬の感染予防クイックガイド。疥癬の疑い・確定例を個室で接触予防策の対象とすること、入室時のガウン・手袋着用、専用・使い捨て器材の使用、有効な治療開始から24時間後まで予防策を継続すること、角化型疥癬では皮膚掻爬物が陰性になるまで継続すること"
+    },
+    {
+      "id": "SRC12",
+      "title": "Measles Prevention and Treatment Overview",
+      "url": "https://www.cdc.gov/measles/media/pdfs/2026/05/measles-prevention-and-treatment-overview.pdf",
+      "publisher": "Centers for Disease Control and Prevention (CDC)",
+      "kind": "official",
+      "points": "CDCの麻疹の予防と治療の概要。麻疹に感染した人は発疹出現後4日間隔離すること、医療機関では空気予防策を実施すること、空気感染隔離室への収容とN95以上の呼吸用防護具の使用"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; 2026-12-19)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

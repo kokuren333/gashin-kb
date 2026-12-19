@@ -1,0 +1,522 @@
+{
+  "conceptId": "instrumental-activities-of-daily-living",
+  "nameJa": "手段的日常生活動作",
+  "nameEn": "Instrumental Activities of Daily Living",
+  "questionIds": [
+    "medical-112-F-030"
+  ],
+  "sections": [
+    {
+      "type": "definition_diagnosis",
+      "title": "定義・分類",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "手段的日常生活動作（IADL）は、地域で自立して生活するために必要な、基本的ADLより複雑な生活関連動作である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "単に「ADL」というときは通常、基本的ADL（BADL）を指す。基本的ADLは食事・更衣・移動・入浴・排泄・整容などの身体の世話に関わる動作である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "LawtonのIADL尺度は、電話の使用・買い物・食事の準備・家事・洗濯・交通手段の利用・服薬管理・金銭管理の8項目からなる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "基本的ADLは食事・更衣・移動・入浴・排泄・整容などの、自分の身体の世話と屋内での移動に関わる最も基本的な動作である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "etiology",
+      "title": "背景・進行順序",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "IADLは基本的ADLより高次の認知機能・遂行機能を要するため、加齢や疾患による機能低下はまずIADLに現れやすい。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "アルツハイマー病では手段的ADLが基本的ADLより先に障害され、機能障害は階層的に進行する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "軽度認知障害（MCI）では、複雑なIADLの低下が認知症の臨床診断の約2年前から急速に進行することがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "IADLの低下には、認知機能の低下・身体機能の低下・抑うつ・感覚障害などが関与するとされる[?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "WHOのICFでは生活機能を「心身機能・構造」「活動」「参加」の枠組みで捉え、IADLに相当する活動は「活動」と「参加」にまたがる領域に位置づけられる[?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical_features",
+      "title": "臨床的意義",
+      "statements": [
+        {
+          "id": "C10",
+          "text": "炊事（食事の準備）はIADLの代表的な項目であり、献立の計画・買い物・調理・配膳までを含む計画的な活動である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "IADLの障害は、身体は動くのに買い物や服薬管理が難しくなるという形で現れ、身体介助の必要量だけをみていると見落とされやすい[?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "金銭管理・服薬管理・外出といった複雑なIADLは、認知症の早期に障害されやすい。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "IADLの障害は在宅生活の継続を困難にし、生活支援や介護サービスの必要性を高める。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "IADLの評価では「できる能力」と「実際にしている状況」がずれることがあり、能力としては可能でも実際には家族が代行している場合がある[?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "laboratory_imaging",
+      "title": "評価尺度",
+      "statements": [
+        {
+          "id": "C15",
+          "text": "LawtonのIADL尺度は、各項目を自立1点・要援助0点で採点し、合計0〜8点で表す。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "Lawton尺度の原法では、食事の準備・家事・洗濯の3項目は男性では採点されず、男性は5項目（0〜5点）で評価されたが、現在は8項目すべてを男女共通で用いることが多い[?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "Katz Indexは、入浴・更衣・トイレ動作・移乗・排便排尿の自制・食事の6項目の基本的ADLを評価する尺度である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "Barthel Indexは、食事・移乗・整容・トイレ動作・入浴・歩行・階段昇降・更衣・排便管理・排尿管理の10項目を100点満点で評価する基本的ADLの尺度である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "日本では、老研式活動能力指標（手段的自立・知的能動性・社会的役割の3領域13項目）が地域在住高齢者の高次生活機能の評価に広く用いられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "LawtonのIADL尺度は、本人への問診・自記式・家族や介護者からの聞き取りで実施され、所要時間は10〜15分程度である[?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "severity_prognosis",
+      "title": "重症度・予後",
+      "statements": [
+        {
+          "id": "C21",
+          "text": "IADLの障害は基本的ADLの障害に先行することが多く、IADLの変化は機能低下の早期発見の手がかりとなる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "軽度認知障害で複雑なIADLが低下し始めた場合、1〜2年以内の認知症への進行を示唆することがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "IADLの低下は加齢とともに進行しやすいが、その順序や速度には個人差が大きい[?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "基本的ADLが保たれていてもIADLに援助が必要な段階は、在宅支援の開始を検討する時期にあたる[?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "支援・介入",
+      "statements": [
+        {
+          "id": "C25",
+          "text": "IADLの障害に対しては、買い物代行・配食サービス・服薬管理支援などの生活支援サービスの導入が検討される[?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "認知機能の低下によるIADL障害では、服薬管理や金銭管理の見守り・代行が安全確保のうえで重要である[?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "リハビリテーションでは、残存能力を活かしたIADLの再獲得や、代償手段の習得を目指す[?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "IADLの評価結果は、ケアプランの作成や介護サービスの必要量の判断材料となる[?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "differential",
+      "title": "鑑別",
+      "statements": [
+        {
+          "id": "C29",
+          "text": "移動（歩行・移乗）は基本的ADLに属し、IADLには含まれない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "着替え（更衣）は基本的ADLに属し、IADLには含まれない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "入浴は基本的ADLに属し、IADLには含まれない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "排泄（トイレ動作・排便排尿の自制）は基本的ADLに属し、IADLには含まれない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "炊事はIADLに属するが、食事の摂取（食べること）は基本的ADLに属するため、両者は区別される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "IADLは地域で自立して生活するために必要な複雑な生活関連動作であり、基本的ADL（食事・更衣・移動・入浴・排泄・整容などの身体の世話）より高次の能力を要する。基本的ADLは身体の維持に直結する動作であるのに対し、IADLは道具や社会との関わりを伴い、計画・判断・遂行の複合的な能力を必要とする。機能低下は一般にIADLから先に現れ、基本的ADLの障害はより進行した段階でみられることが多い。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC6"
+      ],
+      "topic": "IADL vs 基本的ADL（BADL）"
+    },
+    {
+      "points": "炊事は食事の準備としてIADLに含まれるのに対し、食事の摂取（食べること）は基本的ADLに属する。炊事には献立の計画・買い物・調理・配膳といった一連の手順と判断が必要であり、食事の摂取は口へ運んで嚥下する身体的な動作である。両者を混同すると、食事の準備ができなくても食べることは自立している状態を見落とすことになる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "炊事（IADL） vs 食事の摂取（基本的ADL）"
+    },
+    {
+      "points": "移動（歩行・移乗）は基本的ADLに属する身体的な動作であり、IADLには含まれない。一方、交通手段の利用（バス・電車への乗車や運転、タクシーの手配）はIADLに含まれる。歩行が自立していても、公共交通機関の利用手順や運転の判断ができなければ、地域での自立した生活は成り立たない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "移動・移乗（基本的ADL） vs 交通手段の利用（IADL）"
+    },
+    {
+      "points": "LawtonのIADL尺度は電話・買い物・食事の準備・家事・洗濯・交通手段・服薬管理・金銭管理の8項目を0〜8点で評価する国際的に広く用いられる尺度である。老研式活動能力指標は手段的自立・知的能動性・社会的役割の3領域13項目からなり、IADLに加えて読書・趣味・社会参加などの高次生活機能まで評価する日本で開発された指標である。Lawton尺度がIADLそのものに焦点を当てるのに対し、老研式はIADLよりさらに高次の生活機能までを射程に入れる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5",
+        "SRC9"
+      ],
+      "topic": "LawtonのIADL尺度 vs 老研式活動能力指標"
+    },
+    {
+      "points": "Katz Indexは入浴・更衣・トイレ動作・移乗・排便排尿の自制・食事の6項目の基本的ADLを評価する尺度であり、IADLは評価対象としない。LawtonのIADL尺度はその8項目の手段的ADLを評価する。両者は相補的な関係にあり、Katz Indexが基本的ADLの自立度を、Lawton尺度が地域生活の自立度を測る。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "LawtonのIADL尺度 vs Katz Index"
+    },
+    {
+      "points": "Barthel Indexは食事・移乗・整容・トイレ動作・入浴・歩行・階段昇降・更衣・排便管理・排尿管理の10項目を100点満点で評価する基本的ADLの尺度であり、IADLの項目を含まない。LawtonのIADL尺度は0〜8点の8項目で手段的ADLを評価する。Barthel Indexはリハビリテーションにおける身体機能の回復の評価に適し、Lawton尺度は在宅・地域生活の自立度の評価に適する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "LawtonのIADL尺度 vs Barthel Index"
+    },
+    {
+      "points": "アルツハイマー病では手段的ADLが基本的ADLより先に障害され、機能障害は階層的に進行する。金銭管理・服薬管理・外出といった複雑なIADLが早期に障害されるのに対し、基本的ADLは重度の認知障害に至るまで保たれることが多い。軽度認知障害の段階では複雑なIADLの低下が認知症診断の約2年前から急速に進行することがあり、IADLの変化は認知症への進行の早期指標となる。",
+      "sourceIds": [
+        "SRC6",
+        "SRC7"
+      ],
+      "topic": "IADLの低下 vs 基本的ADLの低下（進行順序）"
+    },
+    {
+      "points": "金銭管理と服薬管理はいずれもLawton尺度のIADL項目であり、複雑な判断と正確な手順を要するため認知症の早期に障害されやすい。金銭管理は請求書の支払い・預貯金の出し入れなどの金銭処理、服薬管理は薬の入手と指示どおりの服用であり、どちらも誤りが直接の安全上のリスクにつながる。アルツハイマー病では金銭・服薬・外出の領域が他のIADL領域より早期に障害されることが報告されている。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ],
+      "topic": "金銭管理 vs 服薬管理"
+    },
+    {
+      "points": "家事と洗濯はLawton尺度では別々のIADL項目として評価される。家事は住居の維持全般、洗濯は自分の洗濯物をすべて行うことである。家事は他者の部分的な手伝いがあっても自立とされる場合があるのに対し、洗濯はすべて他者が行う場合は要援助とされる。両者を一括りにすると、部分的に残っている能力を見落とすことがある。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "家事 vs 洗濯"
+    },
+    {
+      "points": "IADLの評価では「できる能力」と「実際にしている状況」がずれることがある。能力としては可能でも、実際には家族が代行しているために行っていない場合や、逆に能力の限界を超えて無理に行っている場合がある。評価の際は本人の能力と実際の遂行状況を区別し、聞き取りでは本人・家族・介護者の情報源を明らかにすることが望ましい[?]。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "IADLの「できる能力」 vs 「している状況」"
+    },
+    {
+      "points": "老研式活動能力指標では、手段的自立（IADL）に加えて知的能動性（読書・新聞を読むなど）と社会的役割（友人宅の訪問・相談にのるなど）の3領域を評価する。手段的自立は地域生活の維持に必要な能力、知的能動性と社会的役割はそれよりさらに高次の生活機能であり、機能低下は高次の領域から現れやすい。IADLが保たれていても知的能動性・社会的役割が低下している場合があり、高次生活機能の全体像をみるには3領域の評価が必要である。",
+      "sourceIds": [
+        "SRC5",
+        "SRC9"
+      ],
+      "topic": "IADL vs 知的能動性・社会的役割"
+    },
+    {
+      "points": "IADLの障害は、身体機能そのものは保たれているのに生活が回らなくなる形で現れることがある。歩行や移乗が自立していても、買い物・服薬管理・金銭管理ができなければ在宅生活の継続は困難になる。身体介助の必要量だけをみていると、この段階の変化は見落とされやすい。IADLの評価は身体機能の評価を補い、生活全体の自立度を把握するために必要である。",
+      "sourceIds": [
+        "SRC2",
+        "SRC6"
+      ],
+      "topic": "IADL障害 vs 身体機能障害"
+    },
+    {
+      "points": "ICFは生活機能を「心身機能・構造」「活動」「参加」の枠組みで捉える国際分類であり、IADLに相当する活動は「活動」と「参加」にまたがる領域に位置づけられる。Lawton尺度や老研式活動能力指標が個別の活動の自立度を測るのに対し、ICFは活動の遂行と社会への参加を環境要因とあわせて記述する枠組みである。両者は尺度と分類という性格が異なり、ICFはIADLの評価結果を位置づける概念的な枠組みとして用いられる[?]。",
+      "sourceIds": [
+        "SRC8"
+      ],
+      "topic": "IADL vs ICFの「活動」「参加」"
+    },
+    {
+      "points": "Lawton尺度の原法では、食事の準備・家事・洗濯の3項目は当時の性別役割を反映して男性では採点されず、男性は電話・買い物・交通手段・服薬管理・金銭管理の5項目（0〜5点）で評価された[?]。現在の臨床では8項目すべてを男女共通で採点することが多い。原法の5項目版と現在の8項目版では満点が異なるため、スコアを比較する際はどちらの採点法を用いたかを確認する必要がある[?]。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "Lawton尺度の原法（男性5項目） vs 現在の8項目採点"
+    }
+  ],
+  "eraConsiderations": [
+    "LawtonとBrodyがIADLの概念と尺度を提唱したのは1969年であり、原法には当時の性別役割を反映した男性5項目の採点法が含まれていた。現在の臨床では8項目すべてを男女共通で用いることが多い。",
+    "日本では1986年に老研式活動能力指標が開発され、IADLを含む高次生活機能の評価に広く用いられてきた。2010年代には科学技術振興機構の研究で現代の高齢者に合わせたJST版活動能力指標が開発された。",
+    "WHOのICFは2001年に国際標準として採択され、生活機能を心身機能・活動・参加の枠組みで捉える考え方が国際的に共有されるようになった。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Assessment of older people: self-maintaining and instrumental activities of daily living (Gerontologist 1969;9(3):179-186)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/5349366/",
+      "publisher": "The Gerontologist (Lawton & Brody)",
+      "kind": "primary",
+      "points": "Lawton & Brody 1969の原論文。IADLの概念とLawton尺度の8項目（電話の使用・買い物・食事の準備・家事・洗濯・交通手段の利用・服薬管理・金銭管理）、各項目0/1点・合計0〜8点の採点、原法の男性5項目採点、10〜15分で問診・自記式・代理回答により実施されること"
+    },
+    {
+      "id": "SRC2",
+      "title": "Activities of Daily Living (StatPearls, NBK470404)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29261878/",
+      "publisher": "StatPearls Publishing (NCBI Bookshelf)",
+      "kind": "review",
+      "points": "StatPearlsのADL総説。基本的ADL（身体の世話：食事・入浴・更衣・トイレ動作・移乗・排泄など）とIADL（地域で自立して生活するための複雑な動作：服薬管理・金銭管理・交通手段・食事の準備・家事・洗濯など）の定義と区分、IADLは基本的ADLより先に障害されること、ADLの制限が施設入所・入院・在宅介護の必要性の予測因子であること"
+    },
+    {
+      "id": "SRC3",
+      "title": "Studies of illness in the aged. The index of ADL: a standardized measure of biological and psychosocial function (JAMA 1963;185:914-919)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14044222/",
+      "publisher": "JAMA (Katz et al.)",
+      "kind": "primary",
+      "points": "Katzら1963年の原論文。Katz Index of ADLの6項目（入浴・更衣・トイレ動作・移乗・排便排尿の自制・食事）と基本的ADLの標準化された評価法の提唱"
+    },
+    {
+      "id": "SRC4",
+      "title": "Functional evaluation: the Barthel Index (Md State Med J 1965;14:61-65)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14258950/",
+      "publisher": "Maryland State Medical Journal (Mahoney & Barthel)",
+      "kind": "primary",
+      "points": "Mahoney & Barthel 1965年の原論文。Barthel Indexの10項目（食事・移乗・整容・トイレ動作・入浴・歩行・階段昇降・更衣・排便管理・排尿管理）と100点満点の評価法の提唱"
+    },
+    {
+      "id": "SRC5",
+      "title": "地域老人における活動能力の測定--老研式活動能力指標の開発 (日本公衛誌 1987;34(3):109-114)",
+      "url": "https://ndlsearch.ndl.go.jp/books/R000000004-I3123424?ar=4e1f",
+      "publisher": "日本公衆衛生雑誌 (古谷野亘 他)",
+      "kind": "primary",
+      "points": "古谷野ら1987年の原論文。老研式活動能力指標の開発。手段的自立・知的能動性・社会的役割の3下位尺度・13項目からなり、地域老人における活動能力（高次生活機能）を測定する指標"
+    },
+    {
+      "id": "SRC6",
+      "title": "Longitudinal changes in functional disability in Alzheimer's disease patients",
+      "url": "https://www.intpsychogeriatrics.org/article/S1041-6102(24)01358-9/fulltext",
+      "publisher": "International Psychogeriatrics",
+      "kind": "primary",
+      "points": "アルツハイマー病患者における機能障害の縦断的変化。手段的ADLが基本的ADLより先に障害され階層的に進行すること、金銭・服薬・外出の領域が他のIADL領域より早期に障害されること、MMSE 16点前後がIADLの喪失から基本的ADLの喪失への移行点であること"
+    },
+    {
+      "id": "SRC7",
+      "title": "Instrumental activities of daily living in mild cognitive impairment and dementia (Int J Geriatr Psychiatry, doi:10.1002/gps.5426)",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/gps.5426",
+      "publisher": "International Journal of Geriatric Psychiatry (Wiley)",
+      "kind": "review",
+      "points": "軽度認知障害から認知症への進行におけるIADLの役割に関する総説。複雑なIADLの低下が認知症診断の約2年前から急速に進行すること、IADLの微細な変化が認知症診断の最大10年前から観察されること、遂行機能の障害が早期のIADL困難と関連すること"
+    },
+    {
+      "id": "SRC8",
+      "title": "International Classification of Functioning, Disability and Health (ICF)",
+      "url": "https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health",
+      "publisher": "World Health Organization",
+      "kind": "official",
+      "points": "WHOの国際生活機能分類（ICF）の公式ページ。ICFは健康と健康関連領域の分類・用語体系であり、生活機能を「心身機能・構造」「活動」「参加」の枠組みで捉えること、2001年に第54回世界保健総会で国際標準として採択されたこと"
+    },
+    {
+      "id": "SRC9",
+      "title": "新たな高齢者の健康特性に配慮した生活指標の開発",
+      "url": "https://www.jst.go.jp/ristex/korei/02project/prj_h22_02.html",
+      "publisher": "科学技術振興機構 (JST RISTEX)",
+      "kind": "official",
+      "points": "科学技術振興機構（JST）の研究プロジェクトページ。老研式活動能力指標が1986年に開発され信頼性・妥当性の確立した指標として日本で用いられてきたこと、現代の高齢者に合わせたJST版活動能力指標の開発、ICFの生活機能の基本概念（心身機能・構造／活動／参加）の説明"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; 2026-12-19)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

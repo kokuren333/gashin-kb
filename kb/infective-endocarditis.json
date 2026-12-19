@@ -1,0 +1,491 @@
+{
+  "conceptId": "infective-endocarditis",
+  "nameJa": "感染性心内膜炎",
+  "nameEn": "Infective Endocarditis",
+  "questionIds": [
+    "medical-116-B-027"
+  ],
+  "sections": [
+    {
+      "type": "definition_diagnosis",
+      "title": "定義・診断",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "感染性心内膜炎は、心臓の内膜面（主に心臓弁）に微生物が感染する疾患であり、特徴的な病変は疣腫である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "疣腫は血小板とフィブリンに微生物の微小集落と炎症細胞が絡み合った腫瘤である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "感染性心内膜炎の年間発生率は10万人あたり3〜7例とされ、まれだが致死的な疾患である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "2023年Duke-ISCVID基準では、確定診断は2大基準、1大基準＋3小基準、または5小基準を満たす場合であり、possibleは1大基準＋1小基準または3小基準である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "etiology",
+      "title": "病態・原因",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "病態は、弁内皮の損傷により露出した内皮下組織に血小板とフィブリンが付着して無菌性血栓（非細菌性血栓性心内膜炎）を形成し、一過性の菌血症で微生物が播種されて疣腫となる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "黄色ブドウ球菌は現在最も頻度の高い原因菌であり、EURO-ENDO登録ではブドウ球菌が全体の44.1%を占めた。緑色連鎖球菌、腸球菌がそれに次ぐ。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "素因として、人工弁、既往の感染性心内膜炎、先天性心疾患、変性弁疾患、静脈注射薬物使用、心臓デバイス留置などがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "黄色ブドウ球菌など強毒菌は正常弁にも感染して急速に弁を破壊するのに対し、緑色連鎖球菌など弱毒菌はもともと異常のある弁に亜急性の経過で感染することが多い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "高齢者では変性弁疾患や医療関連の菌血症を背景に発症することが多く、発熱のみで典型的な身体所見を欠くこともある[?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical_features",
+      "title": "症状・身体所見",
+      "statements": [
+        {
+          "id": "C10",
+          "text": "最も多い症状は発熱であり、悪寒戦慄、倦怠感、夜間発汗、体重減少を伴うことがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "新規の弁逆流性雑音や既存の雑音の変化は心内膜病変を示唆する重要な所見であり、本症例の心尖部を最強点とする収縮期雑音もその文脈で評価する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "血管現象には大動脈塞栓、敗血症性肺梗塞、真菌性動脈瘤、頭蓋内出血、結膜出血、Janeway病変などがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "免疫学的現象には糸球体腎炎、Osler結節、Roth斑、リウマトイド因子陽性などがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "Osler結節は指趾の有痛性紅色結節、Janeway病変は手掌・足底の無痛性紅斑であり、両者の区別はDuke基準での分類にも関わる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "laboratory_imaging",
+      "title": "評価・検査",
+      "statements": [
+        {
+          "id": "C15",
+          "text": "血液培養は抗菌薬開始前に、異なる静脈穿刺部位から少なくとも3セット採取する。培養陽性が持続することも大基準の一つである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "経胸壁心エコー（TTE）は感染性心内膜炎が疑われる全例における第一選択の画像検査であり、疣腫、膿瘍、弁穿孔、人工弁の新たな離開、新規の弁逆流を評価する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "経食道心エコー（TEE）はTTEより感度が高く、人工弁例、臨床的にpossible以上の症例、弁周囲膿瘍など合併症が疑われる症例で追加する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "初回の心エコーが陰性または結論が出なくても、感染性心内膜炎の疑いが強い場合は5〜7日以内にTTEまたはTEEの再検査を行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "2023年Duke-ISCVID基準では、心臓CTやFDG-PET/CTによる異常所見も画像の大基準に加わり、手術中の直接所見も大基準となった。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C20",
+          "text": "治療の基本は原因菌に感受性のある殺菌性抗菌薬の長期静注であり、自己弁で2〜6週間、人工弁で6週間以上を要する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "メチシリン感受性黄色ブドウ球菌による自己弁心内膜炎では、抗ブドウ球菌βラクタム薬（ナフシリン、オキサシリン、セファゾリンなど）が第一選択であり、ゲンタマイシンの併用は推奨されない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "安定した左心系心内膜炎では、10日以上の静注抗菌薬の後に経口抗菌薬へ切り替えても、静注継続に非劣性であることがPOET試験で示された。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "手術の一般的適応は心不全、制御不能な感染、塞栓症の予防であり、難治性肺水腫や心原性ショックをきたす重度の弁逆流では24時間以内の緊急手術が推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "severity_prognosis",
+      "title": "重症度・予後",
+      "statements": [
+        {
+          "id": "C24",
+          "text": "EURO-ENDO登録（3116例）では院内死亡率は17.1%であり、人工弁例でより高かった。塞栓イベントは20.6%に生じた。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "心不全は感染性心内膜炎の最も多い合併症であり、死亡の主要な原因である。弁破壊、弁周囲膿瘍、伝導障害も重篤な合併症である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "死亡の独立した予測因子として、Charlson併存疾患指数、クレアチニン2 mg/dL超、うっ血性心不全、疣腫長10 mm超、脳合併症、膿瘍、適応があるのに手術が行われなかったことが挙げられた。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "治療後も再発や弁機能障害、心不全症状の長期フォローアップが必要であり、再発予防の教育も行う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "differential",
+      "title": "鑑別",
+      "statements": [
+        {
+          "id": "C28",
+          "text": "発熱と菌血症だけでは感染性心内膜炎とは限らず、感染源不明の菌血症、カテーテル関連血流感染、他の局所感染との鑑別が必要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "非細菌性血栓性心内膜炎は悪性腫瘍や全身性エリテマトーデスなどに伴う無菌性疣腫であり、血液培養は陰性で、基礎疾患の治療が中心となる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "培養陰性心内膜炎では抗菌薬の先行投与が最も多い原因とされ、Coxiella burnetiiやBartonella属、真菌なども原因となり、血清学検査やPCRが診断の助けになる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "経胸壁心エコー（TTE）は疑われる感染性心内膜炎の第一選択の画像検査であり、非侵襲でまず行う。経食道心エコー（TEE）は感度が高く、人工弁例、臨床的にpossible以上の症例、弁周囲膿瘍など合併症が疑われる症例、TTEが陰性でも疑いが強い症例で追加する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "経胸壁心エコー vs 経食道心エコー"
+    },
+    {
+      "points": "胸部CTは塞栓症や転移性感染巣の検索には有用だが、疣腫や弁破壊の評価では心エコーに代わらない。感染性心内膜炎が疑われる場合の次に行うべき検査は心エコーであり、胸部CTが先ではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "心エコー vs 胸部CT"
+    },
+    {
+      "points": "頸動脈エコーは頸動脈狭窄やプラークの評価法であり、心内膜の感染や疣腫の有無は評価できない。感染性心内膜炎の診断には寄与しない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "心エコー vs 頸動脈エコー"
+    },
+    {
+      "points": "上部消化管内視鏡は消化管出血や消化管病変の検査であり、感染性心内膜炎の診断には用いない。菌血症の感染源検索としても心内膜炎疑い例の次に行うべき検査ではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "心エコー vs 上部消化管内視鏡"
+    },
+    {
+      "points": "腹部単純エックス線は腸管ガスや腸閉塞などの評価に用いられ、心内膜の感染や疣腫は描出できない。感染性心内膜炎の診断には寄与しない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "心エコー vs 腹部単純エックス線"
+    },
+    {
+      "points": "菌血症のみでは心内膜の感染は証明されず、感染性心内膜炎の診断には血液培養に加えて心エコーなどによる心内膜病変の証拠が必要である。逆に心エコーで疣腫がみられても、血液培養が陰性なら診断基準の組み合わせで評価する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "菌血症のみ vs 感染性心内膜炎"
+    },
+    {
+      "points": "感染性心内膜炎の疣腫は血小板・フィブリン・微生物・炎症細胞からなる感染性病変である。非細菌性血栓性心内膜炎（NBTE）の疣腫は無菌性の血小板・フィブリン血栓で、悪性腫瘍や全身性エリテマトーデスなどに伴い、血液培養は陰性である。",
+      "sourceIds": [
+        "SRC3",
+        "SRC5"
+      ],
+      "topic": "感染性心内膜炎 vs 非細菌性血栓性心内膜炎"
+    },
+    {
+      "points": "急性心内膜炎は黄色ブドウ球菌など強毒菌により正常弁も侵し、数日で弁破壊をきたす急速な経過をとる。亜急性心内膜炎は緑色連鎖球菌など弱毒菌により、もともと異常のある弁に数週間から数か月かけて進行する。",
+      "sourceIds": [
+        "SRC2",
+        "SRC5"
+      ],
+      "topic": "急性心内膜炎 vs 亜急性心内膜炎"
+    },
+    {
+      "points": "自己弁心内膜炎は抗菌薬2〜6週間が基本であるのに対し、人工弁心内膜炎は6週間以上と長期化し、リファンピシンの併用など治療も異なる。人工弁例では心エコーの評価も難しく、TEEや心臓CT、FDG-PET/CTの追加が検討される。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "自己弁心内膜炎 vs 人工弁心内膜炎"
+    },
+    {
+      "points": "左心系心内膜炎は僧帽弁・大動脈弁に生じ、全身塞栓症や心不全をきたす。右心系心内膜炎は三尖弁に多く、静脈注射薬物使用者にみられ、敗血症性肺塞栓をきたすことが多い。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "左心系心内膜炎 vs 右心系心内膜炎"
+    },
+    {
+      "points": "黄色ブドウ球菌は現在最も頻度の高い原因菌で、急性の経過と塞栓症をきたしやすく、正常弁にも感染する。緑色連鎖球菌は口腔由来で、もともと異常のある弁に亜急性の経過で感染することが多い。",
+      "sourceIds": [
+        "SRC6",
+        "SRC2"
+      ],
+      "topic": "黄色ブドウ球菌 vs 緑色連鎖球菌"
+    },
+    {
+      "points": "Osler結節は指趾の有痛性紅色結節で免疫学的現象に分類される。Janeway病変は手掌・足底の無痛性紅斑で血管現象に分類される。有痛か無痛かと、Duke基準での分類が異なる。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5"
+      ],
+      "topic": "Osler結節 vs Janeway病変"
+    },
+    {
+      "points": "疣腫は弁や支持組織に付着する可動性のある腫瘤で、心エコーで拍動に伴い揺れ動く。心臓内血栓は心房・心室腔内の凝血塊で、弁に付着する疣腫とは部位と動きが異なり、粘液腫は心房内の腫瘍性腫瘤で茎をもって付着することが多い[?]。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ],
+      "topic": "疣腫 vs 心臓内血栓・粘液腫"
+    },
+    {
+      "points": "血液培養は原因菌の同定と薬剤感受性を決める大基準であり、抗菌薬開始前に少なくとも3セット採取する。心エコーは心内膜病変を示す大基準であり、両者は相補的で、どちらか一方だけでは確定診断に不十分なことが多い。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "血液培養 vs 心エコー（Duke基準の大基準）"
+    },
+    {
+      "points": "培養陰性心内膜炎は、抗菌薬の先行投与が最も多い原因とされ、Coxiella burnetiiやBartonella属、真菌なども原因となる。培養陽性例と異なり、血清学検査やPCRなどの追加検査が診断に必要になることがある。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "培養陽性心内膜炎 vs 培養陰性心内膜炎"
+    }
+  ],
+  "eraConsiderations": [
+    "第116回（2022年）出題時は、日本循環器学会の感染性心内膜炎ガイドライン2017年版とESC 2015年版ガイドラインが基準であり、診断は改訂Duke基準、第一選択の画像検査は経胸壁心エコー、血液培養は抗菌薬開始前に少なくとも3セットという枠組みだった。",
+    "ESCガイドラインは2023年に改訂され、Duke基準に代わる2023年Duke-ISCVID基準（Fowlerら）が同年に発表された。心臓CTやFDG-PET/CTが画像の大基準に加わり、術中所見も大基準となったが、確定診断の組み合わせ（2大基準、1大基準＋3小基準、5小基準）は変わっていない。",
+    "日本循環器学会の感染性心内膜炎ガイドラインは2026年に改訂された（JCS 2026）。第116回出題当時の理解としては、TTEを第一選択とし、血液培養とDuke基準で診断するという基本は現在も有効である。",
+    "POET試験（2019年）は、安定した左心系心内膜炎では10日以上の静注抗菌薬の後に経口抗菌薬へ切り替えても静注継続に非劣性であることを示し、ESC 2023年版ガイドラインで経口ステップダウンが選択肢として位置づけられた。第116回出題当時はこの方針は確立していなかった。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "2023 ESC Guidelines for the management of endocarditis (Eur Heart J 2023;44:3948-4042)",
+      "url": "https://doi.org/10.1093/eurheartj/ehad193",
+      "publisher": "European Society of Cardiology (Delgado et al.)",
+      "kind": "guideline",
+      "points": "ESC 2023年版心内膜炎ガイドライン。TTEを疑い例の第一選択の画像検査とすること、初回陰性でも疑いが強い場合の5〜7日以内の再検査、人工弁例でのTEE・心臓CT・FDG-PET/CTの追加、少なくとも3セットの血液培養、自己弁2〜6週間・人工弁6週間以上の抗菌薬、手術適応（心不全・制御不能な感染・塞栓予防）と24時間以内の緊急手術、全身CTによる塞栓検索、高リスク患者の歯科処置前抗菌薬予防"
+    },
+    {
+      "id": "SRC2",
+      "title": "Infective Endocarditis in Adults: Diagnosis, Antimicrobial Therapy, and Management of Complications (Circulation 2015;132:1435-1486)",
+      "url": "https://doi.org/10.1161/CIR.0000000000000296",
+      "publisher": "American Heart Association (Baddour et al.)",
+      "kind": "guideline",
+      "points": "AHA 2015年版科学声明。年間発生率3〜7/10万人、黄色ブドウ球菌が最多の原因菌、少なくとも3セットの血液培養（異なる静脈穿刺部位、1時間以上かけて）、TTEを全疑い例にまず行うこと、MSSA自己弁例では抗ブドウ球菌βラクタム薬が第一選択でゲンタマイシン併用は推奨しないこと、急性・亜急性の経過の違い、長期フォローアップ"
+    },
+    {
+      "id": "SRC3",
+      "title": "JCS 2017 Guideline on Prevention and Treatment of Infective Endocarditis (Circ J 2019;83:1767-1809)",
+      "url": "https://doi.org/10.1253/circj.CJ-19-0549",
+      "publisher": "Japanese Circulation Society (Nakatani et al.)",
+      "kind": "guideline",
+      "points": "日本循環器学会の感染性心内膜炎ガイドライン2017年版（英語版）。少なくとも3セットの血液培養、デバイス感染・右心系心内膜炎・妊娠中・非細菌性血栓性心内膜炎・高齢者例の章、10 mm以上の疣腫を伴う重度弁機能障害での早期手術、神経合併症後の手術タイミング、高リスク患者の歯科処置前予防的抗菌薬投与"
+    },
+    {
+      "id": "SRC4",
+      "title": "The 2023 Duke-International Society for Cardiovascular Infectious Diseases Criteria for Infective Endocarditis: Updating the Modified Duke Criteria (Clin Infect Dis 2023;77:518-526)",
+      "url": "https://doi.org/10.1093/cid/ciad271",
+      "publisher": "Clinical Infectious Diseases (Fowler et al.)",
+      "kind": "primary",
+      "points": "2023年Duke-ISCVID基準。確定診断は2大基準、1大基準＋3小基準、5小基準。心臓CT・FDG-PET/CTの画像大基準への追加、術中所見の大基準化、典型菌の拡大（Streptococcus dysgalactiae、Staphylococcus lugdunensis、Gemella、Abiotrophia/Granulicatellaなど）、Bartonellaの血清学・PCRの追加、小基準の素因の明確化（経カテーテル弁、CIED、既往のIEなど）"
+    },
+    {
+      "id": "SRC5",
+      "title": "Infective Endocarditis (StatPearls)",
+      "url": "https://www.statpearls.com/articlelibrary/viewarticle/21090",
+      "publisher": "StatPearls (Yallowitz & Nguyen)",
+      "kind": "review",
+      "points": "StatPearlsの感染性心内膜炎の総説。疣腫の構成（血小板・フィブリン・微生物・炎症細胞）、病態（内皮損傷→無菌性血小板フィブリン血栓→菌血症による播種→疣腫形成）、グラム陽性菌（連鎖球菌・ブドウ球菌・腸球菌）が主因、平均年齢65歳以上・80歳以上で最多、急性・亜急性の経過、血管現象・免疫学的現象、心内合併症"
+    },
+    {
+      "id": "SRC6",
+      "title": "Clinical presentation, aetiology and outcome of infective endocarditis. Results of the ESC-EORP EURO-ENDO registry (Eur Heart J 2019;40:3222-3232)",
+      "url": "https://doi.org/10.1093/eurheartj/ehz620",
+      "publisher": "European Heart Journal (Habib et al.)",
+      "kind": "primary",
+      "points": "ESC-EORP EURO-ENDO登録（3116例、40か国156施設）。ブドウ球菌44.1%が最多、口腔連鎖球菌12.3%、腸球菌15.8%、Streptococcus gallolyticus 6.6%。塞栓イベント20.6%、院内死亡率17.1%（人工弁例でより高い）、死亡の独立予測因子（Charlson指数、クレアチニン>2 mg/dL、心不全、疣腫長>10 mm、脳合併症、膿瘍、適応のある手術の未実施）"
+    },
+    {
+      "id": "SRC7",
+      "title": "Partial Oral versus Intravenous Antibiotic Treatment of Endocarditis (N Engl J Med 2019;380:415-424)",
+      "url": "https://doi.org/10.1056/NEJMoa1808312",
+      "publisher": "New England Journal of Medicine (Iversen et al.)",
+      "kind": "primary",
+      "points": "POET試験（無作為化非劣性試験、400例）。安定した左心系心内膜炎で10日以上の静注抗菌薬の後に経口抗菌薬へ切り替えると、静注継続に非劣性であった（主要複合転帰9.0% vs 12.1%）。対象菌は連鎖球菌、Enterococcus faecalis、黄色ブドウ球菌、コアグラーゼ陰性ブドウ球菌"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; 2026-12-19)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

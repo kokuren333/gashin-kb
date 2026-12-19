@@ -1,0 +1,542 @@
+{
+  "conceptId": "multiple-sclerosis",
+  "nameJa": "多発性硬化症",
+  "nameEn": "Multiple Sclerosis",
+  "questionIds": [
+    "medical-112-C-063",
+    "medical-112-C-064",
+    "medical-112-C-065",
+    "medical-120-C-061",
+    "medical-120-C-062",
+    "medical-120-C-063"
+  ],
+  "sections": [
+    {
+      "type": "definition_diagnosis",
+      "title": "定義・診断基準",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "多発性硬化症（MS）は中枢神経系の慢性炎症性脱髄疾患で、病変が時間的・空間的に多発することが特徴である。詳細な病歴と経時的神経診察で多発性を証明し、他疾患を除外して診断する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "再発寛解型MSは、炎症性脱髄によると考えられる臨床的発作が2回以上あり客観的証拠のある病変が2個以上ある場合、または発作1回以上に加え時間的・空間的多発が臨床症候かMRIで証明される場合に診断される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "MRIによる空間的多発は、脳室周囲、皮質・皮質直下、テント下、脊髄の4領域のうち少なくとも2領域にT2病変が1個以上あることで証明される。症候性病変も含めてよい（2017 McDonald基準）。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "MRIによる時間的多発は、ガドリニウム造影病変と非造影病変の同時存在、または経過中の新規T2／造影病変の出現で証明される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "2017 McDonald基準では、典型的臨床的孤立症候群で空間的多発が示されれば、髄液特異的オリゴクローナルバンド陽性が時間的多発の代替となりMSと診断できる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "一次性進行型MSは1年以上の進行に加え、脳MRI空間的多発、脊髄T2病変2個以上、オリゴクローナルバンド陽性の3基準中2つ以上を要する。二次性進行型は再発寛解型の経過後に再発なく徐々に進行する型である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical_course_symptoms",
+      "title": "臨床経過・症候",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "MSは若年成人、とくに女性に多く発症し、視神経炎による片眼のかすみ、複視（核間性眼筋麻痺など）、四肢脱力・しびれなどが数日〜数週間で自然軽快して再発する経過が典型的である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "視神経炎はMSの初発・経過中の代表的症候で、急性〜亜急性の片眼性視力低下、眼球運動時痛、色覚異常（赤色脱飽和）、相対的瞳孔求心路障害を伴い、眼底は正常なことが多い（球後視神経炎）。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "再発時の四肢脱力では腱反射亢進・Babinski徴候陽性など上位運動ニューロン徴候を示し、末梢神経・筋疾患の筋力低下（反射低下・筋萎縮）とは異なる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "髄液では細胞数が正常〜軽度増加、蛋白軽度上昇を示すことがあり、糖は正常であることが多い。著明な細胞増多や糖低下は感染など他疾患を考える。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "抗アクアポリン4抗体陰性、抗核抗体・ANCAなど陰性は、視神経脊髄炎スペクトラム障害や血管炎・膠原病による脱髄様病変の除外に役立つが、それだけでMSは確定しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "examinations",
+      "title": "検査（VEP・髄液・MRI）",
+      "statements": [
+        {
+          "id": "C12",
+          "text": "視覚誘発電位（VEP）は視覚路の伝導遅延を客観的に示し、過去の視力障害訴えのある患者で視神経病変の客観的証拠として診断基準に位置づけられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "脱髄ではVEPのP100潜時が延長し、視力が回復した後も異常が残るため、既往の視神経炎の証明に有用である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "脳波はてんかん・脳症の評価、脳血流SPECTは脳血流・変性疾患、頸動脈超音波は頸動脈狭窄・塞栓源、反復誘発筋電図は神経筋接合部疾患（重症筋無力症など）の評価であり、いずれもMSの脱髄病変の証明にはならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "髄液オリゴクローナルバンドは髄腔内IgG合成を示し、再発寛解型MSの多くで陽性となる。血清と対で測定し髄液特異的であることが重要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "頭部MRI FLAIR／T2の脳室周囲などMS典型部位の多発病変と造影病変は、空間的・時間的多発の証明に最も感度が高い。造影は活動性炎症病変を示す。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "FDG-PETは腫瘍・認知症等の代謝評価、脳血管造影は血管病変、ドパミントランスポーターSPECTはパーキンソニズムの線条体ドパミン神経評価であり、MS診断の追加検査としては適さない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "localization_brown_sequard",
+      "title": "病巣部位・Brown-Séquard症候群",
+      "statements": [
+        {
+          "id": "C18",
+          "text": "脊髄半側病変（Brown-Séquard症候群）では、病変と同側に上位運動ニューロン性脱力・腱反射亢進・Babinski徴候と、振動覚・関節位置覚（後索）低下が生じる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "温痛覚は脊髄内で交差する外側脊髄視床路で伝わるため、脊髄半側病変では対側の温痛覚が低下する。同側脱力・後索障害＋対側温痛覚障害の解離が半側病変の決め手である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "右下肢脱力・右Babinski陽性・右振動覚/位置覚低下＋左温痛覚低下は右脊髄半側病変に一致し、左半側病変では左右が逆になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "延髄外側病変（Wallenberg症候群）では同側顔面の温痛覚低下、対側体幹・四肢の温痛覚低下、Horner症候群、嚥下障害、嗄声、めまい、同側失調が特徴で、四肢の錐体路性脱力は主徴ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "小脳虫部病変では体幹失調・歩行失調が中心で、片側下肢の錐体路徴候や感覚解離は説明できない。鼻指鼻試験・回内回外試験正常も小脳病変らしくない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "acute_treatment",
+      "title": "急性期（再発）治療",
+      "statements": [
+        {
+          "id": "C23",
+          "text": "MS急性増悪期の第一選択はステロイド大量点滴静注療法（ステロイドパルス療法）であり、再発からの回復を早める。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "血漿浄化療法（血漿交換）はステロイドで不十分な重症再発や、抗AQP4抗体陽性NMOSDの急性期に有用なことが多いが、通常のMS再発でまず行う治療ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "免疫グロブリン大量静注療法はMS急性再発の標準的治療ではなく、まず行う治療にはならない。NMOSD等で用いられる場合と混同しない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC11",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "血栓溶解療法は急性期脳梗塞の治療であり、数日かけて進行し再発歴のある脱髄疾患の脱力には適応がなく出血リスクのみを負う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "免疫抑制薬の単独投与は急性再発の即効的治療ではなく、再発予防・NMOSD等の長期管理で位置づけが検討される。急性期はまずステロイドパルスである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "relapse_prevention_bcell",
+      "title": "再発予防・B細胞標的治療",
+      "statements": [
+        {
+          "id": "C28",
+          "text": "本邦で認可されているMS再発予防薬にはインターフェロンβ注射薬、フィンゴリモド、ナタリズマブ、グラチラマー酢酸塩、フマル酸ジメチル、シポニモド、オファツムマブがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "インターフェロンβは再発寛解型MSの再発予防に用いられる疾患修飾薬であり、急性再発の治療薬ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "オファツムマブは主にB細胞上に発現するCD20を標的とするヒト型モノクローナル抗体で、自己反応性B細胞を減少させ、再発寛解型MSおよび疾患活動性を有する二次性進行型MSの再発予防・障害進行抑制に承認されている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "B細胞はMSの発症・再発に関与し、抗CD20抗体によるB細胞除去が再発予防の治療標的になる。T細胞のみの疾患と捉えるのは不十分である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "アスピリン・ワルファリンは抗血小板・抗凝固薬で脳梗塞等の再発予防に用いられ、MSの再発予防薬ではない。シクロスポリンは本邦MS再発予防の認可薬ではなく、副腎皮質ステロイド長期投与も再発予防の標準ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "トロンビンは凝固系、Naチャネルは興奮性膜・てんかん/不整脈等の標的、アミロイドβはAlzheimer病、PD-1はがん免疫チェックポイントの標的であり、いずれもMS再発予防の治療標的ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC7"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "MS vs 視神経脊髄炎スペクトラム障害（NMOSD）",
+      "points": "NMOSDは抗AQP4抗体陽性、重症両側性視神経炎、3椎体以上に及ぶ長い脊髄病変、最後野症候群が特徴。MSは短い脊髄病変、脳室周囲病変、オリゴクローナルバンド陽性が多い。治療薬が異なりMS薬で悪化しうる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "MS vs MOG抗体関連疾患",
+      "points": "MOGADは抗MOG抗体陽性で視神経炎・脊髄炎を来すが、MSとは抗体・MRI・経過が異なり2023年ガイドラインで別疾患として扱われる。",
+      "sourceIds": [
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "空間的多発 vs 時間的多発",
+      "points": "空間は4領域中2領域以上のT2病変、時間は造影＋非造影の同時存在・新規病変・2回目発作、またはオリゴクローナルバンドで代替。両方が必要。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "視覚誘発電位 vs 脳波・反復誘発筋電図",
+      "points": "VEPは視神経脱髄のP100延長。脳波はてんかん、反復誘発筋電図は神経筋接合部の漸減反応を見る。",
+      "sourceIds": [
+        "SRC1",
+        "SRC10"
+      ]
+    },
+    {
+      "topic": "オリゴクローナルバンド vs FDG-PET・DAT-SPECT",
+      "points": "OCBは髄腔内IgG合成で時間的多発代替。FDG-PETは代謝、DAT-SPECTはパーキンソニズム評価でMS診断に用いない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "ステロイドパルス vs 血漿交換",
+      "points": "まずステロイドパルス。血漿交換はステロイド不応の重症再発やNMOSD急性期の追加治療。",
+      "sourceIds": [
+        "SRC2",
+        "SRC11"
+      ]
+    },
+    {
+      "topic": "ステロイドパルス vs IVIG・免疫抑制薬",
+      "points": "IVIGはMS急性再発の標準でなく、免疫抑制薬単独は即効性がない。急性期第一選択はステロイドパルス。",
+      "sourceIds": [
+        "SRC2",
+        "SRC11"
+      ]
+    },
+    {
+      "topic": "急性期治療 vs 再発予防",
+      "points": "急性期はステロイドパルスで回復促進、再発予防はインターフェロンβ等の疾患修飾薬。ステロイド長期投与は再発予防標準ではない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "インターフェロンβ vs 抗血栓薬",
+      "points": "IFNβは疾患修飾薬。アスピリン・ワルファリンは脳梗塞再発予防でMSには無効。",
+      "sourceIds": [
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "B細胞（CD20） vs PD-1・アミロイドβ",
+      "points": "抗CD20オファツムマブがB細胞を除去し再発予防。PD-1はがん免疫、アミロイドβはAlzheimer病の標的。",
+      "sourceIds": [
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "右脊髄半側 vs 左脊髄半側",
+      "points": "同側脱力・後索障害、対側温痛覚障害。右下肢脱力＋左温痛覚低下なら右半側。",
+      "sourceIds": [
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "脊髄半側 vs 延髄外側",
+      "points": "半側は錐体路＋後索＋対側温痛覚。延髄外側は同側顔面・対側体幹温痛覚、Horner、嚥下障害、失調で脱力主徴でない。",
+      "sourceIds": [
+        "SRC8",
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "脊髄半側 vs 小脳虫部",
+      "points": "虫部は体幹失調中心。感覚解離とBabinski陽性は脊髄錐体路・後索・脊髄視床路病変を示す。",
+      "sourceIds": [
+        "SRC8",
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "再発寛解型 vs 一次性・二次性進行型",
+      "points": "再発寛解型は発作と寛解、二次性はその後に進行、一次性は発症時から進行。診断基準と適応薬が異なる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第112回（2018年実施）時点では日本神経学会「多発性硬化症・視神経脊髄炎診療ガイドライン2017」が現行で、McDonald基準は2010年版から2017年改訂への移行期であった。VEPによる客観的証拠、ステロイドパルス第一選択、インターフェロンβによる再発予防という骨格は当時から不変である。",
+    "2017 McDonald基準でオリゴクローナルバンドが時間的多発の代替として復活し、症候性病変・皮質病変も空間的多発に算入できるようになった。第120回（2026年実施想定）C-062のOCB選択はこの改訂を前提とする。",
+    "日本神経学会ガイドラインは2023年に「多発性硬化症・視神経脊髄炎スペクトラム障害診療ガイドライン2023」へ改訂され、MOG抗体関連疾患の独立、再発・進行予防薬選択アルゴリズムの新設が加わった。",
+    "オファツムマブ（抗CD20抗体）は2021年に本邦で再発寛解型MS・活動性二次性進行型MSに承認された。第112回時点ではB細胞標的薬は本邦未承認だったが、第120回C-063のB細胞はこの承認後の知識を問う。",
+    "NMOSDは抗AQP4抗体発見によりMS亜型から独立疾患となり、2015年国際基準が用いられる。両症例で抗AQP4抗体陰性が明示されるのはこの鑑別が時代を通じて必須だからである。",
+    "McDonald基準2024改訂がLancet Neurology 2025に公表され視神経病変等の扱いが更新されつつあるが、本問の範囲では2017基準＋2023年日本ガイドラインで解答が決まる。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "多発性硬化症／視神経脊髄炎（指定難病13）診断基準",
+      "url": "https://www.nanbyou.or.jp/entry/3807",
+      "publisher": "難病情報センター",
+      "kind": "official",
+      "points": "MS定義、再発寛解型・一次性進行型診断、MRI空間/時間的多発4領域、VEPによる客観的証拠、OCB、NMOSD基準、EDSS"
+    },
+    {
+      "id": "SRC2",
+      "title": "13 多発性硬化症／視神経脊髄炎（指定難病診断基準・治療）",
+      "url": "https://www.mhlw.go.jp/content/10905000/001173449.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "慢性炎症性脱髄、急性期ステロイドパルス・血漿浄化（AQP4陽性NMOSDで有用）、本邦認可再発予防薬一覧（IFNβ・オファツムマブ等）"
+    },
+    {
+      "id": "SRC3",
+      "title": "Diagnosis of multiple sclerosis: 2017 revisions of the McDonald criteria",
+      "url": "https://discovery.ucl.ac.uk/id/eprint/10041020/",
+      "publisher": "Lancet Neurology / UCL Discovery",
+      "kind": "guideline",
+      "points": "2017 McDonald基準、OCBが時間的多発代替、症候性・皮質病変を空間的多発に算入、他疾患除外の前提"
+    },
+    {
+      "id": "SRC4",
+      "title": "Impact of the McDonald Criteria 2017 on Early Diagnosis of Relapsing-Remitting Multiple Sclerosis",
+      "url": "https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2019.00188/full",
+      "publisher": "Frontiers in Neurology",
+      "kind": "review",
+      "points": "DIS/DIT定義、OCB代替による早期診断、MRI造影・新規病変による時間的多発"
+    },
+    {
+      "id": "SRC5",
+      "title": "多発性硬化症（MS）",
+      "url": "https://www.msdmanuals.com/ja-jp/professional/07-%E7%A5%9E%E7%B5%8C%E7%96%BE%E6%82%A3/%E8%84%B1%E9%AB%84%E7%96%BE%E6%82%A3/%E5%A4%9A%E7%99%BA%E6%80%A7%E7%A1%AC%E5%8C%96%E7%97%87-ms",
+      "publisher": "MSDマニュアル プロフェッショナル版",
+      "kind": "review",
+      "points": "視神経炎・核間性眼筋麻痺など初期症状、MRI感度、誘発電位・髄液IgG/OCB、鑑別"
+    },
+    {
+      "id": "SRC6",
+      "title": "ケシンプタ皮下注20mgペン（オファツムマブ）審査報告書",
+      "url": "https://www.pmda.go.jp/drugs/2021/P20210402001/300242000_30300AMX00257_A100_1.pdf",
+      "publisher": "医薬品医療機器総合機構（PMDA）",
+      "kind": "official",
+      "points": "抗CD20抗体がB細胞を減少、再発寛解型・活動性二次性進行型MSの再発予防承認、病型分類"
+    },
+    {
+      "id": "SRC7",
+      "title": "TIPS before and during the start of multiple sclerosis treatment（2023ガイドライン薬剤選択）",
+      "url": "https://www.jstage.jst.go.jp/article/jsnt/41/4/41_566/_article/-char/en",
+      "publisher": "日本神経治療学会誌 / J-STAGE",
+      "kind": "review",
+      "points": "2023 MS/NMOSDガイドラインの再発・進行予防薬選択アルゴリズム、IFNβ等第一選択からオファツムマブまでの位置づけ"
+    },
+    {
+      "id": "SRC8",
+      "title": "Brown-Séquard Syndrome",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30844162/",
+      "publisher": "PubMed / StatPearls",
+      "kind": "primary",
+      "points": "脊髄半側障害で同側脱力・振動覚/位置覚低下、対側温痛覚低下"
+    },
+    {
+      "id": "SRC9",
+      "title": "Lateral Medullary Syndrome (Wallenberg Syndrome)",
+      "url": "https://www.statpearls.com/point-of-care/24100",
+      "publisher": "StatPearls",
+      "kind": "review",
+      "points": "延髄外側病変の同側顔面・対側体幹温痛覚低下、Horner、嚥下障害、失調、めまい"
+    },
+    {
+      "id": "SRC10",
+      "title": "Optic Neuritis Clinical Guide",
+      "url": "https://my.clevelandclinic.org/departments/neurological/depts/multiple-sclerosis/ms-approaches/optic-neuritis",
+      "publisher": "Cleveland Clinic",
+      "kind": "official",
+      "points": "MS視神経炎の片眼性視力低下・疼痛・赤色脱飽和・RAPD、VEP P100潜時延長"
+    },
+    {
+      "id": "SRC11",
+      "title": "Corticosteroids and plasma exchange in multiple sclerosis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19300958/",
+      "publisher": "PubMed",
+      "kind": "review",
+      "points": "ステロイドが再発治療の主軸、血漿交換はステロイド抵抗性重症再発で考慮、長期ステロイドの障害進行抑制根拠不足"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

@@ -1,0 +1,545 @@
+{
+  "conceptId": "neonatal-respiratory-distress-syndrome",
+  "nameJa": "新生児呼吸窮迫症候群とサーファクタント",
+  "nameEn": "Neonatal Respiratory Distress Syndrome and Surfactant",
+  "questionIds": [
+    "medical-111-I-075",
+    "medical-112-D-026",
+    "medical-116-C-006",
+    "medical-117-A-070",
+    "medical-118-C-037"
+  ],
+  "sections": [
+    {
+      "type": "pathophysiology_risk",
+      "title": "病態と危険因子",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "新生児呼吸窮迫症候群（RDS、硝子膜症）は、未熟な肺のII型肺胞上皮細胞からの肺サーファクタント産生・分泌不足が主病態である。サーファクタントは肺胞表面張力を下げ、呼気終末の肺胞虚脱を防ぐ。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "サーファクタント不足では肺コンプライアンスと機能的残気量が低下し、微小無気肺、換気血流不均等、右左シャント様の低酸素血症を来す。重症では蛋白質に富む滲出物による硝子膜が形成される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "発症リスクは在胎週数が小さいほど高く、特に32週未満の早産児で重要である。26〜30週・700〜1,200g級の出生直後の呼吸障害ではRDSをまず考える。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "男児、母体糖尿病、陣痛を伴わない帝王切開、周産期仮死などもRDSのリスクを高めうる。一方、出生前ステロイド投与は肺成熟を促しRDSの頻度・重症度を下げる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "前期破水が長引く早産では、RDSだけでなく上行性感染による先天性肺炎・早発型敗血症も同時に考えなければならない。両者は併存しうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "胎便吸引症候群や肺炎・敗血症では、サーファクタントが不活化される二次性サーファクタント欠乏が呼吸障害を悪化させることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical_imaging",
+      "title": "臨床像と胸部X線",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "RDSは出生直後〜生後数時間に発症し、多呼吸（目安60/分以上）、呼気性呻吟、肋間・胸骨上窩・季肋下の陥没呼吸、鼻翼呼吸、チアノーゼ、酸素需要の増加を呈する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "呻吟は声門を部分的に閉じて呼気終末圧を保ち、肺胞虚脱を防ごうとする代償であり、陥没呼吸は硬い肺を膨らませるための大きな胸腔内陰圧を反映する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "胸部X線では肺容積低下を伴うびまん性すりガラス様・網状顆粒状陰影とエアブロンコグラムが典型で、重症では白肺（white-out）に近づく。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "臨床像とX線だけでは先天性肺炎とRDSを確実に鑑別できないことがあり、感染リスク、血液検査・培養、経過を併せて評価する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "未治療では生後数時間で悪化しうるが、サーファクタント補充とCPAP／人工呼吸により酸素化と肺コンプライアンスは速やかに改善しうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "microbubble_test",
+      "title": "マイクロバブルテスト（小泡沫安定性試験）",
+      "statements": [
+        {
+          "id": "C12",
+          "text": "マイクロバブルテストは、出生直後の胃内容物（胃液）または羊水をピペットで吸排して泡立て、静置後に顕微鏡で直径15μm未満の安定した小泡を1mm²あたりで数える検査である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "胃液が検体になるのは、胎児が羊水とともに肺液・サーファクタントを嚥下しているためである。血液・血清・尿・便は用いない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "安定したマイクロバブルが多いほどサーファクタントは充足し、少ない／zeroであるほどサーファクタント欠乏とRDS発症リスクが高い。判定のカットオフは方法・検体で異なり、単独で確定せず臨床像・X線と併せる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "在胎30週で陥没呼吸・多呼吸があり、胃液マイクロバブルテストがzeroなら、サーファクタント欠乏によるRDSとして肺サーファクタント気管内投与が適切である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "マイクロバブルテストは先天性肺炎、胎便吸引症候群、新生児一過性多呼吸、Wilson-Mikity症候群そのものを診断する検査ではなく、サーファクタント充足度をみる検査である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "differential",
+      "title": "鑑別：先天性肺炎・胎便吸引・一過性多呼吸・Wilson-Mikity",
+      "statements": [
+        {
+          "id": "C17",
+          "text": "先天性肺炎は子宮内・分娩時の感染で出生直後から呼吸障害を呈し、前期破水、絨毛膜羊膜炎、母体発熱、早産が手がかりになる。GBSや大腸菌などによる早発型敗血症を伴いうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "在胎26週・980g、前期破水2日、呻吟と陥没呼吸の症例では、未熟性によるRDSと感染による先天性肺炎の両方が考えられるため2つ選ぶ。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "胎便吸引症候群は主に正期産・過期産で、胎児機能不全と胎便混濁羊水を背景に胎便を吸引して起こる。X線は斑状浸潤影と過膨張・air trappingが中心で、すりガラス陰影と肺容積低下のRDSとは異なる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "胎便吸引症候群では気道閉塞・化学性肺炎に加えサーファクタント不活化、気胸、遷延性肺高血圧を合併しうる。早産児の出生直後の典型像ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "新生児一過性多呼吸は胎児肺液の吸収遅延によるもので、正期産・後期早産、特に陣痛のない帝王切開後に多く、多呼吸が主体で通常24〜72時間で改善する。X線は肺門部うっ血・葉間裂の液体などwet lung像を示す。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "Wilson-Mikity症候群（肺未熟症）は早産児に生後数日〜数週で徐々に現れる慢性の呼吸障害で、過膨張と泡沫状・嚢胞様陰影を呈し、現在は慢性肺疾患／気管支肺異形成のスペクトラムで理解される。出生直後の急性呼吸障害の主因ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "鑑別の軸は、在胎週数、発症時期、前期破水・感染徴候、胎便混濁、帝王切開の有無、X線の肺容積と陰影パターン、マイクロバブルテストである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC8",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment_ventilation",
+      "title": "治療：サーファクタント・CPAP・PEEP",
+      "statements": [
+        {
+          "id": "C24",
+          "text": "出生前には、早産リスクが高い妊婦への単回コースの出生前ステロイド（欧州ガイドラインでは妊娠継続可能週数から34週まで、理想は出生24時間以上前）がRDS予防の要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "自発呼吸のある早産児は出生直後からCPAPで安定化し、挿管・人工呼吸を可能な限り避けることが現在の肺保護戦略である。CPAP圧は少なくとも6cmH₂Oから始めることが推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "RDSで酸素需要が増える児には早期の選択的サーファクタント投与を行い、30週未満で安定化のため挿管が必要な児にもサーファクタントを投与する。投与は気管内であり、INSURE法や低侵襲投与法（LISA）が用いられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "サーファクタント補充はRDSの死亡、気胸などのair leak、慢性肺疾患／死亡を減らす。胃洗浄は治療ではなく、インドメタシンは動脈管開存症用、デキサメタゾンは急性期のサーファクタント代替ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "PEEP（呼気終末陽圧）は呼気終末にも陽圧を残して肺胞虚脱を防ぎ、機能的残気量を保って酸素化を改善する。肺胞虚脱防止に有効な指標として問われればPEEPである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "吸気圧や吸気圧−PEEP差（駆動圧）は主に一回換気量に関わり、吸気・呼気時間は換気回数やガス交換に影響するが、呼気終末の虚脱防止そのものはPEEPの役割である。過大なPEEPは過膨張・静脈還流低下・air leakを招きうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "感染が疑われる場合は培養採取のうえ抗菌薬を併用するが、抗菌薬はサーファクタント欠乏そのものを治さない。逆に感染徴候のない典型RDSで抗菌薬だけを優先してサーファクタントを遅らせない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "course_complications",
+      "title": "経過・合併症・支持療法",
+      "statements": [
+        {
+          "id": "C31",
+          "text": "支持療法として体温管理、慎重な酸素投与、カフェイン療法、循環・栄養管理が重要で、人工呼吸期間の短縮が慢性肺疾患の予防につながる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "合併症には気胸、肺出血、動脈管開存症、脳室内出血、気管支肺異形成などがあり、未熟性が強いほどリスクが高い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "生後ステロイドは進展する慢性肺疾患への標的的・限定的使用が位置づけであり、出生直後のRDSに対する第一選択ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "RDS vs 先天性肺炎",
+      "points": "両者とも早産・出生直後・すりガラス陰影で重なる。前期破水・感染徴候があれば肺炎を併せ考え、併存もありうる。",
+      "sourceIds": [
+        "SRC7",
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "RDS vs 新生児一過性多呼吸",
+      "points": "RDSは早産・サーファクタント不足・肺容積低下・陥没/呻吟が強い。TTNは正期産/帝王切開・肺液吸収遅延・wet lungで1〜3日で改善。",
+      "sourceIds": [
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "RDS vs 胎便吸引症候群",
+      "points": "RDSは早産・びまん性すりガラス・低肺容積。MASは正期/過期産・胎便混濁・斑状影と過膨張。",
+      "sourceIds": [
+        "SRC8",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "RDS vs Wilson-Mikity症候群",
+      "points": "RDSは出生直後の急性発症。Wilson-Mikityは生後数日〜数週で徐々に進む慢性経過・泡沫状過膨張。",
+      "sourceIds": [
+        "SRC7",
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "マイクロバブルテストの検体：胃液 vs 血液/尿/便",
+      "points": "嚥下した羊水・肺液を含む胃液（または羊水）を用いる。血液・血清・尿・便ではない。",
+      "sourceIds": [
+        "SRC5",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "マイクロバブル多 vs zero",
+      "points": "安定小泡が多い＝サーファクタント充足。少ない/zero＝欠乏しRDSリスク高。",
+      "sourceIds": [
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "サーファクタント投与 vs 抗菌薬",
+      "points": "zero＋早産の呼吸障害では気管内サーファクタントが本治療。抗菌薬は肺炎/敗血症疑いの併用で、欠乏は治さない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "サーファクタント vs インドメタシン",
+      "points": "インドメタシンは動脈管開存症の治療薬で、RDSの肺胞虚脱には無効。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "サーファクタント vs デキサメタゾン",
+      "points": "出生前ステロイドは予防、生後デキサメタゾンは慢性肺疾患への限定的使用。急性RDSの代替ではない。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "PEEP vs 吸気圧",
+      "points": "PEEPは呼気終末の虚脱防止・FRC維持。吸気圧は吸気時の膨張圧。",
+      "sourceIds": [
+        "SRC10",
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "PEEP vs 吸気圧−PEEP差",
+      "points": "差は駆動圧として一回換気量に関わる。虚脱防止の指標はPEEP自体。",
+      "sourceIds": [
+        "SRC10"
+      ]
+    },
+    {
+      "topic": "PEEP vs 吸気/呼気時間",
+      "points": "時間設定は換気回数・CO₂排出等に影響するが、終末虚脱防止はPEEP。",
+      "sourceIds": [
+        "SRC10"
+      ]
+    },
+    {
+      "topic": "CPAP＋選択的サーファクタント vs 全例予防的挿管",
+      "points": "現在は出生直後CPAPと必要時の早期選択的サーファクタントが主流で、挿管・人工呼吸を避ける。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "出生前ステロイド vs 生後ステロイド",
+      "points": "出生前は肺成熟促進でRDS予防。生後は慢性肺疾患への標的的使用に限る。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第111回（2017年）・第112回（2018年）時点でも、早産児のRDS＋前期破水での先天性肺炎併存、胃液マイクロバブルテストという日本の古典的枠組みが問われている。",
+    "サーファクタント補充は1990年代初頭に確立し、AAP 2014年報告でも死亡・air leak・慢性肺疾患/死亡の減少が確認されている。第117回（2023年）のzero→気管内投与はこの骨格に沿う。",
+    "欧州RDSガイドライン2022年改訂（2023年公表）では、出生直後CPAP＋早期選択的サーファクタント、挿管回避、LISA等の低侵襲投与へ重心が移っている。全例への予防的挿管＋サーファクタントは現在の標準ではない。",
+    "マイクロバブルテストは日本で長く用いられた定性的検査だが、判定カットオフは方法で異なり、現在は臨床像・X線・酸素需要と併せた総合判断が前提である。国試ではzero＝欠乏という方向性が問われる。",
+    "Wilson-Mikity症候群は古典的名称で、現在は慢性肺疾患／気管支肺異形成のスペクトラムで理解される。出生直後の急性呼吸障害の鑑別肢として時期の違いで切る出題が続いている。",
+    "第118回（2024年）のPEEP問題は新生児人工呼吸の肺保護の基本であり、CPAP圧・PEEPでFRCを保つ考え方は欧州ガイドラインの非侵襲的支持の推奨と一致する。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "European Consensus Guidelines on the Management of Respiratory Distress Syndrome: 2022 Update (Neonatology 2023;120:3-23) — EPIQ Lung Health Group Journal Club配布PDF",
+      "url": "https://www.canadianneonatalnetwork.org/Doc/EPIQ/LHG/EuropeanRDSGuidelines.pdf",
+      "publisher": "Canadian Neonatal Network",
+      "kind": "guideline",
+      "points": "出生前ステロイド34週まで、自発呼吸児はCPAP（少なくとも6cmH2O）、30週未満で挿管時はサーファクタント、早期選択的投与、挿管回避、カフェイン、抗菌薬の慎重使用、生後ステロイドの限定的使用"
+    },
+    {
+      "id": "SRC2",
+      "title": "European consensus guidelines on the management of respiratory distress syndrome: 2022 update（書誌・抄録）",
+      "url": "https://scholarlypublications.universiteitleiden.nl/handle/1887/3762595?solr_nav%5Bid%5D=4ffe1875935a2e474d85&solr_nav%5Bpage%5D=0&solr_nav%5Boffset%5D=0",
+      "publisher": "Leiden University Scholarly Publications",
+      "kind": "guideline",
+      "points": "第6版欧州RDSガイドラインの書誌と、出生前ステロイド・非侵襲的呼吸支持・早期サーファクタント・挿管回避という骨格"
+    },
+    {
+      "id": "SRC3",
+      "title": "Surfactant Replacement Therapy for Preterm and Term Neonates With Respiratory Distress. Pediatrics 2014;133:156-163",
+      "url": "https://publications.aap.org/pediatrics/article/133/1/156/68334/Surfactant-Replacement-Therapy-for-Preterm-and?searchresult=1?autologincheck=redirected",
+      "publisher": "American Academy of Pediatrics",
+      "kind": "guideline",
+      "points": "サーファクタント欠乏が早産児の主要な罹患・死亡原因、補充で死亡・air leak・慢性肺疾患/死亡が減少、MAS・肺炎/敗血症での二次性欠乏、INSUREとCPAP"
+    },
+    {
+      "id": "SRC4",
+      "title": "AAP Backs CPAP Plus Selective Surfactants in Preemies（AAP policy statement要約）",
+      "url": "https://www.medscape.com/viewarticle/818416",
+      "publisher": "Medscape",
+      "kind": "review",
+      "points": "早期CPAP＋選択的サーファクタントは予防的/早期サーファクタントよりBPD/死亡が少なく、人工呼吸期間と生後ステロイドを減らす"
+    },
+    {
+      "id": "SRC5",
+      "title": "ヒト肺サーファクタント中のリン脂質測定による肺機能評価に関する研究（国立国際医療研究センター研究報告）",
+      "url": "https://www.ncgm.go.jp/100/010/020/report_2017/27s1404.pdf",
+      "publisher": "国立国際医療研究センター",
+      "kind": "official",
+      "points": "RDSは32週未満早産に多くサーファクタント欠乏が原因、診断はX線とマイクロバブルテスト、羊水/胃液を泡立て直径15μm以下の安定小泡を数え、多いほどRDSリスク低"
+    },
+    {
+      "id": "SRC6",
+      "title": "Prediction of respiratory distress syndrome by the microbubble stability test on gastric aspirates in newborns of less than 32 weeks' gestation",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12856986/",
+      "publisher": "PubMed",
+      "kind": "review",
+      "points": "32週未満児の胃吸引物マイクロバブル安定性テストでRDSを予測し早期サーファクタントにつなげる研究"
+    },
+    {
+      "id": "SRC7",
+      "title": "Neonatal Pneumonia",
+      "url": "https://www.intechopen.com/chapters/44446",
+      "publisher": "IntechOpen",
+      "kind": "review",
+      "points": "新生児肺炎は早産・前期破水・絨毛膜羊膜炎が危険因子、早発型は出生後48時間以内が多い、鑑別にサーファクタント欠乏症・TTN・MAS・Wilson-Mikityを含む"
+    },
+    {
+      "id": "SRC8",
+      "title": "Respiratory Distress in the Newborn. Am Fam Physician 2007;76:987-994",
+      "url": "http://residents.fammed.org/Block%20Curriculum/G1/FMS%20B%20G1%20articles/Respiratory%20Distress%20in%20Newborn.pdf",
+      "publisher": "American Academy of Family Physicians",
+      "kind": "review",
+      "points": "新生児呼吸障害の鑑別（TTN最多、RDSは早産・サーファクタント不足、MASは胎児機能不全）、出生前ステロイド24〜34週、呻吟・陥没・多呼吸などの症候"
+    },
+    {
+      "id": "SRC9",
+      "title": "Diagnosis and management of neonatal respiratory distress syndrome in Japan: A national survey",
+      "url": "https://www.pediatr-neonatol.com/article/S1875-9572(22)00196-6/fulltext",
+      "publisher": "Pediatrics & Neonatology",
+      "kind": "review",
+      "points": "日本における新生児RDSの診断・管理の全国調査（既存KBでURL検証済み）"
+    },
+    {
+      "id": "SRC10",
+      "title": "An Update on Management of Adult Patients with Acute Respiratory Distress Syndrome: An Official American Thoracic Society Clinical Practice Guideline",
+      "url": "https://pmc.ncbi.nlm.nih.gov:443/articles/PMC10870893/",
+      "publisher": "American Thoracic Society / PMC",
+      "kind": "guideline",
+      "points": "PEEPが呼気終末の肺胞虚脱を防ぎ酸素化を改善するという換気生理の一般原則（成人ARDSガイドラインであり新生児の圧設定値には用いない）"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

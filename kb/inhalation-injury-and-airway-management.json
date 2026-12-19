@@ -1,0 +1,574 @@
+{
+  "conceptId": "inhalation-injury-and-airway-management",
+  "nameJa": "気道熱傷・吸入損傷の気道管理",
+  "nameEn": "Inhalation Injury and Airway Management",
+  "questionIds": [
+    "medical-112-F-063",
+    "medical-115-B-046"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "気道熱傷・吸入損傷は、火災時に高温の気体や蒸気、煙に含まれる有毒ガス・粒子を吸入することで気道や肺実質に生じる損傷の総称である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "吸入損傷は、上気道の熱損傷、下気道の化学性損傷、一酸化炭素・シアン化物による全身性毒性の三つの要素からなり、単独でも複合しても生じる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "上気道の熱損傷は声門上部が中心であり、乾いた熱気による損傷は声門下に及ぶことはまれだが、蒸気の吸入では気管・気管支まで熱損傷が及ぶことがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態生理",
+      "statements": [
+        {
+          "id": "C4",
+          "text": "気道粘膜への熱・化学刺激により粘液分泌の亢進、浮腫、上皮の剥離・潰瘍・出血が生じ、浮腫による気道狭窄と分泌物による閉塞が換気を障害する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "下気道では気管支血流の著明な増加と粘膜充血が浮腫と滲出を促し、フィブリン・粘液・上皮残渣からなる鋳型が形成されて気道閉塞と無気肺を来す。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "吸入した化学物質は気道上皮と血管内皮を障害し、肺胞毛細血管の透過性を高めて肺水腫を生じ、重症例では急性呼吸窮迫症候群に進展する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "上気道浮腫は受傷直後には軽度でも数時間かけて進行し、嗄声や喘鳴が出現してから急速に気道閉塞に至ることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "大量の輸液蘇生は頭頸部・気道の浮腫を増悪させ、気道閉塞のリスクを高める。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "疫学・予後因子",
+      "statements": [
+        {
+          "id": "C9",
+          "text": "気道熱傷の合併は熱傷の予後規定因子の一つであり、合併例では死亡率が高い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "気管支鏡で吸入損傷が確認された症例では、人工呼吸期間・ICU滞在期間の延長と死亡率の上昇が関連する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症状・身体所見",
+      "statements": [
+        {
+          "id": "C11",
+          "text": "顔面熱傷、鼻毛や眉毛の焦げ、口腔・咽頭への煤の付着、炭素性喀痰は吸入損傷を疑うべき所見である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "嗄声は上気道浮腫の進行を示す早期徴候であり、喘鳴は気道閉塞が切迫していることを示す。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "閉鎖空間での火災、意識障害、呼吸困難、低酸素血症も吸入損傷を示唆する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "下気道損傷では呼吸困難・喘鳴・咳嗽・炭素性分泌物がみられ、症状が24時間以上遅れて出現することもある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断",
+      "statements": [
+        {
+          "id": "C15",
+          "text": "気道熱傷の診断の基本は臨床所見であり、口腔・咽頭内のスス付着、嗄声、ラ音聴取が診断の基礎となる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "気管支ファイバースコープによる気道の直接観察は気道熱傷診断のゴールドスタンダードとされ、浮腫・発赤・煤付着・粘膜壊死・組織剥離などを評価する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "気管支鏡所見に基づく重症度分類としてAbbreviated Injury Scoreによる0〜4度の分類が用いられ、重症度は転帰と関連する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "胸部X線は受傷早期には正常のことが多く、単独では吸入損傷を除外できないが、経時的な撮影が呼吸障害の発見に有用である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "一酸化炭素中毒の診断には血液ガス分析におけるカルボキシヘモグロビン測定が用いられ、通常のパルスオキシメータではカルボキシヘモグロビンを酸素化ヘモグロビンと区別できない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療・気道管理",
+      "statements": [
+        {
+          "id": "C20",
+          "text": "気道閉塞徴候、40%TBSAを超える広範囲熱傷、深い顔面熱傷、口腔内熱傷、嚥下困難、呼吸不全徴候、意識低下と防御反射の低下、搬送中の気道管理困難が予想される場合などは、早期気管挿管の適応となる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "気道熱傷単独では予防的気管挿管の適応とは限らず、慎重なモニタリングのうえ上気道閉塞症状が出現した時点で挿管する方針も許容される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "気道浮腫が進行すると挿管は次第に困難になるため、挿管の判断を遅らせると気道確保が不能になる危険がある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "気管挿管後は波形カプノグラフィで持続的な呼気二酸化炭素を確認することが、食道挿管を除外する主軸となる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "食道挿管では心窩部で送気音が聴取され、持続的な呼気二酸化炭素波形が得られない。持続的呼気二酸化炭素が確認できない場合の原則的対応はチューブの抜去である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "輪状甲状靱帯切開は、気管挿管・声門上器具・マスク換気がすべて失敗し酸素化不能となった緊急時に行う外科的気道確保法であり、第一選択ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "気管切開は急性期の第一選択ではなく、長期人工呼吸が予想される場合に検討される。気管切開の時期と死亡率・肺炎合併率との関係は明確ではなく、時期は個別に判断する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "一酸化炭素中毒が疑われる場合は高流量酸素を少なくとも6時間投与し、100%酸素投与を継続する。カルボキシヘモグロビンの半減期は室内気で約4〜6時間、100%酸素で約1時間、高圧酸素で約23分とされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "シアン中毒が疑われる場合は高流量酸素に加えヒドロキソコバラミンの投与を考慮する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "予防的な抗菌薬のルーチン投与は望ましくなく、ステロイド投与は死亡率を改善させないため推奨されない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "急性肺障害・急性呼吸窮迫症候群を呈する症例では、一回換気量6 mL/kg体重以下、プラトー圧30 cmH2O以下の肺保護換気を行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prognosis",
+      "title": "予後",
+      "statements": [
+        {
+          "id": "C31",
+          "text": "吸入損傷の合併は肺炎や急性呼吸窮迫症候群の合併を増やし、人工呼吸期間の延長と死亡率の上昇につながる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "上気道浮腫は受傷後24時間以内に進行しやすいが、気道熱傷の重症度を単独で確定的に判定できる指標は確立されていない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "その他（挿管確認の補助所見）",
+      "statements": [
+        {
+          "id": "C33",
+          "text": "気管チューブ内壁の曇り、胸郭の動き、呼吸音の聴取はいずれも挿管確認の補助所見にすぎず、食道挿管を除外する根拠にはならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C34",
+          "text": "胸部X線は気管チューブの深さの確認には有用だが、チューブが気管にあるか食道にあるかの判別には使えない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "上気道熱傷は熱による声門上部の浮腫が主で、嗄声・喘鳴・呼吸困難が早期に現れ気道閉塞の危険が高い。下気道熱傷は煙中の化学物質・粒子による気管支・肺胞の損傷が主で、症状が24時間以上遅れて現れることがあり、肺炎・ARDSへ進展する。",
+      "sourceIds": [
+        "SRC3",
+        "SRC5"
+      ],
+      "topic": "上気道熱傷 vs 下気道熱傷"
+    },
+    {
+      "points": "気管挿管は急性期の気道確保の第一選択であり、浮腫進行前に行う。気管切開は急性期の第一選択ではなく、長期人工呼吸が予想される場合に検討され、時期による死亡率の明確な差は示されていない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC12"
+      ],
+      "topic": "気管挿管 vs 気管切開"
+    },
+    {
+      "points": "気管挿管は経口・経鼻的に声門を経て行う確定的気道確保の標準法である。輪状甲状靱帯切開は挿管・声門上器具・マスク換気がすべて失敗した酸素化不能の緊急時に限る外科的気道確保法であり、第一選択ではない。",
+      "sourceIds": [
+        "SRC11"
+      ],
+      "topic": "気管挿管 vs 輪状甲状靱帯切開"
+    },
+    {
+      "points": "気管挿管はカフ付きチューブで気道を確保し陽圧換気が可能な確定的気道である。経鼻エアウェイは上気道の開通を補助する器具にすぎず、進行する浮腫による閉塞や誤嚥を防げない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC7"
+      ],
+      "topic": "気管挿管 vs 経鼻エアウェイ"
+    },
+    {
+      "points": "気管挿管は声門を越えて気管内に留置する確定的気道である。ラリンジアルマスクは声門上に留置する器具で、挿管失敗時の橋渡しや短時間の換気には有用だが、浮腫の進行・誤嚥防止・長期換気には不向きである。",
+      "sourceIds": [
+        "SRC2",
+        "SRC11"
+      ],
+      "topic": "気管挿管 vs ラリンジアルマスク"
+    },
+    {
+      "points": "持続的な呼気二酸化炭素波形は食道挿管を除外する主軸となる客観的指標である。胸郭の動き・呼吸音・チューブの曇り・心窩部の聴診はいずれも補助所見にすぎず、食道挿管を除外できない。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "波形カプノグラフィ vs 臨床所見による挿管確認"
+    },
+    {
+      "points": "一酸化炭素はヘモグロビンに強く結合してカルボキシヘモグロビンを形成し、組織への酸素運搬を障害する。シアン化物はミトコンドリアのチトクロム酸化酵素を阻害して細胞の酸素利用を障害する。両者とも閉鎖空間火災で合併し、意識障害・乳酸上昇を来すが、治療は一酸化炭素が100%酸素、シアンがヒドロキソコバラミンである。",
+      "sourceIds": [
+        "SRC2",
+        "SRC5",
+        "SRC10"
+      ],
+      "topic": "一酸化炭素中毒 vs シアン中毒"
+    },
+    {
+      "points": "日本熱傷学会ガイドラインは予防的早期挿管を考慮してもよいとする一方、慎重なモニタリングのうえ上気道閉塞症状出現時に挿管する方針も許容している。ABA基準では閉塞徴候・広範囲熱傷・深い顔面熱傷などが早期挿管の適応とされる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC7"
+      ],
+      "topic": "予防的早期挿管 vs 症状出現時挿管"
+    },
+    {
+      "points": "乾いた熱気は上気道で熱が吸収されるため損傷は声門上部にとどまることが多い。蒸気は熱容量が大きく気管・気管支まで熱損傷を及ぼしうる。",
+      "sourceIds": [
+        "SRC3",
+        "SRC5"
+      ],
+      "topic": "乾熱 vs 蒸気の吸入"
+    },
+    {
+      "points": "皮膚熱傷のみでは気道は保たれることが多いが、吸入損傷を合併すると気道閉塞・肺炎・ARDSの危険が加わり、死亡率が上昇する。顔面熱傷・煤付着・嗄声などの所見が両者を分ける手がかりとなる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "吸入損傷あり vs 皮膚熱傷のみ"
+    },
+    {
+      "points": "気管支ファイバースコープは気道粘膜を直接観察でき、診断のゴールドスタンダードであり重症度分類にも用いられる。胸部X線は受傷早期には正常のことが多く、経時的な変化を追う用途が中心である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC8"
+      ],
+      "topic": "気管支鏡 vs 胸部X線"
+    },
+    {
+      "points": "高流量の100%酸素はカルボキシヘモグロビンの半減期を約4〜6時間から約1時間に短縮する。高圧酸素療法はさらに約23分まで短縮するが、適応は重症例などに限られ、日常診療の第一選択ではない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC10"
+      ],
+      "topic": "高流量酸素 vs 高圧酸素療法（一酸化炭素中毒）"
+    },
+    {
+      "points": "早期気管切開は人工呼吸期間やICU滞在の短縮と関連するとの報告がある一方、死亡率や肺炎合併率への明確な効果は示されておらず、重症熱傷では時期の判断は個別化すべきとされる。",
+      "sourceIds": [
+        "SRC12"
+      ],
+      "topic": "気管切開の早期 vs 晩期"
+    },
+    {
+      "points": "吸入損傷による低酸素血症ではSpO2やPaO2の低下がみられる。一酸化炭素中毒ではパルスオキシメータが正常値を示すことがあり、SpO2が正常でも組織低酸素が進行しているため、カルボキシヘモグロビン測定が必要である。",
+      "sourceIds": [
+        "SRC2",
+        "SRC10"
+      ],
+      "topic": "吸入損傷による低酸素血症 vs 一酸化炭素中毒による組織低酸素"
+    }
+  ],
+  "eraConsiderations": [
+    "日本熱傷学会「熱傷診療ガイドライン」は本KBでは改訂第2版（2015年）を用いた。同ガイドラインはABLS 2011を参照しており、以降の国際的な更新は反映されていない。",
+    "日本熱傷学会「熱傷診療ガイドライン」改訂第3版（2021年公表）が存在するが、本調査では第3版の気道熱傷の章の推奨内容を直接確認できていないため[?]、本KBの国内推奨は改訂第2版に基づく。",
+    "気管挿管の適応基準はABA基準（ABLS 2018年版）とDenver基準で整理されており、近年は気管支鏡による早期評価で抜管時期を判断する方向にある。",
+    "PUMA 2022年コンセンサスにより、食道挿管の除外は波形カプノグラフィの持続的呼気二酸化炭素が主軸となり、聴診・曇り・胸郭の動きだけでは不十分と明確化された。",
+    "高頻度パーカッション換気やヘパリン・N-アセチルシステイン吸入は「考慮してもよい」段階の推奨であり、確立した標準治療ではない。",
+    "初期輸液量の標準は時代とともに変遷しており（Parkland 4 mL/kg/%TBSAからABLS・ATLSの2 mL/kg/%TBSAへ）、本KBでは輸液量の推奨は扱っていない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "熱傷診療ガイドライン〔改訂第2版〕",
+      "url": "https://www.jsbi-burn.org/members/guideline/pdf/guideline2.pdf",
+      "publisher": "一般社団法人 日本熱傷学会",
+      "kind": "guideline",
+      "points": "気道熱傷の診断（臨床所見・気管支ファイバー・胸部X線）と重症度判定、成人気道熱傷の初期治療（予防的早期挿管、PEEP/CPAP、低一回換気量換気、抗菌薬・ステロイド非推奨、ヒドロキソコバラミン）を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "ISBI Practice Guidelines for Burn Care",
+      "url": "https://doi.org/10.1016/j.burns.2016.05.013",
+      "publisher": "International Society for Burn Injuries (Burns 2016;42:953-1021)",
+      "kind": "guideline",
+      "points": "吸入損傷の三要素、診断の手がかり（閉鎖空間・意識低下・口腔内スス・顔面熱傷）、気道開通が脅かされる場合の挿管・気管切開の適応、一酸化炭素中毒への高流量酸素6時間以上、シアン中毒へのヒドロキソコバラミンを支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Smoke Inhalation",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/burns/smoke-inhalation",
+      "publisher": "MSD Manual Professional Edition",
+      "kind": "review",
+      "points": "上気道損傷の早期・遅発症状と進行性浮腫、下気道損傷の遅発性、診断（COHb・気管支鏡・胸部画像）と挿管適応（意識障害・直接気道損傷・輸液による浮腫・呼吸困難）を支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Inhalation Injury",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK513261/",
+      "publisher": "StatPearls (NCBI Bookshelf)",
+      "kind": "review",
+      "points": "吸入損傷の定義・病態生理（粘膜浮腫・上皮剥離・肺胞障害・ARDS）、早期かつ予防的な挿管の考慮、支持療法の概要を支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Inhalation Injury in the Burned Patient",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5825291/",
+      "publisher": "Annals of Plastic Surgery 2018;80(3 Suppl 2):S98-S105",
+      "kind": "review",
+      "points": "声門上・声門下・全身性の三分類、気管支血流増加と鋳型形成による気道閉塞、換気血流比不均等とARDS、一酸化炭素への酸素・シアンへのヒドロキソコバラミンを支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Preventing unrecognised oesophageal intubation: a consensus guideline from the Project for Universal Management of Airways and international airway societies",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35977431/",
+      "publisher": "Anaesthesia 2022;77(12):1395-1415",
+      "kind": "guideline",
+      "points": "持続的呼気二酸化炭素の波形カプノグラフィによる確認が食道挿管除外の主軸であること、曇り・胸郭の動き・聴診・胸部X線では食道挿管を除外できないこと、確認できない場合の原則的対応はチューブ抜去であることを支持する。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Review of Indications for Endotracheal Intubation in Burn Patients with Suspected Inhalational Injury",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11571857/",
+      "publisher": "European Burn Journal 2023;4:163-172",
+      "kind": "review",
+      "points": "ABA挿管基準とDenver基準の一覧（閉塞徴候、40%TBSA超、深い顔面熱傷、嚥下困難、口腔内熱傷、呼吸不全徴候、意識低下、搬送、浮腫リスク）と、早期鼻内視鏡・気管支鏡の有用性を支持する。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Lower airway burn injury and assessment",
+      "url": "https://e-library.esicm.org/chapters/lower-airway-burn-injury-and-assessment/",
+      "publisher": "European Society of Intensive Care Medicine (ESICM e-Library)",
+      "kind": "society",
+      "points": "下気道損傷の病態（化学・粒子による粘膜損傷、フィブリン鋳型）、気管支鏡による診断とAIS 0〜4度の重症度分類、吸入損傷と人工呼吸期間・ICU滞在・死亡率の関連を支持する。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Advanced Burn Life Support (ABLS)",
+      "url": "https://www.ameriburn.org/burn-care-team/education/advance-career/abls",
+      "publisher": "American Burn Association",
+      "kind": "society",
+      "points": "ABLSが米国熱傷学会による受傷後24時間の初期診療の標準的プログラムであり、気道管理と早期安定化を中核としていることを支持する。"
+    },
+    {
+      "id": "SRC10",
+      "title": "Hyperbaric Physiological and Pharmacological Effects of Gases",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK470481/",
+      "publisher": "StatPearls (NCBI Bookshelf)",
+      "kind": "review",
+      "points": "一酸化炭素のヘモグロビンへの高親和性、カルボキシヘモグロビンの半減期（室内気4〜6時間、3気圧100%酸素で23分）、通常のパルスオキシメータではカルボキシヘモグロビンを区別できないことを支持する。"
+    },
+    {
+      "id": "SRC11",
+      "title": "Difficult Airway Society 2015 guidelines for management of unanticipated difficult intubation in adults",
+      "url": "https://academic.oup.com/bja/article/115/6/827/241440",
+      "publisher": "British Journal of Anaesthesia 2015;115(6):827-848",
+      "kind": "guideline",
+      "points": "挿管・声門上器具・マスク換気がすべて失敗し酸素化不能となった場合に輪状甲状靱帯切開（外科的気道確保）を行うこと、声門上器具が挿管失敗時の酸素化の橋渡しであることを支持する。"
+    },
+    {
+      "id": "SRC12",
+      "title": "Systematic review and meta-analysis of studies of the timing of tracheostomy in adult patients undergoing artificial ventilation",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC558092/",
+      "publisher": "BMJ 2005;330:1243",
+      "kind": "review",
+      "points": "早期気管切開は人工呼吸期間とICU滞在を短縮しうるが、死亡率や肺炎合併率への有意な効果は示されなかったこと、気管切開の時期の判断が個別化されるべきことを支持する。"
+    }
+  ],
+  "researchedBy": "Muse survey (wave42)",
+  "researchedAt": "",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

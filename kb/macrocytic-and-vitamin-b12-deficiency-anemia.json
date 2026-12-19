@@ -1,0 +1,451 @@
+{
+  "conceptId": "macrocytic-and-vitamin-b12-deficiency-anemia",
+  "nameJa": "大球性貧血・ビタミンB12欠乏性貧血",
+  "nameEn": "Macrocytic and vitamin B12 deficiency anemia",
+  "questionIds": [
+    "medical-111-G-059",
+    "medical-111-I-036",
+    "medical-113-A-048"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・分類",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "大球性貧血は赤血球容積が増大する貧血であり、巨赤芽球性貧血ではビタミンB12または葉酸欠乏などによるDNA合成障害のため、末梢血に大卵円赤血球、過分葉好中球、網赤血球減少を認める。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "血算で大球性を判定する際は、MCV（fL）＝Ht（%）×10÷赤血球数（百万/μL）で計算する。第111回G-059の提示値では132 fL、第113回A-048では約130 fLとなり、いずれも大球性に該当する（検査室の基準範囲と単位を確認する）。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "悪性貧血は、自己免疫性胃炎（胃体部の壁細胞・内因子に対する自己免疫）により内因子が欠乏して生じるビタミンB12欠乏性巨赤芽球性貧血を指す。胃全摘後など手術による内因子欠乏は、悪性貧血とは区別して術後のビタミンB12欠乏性貧血と記載する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態生理",
+      "statements": [
+        {
+          "id": "C4",
+          "text": "ビタミンB12欠乏ではDNA合成障害により無効造血が生じ、骨髄内で前駆細胞が破壊されるため、貧血に加えて白血球減少や血小板減少を伴うことがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "未治療のビタミンB12欠乏では、無効造血に伴う骨髄内溶血のためLDが高値となり得る一方、貧血の程度に対する骨髄反応が不十分で、絶対網赤血球数または補正網赤血球値は低値・不適切に正常となり得る。急性出血直後や、骨髄反応が抑制された溶血では網赤血球がまだ増加しない場合があり、網赤血球低値だけでB12欠乏と断定しない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "ビタミンB12欠乏ではメチルマロン酸とホモシステインが上昇し、葉酸欠乏ではホモシステインが上昇するが、通常メチルマロン酸は上昇しない。鑑別に用いる際は腎機能低下でもメチルマロン酸が上昇し得ること、ホモシステインは葉酸欠乏などでも上昇し得ることを踏まえ、検査室の基準範囲と腎機能を考慮する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "ビタミンB12は神経機能にも関与するため、欠乏では四肢のしびれ、感覚障害、歩行障害、認知・精神症状などの神経症状を来し得る。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "原因・背景",
+      "statements": [
+        {
+          "id": "C8",
+          "text": "ビタミンB12欠乏の原因には、自己免疫性胃炎・悪性貧血、胃切除または胃全摘、回腸末端疾患・切除、吸収不良、食事性欠乏、メトホルミンなどの薬剤、亜酸化窒素曝露などがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "胃全摘後は胃酸および内因子が失われ、食事由来ビタミンB12の吸収が障害されるため、数年を経てビタミンB12欠乏性巨赤芽球性貧血や神経症状を発症し得る。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "blind loop症候群では腸内容のうっ滞と細菌過増殖が生じ、細菌がビタミンB12を利用するなどして吸収が障害され、ビタミンB12欠乏性の大球性・巨赤芽球性貧血を来し得る。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7",
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症状・身体所見",
+      "statements": [
+        {
+          "id": "C11",
+          "text": "貧血による労作時息切れ、易疲労感、動悸、顔面・眼瞼結膜の蒼白などを呈する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "ビタミンB12欠乏では貧血の程度や大球性変化にかかわらず神経症状が出現することがあり、貧血や大球性がないことだけではビタミンB12欠乏を否定できない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "重症例では舌炎、味覚異常、黄疸様の間接ビリルビン上昇、汎血球減少を認めることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断・検査",
+      "statements": [
+        {
+          "id": "C14",
+          "text": "血算では大球性貧血に加え、無効造血を反映して網赤血球低値、白血球減少、血小板減少を伴うことがある。末梢血塗抹では大卵円赤血球と過分葉好中球が典型的である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "16歳以上でビタミンB12欠乏が疑われる場合、通常は血清総B12または活性型B12を初期検査とするが、妊娠中は活性型B12を用い、娯楽目的の亜酸化窒素使用が原因と疑われる場合は血漿ホモシステインまたは血清メチルマロン酸を初期検査とする。診断用採血はB12補充開始前に行い、既使用のB12製剤（錠剤・注射・貼付剤）は検査値を上げ得るため確認する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "自己免疫性胃炎・悪性貧血が疑われる場合は抗内因子抗体を検討するが、陰性でも自己免疫性胃炎を除外できないため、必要に応じて抗壁細胞抗体、ガストリン測定、胃体部生検などを追加する。血清ガストリン高値は胃酸欠乏を示唆し得るが、胃酸分泌抑制薬など他の要因でも上昇し得るため、自己免疫性胃炎の確定所見として扱わない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "ビタミンB12欠乏ではLDおよび間接ビリルビンが上昇することがあるが、典型的には網赤血球増加を伴わないため、末梢血での溶血性貧血と区別する必要がある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C18",
+          "text": "ビタミンB12欠乏性巨赤芽球性貧血ではビタミンB12製剤を投与する。葉酸投与前にはB12欠乏を確認し、B12欠乏を除外または治療せずに葉酸単独投与を行わない。葉酸で貧血が改善してもB12欠乏による神経障害が進行し得るためである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC11",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "PMDA掲載の『メコバラミン注500μg「イセイ」』添付文書（2024年3月改訂第1版）では、ビタミンB12欠乏による巨赤芽球性貧血が効能・効果に含まれる。成人は通常500μgを週3回、筋肉内または静脈内に注射し、約2か月後は維持療法として500μgを1～3か月に1回投与する。小児を対象とした臨床試験は実施されておらず、重大な副作用として頻度不明のアナフィラキシーが記載されるため、対象製品・添付文書版を確認して適用する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "自己免疫性胃炎が原因または疑われる場合、または胃全摘後・回腸末端全切除後では、NICE NG239は生涯にわたる筋注ビタミンB12補充を推奨している。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "胃全摘後または回腸末端全切除後のビタミンB12欠乏では、NICE NG239は原因が不可逆的であるため生涯の筋注補充を推奨する。自己免疫性胃炎でも生涯筋注補充を推奨する。一方、部分胃切除や一部の吸収不良など、胃全摘・回腸末端全切除以外の原因では、B12補充を行ったうえで、臨床状況により経口より筋注を考慮するという条件付きの推奨であり、経口・非経口を一般化しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prognosis",
+      "title": "経過・予後",
+      "statements": [
+        {
+          "id": "C22",
+          "text": "ビタミンB12補充により血液学的異常は改善することが多いが、巨赤芽球性貧血が疑われ神経症状を伴う場合は、検査結果を待ってB12補充を遅らせない。神経障害は治療開始が遅れると完全には回復しないことがあるためである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "日本のメコバラミン注射剤の添付文書では、ビタミンB12欠乏による巨赤芽球性貧血について、3週間から2か月で貧血像や一般症状の回復が認められたと記載されている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "サラセミア",
+      "points": "サラセミアはグロビン合成障害による小球性・低色素性貧血であり、大球性貧血の代表的原因ではない。ただし、サラセミアや鉄欠乏がB12欠乏に併存するとMCV上昇が相殺され、MCVが正常または小球性となることがあるため、正常・小球性だけでB12欠乏を除外しない。",
+      "sourceIds": [
+        "SRC10",
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "鉄欠乏性貧血",
+      "points": "鉄欠乏性貧血はヘモグロビン合成障害による小球性・低色素性貧血であり、ビタミンB12欠乏性の大球性貧血とは反対の赤血球形態を示す。ただし、鉄欠乏がB12欠乏に併存するとMCV上昇が隠れ、正常または小球性となることがあるため、MCVだけでB12欠乏を除外しない。",
+      "sourceIds": [
+        "SRC10",
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "葉酸欠乏性貧血",
+      "points": "葉酸欠乏性貧血もDNA合成障害による巨赤芽球性・大球性貧血を来すため、悪性貧血と同様に大球性貧血の原因となる。ただし、神経症状およびメチルマロン酸上昇は通常ビタミンB12欠乏に特徴的である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "LD",
+      "points": "ビタミンB12欠乏では無効造血・骨髄内溶血によりLDは低下せず、むしろ高値となり得る。したがって第111回G問題では低下項目として選ばない。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "網赤血球",
+      "points": "未治療のビタミンB12欠乏性巨赤芽球性貧血では、貧血の程度に対する絶対網赤血球数または補正網赤血球値が低値・不適切に正常となりやすい。末梢性溶血や急性出血では通常増加するが、急性出血直後や骨髄反応抑制時は増加が遅れるため、時期と骨髄反応を併せて評価する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "ガストリン",
+      "points": "悪性貧血・自己免疫性胃炎では胃酸欠乏に対する代償性高ガストリン血症を来し得るため、ガストリンは低下するとは限らず、むしろ高値が示唆される。",
+      "sourceIds": [
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "ALP",
+      "points": "ALP低下はビタミンB12欠乏性巨赤芽球性貧血の典型的検査所見ではない。第111回G問題の特徴的な低下項目はALPではなく、網赤血球とビタミンB12である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "鉄剤",
+      "points": "鉄剤は鉄欠乏性貧血の治療薬であり、胃全摘後に貧血、しびれ、味覚異常、LD高値、白血球・血小板減少を伴う症例では、まずビタミンB12欠乏を考える。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "亜鉛製剤",
+      "points": "亜鉛欠乏は味覚障害の鑑別にはなるが、胃全摘後の巨赤芽球性貧血と末梢神経障害を一元的に説明する第一選択治療ではない。ビタミンB12欠乏が疑われる場合はビタミンB12補充を優先する。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "ニコチン酸製剤",
+      "points": "ニコチン酸はナイアシン欠乏症などの治療に用いられるが、ビタミンB12欠乏性巨赤芽球性貧血の治療薬ではない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "カルシウム製剤",
+      "points": "カルシウム製剤は低カルシウム血症や骨代謝異常などに対する薬剤であり、ビタミンB12欠乏性巨赤芽球性貧血やそれに伴う神経障害の第一選択治療ではない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "葉酸単独投与",
+      "points": "葉酸は葉酸欠乏性巨赤芽球性貧血には有効だが、B12欠乏を除外せずに単独投与しない。葉酸は貧血を改善して潜在するB12欠乏をマスクし得る一方、B12欠乏による神経障害を治療せず、未治療なら神経系に影響し得る。",
+      "sourceIds": [
+        "SRC3"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第111回（2017年）および第113回（2019年）は、NICE NG239（2024年3月6日公表）および今回参照したPMDA掲載の2024年3月改訂第1版添付文書より前の出題である。したがって、これらの設問の正誤判定には現行資料を遡及適用せず、当時から確立していた大球性・巨赤芽球性、胃全摘後／悪性貧血／blind loop症候群、神経症状を伴うB12欠乏の基本事項として扱う。",
+    "NICE NG239『Vitamin B12 deficiency in over 16s: diagnosis and management』は2024年3月6日に公表された現行の国際的ガイドラインで、血清B12・活性型B12、判定困難例でのメチルマロン酸、胃全摘後や自己免疫性胃炎での生涯補充などを整理している。第111回などの過去問出題時点にはこの版は未公表である。",
+    "日本ではビタミンB12欠乏性巨赤芽球性貧血に対するメコバラミン注射剤の添付文書が治療の根拠となる。用法・用量は製品ごとに確認が必要であり、過去の試験解説に現在の添付文書用量をそのまま遡及適用しない。",
+    "日本のビタミンB12欠乏症全般を対象とする単独の最新診療ガイドライン本文は今回確認できなかったため、診断・長期補充の記載はNICE NG239、薬剤適応・用法はPMDA掲載添付文書に基づく。日本の試験問題に対する基本的な正誤判定を超える用量・閾値の断定は避けた。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Megaloblastic Macrocytic Anemias",
+      "url": "https://www.msdmanuals.com/professional/hematology/anemias-caused-by-deficient-erythropoiesis/megaloblastic-macrocytic-anemias",
+      "publisher": "MSD Manual Professional Edition",
+      "kind": "review",
+      "points": "巨赤芽球性貧血の原因、末梢血所見、網赤血球減少、ビタミンB12・葉酸欠乏、神経症状、検査所見を支持する。鉄欠乏、サラセミア形質、腎疾患が併存すると巨赤芽球性B12欠乏のMCV上昇が現れないことも支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Vitamin B12 deficiency in over 16s: diagnosis and management (NG239), Recommendations",
+      "url": "https://www.nice.org.uk/guidance/ng239/chapter/Recommendations",
+      "publisher": "National Institute for Health and Care Excellence",
+      "kind": "guideline",
+      "points": "症状、危険因子、胃全摘後の高リスク、診断検査、メチルマロン酸、自己免疫性胃炎、胃全摘後・回腸全切除後の生涯筋注補充、経過観察を支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Vitamin B12 Deficiency",
+      "url": "https://www.merckmanuals.com/professional/nutritional-disorders/vitamin-deficiency-dependency-and-toxicity/vitamin-b12-deficiency",
+      "publisher": "Merck Manual Professional Edition",
+      "kind": "review",
+      "points": "ビタミンB12吸収障害の原因、胃手術、blind loop症候群、神経症状、葉酸単独投与の注意を支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Evaluation of Anemia",
+      "url": "https://www.msdmanuals.com/professional/hematology/approach-to-the-patient-with-anemia/evaluation-of-anemia",
+      "publisher": "MSD Manual Professional Edition",
+      "kind": "review",
+      "points": "ビタミンB12欠乏における無効造血、LD・間接ビリルビン上昇、網赤血球増加を伴わない骨髄内溶血、CBCのRBC indices（MCVを含む）と網赤血球による貧血評価を支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Vitamin B12 and Folate Deficiency Full Module",
+      "url": "https://www.cap.org/wp-content/uploads/documents/Vit-B12-and-Folate-Deficiency-Full-Module.pdf",
+      "publisher": "College of American Pathologists",
+      "kind": "society",
+      "points": "ビタミンB12・葉酸欠乏における無効造血、網赤血球低値、LD高値を支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "メコバラミン注500μg「イセイ」添付文書",
+      "url": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/130107_3136403A1248_1_04",
+      "publisher": "独立行政法人医薬品医療機器総合機構（PMDA）",
+      "kind": "official",
+      "points": "ビタミンB12欠乏による巨赤芽球性貧血の効能・効果、用法・用量、貧血像や一般症状の回復時期を支持する。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Blind Loop Syndrome",
+      "url": "https://www.ncbi.nlm.nih.gov/mesh?term=Blind+Loop+Syndrome",
+      "publisher": "National Library of Medicine, MeSH",
+      "kind": "official",
+      "points": "blind loop症候群の細菌過増殖、胆汁酸・脂肪処理障害、ビタミンB12・葉酸吸収障害を支持する。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Blind Loop Syndrome: Causes, Symptoms & Treatment",
+      "url": "https://my.clevelandclinic.org/health/diseases/24762-blind-loop-syndrome",
+      "publisher": "Cleveland Clinic",
+      "kind": "society",
+      "points": "blind loop症候群における細菌過増殖とビタミンB12欠乏性巨赤芽球性貧血を支持する。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Pernicious Anemia Cascade, Serum",
+      "url": "https://www.mayocliniclabs.com/test-catalog/overview/83632",
+      "publisher": "Mayo Clinic Laboratories",
+      "kind": "society",
+      "points": "悪性貧血における内因子抗体、血清ガストリン高値、胃酸欠乏との関連を支持する。"
+    },
+    {
+      "id": "SRC10",
+      "title": "Table: Characteristics of Common Anemias",
+      "url": "https://www.msdmanuals.com/professional/multimedia/table/characteristics-of-common-anemias",
+      "publisher": "MSD Manual Professional Edition",
+      "kind": "review",
+      "points": "サラセミア・鉄欠乏性貧血の小球性所見、およびビタミンB12欠乏の大球性所見を支持する。"
+    },
+    {
+      "id": "SRC11",
+      "title": "Vitamin B12 or folate deficiency anaemia - Treatment",
+      "url": "https://www.nhs.uk/conditions/vitamin-b12-or-folate-deficiency-anaemia/treatment/",
+      "publisher": "National Health Service (NHS)",
+      "kind": "official",
+      "points": "葉酸投与前にB12値を確認し、葉酸治療が潜在するB12欠乏をマスクし、未治療なら神経系に影響し得ることを支持する。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-10",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

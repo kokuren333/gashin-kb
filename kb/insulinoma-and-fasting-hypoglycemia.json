@@ -1,0 +1,489 @@
+{
+  "conceptId": "insulinoma-and-fasting-hypoglycemia",
+  "nameJa": "インスリノーマと空腹時低血糖",
+  "nameEn": "Insulinoma and Fasting Hypoglycemia",
+  "questionIds": [
+    "medical-113-A-036",
+    "medical-114-D-020"
+  ],
+  "sections": [
+    {
+      "type": "definition_epidemiology",
+      "title": "定義・疫学",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "インスリノーマは膵β細胞由来の機能性膵神経内分泌腫瘍で、低血糖時にもインスリン分泌が抑制されず、内因性高インスリン血症性低血糖を起こす。非家族性のものはほとんどが単発で、悪性・多発・MEN1合併を合わせても全体の10%未満である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "低血糖は空腹時（夜間・早朝・食前・絶食時）に多いが、食後低血糖の形をとることもある。症状の出現時刻（空腹時か食後か）が鑑別の入口になる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "診断の前提はWhippleの3徴、すなわち低血糖に合致する症状・徴候、症状時の低血糖の実測、血糖を上げる処置による症状の改善、の確認である。非特異的症状だけや測定値だけでは低血糖症と決めない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "持続血糖モニターや簡易血糖計（point-of-care）の値は診断の根拠にせず、低血糖の判定は検査室で測定した血漿血糖で行う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical_features",
+      "title": "臨床像",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "自律神経症状として発汗、振戦、動悸、空腹感、不安感がみられ、食前・早朝に出現して食事で消失するパターンが典型的である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "中枢神経症状（神経糖欠乏症状）として複視、霧視、混迷、異常行動、健忘、意識障害、けいれん、昏睡がみられ、長時間の低血糖は不可逆的脳障害を残しうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "低血糖を避けるための頻回の糖質摂取で食欲亢進・肥満がみられることがあり（頻度は14〜50%とされる）、診断まで長期間を要することもある。反復する低血糖で自律神経症状が乏しくなる（低血糖無自覚）場合がある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "低血糖は空腹時（絶食中）に起きやすいという時刻の特徴は、Whippleの3徴に沿った病歴の手がかりになる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis_fasting_test",
+      "title": "確定診断：絶食試験と同時測定",
+      "statements": [
+        {
+          "id": "C9",
+          "text": "自発的低血糖発作を捉えられない場合、低血糖を誘発する条件で最大72時間の絶食試験を行い、症状と血糖を観察しながら低血糖時に採血する。空腹時低血糖が疑われる症例では72時間絶食試験が推奨される（グレードA）。食後にのみ低血糖を示す症例は混合食試験を行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "内因性高インスリン血症の判定は低血糖時の同時測定で行う：血糖55mg/dL未満（特異度を高める場合は45mg/dL未満）で、インスリン3.0μU/mL（18pmol/L）以上、Cペプチド0.6ng/mL（0.2nmol/L）以上、プロインスリン5.0pmol/L以上であれば、血糖低下にもかかわらずインスリン分泌が抑制されていないことを示す。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "βヒドロキシ酪酸2.7mmol/L以下と、グルカゴン静注後の血糖上昇25mg/dL（1.4mmol/L）以上は、低血糖がインスリン（またはIGF）作用によることを支持する所見であり、絶食試験の終了時に用いる補助判定である。単独のグルカゴン負荷試験が絶食試験の代わりになるわけではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "同時測定では経口血糖降下薬（スルホニル尿素薬等）のスクリーニングとインスリン抗体も測り、外因性インスリン投与、薬剤性、インスリン自己免疫症候群を鑑別する。Cペプチドが低ければ外因性インスリンの可能性が上がる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "インスリン自己免疫症候群は、自己免疫疾患の既往やSH基を持つ薬剤への曝露と関連し、インスリン抗体の測定で鑑別される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "低血糖時のインスリン値は血糖との対応で読む。判定基準はμU/mL（pmol/L併記）で示されるため、同時測定の値は同じ単位系で比較する。問題文のIU/L表記とμU/mL表記は同値とみなせない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "絶食試験は低血糖を誘発する検査であり、判定に必要な採血（血糖・インスリン・Cペプチド・プロインスリン・βヒドロキシ酪酸等）を重症症状の前に行い、症状時は検査室血糖で判断して速やかに糖質投与で治療する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "men1_association",
+      "title": "MEN1合併の評価",
+      "statements": [
+        {
+          "id": "C16",
+          "text": "インスリノーマではMEN1（多発性内分泌腫瘍症1型）合併を考える。若年発症・多発・MEN1関連病変の家族歴・副甲状腺機能亢進症や下垂体腫瘍の合併があればMEN1のスクリーニング対象とする（JNETS 2019 アルゴリズム1）。MEN1は常染色体優性遺伝で、副甲状腺腫瘍、膵・十二指腸NET、下垂体前葉腫瘍を特徴とする。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "MEN1合併の有無の評価として、補正血清カルシウムとインタクトPTHの測定が推奨される（グレードA）。高Ca血症は原発性副甲状腺機能亢進症を示唆し、腎結石や腰背部痛の原因にもなる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "原発性副甲状腺機能亢進症の生化学的診断は、補正Ca高値に、高値または不適切に正常なインタクトPTHを伴うことで、2週間以上あけた2回の測定で行う。頸部超音波検査は腫大した副甲状腺の局在診断に用いる画像検査であり、生化学的診断の代わりではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "MEN1と確定または疑われる場合、プロラクチンとIGF-Iを年1回測定し、下垂体MRIを3〜5年ごとに行う。異常があれば他の下垂体ホルモンの評価を追加する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "MEN1では膵腫瘍が多発しうるため、局在診断と術式選択は散発例と異なる配慮が要る。遺伝カウンセリングとMEN1遺伝学的検査を、本人と第一度近親者に提示する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "グルカゴノーマもMEN1でみられうる膵神経内分泌腫瘍の一つで、遊走性壊死性紅斑などを呈する。グルカゴン過剰はインスリノーマの低血糖の直接の説明にはならない。家族歴は遺伝性腫瘍症候群への注意喚起として読む。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "localization_treatment",
+      "title": "局在診断・治療",
+      "statements": [
+        {
+          "id": "C22",
+          "text": "生化学的に内因性高インスリン血症を確認してから局在診断に進む。CT・MRI・US・EUS（EUS-FNAを含む）を用い、画像で局在が確定できない場合は選択的動脈カルシウム注入試験（SASIテスト）を行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "画像で局在が確定できなくても、低血糖時に内因性高インスリン血症が証明されていれば生化学的診断は否定されない。絶食試験などで否定されても低血糖を繰り返す例では、SASIテストで最終診断がつくことがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "インスリノーマと診断された場合は手術が推奨される（JNETS 2019、グレードB）。機能性腫瘍では低血糖の解消が目的になる。MEN1例では多発病変を前提に術式を決める。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "手術までの間や手術不能例では、頻回の食事・補食とブドウ糖投与に加え、ジアゾキシド、症例によりエベロリムスで低血糖発作を抑える（JNETS 2019 アルゴリズム15）。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "differential_tests",
+      "title": "鑑別と紛らわしい検査",
+      "statements": [
+        {
+          "id": "C26",
+          "text": "血中カテコラミン・メタネフリン測定は褐色細胞腫の検査で、MEN2（甲状腺髄様癌・褐色細胞腫・副甲状腺機能亢進症）の評価に用いる。MEN1の副腎病変は臨床像がある、または1cmを超える場合に機能評価の対象となる。インスリノーマ＋高Ca血症＋下垂体腫瘍というMEN1の構図では、カテコラミン測定は優先度が低い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "水制限試験は多飲・多尿における尿濃縮能をみて、中枢性尿崩症と心因性多飲症等を鑑別する検査であり、空腹時低血糖の診断には使わない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "TRH負荷試験はTSH・プロラクチンの分泌反応をみ、LHRH（GnRH）負荷試験はゴナドトロピン（LH・FSH）の分泌反応をみる下垂体前葉機能の検査であり、インスリン分泌過剰の証明にはならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "下垂体機能検査としてのグルカゴン負荷は成長ホルモン分泌不全の評価に用いられる（負荷後GH頂値6ng/mL以下で分泌不全）。絶食試験終了時にグルカゴン静注後の血糖上昇をみる補助判定とは目的が異なる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "低血糖の鑑別には、薬剤（インスリン・経口血糖降下薬）、重症疾患、副腎不全等のホルモン欠乏、非膵島細胞腫瘍（IGF-II産生）も含まれる。服薬歴がないことは薬剤性を下げる手がかりになるが、同時測定での除外が原則である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "MEN1 vs MEN2",
+      "points": "MEN1は副甲状腺・膵消化管NET（インスリノーマ等）・下垂体前葉腫瘍。MEN2は甲状腺髄様癌・褐色細胞腫・副甲状腺機能亢進症。カテコラミン・メタネフリン測定が要るのはMEN2側である。",
+      "sourceIds": [
+        "SRC3",
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "空腹時低血糖 vs 食後低血糖",
+      "points": "インスリノーマは空腹時が典型だが食後もありうる。空腹時は絶食試験、食後は混合食試験で状況を再現する。",
+      "sourceIds": [
+        "SRC2",
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "自律神経症状 vs 神経糖欠乏症状",
+      "points": "発汗・振戦・動悸は自律神経症状、意識障害・異常行動・けいれんは神経糖欠乏症状。反復で前者が乏しくなり後者だけが目立つことがある。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "内因性 vs 外因性インスリン",
+      "points": "低血糖時にインスリン高値＋Cペプチド高値は内因性分泌。インスリン高値でもCペプチド低値なら外因性インスリン投与を疑う。",
+      "sourceIds": [
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "インスリノーマ vs スルホニル尿素薬",
+      "points": "どちらもインスリン・Cペプチド・プロインスリンが抑制されない。経口血糖降下薬スクリーニングで鑑別する。",
+      "sourceIds": [
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "インスリノーマ vs インスリン自己免疫症候群",
+      "points": "後者はインスリン抗体陽性で、インスリン値が高値を示すことがある。抗体測定が鑑別になる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "インスリノーマ vs グルカゴノーマ",
+      "points": "前者はインスリン過剰で低血糖、後者はグルカゴン過剰で遊走性壊死性紅斑等を呈する。家族のグルカゴノーマは本人の低血糖の原因ではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "生化学的診断 vs 局在診断",
+      "points": "まず低血糖時の同時測定で内因性高インスリン血症を証明し、その後にCT・MRI・EUSで局在を探す。画像が先ではない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "頸部超音波の位置づけ",
+      "points": "副甲状腺腫大の局在診断には有用だが、原発性副甲状腺機能亢進症の診断自体は補正CaとPTHの生化学で行う。",
+      "sourceIds": [
+        "SRC5",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "絶食試験 vs 水制限試験",
+      "points": "絶食試験は低血糖の再現とホルモン同時測定、水制限試験は尿濃縮能の評価で尿崩症の鑑別。対象が全く異なる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "TRH/LHRH負荷 vs 絶食試験",
+      "points": "TRHはTSH・PRL、LHRHはLH・FSHの分泌反応をみる下垂体検査。インスリン過剰の証明には絶食下の同時測定が要る。",
+      "sourceIds": [
+        "SRC4",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "グルカゴン負荷試験の三つの意味",
+      "points": "下垂体機能評価としてのグルカゴン負荷（GH分泌）、絶食試験終了時のグルカゴン静注後血糖上昇（インスリン作用の補助判定）、グルカゴン1mg静注後のCペプチド測定によるインスリン分泌能評価（β細胞予備能の検査、ただし低血糖時のインスリン判定の代わりにはならない）は、目的が異なる。",
+      "sourceIds": [
+        "SRC4",
+        "SRC2",
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "簡易血糖値 vs 検査室血糖",
+      "points": "簡易血糖計や持続モニターの値は診断根拠にせず、絶食試験の終了判断と判定には検査室で測定した血漿血糖を用いる。",
+      "sourceIds": [
+        "SRC2"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第113回（2019年）・第114回（2020年）の出題時点で、成人低血糖症のEndocrine Societyガイドライン（2009年）、MEN1ガイドライン（2012年）、膵・消化管NET診療ガイドライン第1版（2013年）、同第2版（2019年）はいずれも公表済みであり、72時間絶食試験・同時測定の閾値・MEN1の3臓器評価という骨格は当時から確立していた。",
+    "第2版（2019年）は第1版に比べ、インスリノーマの診断フロー（アルゴリズム1）、MEN1スクリーニングの条件（若年発症・多発・家族歴・PHPT/下垂体腫瘍の合併）、症状緩和の薬物療法（ジアゾキシド、エベロリムス）を明示している。本ファイルの主要な出典は第2版の本文で確認した。第3版は2026年2月24日に発刊されたとJNETS公式サイトに記載されているが、本文は取得していないため、本ファイルの主張は第2版の範囲に限定する。",
+    "ENETSの機能性膵NETガイダンス（2023年）と原発性副甲状腺機能亢進症の第5回国際ワークショップ（2022年）は第113・114回より後の公表であり、出題時点の根拠ではない。ENETS 2023は本文を取得できなかったため、本ファイルの主張の根拠に使わない。",
+    "第114回で提示された24時間持続ブドウ糖モニターのトレースは、本調査では図を参照できなかった。CGMの低値だけで確定診断としない点は、本ファイルでは検査室血糖での判定（Endocrine Society 2009）に基づいて記載する。",
+    "111〜120回の期間を通じて、インスリノーマの局在診断では造影CT・MRI・EUSが中心であり、GLP-1受容体PET等の新しい核医学検査は施設・時代により利用可能性が異なるため、出題の正答はそれらを前提にしていない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "膵・消化管神経内分泌腫瘍（NEN）診療ガイドライン 2019年【第2版】",
+      "url": "https://jnets.umin.jp/pdf/guideline002_2s.pdf",
+      "publisher": "日本神経内分泌腫瘍研究会（JNETS）",
+      "kind": "guideline",
+      "points": "CQ1-1: 空腹時低血糖・Whipple 3徴・72時間絶食試験・混合食試験・Cペプチド抑制試験・SASI（アルゴリズム1）。表1: 食欲亢進・肥満14〜50%等の症状頻度。若年発症・多発・家族歴・PHPT/下垂体腫瘍によるMEN1評価（アルゴリズム1）。アルゴリズム15: インスリノーマの低血糖に対するジアゾキシド・エベロリムス。インスリノーマの手術推奨（グレードB）。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Cryer PE et al. Evaluation and Management of Adult Hypoglycemic Disorders: An Endocrine Society Clinical Practice Guideline. J Clin Endocrinol Metab 2009;94:709-728",
+      "url": "https://grupodoc.protocolosclinicos.com.br/download/anexo/3230/documento-oficial-endocrine-society.pdf",
+      "publisher": "Endocrine Society",
+      "kind": "guideline",
+      "points": "Whipple 3徴。血糖55mg/dL未満・インスリン3.0μU/mL（18pmol/L）以上・Cペプチド0.6ng/mL以上・プロインスリン5.0pmol/L以上・βヒドロキシ酪酸2.7mmol/L以下・グルカゴン後血糖上昇25mg/dL以上の判定。絶食の終了基準と採血、検査室血糖の使用、インスリン抗体、SH基薬剤、MEN1は全体の10%未満。（注: 出典URLはOUP掲載PDFの写しで、一次DOIページ（403）は未確認。）"
+    },
+    {
+      "id": "SRC3",
+      "title": "Thakker RV et al. Clinical Practice Guidelines for Multiple Endocrine Neoplasia Type 1 (MEN1). J Clin Endocrinol Metab 2012;97:2990-3011",
+      "url": "https://www.reseau-gte.org/wp-content/uploads/2019/11/2012-jcem-thakker-clinical-practice-guidelines-for-multiple-endocrine-neoplasia-type-1-men1-1.pdf",
+      "publisher": "Endocrine Society",
+      "kind": "guideline",
+      "points": "MEN1: 副甲状腺・膵島・下垂体前葉腫瘍。年1回のCa/PTH（副甲状腺）、年1回のプロラクチン・IGF-I、下垂体MRI 3〜5年ごと。副腎病変は臨床像または1cm超で機能評価。遺伝学的検査の提示。"
+    },
+    {
+      "id": "SRC4",
+      "title": "下垂体性ADH分泌異常症等の診断基準（指定難病）",
+      "url": "https://www.mhlw.go.jp/content/10905000/001212042.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "72 下垂体性ADH分泌異常症（水制限試験・心因性多飲症の鑑別）。TRH負荷によるTSH・PRL反応。LHRHによるゴナドトロピン反応。77 下垂体性GH分泌亢進症・D 成長ホルモン分泌不全症（グルカゴン負荷を含むGH分泌刺激試験、頂値6ng/mL以下で分泌不全）。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Bilezikian JP et al. Evaluation and Management of Primary Hyperparathyroidism: Summary Statement and Guidelines from the Fifth International Workshop. J Bone Miner Res 2022;37:2293-2314",
+      "url": "https://jsbmr.umin.jp/guide/pdf/Bilezikian-2022-Evaluation-and-management-of-primar.pdf",
+      "publisher": "American Society for Bone and Mineral Research",
+      "kind": "guideline",
+      "points": "高Ca血症性PHPTは補正Ca高値＋高値または不適切に正常なインタクトPTHで、2週間以上あけた2回の測定で診断。腎結石・腎機能低下等は手術適応。（出題時点より後の公表）"
+    },
+    {
+      "id": "SRC6",
+      "title": "Zhu M et al. Factors That Affect the Sensitivity of Imaging Modalities in Primary Hyperparathyroidism. 2021",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8616673/",
+      "publisher": "PubMed Central（PMC8616673）",
+      "kind": "primary",
+      "points": "頸部超音波・MIBI SPECT/CT・頸部CTは原発性副甲状腺機能亢進症の術前局在診断に用いる。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Multiple endocrine neoplasia 2: an overview",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8882936",
+      "publisher": "PubMed Central（PMC8882936）",
+      "kind": "review",
+      "points": "MEN2では甲状腺髄様癌・褐色細胞腫・PHPTの合併を考慮し、血漿メタネフリン検査と副腎画像で褐色細胞腫を評価する。"
+    },
+    {
+      "id": "SRC8",
+      "title": "インクレチン関連薬がグルカゴン応答性インスリン分泌を低下させることをリアルワールドデータで発見（プレスリリース, 2024年9月6日）",
+      "url": "https://www.gifu-u.ac.jp/about/publication/press/20240906_2.pdf",
+      "publisher": "岐阜大学",
+      "kind": "official",
+      "points": "グルカゴン負荷試験は膵β細胞のインスリン分泌能を血糖値に左右されず評価する検査で、1mgグルカゴン静注後のCペプチド測定で行われる。"
+    },
+    {
+      "id": "SRC9",
+      "title": "膵・消化管神経内分泌腫瘍（NET）診療ガイドライン 第1版（2013年11月）",
+      "url": "https://jnets.umin.jp/pdf/guideline001s.pdf",
+      "publisher": "膵・消化管神経内分泌腫瘍（NET）診療ガイドライン作成委員会",
+      "kind": "guideline",
+      "points": "第2版と同じ骨格（Whipple 3徴・72時間絶食試験・SASI・MEN1評価でのCa/PTH）を含む第1版。"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11); audit-gap supplement by haiku kbfix",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

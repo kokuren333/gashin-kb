@@ -1,0 +1,508 @@
+{
+  "conceptId": "malignancy-associated-hypercalcemia",
+  "nameJa": "悪性腫瘍に伴う高カルシウム血症",
+  "nameEn": "Malignancy-Associated Hypercalcemia",
+  "questionIds": [
+    "medical-111-A-055"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・疫学・重症度",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "悪性腫瘍に伴う高カルシウム血症は、悪性腫瘍の最も頻度の高い代謝合併症の一つで、がん患者の約20～30%に経過中に生じる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "高カルシウム血症の重症度は血清総カルシウムで分けられ、軽症は12 mg/dL未満、中等症は12～14 mg/dL、重症は14 mg/dL超とされる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "本症例の血清Ca 15.0 mg/dLは重症にあたり、アルブミン3.2 g/dLから補正Caを計算すると15.0＋0.8×（4.0－3.2）＝15.64 mg/dLとなり、実測値よりさらに高い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "悪性腫瘍による高カルシウム血症は進行がんに多く、初回エピソード後の生存期間は数か月程度とされ、予後不良の指標となる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "高カルシウム血症の症状は上昇の程度と速さで決まり、悪性腫瘍によるものは急速に高度になるため、他の原因より症状が出やすい。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "mechanisms",
+      "title": "病態生理・機序",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "悪性腫瘍による高カルシウム血症の主機序は3つで、PTHrPによる体液性機序、骨転移による骨溶解性機序、腫瘍によるカルシトリオール産生である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "PTHrPによる体液性高カルシウム血症は全体の約80%を占め、扁平上皮癌、乳癌、腎癌、卵巣癌、膀胱癌などの尿路系腫瘍で多い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "PTHrPはPTHとアミノ末端の構造が類似し、同じPTH1受容体に結合して破骨細胞による骨吸収を亢進させ、腎でのCa再吸収を増やし、リン排泄を増やす。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "PTHrPはPTHと異なり1,25-ジヒドロキシビタミンDの産生をほとんど刺激しないため、腸管からのCa吸収は増えない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "骨転移による骨溶解性機序は全体の約20%を占め、乳癌と多発性骨髄腫が大部分で、腫瘍細胞や骨髄腫細胞が出すサイトカインが破骨細胞を活性化する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "カルシトリオールによる機序は1%未満とまれで、リンパ腫や一部の卵巣胚細胞腫瘍で腫瘍内外の1α-水酸化酵素が活性化して生じる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical-diagnosis",
+      "title": "臨床症状と検査所見",
+      "statements": [
+        {
+          "id": "C12",
+          "text": "高カルシウム血症の症状は「stones, bones, groans, moans」で覚えられ、腎結石・骨痛、腹痛・便秘、精神神経症状が代表的である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "高カルシウム血症では腎性尿崩症による多尿・口渇と脱水が起き、脱水が腎からのCa排泄をさらに減らして高カルシウム血症を悪化させる悪循環になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "消化器症状として悪心・食欲不振・便秘が、神経症状として傾眠・意識障害・認知機能低下がみられ、本症例の口渇・便秘・悪心・食欲不振・傾眠はこれに合致する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "体液性高カルシウム血症では血清PTHは抑制され、PTHrPは高値、血清リンは低値から正常、1,25-ジヒドロキシビタミンDは低値から正常となる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "診断にはPTH、PTHrP、25-ヒドロキシビタミンD、1,25-ジヒドロキシビタミンDの測定が有用で、PTHが抑制されていることが悪性腫瘍性と副甲状腺性の鑑別点になる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment-principles",
+      "title": "治療の原則と輸液",
+      "statements": [
+        {
+          "id": "C17",
+          "text": "悪性腫瘍による高カルシウム血症の治療は、輸液による循環血液量の補正と腎からのCa排泄促進、骨吸収抑制薬による骨吸収の抑制、そして原疾患の治療の3本柱である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "内分泌学会ガイドラインは、成人の悪性腫瘍による高カルシウム血症全例に静注ビスホスホネートまたはデノスマブによる治療を強く推奨している。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "血清Caが14 mg/dLを超える重症例では、初回治療としてカルシトニンと静注ビスホスホネートまたはデノスマブの併用が提案されている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "生理食塩水による積極的な輸液は最も早く効果が現れる治療で、脱水を是正し腎血流を回復させてCa排泄を増やす。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "ループ利尿薬は高カルシウム血症の定型的な治療ではなく、有効性と安全性を支持するエビデンスは乏しく、輸液後の体液過剰の管理などに限られる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "calcitonin-bisphosphonate",
+      "title": "カルシトニンとビスホスホネート",
+      "statements": [
+        {
+          "id": "C22",
+          "text": "カルシトニンは破骨細胞による骨吸収を抑え、腎でのCa排泄を増やして、数時間以内に血清Caを下げる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "カルシトニンはタキフィラキシーのため48～72時間までに使用を限るべきで、効果が持続するビスホスホネートが効き始めるまでの橋渡しとして使う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "ビスホスホネートは破骨細胞による骨吸収を強力に抑制するが、効果発現まで2～4日かかり、ゾレドロン酸は10日以内の完全奏効率88.4%でパミドロン酸90 mgの69.7%より優れていた。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "ゾレドロン酸の初回推奨用量は4 mg単回静注で、8 mgは再発・難治例に用いられ、腎機能障害では用量調節と注意が必要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "デノスマブはRANKLに対するモノクローナル抗体で、ガイドラインでは静注ビスホスホネートよりデノスマブが提案され、ビスホスホネート抵抗性・再発例にも用いられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pitfalls",
+      "title": "その他の治療選択肢と誤りやすい点",
+      "statements": [
+        {
+          "id": "C27",
+          "text": "副腎皮質ステロイドはカルシトリオール型高カルシウム血症（リンパ腫など）が第一選択の場面で、1α-水酸化酵素を抑えてカルシトリオール産生を減らす。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "カルシトリオール型でステロイド投与中も重症・症候性の高カルシウム血症が続く場合は、ビスホスホネートまたはデノスマブの追加が提案されている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "アルブミン投与は高カルシウム血症の治療ではなく、低アルブミン血症では実測の総Caが真のイオン化Caを過小評価するため、補正Caで評価する必要がある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "インスリンは高カルシウム血症の治療選択肢に含まれず、本症例の血糖198 mg/dL・HbA1c 6.4%は軽度の高血糖にとどまる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "本症例は血清Ca 15.0 mg/dLの重症で傾眠を伴う症候性であり、輸液に加えてカルシトニンとビスホスホネートの併用がガイドラインの推奨に合致する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "本症例では血尿、尿沈渣中の異型性の強い上皮細胞、右鼠径部の弾性硬で可動性不良の腫瘤から尿路系の悪性腫瘍が疑われ、膀胱癌をはじめとする尿路系腫瘍はPTHrPによる高カルシウム血症を起こしうるが、腫瘍の確定診断は本問題文の情報だけではできない[?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "PTHrPによる体液性高Ca血症は腫瘍が分泌するPTHrPが全身に作用し、骨吸収亢進と腎でのCa再吸収増加で高Ca血症を起こす。骨転移がなくても生じ、血清PTHは抑制されPTHrPは高値となる。骨溶解型は骨転移巣の局所でサイトカインが破骨細胞を活性化して骨を溶かし、PTHrPは正常から低値である。",
+      "sourceIds": [
+        "SRC4",
+        "SRC7"
+      ],
+      "topic": "PTHrP型（体液性）vs 骨溶解型"
+    },
+    {
+      "points": "PTHrP型ではPTHrPがPTH1受容体に作用して骨吸収と腎Ca再吸収を増やすが、1,25-ジヒドロキシビタミンDは低値から正常である。カルシトリオール型では腫瘍内外の1α-水酸化酵素が活性化してカルシトリオールが増え、腸管からのCa吸収が増える。PTHrP型にはステロイドは第一選択ではなく、カルシトリオール型にはステロイドが第一選択である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC7"
+      ],
+      "topic": "PTHrP型 vs カルシトリオール型"
+    },
+    {
+      "points": "悪性腫瘍による高Ca血症では高Ca血症がPTH分泌を抑制するため血清PTHは低値から正常である。原発性副甲状腺機能亢進症ではPTHが不適切に高値である。PTHが抑制されていることが両者の最も重要な鑑別点で、PTHが高値の場合は原発性副甲状腺機能亢進症の合併も考える。",
+      "sourceIds": [
+        "SRC4",
+        "SRC7"
+      ],
+      "topic": "悪性腫瘍性 vs 原発性副甲状腺機能亢進症"
+    },
+    {
+      "points": "カルシトニンは数時間以内に血清Caを下げる速効性があるが、48～72時間でタキフィラキシーにより効果が減弱する。ビスホスホネートは効果発現まで2～4日かかるが、効果は数週間持続する。重症例ではカルシトニンを橋渡しとして併用し、ビスホスホネートで持続的なCa低下を図る。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "カルシトニン（速効・短命）vs ビスホスホネート（遅効・持続）"
+    },
+    {
+      "points": "ゾレドロン酸4 mgは10日以内の完全奏効率88.4%で、パミドロン酸90 mgの69.7%より優れ、奏効期間の中央値も32日と18日でゾレドロン酸が長かった。初回治療にはゾレドロン酸4 mgが推奨され、8 mgは再発・難治例に用いられる。",
+      "sourceIds": [
+        "SRC8"
+      ],
+      "topic": "ゾレドロン酸 vs パミドロン酸"
+    },
+    {
+      "points": "ビスホスホネートは骨に結合して破骨細胞による骨吸収を抑制し、腎機能障害では用量調節が必要である。デノスマブはRANKLに対するモノクローナル抗体で腎排泄されず、腎機能障害例やビスホスホネート抵抗例でも使える。ガイドラインではデノスマブが静注ビスホスホネートより提案されている。",
+      "sourceIds": [
+        "SRC1",
+        "SRC9"
+      ],
+      "topic": "ビスホスホネート vs デノスマブ"
+    },
+    {
+      "points": "副腎皮質ステロイドはカルシトリオール型高Ca血症で1α-水酸化酵素を抑えてカルシトリオール産生を減らすため第一選択となる。PTHrP型や骨溶解型ではステロイドは第一選択ではなく、ビスホスホネートまたはデノスマブが中心となる。機序が不明なままステロイドを選ぶのは誤りである。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "ステロイドが第一選択の場面 vs そうでない場面"
+    },
+    {
+      "points": "血清総Caの約40%はアルブミンに結合しており、低アルブミン血症では実測の総Caはイオン化Caを過小評価する。補正Caは実測Ca＋0.8×（4.0－アルブミン）で計算する。本症例では実測15.0 mg/dLに対し補正Caは15.64 mg/dLで、重症度は実測値以上である。",
+      "sourceIds": [
+        "SRC5"
+      ],
+      "topic": "補正Ca vs 実測総Ca"
+    },
+    {
+      "points": "軽症（12 mg/dL未満）では経口補水と原因薬の中止、原疾患の治療で対応できることがある。中等症（12～14 mg/dL）や重症（14 mg/dL超）で症候性の場合は輸液に加えて骨吸収抑制薬が必要で、重症ではさらにカルシトニンを併用する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ],
+      "topic": "軽症・中等症 vs 重症の治療方針"
+    },
+    {
+      "points": "生理食塩水による輸液は脱水を是正し腎血流を回復させてCa排泄を増やす最も早い治療である。ループ利尿薬はCa排泄を増やす目的の定型治療ではなく、有効性と安全性を支持するエビデンスは乏しい。利尿薬は輸液後の体液過剰の管理などに限られ、脱水例での使用は高Ca血症を悪化させうる。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "輸液 vs ループ利尿薬"
+    },
+    {
+      "points": "カルシトリオール型では1,25-ジヒドロキシビタミンDが高値となるが、ビタミンD中毒では25-ヒドロキシビタミンDが高値で1,25-ジヒドロキシビタミンDは必ずしも高くない。両者ともPTHは抑制されるため、25-ヒドロキシビタミンDと1,25-ジヒドロキシビタミンDの測定が鑑別に有用である。",
+      "sourceIds": [
+        "SRC4",
+        "SRC7"
+      ],
+      "topic": "カルシトリオール型 vs ビタミンD中毒"
+    },
+    {
+      "points": "多発性骨髄腫ではパラプロテインにCaが結合して総Caが見かけ上高値になることがあり、その場合はイオン化Caは正常で高Ca血症の症状はない。真の高Ca血症ではイオン化Caも高値で症状を伴う。総Caのみで判断せず、症状とイオン化Caを確認する。",
+      "sourceIds": [
+        "SRC7"
+      ],
+      "topic": "真の高Ca血症 vs 多発性骨髄腫の見かけの高Ca"
+    },
+    {
+      "points": "輸液・カルシトニン・ビスホスホネート・デノスマブは血清Caを下げる対症的治療で、効果は一時的である。高Ca血症の再発を防ぎ長期に制御するには原疾患である悪性腫瘍そのものの治療が不可欠で、ガイドラインも原疾患の治療を重視している。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "急性期のCa低下治療 vs 原疾患の治療"
+    },
+    {
+      "points": "副甲状腺癌による高Ca血症ではPTH自体が過剰分泌され、カルシミメティクスによる治療が選択肢となる。PTHrP型ではPTHは抑制されておりカルシミメティクスの適応はなく、骨吸収抑制薬が中心となる。PTHの値が両者の鑑別の鍵である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC7"
+      ],
+      "topic": "悪性腫瘍性高Ca血症 vs 副甲状腺癌による高Ca血症"
+    }
+  ],
+  "eraConsiderations": [
+    "第111回（2017年）出題時、重症高Ca血症に対するカルシトニンとビスホスホネートの併用はすでに標準治療であった。",
+    "2022年12月の内分泌学会ガイドライン（JCEM 2023年3月号）で、デノスマブが静注ビスホスホネートより提案されるようになり、重症例でのカルシトニン併用が明文化されたが、本問の正答（カルシトニン＋ビスホスホネート）は変わらない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Treatment of Hypercalcemia of Malignancy in Adults: An Endocrine Society Clinical Practice Guideline",
+      "url": "https://academic.oup.com/jcem/article/108/3/507/6916871",
+      "publisher": "Endocrine Society (JCEM 2023)",
+      "kind": "guideline",
+      "points": "重症（Caが14 mg/dL超）ではカルシトニンと静注ビスホスホネートまたはデノスマブの併用を初回治療として提案、カルシトニンは48～72時間までに制限（タキフィラキシー）、全例に静注ビスホスホネートまたはデノスマブを強く推奨、デノスマブを静注ビスホスホネートより提案、カルシトリオール型はステロイドが第一選択で不十分なら骨吸収抑制薬を追加、副甲状腺癌ではカルシミメティクス、ループ利尿薬のエビデンスは乏しい"
+    },
+    {
+      "id": "SRC2",
+      "title": "Hypercalcemia Guideline Resources",
+      "url": "https://support.endocrine.org/clinical-practice-guidelines/hypercalcemia",
+      "publisher": "Endocrine Society",
+      "kind": "society",
+      "points": "悪性腫瘍による高Ca血症は最も頻度の高い代謝合併症、全例にデノスマブまたは静注ビスホスホネート、カルシトリオール型はまずステロイド、重症例でのカルシトニン併用と48～72時間制限、原疾患の治療が再発防止に不可欠"
+    },
+    {
+      "id": "SRC3",
+      "title": "Clinical practice. Hypercalcemia associated with cancer",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15673803/",
+      "publisher": "New England Journal of Medicine (Stewart, 2005)",
+      "kind": "primary",
+      "points": "悪性腫瘍に伴う高Ca血症の総説。がん患者の20～30%に生じ、PTHrP・骨溶解・カルシトリオールの3機序、症状は上昇の程度と速さで決まる"
+    },
+    {
+      "id": "SRC4",
+      "title": "Malignancy-Related Hypercalcemia",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29494030/",
+      "publisher": "StatPearls (NCBI Bookshelf)",
+      "kind": "primary",
+      "points": "重症度分類（軽症12未満、中等症12～14、重症14超）、PTHrP約80%、骨溶解型約20%、体液性ではPTH抑制・PTHrP高値・リン低値～正常・1,25-ジヒドロキシビタミンD低値～正常、診断にPTH・PTHrP・ビタミンD測定が有用"
+    },
+    {
+      "id": "SRC5",
+      "title": "Hypercalcemia",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK430714/",
+      "publisher": "StatPearls (NCBI Bookshelf)",
+      "kind": "primary",
+      "points": "補正Caの式（実測Ca＋0.8×（4.0－アルブミン））、血清Caの約40%はアルブミン結合、重症度分類、高Ca血症の原因としてPTHrP・骨転移・1,25-ジヒドロキシビタミンD"
+    },
+    {
+      "id": "SRC6",
+      "title": "Hypercalcemia of malignancy and new treatment options",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4675637/",
+      "publisher": "Therapeutics and Clinical Risk Management (Sternlicht & Glezerman, 2015)",
+      "kind": "primary",
+      "points": "がん患者の最大5人に1人に生じる、症状は程度と上昇速度に依存、多尿・便秘・食欲不振・傾眠、PTHrP約80%・骨転移約20%・カルシトリオールと異所性PTHは1%未満、治療は輸液とビスホスホネート、難治例にデノスマブとシナカルセト、予後は数か月"
+    },
+    {
+      "id": "SRC7",
+      "title": "Hypercalcemia of Malignancy: An Update on Pathogenesis and Management",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4683803/",
+      "publisher": "North American Journal of Medical Sciences (Mirrakhimov, 2015)",
+      "kind": "primary",
+      "points": "PTHrP約80%で扁平上皮癌・乳癌・腎癌・膀胱癌などの尿路系腫瘍・卵巣癌、PTHrPはPTH1受容体に作用し骨吸収と腎Ca再吸収を増やしリン排泄を増やすが1,25-ジヒドロキシビタミンDは増やさない、骨溶解型約20%で乳癌と多発性骨髄腫が大部分、カルシトリオール型はリンパ腫など、stones・bones・groans・moans、多発性骨髄腫の見かけの高Ca"
+    },
+    {
+      "id": "SRC8",
+      "title": "Zoledronic acid is superior to pamidronate in the treatment of hypercalcemia of malignancy",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11208851/",
+      "publisher": "Journal of Clinical Oncology (Major et al., 2001)",
+      "kind": "primary",
+      "points": "ゾレドロン酸4 mgと8 mgの10日以内完全奏効率88.4%・86.7%対パミドロン酸90 mg 69.7%、4日以内の正常化は約50%対33.3%、奏効期間中央値32日・43日対18日、初回推奨用量はゾレドロン酸4 mg"
+    },
+    {
+      "id": "SRC9",
+      "title": "Denosumab: a new agent in the management of hypercalcemia of malignancy",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4976858/",
+      "publisher": "Therapeutics and Clinical Risk Management (Hu et al., 2016)",
+      "kind": "primary",
+      "points": "デノスマブはRANKLに対するヒト化モノクローナル抗体で、ビスホスホネート抵抗性の悪性腫瘍による高Ca血症にも有効、腎排泄されない"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

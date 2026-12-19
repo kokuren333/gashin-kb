@@ -1,0 +1,542 @@
+{
+  "conceptId": "infective-endocarditis-diagnosis",
+  "nameJa": "感染性心内膜炎の診断",
+  "nameEn": "Diagnosis of Infective Endocarditis",
+  "questionIds": [
+    "medical-113-D-074",
+    "medical-114-A-069",
+    "medical-114-F-004",
+    "medical-117-A-068",
+    "medical-117-B-006",
+    "medical-117-C-067",
+    "medical-120-B-035"
+  ],
+  "sections": [
+    {
+      "type": "definition_risk",
+      "title": "定義・素地・疑うきっかけ",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "感染性心内膜炎（IE）は、弁・心内膜・大血管内膜に細菌集塊を含む疣贅を生じ、菌血症、血管塞栓、心障害など多彩な症状を示す全身性敗血症性疾患である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "弁膜症、先天性心疾患、人工弁などによる異常血流は非細菌性血栓性心内膜炎を生じ、歯科処置などに伴う一過性菌血症で細菌が付着・増殖して疣贅となる。僧帽弁逆流症や未修復の心室中隔欠損症は素地になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "基礎心疾患のない例や誘因不明例も少なくない。原因不明の持続発熱や塞栓症では、既知の心疾患がなくてもIEを念頭に置く。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "Duke基準の小項目となる素地には、IE既往、人工弁・弁修復、先天性心疾患、軽度を超える弁逆流・狭窄、血管内植込み型心臓電気デバイス、閉塞性肥大型心筋症、注射薬物使用が含まれる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "歯科治療後の発熱は口腔内レンサ球菌などによるIEの手がかりになるが、歯科治療歴だけで診断はできず、血液培養と心エコーによる大項目の確認が必要である。第120回B-035では6週間前の歯科治療、3週間の発熱、心雑音、眼瞼結膜点状出血、有痛性指結節がそろう。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical_criteria_phenomena",
+      "title": "Duke基準と血管・免疫現象",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "臨床的確診は大項目2つ、または大項目1つ＋小項目3つ、または小項目5つである。可能性（possible）は大項目1つ＋小項目1つ、または小項目3つである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "小項目の発熱は体温38.0℃超である。素地、発熱、血管現象、免疫現象、大項目に満たない微生物学的証拠などが小項目になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "血管現象には大動脈塞栓、敗血症性肺梗塞、脳・脾膿瘍、感染性（真菌性）動脈瘤、頭蓋内出血、結膜出血、Janeway病変、化膿性紫斑が含まれる。突然の大腿動脈閉塞は左心系疣贅からの塞栓を疑わせる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "免疫現象には免疫複合体糸球体腎炎、Osler結節、Roth斑、リウマトイド因子陽性が含まれる。Osler結節は指趾腹側などにみられる有痛性結節で、皮膚所見としてIEを示唆する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC4",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "Roth斑は網膜出血の眼底所見であり皮膚所見ではない。Janeway病変は手掌・足底の無痛性斑で血管現象、Osler結節は有痛性で免疫現象に分類される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "輪状紅斑は急性リウマチ熱のJones基準の大項目でありIEのDuke小項目ではない。Koplik斑は麻疹で症状開始2〜3日後に口腔内に現れる小白斑、遊走性紅斑はライム病でマダニ咬傷後3〜30日（平均約7日）に現れ感染者の約70〜80％にみられる拡大性皮疹である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC7",
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "microbiology_blood_culture",
+      "title": "血液培養・起炎菌",
+      "statements": [
+        {
+          "id": "C12",
+          "text": "IE診断の大項目の柱は血液培養と心エコーである。疑ったら抗菌薬投与前に血液培養を採取し、心エコーで疣贅・弁破壊・膿瘍・新規弁逆流などを探す。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "血液培養は少なくとも3セット提出する。抗菌薬投与前に採取すれば陽性率は90％以上になるが、投与後では菌種により著しく低下しうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "2023 Duke-ISCVID基準では、IEの典型菌が別々の血液培養2セット以上で陽性、または非典型菌が3セット以上で陽性なら微生物学的大項目になる。Staphylococcus aureusは典型菌である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "典型菌にはS. aureus、S. lugdunensis、Enterococcus faecalis、肺炎球菌とA群溶連菌を除くレンサ球菌属、Granulicatella・Abiotrophia・Gemella属、HACEK群などが含まれる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "Coxiella burnetiiは血液培養1回陽性または抗phase I IgG抗体価1:800超で大項目になり、Bartonella henselae／quintanaはIgG抗体価1:800以上が大項目の血清学的基準になる。培養陰性IEではこれらの血清・PCR検査が意味を持つ。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "尿・便・喀痰・脳脊髄液の培養は、それぞれ尿路・腸管・呼吸器・髄膜感染の検査であり、持続菌血症と疣贅が病態の中心であるIEでは血液培養に優先しない。髄膜刺激症状や尿路・呼吸器症状が乏しい症例ではなおさらである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imaging_echocardiography",
+      "title": "心エコーと他画像検査",
+      "statements": [
+        {
+          "id": "C18",
+          "text": "経胸壁心エコー（TTE）は非侵襲的で繰り返し可能であり、IEが疑われる全例でできるだけ早く行う第一選択の画像検査である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "疣贅検出感度はTTEが自己弁で約70％、人工弁で約50％であるのに対し、経食道心エコー（TEE）は自己弁・人工弁とも90％以上であり、特異度はいずれも約90％である。したがって疣贅検出感度が最も高いのはTEEである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "TTE陰性でもIEは否定できない。TTE陰性で疑いが残る場合、人工弁例、弁周囲膿瘍などの合併症が疑われる場合にはTEEを行う。初回陰性・判定不能で疑いが強い場合は5〜7日以内の再検が推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "心エコー・心臓CTで疣贅、弁穿孔・弁瘤、膿瘍、仮性動脈瘤、心内瘻孔がみられること、または有意な新規弁逆流、人工弁の新たな部分的離開は画像大項目になる。既存逆流の悪化・変化だけでは不十分である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "心臓CT血管造影は心エコー判定不能時に診断確認と弁周囲・人工弁周囲合併症検出に有用で、18F-FDG PET/CTや白血球SPECT/CTは主に人工弁・デバイス関連IEで補助的に用いられる。通常の胸部造影CTは心電図同期の心臓CTと同等ではなく、疣贅検出の第一選択ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "心臓MRIは脳・全身の塞栓病変検索などに有用な場面があるが、弁疣贅検出感度でTEEを上回る検査ではない。MIBG心筋シンチグラフィは心臓交感神経機能をみる検査であり、疣贅検出やIE診断基準の画像大項目には含まれない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3",
+            "SRC9"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cases_differential",
+      "title": "症例の読み方と鑑別",
+      "statements": [
+        {
+          "id": "C24",
+          "text": "第113回D-074は、1か月の発熱、心尖部全収縮期雑音、白血球21,700・CRP 24 mg/dLと強い炎症、突然の右大腿動脈閉塞がそろい、左心系IEの疣贅塞栓を疑う。原因特定には血液培養と心エコーが要る。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "第114回A-069は、僧帽弁逆流症の既往、抗菌薬終了後の発熱再燃、心尖部全収縮期雑音、CRP 20 mg/dLからIEを疑う。まず血液培養と心エコーを行い、心筋生検・遺伝子検査・ウイルス抗体価は診断の中心にならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "第117回A-068は、未修復心室中隔欠損症、反復する発熱、貧血・血小板減少・CRP上昇、心室中隔欠損部近傍の腫瘤性病変からIEが最も考えられる。VSDの高速ジェットはIEリスクを高め、小さな欠損でも起こりうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "Eisenmenger症候群は左→右短絡による肺血管病変が進み右→左短絡とチアノーゼを来す病態で、発熱・炎症反応・欠損部近傍腫瘤の説明にはならない。急性肺血栓塞栓症は突然の呼吸困難・低酸素を来すが、数か月の発熱と心内腫瘤を説明しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "多発血管炎性肉芽腫症は上気道・肺・腎の壊死性血管炎、全身性エリテマトーデスは自己免疫疾患で非感染性Libman-Sacks心内膜炎を合併しうるが、反復発熱とVSD近傍腫瘤がある本例では感染性疣贅をまず考える。確定には血液培養が不可欠である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "s_aureus_bacteremia_followup",
+      "title": "黄色ブドウ球菌菌血症での対応",
+      "statements": [
+        {
+          "id": "C29",
+          "text": "血液培養2セットともS. aureus陽性なら、典型菌2セット以上という微生物学的大項目を満たす。心エコーで疣贅・弁合併症を探すことが必須である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "S. aureus菌血症では血液培養を再採取して陰性化を確認する。日本循環器学会ガイドラインは陰性化するまで血液培養を繰り返すとし、陰性化後は症状変化がなければ追加培養は不要としている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "S. aureus菌血症のフォロー血液培養は初回陽性から48〜72時間後に再採取して菌血症の消失を文書化する。再陽性は転移性感染やIEを予測し、精査を促す。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "尿培養、末梢神経伝導検査、血中エンドトキシン測定は、S. aureus菌血症で心内感染巣の有無と菌血症持続を評価する検査ではない。エンドトキシンは主にグラム陰性菌外膜成分であり、グラム陽性菌であるS. aureusの評価にはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "IEの大項目は血液培養と心エコー。尿・便・喀痰・脳脊髄液培養は各臓器感染の検査で、症状・所見がその臓器を指さない限り優先しない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "血液培養＋心エコー vs 他の培養"
+    },
+    {
+      "points": "TTEは第一選択で感度は自己弁約70％・人工弁約50％。TEEは感度90％以上で最も高く、TTE陰性でも疑いが残れば行う。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "TTE vs TEE"
+    },
+    {
+      "points": "心電図同期心臓CTとFDG PET/CT・白血球SPECT/CTは判定不能例や人工弁・デバイス例の補助。通常胸部造影CTや交感神経をみるMIBGは疣贅検出の主検査ではない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC9"
+      ],
+      "topic": "心臓CT・PET/CT vs 胸部造影CT・MIBG"
+    },
+    {
+      "points": "Osler結節は有痛性で免疫現象、Janeway病変は手掌・足底の無痛性斑で血管現象。どちらもIEを示唆するが分類が異なる。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4"
+      ],
+      "topic": "Osler結節 vs Janeway病変"
+    },
+    {
+      "points": "Osler結節は皮膚の有痛性結節、Roth斑は網膜の眼底所見。皮膚所見を問われたらOsler結節である。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "Osler結節 vs Roth斑"
+    },
+    {
+      "points": "輪状紅斑は急性リウマチ熱のJones大項目。IEの皮膚所見はOsler結節やJaneway病変である。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "輪状紅斑 vs Osler結節"
+    },
+    {
+      "points": "Koplik斑は麻疹の口腔内小白斑で症状開始2〜3日後、Roth斑はIEの免疫現象である網膜出血。部位と疾患が異なる。",
+      "sourceIds": [
+        "SRC3",
+        "SRC7"
+      ],
+      "topic": "Koplik斑 vs Roth斑"
+    },
+    {
+      "points": "遊走性紅斑はライム病で咬傷後3〜30日に拡大する皮疹。Janeway病変はIEの血管塞栓現象である。",
+      "sourceIds": [
+        "SRC3",
+        "SRC8"
+      ],
+      "topic": "遊走性紅斑 vs Janeway病変"
+    },
+    {
+      "points": "左心系IEの疣贅は大腿動脈など全身動脈へ塞栓する。下肢静脈造影は深部静脈血栓の検査で、動脈閉塞の原因特定にはならない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "動脈塞栓 vs 静脈血栓"
+    },
+    {
+      "points": "どちらも未修復VSDで問題になるが、IEは発熱・炎症・疣贅、Eisenmengerは肺血管病変による右→左短絡とチアノーゼが中心である。",
+      "sourceIds": [
+        "SRC3",
+        "SRC6"
+      ],
+      "topic": "IE vs Eisenmenger症候群"
+    },
+    {
+      "points": "肺血栓塞栓症は急性呼吸困難・胸痛・低酸素が中心。長引く発熱、炎症反応、心内腫瘤があればIEの敗血症性塞栓や弁障害を考える。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "IE vs 急性肺血栓塞栓症"
+    },
+    {
+      "points": "血管炎・自己免疫疾患も発熱と肺浸潤影を来すが、素地となる心疾患と心内腫瘤があれば感染性疣贅を優先し、血液培養で裏付ける。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "IE vs 多発血管炎性肉芽腫症・SLE"
+    },
+    {
+      "points": "抗菌薬前なら血液培養陽性率90％以上、投与後は著しく低下しうる。少なくとも3セットを投与前に採取するのが原則である。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "抗菌薬前培養 vs 抗菌薬後培養"
+    },
+    {
+      "points": "再培養で陰性化を確認し持続菌血症を見逃さない。エンドトキシンはグラム陰性菌成分の測定で、グラム陽性のS. aureus評価にはならない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ],
+      "topic": "S. aureus菌血症の再培養 vs エンドトキシン"
+    }
+  ],
+  "eraConsiderations": [
+    "第113回・第114回（2019〜2020年頃）はJCS 2017ガイドライン（日本語版2018年3月）と改変Duke基準が現行であり、血液培養＋心エコーが大項目、TEE感度90％以上という骨格は現行でも変わっていない。",
+    "2023年にESCガイドラインとDuke-ISCVID基準が更新され、心臓CT・FDG PET/CTが画像大項目に加わり、典型菌リストが拡大し、血液培養の採取間隔・別穿刺要件が整理された。ただし本概念の正答（血液培養、心エコー、TEE最高感度）は旧基準でも新基準でも同じである。",
+    "第117回B-006の皮膚所見は、Roth斑が眼底所見である点が引っかけであり、Osler結節が皮膚所見として正答になる分類は2023年基準でも維持されている。",
+    "第117回C-067は共有症例文が別掲のため本ファイル単独では初発症状を確認できないが、血液培養2セットS. aureus陽性という情報だけで心エコーと再培養による陰性化確認が導ける。",
+    "第120回B-035でも、歯科治療歴・持続発熱・心雑音・結膜点状出血・有痛性指結節という古典的組み合わせから血液培養を最優先する判断は変わっていない。",
+    "画像技術の進歩で心臓CT・PET/CTの役割は増したが、通常胸部造影CTやMIBG心筋シンチグラフィが疣贅検出でTEEを上回るようにはなっていない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "JCS 2017 Guideline on Prevention and Treatment of Infective Endocarditis",
+      "url": "https://www.jstage.jst.go.jp/article/circj/83/8/83_CJ-19-0549/_html/-char/ja",
+      "publisher": "日本循環器学会 / Circulation Journal (J-STAGE)",
+      "kind": "guideline",
+      "points": "IE定義、素地と一過性菌血症、改変Duke基準（確診は大2／大1小3／小5）、血液培養3セット以上・抗菌薬前陽性率90％以上・陰性化まで再培養、TTE感度自己弁約70％人工弁約50％・TEE90％以上・特異度約90％、血管現象と免疫現象の一覧"
+    },
+    {
+      "id": "SRC2",
+      "title": "2023 ESC Guidelines for Management of Endocarditis: Key Points",
+      "url": "https://www.acc.org/Latest-in-Cardiology/ten-points-to-remember/2023/08/29/20/49/2023-esc-guidelines-for-endocarditis-esc-2023",
+      "publisher": "American College of Cardiology",
+      "kind": "guideline_summary",
+      "points": "ESC 2023の要点。TTE第一選択、TTE陰性・人工弁ではTEE、初回陰性で疑い強い場合は5〜7日以内再検、心臓CTA・FDG PET/CT・白血球SPECT/CTの位置づけ、脳・全身画像による末梢病変検索"
+    },
+    {
+      "id": "SRC3",
+      "title": "The 2023 Duke-International Society for Cardiovascular Infectious Diseases Criteria for Infective Endocarditis: Updating the Modified Duke Criteria",
+      "url": "https://academic.oup.com/cid/article/77/4/518/7151107",
+      "publisher": "Clinical Infectious Diseases / Oxford Academic",
+      "kind": "criteria",
+      "points": "2023 Duke-ISCVID基準。典型菌2セット以上・非典型菌3セット以上、Coxiella IgG 1:800超・Bartonella IgG 1:800以上、画像大項目に心臓CT・FDG PET/CT追加、素地・発熱38.0℃超・血管現象・免疫現象（Osler結節・Roth斑）の定義"
+    },
+    {
+      "id": "SRC4",
+      "title": "Table: Clinical Criteria for Infective Endocarditis According to the 2023 Duke-International Society for Cardiovascular Infectious Disease",
+      "url": "https://www.msdmanuals.com/professional/multimedia/table/clinical-criteria-for-infective-endocarditis-according-to-the-2023-duke-international-society-for-cardiovascular-infectious-disease",
+      "publisher": "MSD Manual Professional Edition",
+      "kind": "reference_table",
+      "points": "2023 Duke-ISCVID基準の大項目・小項目一覧表。血管現象（結膜出血・Janeway病変等）と免疫現象（Osler結節・Roth斑等）の分類確認"
+    },
+    {
+      "id": "SRC5",
+      "title": "Staphylococcus aureus Bloodstream Infection Treatment Guideline",
+      "url": "https://www.unmc.edu/intmed/_documents/id/asp/news/clinicpath-staph-aureus-treatment.pdf",
+      "publisher": "University of Nebraska Medical Center / Nebraska Medicine",
+      "kind": "guideline",
+      "points": "S. aureus菌血症は汚染とみなさない、心エコーを強く考慮、48〜72時間後に血液培養再採取して消失を確認、再陽性は転移性感染・IEを予測"
+    },
+    {
+      "id": "SRC6",
+      "title": "Ventricular septal defects - Complications",
+      "url": "https://bestpractice.bmj.com/topics/en-gb/1100/complications",
+      "publisher": "BMJ Best Practice",
+      "kind": "reference",
+      "points": "VSDの高速血流によりIEリスクが一般人口より高く、血行動態的に有意でない小さな欠損でもIEを起こしうる。発熱と末梢塞栓所見に注意し、抗菌薬前に血液培養3セット"
+    },
+    {
+      "id": "SRC7",
+      "title": "Measles (Rubeola) Clinical Diagnosis Fact Sheet",
+      "url": "https://www.cdc.gov/measles/media/pdfs/2024/08/measles-clinical-diagnosis-fs.pdf",
+      "publisher": "Centers for Disease Control and Prevention",
+      "kind": "official",
+      "points": "麻疹の前駆症状（発熱・咳・鼻汁・結膜炎）、Koplik斑は症状開始2〜3日後に口腔内に現れる小白斑、発疹はその後"
+    },
+    {
+      "id": "SRC8",
+      "title": "Signs and Symptoms of Untreated Lyme Disease",
+      "url": "https://www.cdc.gov/lyme/signs-symptoms/index.html",
+      "publisher": "Centers for Disease Control and Prevention",
+      "kind": "official",
+      "points": "遊走性紅斑は感染者の約70〜80％、マダニ咬傷後3〜30日（平均約7日）に出現し数日かけて拡大、中心が抜けて標的状になることがある"
+    },
+    {
+      "id": "SRC9",
+      "title": "Role of multimodality imaging in infective endocarditis: A comparison of the major society guidelines in the United States and Europe",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S1050173824000355",
+      "publisher": "Trends in Cardiovascular Medicine / ScienceDirect",
+      "kind": "review",
+      "points": "IEの多モダリティ画像。心エコーが第一選択、心臓CTとFDG PET/CTの役割拡大、TTE感度と人工弁・デバイス例での低下"
+    },
+    {
+      "id": "SRC10",
+      "title": "亀田感染症ガイドライン 感染性心内膜炎",
+      "url": "http://medical.kameda.com/general/medical/assets/08.pdf",
+      "publisher": "亀田総合病院 感染症内科",
+      "kind": "hospital_guideline",
+      "points": "発熱・心雑音、結膜・口腔粘膜出血斑、Roth斑、Osler結節、Janeway病変への注意、抗菌薬前血液培養、TTE感度60〜80％・TEE感度特異度とも90％前後という旧来の目安"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

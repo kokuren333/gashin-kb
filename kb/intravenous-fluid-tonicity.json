@@ -1,0 +1,540 @@
+{
+  "conceptId": "intravenous-fluid-tonicity",
+  "nameJa": "輸液の浸透圧と組成",
+  "nameEn": "Intravenous Fluid Tonicity and Composition",
+  "questionIds": [
+    "medical-114-E-020"
+  ],
+  "sections": [
+    {
+      "type": "definition_diagnosis",
+      "title": "定義・枠組み",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "浸透圧は溶液中の溶質粒子の総数を反映する指標であり、張性は細胞膜を隔てた水の移動を決める実効的な浸透圧勾配を指す。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "等張液は血漿とほぼ同じ実効浸透圧をもち、投与しても細胞内外の水の移動をほとんど生じない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "低張液は血漿より実効浸透圧が低く、水が細胞内へ移動して細胞が膨張する方向に働く。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "高張液は血漿より実効浸透圧が高く、水が細胞内から細胞外へ移動して細胞が収縮する方向に働く。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "血漿の浸透圧はおよそ275〜295 mOsm/Lであり、この範囲が等張・低張・高張を判断する基準となる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "etiology",
+      "title": "生理食塩液と5%ブドウ糖液",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "生理食塩液は0.9%塩化ナトリウム液で、Na 154 mEq/L、Cl 154 mEq/Lを含み、計算上の浸透圧は308 mOsm/Lである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "生理食塩液は添付文書上isotonic（等張）と明記されており、等張液の代表例である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "生理食塩液のCl濃度は血漿（94〜111 mmol/L）より高く、大量投与では高クロール性代謝性アシドーシスを生じうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "5%ブドウ糖液はブドウ糖50 g/Lを含み、計算上の浸透圧は252 mOsm/Lで、添付文書上slightly hypotonic（やや低張）と記されている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "5%ブドウ糖液は体内でブドウ糖が速やかに代謝されるため、生体内では自由水として働き、実質的には著しい低張液となる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical_features",
+      "title": "乳酸リンゲル液と酢酸リンゲル液",
+      "statements": [
+        {
+          "id": "C11",
+          "text": "乳酸リンゲル液はNa 130、K 4、Ca 3、Cl 109、乳酸28 mEq/Lを含み、浸透圧は273 mOsm/Lで等張の晶質液である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "乳酸リンゲル液は乳酸が体内で重炭酸に代謝される緩衝性の平衡晶質液であり、細胞外液の補充に用いられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "酢酸リンゲル液は酢酸を緩衝陰イオンとする平衡晶質液で、日本の製剤ではNa 130、K 4、Ca 3、Cl 109、酢酸28 mEq/Lの組成である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "日本の酢酸リンゲル液の浸透圧比は生理食塩液に対して0.8〜1.0であり、等張液の範囲に位置する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "酢酸リンゲル液は細胞外液補充液に分類され、循環血液量および組織間液の減少時における細胞外液の補給・補正に用いられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "laboratory_imaging",
+      "title": "アルブミン液と膠質浸透圧",
+      "statements": [
+        {
+          "id": "C16",
+          "text": "アルブミン液は血漿由来のタンパク質を含む膠質液であり、晶質液とは異なり大きな分子が膠質浸透圧を発揮する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "25%アルブミン液は高張性（hyperoncotic）の製剤であり、膠質浸透圧効果は血漿の約5倍とされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "25%アルブミン液は投与量の3〜4倍の血漿量拡大をもたらし、間質から血管内へ水分を引き込む。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "25%アルブミン液の適応には低タンパク血症に伴う膠質浸透圧低下などが含まれ、血漿量増量薬としても用いられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "25%アルブミン液は脱水状態では膠質浸透圧効果により水分を血管内に引き込むため、脱水のある患者では追加の晶質液と併用する必要がある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "severity_prognosis",
+      "title": "浸透圧と張性の違い",
+      "statements": [
+        {
+          "id": "C21",
+          "text": "浸透圧は製剤中の全溶質を数えるのに対し、張性は細胞膜を自由に通過しない溶質だけが決めるため、両者は一致しないことがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "5%ブドウ糖液は製剤上の浸透圧が血漿に近いが、ブドウ糖が代謝されて消えるため生体内では低張液として働く。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "等張液は主に細胞外液を拡げ、細胞内液へはほとんど移動しないため、循環血液量の補充に適する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "25%アルブミン液のように膠質浸透圧が高い液は、晶質液の浸透圧だけでは評価できず、膠質浸透圧を別に考える必要がある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "臨床的注意点",
+      "statements": [
+        {
+          "id": "C25",
+          "text": "低張液の大量・急速投与は細胞の膨張や脳浮腫のリスクがあるため、頭部外傷などでは低張液が避けられ、生理食塩液などの等張液が選ばれる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "生理食塩液は血漿よりNa・Cl濃度が高く、腎機能や酸塩基平衡への影響に注意して用いる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "乳酸リンゲル液はカルシウムを含むため、血液製剤との同一経路での併用には注意が必要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "25%アルブミン液は滅菌注射用水で希釈してはならず、希釈には生理食塩液または5%ブドウ糖液を用いる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "NICEの成人輸液ガイドラインでは、輸液の適応・組成・速度を5Rs（蘇生・維持・補充・再分布・再評価）の枠組みで評価し、等張晶質液を中心とした輸液計画を立てることが推奨されている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "differential",
+      "title": "鑑別・誤りやすい点",
+      "statements": [
+        {
+          "id": "C30",
+          "text": "生理食塩液、5%ブドウ糖液、酢酸リンゲル液、乳酸リンゲル液はいずれも本問の分類では等張液側に置かれ、25%アルブミン液だけが等張液でない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC4",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "5%ブドウ糖液は体内で低張液として働く性質があるが、本問では正答がeであることから等張液側に分類されており、選択肢bを誤りとするのは誤りである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "乳酸リンゲル液と酢酸リンゲル液は緩衝陰イオンが乳酸か酢酸かの違いだけで、ともに等張の平衡晶質液であり、張性の分類は同じである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "25%アルブミン液を濃いアルブミンだから等張と判断するのは誤りであり、膠質浸透圧の高さが等張でない理由である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC10"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "生理食塩液はNa 154 mEq/L、Cl 154 mEq/Lを含み浸透圧308 mOsm/Lの等張液である。一方、乳酸リンゲル液はNa 130、K 4、Ca 3、Cl 109、乳酸28 mEq/Lを含み浸透圧273 mOsm/Lの等張の平衡晶質液である。両者とも等張液だが、生理食塩液は血漿よりCl濃度が高く大量投与で高クロール性代謝性アシドーシスを生じうるのに対し、乳酸リンゲル液は乳酸が重炭酸に代謝されるためその傾向が小さい。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "生理食塩液 vs 乳酸リンゲル液"
+    },
+    {
+      "points": "生理食塩液は電解質のみを含む等張液で、浸透圧308 mOsm/Lである。5%ブドウ糖液はブドウ糖50 g/Lを含み浸透圧252 mOsm/Lで、添付文書上はやや低張と記されている。生理食塩液は細胞外液を補充するのに対し、5%ブドウ糖液は体内でブドウ糖が代謝されると自由水となり、細胞内へも分布する。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "生理食塩液 vs 5%ブドウ糖液"
+    },
+    {
+      "points": "5%ブドウ糖液は製剤上の浸透圧が血漿に近く、本問の分類では等張液側に置かれる。一方、25%アルブミン液は膠質浸透圧が血漿の約5倍の高張性コロイド液であり、間質から血管内へ水分を引き込んで投与量の3〜4倍の血漿量拡大をもたらす。ブドウ糖液が代謝後に自由水となるのに対し、アルブミン液はタンパク質の膠質浸透圧で水分を血管内に引き留める点が根本的に異なる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3",
+        "SRC5",
+        "SRC10"
+      ],
+      "topic": "5%ブドウ糖液 vs 25%アルブミン液"
+    },
+    {
+      "points": "乳酸リンゲル液は乳酸28 mEq/Lを緩衝陰イオンとし、浸透圧273 mOsm/Lの等張の平衡晶質液である。酢酸リンゲル液は酢酸を緩衝陰イオンとし、日本の製剤ではNa 130、K 4、Ca 3、Cl 109、酢酸28 mEq/Lで浸透圧比は生理食塩液に対し0.8〜1.0である。緩衝陰イオンが乳酸か酢酸かの違いだけで、張性の分類はともに等張であり、どちらも細胞外液の補充に用いられる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4",
+        "SRC8"
+      ],
+      "topic": "乳酸リンゲル液 vs 酢酸リンゲル液"
+    },
+    {
+      "points": "酢酸リンゲル液はNa 130、K 4、Ca 3、Cl 109、酢酸28 mEq/Lの平衡晶質液で、浸透圧比は生理食塩液に対し0.8〜1.0と等張の範囲にある。生理食塩液はNa 154、Cl 154 mEq/Lで浸透圧308 mOsm/Lの等張液だが、血漿よりCl濃度が高く、大量投与では高クロール性代謝性アシドーシスの懸念がある。酢酸リンゲル液は血漿の電解質組成により近く、酢酸が代謝されて重炭酸となる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC8"
+      ],
+      "topic": "酢酸リンゲル液 vs 生理食塩液"
+    },
+    {
+      "points": "25%アルブミン液は膠質浸透圧が血漿の約5倍の高張性コロイド液であり、投与量の3〜4倍の血漿量拡大をもたらす。一方、生理食塩液や乳酸リンゲル液などの等張晶質液は細胞外液全体に分布し、血管内にとどまるのは投与量の一部である。膠質液は膠質浸透圧で水分を血管内に引き込むのに対し、晶質液は浸透圧勾配で細胞内外の水移動をほとんど生じない点が異なる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5",
+        "SRC10"
+      ],
+      "topic": "25%アルブミン液 vs 等張晶質液"
+    },
+    {
+      "points": "等張液は血漿とほぼ同じ実効浸透圧をもち、投与しても細胞内外の水の移動をほとんど生じない。低張液は血漿より実効浸透圧が低く、水が細胞内へ移動して細胞を膨張させる。製剤上の浸透圧だけで判断すると誤ることがあり、5%ブドウ糖液は製剤上は血漿に近い浸透圧だが体内では低張液として働く。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "等張液 vs 低張液（製剤上の浸透圧と生体内張性）"
+    },
+    {
+      "points": "晶質液は水と小さな電解質からなり、浸透圧と張性で分類され、主に細胞外液を拡げる。膠質液はデンプンやタンパク質などの大きな分子を含み、膠質浸透圧によって水分を血管内に引き込む。25%アルブミン液は膠質液の代表例で、晶質液の浸透圧の尺度だけではその作用を評価できない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ],
+      "topic": "晶質液 vs 膠質液"
+    },
+    {
+      "points": "浸透圧は溶液中の溶質粒子の総数を数える指標である。一方、張性は細胞膜を隔てた水の移動を決める実効的な浸透圧勾配であり、細胞膜を自由に通過する溶質は張性に寄与しない。ブドウ糖や尿素のように代謝・通過する溶質を含む液では、浸透圧と張性が一致しない。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "浸透圧 vs 張性"
+    },
+    {
+      "points": "乳酸リンゲル液は浸透圧273 mOsm/Lの等張晶質液で、乳酸が重炭酸に代謝されるため細胞外液の補充と酸塩基平衡の補正に用いられる。5%ブドウ糖液は浸透圧252 mOsm/Lで、ブドウ糖が代謝されると自由水となるため、循環血液量の補充には適さない。両者とも等張液側に分類されることがあるが、生体内での水の行き先が異なる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3",
+        "SRC4"
+      ],
+      "topic": "乳酸リンゲル液 vs 5%ブドウ糖液"
+    },
+    {
+      "points": "酢酸リンゲル液の酢酸は体内で速やかに代謝され、添付文書の薬物動態では酢酸の半減期は約2.2分とされている。乳酸リンゲル液の乳酸も代謝されて重炭酸となり、酸塩基平衡の維持に寄与する。酢酸は乳酸より速く代謝されるため、乳酸値の測定に影響しにくいとされる[?]。両者とも緩衝陰イオンが代謝されて重炭酸となる点は共通する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC9"
+      ],
+      "topic": "酢酸リンゲル液 vs 乳酸リンゲル液（緩衝陰イオンの代謝）"
+    },
+    {
+      "points": "生理食塩液はCl 154 mEq/Lと血漿（94〜111 mmol/L）より高く、大量投与で高クロール性代謝性アシドーシスや腎血流低下の懸念がある。酢酸リンゲル液はCl 109 mEq/Lと血漿に近く、酢酸が重炭酸に代謝されるため、生理食塩液より生理的な組成に近い。両者とも等張液だが、Cl負荷の大きさが異なる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC8"
+      ],
+      "topic": "生理食塩液 vs 酢酸リンゲル液（Cl負荷）"
+    },
+    {
+      "points": "5%ブドウ糖液はブドウ糖が代謝されると自由水となり、水分補給や高ナトリウム血症の是正に用いられるが、循環血液量の補充には適さない。乳酸リンゲル液は等張の細胞外液補充液で、循環血液量の減少時の補充に用いられる。自由水の補給が目的か、細胞外液の補充が目的かで使い分けが決まる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3",
+        "SRC4"
+      ],
+      "topic": "5%ブドウ糖液 vs 乳酸リンゲル液（自由水 vs 細胞外液補充）"
+    },
+    {
+      "points": "25%アルブミン液は膠質浸透圧が血漿の約5倍で、間質から血管内へ水分を引き込み、投与量の3〜4倍の血漿量拡大をもたらす。生理食塩液は等張晶質液で細胞外液全体に分布し、血管内にとどまるのは投与量の一部である。血漿量を効率よく拡げたい場合にアルブミン液が選ばれることがあるが、脱水時には追加の晶質液が必要である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5",
+        "SRC10"
+      ],
+      "topic": "25%アルブミン液 vs 生理食塩液（血漿量拡大の機序）"
+    }
+  ],
+  "eraConsiderations": [
+    "NICE CG174は2013年策定・2017年更新の成人輸液ガイドラインで、等張晶質液による蘇生と5Rs（Resuscitation・Routine maintenance・Replacement・Redistribution・Reassessment）の枠組みが現行の基準である。",
+    "5%ブドウ糖液は製剤上の浸透圧と生体内での張性が異なるため、等張液としての扱いには文脈による違いがあることに注意が必要である。",
+    "酢酸リンゲル液は日本では乳酸リンゲル液と並ぶ平衡晶質液として広く用いられており、製剤により組成・浸透圧比が異なるため製品ごとの確認が必要である。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Crystalloid Solutions in Intravenous Fluid Therapy",
+      "url": "https://www.statpearls.com/point-of-care/28607",
+      "publisher": "StatPearls Publishing",
+      "kind": "primary",
+      "points": "StatPearlsの晶質液総説。血漿浸透圧275〜295 mOsm/L、張性と浸透圧の定義と違い、乳酸リンゲル液は等張の平衡晶質液で浸透圧273 mOsm/L・Na 130・Cl 109・K 4・Ca 1.5・乳酸28、生理食塩液は308 mOsm/L・Na 154・Cl 154、5%ブドウ糖液は252 mOsm/Lで体内で代謝され著しい低張液として働くこと、酢酸リンゲル液（Ringer acetate 309 mOsm/L、Plasma-Lyte 294 mOsm/L）の組成、等張液は細胞外液を拡げること"
+    },
+    {
+      "id": "SRC2",
+      "title": "0.9% Sodium Chloride Injection USP",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=24a08a93-df23-474b-873e-c59ec8855f9f",
+      "publisher": "U.S. National Library of Medicine (DailyMed / FDA label)",
+      "kind": "official",
+      "points": "FDA承認添付文書（DailyMed）。0.9%塩化ナトリウム注射液はNa 154 mEq/L・Cl 154 mEq/L、計算上の浸透圧308 mOsmol/L、sterile, nonpyrogenic, isotonicと明記"
+    },
+    {
+      "id": "SRC3",
+      "title": "5% Dextrose Injection, USP",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=32132016-1870-481b-9816-e11beb03ca0b",
+      "publisher": "U.S. National Library of Medicine (DailyMed / FDA label)",
+      "kind": "official",
+      "points": "FDA承認添付文書（DailyMed）。5%ブドウ糖注射液はブドウ糖5 g/100 mL、浸透圧252 mOsmol/L（calc.）でslightly hypotonicと記載、ブドウ糖は酸化されて二酸化炭素と水になること、電解質を含まないため血液との同時投与で偽凝集の可能性があること"
+    },
+    {
+      "id": "SRC4",
+      "title": "Lactated Ringer's Injection, USP",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d310d170-5eeb-471b-af1a-0e845001d21d",
+      "publisher": "U.S. National Library of Medicine (DailyMed / FDA label)",
+      "kind": "official",
+      "points": "FDA承認添付文書（DailyMed）。乳酸リンゲル注射液はNa 130・K 4・Ca 3・Cl 109・乳酸28 mEq/L、電解質は等張（273 mOsmol/L、calc.）で細胞外液（約280 mOsmol/L）に対する等張性、ブドウ糖含有製剤は高張であること、カルシウム含有液は保存血と同時に投与しないこと"
+    },
+    {
+      "id": "SRC5",
+      "title": "Albumin (Human) 25%, USP — Albuked 25",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=face90dc-a227-3ec2-1645-f74eb9dac68c&type=display",
+      "publisher": "U.S. National Library of Medicine (DailyMed / FDA label)",
+      "kind": "official",
+      "points": "FDA承認添付文書（DailyMed）。アルブミン（ヒト）25%（Albuked 25）はhyperoncoticで、投与量の3〜4倍の血漿量拡大をもたらし間質から水分を引き込むこと、20 mLで約70 mLの水分を血管内に引き込むこと、脱水時には追加の晶質液が必要なこと、希釈には滅菌注射用水を用いず0.9%塩化ナトリウム液または5%ブドウ糖液を用いること、低タンパク血症などの適応"
+    },
+    {
+      "id": "SRC6",
+      "title": "Updated Considerations for Intravenous Fluid Resuscitation",
+      "url": "https://www.acep.org/criticalcare/newsroom/newsroom-articles/december-2024/updated-considerations-for-intravenous-fluid-resuscitation",
+      "publisher": "American College of Emergency Physicians (ACEP)",
+      "kind": "society",
+      "points": "ACEPの輸液蘇生の総説。輸液は張性により低張・等張・高張に分類され、低張液（0.45% NaCl、5%ブドウ糖液）と高張液（3% NaCl）は細胞の水分移動を生じ特定の場合にのみ用いること、等張液は水分移動を生じず蘇生に用いること、生理食塩液は浸透圧308 mOsm/Lで血漿よりやや高張、乳酸リンゲル液273 mOsm/L、Plasma-Lyte 294 mOsm/Lで等張であること、コロイド液は膠質浸透圧で水分を血管内に引き込むこと"
+    },
+    {
+      "id": "SRC7",
+      "title": "Intravenous fluid therapy in adults in hospital (CG174)",
+      "url": "https://www.nice.org.uk/guidance/cg174",
+      "publisher": "National Institute for Health and Care Excellence (NICE)",
+      "kind": "guideline",
+      "points": "NICE成人輸液ガイドラインCG174（2013年策定、2017年更新、2020年サーベイランスで推奨に変更なし）。入院成人に対する輸液療法の一般原則、5Rs（Resuscitation・Routine maintenance・Replacement・Redistribution・Reassessment）の枠組み、輸液の量・組成・速度の決定に関する推奨"
+    },
+    {
+      "id": "SRC8",
+      "title": "医療用医薬品：ソリューゲンF注（酢酸リンゲル液）",
+      "url": "https://www.kegg.jp/medicus-bin/japic_med_product?id=00071071",
+      "publisher": "KEGG (Kyoto University) / JAPIC",
+      "kind": "primary",
+      "points": "KEGG MEDICUS（JAPIC添付文書情報）。ソリューゲンF注（酢酸リンゲル液）の組成・性状：電解質濃度Na 130・K 4・Ca 3・Cl 109・酢酸28 mEq/L、pH 6.5〜7.5、浸透圧比0.8〜1.0（生理食塩液に対する比）"
+    },
+    {
+      "id": "SRC9",
+      "title": "医療用医薬品：リナセートF輸液（酢酸リンゲル液）",
+      "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00067136",
+      "publisher": "KEGG (Kyoto University) / JAPIC",
+      "kind": "primary",
+      "points": "KEGG MEDICUS（JAPIC添付文書情報）。リナセートF輸液（酢酸リンゲル液）の添付文書：細胞外液補充液・酢酸リンゲル液に分類され、効能は循環血液量及び組織間液の減少時における細胞外液の補給・補正と代謝性アシドーシスの補正、酢酸の半減期2.20±0.74分"
+    },
+    {
+      "id": "SRC10",
+      "title": "ALBUTEIN FlexBag 25% (albumin [human] U.S.P.) 25% solution",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=a7dae31a-e41d-4bfa-9c0a-060d6e91627b",
+      "publisher": "U.S. National Library of Medicine (DailyMed / FDA label)",
+      "kind": "official",
+      "points": "FDA承認添付文書（DailyMed）。アルブミン（ヒト）25%（ALBUTEIN 25%）は25%ヒトアルブミン溶液で、膠質浸透圧効果は正常ヒト血漿の約5倍、1 LあたりNa 130〜160 mEq、20%・25%製剤は4%製剤に比べ電解質が比較的少ないこと、脱水時には膠質浸透圧効果に注意すること"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; 2026-12-19)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

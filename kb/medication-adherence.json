@@ -1,0 +1,205 @@
+{
+  "conceptId": "medication-adherence",
+  "nameJa": "服薬アドヒアランス",
+  "nameEn": "Medication Adherence",
+  "questionIds": [
+    "medical-117-E-021"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義と基本概念",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "服薬アドヒアランスとは、患者の服薬行動が、医療者と患者が合意した治療上の推奨にどの程度一致しているかを表す概念である。患者を受動的に指示へ従わせるコンプライアンスとは異なり、患者の合意と医療者との協働を重視する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "アドヒアランスは、患者個人だけでなく、治療内容、疾患、医療者・医療システム、社会経済的要因など複数の因子に影響されるため、患者を責めるのではなく、原因を確認して支援する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "評価と患者理解の確認",
+      "statements": [
+        {
+          "id": "C3",
+          "text": "服薬状況を評価する目的は患者を監視することではなく、追加の情報提供や支援が必要かを把握することである。服薬状況は、処方・調剤・薬剤レビューの機会に、非難しない方法で確認する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "医療者は処方前および薬剤レビュー時に、患者が薬について何を知り、どのように考え、どの程度理解しているかを確認する。患者が治療内容を理解しているかを確認することは、アドヒアランス支援として適切である。なお、NICE CG76は18歳以上の成人に対するガイダンスであり、この推奨を小児へ直接適用する根拠にはならない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "アドヒアランスを向上させる支援",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "服薬支援では、疾患・治療の目的、薬の利益、重要な副作用とその際の対応、使用方法、飲み忘れ時の対応などを患者に分かりやすく説明し、説明後に理解を確認する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "副作用への懸念は服薬行動に影響するため、副作用の説明を省略せず、利益・副作用・長期的影響を患者と話し合い、必要に応じて治療方針を検討する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "飲み忘れなどの非アドヒアランスを尋ねる際は、責める表現を避け、患者が実際の服薬状況を話しやすいようにする。叱責は適切なアドヒアランス支援ではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "服薬回数や服薬レジメンの簡素化は、実際に存在する服薬上の実務的問題に対して、患者ごとに検討される支援策である。内服回数を可能な限り分割することは、一般的なアドヒアランス向上策ではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "処方日数を長くすることは、すべての患者に一律に行うアドヒアランス向上策ではない。NICE CG76は処方日数の延長そのものを具体的に推奨しておらず、処方・治療レジメンの変更は、患者の困難、治療の安全性、必要なフォローアップなどを踏まえ、疾患・薬剤別の根拠と患者個別の状況に基づいて判断する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "アドヒアランスを改善する単一の介入が全患者・全疾患・全状況に有効とはいえず、意図的な非服薬か、記憶・費用・服用方法などの実務的問題による非服薬かを確認し、患者の問題に合わせて介入する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "意思決定能力があり、利益・リスクなど必要な情報を受けて informed decision を行った患者が、医療者の意見に反して薬を開始しない、または中止することを選んだ場合、その患者には服薬しないことを決める権利があり、その意思を尊重する。ただし、患者の決定と提供した情報は、健康上の不利益が懸念される場合に記録する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "a. 処方日数を長くする",
+      "points": "処方日数の延長は、すべての患者に一律に推奨される方法ではない。NICE CG76は処方日数延長を具体的に推奨していないため、患者ごとの障壁、薬剤・疾患別の安全性、必要なフォローアップを踏まえて個別に判断する。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "b. 薬の飲み忘れを叱責する",
+      "points": "非アドヒアランスは非難せずに確認する。患者を責める姿勢は、服薬状況や障壁を把握し、支援につなげる方法と対立する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "c. 副作用の説明を省略する",
+      "points": "副作用への懸念は服薬行動に影響するため、副作用やその際の対応を説明し、治療の利益・副作用・長期的影響を患者と話し合う。説明の省略は適切でない。",
+      "sourceIds": [
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "d. 内服回数を可能な限り分割する",
+      "points": "実務的な服薬困難がある場合には、服薬レジメンの簡素化を検討する。内服回数を増やす方向の分割は、一般的なアドヒアランス向上策ではない。",
+      "sourceIds": [
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "e. 疾病や治療についての患者の理解を確認する",
+      "points": "患者が疾患・治療・薬について何を知り、どう考え、どの程度理解しているかを確認することは、患者参加とアドヒアランス支援の基本であり、適切な行動である。なお、NICE CG76の対象は18歳以上の成人である。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第117回医師国家試験は2023年頃の出題であり、正答eを選び、a〜dを除外するための基本的な患者参加・理解確認・非難しない評価という整理は、当時のNICE CG76の推奨と整合する。",
+    "第111〜120回（2017〜2026年頃）の全期間について、各回の出題時点の診療ガイドラインを個別に照合した記録はなく、期間全体で基本方針が不変だったとは断定しない。",
+    "NICE CG76は2009年1月28日に公表され、NICEの2019年サーベイランスでは更新しない判断とされ、推奨と基礎原則はなお有効と評価された。2026年12月11日に確認した公式ページでも、18歳以上を対象とし、患者参加、意思決定能力のある患者の選択の尊重、理解確認、非審判的評価、個別化支援を掲載している。",
+    "NICE CG76は成人の一般的な服薬アドヒアランス支援に関するガイダンスであり、特定疾患・薬剤の処方日数、用量、禁忌、治療適応を示す資料ではない。処方日数延長や治療変更の安全性・フォローアップ条件は、疾患・薬剤別の最新ガイドラインで別途確認する必要がある。",
+    "WHOの基礎報告は2003年の『Adherence to long-term therapies』であり、コンプライアンスからアドヒアランスへの概念転換、患者支援、個別化を示した基盤資料である。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Adherence to long-term therapies: evidence for action",
+      "url": "https://iris.who.int/items/bf8058c0-03b2-4b47-838f-5534849927fb",
+      "publisher": "World Health Organization",
+      "kind": "official",
+      "points": "アドヒアランスの定義、コンプライアンスとの違い、患者との合意・協働、患者を責めずに支援すること、複数要因と個別化された介入を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Medicines adherence: involving patients in decisions about prescribed medicines and supporting adherence (CG76) — Recommendations",
+      "url": "https://www.nice.org.uk/guidance/cg76/chapter/Recommendations",
+      "publisher": "National Institute for Health and Care Excellence",
+      "kind": "guideline",
+      "points": "患者の知識・信念・理解の確認、治療内容と副作用の説明、理解の確認、非難しない服薬評価、個別化した支援、服薬レジメンの簡素化、患者との共同意思決定、意思決定能力があり必要な情報を受けた患者が服薬しない選択をする権利を支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Medicines adherence: involving patients in decisions about prescribed medicines and supporting adherence (CG76) — Overview",
+      "url": "https://www.nice.org.uk/guidance/cg76",
+      "publisher": "National Institute for Health and Care Excellence",
+      "kind": "guideline",
+      "points": "CG76は18歳以上の人を対象とすること、患者を意思決定に参加させ、薬を使用する決定を informed choice とすることを明記する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "2019 surveillance of medicines adherence (NICE guideline CG76) and medicines optimisation (NICE guideline NG5) — Surveillance decision",
+      "url": "https://www.nice.org.uk/guidance/cg76/resources/2019-surveillance-of-medicines-adherence-nice-guideline-cg76-and-medicines-optimisation-nice-guideline-ng5-6723926605/chapter/Surveillance-decision",
+      "publisher": "National Institute for Health and Care Excellence",
+      "kind": "guideline_surveillance",
+      "points": "2019年のサーベイランスでCG76を更新しないと判断し、推奨とその基礎原則はなお有効と評価した。推奨は医療全体に broadly applicable な一般原則で、特定疾患の介入を扱わないことも記載する。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（公開一次情報をシェルで取得・内容確認済み。人間による十分な検証は未実施）"
+}

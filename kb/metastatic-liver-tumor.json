@@ -1,0 +1,549 @@
+{
+  "conceptId": "metastatic-liver-tumor",
+  "nameJa": "転移性肝腫瘍",
+  "nameEn": "Metastatic liver tumor",
+  "questionIds": [
+    "medical-112-F-002",
+    "medical-113-A-016"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "転移性肝腫瘍は、肝臓以外の臓器に発生した悪性腫瘍が血行性・リンパ行性などにより肝臓に転移し、肝内に腫瘤を形成したものである。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "転移性肝腫瘍は原発性肝癌（肝細胞癌・肝内胆管癌）とは異なる疾患概念であり、治療方針は肝臓ではなく原発巣の種類に準じて決定される。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "肝転移は遠隔転移（M1）に分類され、原則としてStage IVに相当する。胃癌においても肝転移があればM1とされ、根治を目指した手術の適応外とされている。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態生理",
+      "statements": [
+        {
+          "id": "C4",
+          "text": "消化管・膵臓・脾臓からの静脈血は門脈を経て肝臓に流入するため、肝臓は消化器癌の血行性転移が最も起こりやすい臓器である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "大腸癌は門脈を介して肝臓へ、さらに肺へと段階的に転移が広がることが比較的多く、肝臓や肺にとどまっている段階で切除すれば根治をめざせる場合がある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "転移性肝腫瘍の多くは腺癌であり、肝内の腫瘍細胞は原発巣の組織型と生物学的性質を保つ。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "大腸癌以外の消化器癌では、画像上は単発の肝転移に見えても、すでに微小な転移が肝内や全身に広がっていることが多く、肝切除の効果は限られる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "疫学",
+      "statements": [
+        {
+          "id": "C8",
+          "text": "大腸癌患者の約20〜25%が経過中に肝転移を発症し、そのうち約15〜25%は診断時にすでに肝転移を認める同時性転移である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "集団ベースの検討では、大腸癌患者の17.7%に同時性転移を認め、Stage I〜IIIで切除された患者の19.6%に異時性転移が発生した。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "大腸癌患者の約半数が経過中のいずれかの時点で肝転移を発症するとされる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "肝臓は全ての癌転移の約25%を占める好発部位であり、転移性肝腫瘍は原発性肝腫瘍よりも発生頻度が高い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症状",
+      "statements": [
+        {
+          "id": "C12",
+          "text": "肝転移は初期には無症状のことが多く、術後フォローアップの画像検査や腫瘍マーカーの上昇で発見されることが多い。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "病変が大きくなると右季肋部痛、腹部膨満感、肝腫大、黄疸、体重減少、食欲不振などが生じうる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "血液検査ではALPやγ-GTPの上昇がみられることがあり、肝内胆管の圧排や胆汁うっ滞を反映する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断",
+      "statements": [
+        {
+          "id": "C15",
+          "text": "造影CTは全身の病期診断の基本となる検査であり、肝転移の検出にはGd-EOB-DTPA造影MRIが造影CTより感度が高いとされる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "FDG-PET/CTは肝外病変の検索に有用であるが、肝転移そのものの診断と治療方針決定のための根拠は十分ではないとされている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "CEAは大腸癌肝転移のフォローアップと再発検出に有用な腫瘍マーカーであり、上昇は再発・転移を示唆する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "CA19-9高値は大腸癌肝転移切除後の予後不良因子の一つとして報告されており、日本肝胆膵外科学会の予後予測ノモグラムにも組み込まれている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C19",
+          "text": "根治切除可能な大腸癌肝転移には肝切除が推奨され、治癒が期待できる唯一の治療である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "大腸癌肝転移に対する肝切除の適応基準は、耐術可能であること、原発巣が制御されているか制御可能であること、肝転移巣を遺残なく切除可能であること、肝外転移がないか制御可能であること、十分な残肝機能があることの5項目である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "肝切除の可否は転移の個数だけでは決まらず、R0切除の可否と予測残肝容量・残肝機能を総合的に評価して判定する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "切除不能な大腸癌肝転移の標準治療は全身薬物療法であり、フッ化ピリミジンとオキサリプラチンまたはイリノテカンの併用に、RAS・BRAF・MMRなどの分子検査に基づく分子標的薬を組み合わせる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "切除不能であった大腸癌肝転移が全身薬物療法により縮小して切除可能となれば、肝切除を検討する。これをコンバージョン手術という。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "切除可能な大腸癌肝転移に対する周術期化学療法は無増悪生存期間を改善するが、全生存期間の改善は示されていない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "大腸癌肝転移の肝切除後の再発率は50〜70%と高く、残肝再発に対しても肝切除の適応基準に照らして再肝切除が考慮され、再肝切除後の5年生存率は21〜52%と報告されている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "熱凝固療法（ラジオ波・マイクロ波焼灼療法）は肝切除と組み合わせて考慮できるが、切除と比較して局所再発が明らかに多いため第一選択としないことが推奨されている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "肝動脈注入療法は一部の専門施設で行われる治療であるが、切除不能大腸癌肝転移の標準治療ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "転移性疾患は一般に臓器移植の禁忌とされており、転移性肝腫瘍に対する肝移植は原則として適応外である。神経内分泌腫瘍の肝転移のみが移植の許容される適応とされている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC9",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "大腸癌肝転移に対する肝移植は、厳格な選択基準のもとでの臨床試験（SECA試験）でのみ検討されており、標準治療ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "切除不能・再発大腸癌では全身状態（PS）が保たれていれば全身薬物療法を行い、PSが不良な場合や有効な薬物療法が残っていない場合は症状緩和を中心とした治療が勧められる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prognosis",
+      "title": "予後",
+      "statements": [
+        {
+          "id": "C31",
+          "text": "大腸癌肝転移の肝切除後の5年生存率は35〜58%であり、本邦の多施設集計では肝切除585例の3年生存率52.8%、5年生存率39.2%であった。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "切除不能な大腸癌肝転移の5年生存率は5%未満であり、無治療の場合はさらに予後不良である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "大腸癌肝転移切除後の予後不良因子として、肝転移個数、腫瘍径、原発巣のリンパ節転移陽性、無病期間12か月未満、CEA高値などが報告されている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C34",
+          "text": "食道癌・胃癌・胆嚢癌・膵癌の肝転移は肝切除の適応となることが少なく、全身薬物療法が中心となり予後は不良である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC8"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "肝細胞癌は肝臓自体から発生し、背景に慢性肝疾患・肝硬変を伴うことが多い。転移性肝腫瘍は他臓器癌の肝転移であり、背景肝は正常なことが多く、治療方針は原発巣に準じる。画像上は肝細胞癌が動脈相で濃染する多血性腫瘍であるのに対し、大腸癌肝転移は乏血性で辺縁が造影されることが多い。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "原発性肝癌（肝細胞癌）と転移性肝腫瘍"
+    },
+    {
+      "points": "大腸癌肝転移は肝臓に限局しやすく、切除可能なら肝切除が標準治療で5年生存率35〜58%と良好である。胃癌肝転移は両葉多発や腹膜播種・肝外転移を伴うことが多く、原則として化学療法が中心であり、転移個数が少数で他の非治癒因子がない場合にのみ外科的切除を含む集学的治療が提案され得る。",
+      "sourceIds": [
+        "SRC1",
+        "SRC8"
+      ],
+      "topic": "大腸癌肝転移と胃癌肝転移"
+    },
+    {
+      "points": "膵癌は消化器癌の中でも最も予後が悪い癌の一つであり、肝転移は全身病として化学療法が中心で、肝切除の適応は原則ない。大腸癌肝転移では切除により根治が期待できる点が大きく異なる。",
+      "sourceIds": [
+        "SRC5"
+      ],
+      "topic": "大腸癌肝転移と膵癌肝転移"
+    },
+    {
+      "points": "胆嚢癌は胆嚢壁が薄く肝臓に隣接するため、直接浸潤やリンパ節転移・腹膜播種をきたしやすく、もともと予後の悪い癌である。術後の肝転移再発は全身病として化学療法が中心となり、肝切除の適応は原則ない。",
+      "sourceIds": [
+        "SRC5"
+      ],
+      "topic": "大腸癌肝転移と胆嚢癌肝転移"
+    },
+    {
+      "points": "食道癌は早期からリンパ節転移や血行性転移をきたしやすく、肝転移は全身病として扱われ、原則として肝切除の適応はない。免疫チェックポイント阻害薬を含む全身薬物療法が中心で予後は不良である。",
+      "sourceIds": [
+        "SRC5"
+      ],
+      "topic": "大腸癌肝転移と食道癌肝転移"
+    },
+    {
+      "points": "同時性肝転移は原発巣の診断時にすでに認められる転移であり、原発巣切除と肝切除の順序（同時切除・異時切除・liver-first）が検討される。異時性肝転移は原発巣切除後のフォローアップ中に発見される再発であり、原発巣はすでに制御されているため、切除可能であれば肝切除が検討される。無病期間12か月未満は予後不良因子とされる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ],
+      "topic": "同時性肝転移と異時性肝転移"
+    },
+    {
+      "points": "切除可能な大腸癌肝転移では肝切除が推奨され、切除後の5年生存率は35〜58%である。全身化学療法のみでは5年生存率は10%前後にとどまるとされ、根治は期待しにくい。切除後の再発率は50〜70%と高いため、周術期の薬物療法や再肝切除も含めた集学的治療が検討される。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ],
+      "topic": "肝切除と全身化学療法（切除可能な大腸癌肝転移）"
+    },
+    {
+      "points": "熱凝固療法は切除と比較して局所再発が明らかに多いため第一選択としないことが推奨されている。切除で肝実質を大きく失う場合や、切除と組み合わせて小さな病変を処理する場合に考慮される。2025年のCOLLISION試験では3cm以下の病変で熱凝固療法が切除に非劣性の見込みを示した中間解析が報告されたが、追跡期間は中央値28.9か月と短い。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ],
+      "topic": "肝切除と熱凝固療法"
+    },
+    {
+      "points": "切除可能かどうかは転移の個数だけでは決まらず、R0切除の可否、残肝容量・機能、肝外病変の制御、耐術能で判断する。切除不能と判断されても、全身薬物療法で縮小すればコンバージョン手術として切除が可能になる場合がある。切除不能のままでは全身薬物療法が標準治療となる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "切除可能な肝転移と切除不能な肝転移"
+    },
+    {
+      "points": "大腸癌肝転移の治療選択肢は肝切除、全身薬物療法、肝動注療法、熱凝固療法であり、TACEはガイドラインの治療選択肢に含まれておらず標準治療ではない。切除不能な大腸癌肝転移の標準治療は全身薬物療法である。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "TACEと全身化学療法（大腸癌肝転移）"
+    },
+    {
+      "points": "肝移植は転移性疾患では原則として禁忌であり、臓器不足の観点からも大腸癌肝転移の標準治療ではない。SECA試験では厳格な選択基準を満たす切除不能大腸癌肝転移例で5年生存率60%前後が報告されたが、再発率が高く臨床試験の段階にとどまる。切除可能な肝転移では肝切除が標準治療である。",
+      "sourceIds": [
+        "SRC7",
+        "SRC9"
+      ],
+      "topic": "肝移植と肝切除"
+    },
+    {
+      "points": "大腸癌の遠隔転移では肝転移が最も多く、次いで肺転移が多い。いずれも切除可能な場合は切除が検討され、肺切除後の5年生存率は30〜68%と報告されている。肝転移と肺転移がともに切除可能な場合は両者の切除が考慮される。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "肝転移と肺転移（大腸癌）"
+    },
+    {
+      "points": "CEAは大腸癌のフォローアップと再発検出に有用な腫瘍マーカーである。CA19-9も大腸癌で上昇しうるが、膵癌・胆道癌でも上昇し、単独での診断的特異度は低い。両者とも肝転移切除後の予後予測因子として報告されている。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ],
+      "topic": "CEAとCA19-9"
+    },
+    {
+      "points": "造影CTは全身の病期診断の基本であり、肝外病変の評価に優れる。Gd-EOB-DTPA造影MRIは肝細胞相で転移を低信号として描出し、10mm未満の小病変の検出感度が造影CTより高いとされる。FDG-PET/CTは肝外病変の検索を補うが、肝転移そのものの診断根拠は十分ではないとされている。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "造影CTとGd-EOB-DTPA造影MRI"
+    }
+  ],
+  "eraConsiderations": [
+    "大腸癌治療ガイドライン2024年版では、切除可能肝転移に対する術前化学療法は行わないことが弱く推奨され（CQ19）、肝転移巣切除後の術後補助化学療法は行うことが弱く推奨された（CQ20）。2019年版では術前・術後の化学療法が一体のCQとして扱われていたため、2024年版で推奨が分離された点に注意する。",
+    "熱凝固療法について、2019年版ガイドラインは切除と比較して局所再発が多いため第一選択としないとしていたが、2025年のCOLLISION試験（Lancet Oncology）では3cm以下の肝転移で熱凝固療法が切除に非劣性の見込みを示した中間解析が報告された。追跡期間中央値は28.9か月であり、長期成績はまだ確立していない。",
+    "ESMO転移性大腸癌ガイドラインは2023年版を基本とし、Living Guidelineとして更新が続けられており（2026年版も刊行）、分子標的薬や免疫チェックポイント阻害薬の位置づけが改訂されている。本KBの記述は2023年版に基づく。",
+    "2019年版ガイドラインに引用される本邦の肝切除成績（3年生存率52.8%、5年生存率39.2%）は2000年代前半の集計に基づくものであり、近年の全身薬物療法やコンバージョン手術の進歩を反映していない可能性がある。",
+    "コンバージョン手術や再肝切除の普及により、かつて切除不能とされた症例の一部が切除可能となっており、「切除不能」の判断は治療経過とともに見直される。",
+    "大腸癌肝転移に対する肝移植はSECA試験（2013年）以降も厳格な選択基準下の臨床試験の段階にとどまり、標準治療にはなっていない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "大腸癌治療ガイドライン2019年版",
+      "url": "https://www.jsccr.jp/guideline/2019/particular.html",
+      "publisher": "日本大腸癌研究会",
+      "kind": "guideline",
+      "points": "大腸癌肝転移の治療方針、肝切除の適応基準5項目、切除後5年生存率35〜58%（本邦集計3年52.8%・5年39.2%）、再肝切除の成績、熱凝固療法の位置づけ、肺切除の成績を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Metastatic colorectal cancer: ESMO Clinical Practice Guideline for diagnosis, treatment and follow-up (Ann Oncol 2023;34:10-32)",
+      "url": "https://doi.org/10.1016/j.annonc.2022.10.003",
+      "publisher": "European Society for Medical Oncology",
+      "kind": "guideline",
+      "points": "転移性大腸癌の診断・分子検査・病期診断、切除可能肝転移への肝切除と周術期FOLFOX、切除不能例への全身薬物療法とコンバージョン、分子標的薬・免疫療法の位置づけを支持する。 切除不能な肝限局性大腸癌肝転移に対する肝移植は、厳格な選択基準を満たす厳選された患者でのみ検討される選択肢であり、標準治療ではない。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Liver Metastasis (StatPearls)",
+      "url": "https://preview.ncbi.nlm.nih.gov/books/NBK553118/",
+      "publisher": "StatPearls Publishing / NCBI Bookshelf",
+      "kind": "review",
+      "points": "転移性肝腫瘍の定義、肝臓が転移の好発部位であること（全転移の約25%）、大腸癌における肝転移の頻度（20〜25%、同時性15〜25%）、症状・検査・管理の概要を支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Chinese guidelines for the diagnosis and comprehensive treatment of colorectal liver metastasis (2025 Edition)",
+      "url": "https://link.springer.com/article/10.1007/s44272-026-00062-6",
+      "publisher": "Chinese Society of Clinical Oncology 他",
+      "kind": "guideline",
+      "points": "大腸癌肝転移の診断・フォローアップ、切除不能例の5年生存率5%未満、完全切除例の5年生存率40〜57%、全身薬物療法と切除の位置づけを支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "大腸癌肝転移に対する治療戦略（仙台医療センター医学雑誌 Vol.11, 2021）",
+      "url": "https://nsmc.hosp.go.jp/Journal/2021-11/SMCJ2021-11-2_review02.pdf",
+      "publisher": "仙台医療センター医学雑誌",
+      "kind": "review",
+      "points": "大腸癌肝転移の疫学（全国登録で肝10.9%）、肝切除の適応基準、切除後再発率50〜70%、予後規定因子（転移個数・腫瘍径・リンパ節転移・DFI・CEA・CA19-9）、JHBPSノモグラム、熱凝固療法の位置づけを支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Incidence and management of patients with colorectal cancer and synchronous and metachronous colorectal metastases: a population-based study (BJS Open 2020)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7397359/",
+      "publisher": "BJS Open / Oxford University Press",
+      "kind": "primary",
+      "points": "集団ベースでの同時性転移17.7%、異時性転移19.6%、切除例の3年・5年生存率63%・44%（非切除例7.1%・3.3%）を支持する。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Is There a Role for Liver Transplantation in Non-Colorectal Liver Metastases? (Semin Liver Dis 2015)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4748779/",
+      "publisher": "Thieme / PMC",
+      "kind": "review",
+      "points": "転移性疾患は一般に臓器移植の禁忌であること、神経内分泌腫瘍の肝転移のみが移植の許容される適応であること、SECA試験の概要を支持する。"
+    },
+    {
+      "id": "SRC8",
+      "title": "胃癌治療ガイドライン 第6版 CQ2 肝転移があると診断された胃癌に対する治療方針は何か",
+      "url": "https://www.jgca.jp/guideline/fourth/category3-a.html",
+      "publisher": "日本胃癌学会",
+      "kind": "guideline",
+      "points": "胃癌の肝転移はM1であり根治手術の適応外であること、両葉多発・肝外転移合併が多いこと、転移個数が少数で他の非治癒因子がない場合にのみ外科的切除を含む集学的治療が提案され得ることを支持する。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Liver transplantation for unresectable colorectal metastasis: a new hope (Hepatobiliary Surg Nutr 2020)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7603917/",
+      "publisher": "AME Publishing / PMC",
+      "kind": "review",
+      "points": "切除不能大腸癌肝転移に対する肝移植はSECA-I/II試験で検討され、厳格な選択基準下で5年生存率が報告されたが、再発率が高く広く受け入れられるには至っていないことを支持する。"
+    },
+    {
+      "id": "SRC10",
+      "title": "Colorectal cancer liver metastasis: immunosuppressive microenvironment, signaling pathways, and emerging therapeutic strategies (Front Immunol 2026)",
+      "url": "https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.1855761/full",
+      "publisher": "Frontiers in Immunology",
+      "kind": "review",
+      "points": "大腸癌肝転移の疫学（20〜30%が経過中に発症、同時性15〜25%、異時性の累積発生率と発症時期の中央値17〜20か月）を支持する。"
+    },
+    {
+      "id": "SRC11",
+      "title": "Gastroenteropancreatic neuroendocrine neoplasms: ESMO Clinical Practice Guidelines for diagnosis, treatment and follow-up (Pavel et al., Ann Oncol 2020;31(7):844-860)",
+      "url": "https://doi.org/10.1016/j.annonc.2020.03.304",
+      "publisher": "European Society for Medical Oncology",
+      "kind": "guideline",
+      "points": "切除不能な神経内分泌腫瘍の肝転移に対する肝移植は、肝外病変なし・高分化型（G1/G2、Ki-67<10%）・原発巣切除済み・肝転移が肝容積の50%未満・治療に対する安定が移植検討前に少なくとも6か月・年齢60歳未満という条件を満たす厳選された患者では有効な選択肢となりうる。"
+    }
+  ],
+  "researchedBy": "Muse survey (wave43)",
+  "researchedAt": "",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

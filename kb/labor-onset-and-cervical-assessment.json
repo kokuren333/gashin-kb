@@ -1,0 +1,545 @@
+{
+  "conceptId": "labor-onset-and-cervical-assessment",
+  "nameJa": "分娩開始の判定と頸管評価",
+  "nameEn": "Labor Onset Determination and Cervical Assessment",
+  "questionIds": [
+    "medical-111-E-055",
+    "medical-112-F-055",
+    "medical-113-F-049",
+    "medical-115-C-030",
+    "medical-118-F-012"
+  ],
+  "sections": [
+    {
+      "type": "labor_onset",
+      "title": "分娩開始の判定",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "分娩開始は、規則正しく発来し胎児娩出まで続く陣痛の周期が約10分以内、または頻度が1時間に6回以上になった時点である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "陣痛周期10分以内と1時間に6回以上は、ほぼ同じ頻度を周期と回数で表した判定基準であり、どちらも分娩開始の所見になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "破水そのものは分娩開始の定義ではない。陣痛開始前に破水した場合は前期破水であり、その後に規則的な陣痛が始まった時点が分娩開始になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "産徴（おしるし）や子宮口開大の開始は分娩が近づいた所見になりうるが、それだけでは分娩開始時刻を決めない。判定の中心は規則的な陣痛である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "児頭の下降は分娩進行の評価項目であるが、単独では分娩開始の定義を満たさない。下降度は子宮口開大度と併せて進行を評価する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "不規則で胎児娩出まで持続しない子宮収縮は、分娩開始を決める陣痛とは区別する。規則性と持続性が判定に必要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "stages_and_duration",
+      "title": "分娩の各期と所要時間",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "分娩第1期は陣痛発来（分娩開始）から子宮口全開大までである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "分娩第2期は子宮口全開大から児娩出までである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "分娩第3期は児娩出から胎盤娩出までである。胎盤用手剥離で娩出した場合も、終了時点は胎盤が娩出された時刻である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "分娩時間（分娩所要時間）は分娩開始から胎盤娩出までであり、児娩出時刻で終わらない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "初産婦の分娩所要時間は一般に12〜16時間程度、経産婦は5〜6時間程度とされ、個人差が大きい。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "正常経過の経産婦では分娩第2期はおおむね30分程度までに児娩出に至り、最長でも1時間が一つの目安になる。したがって一般的所要時間は60分以下である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "初産婦の分娩第2期は約60分程度で、最長2時間が一つの目安になる。経産婦より長い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "分娩第3期はおおむね20〜30分以内に胎盤が娩出し、最長1時間が目安になる。30分は正常範囲内の所要時間である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "遷延分娩は、分娩開始後、初産婦で30時間、経産婦で15時間を経過しても児分娩に至らないものと定義される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "membrane_rupture",
+      "title": "破水の分類",
+      "statements": [
+        {
+          "id": "C16",
+          "text": "適時破水は子宮口全開大の頃、すなわち分娩第1期の終わりから第2期のはじめにかけて起こる破水である。全開大後に破水すれば適時破水に当たる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "早期破水は分娩開始後、子宮口が全開大に至る前の破水である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "前期破水は分娩開始前、すなわち陣痛開始前の破水であり、早期破水とは別に取り扱う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "破水の分類は破水した時刻そのものではなく、分娩開始および子宮口全開大との前後関係で決まる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "破水後は時間経過とともに子宮・胎児感染の危険が高まるため、破水時刻と羊水混濁の有無を確認する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "bishop_score",
+      "title": "頸管評価とBishopスコア",
+      "statements": [
+        {
+          "id": "C21",
+          "text": "Bishopスコアは子宮口開大度、展退度、児頭下降度（station）、頸管の硬さ、子宮口の位置の5項目で頸管熟化を評価する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "開大度は閉鎖0点、1〜2cmが1点、3〜4cmが2点、5〜6cmが3点である。3cm開大は2点になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "展退度は0〜30%が0点、40〜50%が1点、60〜70%が2点、80%以上が3点である。50%は1点になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "児頭下降度はstation −3が0点、−2が1点、−1〜0が2点、+1〜+2が3点である。SP−2cmは1点、SP+1cmは下降が進んだ所見である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "頸管の硬さは硬い（firm）0点、中等硬（medium）1点、軟らかい（soft）2点である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "子宮口の位置は後方0点、中間1点、前方2点である。後方であることは点数が低くなる方向の所見である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "開大3cm（2点）、展退50%（1点）、station −2（1点）、中等硬（1点）、後方（0点）の合計は5点である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "stationは児頭先進部と坐骨棘間線との位置関係で表し、坐骨棘の高さが0、上方1cmが−1、下方1cmが+1である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "position_molding_bleeding",
+      "title": "胎位・回旋・骨重積と出血量",
+      "statements": [
+        {
+          "id": "C29",
+          "text": "児背が母体の左側にある頭位は第1頭位、児背が右側にある頭位は第2頭位である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "正常分娩では児頭は屈曲して小泉門が先進し、内回旋で小泉門が母体前方へ向き、反屈して娩出され、外回旋で児頭が側方へ向くという回旋を経る。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "骨重積は産道通過時に頭蓋骨同士が重なり合う応形機能の一つである。第1頭位では左側の骨が右側の骨の下に重なり、右側が上に位置する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "分娩時の平均出血量は300mL程度で、500mL以上は異常出血と定義される。420mLは異常とはいえない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "経腟分娩で500mLを超える出血は異常として評価・対応の対象になり、1,200mLは正常範囲ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC8"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "陣痛周期10分以内 vs 1時間6回以上",
+      "points": "両者は同じ分娩開始基準の言い換えであり、片方だけが正しいのではない。周期が約10分以内、または1時間に6回以上の規則的な陣痛で開始と判断する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "破水 vs 分娩開始",
+      "points": "破水は卵膜破綻による羊水流出であり、分娩開始の定義そのものではない。陣痛前の破水は前期破水で、開始時刻はその後の規則的陣痛で決まる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "子宮口開大の開始 vs 分娩開始",
+      "points": "開大は分娩前から起こりうるため、開大の開始だけでは開始時刻を決めない。規則的陣痛の周期・頻度が基準になる。",
+      "sourceIds": [
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "児頭下降 vs 分娩開始",
+      "points": "下降は進行度評価であり、stationや開大度と併せて見る。下降していること自体は開始の定義ではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "適時破水 vs 早期破水",
+      "points": "全開大の頃の破水が適時破水、分娩開始後で全開大前の破水が早期破水である。境界は子宮口全開大である。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "早期破水 vs 前期破水",
+      "points": "早期破水は分娩開始後・全開大前、前期破水は分娩開始前である。境界は分娩開始（規則的陣痛）である。",
+      "sourceIds": [
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "分娩時間の終了：児娩出 vs 胎盤娩出",
+      "points": "分娩時間は胎盤娩出までを含む。児娩出までの時間は第3期を欠くため、分娩時間より短くなる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "第1期の開始：破水時刻 vs 陣痛発来",
+      "points": "前期破水例では破水時刻から数えると第1期が長く見えるが、第1期は陣痛発来から全開大までである。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "第3期30分 vs 遷延",
+      "points": "第3期は20〜30分以内が目安で最長1時間が目安になる。30分で胎盤が娩出すれば所要時間は30分であり、異常な遷延とはいえない。",
+      "sourceIds": [
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "経産婦第2期60分以下 vs 61分以上",
+      "points": "正常経過の経産婦では第2期はおおむね30分程度、最長1時間が目安である。一般的所要時間として61分以上を選ばない。",
+      "sourceIds": [
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "Bishopスコア：後方0点 vs 前方2点",
+      "points": "子宮口位置は後方0点・中間1点・前方2点で、後方は未熟な方向である。位置を逆に数えると合計がずれる。",
+      "sourceIds": [
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "Bishopスコア：展退50%は1点 vs 2点",
+      "points": "展退度40〜50%は1点、60〜70%で2点になる。50%を2点と数えない。",
+      "sourceIds": [
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "第1頭位 vs 第2頭位",
+      "points": "児背が母体左側なら第1頭位、右側なら第2頭位である。顔の向きは児背と反対側になる。",
+      "sourceIds": [
+        "SRC9",
+        "SRC10"
+      ]
+    },
+    {
+      "topic": "骨重積の上下：第1頭位",
+      "points": "第1頭位では左側の骨が右側の骨の下に重なる。右頭頂骨が左頭頂骨の下に入るという記述は左右が逆である。",
+      "sourceIds": [
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "出血量420mL vs 1,200mL",
+      "points": "500mL以上が異常出血の目安であるため、420mLは正常範囲、1,200mLは異常である。",
+      "sourceIds": [
+        "SRC7",
+        "SRC8"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "分娩開始を規則的陣痛の周期約10分以内または1時間6回以上とする日本産科婦人科学会用語問題委員会の定義は、第111回・第113回・第115回の出題でも前提になっている。",
+    "分娩第1期・第2期・第3期の区切り（陣痛発来→全開大→児娩出→胎盤娩出）は時代によらず安定しており、時刻計算問題の結論は変わらない。",
+    "経産婦の第2期所要時間は、古典的な目安ではおおむね30分・最長1時間とされる。無痛分娩の普及など現代の管理では許容時間が議論されるが、正常経過の一般的所要時間を問う出題では60分以下が基準になる。",
+    "出血量の異常の目安は日本では500mL以上が用いられてきた。国際的には分娩後出血の定義が累積1,000mL以上へ再定義された流れもあるが、経腟分娩で500mL超は異常として評価する点は維持されており、420mLと1,200mLの判定は変わらない。",
+    "Bishopスコアの5項目と配点は1964年の原法以来ほぼ共通である。一方、頸管熟化不良とみなす合計点の閾値は研究や施設で幅があるため、合計点の計算と閾値の解釈は分けて扱う。",
+    "早期破水・前期破水の用語は日本産科婦人科学会の定義で区別されてきた。英語のprelabor rupture of membranesは前期破水に対応し、早期破水と混同しない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "正常分娩経過の概要・正常分娩の管理（2011年）",
+      "url": "https://dl.ndl.go.jp/view/prepareDownload?itemId=info%3Andljp%2Fpid%2F10725543&contentNo=1",
+      "publisher": "日本産科婦人科学会（日産婦誌63巻12号、研修コーナー）",
+      "kind": "society",
+      "points": "陣痛の定義（周期10分以内・1時間6回以上で児娩出まで持続）、分娩開始は陣痛発来時点、第1期・第2期・第3期の定義、平均分娩所要時間、遷延分娩と第2期遷延の目安"
+    },
+    {
+      "id": "SRC2",
+      "title": "正常経腟分娩の管理（2008年）",
+      "url": "http://dl.ndl.go.jp/view/download/digidepo_10720136_po_ART0008855348.pdf?contentNo=1&",
+      "publisher": "日本産科婦人科学会（日産婦誌60巻10号）",
+      "kind": "society",
+      "points": "分娩開始の定義、産徴や開大では開始時期を決めにくいこと、第2期は初産婦約60分・経産婦30分までで最長は初産2時間・経産1時間、第3期20〜30分で最長1時間、stationの表し方、Bishopスコアによる頸管熟化評価、胎盤用手剥離"
+    },
+    {
+      "id": "SRC3",
+      "title": "木曽圏域における安全な周産期医療体制に向けて（令和7年3月）",
+      "url": "https://www.pref.nagano.lg.jp/kisoho/somu/documents/documents/02-2syusankiiryotaisei070316.pdf",
+      "publisher": "長野県健康福祉部",
+      "kind": "official",
+      "points": "分娩は陣痛で始まり胎盤等が娩出されて終了すること、陣痛間隔10分以内または1時間6回以上が分娩の始まり、初産婦12〜16時間・経産婦5〜6時間、第1〜第3期の定義と第3期20〜30分"
+    },
+    {
+      "id": "SRC4",
+      "title": "産科婦人科用語問題委員会報告（早期破水の定義に関する報告）",
+      "url": "https://dl.ndl.go.jp/view/prepareDownload?itemId=info%3Andljp%2Fpid%2F10677040&contentNo=1",
+      "publisher": "日本産科婦人科学会 産科婦人科用語問題委員会（日産婦誌34巻7号）",
+      "kind": "society",
+      "points": "早期破水は分娩開始後・子宮口全開大前の破水、前期破水は分娩開始前の破水で別に取り扱うこと、適時破水との比較"
+    },
+    {
+      "id": "SRC5",
+      "title": "破水時期の異常",
+      "url": "https://medical.jiji.com/medical/amp/032-0020-99",
+      "publisher": "時事メディカル（監修：母子愛育会総合母子保健センター愛育病院）",
+      "kind": "review",
+      "points": "破水は第1期の終わりから第2期のはじめが通常で、陣痛前の破水が前期破水、陣痛開始後で子宮口が十分開かないうちの破水が早期破水であること、感染の危険"
+    },
+    {
+      "id": "SRC6",
+      "title": "Patient Safety Checklist No. 5: Scheduling Induction of Labor (Bishop Scoring System)",
+      "url": "https://static1.squarespace.com/static/5acb26595ffd203815e5314f/t/5ca1e16e08522987764e91de/1554112879146/Induction+of+Labor+Safety+Checklist.pdf",
+      "publisher": "American College of Obstetricians and Gynecologists",
+      "kind": "society",
+      "points": "Bishopスコア表：開大度（閉鎖0、1〜2cm 1、3〜4cm 2、5〜6cm 3）、位置（後方0、中間1、前方2）、展退度（0〜30% 0、40〜50% 1、60〜70% 2、80% 3）、station（−3が0、−2が1、−1・0が2、+1・+2が3）、硬さ（firm 0、medium 1、soft 2）"
+    },
+    {
+      "id": "SRC7",
+      "title": "分娩後出血の管理（2007年）",
+      "url": "https://dl.ndl.go.jp/view/prepareDownload?contentNo=1&itemId=info%3Andljp%2Fpid%2F10718389",
+      "publisher": "日本産科婦人科学会（日産婦誌59巻9号）",
+      "kind": "society",
+      "points": "分娩時の平均出血量は300mL程度で500mL以上が異常出血と定義されること"
+    },
+    {
+      "id": "SRC8",
+      "title": "Postpartum Hemorrhage, ACOG Practice Bulletin No. 183 (2017)",
+      "url": "https://dam.acog.org/download/assets/Postpartum+Hemorrhage.pdf/3b08cc0e0d0a11f19f472af91c274403",
+      "publisher": "American College of Obstetricians and Gynecologists",
+      "kind": "guideline",
+      "points": "分娩後出血は累積1,000mL以上または循環血液量減少の徴候を伴う出血と定義される一方、経腟分娩で500mLを超える出血は異常として評価すべきこと"
+    },
+    {
+      "id": "SRC9",
+      "title": "ベビーの頭蓋骨はすごいぞ！",
+      "url": "https://babu-babu.org/hisakohome/blog/2365",
+      "publisher": "HISAKOホーム（助産院）",
+      "kind": "review",
+      "points": "第1頭位は児背が母体左側・顔が右側、第2頭位はその逆であること、第1頭位では左側の骨が右側の骨の下に重なる骨重積と応形機能"
+    },
+    {
+      "id": "SRC10",
+      "title": "Obstetric terminology - Diagnosis of pregnancy. Monitoring its course",
+      "url": "https://lifelib.info/en/medical/gromova/39.html",
+      "publisher": "Obstetrics and Gynecology (A.M. Gromova)",
+      "kind": "review",
+      "points": "胎位（position）は児背と子宮壁との関係で、児背が左側が第1胎位、右側が第2胎位であること"
+    },
+    {
+      "id": "SRC11",
+      "title": "胎児の回旋（2020年9月7日）",
+      "url": "https://nishijima-clinic.or.jp/blog/2020/09/07/",
+      "publisher": "にしじまクリニック",
+      "kind": "review",
+      "points": "第1回旋で屈曲して小泉門が先進し、第2回旋で小泉門が母体前方へ回り、第3回旋で反屈して娩出され、第4回旋で児頭が側方へ向くこと、矢状縫合・小泉門による向きの判定"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

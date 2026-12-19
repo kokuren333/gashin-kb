@@ -1,0 +1,514 @@
+{
+  "conceptId": "insulin-metabolic-effects",
+  "nameJa": "インスリンの代謝作用",
+  "nameEn": "Metabolic Effects of Insulin",
+  "questionIds": [
+    "medical-114-F-034"
+  ],
+  "sections": [
+    {
+      "type": "definition_diagnosis",
+      "title": "定義・受容体とシグナル伝達",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "インスリンは膵β細胞から分泌されるペプチドホルモンで、糖・脂質・タンパク質の代謝を統合的に調節する中心的な同化ホルモンである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "インスリンは受容体型チロシンキナーゼであるインスリン受容体に結合し、自己リン酸化を経てPI3K-Akt経路やMAPK経路を活性化する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "インスリンは骨格筋・脂肪組織・心筋でGLUT4の細胞膜への移行を促進し、グルコース取り込みを増加させる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "インスリンは肝臓で糖新生とグリコーゲン分解を抑制し、グリコーゲン合成とde novo脂質合成を促進する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "インスリンの作用は組織特異的であり、肝臓・骨格筋・脂肪組織・血管内皮など標的組織ごとに異なる下流の効果を示す。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "etiology",
+      "title": "糖代謝への作用",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "食後には血糖上昇をきっかけにインスリン分泌が増加し、筋肉・脂肪組織でのグルコース取り込みとグリコーゲン合成が促進され、血糖が低下する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "インスリンは肝臓の糖新生酵素の発現を抑制し、肝からのグルコース放出を減少させる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "インスリンは解糖系酵素であるグルコキナーゼやピルビン酸キナーゼの発現を増加させ、グルコースの酸化と利用を促進する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "インスリンはグリコーゲン合成酵素を活性化するとともにグリコーゲンホスホリラーゼを不活化し、グリコーゲンの合成を優位にする。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical_features",
+      "title": "脂質代謝への作用",
+      "statements": [
+        {
+          "id": "C10",
+          "text": "インスリンは脂肪組織のリポタンパク質リパーゼ活性を刺激し、血中トリグリセリドの加水分解と脂肪組織への取り込みを促進する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "重度の高トリグリセリド血症では、インスリン持続静注により血清トリグリセリドが速やかに低下することが報告されている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "インスリンはホルモン感受性リパーゼを脱リン酸化により抑制し、脂肪分解と血中遊離脂肪酸の放出を減少させる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "インスリンは肝臓での脂肪酸合成酵素やアセチルCoAカルボキシラーゼの発現を増加させ、脂肪合成を促進する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "インスリンは脂肪組織でのグリセロール-3-リン酸の供給を増やし、トリグリセリド合成と貯蔵を促進する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "laboratory_imaging",
+      "title": "電解質（カリウム）への作用",
+      "statements": [
+        {
+          "id": "C15",
+          "text": "高カリウム血症では、インスリン10単位と50%ブドウ糖の静脈内投与によりカリウムが細胞内へ移行し、血清カリウムが約0.5〜1.0 mEq/L低下する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "糖尿病性ケトアシドーシスの治療では、インスリン療法による血糖やアシドーシスの改善に伴い血清カリウムが低下することに注意し、4.0〜5.0 mEq/Lの範囲に維持する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "インスリン欠乏や糖尿病性ケトアシドーシスでは、細胞内カリウムが細胞外へ移動し、全身のカリウムが欠乏していても血清カリウムが高値を示すことがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "インスリンによるカリウムの細胞内移行は一時的なシフトであり、体内の総カリウム量を減らすものではないため、カリウムの除去には別途の対応が必要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "severity_prognosis",
+      "title": "ケトン体と糖尿病性ケトアシドーシス",
+      "statements": [
+        {
+          "id": "C19",
+          "text": "糖尿病性ケトアシドーシスは、インスリン欠乏と拮抗ホルモンの増加により、脂肪分解と肝でのケトン体産生が亢進して生じる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "インスリンが不足するとケトン体産生の抑制が効かなくなり、血中ケトン体が増加する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "糖尿病性ケトアシドーシスでは速効型インスリンの少量持続静注が原則であり、十分量のインスリンとブドウ糖の投与によりβ-ヒドロキシ酪酸の正常化が早まるとの報告がある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "インスリン欠乏時には脂肪組織からの遊離脂肪酸の放出が増加し、肝臓でβ酸化を経てアセト酢酸やβ-ヒドロキシ酪酸などのケトン体が過剰に産生される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "インスリン投与時の血中濃度変化と臨床的注意",
+      "statements": [
+        {
+          "id": "C23",
+          "text": "インスリン開始前や投与時に血清カリウムが3.3 mEq/L未満の場合は、インスリンの開始や増量を行わず、補充して3.3 mEq/L以上にしてから開始する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "糖尿病性ケトアシドーシスでは血糖が正常化した後もケトン体が残存することがあり、インスリンはケトン血症が解消するまで持続する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "インスリン持続静注は、重度の高トリグリセリド血症に対する速やかなトリグリセリド低下の治療選択肢の一つとされる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "インスリンはタンパク質合成を促進し、タンパク質分解を抑制する同化作用をもち、アミノ酸の細胞内取り込みを増加させる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "differential",
+      "title": "尿酸・総コレステロールが低下しない理由と鑑別",
+      "statements": [
+        {
+          "id": "C27",
+          "text": "インスリンは腎近位尿細管での尿酸再吸収を促進し、血清尿酸値を上昇させる方向に働くため、インスリンにより尿酸が低下することはない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "インスリン開始後の糖尿病患者では血清尿酸値が平均1.25 mg/dL上昇したとの報告があり、インスリンは尿酸を上昇させる薬剤に分類される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "インスリンは肝臓のHMG-CoA還元酵素を刺激し、コレステロール合成を促進する方向に働くため、総コレステロールを低下させる作用はない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "インスリンはVLDLやカイロミクロンの代謝回転に作用し、LDLやHDLの形成に影響するが、総コレステロールを直接低下させる機序はない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC11"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "インスリンは食後の同化ホルモンで、グルコース取り込み・グリコーゲン合成・脂肪合成・タンパク質合成を促進する。一方、グルカゴンは空腹時・ストレス時に分泌され、グリコーゲン分解・糖新生・脂肪分解を促進して血糖を上昇させる。両者は血糖と代謝の方向を正反対に制御する。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "インスリン vs グルカゴン"
+    },
+    {
+      "points": "インスリンによるカリウムの細胞内移行は血清カリウムを速やかに下げるが、一時的なシフトであり体内の総カリウム量は減らない。カリウムを体内から除去するには利尿薬や消化管カリウム吸着薬、透析などが必要である。シフト療法はあくまで時間稼ぎの処置である。",
+      "sourceIds": [
+        "SRC5",
+        "SRC6"
+      ],
+      "topic": "カリウムの細胞内シフト vs カリウムの体外除去"
+    },
+    {
+      "points": "糖尿病性ケトアシドーシスではインスリン欠乏により脂肪分解と肝でのケトン体産生が亢進し、ケトン体が増加する。一方、高浸透圧高血糖状態ではインスリン分泌がわずかに残存しており、ケトーシスはあっても軽度にとどまる。ケトーシスの程度が両者の鑑別の要点である。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "糖尿病性ケトアシドーシス vs 高浸透圧高血糖状態"
+    },
+    {
+      "points": "インスリンはリポタンパク質リパーゼを活性化し、血中トリグリセリドを低下させる。一方、総コレステロールはインスリンにより低下せず、むしろインスリンは肝臓のHMG-CoA還元酵素を刺激してコレステロール合成を促進する方向に働く。トリグリセリドと総コレステロールではインスリンへの反応が異なる。",
+      "sourceIds": [
+        "SRC7",
+        "SRC11"
+      ],
+      "topic": "トリグリセリド低下 vs 総コレステロール不変"
+    },
+    {
+      "points": "インスリンは腎近位尿細管での尿酸再吸収を促進し、血清尿酸値を上昇させる方向に働く。一方、SGLT2阻害薬は尿酸を低下させる薬剤に分類される。同じ糖尿病治療薬でも尿酸への影響は正反対である。",
+      "sourceIds": [
+        "SRC9"
+      ],
+      "topic": "インスリンの尿酸上昇作用 vs SGLT2阻害薬の尿酸低下作用"
+    },
+    {
+      "points": "インスリン欠乏では脂肪分解・ケトン体産生が亢進し、糖尿病性ケトアシドーシスをきたす。一方、インスリン抵抗性では高インスリン血症が持続し、腎での尿酸再吸収促進により高尿酸血症をきたしやすくなる。欠乏と抵抗性では問題となる代謝異常が異なる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC10"
+      ],
+      "topic": "インスリン欠乏 vs インスリン抵抗性"
+    },
+    {
+      "points": "リポタンパク質リパーゼはインスリンにより活性化され、血中のトリグリセリドを加水分解して脂肪組織への取り込みを促進する。一方、ホルモン感受性リパーゼはインスリンにより抑制され、脂肪組織からの遊離脂肪酸の放出が減少する。インスリンは2つのリパーゼに正反対に作用する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC7"
+      ],
+      "topic": "リポタンパク質リパーゼ vs ホルモン感受性リパーゼ"
+    },
+    {
+      "points": "糖尿病性ケトアシドーシスの治療では、血糖が正常化した後もケトン体が残存することがあり、インスリンはケトン血症が解消するまで持続する。血糖の低下とケトン体の消失には時間差があるため、血糖値だけでインスリンを中止してはならない。",
+      "sourceIds": [
+        "SRC4",
+        "SRC12"
+      ],
+      "topic": "血糖の正常化 vs ケトン体の消失"
+    },
+    {
+      "points": "インスリンによるカリウム低下は細胞内への移行によるもので、効果は数時間にとどまる。透析はカリウムを体内から直接除去する確定的な治療であり、無尿や難治性の高カリウム血症では最終的に透析が必要になる。",
+      "sourceIds": [
+        "SRC5",
+        "SRC6"
+      ],
+      "topic": "インスリンによるカリウム低下 vs 透析によるカリウム除去"
+    },
+    {
+      "points": "食後のインスリン高値の状態では、脂肪合成が促進され、脂肪分解が抑制される。空腹時やインスリン欠乏時には逆に脂肪分解が亢進し、遊離脂肪酸が肝臓へ流入してケトン体が産生される。インスリンの有無が脂肪代謝の方向を決める。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "食後の脂肪合成 vs 空腹時・インスリン欠乏時の脂肪分解"
+    },
+    {
+      "points": "インスリンは脂肪分解とケトン体産生を抑制する。一方、SGLT2阻害薬の服用下では血糖が正常でも糖尿病性ケトアシドーシスをきたすことがあり、正常血糖糖尿病性ケトアシドーシスと呼ばれる。SGLT2阻害薬服用中のケトアシドーシスでは血糖値が診断の手がかりにならない。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "インスリン vs SGLT2阻害薬のケトン体への影響"
+    },
+    {
+      "points": "重度の高トリグリセリド血症では、インスリン持続静注により血清トリグリセリドを速やかに低下させることができる。一方、フィブラートやナイアシンは長期的な維持療法として用いられる。インスリンは速効性の低下手段、フィブラートなどは維持療法という役割分担がある。",
+      "sourceIds": [
+        "SRC8"
+      ],
+      "topic": "高トリグリセリド血症のインスリン療法 vs フィブラート・ナイアシン"
+    },
+    {
+      "points": "インスリンによる高尿酸血症の機序は、URAT1やGLUT9を介した腎での尿酸再吸収の促進であり、尿酸の産生過剰によるものではない。したがってインスリン関連の高尿酸血症では、尿酸排泄の低下が中心的な機序となる。",
+      "sourceIds": [
+        "SRC9",
+        "SRC10"
+      ],
+      "topic": "尿酸排泄の低下 vs 尿酸産生の過剰"
+    },
+    {
+      "points": "インスリンは肝臓でLDL受容体を刺激する一方、HMG-CoA還元酵素も刺激する。LDL受容体の刺激は血中LDLの取り込みを増やす方向に働くが、HMG-CoA還元酵素の刺激はコレステロール合成を増やす方向に働くため、総コレステロールへの正味の影響は単純な低下ではない。",
+      "sourceIds": [
+        "SRC11"
+      ],
+      "topic": "インスリンのLDL受容体刺激 vs HMG-CoA還元酵素刺激"
+    },
+    {
+      "points": "糖尿病性ケトアシドーシスでは速効型インスリンを0.1単位/kg/時の少量持続静注とするのが原則である。高浸透圧高血糖状態でも少量持続静注を行うが、脱水の補正のみで血糖が75〜100 mg/dL/時低下することもあり、インスリン開始のタイミングは脱水補正の反応をみて判断する。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "糖尿病性ケトアシドーシスのインスリン療法 vs 高浸透圧高血糖状態のインスリン療法"
+    }
+  ],
+  "eraConsiderations": [
+    "日本糖尿病学会の糖尿病診療ガイドライン2024では、糖尿病性ケトアシドーシスの治療として速効型インスリンの少量持続静注が原則とされ、インスリン療法に伴う血清カリウム低下への注意が明記されている。",
+    "米国糖尿病学会など5学会による2024年の高血糖クライシスに関するコンセンサスレポートでは、インスリン欠乏がケトン体産生の抑制不全をきたす機序と、インスリン療法が治療の柱であることが改めて示された。",
+    "インスリンによる尿酸上昇の機序として、URAT1やGLUT9を介した腎尿酸再吸収の促進が2021年の研究で示され、高インスリン血症が高尿酸血症・痛風の成因に関与することが裏付けられた。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Biochemistry, Insulin Metabolic Effects (StatPearls)",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK525983/?report=printable",
+      "publisher": "StatPearls Publishing (NCBI Bookshelf; Merheb & Rahimi)",
+      "kind": "review",
+      "points": "インスリンは膵β細胞から分泌される同化ホルモンで、糖・脂質・タンパク質代謝を統合的に調節すること、受容体型チロシンキナーゼに結合しPI3K-Akt・MAPK経路を活性化すること、GLUT4移行によるグルコース取り込み増加、肝での糖新生・グリコーゲン分解抑制とグリコーゲン合成・de novo脂質合成促進、脂肪合成促進と脂肪分解（ホルモン感受性リパーゼ）抑制、タンパク質合成促進と分解抑制"
+    },
+    {
+      "id": "SRC2",
+      "title": "Hyperglycemic Crises in Adults With Diabetes: A Consensus Report",
+      "url": "https://doi.org/10.2337/dci24-0032",
+      "publisher": "American Diabetes Association / EASD / JBDS / AACE / DTS (Umpierrez et al., Diabetes Care 2024;47(8):1257-1275)",
+      "kind": "society",
+      "points": "ADA・EASD・JBDS・AACE・DTSによる2024年コンセンサスレポート。糖尿病性ケトアシドーシスはインスリン欠乏と拮抗ホルモン増加により生じ、インスリン不足では糖新生とケトン体産生の抑制が効かなくなること、脂肪組織からの遊離脂肪酸放出（脂肪分解）と肝での過剰なケトン体産生、治療の柱の一つがインスリン療法であること"
+    },
+    {
+      "id": "SRC3",
+      "title": "Pediatric Diabetic Ketoacidosis (StatPearls)",
+      "url": "https://www.statpearls.com/point-of-care/26827",
+      "publisher": "StatPearls Publishing (Krishnaprasadh & Yee)",
+      "kind": "review",
+      "points": "小児糖尿病性ケトアシドーシスではインスリン欠乏と拮抗ホルモン増加により脂肪分解が亢進し、遊離脂肪酸が肝でケトン体に変換されること、インスリン療法が脂肪分解とケトン体産生を抑制して治療の中心となること、通常量は0.1単位/kg/時の持続静注であること"
+    },
+    {
+      "id": "SRC4",
+      "title": "糖尿病診療ガイドライン2024 第20章 糖尿病における急性代謝失調・シックデイ",
+      "url": "https://www.jds.or.jp/uploads/files/publications/gl2024/20.pdf",
+      "publisher": "日本糖尿病学会",
+      "kind": "guideline",
+      "points": "日本糖尿病学会「糖尿病診療ガイドライン2024」第20章。糖尿病性ケトアシドーシスはインスリン欠乏と拮抗ホルモン増加による高血糖・ケトーシス・アシドーシスであり、速効型インスリンの少量持続静注が原則（成人0.1単位/kg/時）であること、十分量のインスリンとブドウ糖でβ-ヒドロキシ酪酸の正常化が早まるとの報告、インスリン療法に伴う血清カリウム低下に注意し4.0〜5.0 mEq/Lに維持すること、血清カリウム3.3 mEq/L未満ではインスリン開始・増量を行わないこと"
+    },
+    {
+      "id": "SRC5",
+      "title": "Hyperkalemia (Nursing) (StatPearls)",
+      "url": "https://www.statpearls.com/articlelibrary/nursingarticle/23182",
+      "publisher": "StatPearls Publishing (NCBI Bookshelf)",
+      "kind": "review",
+      "points": "高カリウム血症ではインスリン欠乏や糖尿病性ケトアシドーシスにより細胞内カリウムが細胞外へ移動しうること、インスリンとブドウ糖（高血糖時はインスリン単独）がカリウムを細胞内へ戻し血清カリウムを低下させること、通常はレギュラーインスリン10単位と50%ブドウ糖50 mLを用いること、カリウムの除去には利尿薬・消化管吸着薬・透析が必要であること"
+    },
+    {
+      "id": "SRC6",
+      "title": "06. Hyperkalemia (UCSF Hospital Handbook)",
+      "url": "https://hospitalhandbook.ucsf.edu/content/06-hyperkalemia",
+      "publisher": "University of California, San Francisco (Hospital Handbook)",
+      "kind": "official",
+      "points": "カリフォルニア大学サンフランシスコ校の院内ハンドブック。インスリン欠乏（DKAを含む）ではカリウムが細胞外へ移動すること、レギュラーインスリン10単位静注＋50%ブドウ糖100 mLでカリウムを細胞内へ移行させ血清カリウムを0.5〜1.0 mEq/L低下させること（発現15〜60分、持続4〜6時間）、細胞内シフト療法は一時的な措置に過ぎず最終的にはカリウム除去が必要であること"
+    },
+    {
+      "id": "SRC7",
+      "title": "Insulin stimulation of adipose tissue lipoprotein lipase. Use of the euglycemic clamp technique",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC370176/",
+      "publisher": "Journal of Clinical Investigation (Sadur & Eckel, 1982;69(5):1119-1125)",
+      "kind": "primary",
+      "points": "健常者11例でのユーグリセミッククランプ研究。インスリン投与により血清遊離脂肪酸は20分で基礎値の27%まで低下し、トリグリセリドは80分で基礎値の77%まで低下したこと、インスリンは脂肪組織リポタンパク質リパーゼ活性を刺激すること（6時間で有意な刺激効果）"
+    },
+    {
+      "id": "SRC8",
+      "title": "Rapid Reduction of Severely Elevated Serum Triglycerides with Insulin Infusion, Gemfibrozil and Niacin",
+      "url": "https://www.clinmedres.org/content/9/1/38",
+      "publisher": "Clinical Medicine & Research (Marshfield Clinic, 2011;9(1):38-41)",
+      "kind": "primary",
+      "points": "重度高トリグリセリド血症の症例報告。インスリンはリポタンパク質リパーゼの合成を促進することでトリグリセリドを加水分解する強力なトリグリセリド低下薬であること、レギュラーインスリン持続静注により24時間で血清トリグリセリドが8116 mg/dLから2501 mg/dLへ低下し、約1か月で正常化したこと、長期維持療法はフィブラート・ナイアシン・魚油で行うこと"
+    },
+    {
+      "id": "SRC9",
+      "title": "Lowering and Raising Serum Urate Levels: Off-Label Effects of Commonly Used Medications",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9575594/",
+      "publisher": "Mayo Clinic Proceedings (2022;97(7):1345-1362)",
+      "kind": "review",
+      "points": "Mayo Clinic Proceedingsの総説。インスリンはURAT1または近位尿細管のナトリウム依存性アニオン共輸送体を介した尿酸再吸収の増加により血清尿酸値を上昇させる薬剤に分類されること、インスリン開始後の糖尿病患者で血清尿酸が平均1.25 mg/dL上昇したとの報告、SGLT2阻害薬は尿酸低下薬に分類されること"
+    },
+    {
+      "id": "SRC10",
+      "title": "Genetic and Physiological Effects of Insulin on Human Urate Homeostasis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8366499/",
+      "publisher": "Frontiers in Physiology (Mandal et al., 2021;12:713710)",
+      "kind": "primary",
+      "points": "インスリンと高インスリン血症は腎での尿酸の分画排泄率を低下させ、高尿酸血症・痛風の成因に重要な役割を果たすこと、インスリンはGLUT9の発現を刺激し尿酸輸送活性を高めること、生理的なユーグリセミック高インスリン血症により健常者の尿中尿酸排泄が25〜35%減少すること"
+    },
+    {
+      "id": "SRC11",
+      "title": "Insulin and the metabolism of lipoproteins",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6347030/",
+      "publisher": "Annales d'Endocrinologie (Romon et al., 1983;44(1):77-81)",
+      "kind": "review",
+      "points": "インスリンは脂肪組織リポタンパク質リパーゼを刺激して食後のVLDL・カイロミクロン除去を容易にすること、LDL受容体を刺激する一方でHMG-CoA還元酵素も刺激して細胞内コレステロールプールを調節すること、高インスリン血症ではインスリンによる肝トリグリセリド産生刺激のためVLDLが上昇しLDLも増加すること"
+    },
+    {
+      "id": "SRC12",
+      "title": "Diabetic Ketoacidosis: Considerations and Residual Controversies in Management After the 2024 ADA, EASD, JBDS, AACE, and DST Joint Consensus",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13284666/",
+      "publisher": "Bentham Science (Ciafardini et al., 2025; PMCID PMC13284666)",
+      "kind": "review",
+      "points": "2024年のADA・EASD・JBDS・AACE・DTSコンセンサス後のDKA管理に関するナラティブレビュー。インスリン投与は血糖低下に加えてグルカゴン分泌・ケトン体産生・脂肪分解を抑制し、ケトン体合成を減少させること、血糖が正常化してもケトン体が残存しうるためインスリンを持続すること、SGLT2阻害薬関連の正常血糖DKAがあること"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; 2026-12-19)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

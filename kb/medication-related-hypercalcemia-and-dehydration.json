@@ -1,0 +1,507 @@
+{
+  "conceptId": "medication-related-hypercalcemia-and-dehydration",
+  "nameJa": "薬剤関連高カルシウム血症と脱水",
+  "nameEn": "Medication-Related Hypercalcemia and Dehydration",
+  "questionIds": [
+    "medical-114-C-072"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・重症度・本症例の評価",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "高カルシウム血症は血清総カルシウムが基準範囲を超えた状態で、本症例の血清カルシウム12.4 mg/dLは軽症の上限を超える中等症の範囲に入る。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "血清総カルシウムの約40%はアルブミンに結合しており、アルブミン3.1 g/dLの本症例では補正カルシウムは12.4＋0.8×（4.0－3.1）＝13.12 mg/dLとなり、実測値よりさらに高い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "高カルシウム血症の重症度は血清総カルシウムで分けられ、軽症は12 mg/dL未満、中等症は12～14 mg/dL、重症は14 mg/dL超とされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "本症例の全身倦怠感と食欲不振は、高カルシウム血症の代表的な症状である食欲不振・悪心・倦怠感に合致する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "眼瞼のくぼみ、口腔粘膜の乾燥、頸静脈の虚脱、血圧86/54 mmHg、脈拍104/分は脱水と循環血液量の減少を示す所見である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "mechanisms",
+      "title": "病態生理・機序",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "活性型ビタミンDは腸管からのカルシウム吸収を増やし、高用量では骨吸収も促すため、骨粗鬆症治療薬であっても高カルシウム血症の直接の原因になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "カルシトリオールとアルファカルシドールの系統的レビューでは、高カルシウム血症のリスクがオッズ比3.63と有意に高かった。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "サイアザイド系利尿薬は遠位尿細管でのカルシウム再吸収を増やし、尿中カルシウム排泄を減らすため、血清カルシウムを上げる方向に働く。ただし本症例のお薬手帳の降圧薬がサイアザイド系かどうかは入力ファイルに含まれておらず確認できない[?]。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "NSAIDはシクロオキシゲナーゼを阻害して腎のプロスタグランジン合成を抑え、輸入細動脈を収縮させて腎血流と糸球体濾過量を下げる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "長期の不動化では機械的負荷の消失により破骨細胞による骨吸収が優位になり、骨からカルシウムが血中に放出されて高カルシウム血症を起こす。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "高カルシウム血症は腎の濃縮能を障害して多尿・口渇と脱水を起こし、脱水が腎からのカルシウム排泄をさらに減らして高カルシウム血症を悪化させる悪循環になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical-diagnosis",
+      "title": "臨床症状と検査所見",
+      "statements": [
+        {
+          "id": "C12",
+          "text": "高カルシウム血症の症状は「stones, bones, groans, moans」で覚えられ、腎結石・骨痛、腹痛・便秘、精神神経症状が代表的である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "高カルシウム血症では腎性尿崩症による多尿・口渇と脱水が起き、本症例の食欲低下とベッド上での生活が脱水をさらに進めたと考えられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "本症例の尿素窒素52 mg/dL、クレアチニン2.2 mg/dLで尿素窒素／クレアチニン比は約24であり、尿蛋白・潜血・糖が陰性の乏しい尿所見と合わせて腎前性の腎機能低下が疑われる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "高カルシウム血症の鑑別にはPTH、PTHrP、25-ヒドロキシビタミンD、1,25-ジヒドロキシビタミンDの測定が有用で、PTHが抑制されていることが薬剤性や不動化などのPTH非依存性と副甲状腺性の鑑別点になる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "本症例では悪性腫瘍を示唆する所見が問題文になく、薬剤・不動化・脱水の複合が主因と考えられるが、PTHなどの検査結果が示されていないため確定はできない[?]。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC11"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment-principles",
+      "title": "治療の原則と輸液",
+      "statements": [
+        {
+          "id": "C17",
+          "text": "高カルシウム血症の治療は、原因薬の中止、輸液による循環血液量の補正と腎からのカルシウム排泄促進、そして原疾患の治療が基本である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "生理食塩水による積極的な輸液は最も早く効果が現れる治療で、脱水を是正し腎血流を回復させてカルシウム排泄を増やす。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "ループ利尿薬は高カルシウム血症の定型的な治療ではなく、脱水が是正されていない状態での使用は高カルシウム血症を悪化させうるため、輸液後の体液過剰の管理などに限られる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "不動化による高カルシウム血症の管理は早期の離床とリハビリテーションが中心で、薬物療法としては生理食塩水、カルシトニン、ビスホスホネートが用いられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "一時中止した薬剤は、体液量と腎機能が回復し、食事と飲水が正常に戻ってから24～48時間後に再開を検討し、再開の計画を記録しておく。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "drug-decisions",
+      "title": "薬剤ごとの中止・継続の判断",
+      "statements": [
+        {
+          "id": "C22",
+          "text": "血圧86/54 mmHgの低血圧と脱水・腎機能低下がある状態では、降圧薬は血圧と腎灌流をさらに下げるため一時中止する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "シックデイルールでは、嘔吐・下痢・発熱などで脱水のリスクがあるときに、利尿薬、ACE阻害薬、ARB、NSAIDを一時中止し、低用量アスピリンは継続してよいとされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "利尿薬・レニン・アンジオテンシン系阻害薬・NSAIDの併用はトリプルワミーと呼ばれ、脱水が加わると糸球体濾過量が急速に低下して急性腎障害のリスクが大きく上がる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "NSAIDによる急性腎障害は多くの場合、中止により可逆的であり、高齢・脱水・腎機能低下・降圧薬併用がリスク因子である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "非心原性脳梗塞の既往がある患者では、抗血小板薬による長期の二次予防が推奨され、明確な出血などの理由がない限り中止しない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pitfalls",
+      "title": "誤りやすい点",
+      "statements": [
+        {
+          "id": "C27",
+          "text": "ビタミンB12は高カルシウム血症の原因薬の一覧に含まれず、カルシウム代謝や腎血流への作用は知られていないため、継続しても高カルシウム血症や脱水を悪化させない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "抗血小板薬の中止は脳梗塞再発のリスクを上げるため、高カルシウム血症や脱水の治療として中止するのは誤りである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "活性型ビタミンDの中止は骨粗鬆症治療の中断になるが、高カルシウム血症の是正が優先され、回復後にカルシウム値を見ながら再開を検討する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "変形性膝関節症の痛みに対してNSAIDを漫然と続けることは避け、アセトアミノフェンや外用薬、非薬物療法への切り替えを検討する。ただし本症例での代替鎮痛の具体的な選択は問題文の情報だけでは決められない[?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "活性型ビタミンD（アルファカルシドール、カルシトリオール）は腎での活性化を経ずに直接作用し、腸管からのカルシウム吸収を強く増やすため、高カルシウム血症のリスクが天然型ビタミンDより高い。天然型ビタミンDは腎での1α-水酸化による調節を受けるため、過剰投与でなければ血清カルシウムは上がりにくい。骨粗鬆症治療で活性型ビタミンDを使う場合は血清カルシウムと尿中カルシウムの監視が必要である。",
+      "sourceIds": [
+        "SRC5"
+      ],
+      "topic": "活性型ビタミンD vs 天然型ビタミンD"
+    },
+    {
+      "points": "サイアザイド系利尿薬は遠位尿細管でのカルシウム再吸収を増やし、尿中カルシウム排泄を減らすため血清カルシウムを上げる方向に働く。ループ利尿薬は逆に尿中カルシウム排泄を増やすが、脱水が是正されていない状態で使うと循環血液量をさらに減らし、高カルシウム血症を悪化させうる。いずれも本症例のような脱水・低血圧時には中止・回避の対象になる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "サイアザイド系利尿薬 vs ループ利尿薬のカルシウムへの作用"
+    },
+    {
+      "points": "NSAIDはシクロオキシゲナーゼを阻害して腎のプロスタグランジン合成を抑え、輸入細動脈を収縮させて腎血流と糸球体濾過量を下げる。変形性膝関節症の痛みにはアセトアミノフェンや外用薬、非薬物療法が腎への負担が小さい代替手段となる。ただし本症例の鎮痛の代替選択は問題文の情報だけでは決められない[?]。",
+      "sourceIds": [
+        "SRC6",
+        "SRC7"
+      ],
+      "topic": "NSAID vs アセトアミノフェン（膝痛の鎮痛）"
+    },
+    {
+      "points": "降圧薬は血圧86/54 mmHgの低血圧と脱水・腎機能低下がある本症例では一時中止する。抗血小板薬は脳梗塞の二次予防薬で、中止すると脳梗塞再発のリスクが上がるため、高カルシウム血症や脱水の原因ではなく、継続する。降圧薬の中止は一時的なもので、回復後に再開を検討する。",
+      "sourceIds": [
+        "SRC8",
+        "SRC10"
+      ],
+      "topic": "降圧薬の中止 vs 抗血小板薬の継続"
+    },
+    {
+      "points": "単なる脱水では水分喪失が主因で、補液により速やかに改善する。高カルシウム血症を伴う脱水では、高カルシウムが腎の濃縮能を障害して多尿を起こし、脱水が腎からのカルシウム排泄を減らしてさらにカルシウムを上げる悪循環になる。原因薬の中止と補液の両方が必要で、補液だけでは原因が残る。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4"
+      ],
+      "topic": "高カルシウム血症を伴う脱水 vs 単なる脱水"
+    },
+    {
+      "points": "不動化による高カルシウム血症はPTH非依存性で、骨吸収マーカーの上昇と骨形成マーカーの低下を伴い、長期臥床で破骨細胞性骨吸収が優位になる。悪性腫瘍による高カルシウム血症はPTHrPや骨転移、カルシトリオール産生が原因で、腫瘍そのものの治療が必要になる。本症例では腫瘍を示唆する所見は問題文になく、不動化と薬剤が主因と考えられる。",
+      "sourceIds": [
+        "SRC4",
+        "SRC11"
+      ],
+      "topic": "不動化による高カルシウム血症 vs 悪性腫瘍による高カルシウム血症"
+    },
+    {
+      "points": "血清総カルシウムの約40%はアルブミンに結合しており、低アルブミン血症では実測の総カルシウムはイオン化カルシウムを過小評価する。補正カルシウムは実測カルシウム＋0.8×（4.0－アルブミン）で計算する。本症例では実測12.4 mg/dLに対し補正値は13.12 mg/dLで、中等症の範囲に入る。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "補正カルシウム vs 実測総カルシウム"
+    },
+    {
+      "points": "腎前性急性腎障害では尿素窒素／クレアチニン比の上昇と乏尿・尿所見が乏しいことが特徴で、循環血液量の回復と原因薬の中止で可逆的であることが多い。腎実質性の急性腎障害では尿沈渣に円柱や細胞成分がみられ、回復に時間がかかる。本症例は尿蛋白・潜血・糖が陰性で尿素窒素52 mg/dL、クレアチニン2.2 mg/dLであり、腎前性が疑われる。",
+      "sourceIds": [
+        "SRC6",
+        "SRC8"
+      ],
+      "topic": "腎前性急性腎障害 vs 腎実質性急性腎障害"
+    },
+    {
+      "points": "生理食塩水による輸液は脱水を是正し腎血流を回復させてカルシウム排泄を増やす最も早い治療である。ループ利尿薬はカルシウム排泄を増やす目的の定型治療ではなく、脱水例での使用は高カルシウム血症を悪化させうる。利尿薬は輸液後の体液過剰の管理などに限られる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "輸液 vs ループ利尿薬"
+    },
+    {
+      "points": "降圧薬（利尿薬やレニン・アンジオテンシン系阻害薬）とNSAIDの併用は、それぞれ単独よりも急性腎障害のリスクを大きく上げる。3剤併用はトリプルワミーと呼ばれ、脱水が加わると糸球体濾過量が急速に低下する。本症例では降圧薬とNSAIDの2剤に脱水と不動化が重なっており、両方の中止が合理的である。",
+      "sourceIds": [
+        "SRC7",
+        "SRC9"
+      ],
+      "topic": "トリプルワミー vs 単剤による腎障害"
+    },
+    {
+      "points": "ビタミンB12は高カルシウム血症の原因薬の一覧に含まれず、カルシウム代謝や腎血流への作用は知られていないため、継続しても高カルシウム血症や脱水を悪化させない。活性型ビタミンDは腸管からのカルシウム吸収を増やして高カルシウム血症を直接起こすため中止する。同じビタミンでも作用は全く異なる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC5"
+      ],
+      "topic": "ビタミンB12（継続）vs 活性型ビタミンD（中止）"
+    },
+    {
+      "points": "軽症（12 mg/dL未満）では経口補水と原因薬の中止で対応できることがある。中等症（12～14 mg/dL）や重症（14 mg/dL超）で症候性の場合は輸液に加えて骨吸収抑制薬が必要になることがある。本症例の補正カルシウム13.12 mg/dLは中等症で、全身倦怠感と食欲不振を伴う症候性である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "軽症 vs 中等症・重症の高カルシウム血症の治療方針"
+    },
+    {
+      "points": "脱水・低血圧・急性腎障害時の降圧薬中止は一時的なもので、体液量と腎機能が回復し、食事・飲水が正常に戻ってから24～48時間後に再開を検討する。抗血小板薬の中止は脳梗塞再発のリスクを上げるため、明確な出血などの理由がない限り行わない。中止と継続の判断は薬剤ごとに分けて行う。",
+      "sourceIds": [
+        "SRC8",
+        "SRC9",
+        "SRC10"
+      ],
+      "topic": "一時中止 vs 恒久的な中止"
+    },
+    {
+      "points": "PTH依存性の高カルシウム血症では原発性副甲状腺機能亢進症などでPTHが不適切に高値となる。PTH非依存性ではPTHが抑制され、薬剤、不動化、悪性腫瘍、ビタミンD過剰などが原因となる。本症例の鑑別にはPTHとビタミンD代謝物の測定が有用だが、問題文にはその結果は示されていない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC11"
+      ],
+      "topic": "PTH依存性 vs PTH非依存性の高カルシウム血症"
+    }
+  ],
+  "eraConsiderations": [
+    "第114回（2020年）出題時、薬剤性高カルシウム血症の原因薬としてサイアザイド系利尿薬・活性型ビタミンD・リチウムなどが知られ、脱水時の降圧薬・NSAIDの一時中止はすでに標準的な対応であった。",
+    "2022年の内分泌学会ガイドラインで高カルシウム血症の輸液優先と原因薬の中止が再確認されたが、本問の正答（降圧薬・活性型ビタミンD・NSAIDの中止）は変わらない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Treatment of Hypercalcemia of Malignancy in Adults: An Endocrine Society Clinical Practice Guideline",
+      "url": "https://academic.oup.com/jcem/article/108/3/507/6916871",
+      "publisher": "Endocrine Society (JCEM 2023)",
+      "kind": "guideline",
+      "points": "悪性腫瘍による高カルシウム血症の治療は輸液と骨吸収抑制薬と原疾患治療の3本柱、重症例でのカルシトニン併用、ループ利尿薬のエビデンスは乏しい、原因薬の中止"
+    },
+    {
+      "id": "SRC2",
+      "title": "Approach to Hypercalcemia",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK279129/",
+      "publisher": "Endotext (NCBI Bookshelf)",
+      "kind": "primary",
+      "points": "高カルシウム血症の原因分類。薬剤性としてサイアザイド系利尿薬、リチウム、ビタミンD、ビタミンA、抗エストロゲン薬、テオフィリンなど。不動化も原因。診断にPTH・PTHrP・ビタミンD測定が有用"
+    },
+    {
+      "id": "SRC3",
+      "title": "Hypercalcemia",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK430714/",
+      "publisher": "StatPearls (NCBI Bookshelf)",
+      "kind": "primary",
+      "points": "補正カルシウムの式（実測カルシウム＋0.8×（4.0－アルブミン））、重症度分類（軽症12未満、中等症12～14、重症14超）、高カルシウム血症による腎性尿崩症・多尿・脱水の悪循環、stones・bones・groans・moans、輸液が最も早い治療"
+    },
+    {
+      "id": "SRC4",
+      "title": "Hypercalcemia of Malignancy: An Update on Pathogenesis and Management",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4683803/",
+      "publisher": "North American Journal of Medical Sciences (Mirrakhimov, 2015)",
+      "kind": "primary",
+      "points": "PTHrP約80%・骨溶解型約20%・カルシトリオール型は1%未満、症状は程度と上昇速度に依存、多尿・便秘・食欲不振・傾眠、治療は輸液とビスホスホネート、脱水と高カルシウム血症の悪循環"
+    },
+    {
+      "id": "SRC5",
+      "title": "Vitamin D metabolites and/or analogs: which D for which patient?",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23713876/",
+      "publisher": "Current Vascular Pharmacology (2014) / Journal of Bone and Mineral Metabolism (2008)",
+      "kind": "primary",
+      "points": "カルシトリオールは最も強力な高カルシウム血症作用をもつ活性型ビタミンDで、薬理学的用量では高カルシウム血症のリスクが明らか。アルファカルシドールは肝で25-水酸化されて活性型になる。活性型ビタミンDの系統的レビューでは高カルシウム血症リスクOR 3.63"
+    },
+    {
+      "id": "SRC6",
+      "title": "Renal effects of nonsteroidal anti-inflammatory drugs",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3142236/",
+      "publisher": "Journal of Clinical Pharmacology (1988)",
+      "kind": "primary",
+      "points": "NSAIDはシクロオキシゲナーゼ阻害により腎のプロスタグランジン依存性機能を障害し、塩分貯留状態や腎血管障害があると腎血流と糸球体濾過量を下げて可逆性の急性腎不全を起こす。中止で回復する"
+    },
+    {
+      "id": "SRC7",
+      "title": "Prevention of Renal Complications Induced by Non-Steroidal Anti-Inflammatory Drugs",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26861001/",
+      "publisher": "Current Drug Safety (2016)",
+      "kind": "primary",
+      "points": "NSAIDの腎有害作用は高齢・腎障害・心不全・肝疾患・降圧薬併用で起きやすく、ナトリウム・水分貯留、急性腎障害、慢性腎疾患、高カリウム血症を含む。急性腎障害は中止で可逆的なことが多い"
+    },
+    {
+      "id": "SRC8",
+      "title": "Acute kidney injury: prevention, detection and management (NG148)",
+      "url": "https://www.nice.org.uk/guidance/ng148",
+      "publisher": "National Institute for Health and Care Excellence",
+      "kind": "guideline",
+      "points": "急性腎障害の予防・検出・管理。リスク因子の評価、原因の同定、脱水・低血圧時のACE阻害薬・ARBの一時中止の検討、腎毒性薬の見直し"
+    },
+    {
+      "id": "SRC9",
+      "title": "Acute kidney injury – Any three of metformin, NSAID, ACEI/ARB, or diuretics",
+      "url": "https://www.rightdecisions.scot.nhs.uk/polypharmacy-guidance-appropriate-prescribing-making-medicines-safe-effective-and-sustainable-2026-2029/hot-topics/risks-with-combinations-of-high-risk-medications/acute-kidney-injury-any-three-of-metformin-nsaid-acei-arb-or-diuretics/",
+      "publisher": "NHS Scotland (Right Decisions)",
+      "kind": "official",
+      "points": "トリプルワミー（メトホルミン・NSAID・ACE阻害薬／ARB・利尿薬のうち3剤以上）は急性腎障害の非常に高リスクな組み合わせで、可能な限り中止し、まずNSAIDから止める。シックデイルールでは脱水時にこれらの薬剤を一時中止し、低用量アスピリンは継続可"
+    },
+    {
+      "id": "SRC10",
+      "title": "AHA/ASA Stroke Secondary Prevention Guideline: Key Points",
+      "url": "https://www.acc.org/Latest-in-Cardiology/ten-points-to-remember/2021/06/02/18/08/2021-Guideline-for-the-Prevention-of-Stroke",
+      "publisher": "American Heart Association / American Stroke Association (via American College of Cardiology)",
+      "kind": "society",
+      "points": "非心原性脳梗塞・TIAでは抗血小板薬が抗凝固薬より推奨され、アスピリン50～325 mg、クロピドグレル75 mg、アスピリン＋徐放性ジピリダモールが長期二次予防の選択肢。抗血小板薬の早期中止は心血管イベントのリスクを上げる"
+    },
+    {
+      "id": "SRC11",
+      "title": "Immobilisation hypercalcaemia",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35787163/",
+      "publisher": "British Journal of Hospital Medicine (Mifsud et al., 2022)",
+      "kind": "primary",
+      "points": "不動化による高カルシウム血症はPTH非依存性で、骨吸収マーカー上昇・骨形成マーカー低下を伴い、骨リモデリングの不均衡が中心。管理は早期離床・リハビリと生理食塩水・カルシトニン・ビスホスホネート。診断は除外診断"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

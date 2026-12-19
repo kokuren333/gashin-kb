@@ -1,0 +1,539 @@
+{
+  "conceptId": "liver-abscess-gi",
+  "nameJa": "肝膿瘍",
+  "nameEn": "Liver abscess",
+  "questionIds": [
+    "medical-112-D-062",
+    "medical-113-B-013",
+    "medical-117-B-046"
+  ],
+  "sections": [
+    {
+      "type": "definition_and_classification",
+      "title": "定義と分類",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "肝膿瘍は肝実質内に膿が貯留した病態で、化膿性（細菌性）とアメーバ性に大別され、真菌性や寄生虫性はまれである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "化膿性肝膿瘍は先進国で最も多い型で、通常は多菌性の細菌感染である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "単発性肝膿瘍の約半数は右葉に生じ、左葉や尾状葉は比較的まれである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "アメーバ性肝膿瘍はEntamoeba histolyticaによる腸管アメーバ症の最も多い肝外病変である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "causes_pathogens",
+      "title": "原因・感染経路・起因菌",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "現在、化膿性肝膿瘍の最大の原因は胆道系疾患（胆管炎、胆道閉塞、胆道ステントなど）で、かつて最多だった虫垂炎由来は10%未満に減少した。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "感染経路は胆道からの上行性感染、門脈系からの播種、肝動脈からの血行性播種、隣接臓器からの直接波及、外傷がある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "起因菌は大腸菌、Klebsiella pneumoniae、連鎖球菌、ブドウ球菌、嫌気性菌などで、しばしば多菌性である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "東アジア（台湾・韓国・中国）ではKlebsiella pneumoniaeが大腸菌を上回る最多の起因菌で、糖尿病が重要な危険因子である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "高病原性Klebsiella pneumoniaeはK1・K2莢膜血清型の高粘稠性株で、string test陽性を示し、糖尿病患者で眼内炎・髄膜炎・壊死性筋膜炎などの転移性感染を起こす侵襲性症候群を来す。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "化膿性肝膿瘍の危険因子は糖尿病、悪性腫瘍、肝硬変、免疫抑制、胆道疾患、アルコール多飲である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical_presentation",
+      "title": "臨床像と身体所見",
+      "statements": [
+        {
+          "id": "C11",
+          "text": "主症状は発熱と右季肋部痛で、黄疸を加えた三徴がそろうのは約30%にとどまる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "肝膿瘍では右季肋部の叩打痛が特徴的な診察所見で、肝腫大と圧痛を伴うことが多い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "血液検査では白血球増多（好中球優位）、CRP上昇、ALP上昇などの胆汁うっ滞型肝機能異常がみられることが多い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "化膿性肝膿瘍では敗血症・菌血症を合併しうるが、血液培養の陽性率は約50%にとどまる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断",
+      "statements": [
+        {
+          "id": "C15",
+          "text": "造影CTは肝膿瘍の診断に最も感度が高く約97%で、辺縁の造影増強を伴う低吸収域として描出され、多房性やガス像、胆道閉塞の有無も評価できる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "超音波検査は感度約85%で、第一線の検査として膿瘍の検出とドレナージのガイドに有用である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "IDSA 2024年ガイドラインでは、非妊娠成人で腹腔内膿瘍が疑われる場合、造影CTを最初の画像検査として推奨している。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "血液培養は化膿性肝膿瘍の診断補助として重要で、入院時に採取することが推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "膿瘍穿刺液のグラム染色・培養が化膿性肝膿瘍の確定診断のゴールドスタンダードで、治療前に抗菌薬が投与されると培養陰性化しうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "アメーバ性肝膿瘍の診断にはEntamoeba histolytica血清抗体検査が有用で、流行地への渡航歴がある帰国者では特に診断価値が高い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pyogenic_treatment",
+      "title": "化膿性肝膿瘍の治療",
+      "statements": [
+        {
+          "id": "C21",
+          "text": "化膿性肝膿瘍の治療の基本は、抗菌薬投与と経皮的ドレナージによるsource controlの組み合わせで、原因となる胆道・腸管病変の治療も併せて行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "WSESの腹腔内感染症ガイドラインでは、早期診断、迅速なsource control、適切な抗菌薬投与が治療の柱とされている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "経皮的カテーテルドレナージは5 cmを超える膿瘍や、48〜72時間の抗菌薬治療に反応しない膿瘍で推奨され、単房性病変の成功率は高い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "5 cm以下の単房性・小膿瘍は抗菌薬単独または針吸引との併用で治癒しうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "経験的抗菌薬はグラム陰性桿菌と嫌気性菌をカバーする広域抗菌薬（セフトリアキソンとメトロニダゾールの併用、またはピペラシリン・タゾバクタムなど）を用い、培養結果で狭域化する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "抗菌薬の総投与期間は通常4〜6週間とされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "外科的ドレナージや肝切除は、経皮的ドレナージが不能・不成功の場合、多房性で到達困難な場合、破裂による腹膜炎の場合に限られる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "amebic_liver_abscess",
+      "title": "アメーバ性肝膿瘍",
+      "statements": [
+        {
+          "id": "C28",
+          "text": "アメーバ性肝膿瘍はメトロニダゾール（500〜750 mgを1日3回、7〜10日間）が第一選択で、多くの症例は薬物療法のみで治癒する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "ニトロイミダゾール治療後は腸管内寄生が40〜60%に残存するため、パロモマイシンなどの管腔内薬剤を追加する。省略すると再発しうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "アメーバ性肝膿瘍のドレナージは通常不要で、5〜7日間の薬物治療に反応しない場合、破裂リスクが高い場合、細菌の重複感染が疑われる場合に限って行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "アメーバ性肝膿瘍の穿刺液は無臭でチョコレート色のいわゆるアンチョビペースト状であり、化膿性膿瘍の膿性・悪臭性の内容と異なる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "complications_prognosis",
+      "title": "合併症と予後",
+      "statements": [
+        {
+          "id": "C32",
+          "text": "合併症には敗血症、膿瘍の破裂（腹腔内・胸腔内・心膜）、胸水・膿胸、門脈血栓症がある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "左葉の膿瘍は心膜への破裂リスクが高く、ドレナージの適応を積極的に検討する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C34",
+          "text": "未治療の肝膿瘍は死亡率が高いが、画像診断と経皮的ドレナージの進歩により、現代の死亡率は2〜15%程度とされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C35",
+          "text": "原因不明のKlebsiella肝膿瘍では大腸癌などの基礎疾患が隠れていることがあり、回復後に大腸内視鏡検査が推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC8"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "化膿性肝膿瘍は細菌感染による膿の貯留で、多くは胆道・門脈由来の多菌性感染であり、治療は抗菌薬と経皮的ドレナージが基本である。アメーバ性肝膿瘍はEntamoeba histolyticaによるもので、単発・右葉に多く、メトロニダゾールによる薬物療法のみで治癒することが多く、ドレナージは通常不要である。両者の臨床像・検査所見は似るため、鑑別には渡航歴・血清抗体検査・穿刺液の性状が有用である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4",
+        "SRC5"
+      ],
+      "topic": "化膿性肝膿瘍 vs アメーバ性肝膿瘍"
+    },
+    {
+      "points": "急性胆嚢炎は右季肋部圧痛とMurphy徴候が特徴で、発熱と白血球増多を伴うが、肝実質内の膿瘍は形成しない。肝膿瘍では右季肋部叩打痛が特徴的で、造影CTで肝実質内の辺縁増強を伴う低吸収域が確認できる。両者とも右季肋部痛と発熱を来すため、画像検査による鑑別が重要である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "肝膿瘍 vs 急性胆嚢炎"
+    },
+    {
+      "points": "急性胆管炎は発熱・右季肋部痛・黄疸のCharcot三徴が特徴で、胆道閉塞が原因である。肝膿瘍でも三徴がそろうことがあるが、約30%にとどまり、黄疸を欠く例が多い。胆管炎では内視鏡的胆管ドレナージが治療の中心になるのに対し、肝膿瘍では経皮的ドレナージが中心である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC8"
+      ],
+      "topic": "肝膿瘍 vs 急性胆管炎"
+    },
+    {
+      "points": "肝細胞癌や転移性肝腫瘍は壊死を伴って膿瘍様にみえることがあるが、発熱や白血球増多が乏しく、腫瘍マーカー上昇や造影パターンが異なる。肝膿瘍は発熱・炎症反応の上昇が目立ち、穿刺液が膿性である。診断に迷う場合は穿刺・生検による組織・培養の確認が必要である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "肝膿瘍 vs 肝細胞癌・転移性肝腫瘍"
+    },
+    {
+      "points": "単純性肝嚢胞は無症状のことが多く、壁は薄く内容は漿液性で、発熱や炎症反応を伴わない。感染性肝嚢胞は発熱と嚢胞壁の肥厚を伴い肝膿瘍と似るが、既存の嚢胞の感染という経過が手がかりになる。単純性嚢胞にドレナージや抗菌薬は不要である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "肝膿瘍 vs 単純性肝嚢胞"
+    },
+    {
+      "points": "肝包虫嚢胞はEchinococcus granulosusによる寄生虫性嚢胞で、緩徐に増大し、内部に娘嚢胞や砂状物を認める。穿刺するとアナフィラキシーや腹腔内播種の危険があるため、肝膿瘍と疑って安易に穿刺してはならない。疫学（牧畜地域・犬との接触）と血清抗体検査が鑑別の鍵である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ],
+      "topic": "肝膿瘍 vs 肝包虫嚢胞"
+    },
+    {
+      "points": "横隔膜下膿瘍は横隔膜と肝上面の間に膿が貯留するもので、肝実質内の病変ではない。発熱と右季肋部痛を来し肝膿瘍と似るが、画像で病変が肝実質外にあることが鑑別点である。原因は腹部手術後や腹腔内感染の波及であることが多い。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "肝膿瘍 vs 横隔膜下膿瘍"
+    },
+    {
+      "points": "化膿性門脈炎は門脈の感染性血栓性静脈炎で、虫垂炎・憩室炎などの腹腔内感染から門脈を介して肝へ菌が播種する経路そのものである。肝膿瘍と合併することが多く、門脈血栓を伴う場合は抗凝固療法の是非も検討される。肝膿瘍が門脈血栓を伴う場合は、原発巣の検索が特に重要になる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "肝膿瘍 vs 化膿性門脈炎"
+    },
+    {
+      "points": "経皮的カテーテルドレナージは留置カテーテルで持続的に排膿する方法で、5 cmを超える膿瘍や多房性・粘稠な膿瘍に適し、成功率は85〜95%とされる。針吸引は単回または反復の穿刺排膿で、5 cm以下の単房性膿瘍に適する。大きな膿瘍ではカテーテルドレナージの方が成功率が高いとされる。",
+      "sourceIds": [
+        "SRC8"
+      ],
+      "topic": "経皮的カテーテルドレナージ vs 針吸引"
+    },
+    {
+      "points": "経皮的ドレナージは画像ガイド下に低侵襲で行われ、化膿性肝膿瘍の第一選択のsource controlである。外科的ドレナージや肝切除は、経皮的ドレナージが不能・不成功の場合、多房性で到達困難な場合、破裂による腹膜炎の場合に限られる。肝切除は肝膿瘍の標準治療ではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC8"
+      ],
+      "topic": "経皮的ドレナージ vs 外科的ドレナージ・肝切除"
+    },
+    {
+      "points": "内視鏡的胆管ドレナージは胆道閉塞・胆管炎に対する処置で、胆管と交通する膿瘍や胆道閉塞を伴う場合に併用される。胆道閉塞のない肝膿瘍では適応がなく、肝実質内の膿瘍そのもののドレナージにはならない。肝膿瘍の追加治療として経鼻胆管ドレナージを選ぶのは誤りである。",
+      "sourceIds": [
+        "SRC8"
+      ],
+      "topic": "内視鏡的胆管ドレナージ vs 肝膿瘍の経皮的ドレナージ"
+    },
+    {
+      "points": "ラジオ波焼灼療法は肝細胞癌などの肝腫瘍に対する局所治療で、腫瘍組織を熱凝固壊死させるものである。感染性膿瘍に対しては適応がなく、焼灼しても膿の排出や感染制御にはならない。肝内病変をみたときに腫瘍と膿瘍を混同しないことが重要である。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "ラジオ波焼灼療法 vs 膿瘍ドレナージ"
+    },
+    {
+      "points": "高病原性Klebsiella pneumoniaeによる侵襲性症候群は、K1・K2莢膜血清型の高粘稠性株が糖尿病患者などに肝膿瘍を起こし、眼内炎・髄膜炎・壊死性筋膜炎などの転移性感染を伴う。通常の化膿性肝膿瘍は胆道・門脈由来の多菌性感染が多く、転移性感染はまれである。Klebsiella肝膿瘍では眼科診察と血糖コントロールが重要になる。",
+      "sourceIds": [
+        "SRC4",
+        "SRC6"
+      ],
+      "topic": "Klebsiella侵襲性症候群 vs 通常の化膿性肝膿瘍"
+    },
+    {
+      "points": "真菌性肝膿瘍はCandida属などが原因で、好中球減少や免疫抑制状態の患者に多く、多発性の小膿瘍を形成する。化膿性肝膿瘍は細菌性で、抗菌薬とドレナージが治療の中心であるのに対し、真菌性では抗真菌薬が中心となる。免疫不全患者の多発性肝膿瘍では真菌も鑑別に入れる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "真菌性肝膿瘍 vs 化膿性肝膿瘍"
+    }
+  ],
+  "eraConsiderations": [
+    "1980年代以降、台湾・韓国など東アジアでKlebsiella pneumoniaeが化膿性肝膿瘍の最多起因菌となり、K1・K2莢膜血清型の高病原性株による眼内炎・髄膜炎を伴う侵襲性症候群の概念が確立した。第117回（2023年）の症例は、糖尿病を背景にGram陰性桿菌の菌血症を伴う典型像である。",
+    "2010年のSIS/IDSA腹腔内感染症ガイドラインが長らく治療の根拠とされ、2024年にIDSAがリスク評価・画像診断・微生物学的評価のPart 1を更新した。抗菌薬選択とsource controlに関する後続パートは別途公表される予定で、肝膿瘍の4〜6週間という抗菌薬期間は慣行的なものである。",
+    "経皮的ドレナージの普及により、肝膿瘍の外科手術は限られた症例のみとなり、肝切除は現在では原則として適応がない。第112回（2018年）の時点でも、経皮的ドレナージと抗菌薬の組み合わせが標準治療であった。",
+    "アメーバ性肝膿瘍はメトロニダゾールの導入で薬物療法のみで治癒する疾患となり、ドレナージは破裂リスクの高い症例や薬物治療不応例に限られるようになった。管腔内薬剤の追加による再発予防も確立している。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Liver Abscess",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30855818/",
+      "publisher": "StatPearls (NCBI Bookshelf, PMID 30855818)",
+      "kind": "review",
+      "points": "肝膿瘍の定義（肝実質内の膿の貯留、化膿性・アメーバ性に大別）、原因（胆道系疾患が最多、虫垂炎由来は10%未満）、起因菌（大腸菌、Klebsiella、連鎖球菌、ブドウ球菌、嫌気性菌、多菌性）、単発性膿瘍の約半数が右葉、未治療では死亡率が高いこと。"
+    },
+    {
+      "id": "SRC2",
+      "title": "IDSA 2024 Guideline Update on the Risk Assessment, Diagnostic Imaging, and Microbiological Evaluation of Complicated Intra-abdominal Infections",
+      "url": "https://www.idsociety.org/practice-guideline/intra-abdominal-infections",
+      "publisher": "Infectious Diseases Society of America (Clinical Infectious Diseases 2024)",
+      "kind": "guideline",
+      "points": "IDSA 2024年ガイドラインPart 1（Clin Infect Dis、ciae346）。非妊娠成人で腹腔内膿瘍が疑われる場合、造影CTを最初の画像検査として推奨。重症度評価にはAPACHE IIを24時間以内に用いること、血液培養・腹腔内培養の適応を規定。2010年SIS/IDSAガイドラインの更新。"
+    },
+    {
+      "id": "SRC3",
+      "title": "WSES/GAIS/SIS-E/WSIS/AAST global clinical pathways for patients with intra-abdominal infections",
+      "url": "https://doi.org/10.1186/s13017-021-00387-8",
+      "publisher": "World Society of Emergency Surgery (World J Emerg Surg 2021;16:49)",
+      "kind": "guideline",
+      "points": "WSES・GAIS・SIS-E・WSIS・AASTの多学会合同グローバル臨床パスウェイ。腹腔内感染症の治療の柱は早期診断、迅速なsource control、適切な抗菌薬投与、生理学的安定化であること。感染源の完全な除去と膿の排出がsource controlの目標。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Liver abscess: diagnostic and management issues found in the low resource setting",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6992887/",
+      "publisher": "British Medical Bulletin (Oxford Academic, PMC6992887)",
+      "kind": "journal",
+      "points": "肝膿瘍の総説。米国での発生率2.3/10万人、糖尿病・癌が危険因子。化膿性とアメーバ性の比較表（起因菌、画像、穿刺液、治療）。CT感度97%・超音波85%、血液培養陽性率約50%、アメーバ性はメトロニダゾールで治療可、化膿性は経皮的ドレナージ＋抗菌薬が基本。台湾ではKlebsiellaが88%で糖尿病が頻出、ガス形成性膿瘍は予後不良。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Amebic Liver Abscess",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK430832/",
+      "publisher": "StatPearls (NCBI Bookshelf, NBK430832)",
+      "kind": "review",
+      "points": "アメーバ性肝膿瘍のStatPearls。Entamoeba histolyticaによる最も多い肝外病変。治療はメトロニダゾール500〜750 mg 1日3回 7〜10日間、その後にパロモマイシンなど管腔内薬剤（腸管内残存40〜60%）。ドレナージ適応は5〜7日で改善しない場合、破裂リスク（5 cm超・左葉）、細菌重複感染。破裂後の手術死亡率20〜50%。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Klebsiella pneumoniae Invasive Liver Abscess Syndrome",
+      "url": "https://www.gastrojournal.org/article/S0016-5085(18)30116-1/fulltext",
+      "publisher": "Gastroenterology (2018)",
+      "kind": "journal",
+      "points": "Klebsiella pneumoniae侵襲性肝膿瘍症候群。K1・K2莢膜血清型の高病原性株が1980年代以降アジアで主要な肝膿瘍原因となり、string test陽性の高粘稠性が特徴。糖尿病患者で眼内炎・髄膜炎・壊死性筋膜炎などの転移性感染を起こしやすく、血糖コントロールが重要。治療はアシルアミノペニシリン・カルバペネム・セファロスポリン系で4〜6週間。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Amebic liver abscess by Entamoeba histolytica",
+      "url": "https://www.wjgnet.com/2307-8960/full/v10/i36/13157.htm",
+      "publisher": "World Journal of Clinical Cases (2022;10:13157-13166)",
+      "kind": "journal",
+      "points": "アメーバ性肝膿瘍の総説（順天堂大学）。メトロニダゾールと管腔内薬剤による薬物療法が基本で、経皮的カテーテルドレナージが必要なのは約15%の症例のみ。予後は良好でほぼ全例が回復する。診断はPCR・ELISAによるEntamoeba histolyticaの検出が中心。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Pyogenic Liver Abscess: Diagnosis, Klebsiella Hypervirulent Strain, Drainage, and Antibiotic Management",
+      "url": "https://gomdorimedical.com/2026/06/01/pyogenic-liver-abscess-management/",
+      "publisher": "gomdori MD (hepatology guideline summary)",
+      "kind": "review",
+      "points": "化膿性肝膿瘍の管理総説。発熱・右季肋部痛・黄疸の三徴は約30%のみ。5 cm超でカテーテルドレナージ、48〜72時間で抗菌薬不応ならドレナージ、外科は到達困難・破裂例に限定。抗菌薬は4〜6週間（セフトリアキソン＋メトロニダゾールなど）。胆管交通例ではERCPドレナージを併用。Klebsiella例では眼科診察と回復後の大腸内視鏡が推奨される。現代の死亡率2〜15%。"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; 2026-12-19)",
+  "researchedAt": "2026-12-19T02:12:00+09:00",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

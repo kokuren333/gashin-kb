@@ -1,0 +1,550 @@
+{
+  "conceptId": "intestinal-obstruction-ileus",
+  "nameJa": "腸閉塞・イレウス",
+  "nameEn": "Intestinal obstruction and ileus",
+  "questionIds": [
+    "medical-113-D-043",
+    "medical-119-A-033",
+    "medical-120-C-055"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "腸管の機械的閉塞を伴う病態を腸閉塞症、機械的閉塞を伴わず腸蠕動または腸運動の欠如に起因する病態をイレウスとして明確に区別する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "腸閉塞症は、腸管内容物の肛門管への流出が障害・停滞・逆流する病態の総称である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "偽性腸閉塞症は機械的閉塞がないのに腸管の閉塞症状を繰り返し、しばしば腸切除などの手術が必要となる疾患群であり、イレウスに分類されながら別に認識すべき病態である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "胆石イレウスは、胆石が胆道消化管瘻孔（多くは胆嚢十二指腸瘻孔）を経て腸管内に迷入し、嵌頓して生じる機械的腸閉塞である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態生理",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "閉塞部より口側の腸管は拡張し、腸内容物とガスが貯留して腹痛・嘔吐・腹部膨満を生じる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "腸管拡張が進むと腸管壁の静脈還流障害、浮腫、動脈血流障害の順に進行し、虚血・壊死・穿孔に至ることがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "嘔吐と腸管内への水分貯留により脱水・電解質異常をきたし、尿素窒素上昇や腎機能障害を伴うことがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "麻痺性イレウスは神経性・炎症性機序による蠕動抑制で生じ、機械的閉塞を伴わない。術後、電解質異常、オピオイド使用、重症疾患などが誘因となる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "疫学",
+      "statements": [
+        {
+          "id": "C9",
+          "text": "小腸閉塞の最多の原因は術後癒着である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "大腸閉塞の原因の約60%は大腸癌であり、最多の原因である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "日本の急性腹症の原因疾患のうち、腸閉塞症は男性では3番目、女性では2番目に頻度が高い。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "胆石イレウスは全小腸閉塞の約1%とまれな原因で、高齢者に多い。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症状",
+      "statements": [
+        {
+          "id": "C13",
+          "text": "腸閉塞の主な症状は腹痛、嘔吐、腹部膨満、排便および排ガスの停止である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "小腸の高位閉塞では早期の胆汁性嘔吐が目立ち、遠位の閉塞では著明な膨満と遅れて現れる糞臭性嘔吐が特徴的である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "機械的閉塞の腹痛は疝痛性であることが多く、麻痺性イレウスでは鈍い軽度の腹痛にとどまることが多い。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC9",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "聴診で金属音と呼ばれる高調で亢進した腸雑音を認めることがあり、機械的閉塞を示唆する所見の一つである。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC11"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断",
+      "statements": [
+        {
+          "id": "C17",
+          "text": "造影CTは、閉塞の有無・部位・移行部・原因・虚血合併を一度に評価でき、癒着が原因か不明な場合や虚血・絞扼が疑われる場合の選択検査である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "腹部単純X線では拡張した腸管、立位または側臥位での鏡面像、階段状に並ぶ鏡面像をみるが、診断能は限られ、所見がなくても閉塞を除外できない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "CTで腸管壁の造影不良、腸管壁肥厚、腸間膜浮腫、遊離液、腸管壁内ガスや門脈内ガスを認める場合は、虚血・絞扼を示唆し緊急手術の適応を検討する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "胆石イレウスでは、腸管拡張、胆道内気腫、異所性結石の3つを合わせたRigler三徴が診断の手がかりとなる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "血液検査では白血球増多、CRP上昇、乳酸上昇などが虚血や重症度の手がかりになるが、単独の検査値では閉塞の診断や手術適応は決められない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "直腸診は、直腸癌などの内腔性病変が触知されることがあり、大腸閉塞の原因検索の手がかりになる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C23",
+          "text": "腹膜炎、絞扼、虚血がある場合は保存療法の禁忌であり、緊急手術を行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "虚血徴候のない腸閉塞の保存療法の原則は、絶食、経鼻胃管またはイレウス管による減圧、輸液と電解質の補正である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "癒着性部分小腸閉塞では、水溶性造影剤チャレンジが診断と治療の両面で用いられ、投与後24時間以内に造影剤が結腸に到達すれば保存的な解除が予測される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "虚血徴候のない保存療法は72時間程度までとし、それを超えて解除されなければ手術を検討する。ただし経過中の悪化があれば72時間を待たず手術に移る。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "胆石イレウスの基本手術は、腸切開による結石摘出で閉塞を解除することであり、胆嚢摘出や瘻孔閉鎖は同時にせず、患者の状態をみて後日に回すことが多い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "穿孔徴候のない悪性大腸閉塞では、左側結腸癌に対する大腸ステント留置を手術への橋渡しとして検討でき、緩和目的ではステントが優先される治療選択肢である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "経口腸管洗浄剤は、腸閉塞および腸閉塞の疑いのある患者、腸管穿孔のある患者には禁忌である。腸閉塞を疑う患者には、問診・触診・直腸診・画像検査で腸閉塞でないことを確認した後に投与する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "下剤や経口腸管洗浄剤は機械的腸閉塞の治療にはならず、閉塞が疑われる間は投与しない。腸管内圧上昇により腸管穿孔を起こすおそれがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prognosis",
+      "title": "予後",
+      "statements": [
+        {
+          "id": "C31",
+          "text": "腸閉塞症の発症後30日以内の死亡率は7.2%と報告されている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "大腸閉塞は死亡率10〜20%とされる重篤な病態であり、早期の原因評価と治療方針の決定が求められる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "その他",
+      "statements": [
+        {
+          "id": "C33",
+          "text": "高齢者では急性腹症の病態把握が困難で危険度が増すことがあり、症状が非典型的でも閉塞を念頭に置く。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "機械的腸閉塞は物理的な閉塞があり、疝痛・金属音・移行部を伴い、絞扼すれば緊急手術となる。麻痺性イレウスは閉塞がなく蠕動が抑制された状態で、腸管はびまん性に拡張し移行部がなく、原因の除去と支持療法が中心である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC9"
+      ],
+      "topic": "機械的腸閉塞 vs 麻痺性イレウス"
+    },
+    {
+      "points": "小腸閉塞は癒着が最多で、早期の嘔吐と疝痛が目立ち、部分閉塞なら保存療法で解除されることが多い。大腸閉塞は大腸癌が最多で、発症は緩徐なことが多く、嘔吐は遅れて現れ、完全閉塞は保存療法で解除されにくい。",
+      "sourceIds": [
+        "SRC2",
+        "SRC6"
+      ],
+      "topic": "小腸閉塞 vs 大腸閉塞"
+    },
+    {
+      "points": "胆石イレウスは胆石が胆道消化管瘻孔を経て腸管に迷入し嵌頓した機械的閉塞で、手術で結石を除去する必要がある。単なる胆石症・胆嚢炎は胆嚢内の結石・炎症であり、腸管閉塞をきたさない。胆嚢ドレナージでは腸管内の結石は除去できない。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5"
+      ],
+      "topic": "胆石イレウス vs 胆石症・胆嚢炎"
+    },
+    {
+      "points": "癒着性腸閉塞は既往手術の癒着によるものが多く、水溶性造影剤チャレンジを含む保存療法が有効なことが多い。胆石イレウスは癒着ではなく結石の嵌頓によるため、保存療法での解除は期待できず、結石摘出手術が基本となる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "胆石イレウス vs 癒着性腸閉塞"
+    },
+    {
+      "points": "部分閉塞はガス・便の通過が残り、保存療法で解除される可能性がある。完全閉塞は通過が完全に途絶し、保存療法の成功率は低く、虚血・穿孔の危険が高いため手術の閾値が低い。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "完全閉塞 vs 部分閉塞"
+    },
+    {
+      "points": "単純閉塞は腸管の通過障害のみで血流は保たれる。絞扼性・閉鎖輪閉塞では腸間膜血流も障害され、虚血・壊死・穿孔へ速やかに進むため、保存療法を行わず緊急手術となる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC6"
+      ],
+      "topic": "単純閉塞 vs 絞扼性・閉鎖輪閉塞"
+    },
+    {
+      "points": "偽性腸閉塞症は機械的閉塞がないのに閉塞症状を繰り返し、しばしば腸切除などの手術が必要となる疾患群である。麻痺性イレウスは通常一過性で原因除去により改善する。両者の区別には画像での機械的閉塞の除外が要る。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "偽性腸閉塞症 vs 麻痺性イレウス"
+    },
+    {
+      "points": "造影CTは閉塞部位・原因・移行部・虚血徴候を一度に評価でき、原因不明時や虚血疑い時の選択検査である。単純X線は簡便で初期評価に使われるが診断能は限られ、正常でも閉塞を除外できない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "造影CT vs 腹部単純X線"
+    },
+    {
+      "points": "腹部MRIは軟部組織の描出に優れるが、撮影時間が長く救急の閉塞評価の第一選択にはならない。造影CTは迅速で虚血・穿孔の評価も可能であり、閉塞が疑われる救急例ではCTが優先される。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "造影CT vs 腹部MRI"
+    },
+    {
+      "points": "FDG-PETは腫瘍の代謝評価に用いられるが、閉塞の有無・部位・虚血の緊急評価には適さず、閉塞疑いの次の検査として選ばれない。原因が悪性腫瘍と判明した後の病期評価で検討される検査である。",
+      "sourceIds": [
+        "SRC2",
+        "SRC6"
+      ],
+      "topic": "造影CT vs FDG-PET"
+    },
+    {
+      "points": "上下部消化管内視鏡は閉塞部位の直視・生検・ステント留置に役立つことがあるが、閉塞の全体像・虚血・穿孔の評価はCTに劣り、閉塞下での前処置や送気には穿孔の危険がある。閉塞疑いの初期評価はCTが先である。",
+      "sourceIds": [
+        "SRC6",
+        "SRC7"
+      ],
+      "topic": "造影CT vs 消化管内視鏡"
+    },
+    {
+      "points": "腸管洗浄剤は大量の水分とともに腸管内容を排出させる前処置薬で、閉塞・閉塞疑いでは禁忌である。下剤も閉塞の治療にはならず、閉塞時に投与すれば腸管内圧を上げて穿孔の危険を高める。いずれも閉塞が疑われる間は投与しない。",
+      "sourceIds": [
+        "SRC8",
+        "SRC6"
+      ],
+      "topic": "腸管洗浄剤 vs 下剤"
+    },
+    {
+      "points": "胆石イレウスの基本手術は腸切開による結石摘出（イレウス解除術）である。腹腔鏡下胆嚢摘出術は胆嚢内の結石に対する手術で、腸管内に嵌頓した結石は除去できず、閉塞は解除されない。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5"
+      ],
+      "topic": "イレウス解除術（結石摘出） vs 胆嚢摘出術"
+    },
+    {
+      "points": "悪性大腸閉塞では、穿孔徴候がなければ左側結腸癌に対する大腸ステント留置を手術への橋渡しとして検討でき、緊急手術を待期的手術に変えうる。穿孔・虚血・腹膜炎がある場合はステントではなく緊急手術となる。",
+      "sourceIds": [
+        "SRC7",
+        "SRC10"
+      ],
+      "topic": "大腸ステント留置 vs 緊急手術（悪性大腸閉塞）"
+    }
+  ],
+  "eraConsiderations": [
+    "2015年版の急性腹症診療ガイドラインで、従来の機械性イレウスを腸閉塞、腸管麻痺のみをイレウスとして区別する用語整理が提唱され、2025年版（第2版）でもこの定義が継続され、偽性腸閉塞症の概念が加えられた。",
+    "腹部単純X線は従来、腸閉塞疑いの初期画像とされてきたが、造影CTの普及により、原因不明時や虚血疑い時にはCTが選択検査とされるようになった。単純X線の位置づけは初期評価として残るが、診断能の限界が強調されるようになった。",
+    "悪性大腸閉塞に対する大腸ステントは、2014年版ESGEガイドラインでは限られた症例の代替手段とされていたが、2020年改訂では左側閉塞性結腸癌に対する手術への橋渡しとして議論すべき選択肢となり、JSCCRガイドライン2024年版でも弱い推奨として位置づけられた。",
+    "経口腸管洗浄剤については、腸管穿孔・腸閉塞の死亡例の報告を受けて警告・禁忌が追加改訂され、腸閉塞を疑う患者では投与前に閉塞でないことを確認することが添付文書上明確化された。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "急性腹症診療ガイドライン2025 第2版 第III章 急性腹症の定義",
+      "url": "https://www.jsum.or.jp/uploads_files/guideline/shindankijun/kyuuseihukusyou2025/kyuuseihukusyou2025_03.pdf",
+      "publisher": "日本超音波医学会ほか8学会合同（急性腹症診療ガイドライン2025 第2版）",
+      "kind": "guideline",
+      "points": "腸閉塞症とイレウスの定義の区別、偽性腸閉塞症の位置づけ、疫学と30日死亡率、高齢者での病態把握の困難さ。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Bologna guidelines for diagnosis and management of adhesive small bowel obstruction (ASBO): 2017 update",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29946347/",
+      "publisher": "World Society of Emergency Surgery",
+      "kind": "guideline",
+      "points": "癒着性小腸閉塞の診断・治療。CTが選択検査、保存療法の原則と禁忌、72時間の目安、水溶性造影剤チャレンジ。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Evaluation and management of small-bowel obstruction: An EAST practice management guideline",
+      "url": "https://www.east.org/Content/documents/practicemanagementguidelines/Evaluation_and_management_of_small_bowel.14.pdf",
+      "publisher": "Eastern Association for the Surgery of Trauma",
+      "kind": "guideline",
+      "points": "小腸閉塞の評価におけるCTの推奨、単純X線の診断能の限界、水溶性造影剤の意義。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Diagnosis and Management of Gallstone Ileus: An Individualized Approach Based on Clinical Presentation and Patient Comorbidities",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12317371/",
+      "publisher": "Cureus",
+      "kind": "review",
+      "points": "胆石イレウスの病態（胆道消化管瘻孔からの迷入）、Rigler三徴、CTが診断の選択検査、結石摘出が基本手術。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Mechanical Small Bowel Obstruction Due to Gallstone Ileus: Diagnostic Challenges and Surgical Management",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10520897/",
+      "publisher": "Cureus",
+      "kind": "review",
+      "points": "胆石イレウスの頻度（全小腸閉塞の約1%）、終末回腸への嵌頓、結石摘出単独と一期的・二期的手術の選択肢。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Evidence-based, cost-effective management of large bowel obstruction: An algorithm",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12893129",
+      "publisher": "Journal of Trauma and Acute Care Surgery Emergency General Surgery Algorithms Work Group",
+      "kind": "guideline",
+      "points": "大腸閉塞の原因（大腸癌約60%）、症状、CTによる評価、死亡率10〜20%、経口腸管洗浄の禁忌。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Self-expandable metal stents for obstructing colonic and extracolonic cancer: ESGE Guideline - Update 2020",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32259849/",
+      "publisher": "European Society of Gastrointestinal Endoscopy",
+      "kind": "guideline",
+      "points": "悪性大腸閉塞に対する大腸ステントの適応。CTによる十分な評価の後に行うこと、手術への橋渡しと緩和での位置づけ。"
+    },
+    {
+      "id": "SRC8",
+      "title": "モビプレップ配合内用剤 添付文書",
+      "url": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/111890_7990102A1024_1_06",
+      "publisher": "独立行政法人医薬品医療機器総合機構（PMDA）",
+      "kind": "official",
+      "points": "経口腸管洗浄剤の禁忌（腸閉塞・腸閉塞疑い・腸管穿孔）と警告。腸閉塞でないことの確認後に投与すること。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Ileus",
+      "url": "https://preview.ncbi.nlm.nih.gov/books/NBK558937/",
+      "publisher": "StatPearls, NCBI Bookshelf",
+      "kind": "review",
+      "points": "イレウスの定義、機械的閉塞との区別、術後イレウスの経過、原因と評価。"
+    },
+    {
+      "id": "SRC10",
+      "title": "Japanese Society for Cancer of the Colon and Rectum (JSCCR) guidelines 2024 for the treatment of colorectal cancer",
+      "url": "https://www.springermedizin.de/japanese-society-for-cancer-of-the-colon-and-rectum-jsccr-guidel/51666928",
+      "publisher": "日本大腸癌研究会（JSCCR）",
+      "kind": "guideline",
+      "points": "閉塞性大腸癌に対するステント留置の手術への橋渡しとしての弱い推奨。"
+    },
+    {
+      "id": "SRC11",
+      "title": "Obstructive colorectal cancer: Current treatment strategy",
+      "url": "https://achaiki-iatriki.gr/?p=374",
+      "publisher": "Achaiki Iatriki",
+      "kind": "review",
+      "points": "閉塞性大腸癌の症状（膨満・疝痛・嘔吐）、CTが選択検査、右側と左側での治療選択。"
+    }
+  ],
+  "researchedBy": "Muse survey (wave35)",
+  "researchedAt": "",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

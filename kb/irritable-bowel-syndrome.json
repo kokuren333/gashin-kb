@@ -1,0 +1,543 @@
+{
+  "conceptId": "irritable-bowel-syndrome",
+  "nameJa": "過敏性腸症候群",
+  "nameEn": "Irritable Bowel Syndrome (IBS)",
+  "questionIds": [
+    "medical-116-D-051",
+    "medical-117-A-056",
+    "medical-119-C-030",
+    "medical-119-E-013",
+    "medical-120-E-003"
+  ],
+  "sections": [
+    {
+      "type": "definition_rome_iv",
+      "title": "定義とRome IV診断基準：腹痛が必須",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "過敏性腸症候群（IBS）は、器質的疾患で説明できない反復する腹痛と便通異常を特徴とする腸脳相関障害（旧・機能性消化管障害）である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "Rome IV基準では、最近3か月間に平均週1日以上の反復する腹痛があり、①排便に関連する、②排便回数の変化を伴う、③便形状の変化を伴う、のうち2項目以上を満たすことが必要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "Rome IV基準は最近3か月間満たされ、症状発現が診断の少なくとも6か月前であることが求められる。数日〜数週間の急性下痢・腹痛だけではIBSと診断しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "IBS診断に必須なのは腹痛である。下痢・便秘は病型により有無が異なり、どちらか一方は必須でない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "腹部膨満感はIBSに高頻度にみられるがRome IV基準には含まれず、診断に必須ではない。食欲不振も必須症状ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "Rome IIIで用いられた「腹部不快感」はRome IVでは削除され、腹痛の頻度も月3日以上から平均週1日以上へ厳格化された。排便による改善だけでなく、排便で悪化する場合も「排便に関連する」に含まれる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "subtypes_pathophysiology",
+      "title": "病型・病態・臨床像",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "IBSは便形状により下痢型（IBS-D）、便秘型（IBS-C）、混合型（IBS-M）、分類不能型（IBS-U）に分けられ、病型で薬物選択が変わる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "病型判定にはBristol便形状尺度を用い、硬便（1〜2型）と軟便・水様便（6〜7型）の割合で分類する。症状のない日は普通便でも、症状日に水様便・頻回排便となれば下痢型として扱いうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "病態には内臓知覚過敏、消化管運動異常、腸脳相関の異常、腸内細菌叢や粘膜免疫の変化などが関与し、ストレス・食事・外出予定などで症状が誘発・増悪しうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "診察では下腹部を中心とする軽度圧痛や腸蠕動音亢進を認めることがあるが、反跳痛、腹部腫瘤、発熱、貧血などの器質的疾患を示す所見は通常伴わない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "IBSは慢性に増悪・寛解を繰り返し、遅刻・欠勤など日常生活やQOLを損なうが、通常は体重減少や栄養障害を来さない。体重が維持・増加していることは警告所見ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "alarm_differential",
+      "title": "警告症状と鑑別：出血はIBSで説明しない",
+      "statements": [
+        {
+          "id": "C12",
+          "text": "下血・血便はIBSの症状ではなく警告症状である。下血を認めたら大腸癌、炎症性腸疾患、虚血性腸炎、痔核など出血源を検索し、IBSで説明してはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "警告症状・所見には、血便・下血、便潜血検査陽性、意図しない体重減少、貧血、発熱、夜間症状、腹部・直腸腫瘤、炎症反応上昇、高齢での新規発症、大腸癌・炎症性腸疾患の家族歴などがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "大腸癌では下血・便潜血陽性・便通変化・貧血・体重減少を来しうる。潰瘍性大腸炎では粘血便・下痢・腹痛を来すが、吐血は上部消化管出血の症候であり潰瘍性大腸炎の組合せとして正しくない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "虚血性大腸炎では腹痛に続く下痢・下血がみられ、非閉塞性腸管虚血症（NOMI）でも腸管虚血により腹痛・下血を来しうる。いずれもIBSと異なり出血を伴いうる器質的疾患である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "便通異常はIBSの中核症状である。一方、嚥下障害は膵炎の症候ではなく、黄疸は腸閉塞の症候ではなく、腹部膨隆は胃食道逆流症の典型的症候ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "食べ過ぎたときの胸やけは胃食道逆流症などを示唆する上部消化管症状であり、それ自体は下部消化管内視鏡検査の根拠にはならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "脈拍96/分程度の頻脈や腸蠕動音の軽度亢進は非特異的で、単独では大腸内視鏡検査の根拠にならない。体重増加も警告所見である体重減少とは逆である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4",
+            "SRC9"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "workup_colonoscopy",
+      "title": "検査と大腸内視鏡の適応",
+      "statements": [
+        {
+          "id": "C19",
+          "text": "警告症状がなくRome IV基準を満たす若年者では、IBSは除外診断ではなく症状に基づく積極的診断（positive diagnosis）が推奨され、過剰な検査を避けて早期に治療を開始する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "日本消化器病学会ガイドラインでは、警告症状・危険因子・通常検査の異常が1つ以上ある患者に大腸内視鏡検査が適応となる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "便潜血検査陽性は大腸癌などの出血性病変の精査対象であり、IBS様症状がある患者でも下部消化管内視鏡検査を行う根拠になる。便潜血陽性をIBSで説明してはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "下痢型IBSが疑われる場合、炎症性腸疾患の鑑別にCRPや便中カルプロテクチン、セリアック病の血清学的検査などが状況に応じて用いられる。便中病原体のルーチン検査は通常推奨されない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "大腸内視鏡で異常がなく、貧血・体重減少・発熱・関節痛などもなければ器質的疾患の可能性は下がり、Rome IV基準に基づくIBS診断を支持する。ただし内視鏡正常はIBS診断の必須条件ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療：生活・食事療法と病型別薬物療法、麻薬性鎮痛薬は不適切",
+      "statements": [
+        {
+          "id": "C24",
+          "text": "治療の基本は病態説明、食事・生活指導、ストレス対処、運動・睡眠の調整であり、日本のガイドラインでは第1段階として食事療法・行動変容・腸管標的薬を4週間行い、反応により段階を進める。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "食物繊維は水溶性食物繊維（サイリウム／イスパグラ等）が全般症状・腹痛の改善に有用で、少量から漸増する。不溶性食物繊維（小麦ふすま等）は膨満・腹痛を悪化させることがあり避ける。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "プロバイオティクスは全般症状・腹痛に対する選択肢となりうるが、特定の菌種・菌株の優位性は確立していない。効果がなければ漫然と継続しない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "下痢型IBSでは止痢薬（ロペラミド等）が排便回数・便意切迫を減らすために用いられる。便秘や膨満を来さないよう用量を調整する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "セロトニン5-HT3受容体拮抗薬ラモセトロンは日本で下痢型IBSに適応があり、排便亢進・下痢を抑え大腸痛覚過敏も抑制する。便秘・硬便に注意し、食事・生活指導で改善しない患者に考慮する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "抗コリン薬を含む鎮痙薬はIBSの腹痛に対する選択肢であるが、全例に有効ではなく、無効例では他機序の薬剤へ切り替える。便秘型では運動抑制により便秘を悪化させうる点に注意する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "麻薬性鎮痛薬（オピオイド）はIBSの腹痛治療に適切でない。依存、便秘、悪心、耐性、麻薬性腸症候群による腹痛増悪などの危険があり、慢性腹痛管理では避ける。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "難治例では低用量三環系抗うつ薬などの中枢性神経調節薬、腸管標的心理療法（認知行動療法・腸管指向催眠療法等）が用いられる。SSRIはIBS全般症状への使用が推奨されない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "低FODMAP食は限定期間の試行として全般症状改善に用いられうるが、長期の過剰な食事制限は避け、再導入を含め専門的指導の下で行う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC10"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "腹痛はRome IVの必須項目。下痢・便秘は病型を決めるが、どちらか一方は必須でない。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "腹痛 vs 下痢・便秘"
+    },
+    {
+      "points": "膨満感は高頻度だが診断基準に含まれず必須でない。必須なのは反復する腹痛。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "腹部膨満感 vs 腹痛"
+    },
+    {
+      "points": "Rome IVは「不快感」を削除し腹痛を平均週1日以上に厳格化。排便で悪化する場合も関連ありに含む。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "Rome IV vs Rome III"
+    },
+    {
+      "points": "下痢型は止痢薬・5-HT3拮抗薬、便秘型は水溶性食物繊維・下剤・分泌促進薬などが中心。病型を誤ると症状を悪化させる。",
+      "sourceIds": [
+        "SRC5",
+        "SRC6"
+      ],
+      "topic": "下痢型 vs 便秘型の治療"
+    },
+    {
+      "points": "水溶性（サイリウム等）は有用、不溶性（小麦ふすま等）は膨満・腹痛を悪化させうる。",
+      "sourceIds": [
+        "SRC10"
+      ],
+      "topic": "水溶性 vs 不溶性食物繊維"
+    },
+    {
+      "points": "ラモセトロンは下痢型IBSの適応薬。麻薬性鎮痛薬は依存・便秘・腹痛増悪の危険があり不適切。",
+      "sourceIds": [
+        "SRC6",
+        "SRC10"
+      ],
+      "topic": "5-HT3拮抗薬 vs 麻薬性鎮痛薬"
+    },
+    {
+      "points": "ロペラミド等は下痢・切迫感の抑制に用いる。腹痛を麻薬性鎮痛薬で抑える治療はIBSでは行わない。",
+      "sourceIds": [
+        "SRC5",
+        "SRC10"
+      ],
+      "topic": "止痢薬 vs 鎮痛薬としてのオピオイド"
+    },
+    {
+      "points": "便潜血陽性は内視鏡精査の根拠。腸蠕動音亢進や脈拍96/分は非特異的で単独では根拠にならない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC8"
+      ],
+      "topic": "便潜血陽性 vs 腸蠕動音亢進・軽度頻脈"
+    },
+    {
+      "points": "意図しない体重減少は警告症状。体重増加は警告所見でなく、IBSを否定も肯定もしない。",
+      "sourceIds": [
+        "SRC4",
+        "SRC9"
+      ],
+      "topic": "体重減少 vs 体重増加"
+    },
+    {
+      "points": "食べ過ぎ時の胸やけは上部消化管症状で下部内視鏡の根拠でない。下血・血便は警告症状で精査対象。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "胸やけ vs 下血"
+    },
+    {
+      "points": "IBSは下血・粘血便・貧血・体重減少を伴わない。粘血便は潰瘍性大腸炎、下血・便潜血陽性・貧血は大腸癌などを考える。",
+      "sourceIds": [
+        "SRC4",
+        "SRC8"
+      ],
+      "topic": "IBS vs 潰瘍性大腸炎・大腸癌"
+    },
+    {
+      "points": "虚血性疾患は腹痛に下血を伴いうる器質的疾患。慢性反復性で出血のない便通異常・腹痛はIBSの像。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "IBS vs 虚血性大腸炎・NOMI"
+    },
+    {
+      "points": "吐血は上部消化管出血、下血は下部消化管出血が中心。潰瘍性大腸炎の出血は粘血便・下血であり吐血ではない。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "吐血 vs 下血"
+    },
+    {
+      "points": "警告症状のないRome IV合致例では過剰検査を避け積極的に診断・治療する。警告症状があれば内視鏡等で器質的疾患を除外する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "積極的診断 vs 除外診断"
+    }
+  ],
+  "eraConsiderations": [
+    "第116回（2022年）・第117回（2023年）時点で、日本消化器病学会IBS診療ガイドライン2020（Rome IV採用）とACGガイドライン2021が公表済みであり、腹痛必須・警告症状での内視鏡・病型別治療という出題の骨格は現行と一致する。",
+    "Rome IVは2016年に公表され、Rome IIIの「腹部不快感」を削除して腹痛を必須とした。第119回・第120回で腹痛が診断必須と問われるのはこの改訂を反映する。",
+    "ラモセトロンは日本で下痢型IBS治療薬として使用されてきた5-HT3受容体拮抗薬で、海外のアロセトロンとは適応・安全性管理が異なる。国試では日本の適応で判断する。",
+    "プロバイオティクスや食物繊維は補助的治療として位置づけられ、菌株特異的な推奨は確立していない。選択肢としては「適切でないもの」には当たらない水準で問われる。",
+    "麻薬性鎮痛薬を慢性の機能性腹痛に用いない原則は時代を通じて不変で、依存・麻薬性腸症候群への注意はむしろ強まっている。",
+    "便潜血検査陽性時の精密検査として大腸内視鏡を行う原則は大腸癌検診・診療を通じて一貫しており、IBS様症状があっても例外ではない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Evidence-based clinical practice guidelines for irritable bowel syndrome 2020. J Gastroenterol",
+      "url": "https://link.springer.com/article/10.1007/s00535-020-01746-z",
+      "publisher": "Japanese Society of Gastroenterology / Springer Nature Link",
+      "kind": "guideline",
+      "points": "日本消化器病学会ガイドライン第2版。診断はRome IV基準に基づき、警告症状・危険因子・通常検査異常があれば大腸内視鏡適応。第1段階は食事・行動変容・腸管標的薬4週間、反応により段階的治療へ進む"
+    },
+    {
+      "id": "SRC2",
+      "title": "ACG Clinical Guideline: Management of Irritable Bowel Syndrome. Am J Gastroenterol 2021;116:17-44",
+      "url": "https://cdn.ncpodcast.net/file/NCPodcast/allegati/ACG_Clinical_Guideline__IBS-2020.pdf",
+      "publisher": "American College of Gastroenterology",
+      "kind": "guideline",
+      "points": "Rome IVによる積極的診断、膨満は診断に不要、警告症状（血便・体重減少等）では精査、低FODMAP食、腸管指向心理療法、病型別薬物療法"
+    },
+    {
+      "id": "SRC3",
+      "title": "Rome Criteria and a Diagnostic Approach to Irritable Bowel Syndrome",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5704116/",
+      "publisher": "PMC",
+      "kind": "review",
+      "points": "Rome IV基準の全文（週1日以上の腹痛、排便関連・排便回数変化・便形状変化のうち2項目以上、発現6か月前・最近3か月）、Rome IIIとの違い、4病型とBristol便形状尺度"
+    },
+    {
+      "id": "SRC4",
+      "title": "Irritable bowel syndrome: Diagnosis (Clinical Knowledge Summary)",
+      "url": "https://cks.nice.org.uk/topics/irritable-bowel-syndrome/diagnosis/diagnosis/",
+      "publisher": "NICE",
+      "kind": "guideline",
+      "points": "警告症状（体重減少、直腸出血、便潜血陽性、鉄欠乏性貧血、腫瘤、家族歴等）、Rome IV基準と病型、膨満は基準外だが示唆的"
+    },
+    {
+      "id": "SRC5",
+      "title": "Pharmacological management of irritable bowel syndrome (IBS)",
+      "url": "https://gastro.org/clinical-guidance/pharmacological-management-of-irritable-bowel-syndrome-ibs/",
+      "publisher": "American Gastroenterological Association",
+      "kind": "guideline",
+      "points": "AGA薬物療法ガイドライン要約。下痢型にロペラミド・アロセトロン等、鎮痙薬、三環系抗うつ薬を提案し、SSRIは推奨しない"
+    },
+    {
+      "id": "SRC6",
+      "title": "医療用医薬品：イリボー（ラモセトロン塩酸塩）添付文書情報",
+      "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00062525",
+      "publisher": "KEGG / JAPIC",
+      "kind": "official",
+      "points": "下痢型IBS治療剤。食事・生活指導で改善しない患者に考慮。5-HT3受容体遮断により排便亢進・下痢と大腸痛覚過敏を抑制。男女で用量が異なる"
+    },
+    {
+      "id": "SRC7",
+      "title": "イリボー錠2.5・5μg 添付文書（2021年3月改訂）",
+      "url": "https://amn.astellas.jp/content/dam/jp/amn/jp/ja/di/doc/Pdfs/DocNo202109715_y.pdf?redirect=false",
+      "publisher": "アステラス製薬",
+      "kind": "official",
+      "points": "効能は下痢型過敏性腸症候群、作用機序は5-HT3受容体遮断による下痢抑制と大腸痛覚過敏抑制、継続可否は3か月を目処に検討"
+    },
+    {
+      "id": "SRC8",
+      "title": "大腸癌（診断ガイドライン解説）",
+      "url": "https://www.jslm.org/books/guideline/05_06/170.pdf",
+      "publisher": "日本臨床検査医学会",
+      "kind": "guideline",
+      "points": "便潜血検査陽性例では全大腸内視鏡検査が推奨される。大腸癌の症状として腹痛・便通変化・下血、深部大腸病変では鉄欠乏性貧血"
+    },
+    {
+      "id": "SRC9",
+      "title": "Diagnosis and management of irritable bowel syndrome in adults in primary care: summary of NICE guidance. BMJ 2008",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2265348/",
+      "publisher": "PMC / BMJ",
+      "kind": "guideline",
+      "points": "NICEのレッドフラッグ（意図しない体重減少、直腸出血、貧血、腹部・直腸腫瘤、炎症マーカー上昇、家族歴）と二次医療機関への紹介"
+    },
+    {
+      "id": "SRC10",
+      "title": "Guideline Summary for Treatment of Irritable Bowel Syndrome in Adults",
+      "url": "https://praxismed.org/article/4b61c7ab-cfa9-4b58-ae86-5582d5532ead?z=38289",
+      "publisher": "Praxis Medical Insights",
+      "kind": "review",
+      "points": "ガイドライン要約。水溶性食物繊維は有用・不溶性は悪化、プロバイオティクス12週間試行、ロペラミドは下痢型の第一選択、抗コリン性鎮痙薬は便秘型で悪化しうる、オピオイド回避"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

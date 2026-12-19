@@ -1,0 +1,560 @@
+{
+  "conceptId": "metastatic-spinal-cord-compression",
+  "nameJa": "転移性脊髄圧迫",
+  "nameEn": "metastatic spinal cord compression",
+  "questionIds": [
+    "medical-113-A-067",
+    "medical-115-D-037"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "転移性脊髄圧迫は、がんが脊椎に転移し、硬膜外への進展や椎体の破壊・骨折によって脊髄または馬尾を圧迫する状態である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "NICE NG234では、脊髄転移と転移性脊髄圧迫を区別し、後者を脊髄または馬尾の悪性圧迫と定義し、脊椎への直接浸潤による圧迫も対象に含める。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "転移性脊髄圧迫は腫瘍学的救急であり、速やかな診断と治療を行わなければ不可逆的な神経障害に至る。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態生理",
+      "statements": [
+        {
+          "id": "C4",
+          "text": "圧迫の多くは椎体転移が硬膜外腔へ進展することによるもので、椎体の病的骨折による骨片の後方突出も圧迫の原因となる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "腫瘍による直接の機械的圧迫に加え、静脈うっ滞と血管原性浮腫が脊髄障害を増悪させ、進行すると脊髄の虚血・脱髄・軸索障害に至る。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "脊髄の血流障害が不可逆的になる前に除圧すれば神経機能の回復が期待できるが、完全麻痺が長引くと回復は困難になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "疫学",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "転移性脊髄圧迫はがん患者の約3〜5%に生じるとされ、NICEの一般向け資料では約100人に3〜5人と記載されている。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "脊髄転移の好発部位は胸椎であり、報告により約60〜70%を占め、腰椎・仙椎が約20〜30%、頸椎が約10%とされる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "原発巣として多いのは乳がん、肺がん、前立腺がんであり、リンパ腫、多発性骨髄腫、腎細胞がんも原因となる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "約20〜35%の症例で多発レベルの硬膜外病変を伴うため、全脊椎の評価が必要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症状",
+      "statements": [
+        {
+          "id": "C11",
+          "text": "背部痛は最も早期かつ最も多い症状で、約90%以上の患者にみられ、神経症状に先行することが多い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "脊髄転移を示唆する疼痛の特徴は、持続する強い痛み、進行性の痛み、体動で増悪する機械的疼痛、咳嗽・くしゃみ・排便時のいきみで増悪する痛み、睡眠を妨げる夜間痛、局所の圧痛である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "神経症状として下肢の筋力低下、歩行障害、感覚障害、神経根痛、膀胱直腸障害がみられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "圧迫レベル以下の感覚障害、腱反射の亢進や病的反射、脊椎棘突起の叩打痛が診察所見として重要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断",
+      "statements": [
+        {
+          "id": "C15",
+          "text": "疑われる場合は全脊椎MRIを可及的速やかに、遅くとも24時間以内に行うことが推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "MRIは矢状断T1強調像やSTIR像で全脊椎を撮像し、病変部では水平断像を追加して圧迫の程度を評価する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "単純X線写真は脊髄圧迫の診断には用いず、MRIが禁忌の場合はCTで代用する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "骨シンチグラフィは骨転移の検出には有用だが、脊髄圧迫の有無や程度の評価にはMRIに劣る。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "硬膜外圧迫の程度はBilsky分類で評価し、0が骨のみ、1a〜1cが髄膜・脊髄への接触を伴う硬膜外病変、2が脳脊髄液が残存する脊髄圧迫、3が脳脊髄液が消失した脊髄圧迫である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "脊椎の安定性はSINSで評価し、0〜6点が安定、7〜12点が不安定の可能性あり、13〜18点が不安定とされる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C21",
+          "text": "神経症状または徴候のある転移性脊髄圧迫では、デキサメタゾン16mgを可及的速やかに投与し、手術または放射線治療を待つ間は1日16mgを継続し、その後漸減する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "高用量デキサメタゾンは重篤な副作用を有意に増やす一方、神経学的転帰の改善は示されておらず、通常量を超える投与は避ける。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "適応のある患者では、直接除圧手術に術後放射線治療を加えると、放射線治療単独より歩行能力の維持・回復に優れる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "Patchellらのランダム化試験では、手術＋放射線治療群の84%が治療後に歩行可能であったのに対し、放射線治療単独群は57%であった。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "手術が適さない転移性脊髄圧迫には、決定後24時間以内の緊急放射線治療が推奨され、ASTRO 2024では8Gy/1回、16Gy/2回、20Gy/5回、30Gy/10回のいずれかが推奨されている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "手術の適応判断では、神経学的状態、腫瘍の放射線感受性、脊椎の安定性、全身状態と予後を統合するNOMSの枠組みが用いられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "放射線感受性の高い腫瘍であるリンパ腫や多発性骨髄腫、小細胞肺がんなどでは、放射線治療と全身治療が中心となることが多い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "抗がん化学療法は全身治療の基本ではあるが、急性の脊髄圧迫に対する緊急の除圧手段にはならず、まず検討すべき治療ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "脊椎の不安定性が疑われる場合は、速やかな安静・固定を行い、段階的な座位・荷重で安定性を評価する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prognosis",
+      "title": "予後",
+      "statements": [
+        {
+          "id": "C30",
+          "text": "治療開始時の神経学的状態が予後を最も強く規定し、歩行可能な状態で治療を開始できた患者ほど歩行能力が維持されやすい。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "脊髄圧迫を伴う転移性脊椎腫瘍の予後予測には、改訂TokuhashiスコアやTomitaスコアが用いられ、全身状態、臓器転移、骨転移数、原発巣、麻痺の程度などを点数化する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "改訂Tokuhashiスコアでは、0〜8点は生存6か月未満、9〜11点は6か月以上、12〜15点は1年以上が予測される目安とされてきたが、近年の治療進歩により予測精度の見直しが議論されている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "その他・リハビリテーションと支持療法",
+      "statements": [
+        {
+          "id": "C33",
+          "text": "残存機能訓練やリハビリテーションは、確定治療による除圧・固定の後に行うものであり、急性期のまず検討すべき治療ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C34",
+          "text": "乳がんや骨髄腫による脊椎病変では、疼痛軽減と椎体骨折・虚脱のリスク低減のためビスホスホネートが用いられることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "骨粗鬆症性骨折も背部痛と円背をきたすが、がんの既往がなく、神経症状を伴わないことが多い。転移性圧迫ではがん既往、進行性・夜間の疼痛、神経症状が手がかりとなり、MRIで腫瘍性病変と脊髄圧迫を確認する。",
+      "sourceIds": [
+        "SRC2",
+        "SRC7"
+      ],
+      "topic": "骨粗鬆症性椎体圧迫骨折"
+    },
+    {
+      "points": "椎間板ヘルニアは神経根痛と片側性の下肢症状が中心で、がん既往や全身症状を伴わない。転移性脊髄圧迫では胸椎好発、両側性・レベル以下の症状、膀胱直腸障害を伴いやすい。",
+      "sourceIds": [
+        "SRC8",
+        "SRC2"
+      ],
+      "topic": "腰椎椎間板ヘルニア"
+    },
+    {
+      "points": "馬尾症候群は鞍状感覚障害と膀胱直腸障害をきたす点で類似するが、原因は多く椎間板ヘルニアである。がん既往のある患者の馬尾圧迫では転移をまず疑い、全脊椎MRIで評価する。",
+      "sourceIds": [
+        "SRC2",
+        "SRC8"
+      ],
+      "topic": "馬尾症候群（椎間板ヘルニアによるもの）"
+    },
+    {
+      "points": "原発性脊髄腫瘍は髄内・髄外に発生し緩徐に進行することが多い。転移性脊髄圧迫は既知のがんの既往と多発骨転移を伴い、急速に進行する点が異なる。",
+      "sourceIds": [
+        "SRC8",
+        "SRC1"
+      ],
+      "topic": "原発性脊椎・脊髄腫瘍"
+    },
+    {
+      "points": "硬膜外膿瘍は発熱、背部痛、神経症状の三徴をきたし、炎症反応上昇と感染の危険因子を伴う。転移性圧迫では発熱や炎症所見に乏しく、がん既往とMRIの腫瘍性病変が鑑別点となる。",
+      "sourceIds": [
+        "SRC8",
+        "SRC2"
+      ],
+      "topic": "脊髄硬膜外膿瘍"
+    },
+    {
+      "points": "硬膜外血腫は抗凝固薬使用や外傷後に急性発症する。転移性圧迫は亜急性〜進行性の経過をとり、がん既往と椎体病変を伴う点が異なる。",
+      "sourceIds": [
+        "SRC8"
+      ],
+      "topic": "脊髄硬膜外血腫"
+    },
+    {
+      "points": "横断性脊髄炎は感染後や自己免疫性に急性のレベル以下症状をきたすが、背部痛や椎体病変を伴わず、MRIで脊髄内信号変化を示す。転移性圧迫では椎体・硬膜外の腫瘍性病変がみられる。",
+      "sourceIds": [
+        "SRC8",
+        "SRC2"
+      ],
+      "topic": "横断性脊髄炎"
+    },
+    {
+      "points": "圧迫のない脊椎転移は疼痛のみで神経症状がなく、MRIは1週間以内でよいとされる。神経症状を伴う転移性脊髄圧迫は腫瘍学的救急であり、24時間以内のMRIと即時の対応が必要である。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "圧迫を伴わない脊椎転移"
+    },
+    {
+      "points": "病的骨折のみでは疼痛と脊椎不安定性が主で、神経症状はない。脊髄圧迫を伴う場合は筋力低下・感覚障害・膀胱直腸障害が加わり、除圧の要否が治療判断の中心となる。",
+      "sourceIds": [
+        "SRC7",
+        "SRC5"
+      ],
+      "topic": "病的骨折のみ（脊髄圧迫なし）"
+    },
+    {
+      "points": "多発性骨髄腫は放射線感受性が高く、放射線治療と全身治療が中心となり、手術の優先度は低いことが多い。放射線抵抗性腫瘍では手術＋放射線治療の意義が大きい。",
+      "sourceIds": [
+        "SRC5",
+        "SRC3"
+      ],
+      "topic": "多発性骨髄腫による脊椎病変"
+    },
+    {
+      "points": "リンパ腫は放射線感受性・化学療法感受性が高く、放射線治療や全身治療が第一選択となりやすい。未診断のリンパ腫が疑われる場合、ステロイド投与は生検前に診断を妨げる可能性があるため注意する。",
+      "sourceIds": [
+        "SRC2",
+        "SRC5"
+      ],
+      "topic": "リンパ腫による脊髄圧迫"
+    },
+    {
+      "points": "癌性髄膜炎は多発性の神経根症状や脳神経症状、髄液中の腫瘍細胞を特徴とする。転移性脊髄圧迫は単一レベルの機械的圧迫によるレベル以下症状が中心である。",
+      "sourceIds": [
+        "SRC8"
+      ],
+      "topic": "癌性髄膜炎（髄膜癌腫症）"
+    },
+    {
+      "points": "変形性脊髄症は頸椎に多く、緩徐進行性の痙性歩行障害をきたす。転移性脊髄圧迫は胸椎好発で、がん既往と疼痛を伴い、亜急性に進行する。",
+      "sourceIds": [
+        "SRC8",
+        "SRC7"
+      ],
+      "topic": "変形性脊椎症による脊髄症"
+    },
+    {
+      "points": "脊髄梗塞は突然発症の対麻痺と解離性感覚障害をきたし、背部痛は軽いことが多い。転移性脊髄圧迫は疼痛が先行し、数日〜数週で進行する経過をとる。",
+      "sourceIds": [
+        "SRC8"
+      ],
+      "topic": "脊髄梗塞"
+    }
+  ],
+  "eraConsiderations": [
+    "NICE CG75（2008年）は2023年のNG234に置き換えられ、MSCCコーディネーター体制、24時間以内の全脊椎MRI、デキサメタゾン16mg、緊急放射線治療の枠組みが整理された。",
+    "Patchell試験（2005年）以前は放射線治療単独が標準的であったが、同試験以降、適応のある患者では手術＋術後放射線治療が歩行維持に優れることが確立した。",
+    "ASTRO 2024年ガイドラインでは、手術不能例の従来型放射線治療として8Gy/1回を含む複数レジメンが推奨され、単回照射の位置づけが明確になった。",
+    "改訂Tokuhashiスコア（2005年）は近年の全身治療の進歩により予測精度の見直しが議論されており、2017年改訂版やNESMSなど新しい予測モデルの検証が進んでいる[?]。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Spinal metastases and metastatic spinal cord compression (NG234)",
+      "url": "https://www.nice.org.uk/guidance/ng234",
+      "publisher": "National Institute for Health and Care Excellence (NICE)",
+      "kind": "guideline",
+      "points": "MSCCの定義、疫学（がん患者の約3〜5%）、腫瘍学的救急としての位置づけ、24時間以内の全脊椎MRI。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Spinal metastases and metastatic spinal cord compression (NG234) — Recommendations",
+      "url": "https://www.nice.org.uk/guidance/ng234/chapter/Recommendations",
+      "publisher": "National Institute for Health and Care Excellence (NICE)",
+      "kind": "guideline",
+      "points": "疼痛の特徴、デキサメタゾン16mg、MRIの撮像法と時間枠、単純X線を用いないこと、緊急放射線治療、SINS・予後スコアの使用、ビスホスホネート。"
+    },
+    {
+      "id": "SRC3",
+      "title": "External Beam Radiation Therapy for Palliation of Symptomatic Bone Metastases: An ASTRO Clinical Practice Guideline",
+      "url": "https://www.sciencedirect.com/science/article/pii/S036030162401246X",
+      "publisher": "American Society for Radiation Oncology (ASTRO)",
+      "kind": "guideline",
+      "points": "脊髄圧迫に対する放射線治療の推奨、手術不能例の線量（8Gy/1回、16Gy/2回、20Gy/5回、30Gy/10回）、手術＋術後放射線治療の条件付き推奨、デキサメタゾン併用。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Direct decompressive surgical resection in the treatment of spinal cord compression caused by metastatic cancer: a randomised trial",
+      "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736%2805%2966954-1/fulltext?utm_source=chatgpt.com",
+      "publisher": "The Lancet",
+      "kind": "primary",
+      "points": "Patchell試験：手術＋放射線治療群の歩行可能率84% vs 放射線単独57%、歩行維持期間中央値122日 vs 13日。"
+    },
+    {
+      "id": "SRC5",
+      "title": "The NOMS framework: approach to the treatment of spinal metastatic tumors",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4063402/",
+      "publisher": "The Oncologist (PMC4063402)",
+      "kind": "review",
+      "points": "神経学的・腫瘍学的・機械的・全身的因子を統合するNOMSの意思決定枠組み、放射線感受性と硬膜外進展による治療選択。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Correlation Between the Spinal Instability Neoplastic Score (SINS) and Patient Reported Outcomes",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10416601/",
+      "publisher": "Global Spine Journal (PMC10416601)",
+      "kind": "review",
+      "points": "SINSの区分（0〜6点安定、7〜12点不安定の可能性、13〜18点不安定）とBilsky硬膜外脊髄圧迫分類（0〜3）の記載。"
+    },
+    {
+      "id": "SRC7",
+      "title": "転移性脊椎腫瘍",
+      "url": "https://www.joa.or.jp/public/sick/condition/spinal_neoplasm.html",
+      "publisher": "日本整形外科学会",
+      "kind": "society",
+      "points": "転移性脊椎腫瘍の症状・病態・診断・治療の概要、化学療法・ホルモン療法が基本、局所の放射線照射と支持性喪失時の固定術。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Comprehensive Insights into Metastasis-Associated Spinal Cord Compression: Pathophysiology, Diagnosis, Treatment, and Prognosis",
+      "url": "https://mdpi-res.com/d_attachment/jcm/jcm-13-03590/article_deploy/jcm-13-03590.pdf?version=1718794081",
+      "publisher": "Journal of Clinical Medicine 2024;13:3590",
+      "kind": "review",
+      "points": "疫学（部位別頻度、原発巣別頻度、多発レベル）、病態生理、症状頻度、鑑別診断の枠組み。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Interventions for the treatment of metastatic extradural spinal cord compression in adults",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6513178/",
+      "publisher": "Cochrane Database of Systematic Reviews (PMC6513178)",
+      "kind": "review",
+      "points": "高用量ステロイドの重篤副作用リスク、手術の有効性のエビデンス、歩行可能な安定脊椎例での放射線治療。"
+    },
+    {
+      "id": "SRC10",
+      "title": "Optimization of the Revised Tokuhashi Scoring System: New Prognostic Criteria for Metastatic Spinal Tumor in Surgical Cases",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8026203/",
+      "publisher": "Spine Surgery and Related Research (PMC8026203)",
+      "kind": "primary",
+      "points": "改訂Tokuhashiスコアの元の予後区分（0〜8点、9〜11点、12〜15点）と近年の予測精度の低下、新しい区分の提案。"
+    },
+    {
+      "id": "SRC11",
+      "title": "Epidural spinal cord compression from metastatic tumor: diagnosis and treatment",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/655653/",
+      "publisher": "PubMed (PMID 655653)",
+      "kind": "primary",
+      "points": "転移性硬膜外脊髄圧迫130例の解析：疼痛が96%の主症状、胸椎が68%を占めた。"
+    }
+  ],
+  "researchedBy": "Muse survey (wave43)",
+  "researchedAt": "",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

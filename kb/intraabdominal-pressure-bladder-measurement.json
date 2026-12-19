@@ -1,0 +1,235 @@
+{
+  "conceptId": "intraabdominal-pressure-bladder-measurement",
+  "nameJa": "腹腔内圧の膀胱内測定",
+  "nameEn": "Bladder Pressure Measurement of Intra-abdominal Pressure",
+  "questionIds": [
+    "medical-118-C-068"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "腹腔内圧と膀胱内圧測定",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "腹腔内圧（IAP）は腹腔内に存在する圧力であり、WSACS 2013年成人基準では、膀胱が測定可能で膀胱損傷などの適用外条件がない場合、間欠的測定の基準標準部位は膀胱内である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "膀胱は少量の生理食塩液を注入すると、壁のコンプライアンスが高い受動的リザーバー兼圧トランスデューサーとして働き、膀胱内圧の変化が腹腔内圧を反映する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "成人重症患者では、IAPは通常約5〜7 mmHgである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "腹部コンパートメント症候群との関連",
+      "statements": [
+        {
+          "id": "C4",
+          "text": "腹部コンパートメント症候群（ACS）は、WSACS 2013年成人基準では、持続するIAP 20 mmHg超に、新たな臓器機能障害または臓器不全を伴う状態と定義される。腹膜灌流圧（APP）が60 mmHg未満であることは必須条件ではない。小児には別の基準がある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "腹腔内高血圧症（IAH）は、WSACS 2013年成人基準では、IAPが持続的または反復して12 mmHg以上となる状態である。小児には別の診断閾値がある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "WSACS 2013年小児基準では、ACSは持続するIAP 10 mmHg超にIAPに起因する新規または悪化した臓器機能障害を伴う状態、IAHはIAPが持続的または反復して10 mmHg超となる状態と定義され、成人の12 mmHg以上・20 mmHg超という閾値を小児にそのまま適用しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "大外傷、腹部手術、腸管麻痺・腸管拡張、腸管浮腫、大量輸液または陽性水分バランスは、IAH・ACSのリスク因子である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "IAP上昇は横隔膜を頭側へ偏位させ、胸腔内圧上昇、静脈還流低下、心拍出量低下、肺コンプライアンス低下などを生じ得る。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "測定方法と解釈",
+      "statements": [
+        {
+          "id": "C9",
+          "text": "WSACS 2013年成人基準の標準的な間欠的膀胱内圧測定では、膀胱内への滅菌生理食塩液注入量は最大25 mLとする。これは小児基準の注入量とは異なる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "IAPはmmHgで表し、完全仰臥位、腹筋収縮がない状態、呼気終末に測定し、トランスデューサーは中腋窩線の高さでゼロ点調整する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "WSACS 2013年成人管理推奨では、重症または重篤な外傷患者にIAH・ACSの既知のリスク因子が少なくとも1つあればIAP測定を開始し、IAHが存在する場合に限り、重症状態が続く間はプロトコル化した反復的または連続的なIAPモニタリングを行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "WSACS 2013年小児基準では、間欠的IAP測定の膀胱内注入量は体重1 mL/kg（最小3 mL、最大25 mL）の滅菌生理食塩液とされ、成人の最大25 mLを小児に一律適用しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "膀胱損傷、神経因性膀胱、尿路流出障害、緊満した骨盤内血腫では膀胱内圧測定が実施困難または膀胱内圧を腹腔内圧の代理値として解釈しにくいため、これらを一律に『測定値が不正確』と断定せず、代替測定法を考慮する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "本症例では、交通外傷、腹腔内臓器損傷に対する開腹手術、小腸浮腫、閉腹後という状況からIAH・ACSのリスクがあり、腹腔内圧の標準的な間接測定部位として膀胱が最も有用である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "胸腔",
+      "points": "胸腔内圧は腹腔内圧そのものではない。IAP上昇に伴って胸腔内圧が二次的に上昇することはあるが、IAPの間欠的測定における基準標準部位は膀胱である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "食道",
+      "points": "食道内圧は胸腔内・呼吸力学に関連する圧であり、WSACSが定めるIAPの基準測定部位ではない。腹腔内圧測定の標準的選択肢は膀胱内圧である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "頭蓋内",
+      "points": "頭蓋内圧は頭蓋内の圧であり、IAPの直接的な測定部位ではない。IAP上昇により頭蓋内圧が二次的に上昇することはあるが、ACS評価のIAP測定には用いない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "動脈内",
+      "points": "動脈内で測定する平均動脈圧（MAP）は循環動態の指標であり、IAPそのものではない。腹膜灌流圧はMAP−IAPで計算されるため、動脈圧測定だけではIAPを測定できない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "膀胱",
+      "points": "膀胱内圧は、膀胱が測定可能で膀胱損傷などの適用外条件がない場合、少量の生理食塩液を用いて腹腔内圧を間接的に反映させる方法であり、WSACS 2013年成人基準の間欠的IAP測定における基準標準である。小児では1 mL/kg（3〜25 mL）の別基準を用いる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC3"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "WSACSは2006年にIAP・IAH・ACSのコンセンサス定義を示し、2013年に定義と管理推奨を更新した。2013年版では、膀胱内圧測定を間欠的IAP測定の基準標準とし、最大25 mLの滅菌生理食塩液注入、呼気終末・仰臥位・中腋窩線ゼロ点を示している。",
+    "測定開始条件には出典ページ間の版・掲載内容の差がある。2013年本文の表5は、重症または重篤な外傷患者で既知のリスク因子が少なくとも1つあれば測定を推奨し、IAHがある場合に反復測定を推奨する。一方、WSACS公式要約ページ（2026年12月11日確認）は初回ベースライン測定にリスク因子2つ以上、IAHがある場合に重症経過中の連続測定と記載するため、同ページを2013年本文と同一条件として扱わない。",
+    "2026年12月11日にWSACS公式要約ページとPubMed・PMCを確認した範囲では、2013年コンセンサスが最新の包括的定義・管理ガイドライン本文として公開されている。WSACSは2022〜2023年に将来のガイドライン候補を調査し、その結果が2024年に公表されたが、新たな包括的WSACSガイドライン本文は確認できなかったため、本ファイルの閾値・測定標準は2013年版（成人・小児の適用範囲を明記）の主張に限定する。",
+    "第118回医師国家試験の出題時期である2024年頃にも、膀胱内圧を用いたIAP測定は標準的な知識であり、2026年時点で確認できる公式WSACS要約でもこの原則は維持されている。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Intra-abdominal hypertension and the abdominal compartment syndrome: updated consensus definitions and clinical practice guidelines from the World Society of the Abdominal Compartment Syndrome",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3680657/",
+      "publisher": "World Society of the Abdominal Compartment Syndrome / Intensive Care Medicine",
+      "kind": "guideline",
+      "points": "IAPの定義、膀胱内圧測定の基準標準、最大25 mL注入、測定条件、正常IAP、IAH・ACSの定義、リスク因子、IAPモニタリング推奨を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "WSACS Consensus Guidelines Summary",
+      "url": "https://www.wsacs.org/education/436/wsacs-consensus-guidelines-summary/",
+      "publisher": "World Society of the Abdominal Compartment Syndrome",
+      "kind": "society",
+      "points": "WSACS公式要約として、IAP、APP、測定条件、膀胱内圧測定、正常値、IAH・ACSの定義およびIAP測定推奨を支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Abdominal compartment syndrome – Intra-abdominal hypertension: Defining, diagnosing, and managing",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3132369/",
+      "publisher": "Critical Care",
+      "kind": "review",
+      "points": "膀胱が受動的リザーバー・圧トランスデューサーとして機能する機序、IAPの間接測定法、膀胱内圧測定の利点と限界、IAP上昇による胸腔内圧・心肺・頭蓋内圧への影響を支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "International cross-sectional survey on current and updated definitions of intra-abdominal hypertension and abdominal compartment syndrome",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11664920/",
+      "publisher": "World Journal of Emergency Surgery / WSACS",
+      "kind": "primary",
+      "points": "WSACSが2022〜2023年に将来のガイドライン候補を国際調査したこと、2013年版が最後に更新された包括的ガイドラインであることを支持する。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-10",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

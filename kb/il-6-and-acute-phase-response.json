@@ -1,0 +1,180 @@
+{
+  "conceptId": "il-6-and-acute-phase-response",
+  "nameJa": "IL-6と急性期反応",
+  "nameEn": "IL-6 and the Acute-Phase Response",
+  "questionIds": [
+    "medical-116-C-022"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "急性期反応とCRP",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "CRPは炎症や組織障害に応答して肝細胞で産生される代表的な急性期蛋白である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "IL-6によるCRP誘導",
+      "statements": [
+        {
+          "id": "C2",
+          "text": "IL-6は炎症局所などで産生され、肝細胞を刺激してCRPを含む急性期蛋白の合成を誘導する、急性期反応の主要なサイトカインである。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "IL-6の受容体シグナルは共通シグナル伝達分子gp130を介し、主にJAK/STATおよびMAPK経路を活性化して急性期反応関連遺伝子の転写を促進する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "IL-1とTNF-αは炎症反応を統括する重要な炎症性サイトカインであり、さまざまな細胞でIL-6産生を促進し得る。さらに、IL-1βは肝細胞でCRP産生を刺激し、その作用はIL-6中和により減弱するため、IL-1βはIL-6による急性期蛋白誘導に協調的に関与し得る。ただし、炎症性疾患でみられるCRP上昇に最も直接的かつ主要に関与するサイトカインはIL-6である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC4",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "TGF-βは急性期反応に影響し得る一方、抗炎症作用も有し、CRP誘導の主要サイトカインとして扱われるIL-6とは役割が異なる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "IFN-γはマクロファージ活性化、病原体認識、抗原提示、細胞内殺菌能の増強などを担うが、CRP上昇を誘導する主要な肝細胞刺激因子ではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "したがって、設問の正答はb（IL-6）である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "IL-1",
+      "points": "IL-1は発熱や炎症細胞の活性化など炎症反応の中心的メディエーターで、IL-6産生を誘導し得る。IL-1β自体も肝細胞でCRP産生を刺激し得るが、その作用はIL-6中和で減弱するため、IL-6経路と協調して作用し得る。一方、肝細胞でCRPを含む急性期蛋白合成を主要に誘導するサイトカインはIL-6である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "TNF-α",
+      "points": "TNF-αは血管内皮障害、炎症細胞動員、組織炎症の増幅に重要であり、IL-6産生を促進し得る。ただし、CRP上昇の主要な肝細胞刺激因子としてはIL-6が位置づけられる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "TGF-β",
+      "points": "TGF-βは組織修復・線維化や免疫調節に関与し、急性期反応に影響することもあるが、抗炎症作用も併せ持つ。CRP上昇に最も関与するサイトカインという設問の答えにはならない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "インターフェロンγ",
+      "points": "IFN-γは主にマクロファージ活性化、抗原提示、細胞内殺菌能の増強など細胞性免疫を担う。CRPを含む急性期蛋白の肝合成を主要に誘導するサイトカインではない。",
+      "sourceIds": [
+        "SRC5"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第116回（2022年頃）を含む2017〜2026年頃の標準的な医学教育では、炎症時のCRP上昇を肝細胞におけるIL-6作用と結び付ける理解は基本的に不変である。",
+    "1988年の成人ヒト肝細胞研究では、IL-1とIL-6の双方がCRP合成を刺激し、IL-1の作用がIL-6中和で減弱したことから、IL-1βがIL-6作用に協調的に関与し得ることが示された。これはIL-6を急性期蛋白誘導の主要因子とする理解を変更するものではない。",
+    "IL-6が急性期蛋白合成の主要な肝細胞刺激因子であることは1980年代のヒト肝細胞研究と1990年の総説で確立され、その後もgp130-JAK/STATシグナルの理解が進展したが、設問の正誤判定を変更する標準的な版変更は確認されない。",
+    "本設問は診断基準・治療適応・用量を問うものではなく、該当する日本の診療ガイドラインの版変遷は確認対象にならない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Interleukin-6 and the acute phase response",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1133681/",
+      "publisher": "The Biochemical Journal",
+      "kind": "review",
+      "points": "IL-6と急性期反応の関係、急性期蛋白産生、IL-1・TNF・TGF-βなど他サイトカインとの関係を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Interleukin-6 is the major regulator of acute phase protein synthesis in adult human hepatocytes",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2464504/",
+      "publisher": "FEBS Letters",
+      "kind": "primary",
+      "points": "成人ヒト肝細胞における急性期蛋白合成の主要調節因子としてIL-6を支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Principles of interleukin (IL)-6-type cytokine signalling and its regulation",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1223585/",
+      "publisher": "The Biochemical Journal",
+      "kind": "review",
+      "points": "IL-6型サイトカインによる急性期反応、gp130、JAK/STATおよびMAPKシグナルを支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "[Cytokines in inflammation]",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8564567/",
+      "publisher": "Comptes Rendus des Séances de la Société de Biologie et de ses Filiales",
+      "kind": "review",
+      "points": "IL-1・TNFの炎症反応における役割、IL-6による肝急性期蛋白産生、TGF-βの免疫調節・抗炎症作用を支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Interferon-gamma: an overview of signals, mechanisms and functions",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14525967/",
+      "publisher": "Journal of Leukocyte Biology",
+      "kind": "review",
+      "points": "IFN-γの主な機能としてマクロファージ応答、抗原提示、抗微生物エフェクター機能、免疫調節を支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "The effect of interleukin-1, interleukin-6 and its interrelationship on the synthesis of serum amyloid A and C-reactive protein in primary cultures of adult human hepatocytes",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3261980/",
+      "publisher": "Biochemical and Biophysical Research Communications",
+      "kind": "primary",
+      "points": "成人ヒト肝細胞でIL-1とIL-6がCRP産生を刺激し、IL-6中和抗体がIL-1によるCRP産生刺激を減弱させることから、IL-1βの作用にIL-6が重要に関与することを支持する。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-10",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}
