@@ -1,0 +1,432 @@
+{
+  "conceptId": "decompression-sickness",
+  "nameJa": "減圧症",
+  "nameEn": "Decompression sickness",
+  "questionIds": [
+    "medical-114-D-035",
+    "medical-115-A-014"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "減圧症（DCS）は、周囲圧低下時に組織または血液中に不活性ガスの気泡が形成され、機械的障害や血流障害などによって臓器障害を生じる病態である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "主な契機は潜水後の浮上であるが、潜水後の航空機搭乗、急速な高度上昇、高圧・低圧チャンバーからの減圧でも起こり得る。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "減圧症は、肺の過膨張による動脈ガス塞栓とは病因が異なるが、潜水後の現場では両者を区別しにくく、初期対応は共通することがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態生理",
+      "statements": [
+        {
+          "id": "C4",
+          "text": "高圧環境で吸入した窒素などの不活性ガスが血液・組織に溶解し、減圧が速いと過飽和となって気泡を形成する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "気泡は組織を直接障害するほか、血流閉塞、血小板・凝固系の活性化、血管内皮障害、毛細血管漏出などを介して症状を生じる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "発症時期・誘因",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "症状は浮上後早期に出現することが多く、重症例では通常1〜3時間以内に発症し、大部分は24時間以内に発症する。ただし、潜水後の航空機搭乗など追加の減圧があると遅れて発症し得る。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "潜水後に高度へ移動すると、残存する溶存窒素の気泡化が促進され、減圧症のリスクが高まる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症状",
+      "statements": [
+        {
+          "id": "C8",
+          "text": "代表的な症状は関節痛、四肢のしびれ・感覚低下、皮疹、倦怠感である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "関節痛は肩、肘、手関節、手、膝、足関節などに生じ得る、深部性で鈍い痛みとして現れることが多く、関節痛だけなら軽症型（旧称Type I）に典型的である。ただし、関節痛に感覚障害、振戦を含む運動症状、筋力低下、運動失調などが併存する場合は神経症状を伴う減圧症として重症度を再評価し、関節痛だけを根拠に軽症型とは分類しない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "神経症状として筋力低下、運動失調、めまい、麻痺、排尿障害・膀胱直腸障害などを認めることがあり、重症度が高い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "呼吸困難、肺水腫、ショックなどの心肺症状を呈することもある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "減圧障害に関連する慢性・遅発性骨病変として、減圧性骨壊死（dysbaric osteonecrosis、無菌性骨壊死）が起こり得る。これは明らかな急性減圧症発作後に限られず、潜水者やケーソン・圧気作業者などの反復または長時間の圧曝露後に生じ得る。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC13"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断",
+      "statements": [
+        {
+          "id": "C13",
+          "text": "診断は、潜水または高度曝露の状況、減圧から症状出現までの時間、症状の種類を総合して臨床的に行う。確定に必須の単一画像検査や血液検査はない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "潜水後24時間以内に関節痛、感覚障害、皮疹、倦怠感、神経症状などが出現した場合は減圧症を疑うが、24時間は発症の目安であって除外基準ではない。診断では、潜水後の航空機搭乗・高度移動など追加減圧の時刻と、最初の症状が出現した時刻を分けて確認し、遅発例を数値だけで除外しない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "本症例では、4日前と一昨日に潜水し、一昨日の夕方に航空機へ搭乗して帰宅した後、帰宅日の就寝時に右中指の近位指節間関節痛に気づき、翌日に指先の感覚異常を覚え、受診日に書字時の指先の振戦を認めた。勤務日数だけでは有機溶剤の種類・濃度・実際の曝露量を判断できないため、潜水・航空機搭乗という追加減圧の時間関係と、関節症状に感覚・運動症状が続いた組合せを重視すると、減圧症が最も整合する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C16",
+          "text": "減圧症が疑われる場合は緊急疾患として扱い、気道・呼吸・循環が不安定なら基本的な蘇生・安定化を優先しつつ、可能な限り早期に高濃度酸素を投与して、再圧治療に対応できる専門施設へ相談・搬送する。搬送経路と再圧の要否は、症状、安定性、発症からの時間、施設までの距離・危険性を含めて専門医または潜水医学医と調整する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "減圧症の確定的治療は高圧酸素を用いた再圧治療であるが、再圧を一律に行うとは限らない。安定または改善する軽症の減圧症では、再圧施設がない遠隔地などで、資格ある潜水医学医が症状、連続神経学的診察、搬送の危険性・物流、再圧しない不利益を評価して再圧を見送ることがあり、適応とプロトコルは高気圧医学の専門医が判断する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "軽症で症状が安定または改善している場合でも、再圧治療の要否を自己判断せず、資格ある潜水医学医の助言の下で連続した神経学的診察と経時的観察を行う。神経症状または心肺症状がある場合や、いったん改善しても再燃・再発が疑われる場合は、軽症例の観察扱いにせず緊急に再圧治療施設へ相談・搬送する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prognosis",
+      "title": "予後",
+      "statements": [
+        {
+          "id": "C19",
+          "text": "減圧症は軽い関節痛から重篤な神経・心肺障害、ショック、死亡まで幅広い臨床像をとる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "重症例では永続的な神経障害を残し得るため、症状が一時的に改善しても緊急評価を要する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "問題文の職業性疾患・鑑別との関係",
+      "statements": [
+        {
+          "id": "C21",
+          "text": "有機溶剤中毒では中枢神経系・末梢神経系などの障害を認め得て、厚生労働省の認定基準には反復する相当量の曝露、曝露条件に伴う症状変化、作業離脱による改善、四肢知覚・運動障害などの評価が示されている。しかし本症例の塗料店勤務は週3日午前中という情報だけで、溶剤の種類・濃度・換気・作業時間・実際の曝露量は判断できない。したがって勤務日数を除外根拠にせず、潜水・航空機搭乗後の関節痛、翌日の感覚異常、受診日の書字時振戦という時間的関連と症状の組合せを減圧症優先の根拠とする。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "情報機器作業（旧VDT作業）では、眼疲労、頸肩腕・腰背部を含む筋骨格系症状、精神的疲労などが問題となるが、潜水後に急性発症する関節痛や末梢感覚障害を典型症状とはしない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "頸肩腕障害は、手・腕・肩を使う作業や長時間の同一姿勢で誘発・悪化し得る、頸部・肩・上肢を中心とする職業性筋骨格系障害である。厚生労働省資料は手・腕・肩の痛みやしびれ、同一姿勢による悪化を示すが、潜水・航空機搭乗後に急に出現して進行した関節痛・末梢感覚異常・振戦を説明する根拠には乏しい。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "動揺病",
+      "points": "動揺病は航空機の揺れなどによる視覚・前庭感覚の不一致で生じ、主症状は悪心、嘔吐、めまい、冷汗、顔面蒼白などである。関節痛や局所的な感覚障害は典型的でなく、潜水後の症状としては減圧症を優先する。",
+      "sourceIds": [
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "頸肩腕障害",
+      "points": "頸肩腕障害は長時間の同一姿勢や上肢作業により誘発・悪化する職業性障害で、頸部・肩・上肢を中心とする筋骨格系症状が主体である。潜水後の減圧と時間的に結びついた指関節痛・感覚障害を説明しにくい。",
+      "sourceIds": [
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "有機溶剤中毒",
+      "points": "有機溶剤曝露では中枢・末梢神経系障害を生じ、振戦や四肢末端部疼痛が出ることがある。しかし診断には曝露の種類・濃度・期間と症状の関連を要し、潜水後の航空機搭乗直後に関節痛と感覚異常が出現する本例では減圧症の時間的関連がより強い。",
+      "sourceIds": [
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "VDT作業による障害",
+      "points": "情報機器作業による障害は眼疲労、ドライアイ、頸肩腕・腰背部などの筋骨格系症状、精神的疲労が中心である。潜水後の急性関節痛、末梢感覚障害、神経症状の組合せは典型的ではない。",
+      "sourceIds": [
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "関節痛",
+      "points": "関節痛は減圧症の代表症状であり、肩、肘、手、膝、足関節などに深部性・鈍痛として出現する。第115回問題の正解肢である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "骨壊死",
+      "points": "減圧性骨壊死は、潜水者や圧気作業者にみられる減圧障害関連の無菌性骨壊死で、反復・長時間の圧曝露後の遅発性・慢性骨病変である。明らかな急性減圧症発作の既往を必須とする病変ではない。第115回問題の正解肢である。",
+      "sourceIds": [
+        "SRC13"
+      ]
+    },
+    {
+      "topic": "骨髄炎",
+      "points": "骨髄炎は細菌、抗酸菌、真菌などによる骨の感染性炎症・破壊であり、減圧症の代表的な骨病変ではない。",
+      "sourceIds": [
+        "SRC10"
+      ]
+    },
+    {
+      "topic": "半月板損傷",
+      "points": "半月板損傷は通常、膝への外傷や荷重・回旋による構造損傷で、膝痛、関節水腫、ロッキングなどを来す。減圧症の関節痛とは病因が異なる。",
+      "sourceIds": [
+        "SRC11"
+      ]
+    },
+    {
+      "topic": "離断性骨軟骨炎",
+      "points": "離断性骨軟骨炎は関節内の骨軟骨病変であり、減圧症に伴う気泡形成や減圧性骨壊死とは別疾患である。",
+      "sourceIds": [
+        "SRC12"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第114回（2018年）の症例判定は、潜水後の航空機搭乗という追加減圧、帰宅日の就寝時の関節痛、翌日の感覚異常、受診日の振戦という時系列を根拠にする。第115回（2019年）の正答は関節痛と、急性発作後に限定されない圧曝露関連の減圧性骨壊死であり、現在の資料でもこの基本的整理は維持されている。",
+    "UHMSの公開資料には、2019年の減圧症に対する高圧酸素治療の実務推奨と、Undersea & Hyperbaric Medical Society誌の論文『Hyperbaric oxygen for decompression sickness: 2021 update』（第48巻2号）がある。後者は学会誌掲載の更新論文であり、独立した国内診療ガイドラインの改訂版ではないため、本ファイルではUHMSの正式な診療ガイドライン版と同一視せず、治療原則の補助的な根拠として扱う。細部の再圧プロトコルは病型・重症度・施設に依存するため数値を一般化していない。",
+    "CDC Yellow Bookの公開ページは2026年版として更新されており、潜水後の航空機搭乗による追加減圧、早期酸素投与、再圧治療、軽症・安定例での連続神経学的診察に関する現行の原則を支持する。2018〜2019年の出題時点と現在で、正答判定に必要な基本事項の本質的な相違は確認できないが、航空機搭乗前の待機時間などの具体的推奨は版により更新され得る。",
+    "日本高気圧環境・潜水医学会の最新の減圧症診療指針本文を本調査で安定取得できなかったため、国内の最新改訂版による細かな治療適応・再圧表の差異については断定していない。高リスクの治療記載は、公開確認できたCDCおよびUHMS資料の範囲に限定した。",
+    "「VDT作業における労働衛生管理のためのガイドライン」は2019年7月12日の厚労省通知で「情報機器作業における労働衛生管理のためのガイドライン」へ更新され、平成14年のVDT通知は廃止された。したがって第114回（2018年）の問題文が旧称VDTを用いることと、現在の行政用語が情報機器作業であることを区別する。眼・筋骨格系・精神的負担の基本的整理は継続している。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Decompression Sickness",
+      "url": "https://uhms.org/5-decompression-sickness.html",
+      "publisher": "Undersea and Hyperbaric Medical Society",
+      "kind": "guideline",
+      "points": "定義、気泡形成、病態、症状、診断、発症時期"
+    },
+    {
+      "id": "SRC2",
+      "title": "Scuba Diving: Decompression Illness and Other Dive-Related Injuries",
+      "url": "https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/scuba-diving-decompression-illness-and-other-dive-related-injuries.html",
+      "publisher": "Centers for Disease Control and Prevention, Yellow Book 2026",
+      "kind": "official",
+      "points": "潜水後の航空機搭乗、症状、酸素投与、再圧治療、緊急対応"
+    },
+    {
+      "id": "SRC3",
+      "title": "Chapter 17: Diagnosis and Treatment of Decompression Sickness and Arterial Gas Embolism",
+      "url": "https://uhms.org/images/DCS-and-AGE-Journal-Watch/US_DIVING_MANUAL_REV7_1_v7-chapter_17.pdf",
+      "publisher": "U.S. Navy Diving Manual / Undersea and Hyperbaric Medical Society",
+      "kind": "guideline",
+      "points": "Type I減圧症の関節痛、好発部位、性状"
+    },
+    {
+      "id": "SRC4",
+      "title": "HBO Indications (2020): Decompression Sickness",
+      "url": "https://uhms.org/resources/featured-resources/hbo-indications.html",
+      "publisher": "Undersea and Hyperbaric Medical Society",
+      "kind": "guideline",
+      "points": "減圧症および減圧性骨壊死・無菌性骨壊死"
+    },
+    {
+      "id": "SRC5",
+      "title": "Hyperbaric oxygen for decompression sickness: 2021 update",
+      "url": "https://uhms.org/component/edocman/uhm-journal/uhm-journal-volume-48-2021/number-2/hyperbaric-oxygen-for-decompression-sickness-2021-update.html",
+      "publisher": "Undersea and Hyperbaric Medical Society",
+      "kind": "review",
+      "points": "Undersea & Hyperbaric Medical Society誌掲載の2021年更新論文。高圧酸素治療の位置付け、減圧症の病型・適応に関する更新を扱うが、正式な国内診療ガイドライン版ではない。"
+    },
+    {
+      "id": "SRC6",
+      "title": "脂肪族化合物、脂環式化合物、芳香族化合物等の有機溶剤による疾病の認定基準",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc0325&dataType=1",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "有機溶剤中毒における中枢・末梢神経症状、振戦、四肢末端部疼痛"
+    },
+    {
+      "id": "SRC7",
+      "title": "情報機器作業における労働衛生管理のためのガイドラインについて",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc4418&dataType=1",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "情報機器作業に伴う眼症状、筋骨格系症状、精神的負担"
+    },
+    {
+      "id": "SRC8",
+      "title": "地域生活支援事業における意思疎通支援を行う者の派遣等について",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tb9187&dataType=1",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "本文の第19条および参考欄で、手・腕・肩の痛み・しびれ、手話・要約筆記などの上肢酷使、長時間の同一姿勢による誘発・悪化を記載している。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Motion Sickness",
+      "url": "https://www.cdc.gov/yellow-book/hcp/travel-air-sea/motion-sickness.html",
+      "publisher": "Centers for Disease Control and Prevention, Yellow Book 2026",
+      "kind": "official",
+      "points": "動揺病の機序と悪心、嘔吐、めまい、冷汗などの症状"
+    },
+    {
+      "id": "SRC10",
+      "title": "Osteomyelitis",
+      "url": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/infections-of-joints-and-bones/osteomyelitis",
+      "publisher": "MSD Manual Professional Edition",
+      "kind": "review",
+      "points": "骨髄炎が細菌・抗酸菌・真菌による感染性骨炎であること"
+    },
+    {
+      "id": "SRC11",
+      "title": "Knee Sprains and Meniscal Injuries",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/sprains-and-other-soft-tissue-injuries/knee-sprains-and-meniscal-injuries",
+      "publisher": "MSD Manual Professional Edition",
+      "kind": "review",
+      "points": "半月板損傷の外傷性機序、膝痛、関節水腫、ロッキング"
+    },
+    {
+      "id": "SRC12",
+      "title": "Osteochondritis Dissecans",
+      "url": "https://orthoinfo.aaos.org/en/diseases--conditions/osteochondritis-dissecans/",
+      "publisher": "American Academy of Orthopaedic Surgeons, OrthoInfo",
+      "kind": "official",
+      "points": "離断性骨軟骨炎が減圧症とは異なる骨軟骨病変であること"
+    },
+    {
+      "id": "SRC13",
+      "title": "Dysbaric Osteonecrosis (Archived)",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK482310/",
+      "publisher": "StatPearls Publishing / National Library of Medicine Bookshelf",
+      "kind": "review",
+      "points": "減圧性骨壊死が潜水者や圧気作業者に生じる無菌性骨壊死で、明らかな急性減圧症発作後に限定されないこと。PMID 29493935、2023年版。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

@@ -1,0 +1,542 @@
+{
+  "conceptId": "end-of-life-fluid-management",
+  "nameJa": "終末期の輸液管理",
+  "nameEn": "End-of-life fluid management",
+  "questionIds": [
+    "medical-113-B-038",
+    "medical-119-B-032"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・概念",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "終末期がん患者における人工的輸液療法とは、経口摂取が不十分な患者に対して静脈内または皮下経路で水分・電解質を補給する医療行為である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "日本緩和医療学会のガイドラインは、輸液の適応を一律に定めず、残された時間の見通し、全身状態、経口摂取不能の原因、患者・家族の意向を総合して個別に判断することを求めている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "終末期における経口摂取量の減少は、多くの場合、疾患の進行に伴う全身衰弱やがん悪液質の結果であり、摂取量の減少そのものが衰弱の原因ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "人工的な水分・栄養補給は通常の食事や介護ではなく、適応、治療目標、本人の同意を要する医療行為と位置づけられている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態生理",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "終末期には身体の代謝や水分の必要量が低下するため、従来と同じ量の輸液を続けると体液過剰を招きやすい。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "脱水が進行するとオピオイドの活性代謝物が蓄積し、せん妄、ミオクローヌス、鎮静、幻覚などの神経精神症状を悪化させることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "過剰な輸液は末梢浮腫、腹水、胸水貯留を悪化させ、呼吸困難や喀痰増加につながる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "腹部悪性腫瘍の患者では、死亡1週間前に1日500mLを超える輸液を受けていた群で、死亡前48時間の死前喘鳴の発生率が500mL以下の群より高かった。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "2025年の多施設前向きコホート研究では、パフォーマンスステータスが著しく低下した時期の1日200mL以上の輸液量が死前喘鳴の発生と関連していた。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC11"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "疫学",
+      "statements": [
+        {
+          "id": "C10",
+          "text": "死前喘鳴は人生の最期の数日に約50～60%にみられ、発症の中央値は死亡の16～57時間前とされる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "終末期がん患者では口渇が高頻度にみられる症状であるが、口渇の程度と輸液量には明確な関連が認められていない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症状",
+      "statements": [
+        {
+          "id": "C12",
+          "text": "体液過剰の徴候には、両下腿の著明な浮腫、尿量減少、coarse crackles、呼吸困難、喀痰増加がある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "終末期の食欲不振や経口摂取量の減少は、疾患進行の自然な経過として現れることが多い。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "脱水に伴う症状には、口渇、倦怠感、せん妄、ミオクローヌス、鎮静、幻覚などがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "評価・鑑別",
+      "statements": [
+        {
+          "id": "C15",
+          "text": "輸液量の妥当性は、浮腫、呼吸音、呼吸困難、尿量、体重、胸水・腹水の有無を繰り返し評価して判断する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "呼吸困難の原因として、輸液過剰による体液貯留と、原疾患の進行や感染などを鑑別する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "血液検査の尿素窒素・クレアチニン値のみで輸液の要否を決めず、症状と全身状態を総合して判断する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療・管理",
+      "statements": [
+        {
+          "id": "C18",
+          "text": "残された時間が1か月程度で、悪性腸閉塞のため経口摂取ができず全身状態が比較的保たれている患者では、1日500～1,000mLの維持輸液が生活の質の改善に役立つことがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "残された時間が1～2週間で全身状態が低下している患者では、1日1,000mLを超える中カロリー輸液や高カロリー輸液は行わないことが推奨されている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "残された時間が1～2週間で、悪液質や全身衰弱のため経口摂取ができない患者では、本人・家族の意向を確認したうえで輸液を行わないことも推奨されている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "腹水や胸水による苦痛がある患者では、輸液量を1日1,000mL以下に減量することが推奨されている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "死亡が近い数日間で喀痰がつらい場合には、輸液を1日500mL以下に減量する、または中止することが推奨されている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "脱水が原因と考えられるせん妄で、残された時間が1か月程度の患者では、1日500～1,000mLの輸液を検討することが推奨されている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "口渇に対しては、輸液よりも口腔ケアや少量の経口水分、氷片などの看護ケアが有効である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "皮下輸液は静脈内輸液に比べて合併症が少なく、1日500～1,500mL程度まで在宅でも比較的安全に行えるとされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "輸液の効果は数日～数週間ごとに繰り返し評価し、症状の変化に応じて減量・中止を含めて見直す。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "酸素投与は低酸素血症がある場合の対症療法であり、体液過剰による呼吸困難の根本的な対応にはならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prognosis",
+      "title": "予後・エビデンス",
+      "statements": [
+        {
+          "id": "C28",
+          "text": "無作為化比較試験では、1日1Lの輸液はプラセボと比較して脱水関連症状、生活の質、生存期間のいずれも改善しなかった。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "コクランレビューでは、緩和ケアを受ける成人において、医療的輸液が生活の質を改善するか生存期間を延長するかは、エビデンスが不十分で結論が出ていない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "東アジアの多施設観察研究では、1日250～499mLの輸液を受けた患者群で良好な死の質との関連がみられたが、観察研究であり因果関係は示されていない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "意思決定・倫理",
+      "statements": [
+        {
+          "id": "C31",
+          "text": "輸液の開始・不開始・変更・中止は、本人による意思決定を基本とし、医療・ケアチームが医学的妥当性と適切性を基に慎重に判断する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "本人の意思は時間の経過とともに変化しうるため、輸液の方針は本人・家族・医療チームで繰り返し話し合い、その都度文書に記録する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "嘔吐・下痢・発熱などで一時的に飲めなくなり回復が見込める急性脱水では輸液でつらさの改善が期待できるが、疾患進行に伴う終末期の経口摂取低下では輸液の利益は限定的で、体液過剰の害が上回りうる。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "終末期の維持輸液と急性脱水に対する輸液"
+    },
+    {
+      "points": "対象問題の症例では1日1,500～1,700mLの維持輸液が行われていたが、終末期がん患者への推奨は多くの場面で1日500～1,000mLであり、1～2週間の見通しでは1,000mLを超える輸液は避けることが推奨されている。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "維持輸液1,500～1,700mL/日とガイドラインの推奨量"
+    },
+    {
+      "points": "皮下輸液は静脈内輸液に比べて出血や感染などの合併症が少なく管理しやすいため、在宅や施設でも比較的安全に行え、量は1日500～1,500mL程度が目安とされる。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "静脈内輸液と皮下輸液"
+    },
+    {
+      "points": "口渇の程度と輸液量には明確な関連がなく、口渇に対しては輸液よりも口腔ケアや少量の経口水分、氷片などの看護ケアが勧められている。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ],
+      "topic": "輸液と口腔ケア（口渇対策）"
+    },
+    {
+      "points": "体液過剰による呼吸困難では輸液減量が原因への対応となる。酸素投与は低酸素血症に対する対症療法であり、対象問題の症例は室内気でSpO2 96%と低酸素がなかったため第一選択にはならない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "輸液減量と酸素投与（呼吸困難への対応）"
+    },
+    {
+      "points": "体液過剰への対応の第一歩は輸液の減量である。対象問題の症例ではクレアチニン1.3 mg/dLで尿毒症性の緊急所見がなく、緊急血液透析の適応はない。終末期における利尿薬併用のエビデンスは未確認である。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "輸液減量と利尿薬・血液透析"
+    },
+    {
+      "points": "がん終末期では輸液量の具体的な目安がガイドラインに示されているが、高齢者や認知症では人工的水分・栄養補給の判断は本人の益と害や人生の目標を中心とした意思決定プロセスが重視される。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ],
+      "topic": "終末期がんと高齢者・認知症の人工的水分・栄養補給"
+    },
+    {
+      "points": "悪性腸閉塞で全身状態が比較的保たれ予後1か月程度の場合は1日500～1,000mLの輸液が生活の質を高めうるが、悪液質や全身衰弱が原因で予後1～2週間の場合は輸液を行わないことも推奨されている。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "悪性腸閉塞による経口摂取不能と悪液質・全身衰弱による経口摂取不能"
+    },
+    {
+      "points": "予後1か月程度では目的を定めた輸液が検討されるが、予後1～2週間では1,000mLを超える輸液や高カロリー輸液を避け、輸液を行わない選択肢も含めて見直すことが推奨されている。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "予後1か月程度と予後1～2週間での輸液方針"
+    },
+    {
+      "points": "タイプ1は唾液分泌による咽頭部の分泌物が主因とされ、タイプ2は感染、腫瘍、体液貯留、誤嚥などによる深部の気管支分泌物が主因とされる。輸液量との関連は主にタイプ2の機序で説明される。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "死前喘鳴のタイプ1とタイプ2"
+    },
+    {
+      "points": "人工的水分・栄養補給は医療行為であり、利益がない場合の中止・差し控えは倫理的に妥当とされる。開始・不開始・変更・中止は本人による意思決定を基本とし、医療・ケアチームが慎重に判断する。",
+      "sourceIds": [
+        "SRC5",
+        "SRC7"
+      ],
+      "topic": "輸液の継続と輸液の中止（倫理・法的側面）"
+    },
+    {
+      "points": "自宅での療養継続を希望する患者では、輸液の減量や皮下輸液への変更など在宅で可能な対応をまず行う。緩和ケア病棟への紹介は、症状や希望に応じて検討するもので、輸液過剰への最初の対応ではない。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "在宅での輸液管理と緩和ケア病棟への紹介"
+    },
+    {
+      "points": "無作為化比較試験では1日1Lの輸液は生存期間を延長せず、コクランレビューでも輸液が生存期間を延長するかは結論が出ていない。輸液は延命を目的とする治療ではない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC2"
+      ],
+      "topic": "輸液と生存期間"
+    },
+    {
+      "points": "人生の最期の数週間では人工栄養を開始すべきでなく、残された時間が1～2週間の患者では高カロリー輸液は行わないことが推奨されている。経口摂取ができないことと栄養補給の適応は別に考える。",
+      "sourceIds": [
+        "SRC4",
+        "SRC1"
+      ],
+      "topic": "輸液と経管栄養・中心静脈栄養（高カロリー輸液）"
+    },
+    {
+      "points": "脱水が原因と考えられるせん妄では輸液で改善が期待できる場合があるが、薬剤性、感染、脳転移など他の原因によるせん妄では輸液の効果は期待できず、原因別の対応が必要である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "せん妄に対する輸液とその他の原因によるせん妄"
+    }
+  ],
+  "eraConsiderations": [
+    "日本緩和医療学会「終末期がん患者の輸液療法に関するガイドライン」は2013年版が学会サイトで最新版として掲載されており、2026年時点で改訂版は確認されていない。",
+    "厚生労働省のガイドラインは2007年に「終末期医療の決定プロセスに関するガイドライン」として策定され、2015年に名称が「人生の最終段階における医療・ケア」に変更され、2018年改訂でACP（アドバンス・ケア・プランニング）の概念が盛り込まれた。",
+    "コクランレビューは2008年初版、2014年更新、2023年更新と改訂が重ねられたが、いずれも輸液の利益に関する確定的な結論は得られていない。2023年版の対象は進行がん患者のみである。",
+    "ESMOの終末期ケアガイドラインは2021年に刊行され、人生の最期の数週間では人工栄養を開始せず、快適さを目的としたケアを推奨している。",
+    "2022年・2025年の観察研究で輸液量と死前喘鳴の関連が新たに報告され、終末期の輸液減量の根拠が補強された。",
+    "かつては「食べられなくなれば点滴で補う」ことが当然視されがちだったが、現在は苦痛緩和を目的とした個別判断へ移行している。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "終末期がん患者の輸液療法に関するガイドライン 2013年版",
+      "url": "https://www.jspm.ne.jp/publication/guidelines/individual.html?entry_id=90",
+      "publisher": "日本緩和医療学会",
+      "kind": "guideline",
+      "points": "予後・全身状態・経口摂取不能の原因別の輸液量の推奨（500～1,000mL/日、1,000mL超の回避、500mL以下への減量）、皮下輸液、口渇への口腔ケア、定期的な再評価。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Medically assisted hydration for adults receiving palliative care (Cochrane Database Syst Rev 2023)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10720602/",
+      "publisher": "Cochrane Collaboration",
+      "kind": "review",
+      "points": "4件の無作為化比較試験・422人を対象としたシステマティックレビュー。輸液が生活の質を改善するか生存期間を延長するかはエビデンス不十分で結論が出ていない。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Parenteral hydration in patients with advanced cancer: a multicenter, double-blind, placebo-controlled randomized trial (J Clin Oncol 2013)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23169523/",
+      "publisher": "Journal of Clinical Oncology",
+      "kind": "primary",
+      "points": "進行がん129人を対象に生理食塩水1L/日とプラセボ100mL/日を比較。脱水関連症状、生活の質、生存期間のいずれも有意差なし。脱水によるオピオイド代謝物蓄積の機序にも言及。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Care of the adult cancer patient at the end of life: ESMO Clinical Practice Guidelines (ESMO Open 2021)",
+      "url": "https://www.esmoopen.com/article/S2059-7029(21)00186-1/fulltext",
+      "publisher": "European Society for Medical Oncology",
+      "kind": "guideline",
+      "points": "人生の最期の数週間では栄養介入の侵襲性を下げ、人工栄養を開始せず、快適さを目的としたケアを推奨。人工的水分補給は口渇を改善・予防しない。"
+    },
+    {
+      "id": "SRC5",
+      "title": "ESPEN guideline on ethical aspects of artificial nutrition and hydration (Clin Nutr 2016)",
+      "url": "https://www.clinicalnutritionjournal.com/article/S0261-5614(16)00063-7/fulltext",
+      "publisher": "European Society for Clinical Nutrition and Metabolism",
+      "kind": "guideline",
+      "points": "人工的栄養・水分補給は適応・治療目標・本人の同意を要する医療行為であり、利益がない場合の差し控え・中止は倫理的に妥当。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Last Days of Life (PDQ®): Supportive care - Health Professional Information",
+      "url": "https://www.cancer.gov/about-cancer/advanced-cancer/caregivers/planning/last-days-pdq",
+      "publisher": "National Cancer Institute",
+      "kind": "official",
+      "points": "死前喘鳴の頻度（約50～60%）と発症時期、タイプ1・タイプ2の分類、輸液量と死前喘鳴の関連、口渇への口腔ケア、終末期の人工栄養は利益が知られていないこと。"
+    },
+    {
+      "id": "SRC7",
+      "title": "人生の最終段階における医療・ケアの決定プロセスに関するガイドライン（改訂 平成30年3月）",
+      "url": "https://www.mhlw.go.jp/file/05-Shingikai-10801000-Iseikyoku-Soumuka/0000194853.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "本人による意思決定を基本とすること、医療行為の開始・不開始・変更・中止は医療・ケアチームが医学的妥当性と適切性を基に慎重に判断すること、話し合いの繰り返しと文書化、ACP。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Hydration Volume Is Associated with Development of Death Rattle in Patients with Abdominal Cancer (J Palliat Med 2022)",
+      "url": "https://www.liebertpub.com/doi/10.1089/jpm.2021.0297",
+      "publisher": "Journal of Palliative Medicine",
+      "kind": "primary",
+      "points": "腹部悪性腫瘍300人の二次解析。死亡1週間前の輸液500mL超/日で死前喘鳴23.1% vs 500mL以下13.6%、調整オッズ比2.56。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Association between hydration volume and symptoms in terminally ill cancer patients with abdominal malignancies (Ann Oncol 2006)",
+      "url": "https://www.annalsofoncology.org/article/S0923-7534(19)47743-0/fulltext",
+      "publisher": "Annals of Oncology",
+      "kind": "primary",
+      "points": "1日1L以上の輸液群で浮腫・腹水・胸水の悪化が有意に多く、脱水徴候は改善した。輸液の利益と体液貯留の害のバランスが必要。"
+    },
+    {
+      "id": "SRC10",
+      "title": "Association between the amount of artificial hydration and quality of dying among terminally ill patients with cancer: The East Asian Collaborative Cross-Cultural Study to Elucidate the Dying Process (Cancer 2022)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35103989/",
+      "publisher": "Cancer",
+      "kind": "primary",
+      "points": "日韓台1,530人の観察研究。1日250～499mLの輸液群で良好な死の質との関連（オッズ比2.251）がみられた。"
+    },
+    {
+      "id": "SRC11",
+      "title": "Predictors of Death Rattle Development in Patients with Advanced Cancer: A Multicenter Prospective Cohort Study (J Palliat Med 2025)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40932700/",
+      "publisher": "Journal of Palliative Medicine",
+      "kind": "primary",
+      "points": "23施設1,633人の前向きコホート。パフォーマンスステータス低下時の1日200mL以上の輸液量、中等度以上の浮腫、症候性胸水などが死前喘鳴の予測因子。"
+    },
+    {
+      "id": "SRC12",
+      "title": "What is the impact of clinically assisted hydration in the last days of life? A systematic literature review and narrative synthesis (Palliat Med 2021)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7907559/",
+      "publisher": "Palliative Medicine",
+      "kind": "review",
+      "points": "人生の最期の数日における臨床的輸液の影響を検討した15研究のレビュー。症状や生存への影響を示すエビデンスはなく、確定的な結論は出ていない。"
+    }
+  ],
+  "researchedBy": "Muse survey (wave40)",
+  "researchedAt": "",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

@@ -1,0 +1,541 @@
+{
+  "conceptId": "fatty-liver-disease-nash",
+  "nameJa": "脂肪性肝疾患・非アルコール性脂肪性肝炎",
+  "nameEn": "Fatty liver disease and nonalcoholic steatohepatitis",
+  "questionIds": [
+    "medical-111-A-005",
+    "medical-114-A-061",
+    "medical-115-D-069"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義と疾患スペクトラム",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "脂肪性肝疾患は、肝細胞の5%以上に脂肪が蓄積した状態（肝脂肪化）を指し、画像検査または組織学的に確認される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "非アルコール性脂肪性肝疾患は、肝脂肪化に代謝因子が伴い、アルコール性肝疾患・ウイルス性肝疾患・薬剤性肝障害など他の肝疾患が除外されたものと定義される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "2023年の国際コンセンサスにより、非アルコール性脂肪性肝疾患は代謝機能障害関連脂肪性肝疾患（MASLD）に、非アルコール性脂肪性肝炎は代謝機能障害関連脂肪性肝炎（MASH）に改称された。診断には肝脂肪化に加えて5つの心代謝危険因子のうち少なくとも1つが必要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "MASLDは単純な脂肪蓄積のみのMASL（旧NAFL）と、脂肪化に肝細胞の風船様変性と炎症を伴うMASH（旧NASH）に分けられる。MASHは線維化・肝硬変・肝細胞癌へ進行しうる進行型である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "MASLDの診断における飲酒量の上限は、女性で1日20g未満、男性で1日30g未満とされる。これを超える飲酒を伴う場合はMetALD、さらに多量の場合はアルコール関連肝疾患として扱われる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "histology",
+      "title": "NASHの病理組織像",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "NASHの組織学的特徴は、大滴性の肝細胞脂肪変性、肝細胞の風船様変性（膨化）、小葉内への炎症細胞浸潤である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "NASHでは線維化もみられ、初期には3帯（中心静脈周囲）の類洞周囲性線維化として始まり、進行すると門脈域へ広がり、架橋性線維化を経て肝硬変に至る。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "NAFLD activity score（NAS）は脂肪変性（0〜3点）、小葉内炎症（0〜3点）、肝細胞膨化（0〜2点）の合計（0〜8点）で、5点以上はNASHと相関し、3点未満はNASHではないとされる。線維化の病期はNASとは別に0〜4期で評価する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "NASHの病理像ではMallory-Denk小体がみられることがあるが、これはアルコール性肝炎でもみられる非特異的な所見である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "ロゼット形成（肝細胞の腺房様配列）は自己免疫性肝炎に典型的な再生性の組織所見で、NASHの診断的特徴ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "肝硬変に至ったNASHでは、脂肪変性や風船様変性などのNASHの特徴的所見が消失することがあり、burned-out NASHと呼ばれる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis_differential",
+      "title": "診断と鑑別診断",
+      "statements": [
+        {
+          "id": "C12",
+          "text": "MASLDはしばしば無症状で、健康診断での肝機能異常や腹部超音波検査での脂肪肝を契機に発見される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "MASLDの肝障害は肝細胞障害型で、ALTがASTより高値となることが多く、肥満・2型糖尿病・脂質異常症・高血圧などの代謝因子を伴う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "MASLDの診断には他の肝疾患の除外が必須で、B型・C型肝炎ウイルスの検査、飲酒歴・薬剤歴の確認、自己免疫性肝炎や原発性胆汁性胆管炎などの自己免疫性肝疾患の評価が行われる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "自己免疫性肝炎は中年女性に多く、抗核抗体陽性や高ガンマグロブリン血症を伴い、組織学的に著明な界面肝炎と形質細胞浸潤を特徴とする。肝生検による確認が診断にほぼ必須とされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "原発性胆汁性胆管炎は肝内胆管の破壊と消失を特徴とする胆汁うっ滞型の疾患で、ALP優位の上昇を示し、肝細胞障害型のMASLDとは検査パターンが異なる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "Wilson病は遺伝性の銅代謝異常症で、肝障害の鑑別疾患の一つに挙げられる。Gilbert症候群では非抱合型ビリルビンの単独上昇がみられ、肝細胞障害型の酵素上昇パターンとは異なる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "fibrosis_assessment",
+      "title": "線維化評価と非侵襲的検査",
+      "statements": [
+        {
+          "id": "C18",
+          "text": "MASLDの予後を最も強く規定するのは線維化の病期であり、線維化の程度に応じて経過観察と治療方針が決められる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "FIB-4 indexは年齢・AST・ALT・血小板数から算出される線維化予測スコアで、1.3未満は進行性線維化の低リスク、1.3〜2.67は中間リスク、2.67超は高リスクとされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "腹部超音波検査は脂肪肝のスクリーニングに広く用いられるが、脂肪化の定量や線維化の病期評価には適さない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "振動制御過渡エラストグラフィー（VCTE）は肝硬度を測定し、8kPa未満は進行性線維化を否定的に示唆し、12kPa以上は進行性線維化の可能性が高いとされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "lifestyle_treatment",
+      "title": "治療：生活習慣",
+      "statements": [
+        {
+          "id": "C22",
+          "text": "MASLD/MASHの治療の基本は生活習慣の改善で、肥満がある場合は食事療法と運動療法による減量が中心となる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "減量の目標は、体重の3〜5%の減少で肝脂肪が減り、7〜10%の減少で肝炎が改善し、10%以上の減少で線維化も改善しうるとされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "食事は地中海式の食事パターンが推奨され、砂糖入り飲料や高度に加工された食品を制限する。運動は週150分以上の中等度有酸素運動または週75分以上の強度運動が推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "進行性線維化（F2以上）のある患者には完全な断酒が勧められ、すべての患者で受診のたびに飲酒量を把握することが求められる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "喫煙はNAFLDの独立した危険因子で、メタ解析では現喫煙者のNAFLD発症リスクが上昇し、10pack-year以上の喫煙歴は進行性線維化と関連すると報告されている。禁煙が推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9",
+            "SRC11"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pharmacotherapy_prognosis",
+      "title": "治療：薬物・予後",
+      "statements": [
+        {
+          "id": "C27",
+          "text": "レスメチロムは2024年3月に米国で承認された初のMASH治療薬で、肝硬変に至っていないF2〜F3の線維化を伴うMASHが対象である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "2型糖尿病を伴うMASHではセマグルチドやピオグリタゾンが検討され、糖尿病のない生検確定NASHではビタミンEが選択肢になる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "メトホルミン、ウルソデオキシコール酸、DPP-4阻害薬、シリマリンはNASHの組織学的改善を示さず、NASH治療薬としては推奨されない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "世界の成人の約30%がMASLDを有し、最も頻度の高い慢性肝疾患である。心血管疾患がMASLD患者の主要な死因で、線維化が進むほど肝関連死が増加する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "肝細胞癌の発生率はNAFLDで1000人年あたり0.44、NASHで5.29と報告され、肝硬変では年2〜3%に上昇する。肝硬変例では半年ごとの超音波検査と腫瘍マーカーによる肝細胞癌サーベイランスが行われる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "NAFLは脂肪蓄積のみで多くは非進行性だが、NASHは脂肪化に肝細胞の風船様変性と小葉内炎症を伴い、線維化・肝硬変・肝細胞癌へ進行しうる。両者は完全に別の疾患ではなく、一部のNAFL例も緩徐に線維化が進行する。",
+      "sourceIds": [
+        "SRC4",
+        "SRC7"
+      ],
+      "topic": "NAFL（単純脂肪肝） vs NASH/MASH（脂肪性肝炎）"
+    },
+    {
+      "points": "MASLDは飲酒量が女性20g/日未満・男性30g/日未満、MetALDは女性20-50g/日・男性30-60g/日、それ以上はアルコール関連肝疾患として扱われる。飲酒量の把握が分類の鍵で、代謝因子と飲酒は進行の両方の寄与因子になる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3",
+        "SRC10"
+      ],
+      "topic": "MASLD vs MetALD vs アルコール関連肝疾患"
+    },
+    {
+      "points": "NASHの特徴は脂肪変性・風船様変性・小葉内炎症で、線維化は3帯類洞周囲性から始まる。自己免疫性肝炎の特徴は著明な界面肝炎・形質細胞浸潤・ロゼット形成・emperipolesisで、門脈域中心の炎症である。ロゼット形成はAIHに典型的な所見でNASHの特徴ではない。",
+      "sourceIds": [
+        "SRC5",
+        "SRC6"
+      ],
+      "topic": "NASH vs 自己免疫性肝炎の組織像"
+    },
+    {
+      "points": "両者とも脂肪変性・風船様変性・Mallory-Denk小体・小葉内炎症・3帯類洞周囲性線維化を呈し、組織像だけでは区別が難しい。鑑別は飲酒歴と代謝因子の有無による。",
+      "sourceIds": [
+        "SRC5",
+        "SRC6"
+      ],
+      "topic": "NASH vs アルコール性脂肪性肝炎の組織像"
+    },
+    {
+      "points": "Wilson病は遺伝性の銅代謝異常症で若年者の肝障害の鑑別に挙げられる。NAFLDは中高年の代謝因子を伴う肝障害が典型で、肥満・糖尿病・脂質異常症の合併が手がかりになる。",
+      "sourceIds": [
+        "SRC4",
+        "SRC8"
+      ],
+      "topic": "NAFLD vs Wilson病"
+    },
+    {
+      "points": "Gilbert症候群は非抱合型ビリルビンの単独上昇で、肝酵素は正常であり肝細胞障害を伴わない。NAFLDはALT優位の肝酵素上昇を伴う肝細胞障害型で、ビリルビンは多くの場合正常である。",
+      "sourceIds": [
+        "SRC8"
+      ],
+      "topic": "NAFLD vs Gilbert症候群"
+    },
+    {
+      "points": "原発性胆汁性胆管炎は肝内胆管の破壊を特徴とする胆汁うっ滞型でALP優位の上昇を示し、抗ミトコンドリア抗体が陽性になる。NAFLDは肝細胞障害型でALT優位の上昇を示し、抗ミトコンドリア抗体は陰性である。",
+      "sourceIds": [
+        "SRC6",
+        "SRC8"
+      ],
+      "topic": "NAFLD vs 原発性胆汁性胆管炎"
+    },
+    {
+      "points": "自己免疫性肝炎は中年女性に多く、抗核抗体陽性・高ガンマグロブリン血症を伴い、肝酵素はしばしば高度に上昇する。NAFLDは軽度から中等度のALT上昇で、代謝因子の合併が特徴である。確定には肝生検がほぼ必須とされるのは自己免疫性肝炎の側である。",
+      "sourceIds": [
+        "SRC6",
+        "SRC8"
+      ],
+      "topic": "NAFLD vs 自己免疫性肝炎（臨床像）"
+    },
+    {
+      "points": "超音波検査は脂肪肝のスクリーニングに広く用いられるが定量や線維化評価はできない。CTは脂肪肝の診断・線維化評価の第一選択ではない。VCTEは肝硬度で線維化を非侵襲的に推定する。肝生検はNASHの確定診断と線維化病期の評価の基準だが侵襲的で、通常は非侵襲的検査で代替される。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "腹部超音波検査 vs CT vs VCTE vs 肝生検"
+    },
+    {
+      "points": "FIB-4は年齢・AST・ALT・血小板数から算出する一次スクリーニングで、1.3未満は低リスク、2.67超は高リスクとされる。中間リスク以上ではVCTEなどの二次検査で肝硬度を測る。FIB-4は35歳未満や65歳超では精度が落ちるとされる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "FIB-4 vs VCTE"
+    },
+    {
+      "points": "NASは活動性（脂肪変性・炎症・膨化）の合計で、線維化の病期は別に評価する。予後を最も強く規定するのは線維化の病期であり、NASの高さそのものではない。治療効果の判定には両方を併せて読む。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5",
+        "SRC7"
+      ],
+      "topic": "NAS vs 線維化病期"
+    },
+    {
+      "points": "生活習慣改善（減量・食事・運動）はすべての患者の治療の基本で、薬物療法はそれを補う位置づけである。レスメチロムやセマグルチドはF2-F3のMASHが対象で、生活習慣改善なしに単独で用いるものではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC10"
+      ],
+      "topic": "生活習慣改善 vs 薬物療法"
+    },
+    {
+      "points": "体重の3-5%の減少で肝脂肪が減り、7-10%で肝炎が改善し、10%以上で線維化も改善しうる。目標は段階的で、達成した減量幅によって期待できる肝臓への効果が異なる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "減量目標：3-5% vs 7-10% vs 10%以上"
+    },
+    {
+      "points": "進行性線維化（F2以上）では完全な断酒が勧められるが、線維化のない早期例では飲酒量の把握と最小限化が求められる。少量の飲酒でも肝臓を保護する効果はないとされる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC10"
+      ],
+      "topic": "飲酒：F2以上の完全断酒 vs 早期例の最小限化"
+    },
+    {
+      "points": "紙巻タバコの喫煙はNAFLDの独立した危険因子で、10pack-year以上の喫煙歴は進行性線維化と関連する。加熱式タバコへの切替えがNAFLD/MASHのリスクをなくすという根拠は、調べた出典には確認できなかった。禁煙が推奨される。",
+      "sourceIds": [
+        "SRC9",
+        "SRC11"
+      ],
+      "topic": "紙巻タバコ vs 加熱式タバコ"
+    }
+  ],
+  "eraConsiderations": [
+    "2023年6月の国際コンセンサスでNAFLDはMASLDに、NASHはMASHに改称された。第111回（2017年）・第114回（2020年）・第115回（2021年）の出題時点では旧名称が使われており、病態の理解自体は変わっていないが、現在の文献では新名称が標準である。",
+    "日本のNAFLD/NASH診療ガイドラインは2014年に初版、2020年に改訂第2版が出され、線維化を中心とした診療フローが整理された。第114回・第115回の時点では2020年版が現行だった。",
+    "2024年3月にレスメチロムが米国で初のMASH治療薬として承認され、2025年にはセマグルチドが治療の選択肢として追加された。それ以前はMASHに対する承認薬はなく、生活習慣改善が唯一の確立した治療だった。",
+    "線維化の非侵襲的評価（FIB-4やVCTE）は2010年代以降に診療に定着し、肝生検に頼らずに進行例を拾い上げる体制が整った。FIB-4のカットオフ（1.3/2.67）はガイドライン間でほぼ共通している。",
+    "肝細胞癌サーベイランスは線維化の病期に応じて行う考え方が定着し、肝硬変例では半年ごとの超音波検査と腫瘍マーカーが推奨されるようになった。MASLD関連肝細胞癌は肝硬変を経ずに発生することもある点が注意されている。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "AASLD Practice Guidance on the clinical assessment and management of nonalcoholic fatty liver disease",
+      "url": "https://doi.org/10.1097/HEP.0000000000000323",
+      "publisher": "American Association for the Study of Liver Diseases (Hepatology 2023;77:1797-1835)",
+      "kind": "guideline",
+      "points": "NAFLDの定義（肝細胞の5%以上の脂肪化）、飲酒量の上限（女性20g/日未満・男性30g/日未満）、FIB-4による一次リスク評価（1.3/2.67）、VCTEの肝硬度カットオフ（8/12kPa）、減量目標（3-5%/7-10%/10%以上）、地中海式食事・週150分以上の運動、F2以上での完全断酒、ビタミンE・ピオグリタゾン・セマグルチド、メトホルミン・UDCA・DPP-4阻害薬・シリマリンの非推奨"
+    },
+    {
+      "id": "SRC2",
+      "title": "EASL-EASD-EASO Clinical Practice Guidelines on the management of metabolic dysfunction-associated steatotic liver disease (MASLD)",
+      "url": "https://doi.org/10.1016/j.jhep.2024.04.031",
+      "publisher": "European Association for the Study of the Liver (Journal of Hepatology 2024;81:492-542)",
+      "kind": "guideline",
+      "points": "MASLD/MASH/MetALDの定義、5つの心代謝危険因子、減量目標（5%/7-10%/10%以上）、地中海式食事、週150分以上の中等度運動または週75分以上の強度運動、飲酒の制限"
+    },
+    {
+      "id": "SRC3",
+      "title": "A multi-society Delphi consensus statement on new fatty liver disease nomenclature",
+      "url": "https://www.journal-of-hepatology.eu/article/S0168-8278(23)05177-2/fulltext",
+      "publisher": "Journal of Hepatology 2023;79:1542-1556",
+      "kind": "journal",
+      "points": "2023年の改称（NAFLD→MASLD、NASH→MASH、SLDを総称）、MASLDには心代謝危険因子が少なくとも1つ必要、MetALDの飲酒量範囲（女性140-350g/週・男性210-420g/週）、cryptogenic SLD"
+    },
+    {
+      "id": "SRC4",
+      "title": "Evidence-based clinical practice guidelines for nonalcoholic fatty liver disease/nonalcoholic steatohepatitis 2020",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/hepr.13688",
+      "publisher": "Japanese Society of Gastroenterology / Japanese Society of Hepatology (Hepatology Research 2021)",
+      "kind": "guideline",
+      "points": "NAFLDの定義と概念（5%以上の脂肪沈着、NASHは脂肪化＋風船様変性＋炎症、burned-out NASH、飲酒上限は男性30g/日・女性20g/日）、予後は線維化の病期が最も重要、FIB-4によるスクリーニングフロー、日本の有病率（健診で9-30%、NASHはNAFLDの10-20%以上）、HCC発生率（NAFLD 0.44/1000人年・NASH 5.29/1000人年・肝硬変で年2-3%）、肝硬変例の半年ごとサーベイランス、CVDが最多の死因"
+    },
+    {
+      "id": "SRC5",
+      "title": "Design and validation of a histological scoring system for nonalcoholic fatty liver disease (NASH CRN)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5719196/table/t01/",
+      "publisher": "Hepatology 2005;41:1313-1321",
+      "kind": "journal",
+      "points": "NAS（脂肪変性0-3・小葉内炎症0-3・肝細胞膨化0-2、合計0-8点、5点以上はNASH・3点未満はNASHではない）、線維化病期は別評価（0-4期、1a/1bは3帯類洞周囲性、2は類洞周囲＋門脈周囲、3は架橋性、4は肝硬変）、Mallory-Denk小体は膨化例に伴うことが多い"
+    },
+    {
+      "id": "SRC6",
+      "title": "Autoimmune hepatitis: Histopathology",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6567856/",
+      "publisher": "Clinical Liver Disease 2014 (AASLD)",
+      "kind": "review",
+      "points": "AIHは中年女性に多く高ガンマグロブリン血症・自己抗体陽性、著明な界面肝炎と形質細胞浸潤、ロゼット形成は有意な小葉障害と再生に伴う典型的だが特異的ではない所見、emperipolesis、改訂IAIHGスコアで界面肝炎+3・リンパ形質細胞浸潤+1・ロゼット形成+1、PBCは特徴的胆管病変と胆管消失、肝生検は診断にほぼ必須"
+    },
+    {
+      "id": "SRC7",
+      "title": "Natural history of metabolic dysfunction-associated steatotic liver disease",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0953620523003977",
+      "publisher": "ScienceDirect (Elsevier)",
+      "kind": "review",
+      "points": "MASLDは世界で最も頻度の高い肝疾患で世界有病率約32%（30-35%）、線維化の病期が死亡の最も正確な予測因子、CVDが主要な死因、MASHへの進展は単純脂肪肝の20-30%、線維化の進行は平均7-14年で1病期、MASLD関連HCCは肝硬変を経ずに発生することもある"
+    },
+    {
+      "id": "SRC8",
+      "title": "Approach to abnormal LFTs",
+      "url": "https://hospitalhandbook.ucsf.edu/09-approach-abnormal-lfts/09-approach-abnormal-lfts",
+      "publisher": "UCSF Hospital Handbook",
+      "kind": "reference",
+      "points": "軽度肝酵素上昇の最多原因はNAFLD（人口の30%）、肝細胞障害型はALT/AST上昇・胆汁うっ滞型はALP上昇、AST:ALT比1未満は脂肪性肝疾患を示唆、Gilbert症候群は非抱合型ビリルビンの単独上昇、Wilson病・AIHは頻度の低い原因、PBCはALPの著明な上昇を伴う肝内胆汁うっ滞"
+    },
+    {
+      "id": "SRC9",
+      "title": "The relationship between tobacco and non-alcoholic fatty liver disease incidence: a systematic review and meta-analysis of observational studies",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12568600/",
+      "publisher": "Frontiers in Medicine 2025;12:1670932",
+      "kind": "journal",
+      "points": "19研究・450,130例のメタ解析、能動喫煙でNAFLDリスク上昇（OR 1.30、現喫煙者1.41）、20pack-year以上でリスク32%上昇、受動喫煙も弱い関連（OR 1.13）、喫煙はNAFLDの独立した危険因子"
+    },
+    {
+      "id": "SRC10",
+      "title": "Metabolic Dysfunction-associated Steatotic Liver Disease and Steatohepatitis: Global MASH/NASH Council 2025 Guideline Summary",
+      "url": "https://reference.medscape.com/cc2/p10/global-consensus-recommendations-metabolic-dysfunction-2025a1000iy5",
+      "publisher": "Medscape",
+      "kind": "review",
+      "points": "レスメチロムは2024年3月にFDA承認された初のMASH治療薬（非肝硬変・F2-F3対象）、セマグルチドは2025年にMASH治療の選択肢として追加、飲酒量の閾値（MASLDは女性20g/日以下・男性30g/日以下、MetALDは女性20-50g/日・男性30-60g/日）、減量目標（5%/7-10%/10%以上）"
+    },
+    {
+      "id": "SRC11",
+      "title": "Smoking and severity of hepatic fibrosis in nonalcoholic fatty liver disease",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21126792/",
+      "publisher": "Journal of Hepatology 2011;54:753-759",
+      "kind": "journal",
+      "points": "NASH CRNの1,091例、10pack-year以上の喫煙歴は進行性線維化（3-4期）と関連（多変量OR 1.63、非糖尿病者ではOR 2.48）、喫煙はインスリン抵抗性を介してNAFLDの進行を促進する可能性"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-19)",
+  "researchedAt": "2026-12-19T01:45:08+09:00",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

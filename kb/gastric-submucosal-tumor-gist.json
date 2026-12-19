@@ -1,0 +1,568 @@
+{
+  "conceptId": "gastric-submucosal-tumor-gist",
+  "nameJa": "胃粘膜下腫瘍・GIST",
+  "nameEn": "Gastric submucosal tumor / gastrointestinal stromal tumor (GIST)",
+  "questionIds": [
+    "medical-112-C-011",
+    "medical-117-A-065"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・概念",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "GIST（消化管間質腫瘍）は消化管壁に発生する間葉系腫瘍で、蠕動のペースメーカーであるカハール介在細胞への分化を示す。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "「粘膜下腫瘍（SMT）」は病名ではなく、粘膜の下から盛り上がる隆起性病変の総称であり、その中にGIST、平滑筋腫、神経鞘腫、脂肪腫、迷入膵などが含まれる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "GISTは消化管で最も頻度の高い悪性間葉系腫瘍である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "WHO分類（第5版、2020年）では、大きさや核分裂像の多少にかかわらず、すべてのGISTが悪性腫瘍として分類される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態生理・分子生物学",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "GISTの約80%にKIT遺伝子の機能獲得型変異があり、5〜10%にPDGFRA遺伝子の変異がある。これらにより受容体型チロシンキナーゼが恒常的に活性化する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "KIT変異ではエクソン11の変異が最も多く、エクソン9の変異もみられる。PDGFRA変異ではエクソン18のD842V変異がイマチニブ耐性と関連する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "KIT・PDGFRA変異をもたない野生型GISTは10〜15%程度で、SDH欠損型、NF1関連型、BRAF変異型などが含まれる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "SDH欠損型GISTは胃に多く、若年発症、女性優位、多発性、類上皮細胞型、リンパ節転移を伴いやすいという特徴があり、イマチニブに抵抗性のことが多い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8",
+            "SRC9"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "疫学",
+      "statements": [
+        {
+          "id": "C9",
+          "text": "GISTの発生頻度は年間人口10万人あたり1〜2人程度の希少がんで、報告により0.4〜2人と幅がある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "発生部位は胃が約60〜70%と最も多く、次いで小腸が約20〜30%、大腸・食道はそれぞれ約5%である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "同じ大きさ・核分裂数でも、胃原発GISTは小腸原発GISTより再発・転移リスクが低い傾向がある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7",
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症状",
+      "statements": [
+        {
+          "id": "C12",
+          "text": "胃GISTは無症状で健診内視鏡で偶然発見されることが多い。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "症状がある場合は心窩部痛・違和感、腹部膨満感、消化管出血による貧血・黒色便、触知可能な腹部腫瘤などがみられる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "大きな腫瘍では腸閉塞、穿孔、腫瘍破裂を来すことがあり、破裂は予後不良因子である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断",
+      "statements": [
+        {
+          "id": "C15",
+          "text": "超音波内視鏡（EUS）は胃粘膜下腫瘍の診断に最も有用で、腫瘍の発生層（多くは第4層の固有筋層）、大きさ、内部エコー性状を評価できる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "EUSでみられる高リスク所見には、不整な辺縁、潰瘍形成、内部エコーの不均一性、嚢胞状変化、高エコー巣、急速な増大がある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "通常の生検では腫瘍が粘膜下にあるため診断がつきにくく、EUSガイド下穿刺吸引・生検（EUS-FNA/FNB）が組織診断に用いられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "免疫染色ではGISTの約95%がKIT（CD117）陽性で、DOG1（ANO1）も高率に陽性となり、両者を組み合わせると約97〜99%のGISTが同定される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "治療前にKIT・PDGFRA遺伝子変異解析を行うことが推奨され、薬剤選択と感受性の予測に役立つ。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "造影CT（腹部・骨盤）は腫瘍の全体像、周囲臓器との関係、肝転移や腹膜播種の有無の評価に用いられ、2cm以上のGISTでは胸部画像も推奨される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "拡大内視鏡や色素内視鏡は粘膜表面の観察法であり、粘膜下の腫瘍の発生層や内部性状の評価には適さない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC6",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "カプセル内視鏡とダブルバルーン内視鏡は小腸病変の検索に用いる検査であり、胃粘膜下腫瘍の診断法ではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC6",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C23",
+          "text": "限局性で切除可能なGISTの標準治療は完全切除であり、2cm以上のGISTは原則として切除が推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "手術では被膜（偽被膜）を損傷せず、顕微鏡的に断端陰性の切除を目指す。広範囲切除や定型的なリンパ節郭清は通常不要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "胃GISTでは胃部分切除（楔状切除）が一般的で、5cm以下の腫瘍では腹腔鏡下切除も選択肢となる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "2cm未満で無症状かつ高リスク所見のない胃GISTは、EUSなどによる定期的な経過観察が可能で、増大や症状出現、高リスク所見の出現時に切除を検討する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "切除不能・転移・再発GISTの一次治療はチロシンキナーゼ阻害薬イマチニブであり、殺細胞性抗がん薬はGISTにほとんど無効である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "放射線療法はGISTの根治的治療には用いられず、症状緩和など限定的な場面にとどまる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "高リスクの切除例では術後補助療法としてイマチニブ3年間投与が標準であり、PDGFRA D842V変異例やKIT野生型例では補助療法の利益は期待しにくい。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "切除困難例では術前（ネオアジュバント）イマチニブで腫瘍を縮小させて臓器温存切除を目指すことがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "イマチニブ不応・不耐例ではスニチニブ、レゴラフェニブなどが用いられ、PDGFRA D842V変異例にはアバプリチニブが用いられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prognosis",
+      "title": "予後・リスク評価",
+      "statements": [
+        {
+          "id": "C32",
+          "text": "再発・転移リスクは腫瘍径、核分裂数、発生部位、腫瘍破裂の有無で評価され、腫瘍径と核分裂数が最も重要な因子である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "Fletcher（NIH）分類では、2cm未満かつ核分裂数5/50HPF未満が超低リスク、5cm超かつ核分裂数5/50HPF超、10cm超、または核分裂数10/50HPF超のいずれかが、原則として高リスクに相当する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C34",
+          "text": "転移は主に肝臓と腹膜に起こり、リンパ節転移はSDH欠損型を除きまれである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "平滑筋腫は良性の平滑筋由来腫瘍で、免疫染色ではα-SMAやデスミン陽性、KIT・DOG1陰性である。GISTはKIT・DOG1陽性で悪性の可能性をもつ。117-A-065の症例はKIT陽性・α-SMA陰性でGISTと診断される。",
+      "sourceIds": [
+        "SRC8",
+        "SRC9"
+      ],
+      "topic": "GISTと平滑筋腫"
+    },
+    {
+      "points": "神経鞘腫はS-100陽性、KIT・DOG1陰性の良性腫瘍で、GISTとは免疫染色パターンで鑑別する。",
+      "sourceIds": [
+        "SRC8",
+        "SRC9"
+      ],
+      "topic": "GISTと神経鞘腫"
+    },
+    {
+      "points": "脂肪腫は黄色調で柔らかく、EUSで高エコーの脂肪組織を示し、生検不要で診断できることが多い。GISTは低エコーで第4層由来である。",
+      "sourceIds": [
+        "SRC6",
+        "SRC5"
+      ],
+      "topic": "GISTと脂肪腫"
+    },
+    {
+      "points": "迷入膵は第3層を中心とする粘膜下腫瘍で、中心に臍様陥凹を伴うことがあり、EUSで膵組織様の構造を示す。GISTは第4層由来の低エコー腫瘤である。",
+      "sourceIds": [
+        "SRC6",
+        "SRC5"
+      ],
+      "topic": "GISTと迷入膵（異所性膵）"
+    },
+    {
+      "points": "消化管NETはクロモグラニンA・シナプトフィジン陽性で、KIT・DOG1は陰性である。胃NETは黄白色の隆起としてみられることが多い。",
+      "sourceIds": [
+        "SRC8",
+        "SRC6"
+      ],
+      "topic": "GISTと神経内分泌腫瘍（NET）"
+    },
+    {
+      "points": "粘膜下腫瘍様にみえる胃癌は上皮性腫瘍で、表面粘膜に異常や潰瘍を伴いやすく、生検で癌細胞が得られる。GISTは表面粘膜が正常なことが多い。",
+      "sourceIds": [
+        "SRC6",
+        "SRC5"
+      ],
+      "topic": "GISTと胃癌（粘膜下腫瘍様胃癌）"
+    },
+    {
+      "points": "同じ大きさ・核分裂数でも胃原発の方が予後が良好で、小腸原発は再発・転移リスクが高い。リスク分類では発生部位も考慮される。",
+      "sourceIds": [
+        "SRC7",
+        "SRC1"
+      ],
+      "topic": "胃原発GISTと小腸原発GIST"
+    },
+    {
+      "points": "約5%のGISTはKIT陰性で、その多くはPDGFRA変異をもち、DOG1陽性となる。KIT陰性でもDOG1陽性ならGISTの診断が支持される。",
+      "sourceIds": [
+        "SRC9",
+        "SRC8"
+      ],
+      "topic": "KIT陽性GISTとKIT陰性GIST"
+    },
+    {
+      "points": "2cm未満・無症状・高リスク所見なしでは経過観察が可能だが、2cm以上では原則切除が推奨される。2cmは診断・治療方針の実務上の分かれ目である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "2cm未満の胃GISTと2cm以上の胃GIST"
+    },
+    {
+      "points": "EUSは発生層・内部性状・大きさの評価と組織採取に優れ、CTは全体像・周囲臓器との関係・転移検索に優れる。両者は補完的に用いられる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "EUSと造影CT"
+    },
+    {
+      "points": "通常生検は粘膜表面しか採取できず粘膜下腫瘍の診断率は低い。EUSガイド下穿刺は腫瘍実質を採取でき、免疫染色による確定診断が可能である。",
+      "sourceIds": [
+        "SRC6",
+        "SRC1"
+      ],
+      "topic": "EUS-FNA/FNBと通常生検"
+    },
+    {
+      "points": "GISTは分子標的薬イマチニブが有効だが、従来の殺細胞性抗がん薬はほとんど無効である。転移・再発例の薬物療法はチロシンキナーゼ阻害薬が中心となる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "イマチニブと殺細胞性抗がん薬"
+    },
+    {
+      "points": "GISTは固有筋層由来で被膜をもつため、内視鏡的粘膜切除・粘膜下層剥離術は標準治療ではなく、完全切除には外科的（腹腔鏡下を含む）切除が用いられる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ],
+      "topic": "外科切除と内視鏡的切除"
+    },
+    {
+      "points": "高リスク切除例ではイマチニブ3年間の術後補助療法が再発を抑制するが、低リスク例では補助療法の利益は小さく経過観察が選択される。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "術後補助イマチニブと経過観察のみ"
+    }
+  ],
+  "eraConsiderations": [
+    "WHO分類第5版（2019〜2020年）で、すべてのGISTが悪性腫瘍として分類されるようになり、「良性GIST」という表現は用いられなくなった。",
+    "日本癌治療学会『GIST診療ガイドライン』は2022年4月改訂第4版が現行で、Web版には2023年2月の部分改訂（ピミテスピブの追加など）が反映されている。",
+    "術後補助イマチニブはSSG XVIII試験の結果を受けて3年間投与が標準となり、1年間投与は現在では短いとされる。",
+    "EUS-FNAに代わりEUS-FNB（生検針）が普及し、組織採取量と診断率が向上している。",
+    "イマチニブ耐性例の治療選択肢が拡大し、スニチニブ、レゴラフェニブに加え、アバプリチニブ（PDGFRA D842V変異例）、ピミテスピブ、リプレチニブなどが位置づけられている。日本での承認状況は薬剤ごとに異なり、変動しうる。",
+    "遺伝子変異解析とSDHB免疫染色が診断・治療選択の標準となり、野生型・SDH欠損型GISTの位置づけが明確になった。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Gastrointestinal stromal tumours: ESMO–EURACAN–GENTURIS Clinical Practice Guidelines for diagnosis, treatment and follow-up",
+      "url": "https://www.annalsofoncology.org/article/S0923-7534(21)04480-X/fulltext",
+      "publisher": "European Society for Medical Oncology (Annals of Oncology, 2022;33(1):20-33)",
+      "kind": "guideline",
+      "points": "GISTの定義・発生頻度、EUSによる評価、2cmを境とする方針、切除・補助イマチニブ3年・分子標的薬治療、WHO分類による全例悪性の位置づけを支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "GIST診療ガイドライン 2022年4月改訂 第4版（Web版）",
+      "url": "https://www.jsco-cpg.jp/gist/",
+      "publisher": "日本癌治療学会",
+      "kind": "guideline",
+      "points": "日本のGIST診療の指針。粘膜下腫瘍の診断・治療アルゴリズム、2cm未満の経過観察と2cm以上の切除方針、病理診断・外科・内科治療の各領域を支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Gastrointestinal Stromal Tumors Treatment (PDQ®) – Patient Information",
+      "url": "https://www.cancer.gov/types/soft-tissue-sarcoma/patient/gist-treatment-pdq",
+      "publisher": "National Cancer Institute (NCI)",
+      "kind": "official",
+      "points": "2cm以上の切除、5cm以下での腹腔鏡下手術、イマチニブ・スニチニブによる治療、殺細胞性抗がん薬の位置づけ、放射線療法の限定的な役割を支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "NCCN Guidelines for Patients: Gastrointestinal Stromal Tumors, 2026",
+      "url": "https://vicc.org/sites/default/files/2026-10/gist-patient_0.pdf",
+      "publisher": "National Comprehensive Cancer Network",
+      "kind": "guideline",
+      "points": "造影CT・MRIによる病期評価、EUSガイド下針生検、KIT・PDGFRA変異検査、遺伝子型に応じた治療選択を支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Recent Progress and Challenges in the Diagnosis and Treatment of Gastrointestinal Stromal Tumors",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8268322/",
+      "publisher": "Cancers, 2021;13(13):3158 (PMC)",
+      "kind": "review",
+      "points": "内視鏡・EUSによる診断の進め方、日本・NCCNガイドラインの2cm基準と高リスク所見、KIT/DOG1免疫染色、GISTの疫学・症状を支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Current Guidelines in the Management of Upper Gastrointestinal Subepithelial Tumors",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4895944/",
+      "publisher": "Clinical Endoscopy, 2016;49(3):235-240 (PMC)",
+      "kind": "review",
+      "points": "上部消化管粘膜下腫瘍の鑑別（平滑筋腫・脂肪腫・迷入膵など）、EUSの役割、通常生検の限界とEUS-FNA、2cm基準の管理方針を支持する。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Gastrointestinal stromal tumor (review of diagnosis, risk classification and prognosis)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3418531/",
+      "publisher": "PMC (review article)",
+      "kind": "review",
+      "points": "Fletcher（NIH）リスク分類の表、腫瘍径・核分裂数・発生部位・破裂が予後因子であること、胃原発と小腸原発の予後の違いを支持する。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Pathologic diagnosis and molecular features of gastrointestinal stromal tumors: a mini-review",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11611718/",
+      "publisher": "Frontiers in Oncology, 2024;14:1487467 (PMC)",
+      "kind": "review",
+      "points": "紡錘形・類上皮細胞型の組織型、KIT約95%・DOG1陽性率、KIT/PDGFRA変異の割合、SDH欠損型の特徴と関連症候群を支持する。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Template for Reporting Results of Biomarker Testing of Specimens from Patients with Gastrointestinal Stromal Tumors, Version 1.2.0.0",
+      "url": "https://www.cap.org/wp-content/uploads/2026/09/GIST.Bmk_1.2.0.0.REL_CAPCP.pdf?download=true",
+      "publisher": "College of American Pathologists",
+      "kind": "society",
+      "points": "KIT（CD117）95%・DOG1 99%超の陽性率、SDHB免疫染色によるSDH欠損型のスクリーニング、鑑別診断のパネル構成を支持する。"
+    },
+    {
+      "id": "SRC10",
+      "title": "Gastrointestinal Stromal Tumors",
+      "url": "https://www.statpearls.com/ArticleLibrary/viewarticle/22114",
+      "publisher": "StatPearls (NCBI Bookshelf)",
+      "kind": "review",
+      "points": "カハール介在細胞由来、好発年齢60〜65歳、完全切除が限局例の治療の中心、イマチニブが進行例の一次治療であることを支持する。"
+    }
+  ],
+  "researchedBy": "Muse survey (wave40)",
+  "researchedAt": "",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

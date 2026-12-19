@@ -1,0 +1,478 @@
+{
+  "conceptId": "hepatitis-b-postexposure-prophylaxis",
+  "nameJa": "B型肝炎の針刺し後曝露対応",
+  "nameEn": "Hepatitis B Postexposure Prophylaxis",
+  "questionIds": [
+    "medical-119-F-040"
+  ],
+  "sections": [
+    {
+      "type": "definition_diagnosis",
+      "title": "定義・診断",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "B型肝炎はB型肝炎ウイルスによる肝臓の感染症であり、急性と慢性の経過をとりうる。感染は血液や体液との接触、針刺しなどの鋭利器材による曝露、性行為、母子感染で起こる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "HBs抗原陽性・抗HBc陽性・IgM抗HBc陽性・HBs抗体陰性は急性感染のパターンを示し、HBs抗原陽性・抗HBc陽性・IgM抗HBc陰性・HBs抗体陰性は慢性感染のパターンを示す。HBs抗原の存在は現在感染しており感染性があることを示す。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "ワクチン接種後にHBs抗体が10 mIU/mL以上となった者はワクチン反応者と定義され、防御レベルの抗体を獲得したと判定される。反応者の判定には3回以上のワクチン接種後の抗体検査が用いられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "HBs抗体陽性・HBs抗原陰性・抗HBc陰性はワクチンによる免疫を示すパターンであり、HBs抗体陽性・抗HBc陽性は自然感染による免疫を示す。ワクチン接種だけでは抗HBcは陽性にならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "etiology",
+      "title": "病態・原因",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "B型肝炎ウイルスは血液を介して感染し、針刺し損傷は医療従事者における職業曝露の代表的な経路である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "HBs抗原陽性血による針刺しでの感染リスクは、感染源がHBe抗原陽性の場合22〜31%、HBe抗原陰性の場合1〜6%とされ、C型肝炎ウイルスやHIVより高い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "成人期に感染した場合に慢性化する割合は5%未満であるのに対し、乳幼児期の感染では約95%が慢性化する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "曝露後の対応は、感染源のHBs抗原の状態と、曝露者のワクチン接種歴およびHBs抗体の状態の両方で決まる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical_features",
+      "title": "症状・身体所見",
+      "statements": [
+        {
+          "id": "C9",
+          "text": "新たに感染した人の多くは無症状であり、一部に数週間続く急性症状がみられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "急性B型肝炎の症状には黄疸、褐色尿、強い疲労感、悪心・嘔吐、腹痛があり、重症例では肝不全に至ることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "急性期から回復する人が多い一方、慢性感染者では進行性の肝疾患から肝硬変や肝細胞癌をきたしうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "針刺し直後は受傷部位を流水と石けんで十分に洗浄し、傷口を絞らないことが求められる。洗浄だけでは感染予防は完結しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "laboratory_imaging",
+      "title": "評価・検査",
+      "statements": [
+        {
+          "id": "C13",
+          "text": "ワクチン接種歴がありHBs抗体が10 mIU/mL以上と文書で確認されている曝露者では、感染源のHBs抗原検査は不要であり、HBVに対する曝露後予防も不要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "ワクチン反応が不明でHBs抗体が10 mIU/mL未満であり、感染源がHBs抗原陽性または不明の場合、曝露直後に総抗HBcによるベースライン検査を行い、約6か月後にHBs抗原と総抗HBcのフォローアップ検査を行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "ワクチン接種後の抗体検査は最終接種の1〜2か月後に行う。HBIG投与後は受動的に投与された抗体を検出しないよう、4〜6か月後に検査を行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "入職時にHBs抗体が十分高値であった記録は、ワクチン反応者であることの文書化された証拠となり、後の曝露時の判断の根拠となる。本問の症例はこの状況に当てはまる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "severity_prognosis",
+      "title": "重症度・予後",
+      "statements": [
+        {
+          "id": "C17",
+          "text": "2024年の世界の慢性B型肝炎感染者は約2億4千万人、新規感染は年間約90万人、死亡は約110万人と推定され、多くは肝硬変と肝細胞癌によるものである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "急性B型肝炎に特異的な治療はなく、対症療法が中心となる。慢性B型肝炎はテノホビルやエンテカビルなどの経口抗ウイルス薬で治療できる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "ワクチン接種シリーズ後に免疫獲得が確認された場合、その後の抗体検査や追加のワクチン接種は基本的に必要ない。抗体価が経時的に低下しても免疫記憶は残るとされる[?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C20",
+          "text": "文書化されたワクチン反応者がHBs抗原陽性血に曝露された場合、HBIGもワクチンも不要であり、追加の処置なく経過観察でよい。これが本問の正答の根拠である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "ワクチン未接種または接種不十分で、感染源がHBs抗原陽性または不明の場合、HBIGを1回投与し、HBワクチン接種を開始してシリーズを完遂する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "ワクチン1シリーズ後の反応が不明でHBs抗体が10 mIU/mL未満であり、感染源がHBs抗原陽性または不明の場合、HBIGを1回投与し、2シリーズ目のワクチン接種を開始する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "6回（2シリーズ）のワクチン接種後もHBs抗体が10 mIU/mL未満の無反応者がHBs抗原陽性または不明の感染源に曝露された場合、HBIGを1か月間隔で2回投与し、ワクチンは推奨されない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "HBIGは0.06 mL/kgを筋肉内投与し、できるだけ速やかに、望ましくは24時間以内に投与する。経皮曝露で7日を超えて投与した場合の有効性は不明である。日本のガイドラインでは遅くとも48時間以内とされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "HBIGとHBワクチンを同時に投与する場合は、異なる部位に注射する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "核酸アナログ製剤（エンテカビル、テノホビルなど）は慢性B型肝炎の治療薬であり、針刺し後の曝露後予防として標準的に用いられるものではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "differential",
+      "title": "鑑別",
+      "statements": [
+        {
+          "id": "C27",
+          "text": "ワクチン未接種者ではHBs抗原陽性曝露時にHBIGとワクチンの併用が必要であるのに対し、文書化された反応者では何も不要である。両者の違いは接種歴そのものではなく、抗体獲得が文書で確認されているかどうかである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "HBs抗体が10 mIU/mL未満で感染源がHBs抗原陰性の場合、HBIGは不要であり、ワクチン1回の追加接種と1〜2か月後の抗体再検査を行う。感染源のHBs抗原の状態が対応を左右する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "ワクチン反応が不明な曝露者では、HBs抗体の検査と感染源のHBs抗原検査を遅滞なく同時に実施する。判断を遅らせてはならず、結果を待たずに曝露後予防の準備を進める。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "C型肝炎にはB型肝炎のようなワクチンや免疫グロブリンによる曝露後予防は確立しておらず、経過を追って感染が判明すれば治療を行う[?]。HIV曝露では抗HIV薬の予防内服を早期に開始する。B型肝炎の曝露後予防は免疫学的な方法が中心である点で他の血液媒介ウイルスと異なる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "本問の症例はワクチン接種歴があり、入職時にHBs抗体が十分高値であったため、文書化されたワクチン反応者に当たる。反応者では感染源のHBs抗原の状態にかかわらず追加の曝露後予防は不要であり、経過観察でよい。これに対し、ワクチン未接種者や抗体がつかなかった者がHBs抗原陽性血に曝露された場合は、HBIGとワクチンの併用による曝露後予防が必要である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC5"
+      ],
+      "topic": "経過観察のみ vs HBIG＋ワクチン併用（本問の核心）"
+    },
+    {
+      "points": "HBIGは外から抗体を補う受動免疫であり、即効性があるが効果は一時的である。HBワクチンは自ら抗体をつくる能動免疫であり、持続する防御が得られるが、十分な抗体ができるまで数週間以上かかる。両者を併用すると、HBIGの効果が切れる頃にワクチンによる抗体が立ち上がり、途切れなく防御できる。ワクチン単独では曝露直後のウイルスを防げず、HBIG単独では長期の防御が得られない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "HBIG単独 vs ワクチン単独 vs 併用"
+    },
+    {
+      "points": "ワクチン未接種者では、HBs抗原陽性の感染源への曝露時にHBIGを1回投与し、ワクチンシリーズを開始して完遂する。既にワクチン接種を受け、HBs抗体が10 mIU/mL以上と文書で確認されている反応者では、HBIGもワクチンも不要である。判断の分かれ目は接種歴そのものではなく、抗体獲得が文書で確認されているかどうかである。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC5"
+      ],
+      "topic": "ワクチン未接種者 vs 既接種・抗体陽性者"
+    },
+    {
+      "points": "ワクチン6回（2シリーズ）接種後もHBs抗体が10 mIU/mL未満の無反応者では、HBs抗原陽性または不明の感染源への曝露時にHBIGを1か月間隔で2回投与し、ワクチンは推奨されない。これに対し、1シリーズ後の反応が不明でHBs抗体が10 mIU/mL未満の場合は、HBIGを1回投与したうえで2シリーズ目のワクチン接種を開始する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "無反応者 vs 反応不明者"
+    },
+    {
+      "points": "感染源がHBs抗原陰性の場合、曝露者にHBIGは不要である。ワクチンが不十分な場合はシリーズの完遂のみを行う。感染源がHBs抗原陽性または不明の場合は、曝露者の抗体状態に応じてHBIGやワクチンによる曝露後予防を検討する。感染源不明の場合はHBs抗原陽性とみなして対応する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC5"
+      ],
+      "topic": "HBs抗原陽性感染源 vs HBs抗原陰性感染源"
+    },
+    {
+      "points": "HBs抗原陽性血による針刺しでの感染リスクは、感染源がHBe抗原陽性の場合22〜31%、HBe抗原陰性の場合1〜6%とされ、HBe抗原の有無で大きく異なる。HBe抗原陽性はウイルス量が多く感染性が高いことを示す。",
+      "sourceIds": [
+        "SRC5"
+      ],
+      "topic": "HBe抗原陽性 vs HBe抗原陰性（感染リスク）"
+    },
+    {
+      "points": "B型肝炎にはワクチンとHBIGによる確立した曝露後予防がある。C型肝炎にはワクチンや免疫グロブリンによる曝露後予防は確立しておらず、経過を追って感染が判明すれば直接作用型抗ウイルス薬で治療する[?]。HIV曝露では抗HIV薬による予防内服をできるだけ早く開始し、28日間継続する。病原体ごとに曝露後対応は大きく異なる。",
+      "sourceIds": [
+        "SRC5"
+      ],
+      "topic": "HBV vs HCV vs HIVの曝露後対応"
+    },
+    {
+      "points": "核酸アナログ製剤（エンテカビル、テノホビルなど）は慢性B型肝炎の治療薬であり、ウイルス複製を抑えて肝硬変や肝細胞癌への進行を防ぐ。針刺し後の曝露後予防として標準的に用いられるものではなく、急性B型肝炎に特異的な治療はない。曝露直後の予防はHBIGとワクチンによる免疫学的な方法が確立している。",
+      "sourceIds": [
+        "SRC3",
+        "SRC6"
+      ],
+      "topic": "核酸アナログ製剤 vs HBIG＋ワクチン"
+    },
+    {
+      "points": "急性B型肝炎に特異的な治療はなく、対症療法が中心となる。慢性B型肝炎はテノホビルやエンテカビルなどの経口抗ウイルス薬で治療でき、肝硬変の進行抑制、肝細胞癌の減少、長期生存の改善が期待できる。多くの場合、治療は長期にわたる。",
+      "sourceIds": [
+        "SRC3",
+        "SRC6"
+      ],
+      "topic": "急性B型肝炎 vs 慢性B型肝炎"
+    },
+    {
+      "points": "ワクチンによる免疫ではHBs抗体陽性・HBs抗原陰性・抗HBc陰性となる。自然感染による免疫ではHBs抗体陽性・抗HBc陽性となる。ワクチン接種だけでは抗HBcは陽性にならないため、抗HBcの有無でワクチンによる免疫と自然感染による免疫を区別できる。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "ワクチンによる免疫 vs 自然感染による免疫"
+    },
+    {
+      "points": "針刺し直後の受傷部位の流水と石けんによる洗浄は、曝露直後の基本対応であり、本問でも受診前に実施されている。洗浄は曝露量を減らす初期対応であって、免疫のない曝露者におけるHBIGやワクチンによる曝露後予防の代わりにはならない。洗浄したからといって曝露後予防の要否の判断を省略してよいわけではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ],
+      "topic": "曝露直後の創部洗浄 vs 曝露後予防"
+    },
+    {
+      "points": "HBIGはできるだけ速やかに、望ましくは24時間以内に投与し、日本のガイドラインでは遅くとも48時間以内とされる。経皮曝露で7日を超えて投与した場合の有効性は不明であり、遅れれば遅れるほど予防効果は期待できなくなる。曝露後予防は時間との勝負であり、判断を遅らせてはならない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC5"
+      ],
+      "topic": "HBIGの早期投与 vs 遅延投与"
+    },
+    {
+      "points": "ワクチン接種シリーズ後に免疫獲得が確認された場合、その後の抗体検査や追加のワクチン接種は基本的に必要ない。抗体価が経時的に低下しても、免疫記憶により再曝露時に速やかに抗体が上昇するとされる[?]。ただし免疫不全者ではこの限りではなく、個別の判断が必要である[?]。",
+      "sourceIds": [
+        "SRC5"
+      ],
+      "topic": "抗体価の経時的低下 vs 免疫記憶"
+    },
+    {
+      "points": "母子感染予防でも、HBs抗原陽性の母親から生まれた新生児にHBIGとワクチンを併用する方法が用いられ、職業曝露におけるHBIG＋ワクチン併用と同じ原理である。すなわち、受動免疫で直ちにウイルスを中和し、能動免疫で長期の防御を確立するという組み合わせである。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "母子感染予防 vs 職業曝露予防"
+    }
+  ],
+  "eraConsiderations": [
+    "2013年のCDCガイダンス（MMWR 62(RR-10)）で、医療従事者のB型肝炎ワクチン反応の評価と曝露後対応の枠組みが示された。",
+    "日本環境感染学会「医療関係者のためのワクチンガイドライン 第4版」に基づく対応表が、厚生労働省の院内感染対策講習会資料で示されている。",
+    "2024年のWHO慢性B型肝炎ガイドライン更新で、治療対象の拡大とテノホビル・エンテカビルの位置づけが示された。",
+    "2025年のAASLD/IDSA慢性B型肝炎診療ガイドラインで、エンテカビル、テノホビル、テノホビルアラフェナミドが第一選択の治療薬として推奨された。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Responding to HBV Exposures in Health Care Settings",
+      "url": "https://www.cdc.gov/hepatitis-b/hcp/infection-control/index.html",
+      "publisher": "Centers for Disease Control and Prevention (CDC)",
+      "kind": "guideline",
+      "points": "CDCの医療現場におけるHBV曝露への対応ページ。ワクチン接種済みで抗HBs 10 mIU/mL以上の文書がある医療者では感染源のHBsAg検査は不要でHBV曝露後予防も不要であること、抗HBs 10未満で感染源HBsAg陽性・不明の場合はHBIG 1回と再ワクチン（別部位に同時投与可、2シリーズ目は計6回）、2シリーズ後も抗HBs 10未満の場合はHBIG 2回（1か月間隔）でワクチンは推奨されないこと、感染源HBsAg陰性ではHBIGもワクチンも不要であること"
+    },
+    {
+      "id": "SRC2",
+      "title": "Postexposure management to prevent hepatitis B infection of health care personnel (MMWR Table 3)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7135105/table/tbl3/",
+      "publisher": "Centers for Disease Control and Prevention (MMWR 2013;62(RR-10), via PMC)",
+      "kind": "guideline",
+      "points": "CDC MMWR 2013年ガイダンス（Schillieら）の曝露後対応表のPMC再掲。文書化された反応者（3回以上接種後抗HBs 10 mIU/mL以上）は処置不要、無反応者（6回接種後も10未満）はHBsAg陽性・不明の感染源でHBIG 2回、反応不明で抗HBs 10未満はHBIG 1回＋再ワクチン開始、未接種者はHBIG 1回＋ワクチンシリーズ完遂、HBIGは0.06 mL/kg筋注でできるだけ速やかに投与し7日超の有効性は不明、接種後抗体検査は最終接種1〜2か月後（HBIG投与後は4〜6か月後）、ベースライン総抗HBcと約6か月後のHBsAg・総抗HBcフォローアップ"
+    },
+    {
+      "id": "SRC3",
+      "title": "Hepatitis B (Fact sheet)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/hepatitis-b",
+      "publisher": "World Health Organization (WHO)",
+      "kind": "official",
+      "points": "WHOのB型肝炎ファクトシート。HBVは針刺し損傷でも感染すること、成人期感染の慢性化率は5%未満で乳幼児期は約95%、急性期は多くが無症状で一部に黄疸・褐色尿・疲労・悪心・嘔吐・腹痛があり重症では肝不全に至ること、慢性感染は肝硬変・肝細胞癌の原因となること、2024年の慢性感染者約2億4千万人・新規約90万人・死亡約110万人、急性B型肝炎に特異的治療はなく慢性はテノホビル・エンテカビルで治療できること、ワクチンは安全で有効であること"
+    },
+    {
+      "id": "SRC4",
+      "title": "Interpretation of Hepatitis B Serologic Test Results",
+      "url": "https://www.cdc.gov/hepatitis-b/media/serologicchartv8.pdf",
+      "publisher": "Centers for Disease Control and Prevention (CDC)",
+      "kind": "official",
+      "points": "CDCのB型肝炎血清マーカー解釈表。HBsAg陰性・抗HBc陰性・抗HBs陽性はワクチンによる免疫、HBsAg陰性・抗HBc陽性・抗HBs陽性は自然感染による免疫、HBsAg陽性・抗HBc陽性・IgM抗HBc陽性・抗HBs陰性は急性感染、HBsAg陽性・抗HBc陽性・IgM抗HBc陰性・抗HBs陰性は慢性感染を示すこと、HBsAgは感染性を示し、抗HBsは回復と免疫を示し、抗HBcは既往または現在の感染を示すこと"
+    },
+    {
+      "id": "SRC5",
+      "title": "院内感染対策講習会②（5）血液体液曝露対策とワクチンプログラム",
+      "url": "https://www.mhlw.go.jp/content/10800000/001243417.pdf",
+      "publisher": "厚生労働省（聖マリアンナ医科大学 國島広之）",
+      "kind": "official",
+      "points": "厚生労働省の院内感染対策講習会資料（日本環境感染学会「医療関係者のためのワクチンガイドライン 第4版」の内容を含む）。針刺し直後は受傷部位を流水と石けんで洗浄し絞らないこと、HBsAg陽性血の針刺し感染リスクはHBe抗原陽性22〜31%・陰性1〜6%でHCV 1.8%・HIV 0.3%より高いこと、ワクチンは0・4週・20〜24週の3回で3回目1〜2か月後にHBs抗体検査し10 mIU/mL以上で免疫獲得と判定すること、免疫獲得確認後は追加の抗体検査やワクチン接種は不要であること、曝露時対応表（3回以上接種で抗体陽性が文書で記録されている場合は検査・処置の必要なし、無反応者はHBIG 2回、反応不明・抗HBs 10未満はHBIG 1回＋2シリーズ目開始、未接種はHBIG 1回＋接種完遂）、曝露後予防はなるべく24時間以内・遅くとも48時間以内に実施すること"
+    },
+    {
+      "id": "SRC6",
+      "title": "AASLD Announces New Practice Guideline on Treatment of Chronic Hepatitis B",
+      "url": "https://www.aasld.org/aasld-announces-new-practice-guideline-treatment-chronic-hepatitis-b",
+      "publisher": "American Association for the Study of Liver Diseases (AASLD)",
+      "kind": "society",
+      "points": "AASLD/IDSAの慢性B型肝炎診療ガイドラインの発表。核酸アナログ製剤（エンテカビル、テノホビル、テノホビルアラフェナミド）が慢性B型肝炎の第一選択の治療薬として推奨され、治療目標は肝硬変の予防、肝関連合併症の減少、ウイルス抑制、可能であればHBs抗原消失による機能的治癒であること"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; 2026-12-19)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

@@ -1,0 +1,523 @@
+{
+  "conceptId": "diabetes-nutrition-therapy",
+  "nameJa": "糖尿病の食事療法",
+  "nameEn": "Diabetes Nutrition Therapy",
+  "questionIds": [
+    "medical-117-F-043"
+  ],
+  "sections": [
+    {
+      "type": "diabetes_nutrition_definition_purpose",
+      "title": "定義と目的",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "糖尿病の食事療法の目的は、良好な血糖コントロールを保ち、糖尿病網膜症・腎症・神経障害などの合併症を防ぐことであり、血圧や血中脂質の管理にも欠かせない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "糖尿病の食事は適量でバランスの良い健康的な食事であり、特別な食事が必要なわけではない。肥満がある場合など一部制限が必要なこともあるが、より良く食べることが基本である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "糖尿病または糖尿病予備群のすべての人に対し、管理栄養士による個別化された食事療法が推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diabetes_nutrition_energy_target_weight",
+      "title": "エネルギー摂取量と目標体重",
+      "statements": [
+        {
+          "id": "C4",
+          "text": "治療開始時の目安とするエネルギー摂取量は、エネルギー摂取量＝目標体重×エネルギー係数で算出する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "65歳未満の目標体重は、身長の2乗に22を掛けて求める。65歳以上では身長の2乗に22～25を掛ける。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "エネルギー係数の目安は、軽い労作で25～30kcal/kg目標体重、普通の労作で30～35kcal/kg目標体重、重い労作で35kcal/kg目標体重以上である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "肥満で減量を図る場合には、身体活動レベルより小さいエネルギー係数を設定できる。肥満者の場合にはまず3％の体重減少を目指す。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "2型糖尿病に伴う肥満は内臓脂肪蓄積によるインスリン抵抗性が原因であり、総エネルギー摂取量の最適化による体重改善が予防と管理に有効である。5％の減量で代謝指標の改善が期待できる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diabetes_nutrition_carbohydrate",
+      "title": "炭水化物",
+      "statements": [
+        {
+          "id": "C9",
+          "text": "栄養素の構成は、一般的には初期設定として指示エネルギー量の40～60％を炭水化物から摂取し、さらに食物繊維が豊富な食物を選択する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "日本糖尿病学会の2013年の提言では、炭水化物は50～60％エネルギー、150g/日以上が標準とされていた。2024年の糖尿病治療ガイドでは40～60％に改められた。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "米国糖尿病学会の基準では炭水化物の最適な割合は定められておらず、個々の血糖反応や嗜好に応じて炭水化物摂取量の削減を検討することが示されている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "総エネルギー摂取量を制限せずに炭水化物のみを極端に制限して減量を図ることは、長期の遵守性や安全性のエビデンスが不足しており、現時点では勧められない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diabetes_nutrition_protein",
+      "title": "蛋白質",
+      "statements": [
+        {
+          "id": "C13",
+          "text": "蛋白質は指示エネルギー量の20％までとして、残りを脂質とする。日本糖尿病学会のコンセンサス声明では、蛋白質摂取量の目安は1.0～1.2g/kg標準体重/日とされている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "糖尿病性腎症・慢性腎臓病がある場合に蛋白質制限を検討する。非透析のCKDステージG3以上では蛋白質摂取量は0.8g/kg体重/日とされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "腎疾患のない糖尿病患者の蛋白質必要量は一般人口と同等と考えられており、腎症がない場合に蛋白質を制限する根拠はない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "尿中アルブミン排泄量が多くなったり蛋白尿が持続したりする場合には蛋白質の制限をするが、必ず医師の指導のもとに行う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diabetes_nutrition_lipid_saturated_fat",
+      "title": "脂質と飽和脂肪酸",
+      "statements": [
+        {
+          "id": "C17",
+          "text": "脂質は指示エネルギー量の残りとするが、25％を超える場合は飽和脂肪酸を減じるなど脂肪酸組成に配慮する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "日本人の食事摂取基準2025年版では、成人の脂質の目標量は総エネルギーの20％以上30％未満、飽和脂肪酸の目標量は総エネルギーの7％以下である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "飽和脂肪酸の多い食品の摂取を制限することが推奨される。地中海式食事パターンの要素を強調した食事は、糖代謝の改善と心血管疾患リスクの低下に有用とされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "糖尿病の重症化予防のため、肉類や乳製品に多く含まれる飽和脂肪酸の摂りすぎに注意する。魚に多く含まれるn-3系脂肪酸は心血管疾患のリスクを減らすのに役立つとされている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diabetes_nutrition_salt_blood_pressure",
+      "title": "食塩と血圧",
+      "statements": [
+        {
+          "id": "C21",
+          "text": "高血圧を合併する糖尿病患者の食塩摂取量は1日6g未満が推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "日本糖尿病学会の指針では、糖尿病と高血圧を合併する患者および顕性腎症以上の患者で食塩6g/日未満とされ、合併症の有無にかかわらず食塩制限が勧められる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "米国糖尿病学会の基準では、ナトリウム摂取量は1日2,300mg未満に制限することが示されており、加工食品の制限がその達成に最も有効とされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diabetes_nutrition_fiber_meal_structure",
+      "title": "食物繊維と食事の組み立て",
+      "statements": [
+        {
+          "id": "C24",
+          "text": "食物繊維を多く摂取するようにつとめ、1日20g以上が勧められる。食物繊維には食後の血糖値上昇を抑制し、血清コレステロールの増加を防ぐ作用がある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "清涼飲料水や菓子類に含まれる糖質は速やかに吸収されて血糖値を急激に上昇させるため控えめにする。グリセミック・インデックスの低い食品への置き換えは血糖値の急上昇を抑える。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "糖尿病食事療法のための食品交換表では、エネルギー80kcalを1単位として6つの食品群に分け、同じ表内の同じ単位で交換することで適正なエネルギーを守る工夫がされている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC9"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diabetes_nutrition_exam_solution",
+      "title": "本問の解法",
+      "statements": [
+        {
+          "id": "C27",
+          "text": "本症例は45歳女性、身長152cm、体重65kgで、BMIは約28.1であり、10年で10kg増加した肥満を伴う2型糖尿病が疑われる症例である。HbA1c 8.2％、血糖188mg/dLで血糖コントロールは不良である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "本症例の目標体重は身長152cmから1.52の2乗に22を掛けて約50.8kgとなり、軽い労作のエネルギー係数25～30kcal/kgから適正エネルギーは約1,270～1,525kcal/日となる。1,800kcal/日はこの範囲を上回る。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "本症例では指示エネルギー量の40～60％を炭水化物由来とすることが正しく、選択肢eが正答である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "本症例は血圧144/92mmHg、総コレステロール252mg/dL、トリグリセリド220mg/dL、HDLコレステロール36mg/dLと、高血圧と脂質異常を合併しており、食塩制限と飽和脂肪酸の制限があわせて重要である。なお、尿蛋白陰性・クレアチニン0.7mg/dLであり、蛋白質制限の適応となる腎症の所見はない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "日本糖尿病学会の糖尿病治療ガイド2024では、初期設定として指示エネルギー量の40～60％を炭水化物から摂取することが示されている。一方、総エネルギー摂取量を制限せずに炭水化物のみを極端に制限して減量を図ることは、長期の遵守性や安全性のエビデンスが不足しており現時点では勧められない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "炭水化物40～60％ vs 極端な糖質制限"
+    },
+    {
+      "points": "エネルギー摂取量は現体重ではなく目標体重を基準に算出する。目標体重は65歳未満では身長の2乗に22を掛けて求める。現体重を基準にすると肥満例では過大なエネルギー量となり、減量の目的に反する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "目標体重基準のエネルギー算出 vs 現体重基準のエネルギー算出"
+    },
+    {
+      "points": "本症例の目標体重は身長152cmから約50.8kgで、軽い労作のエネルギー係数25～30kcal/kgを掛けると適正エネルギーは約1,270～1,525kcal/日となる。1,800kcal/日はこの範囲を大きく上回り、減量を要する本症例には過剰である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "1,800kcal/日 vs 本症例の適正エネルギー約1,270～1,525kcal/日"
+    },
+    {
+      "points": "蛋白質摂取量35g/日は、目標体重約50.8kgに対する日本糖尿病学会の目安1.0～1.2g/kg標準体重/日から算出される約51～61g/日を大きく下回る。腎症のない糖尿病患者では一般人口と同等の蛋白質摂取が必要であり、35g/日は不足である。",
+      "sourceIds": [
+        "SRC2",
+        "SRC8"
+      ],
+      "topic": "蛋白質35g/日 vs 必要量約51～61g/日"
+    },
+    {
+      "points": "蛋白質制限は糖尿病性腎症・慢性腎臓病がある場合の対応で、非透析のCKDステージG3以上では0.8g/kg体重/日が推奨される。本症例は尿蛋白陰性、クレアチニン0.7mg/dLと腎機能は正常で、蛋白質制限の適応はない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC6",
+        "SRC8"
+      ],
+      "topic": "腎症ありの蛋白質制限 vs 腎症なしの蛋白質制限なし"
+    },
+    {
+      "points": "高血圧を合併する糖尿病患者の食塩摂取量は1日6g未満が推奨される。本症例は血圧144/92mmHgと高血圧を合併しており、食塩10g/日未満では制限として不十分である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3",
+        "SRC7"
+      ],
+      "topic": "食塩10g/日 vs 6g/日未満"
+    },
+    {
+      "points": "飽和脂肪酸50g/日は、約1,400kcalの食事では総エネルギーの約32％に相当する。日本人の食事摂取基準2025年版では飽和脂肪酸の目標量は総エネルギーの7％以下であり、50g/日はその約4～5倍で明らかに過剰である。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "飽和脂肪酸50g/日 vs 7％エネルギー以下"
+    },
+    {
+      "points": "脂質全体の目標量は総エネルギーの20％以上30％未満である。脂質の量そのものよりも、飽和脂肪酸を減らし一価・多価不飽和脂肪酸を増やすなど脂肪酸組成への配慮が重要である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4",
+        "SRC5"
+      ],
+      "topic": "脂質20～30％ vs 飽和脂肪酸過多"
+    },
+    {
+      "points": "食物繊維は1日20g以上の摂取が勧められ、食後の血糖上昇を抑制し血清コレステロールの増加を防ぐ。一方、清涼飲料水や菓子類に含まれる糖質は速やかに吸収され血糖値を急激に上昇させるため控えめにする。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "食物繊維20g以上 vs 精製糖質・単純糖質"
+    },
+    {
+      "points": "糖尿病食事療法のための食品交換表は、80kcalを1単位として6つの食品群から適量を選ぶ指導媒体である。カーボカウントは食事中の炭水化物量を計算してインスリン量の調整などに活用する方法で、特にインスリン治療例で有用である。",
+      "sourceIds": [
+        "SRC3",
+        "SRC9"
+      ],
+      "topic": "食品交換表 vs カーボカウント"
+    },
+    {
+      "points": "1日3食を規則正しく、3食の量に偏りがないよう摂ることが勧められる。まとめ食いや欠食は血糖値の急上昇や高血糖の持続を招くため避ける。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "1日3食規則正しく vs まとめ食い・欠食"
+    },
+    {
+      "points": "肥満を伴う2型糖尿病では、まず3％の体重減少を目指し、5％の減量で代謝指標の改善が期待できる。急激な減量はリバウンドを招きやすく体調をくずしやすいため避ける。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "緩徐な減量目標3～5％ vs 急激な減量"
+    },
+    {
+      "points": "米国糖尿病学会の基準では炭水化物の最適な割合は定められておらず、個々の血糖反応に応じて炭水化物摂取量の削減を検討する。一方、日本糖尿病学会は初期設定として40～60％を示しており、両者は個別化を重視する点で共通するが、数値の示し方が異なる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC5"
+      ],
+      "topic": "ADAの炭水化物柔軟性 vs JDSの40～60％"
+    },
+    {
+      "points": "正答はe（総エネルギー摂取量の40～60％を炭水化物由来とする）である。aの食塩10g/日未満は高血圧合併例の6g/日未満より緩く、bの蛋白質35g/日未満は腎症のない本症例の必要量を下回り、cの飽和脂肪酸50g/日以上は7％エネルギー以下の目標を大きく超え、dの1,800kcal/日は本症例の適正エネルギー約1,270～1,525kcal/日を上回る。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "本問の解法：正しい選択肢 vs 誤った選択肢"
+    }
+  ],
+  "eraConsiderations": [
+    "第117回医師国家試験は2023年2月に実施された。出題時点では日本糖尿病学会の糖尿病診療ガイドライン2019および糖尿病治療ガイド2022-2023が現行で、炭水化物50～60％が示されていた。2024年版で40～60％に改められたが、eの40～60％は2024年版の範囲と一致し、出題時点の50～60％の範囲も40～60％の範囲に含まれるため、正答の判定は変わらない。",
+    "日本人の食事摂取基準2025年版は出題後に公表されたが、飽和脂肪酸7％以下・脂質20～30％・食塩の目標量の考え方は2020年版から大きく変わっていない。",
+    "ADA Standards of Care 2026は出題後に公表されたもので、現在の知見として参照した。食事療法の基本方針（適正エネルギー、個別化、飽和脂肪酸の制限、食塩制限）は出題時点でも確立していた。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "糖尿病、肥満 ― 糖尿病治療ガイド2024より",
+      "url": "https://medical.jiji.com/medical/037-0006-99",
+      "publisher": "日本糖尿病学会（時事メディカル「家庭の医学」による引用）",
+      "kind": "society",
+      "points": "糖尿病治療ガイド2024 p38-39より引用改変：エネルギー摂取量＝目標体重×エネルギー係数、65歳未満の目標体重は身長2乗×22、軽い労作25～30・普通30～35・重い35～kcal/kg目標体重、肥満ではまず3％の減量、炭水化物40～60％・蛋白質20％まで・残り脂質（25％超で飽和脂肪酸に配慮）、各栄養素の必要量への配慮。同p41：アルコール1日25g程度まで、高中性脂肪血症では飽和脂肪酸・ショ糖・果糖のとりすぎに注意、食物繊維1日20g以上、高血圧合併の食塩1日6g未満、腎症合併の食塩制限は病期による、蛋白尿持続時の蛋白質制限は医師指導のもとに。食品交換表は第7版、80kcalを1単位、4群6表。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Medical nutrition therapy and dietary counseling for patients with diabetes",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7387382/",
+      "publisher": "日本糖尿病学会 / Diabetology International",
+      "kind": "society",
+      "points": "日本糖尿病学会コンセンサス声明（Diabetol Int 2020）：目標体重は65歳未満で身長2乗×22、65～74歳・75歳以上で身長2乗×22～25、エネルギー係数は軽い労作25～30・普通30～35・重い35～kcal/kg、総エネルギー摂取量＝目標体重×エネルギー係数、2013年提言では炭水化物50～60％エネルギー（150g/日以上）・蛋白質20％以下・残り脂質、蛋白質1.0～1.2g/kg標準体重/日、5％減量の意義、極端な炭水化物のみの制限は勧められない、腎症・サルコペニア・高齢者における蛋白質摂取への言及"
+    },
+    {
+      "id": "SRC3",
+      "title": "糖尿病の食事",
+      "url": "https://kennet.mhlw.go.jp/information/information/food/e-02-004.html",
+      "publisher": "厚生労働省（e-ヘルスネット）",
+      "kind": "official",
+      "points": "食事療法の目的（血糖コントロールと合併症予防、血圧・脂質管理、肥満では適正体重維持）、エネルギー（年齢・目標体重・活動量に合わせて決める）、炭水化物（食物繊維は血糖上昇を抑制、清涼飲料水・菓子類の糖質は控えめに、GIの活用）、脂質（飽和脂肪酸の摂りすぎに注意、n-3系脂肪酸を積極的に）、蛋白質（過不足なく、腎障害がある場合は制限の可能性あり主治医に相談）、食塩（高血圧合併では1日6g未満）、食品交換表（6つの食品群）、カーボカウント（インスリン治療例で有用）、1日3食規則正しく・まとめ食いを避ける"
+    },
+    {
+      "id": "SRC4",
+      "title": "脂質による健康影響",
+      "url": "https://www.maff.go.jp/j/syouan/seisaku/trans_fat/t_eikyou/fat_eikyou.html",
+      "publisher": "農林水産省（厚生労働省「日本人の食事摂取基準」より）",
+      "kind": "official",
+      "points": "日本人の食事摂取基準2025年版（令和6年10月公表）が最新、成人の脂質の目標量は総エネルギーの20％以上30％未満、飽和脂肪酸の目標量は総エネルギーの7％以下、n-6系・n-3系脂肪酸の目安量、飽和脂肪酸のとりすぎは血中総コレステロール増加と循環器疾患リスク増加、脂質異常症ではコレステロール摂取量200mg/日未満が望ましい、トランス脂肪酸は総エネルギーの1％相当より少なく"
+    },
+    {
+      "id": "SRC5",
+      "title": "5. Facilitating Positive Health Behaviors and Well-being to Improve Health Outcomes: Standards of Care in Diabetes—2026",
+      "url": "https://education.weitzmaninstitute.org/sites/default/files/course/2025-12/Facilitating%20Positive%20Health%20Behaviors%20and%20Well-being%20to%20Improve%20Health%20Outcomes%20-%20Standards%20of%20Care%20in%20Diabetes-2026.pdf",
+      "publisher": "American Diabetes Association",
+      "kind": "guideline",
+      "points": "ADA Standards of Care in Diabetes—2026第5章：個別化された食事療法を管理栄養士が提供することが全ての1型・2型糖尿病・糖尿病予備群・妊娠糖尿病に推奨（5.10）、炭水化物摂取量の削減の検討（5.15）、地中海式食事パターン（5.21）、n-3系脂肪酸の多い食品（5.22）、飽和脂肪酸の多い食品の制限、ナトリウム2,300mg/日未満（5.20）、食物繊維14g/1,000kcal以上、食事療法によるHbA1c低下0.3～2.0ポイント（2型糖尿病）"
+    },
+    {
+      "id": "SRC6",
+      "title": "11. Chronic Kidney Disease and Risk Management: Standards of Care in Diabetes—2027",
+      "url": "https://diabetesjournals.org/care/article/50/Supplement_1/S279/173021/11-Chronic-Kidney-Disease-and-Risk-Management",
+      "publisher": "American Diabetes Association",
+      "kind": "guideline",
+      "points": "ADA Standards of Care in Diabetes—2027第11章：CKDは持続する尿中アルブミン30mg/g超・eGFR 60未満などで診断、CKDステージG3以上では蛋白質摂取量0.8g/kg体重/日、透析例では1.0～1.2g/kg/日、蛋白質摂取量0.8g/kg/日未満への制限は血糖・心血管リスク・GFR低下の経過を変えないため推奨しない、20％超の蛋白質摂取や1.3g/kg/日超は避けるべき"
+    },
+    {
+      "id": "SRC7",
+      "title": "Dietary salt intake and diabetes complications in patients with diabetes: An overview",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5675142/",
+      "publisher": "Journal of Diabetes Investigation (PMC)",
+      "kind": "review",
+      "points": "ADA・EASD・JDSの食塩摂取目標の比較：ADAは5.84g/日未満、EASDは6g/日、JDSは糖尿病＋高血圧および顕性腎症以上で6g/日未満と明確な数値目標、合併症の有無にかかわらず糖尿病患者では食塩制限が勧められる"
+    },
+    {
+      "id": "SRC8",
+      "title": "Dietary Approaches in the Management of Diabetic Patients with Kidney Disease",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5579617/",
+      "publisher": "Nutrients (MDPI)",
+      "kind": "review",
+      "points": "非透析の糖尿病性腎臓病では専門委員会が蛋白質0.8g/kg体重/日を推奨、透析中の末期腎不全では1.2g/kg/日超が推奨される、KDIGOは0.8g/kg/日を維持し1.3g/kg/日超を避けること、0.8g/kg/日未満への長期制限の有益性は不十分、腎疾患のない糖尿病患者の蛋白質必要量は一般人口と同等"
+    },
+    {
+      "id": "SRC9",
+      "title": "糖尿病の食事療法と運動療法",
+      "url": "https://diabendonutri.kuhp.kyoto-u.ac.jp/diabetes-class/%E7%B3%96%E5%B0%BF%E7%97%85%E3%81%AE%E9%A3%9F%E4%BA%8B%E7%99%82%E6%B3%95%E3%81%A8%E9%81%8B%E5%8B%95%E7%99%82%E6%B3%95/",
+      "publisher": "京都大学医学部附属病院 糖尿病・内分泌・栄養内科",
+      "kind": "reference",
+      "points": "標準体重の計算（BMI法：22×身長mの2乗、Broca変法）、体重1kgあたりのエネルギー（軽度25～35kcal等）、食品交換表の利用（80kcalを1単位、6つのグループ）、1日摂取エネルギーと単位配分の例（1200kcal→15単位、1440kcal→18単位、1600kcal→20単位等）"
+    },
+    {
+      "id": "SRC10",
+      "title": "糖尿病を持っています。どのような食事がよいですか？",
+      "url": "https://www.cvc.pref.gunma.jp/rehab-qa/meal-against-diabetes/",
+      "publisher": "群馬県立心臓血管センター",
+      "kind": "reference",
+      "points": "適切なエネルギー量の50～60％を炭水化物から摂取し、蛋白質は20％までとして残りを脂質とする、脂質が25％を超える場合は飽和脂肪酸を減じるなど脂肪酸組成に配慮、食物繊維は1日20g以上、アルコールは1日25gまで、1日3食規則正しく、野菜を先に食べることで食後血糖上昇を抑制"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

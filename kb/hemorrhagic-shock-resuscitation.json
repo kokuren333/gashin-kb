@@ -1,0 +1,547 @@
+{
+  "conceptId": "hemorrhagic-shock-resuscitation",
+  "nameJa": "出血性ショックの蘇生と輸液療法",
+  "nameEn": "Resuscitation and fluid therapy in hemorrhagic shock",
+  "questionIds": [
+    "medical-112-B-033",
+    "medical-119-A-040"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "出血性ショックは、急性の出血による循環血液量の減少が組織灌流の低下を招いた状態であり、循環血液量減少性ショックの一型である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "術後早期にドレーンからの血性排液が急増し、頻脈と血圧低下を伴う場合は、術後出血による出血性ショックをまず考える。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "組織への酸素運搬量は心拍出量と動脈血酸素含量の積で決まるため、出血性ショックでは循環血液量の減少とヘモグロビンの喪失の両方が組織低酸素を悪化させる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "出血性ショックの根本治療は出血源の制御であり、輸液・輸血は止血までの橋渡しである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態生理",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "出血初期には交感神経系の代償により頻脈と末梢血管収縮が起こり、血圧は比較的保たれるため、血圧低下は循環血液量の約30%以上の喪失後に現れる遅い所見である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "ATLSでは出血量によりショックをI〜IV度に分類し、I度は循環血液量の15%未満、II度は15〜30%、III度は30〜40%、IV度は40%超の喪失に相当する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "III度では心拍数120/分超と血圧低下、IV度では心拍数140/分超と著明な血圧低下・意識障害がみられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "低体温・アシドーシス・凝固障害は外傷死の三徴と呼ばれ、互いに悪化し合うため、加温と早期の止血・凝固補正が重要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "大量の晶質液投与は凝固因子の希釈と低体温を招き、希釈性凝固障害を悪化させる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "組織低灌流が続くと嫌気性代謝が亢進し乳酸が上昇するため、血中乳酸値とベース欠乏はショックの重症度と治療反応の指標になる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症状・身体所見",
+      "statements": [
+        {
+          "id": "C11",
+          "text": "出血性ショックの早期徴候は頻脈、皮膚の蒼白・冷感、冷汗、口渇、不安感であり、血圧低下や意識障害は進行してから現れる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "尿量の減少は腎灌流の低下を反映し、ATLS分類ではIII度で5〜15 mL/時、IV度ではほとんど出なくなる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "ショック指数（心拍数÷収縮期血圧）は出血量の簡便な目安となり、1.0以上では相当量の循環血液量喪失が疑われる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "術後出血ではドレーン排液の性状変化と量の急増、腹部膨満、創部出血などが手がかりになる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断・評価",
+      "statements": [
+        {
+          "id": "C15",
+          "text": "ヘモグロビン値とヘマトクリット値は急性出血の直後には低下しないことがあり、出血量の推定や輸血開始の判断に単独で用いてはならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "血小板数、フィブリノゲン、凝固能、イオン化カルシウム、血液ガス・乳酸を早期に測定し、輸血と凝固補正の方針決定に用いる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "腹腔内出血の検索には超音波検査（FAST）や造影CTが用いられ、出血源が明らかでショックが切迫している場合は検査より止血処置を優先する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "術後出血の診断では、バイタルサインの推移、ドレーン排液、血液検査を総合し、他の原因によるショック（敗血症性・心原性など）との鑑別を行う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療・蘇生",
+      "statements": [
+        {
+          "id": "C19",
+          "text": "初期対応は気道・呼吸・循環の順に進め、重症例では高濃度酸素投与と太い静脈路2本以上の確保を並行して行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "初期輸液には乳酸リンゲル液などの細胞外液補充液を用い、成人ではまず1 L程度を急速投与して反応をみる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "乳酸リンゲル液の電解質濃度はNa 130、K 4、Ca 3、Cl 109、乳酸28 mEq/Lであり、血漿に近い組成の細胞外液補充液である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "乳酸リンゲル液に含まれる乳酸は肝臓で代謝されて重炭酸イオンとなり、アシドーシスの補正に働く。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "重症患者では生理食塩液より乳酸リンゲル液などのバランス晶質液のほうが、死亡・新規透析導入・持続する腎機能障害の複合転帰が少ないことが大規模試験で示された。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "赤血球輸血は組織への酸素供給の改善を目的とし、周術期の輸血トリガーはヘモグロビン7〜8 g/dLが推奨され、急性出血で6 g/dL以下では輸血はほぼ必須とされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "大量輸血では赤血球・新鮮凍結血漿・血小板を1:1:1のバランスで投与し、早期の止血達成と24時間以内の失血死の減少が示されている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "トラネキサム酸は受傷後3時間以内に1 gを10分かけて静注し、続けて1 gを8時間かけて投与すると出血による死亡が減少するが、3時間を超えての開始は出血死を増やすおそれがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "血小板輸血は血小板数が5万/μL以上では通常不要であり、活動性出血で血小板減少を伴う場合や大量輸血で止血困難な場合に適応となる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "ノルアドレナリンは輸液・輸血の代わりにはならず、重度の出血で輸液に加えて用いられる血管収縮薬であり、出血性ショックで第一選択の治療ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "止血が得られるまでは収縮期血圧80〜90 mmHg（平均動脈圧50〜60 mmHg）を目標とする許容性低血圧が推奨されるが、重症頭部外傷がある場合はこの目標は適用されない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "出血性ショックの確定治療は手術による止血または経カテーテル動脈塞栓術であり、再手術の判断を遅らせてはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prognosis",
+      "title": "予後",
+      "statements": [
+        {
+          "id": "C31",
+          "text": "予後は出血量、止血までの時間、凝固障害・低体温・アシドーシスの是正の速さに左右され、早期の止血とバランス輸血が生存を改善する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "大量出血後は多臓器不全、急性呼吸窮迫症候群、感染症などの合併症に注意し、集中治療室での全身管理が必要になることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "出血性ショックは循環血液量不足が本態で輸液・輸血と止血が中心であり、血管収縮薬は補助的であるのに対し、敗血症性ショックは血管拡張と血管透過性亢進が主体で、輸液に加えてノルアドレナリンが第一選択の昇圧薬となる。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "出血性ショックと敗血症性ショック"
+    },
+    {
+      "points": "乳酸リンゲル液はNa 130・Cl 109 mEq/Lと血漿に近く乳酸を含むのに対し、生理食塩液はNa 154・Cl 154 mEq/Lで、大量投与では高クロール性アシドーシスを招きやすい。重症患者ではバランス晶質液のほうが腎関連の複合転帰が少ない。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5"
+      ],
+      "topic": "乳酸リンゲル液と生理食塩液"
+    },
+    {
+      "points": "乳酸リンゲル液は電解質を含み細胞外液に分布して循環血液量を補うのに対し、5%ブドウ糖液は電解質を含まず、ブドウ糖代謝後は自由水として全身に分布するため循環血液量の補充には適さない。",
+      "sourceIds": [
+        "SRC4",
+        "SRC12"
+      ],
+      "topic": "乳酸リンゲル液と5%ブドウ糖液"
+    },
+    {
+      "points": "乳酸リンゲル液はNa 130 mEq/Lの等張性細胞外液補充液であるのに対し、3号液はNa 35 mEq/L程度の低張液で、1日の水分・電解質の維持補給を目的とし、投与した水分の大部分は血管外に分布する。",
+      "sourceIds": [
+        "SRC4",
+        "SRC11"
+      ],
+      "topic": "乳酸リンゲル液と維持液（3号液）"
+    },
+    {
+      "points": "乳酸リンゲル液はK 4 mEq/Lと少量であるのに対し、2号液はNa 77.5・K 30 mEq/Lと低張・高カリウムであり、細胞内脱水の補正やカリウム補給が目的で、ショック時の急速大量投与には適さない。",
+      "sourceIds": [
+        "SRC4",
+        "SRC9"
+      ],
+      "topic": "乳酸リンゲル液と2号液（脱水補給液）"
+    },
+    {
+      "points": "乳酸リンゲル液は電解質補充が目的の等張液であるのに対し、高カロリー輸液はブドウ糖17.5%など高濃度の糖とアミノ酸を含む栄養輸液で、中心静脈からの投与が必要であり、循環血液量の補充には用いない。",
+      "sourceIds": [
+        "SRC4",
+        "SRC10"
+      ],
+      "topic": "乳酸リンゲル液と高カロリー輸液"
+    },
+    {
+      "points": "赤血球輸血は酸素運搬能の回復が目的でヘモグロビン7〜8 g/dLが目安となるのに対し、血小板輸血は止血が目的で血小板数5万/μL以上では通常不要であり、血小板数が正常な出血性ショックの初期対応には含まれない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "赤血球輸血と血小板輸血"
+    },
+    {
+      "points": "大量輸血で止血困難と血小板減少を伴う場合は血小板輸血の適応となるが、血小板数が15万/μLと正常で凝固因子の補充も不要な段階では血小板輸血は行わない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC1"
+      ],
+      "topic": "大量輸血時の血小板輸血と血小板数正常時の血小板輸血"
+    },
+    {
+      "points": "止血前の出血性ショックでは収縮期血圧80〜90 mmHgを目標に血圧を上げすぎないことで血餅の剥離を防ぐのに対し、止血後や頭部外傷合併例では十分な灌流圧の確保が優先される。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "許容性低血圧と正常血圧への積極的回復"
+    },
+    {
+      "points": "晶質液は一時的な循環血液量の補充にとどまり酸素運搬能をもたないのに対し、血液製剤は酸素運搬と凝固因子の補充ができ、出血性ショックの確定治療に近い蘇生液である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "晶質液と血液製剤"
+    },
+    {
+      "points": "3時間以内の投与は出血死を減らすが、3時間を超えての開始は出血死を増やすおそれがあり、投与のタイミングが効果を分ける。",
+      "sourceIds": [
+        "SRC6",
+        "SRC1"
+      ],
+      "topic": "トラネキサム酸の3時間以内投与と3時間超の投与"
+    },
+    {
+      "points": "出血性ショックは循環血液量の絶対的不足によるもので輸液・輸血が有効なのに対し、心原性ショックは心ポンプ機能の低下によるもので、輸液の過剰は心不全を悪化させる。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "出血性ショックと心原性ショック"
+    },
+    {
+      "points": "出血性ショックは頻脈を伴うことが多いのに対し、神経原性ショックは脊髄損傷による交感神経遮断で徐脈と血管拡張・皮膚温上昇を伴い、輸液と血管収縮薬の使い方が異なる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC8"
+      ],
+      "topic": "出血性ショックと神経原性ショック"
+    },
+    {
+      "points": "術後早期の頻脈・低血圧は出血によることが多いが、発熱・白血球増多・感染巣を伴う場合は敗血症性ショックも鑑別し、原因により輸液・輸血と抗菌薬・感染源制御の優先順位が変わる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "術後出血と術後敗血症"
+    },
+    {
+      "points": "止血前は晶質液を控えめにし血液製剤を早期に用いて許容性低血圧を保つのに対し、止血後は循環動態の安定化と電解質・体温・凝固の是正に重点が移る。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "止血前と止血後の輸液戦略"
+    }
+  ],
+  "eraConsiderations": [
+    "ATLS第10版（2018年）では初期晶質液は1 Lまでとされ、旧版の2 Lから縮小された。",
+    "大量晶質液による蘇生から、早期のバランス輸血と許容性低血圧を組み合わせたdamage control resuscitationへ治療の中心が移った。",
+    "トラネキサム酸はCRASH-2試験（2010年）以降、受傷後3時間以内の投与が標準となり、3時間超の投与は避けるべきとされた。",
+    "日本では危機的出血への対応ガイドラインが2025年4月に改訂され、周術期の赤血球輸血トリガーHb 7〜8 g/dLなどが示された。",
+    "バランス晶質液と生理食塩液の比較はSMART試験（2018年）以降、重症患者ではバランス晶質液が選ばれる傾向が強まった。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "The European guideline on management of major bleeding and coagulopathy following trauma: sixth edition",
+      "url": "https://doi.org/10.1186/s13054-023-04327-7",
+      "publisher": "Critical Care (BioMed Central)",
+      "kind": "guideline",
+      "points": "出血性ショックの初期対応、許容性低血圧（収縮期血圧80〜90 mmHg）、バランス輸血、血小板・トラネキサム酸・ノルアドレナリン・カルシウムの推奨、ショック指数による評価。"
+    },
+    {
+      "id": "SRC2",
+      "title": "「輸血療法の実施に関する指針」及び「血液製剤の使用指針」",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tb8113&dataType=1",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "赤血球輸血のトリガー（急性出血でHb 6 g/dL以下はほぼ必須、周術期7〜8 g/dL）、血小板輸血の適応（血小板数5万/μL以上では通常不要、大量輸血時の適応）。"
+    },
+    {
+      "id": "SRC3",
+      "title": "危機的出血への対応ガイドライン（2025年4月改訂）",
+      "url": "https://yuketsu.jstmct.or.jp/wp-content/uploads/2025/12/kikitekiGL2.pdf",
+      "publisher": "日本麻酔科学会・日本輸血・細胞治療学会",
+      "kind": "society",
+      "points": "危機的出血での赤血球製剤の使用（Hbトリガー7〜8 g/dL、心疾患等では10 g/dL程度）、緊急時の交差適合試験省略・O型血の使用、晶質液・膠質液によるバイタル維持。"
+    },
+    {
+      "id": "SRC4",
+      "title": "ラクテック注 添付文書（2023年3月改訂）",
+      "url": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/180079_3319534A4046_1_05",
+      "publisher": "医薬品医療機器総合機構（PMDA）",
+      "kind": "official",
+      "points": "乳酸リンゲル液の電解質濃度（Na 130・K 4・Ca 3・Cl 109・乳酸28 mEq/L）、細胞外液の補給・補正、乳酸の代謝によるアシドーシス補正。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Balanced Crystalloids versus Saline in Critically Ill Adults (SMART)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29485925/",
+      "publisher": "New England Journal of Medicine",
+      "kind": "primary",
+      "points": "バランス晶質液は生理食塩液より死亡・新規透析導入・持続する腎機能障害の複合転帰が少なかった（14.3% vs 15.4%）。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Effects of tranexamic acid on death, vascular occlusive events, and blood transfusion in trauma patients with significant haemorrhage (CRASH-2)",
+      "url": "https://doi.org/10.1016/S0140-6736(10)60835-5",
+      "publisher": "The Lancet",
+      "kind": "primary",
+      "points": "トラネキサム酸1 g静注＋1 g 8時間投与で全死亡と出血死が減少。3時間以内の投与が有効で、3時間超の投与は出血死を増やすおそれがある。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Transfusion of plasma, platelets, and red blood cells in a 1:1:1 vs a 1:1:2 ratio and mortality in patients with severe trauma: the PROPPR randomized clinical trial",
+      "url": "https://biolincc.nhlbi.nih.gov/studies/proppr/",
+      "publisher": "JAMA / NHLBI BioLINCC",
+      "kind": "primary",
+      "points": "1:1:1輸血は24時間・30日死亡率に有意差はなかったが、止血達成率が高く24時間以内の失血死が少なかった。"
+    },
+    {
+      "id": "SRC8",
+      "title": "ATLS Advanced Trauma Life Support Student Course Manual, 10th edition (2018)",
+      "url": "https://store.facs.org/atls-student-course-manual-10th-edition",
+      "publisher": "American College of Surgeons",
+      "kind": "society",
+      "points": "外傷初期診療のABCDE、出血性ショックのI〜IV度分類、初期晶質液1 Lと早期の血液製剤への移行。"
+    },
+    {
+      "id": "SRC9",
+      "title": "ソルデム2輸液 添付文書（2023年6月改訂）",
+      "url": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/470034_3319529A2042_1_05",
+      "publisher": "医薬品医療機器総合機構（PMDA）",
+      "kind": "official",
+      "points": "2号液（脱水補給液）の組成（Na 77.5・K 30・Cl 59・乳酸48.5 mEq/L、ブドウ糖1.45%）、脱水症および手術前後の水分・電解質の補給。"
+    },
+    {
+      "id": "SRC10",
+      "title": "ネオパレン2号輸液 添付文書（2026年5月改訂）",
+      "url": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/180079_3259526G1037_1_13",
+      "publisher": "医薬品医療機器総合機構（PMDA）",
+      "kind": "official",
+      "points": "高カロリー輸液用栄養輸液の組成（Na 50・K 27・Cl 50 mEq/L、糖濃度17.5%）、経中心静脈栄養療法用の維持液。"
+    },
+    {
+      "id": "SRC11",
+      "title": "YDソリタ-T3号G輸液 添付文書（2026年4月改訂）",
+      "url": "https://www.info.pmda.go.jp/go/pack/3319511A4053_1_04/3319511A4053_1_04?view=body&lang=ja",
+      "publisher": "医薬品医療機器総合機構（PMDA）",
+      "kind": "official",
+      "points": "維持液（7.5%糖加）の組成（Na 35・K 20・Cl 35・乳酸20 mEq/L、ブドウ糖7.5%）、経口摂取不能時の水分・電解質の補給・維持。"
+    },
+    {
+      "id": "SRC12",
+      "title": "大塚糖液5%TN 添付文書（2023年11月改訂）",
+      "url": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/180079_3231400G1025_1_10",
+      "publisher": "医薬品医療機器総合機構（PMDA）",
+      "kind": "official",
+      "points": "5%ブドウ糖注射液は精製ブドウ糖のみを含み電解質を含まない、大量・急速投与では電解質喪失のおそれ。"
+    }
+  ],
+  "researchedBy": "Muse survey (wave41)",
+  "researchedAt": "",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

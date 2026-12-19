@@ -1,0 +1,536 @@
+{
+  "conceptId": "emergency-hyperkalemia-treatment",
+  "nameJa": "高カリウム血症の緊急治療",
+  "nameEn": "Emergency treatment of hyperkalemia",
+  "questionIds": [
+    "medical-116-C-067"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・重症度",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "高カリウム血症は血清カリウムが5.5 mEq/Lを超えた状態を指し、5.5〜5.9 mEq/Lを軽度、6.0〜6.4 mEq/Lを中等度、6.5 mEq/L以上を重症とする分類が用いられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "血清カリウム7.6 mEq/Lは重症域にあたり、致死性不整脈や心停止のリスクがあるため、緊急の対応を要する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "高カリウム血症の症状は筋力低下、しびれ、ふらつき、不整脈など非特異的で、見逃されやすい。本症例のふらつきも高カリウム血症による症状として矛盾しない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "溶血や採血手技、白血球・血小板の著増による偽性高カリウム血症があり、体内のカリウムが上がっていないのに測定値だけが上がることがあるため、説明のつかない高値では再検で確認する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "血清カリウム6.0 mEq/L以上の入院患者では、緊急の12誘導心電図を行うことが推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "心電図変化と臨床像",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "高カリウム血症の心電図変化は、T波の尖鋭化に始まり、PR間隔の延長、P波の平坦化・消失、QRS幅の広がり、サイン波へと進行し、最終的に心室細動や心静止に至る。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "本症例の脈拍48/分・不整は、高カリウム血症による心臓の伝導障害として説明でき、徐脈や房室ブロックは重症高カリウム血症の危険な徴候である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "心電図変化は血清カリウム値と必ずしも相関せず、心電図が正常でも重症高カリウム血症がありうるため、心電図だけで治療の要否を判断してはならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "本症例の血圧86/50 mmHgとふらつきは、徐脈による心拍出量低下でも起こりうるが、背景には高カリウム血症による伝導障害があると考えられる [?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "血清カリウムの上昇速度も重要で、急速な上昇ほど心電図変化や不整脈が起こりやすく、治療方針ではカリウム値だけでなく上昇速度と心電図も考慮する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "mechanism",
+      "title": "治療の3段階とカルシウムの位置づけ",
+      "statements": [
+        {
+          "id": "C11",
+          "text": "急性期の高カリウム血症の治療は、心膜の安定化、カリウムの細胞内シフト、体外への除去の3段階に分かれる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "カルシウムは心筋の興奮性を抑えて心膜を安定化させるが、血清カリウム自体は下げない。カルシウム投与は心臓を守るための処置であり、カリウムを下げる処置ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "心電図変化を伴う高カリウム血症では、直ちにカルシウムを静注することが推奨される。カルシウムは心電図変化を数分以内に改善させうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "カルシウムの効果は1〜3分で現れるが、持続は30〜60分程度と短いため、シフト療法と除去療法を続けて行う必要がある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "カルシウム投与後も血清カリウムは下がらないため、カリウム値の再測定だけでは効果判定ができず、心電図の改善で評価する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "management",
+      "title": "カルシウム製剤の使い分けと注意点",
+      "statements": [
+        {
+          "id": "C16",
+          "text": "グルコン酸カルシウム10% 30 mLを10分かけて静注するのが、心電図変化を伴う高カリウム血症に対する標準的な用量である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "塩化カルシウム10% 10 mLはグルコン酸カルシウム30 mLと同量のカルシウムを含むが、血管外漏出時の組織壊死のリスクが高く、心停止・切迫心停止時に選ばれる製剤である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "グルコン酸カルシウムは末梢静脈から投与でき、血管外漏出時の組織障害が塩化カルシウムより小さいため、末梢ラインしかない場合の第一選択となる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "心電図変化が持続する場合は、5分後にカルシウムを繰り返し投与することがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "カルシウムはジゴキシンなどの心臓グリコシド使用患者では不整脈のリスクがあり、急速投与では低血圧・徐脈・心停止を起こしうるため、緩徐に投与し心電図を監視する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "グルコン酸カルシウム注射剤は高カルシウム血症の患者には禁忌とされ、投与前に血清カルシウムを確認することが求められる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "management",
+      "title": "シフト療法と除去療法",
+      "statements": [
+        {
+          "id": "C22",
+          "text": "インスリン・ブドウ糖療法は、可溶性インスリン10単位とブドウ糖25 gを静脈内に投与し、重症高カリウム血症でカリウムを細胞内にシフトさせる標準的な治療である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "インスリン・ブドウ糖療法は血清カリウムを0.5〜1.2 mEq/L程度下げ、効果は15〜30分で現れ4〜6時間持続する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "インスリン・ブドウ糖療法では遅発性低血糖が起こりうるため、投与前と投与後に血糖を繰り返し測定し、投与後6時間程度は監視を続ける。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "サルブタモール10〜20 mgの吸入は、インスリン・ブドウ糖療法への追加療法としてカリウムを細胞内にシフトさせ、重症例で併用される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "重炭酸ナトリウムの静注は、代謝性アシドーシスを伴う場合に限って検討され、高カリウム血症の急性期治療として日常的に用いるものではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "カリウム結合薬であるジルコニウムシクロケイ酸ナトリウム10 gを1日3回経口投与することが重症例で推奨され、ループ利尿薬は腎機能が残っている場合にカリウム排泄を促す。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "透析は最も確実なカリウム除去法であり、薬物療法に抵抗する重症高カリウム血症や急性腎障害を伴う場合には、腎臓内科へ相談して透析を検討する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "中等度・重症の高カリウム血症では、治療後に血清カリウムを1、2、4、6、24時間後に再測定し、シフト療法の効果が切れた後のリバウンドに注意する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "本症例の原因と解釈",
+      "statements": [
+        {
+          "id": "C30",
+          "text": "本症例ではACE阻害薬の内服にNSAIDが加わり、さらに食事・水分摂取不良による脱水が重なって急性腎障害（クレアチニン2.4 mg/dL、尿素窒素35 mg/dL）をきたし、カリウム排泄が低下したと考えられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "ACE阻害薬はアルドステロンを低下させて集合管でのカリウム分泌を減らし、NSAIDはレニン分泌と腎血流を抑えて同様にカリウム排泄を低下させる。両者の併用は高カリウム血症のリスクを高める。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "本症例のスルホニル尿素薬、スタチン、ベンゾジアゼピン系睡眠薬は、高カリウム血症の直接の原因薬としては挙げられない [?]。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "再発予防として、NSAIDの中止、ACE阻害薬の休止・減量の検討、食事性カリウム摂取の見直しが含まれ、RAAS阻害薬の減量・中止はカリウムを下げる対策が不十分な場合に検討される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "カルシウムは心膜を安定化させて心筋の興奮性を抑えるが、血清カリウム自体は下げない。これに対しインスリン・ブドウ糖はカリウムを細胞内にシフトさせて血清カリウムを下げる。両者は役割が異なり、カルシウム投与の後にシフト療法を続けて行う必要がある。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "カルシウム vs インスリン・ブドウ糖"
+    },
+    {
+      "points": "グルコン酸カルシウムは末梢静脈から投与でき、血管外漏出時の組織障害が比較的小さい。塩化カルシウムは同じ量のカルシウムを少量の液量で含むが、血管外漏出時の組織壊死のリスクが高く、心停止・切迫心停止時に選ばれる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "グルコン酸カルシウム vs 塩化カルシウム"
+    },
+    {
+      "points": "インスリン・ブドウ糖やサルブタモールはカリウムを一時的に細胞内に移すだけで、効果が切れるとカリウムは細胞外へ戻ってくる。カリウム結合薬、利尿薬、透析はカリウムを体外へ除去するため、シフト療法だけでは根本治療にならない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "シフト療法 vs 除去療法"
+    },
+    {
+      "points": "重炭酸ナトリウムは代謝性アシドーシスを伴う場合の補助療法に限られ、日常的に高カリウム血症の治療に用いるものではない。これに対しインスリン・ブドウ糖は重症高カリウム血症の標準的なシフト療法である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "重炭酸ナトリウム vs インスリン・ブドウ糖"
+    },
+    {
+      "points": "ドパミンは心拍数と血圧を上げる変時・昇圧作用の薬で、徐脈や低血圧への対症療法にとどまる。グルコン酸カルシウムは高カリウム血症による心膜の興奮性そのものを抑えるため、本症例で直ちに投与すべき薬剤はカルシウムである。",
+      "sourceIds": [
+        "SRC8",
+        "SRC1"
+      ],
+      "topic": "ドパミン vs グルコン酸カルシウム"
+    },
+    {
+      "points": "アトロピンは洞結節・房室結節への迷走神経の抑制を外して心拍数を上げる薬で、血清カリウムには作用しない。高カリウム血症による伝導障害では、原因であるカリウムの心臓への作用を抑えるカルシウムが先になる。",
+      "sourceIds": [
+        "SRC8",
+        "SRC1"
+      ],
+      "topic": "アトロピン vs グルコン酸カルシウム"
+    },
+    {
+      "points": "アドレナリンは心停止やアナフィラキシーの蘇生薬であり、高カリウム血症の緊急治療アルゴリズムには含まれない [?]。心停止に至っていない重症高カリウム血症では、直ちに投与すべき薬剤はグルコン酸カルシウムである。",
+      "sourceIds": [
+        "SRC8",
+        "SRC1"
+      ],
+      "topic": "アドレナリン vs グルコン酸カルシウム"
+    },
+    {
+      "points": "硫酸マグネシウムはトルサード・ド・ポワント（QT延長を伴う多形性心室頻拍）の治療薬である。本症例の徐脈・不整は高カリウム血症による伝導障害であり、マグネシウムの適応となる不整脈ではない。",
+      "sourceIds": [
+        "SRC9",
+        "SRC1"
+      ],
+      "topic": "硫酸マグネシウム vs グルコン酸カルシウム"
+    },
+    {
+      "points": "軽度の高カリウム血症（5.5〜5.9 mEq/L）では原因の見直しと経過観察が中心になることが多いが、6.5 mEq/L以上では心膜安定化・シフト・除去の緊急治療と心電図モニタリングが求められる。本症例の7.6 mEq/Lは重症域にあたる。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "軽度 vs 重症の高カリウム血症"
+    },
+    {
+      "points": "心電図変化があれば血清カリウム値にかかわらず直ちにカルシウムを投与する。心電図変化がなくても6.5 mEq/L以上では緊急治療の対象になり、モニター下での対応が求められる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "心電図変化あり vs なし"
+    },
+    {
+      "points": "ACE阻害薬単独でも血清カリウムは上がりうるが、NSAIDと脱水が重なると腎血流と糸球体濾過が落ち、急性腎障害と高度の高カリウム血症をきたしやすい。本症例はACE阻害薬にNSAIDと摂取不良による脱水が重なった構図である。",
+      "sourceIds": [
+        "SRC10",
+        "SRC3"
+      ],
+      "topic": "NSAID＋ACE阻害薬＋脱水 vs 単独の薬剤"
+    },
+    {
+      "points": "薬物療法は心膜安定化と一時的なシフトが中心であり、透析が最も確実なカリウム除去法である。薬物療法に抵抗する重症高カリウム血症や急性腎障害を伴う場合には透析を検討する。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "透析 vs 薬物療法"
+    },
+    {
+      "points": "偽性高カリウム血症では再検で正常化し積極的治療は不要だが、真の高カリウム血症では心電図変化や徐脈を伴い緊急治療が必要である。本症例は徐脈と低血圧を伴う真性の重症例である。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4"
+      ],
+      "topic": "偽性 vs 真性の高カリウム血症"
+    },
+    {
+      "points": "カルシウム投与の効果は血清カリウム値ではなく心電図の改善で評価する。カルシウムはカリウムを下げないため、投与後にカリウム値が下がらないことを治療の失敗と誤解してはならない。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "カルシウム投与の効果判定：カリウム値 vs 心電図"
+    }
+  ],
+  "eraConsiderations": [
+    "第116回（2022年）出題時は、英国腎臓協会の2014年版ガイドラインが現行であり、2023年版ガイドラインは出題後に改訂されたものである。ただしグルコン酸カルシウム10% 30 mLを10分かけて静注するという用量は2014年版と2023年版で変わっておらず、枠組みは同一である。",
+    "KDIGO 2024 CKDガイドラインも第116回出題後のものであるが、RAAS阻害薬使用中の高カリウム血症への段階的対応の方針は、出題当時の標準的な考え方と一致する。",
+    "インスリン・ブドウ糖療法の用量（インスリン10単位＋ブドウ糖25 g）やサルブタモール10〜20 mg吸入の位置づけは、2022年出題時点でも既に標準的な急性期治療であった。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Acute In-patient Management of Hyperkalaemia — Treatment of Acute Hyperkalaemia in Adults, October 2023, UK Kidney Association",
+      "url": "https://handbook.ggcmedicines.org.uk/media/q5jlk5cd/hyperkalaemia-flowchart-april-2025.pdf",
+      "publisher": "NHS Greater Glasgow and Clyde（UK Kidney Associationガイドラインのフローチャート）",
+      "kind": "guideline",
+      "points": "UKKA 2023ガイドラインのフローチャート：重症度分類（軽度5.5-5.9、中等度6.0-6.4、重症6.5以上）、K 6.0以上で緊急12誘導心電図、ECG変化時のグルコン酸カルシウム10% 30 mL 10分かけて静注、インスリン・ブドウ糖、サルブタモール10-20 mg吸入、SZC 10 g 1日3回、1・2・4・6・24時間後の再測定、血糖モニタリング"
+    },
+    {
+      "id": "SRC2",
+      "title": "Diagnosis and management of acute hyperkalaemia — Table 5: Summary of guideline recommendations for acute management of hyperkalaemia",
+      "url": "https://www.bmj.com/highwire/markup/1126674/expansion?width=1000&height=500&iframe=true&postprocessors=highwire_figures%2Chighwire_math",
+      "publisher": "BMJ",
+      "kind": "review",
+      "points": "ガイドライン推奨要約表：UKKA 2023の5段階治療、KDIGO 2024のRAAS阻害薬の減量・中止方針、KDIGO EDコンセンサスの膜安定化・シフト・除去、ERC 2025のカルシウム・インスリン・ブドウ糖・透析の推奨"
+    },
+    {
+      "id": "SRC3",
+      "title": "Hyperkalemia",
+      "url": "https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hyperkalemia#v8375752",
+      "publisher": "Merck Manual Professional Edition",
+      "kind": "review",
+      "points": "高カリウム血症の定義（血清カリウム5.5 mEq/L超）、原因（腎排泄低下・細胞外シフト）、症状（筋力低下・心毒性・心室細動・心静止）、治療（原因治療、カルシウム、インスリン、透析）"
+    },
+    {
+      "id": "SRC4",
+      "title": "Hyperkalemia",
+      "url": "https://wikem.org/w/index.php?title=Hyperkalemia&direction=next&oldid=389590",
+      "publisher": "WikEM",
+      "kind": "review",
+      "points": "高カリウム血症の心電図変化の進行（T波尖鋭化→PR延長→QRS拡大→P波消失→サイン波→心室細動・心静止）、心電図とカリウム値の相関の弱さ、カルシウムの用量・発現・持続、インスリン・ブドウ糖とサルブタモールの用量と効果、透析が最も確実な除去法"
+    },
+    {
+      "id": "SRC5",
+      "title": "Runner's new diet, his collapse, and his ECG — Table 1. Acute treatment of hyperkalemia in the emergency department",
+      "url": "https://www.cfp.ca/content/60/4/340/tab-figures-data",
+      "publisher": "Canadian Family Physician",
+      "kind": "review",
+      "points": "急性期治療の用量表：カルシウムは心膜を安定化させカリウム濃度には影響しない、インスリン・ブドウ糖は15-30分で発現し血清カリウムを0.6-1 mmol/L下げる、サルブタモールは30分で0.3-0.6 mmol/L下げる、重炭酸ナトリウムはアシドーシス時のみ有効"
+    },
+    {
+      "id": "SRC6",
+      "title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease — Top 10 Takeaways for PCPs: Management",
+      "url": "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline-Top-10-Takeaways-for-PCPs-Management.pdf",
+      "publisher": "KDIGO",
+      "kind": "guideline",
+      "points": "KDIGO 2024 CKDガイドライン：RAAS阻害薬開始・増量後2-4週以内のクレアチニン・カリウム測定、高カリウム血症時の原因薬見直しと利尿薬・重炭酸・カリウム結合薬、コントロール不良時の減量・中止検討"
+    },
+    {
+      "id": "SRC7",
+      "title": "CALCIUM GLUCONATE injection, solution — Full Prescribing Information (DailyMed)",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?audience=consumer&setid=4c635f60-7868-46d5-b932-d5cf8fc84432",
+      "publisher": "DailyMed（米国国立医学図書館）",
+      "kind": "official",
+      "points": "グルコン酸カルシウム注射剤の添付文書：高カルシウム血症は禁忌、心臓グリコシド併用時の不整脈リスク、急速投与時の低血圧・徐脈・心臓不整脈、血管外漏出時の組織壊死、1 mLあたりグルコン酸カルシウム100 mg（元素カルシウム9.3 mg）"
+    },
+    {
+      "id": "SRC8",
+      "title": "ACLS: Bradycardia and Tachycardia",
+      "url": "https://www.openanesthesia.org/keywords/acls-bradycardia-and-tachycardia/",
+      "publisher": "OpenAnesthesia",
+      "kind": "review",
+      "points": "ACLS徐脈アルゴリズム：アトロピンが症候性徐脈の第一選択薬（1 mg静注、3-5分ごとに繰り返し、最大3 mg）、無効時はドパミン5-20 mcg/kg/minまたはアドレナリン2-10 mcg/minの輸液、次いで経皮ペーシング"
+    },
+    {
+      "id": "SRC9",
+      "title": "Torsades de Pointes in ACLS: Magnesium and Defibrillation",
+      "url": "https://aciacls.com/blog-torsades-de-pointes-acls/",
+      "publisher": "ACI ACLS",
+      "kind": "review",
+      "points": "硫酸マグネシウムはトルサード・ド・ポワント（QT延長を伴う多形性心室頻拍）の治療薬で、無脈性・不安定例では除細動と併用、安定例ではマグネシウム1-2 g静注が第一選択、血清マグネシウムが正常でも有効"
+    },
+    {
+      "id": "SRC10",
+      "title": "Acute kidney injury — Any three of metformin, NSAID, ACEI/ARB, or diuretics",
+      "url": "https://www.rightdecisions.scot.nhs.uk/polypharmacy-guidance-appropriate-prescribing-making-medicines-safe-effective-and-sustainable-2026-2029/hot-topics/risks-with-combinations-of-high-risk-medications/acute-kidney-injury-any-three-of-metformin-nsaid-acei-arb-or-diuretics/",
+      "publisher": "NHS Scotland Right Decisions",
+      "kind": "guideline",
+      "points": "トリプルワミー（ACE阻害薬・ARB、NSAID、利尿薬のうち3剤以上の併用）による急性腎障害：高齢、CKD、脱水、糖尿病が危険因子、血清カリウムはACE阻害薬・ARBやNSAIDで上昇しうる、NSAIDの中止が第一歩"
+    },
+    {
+      "id": "SRC11",
+      "title": "Acute Hyperkalemia Management in the Emergency Department",
+      "url": "https://www.ovid.com/jnls/aenjournal/fulltext/10.1097/tme.0000000000000504~acute-hyperkalemia-management-in-the-emergency-department",
+      "publisher": "Advanced Emergency Nursing Journal（Ovid）",
+      "kind": "review",
+      "points": "急性高カリウム血症の管理：最初の目標は静注カルシウムによる心筋の安定化、次にインスリンとβ2作動薬による細胞内シフト、最後に利尿薬・カリウム結合薬・腎代替療法による体外除去、カルシウムは5分以内に心電図変化を改善させうる"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

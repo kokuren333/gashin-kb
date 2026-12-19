@@ -1,0 +1,499 @@
+{
+  "conceptId": "diabetic-peripheral-neuropathy",
+  "nameJa": "糖尿病性末梢神経障害",
+  "nameEn": "Diabetic Peripheral Neuropathy",
+  "questionIds": [
+    "medical-120-D-072"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・疫学・病態",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "糖尿病性末梢神経障害の代表型は遠位対称性感覚運動性多発神経障害（DSPN）であり、慢性高血糖への曝露と微小血管障害に起因する、対称性・長さ依存性の感覚運動性多発神経障害と定義される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "DSPNは糖尿病の最も多い慢性合併症の一つであり、糖尿病患者の最大で約半数に末梢神経障害がみられる。罹病期間が長いほど、また血糖コントロールが不良なほど頻度が高くなる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "DSPNは長さ依存性に進行し、最も長い軸索が支配する足趾先・足部から始まり、近位へ上行してから手が侵される。手足末端から体幹へ向かう靴下・手袋型の分布が特徴である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "小径線維（痛覚・温度覚を伝える無髄・細有髄線維）が先に障害され、次いで大径線維（振動覚・位置覚・触覚・保護感覚を伝える太い有髄線維）が障害される。多くの症例はその混合型である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "病態にはポリオール経路の亢進、終末糖化産物の蓄積、酸化ストレス、プロテインキナーゼCの活性化、神経を栄養する小血管（vasa nervorum）の障害が関与し、軸索の遠位からの変性（dying-back axonopathy）を来す。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "DSPNの最大で約半数は無症候性であり、自覚症状がなくても診察で所見を認めることがある。そのため症状の有無にかかわらず定期的な神経学的評価が必要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症状・神経所見",
+      "statements": [
+        {
+          "id": "C7",
+          "text": "陽性症状として、足のしびれ、チクチク・ピリピリする異常感覚、灼熱痛、刺すような痛み、軽い接触でも痛むアロディニアがみられ、夜間に増悪しやすい。夜間のこむら返り（けいれん様の痛み）を伴うこともある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "陰性症状として、足の感覚鈍麻・感覚脱失があり、痛み・温度・圧を感じにくくなる。進行すると無痛性の外傷に気づかず、足潰瘍やシャルコー関節症の原因になる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "神経診察では遠位対称性の感覚低下を認める。評価する感覚は、モノフィラメントによる圧触覚、音叉による振動覚、針による痛覚、温度覚であり、足趾先および足底で最も明瞭である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "アキレス腱反射は両側性に低下ないし消失する。膝蓋腱反射は早期には保たれることが多い。反射の低下・消失はDSPNの診断基準の条件項目の一つである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "運動障害は感覚障害より遅れて現れ、足の内在筋の萎縮・筋力低下、足変形、歩行の変化、バランスの喪失、転倒を来す。深部感覚障害による感覚性運動失調ではRomberg徴候が陽性になりうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "起立時のめまい・立ちくらみは糖尿病性自律神経障害（起立性低血圧）を示唆する所見であり、DSPNと合併しやすいが、末梢神経障害そのものの神経診察所見ではない。両者は別の神経系の障害として区別する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断・簡易診断基準・スクリーニング",
+      "statements": [
+        {
+          "id": "C13",
+          "text": "糖尿病性神経障害は除外診断である。糖尿病があり、他の原因による末梢神経障害を否定しうることが診断の前提になる。原因検索ではビタミンB12欠乏、甲状腺機能異常、腎障害、アルコール、薬剤性などを考慮する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "日本の簡易診断基準では、必須項目として糖尿病の存在と他の末梢神経障害の否定を満たした上で、条件項目のうち2項目以上を満たせば神経障害ありとする。条件項目は、糖尿病性多発神経障害に基づく自覚症状、両側アキレス腱反射の低下あるいは消失、両側内踝の振動覚低下（C128音叉にて10秒以下）である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "簡易診断基準でいう自覚症状とは、両側性で、足趾先および足底のしびれ・疼痛・異常感覚のいずれかを訴えることである。上肢のみの症状は取らず、冷感のみの場合も含まれない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "Torontoコンセンサスでは、神経障害性の症状・所見が1つあればpossible DSPN、2つ以上でprobable DSPN、症状・所見に神経伝導検査異常が加わればconfirmed DSPN、症状・所見なしで検査異常のみならsubclinical DSPNと段階づける。臨床ではprobable DSPNの定義が用いられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "確定診断には神経伝導検査が必須とされるが、典型的なDSPNの臨床診断に神経伝導検査は必須ではなく、非典型例や研究目的で用いられる。非対称性、運動優位、急速進行性、近位優位などの非典型所見があれば神経伝導検査・筋電図による精査を行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "スクリーニングは2型糖尿病では診断時から、1型糖尿病では診断5年後から開始し、以後少なくとも年1回行う。評価には詳細な病歴に加え、温度覚または痛覚（小径線維機能）と128Hz音叉による振動覚（大径線維機能）を含め、年1回の10gモノフィラメント検査も行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "診察では、母趾への音叉による振動覚、モノフィラメントによる触覚、冷たいものによる温度覚、鋭いものによる痛覚を評価し、歩行とバランスも確認する。これらの簡便な検査でDSPNのスクリーニングが可能である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC9"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "differential",
+      "title": "鑑別・誤選択肢の根拠",
+      "statements": [
+        {
+          "id": "C20",
+          "text": "片側性の筋力低下はDSPNの所見ではない。DSPNは対称性が必須の特徴であり、片側性であれば単神経障害、神経根障害、脳血管障害など他の原因を考える。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "四肢協調運動の障害は小脳性運動失調の所見であり、DSPNの典型所見ではない。DSPNの平衡障害は振動覚・位置覚の低下による感覚性運動失調であり、指鼻試験などでみる協調運動そのものの障害とは異なる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "アキレス腱反射の亢進はDSPNではみられない。末梢神経障害では反射は低下・消失方向に変化し、亢進は上位運動ニューロン障害を示唆する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "足先および足底の触覚鈍麻はDSPNの典型所見である。感覚障害は遠位・対称性に現れ、足趾先と足底が最初に侵される。モノフィラメントで感じない部位があれば保護感覚の喪失と判定する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "足関節内果における振動覚の低下はDSPNの大径線維障害を示す所見である。C128音叉を用い、内果での振動覚が10秒以下であれば低下と判定する。両側性であることが診断基準の要件である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "予防・治療・合併症",
+      "statements": [
+        {
+          "id": "C25",
+          "text": "DSPNの予防・進行抑制の中心は早期からの血糖管理である。1型糖尿病では早期の血糖最適化がDSPNと心血管自律神経障害の発症を予防・遅延させ、2型糖尿病では血糖管理がDSPNの進行を予防・遅延させる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "神経障害そのものを治癒させる治療はなく、治療は血糖管理による予防・進行抑制と、疼痛に対する対症療法、足のケアによる合併症予防が中心である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "保護感覚の喪失は足潰瘍の最大の危険因子であり、足潰瘍は感染・切断へ進みうる。糖尿病患者は少なくとも年1回の足の診察を受け、毎日自分の足を観察し、裸足で歩かないことが推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "IWGDF 2023ガイドラインでは、足潰瘍リスクが非常に低い人でも年1回、保護感覚喪失や末梢動脈疾患がある人ではリスクに応じて6〜12か月ごと、3〜6か月ごと、1〜3か月ごとにスクリーニングを行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "神経伝導検査では腓腹神経の伝導速度低下や活動電位振幅低下など、長さ依存性の軸索障害パターンを認める。純粋な小径線維障害では神経伝導検査が正常のことがあり、その場合は皮膚生検による表皮内神経線維密度などが小径線維障害の評価に用いられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC10"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "DSPNは体性神経（感覚・運動）の遠位対称性障害で、足先のしびれ・感覚低下とアキレス腱反射低下が中心である。一方、自律神経障害は起立性めまい・低血圧、胃腸障害、膀胱・性機能障害、発汗異常を来す。本問の起立時めまいは自律神経障害を示唆する随伴所見であり、末梢神経障害の神経診察所見そのものではない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "DSPN vs 糖尿病性自律神経障害"
+    },
+    {
+      "points": "DSPNは左右対称・遠位優位・緩徐進行性である。片側性の筋力低下は単神経障害（単神経炎・絞扼性神経障害など）や神経根障害を示唆し、DSPNの典型像ではない。非対称性は神経伝導検査など精査の適応になる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ],
+      "topic": "DSPN vs 単神経障害・神経根障害"
+    },
+    {
+      "points": "糖尿病性筋萎縮症（糖尿病性腰仙骨神経根叢障害）は大腿・臀部の激しい疼痛と近位筋の筋力低下・体重減少を来す亜急性の非対称性障害である。DSPNは遠位・対称性・感覚優位で、運動障害は末期まで目立たない点が異なる。",
+      "sourceIds": [
+        "SRC6",
+        "SRC8"
+      ],
+      "topic": "DSPN vs 糖尿病性筋萎縮症（radiculoplexus neuropathy）"
+    },
+    {
+      "points": "DSPNによる歩行・平衡障害は深部感覚（振動覚・位置覚）障害による感覚性運動失調で、Romberg徴候が陽性になりうる。小脳性運動失調の四肢協調運動障害（測定障害・企図振戦など）とは機序が異なり、DSPNで四肢の協調運動そのものが障害されるわけではない。",
+      "sourceIds": [
+        "SRC8",
+        "SRC6"
+      ],
+      "topic": "DSPNの感覚性運動失調 vs 小脳性運動失調"
+    },
+    {
+      "points": "DSPNではアキレス腱反射は低下ないし消失する。反射亢進は上位運動ニューロン障害（錐体路障害）の所見であり、末梢神経障害ではみられない。反射の方向（低下か亢進か）が中枢性と末梢性の鑑別点になる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC8"
+      ],
+      "topic": "アキレス腱反射の低下・消失 vs 亢進"
+    },
+    {
+      "points": "振動覚は128Hz音叉でみる大径線維（Aβ線維）の機能、触覚・圧覚はモノフィラメントでみる保護感覚、痛覚・温度覚は小径線維の機能である。障害される線維径により低下する感覚モダリティが異なり、振動覚低下と触覚鈍麻は別の検査で評価する。",
+      "sourceIds": [
+        "SRC2",
+        "SRC9"
+      ],
+      "topic": "振動覚 vs 触覚 vs 痛覚・温度覚"
+    },
+    {
+      "points": "小径線維障害は灼熱痛・チクチクする痛み・温度覚障害を来し、神経伝導検査は正常のことが多い。大径線維障害は振動覚・位置覚低下、保護感覚喪失、アキレス腱反射低下を来し、神経伝導検査で異常が出やすい。DSPNは多くの場合その混合型である。",
+      "sourceIds": [
+        "SRC6",
+        "SRC10"
+      ],
+      "topic": "小径線維障害 vs 大径線維障害"
+    },
+    {
+      "points": "Torontoコンセンサスでは、症状・所見が1つあればpossible DSPN、2つ以上でprobable DSPN、症状・所見に神経伝導検査異常が加わればconfirmed DSPN、症状・所見なしで検査異常のみならsubclinical DSPNと段階づける。臨床ではprobable DSPNの基準が用いられる。",
+      "sourceIds": [
+        "SRC10",
+        "SRC6"
+      ],
+      "topic": "possible vs probable vs confirmed DSPN"
+    },
+    {
+      "points": "日本の簡易診断基準は自覚症状・両側アキレス腱反射低下・両側内果振動覚低下のうち2項目以上で「神経障害あり」とする症候学的診断である。確定診断には神経伝導検査が必須とされ、簡易診断と確定診断は別段階である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ],
+      "topic": "簡易診断基準 vs 神経伝導検査による確定診断"
+    },
+    {
+      "points": "DSPNは緩徐進行性・対称性・遠位優位・感覚優位である。非対称性、急速進行性、運動優位、近位優位、著明な筋力低下などがあればCIDP、血管炎性単神経炎多発、傍腫瘍性、遺伝性ニューロパチーなど他の末梢神経障害を疑い、神経伝導検査・筋電図や原因検索を行う。",
+      "sourceIds": [
+        "SRC6",
+        "SRC2"
+      ],
+      "topic": "DSPN vs CIDPなど他の多発神経障害"
+    },
+    {
+      "points": "疼痛を伴うDSPNは患者の訴えが目立つが、無痛性の感覚脱失のほうが危険である。保護感覚の喪失により足の外傷・熱傷に気づかず、足潰瘍・シャルコー関節症・切断へ進む。痛みがないことは軽症を意味しない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC7"
+      ],
+      "topic": "疼痛性DSPN vs 無痛性感覚脱失"
+    },
+    {
+      "points": "手根管症候群などの絞扼性単神経障害は単一神経の支配領域に限局し、夜間の手のしびれ・痛みが特徴である。DSPNは両側足先から始まる遠位対称性の多発神経障害で、分布と対称性が異なる。糖尿病では両者が合併しうる。",
+      "sourceIds": [
+        "SRC6",
+        "SRC3"
+      ],
+      "topic": "DSPN vs 絞扼性単神経障害（手根管症候群）"
+    },
+    {
+      "points": "ADA基準では2型糖尿病は診断時から、1型糖尿病は診断5年後から、以後少なくとも年1回のDSPN評価を行う。2型で診断時から評価するのは、診断時にすでに長期間の高血糖が存在し神経障害が進んでいることが多いためである。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "スクリーニング開始時期：1型 vs 2型糖尿病"
+    },
+    {
+      "points": "DSPNによる感覚低下は足潰瘍の最大の危険因子であり、IWGDFリスク分類では保護感覚喪失の有無が足潰瘍リスク層別化の中心である。神経障害そのものの重症度と足潰瘍リスクは関連するが別の評価軸であり、足の診察・血管評価・変形の有無も合わせて判定する。",
+      "sourceIds": [
+        "SRC7",
+        "SRC3"
+      ],
+      "topic": "DSPNの重症度 vs 足潰瘍リスク（IWGDF分類）"
+    }
+  ],
+  "eraConsiderations": [
+    "第120回（2026年）出題時は、日本糖尿病学会「糖尿病診療ガイドライン2024」第10章の簡易診断基準（自覚症状・両側アキレス腱反射低下・両側内果振動覚低下のうち2項目以上）が基準であり、本問の正答はこの基準に沿って決まる。",
+    "2024年10月に日本糖尿病合併症学会で新たな診断基準案（症候学的簡易診断に加え、CVR-Rと簡易神経伝導検査による電気生理学的診断を規定する案）が提示されたが、第120回出題時点で正式なガイドラインとして採用されていたかは未確認 [?] であり、本問の解答には影響しない。",
+    "ADA Standards of Careは年次改訂される。本KBでは2027年版を引用したが、DSPNのスクリーニング時期・評価項目（温度覚／痛覚、128Hz音叉による振動覚、10gモノフィラメント）という骨格は2025年版・2026年版から変わっていない。",
+    "本問の症例は10年間の未治療高血糖（HbA1c 9.6%、尿蛋白+）を伴い、網膜症・腎症と並ぶ微小血管合併症としてのDSPNが進んでいる設定である。診断は除外診断であり、他の末梢神経障害の原因を否定することが前提である。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "糖尿病診療ガイドライン2024 第10章 糖尿病性神経障害",
+      "url": "https://www.jds.or.jp/uploads/files/publications/gl2024/10.pdf",
+      "publisher": "日本糖尿病学会",
+      "kind": "guideline",
+      "points": "糖尿病性神経障害の簡易診断基準（自覚症状・両側アキレス腱反射低下・両側内踝振動覚低下C128音叉10秒以下のうち2項目以上）、確定診断には神経伝導検査が必須、分類と症状"
+    },
+    {
+      "id": "SRC2",
+      "title": "12. Retinopathy, Neuropathy, and Foot Care: Standards of Care in Diabetes—2027",
+      "url": "https://diabetesjournals.org/care/article/50/Supplement_1/S296/173024/12-Retinopathy-Neuropathy-and-Foot-Care-Standards",
+      "publisher": "American Diabetes Association",
+      "kind": "guideline",
+      "points": "DSPNスクリーニング開始時期（2型診断時、1型5年後、年1回）、評価項目（温度覚／痛覚、128Hz音叉振動覚、10gモノフィラメント）、無症候性が最大約半数、血糖管理による予防、自律神経障害の評価"
+    },
+    {
+      "id": "SRC3",
+      "title": "Peripheral Neuropathy",
+      "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/nerve-damage-diabetic-neuropathies/peripheral-neuropathy",
+      "publisher": "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)",
+      "kind": "official",
+      "points": "末梢神経障害の定義・症状（灼熱感、チクチク感、しびれ、疼痛、筋力低下、夜間増悪、両側性）、最大で約半数の糖尿病患者にみられる、音叉・モノフィラメントによる診察、足潰瘍・バランス障害"
+    },
+    {
+      "id": "SRC4",
+      "title": "Diabetic Neuropathy",
+      "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/nerve-damage-diabetic-neuropathies/all-content",
+      "publisher": "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)",
+      "kind": "official",
+      "points": "糖尿病性神経障害の分類（末梢・自律・近位・巣状）、末梢神経障害の症状（しびれ、灼熱感、けいれん様の痛み、筋力低下、反射低下、バランス・協調障害）、自律神経障害の症状"
+    },
+    {
+      "id": "SRC5",
+      "title": "新たな診断基準案（糖尿病性神経障害）日本内科学会雑誌114巻4号 2025",
+      "url": "https://www.jstage.jst.go.jp/article/naika/114/4/114_664/_pdf",
+      "publisher": "日本内科学会",
+      "kind": "society",
+      "points": "糖尿病性神経障害の新たな診断基準案（症候学的簡易診断：自覚症状・両側アキレス腱反射低下・両側内踝振動覚低下、電気生理学的診断：CVR-R・簡易神経伝導検査）、馬場分類"
+    },
+    {
+      "id": "SRC6",
+      "title": "Lumos for the long trail: Strategies for clinical diagnosis and severity staging for diabetic polyneuropathy and future directions",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6944828/",
+      "publisher": "PMC (Journal of Clinical Medicine review)",
+      "kind": "review",
+      "points": "TorontoコンセンサスのDSPN定義とpossible/probable/confirmedの段階分類、小径線維と大径線維の障害の違い、長さ依存性の軸索障害、鑑別すべき非典型所見、分類（DSPN・自律神経障害・筋萎縮症・単神経障害）"
+    },
+    {
+      "id": "SRC7",
+      "title": "Guidelines on the prevention of foot ulcers in persons with diabetes (IWGDF 2023 update)",
+      "url": "https://doi.org/10.1002/dmrr.3651",
+      "publisher": "International Working Group on the Diabetic Foot (IWGDF)",
+      "kind": "guideline",
+      "points": "足潰瘍予防のスクリーニング頻度（IWGDFリスク0〜3）、保護感覚喪失の評価、足の自己管理教育、治療用フットウェア、統合的フットケア"
+    },
+    {
+      "id": "SRC8",
+      "title": "Polyneuropathy - MSD Manual Professional Edition",
+      "url": "https://www.msdmanuals.com/professional/neurologic-disorders/peripheral-nervous-system-and-motor-unit-disorders/polyneuropathy",
+      "publisher": "MSDマニュアル",
+      "kind": "reference",
+      "points": "多発神経障害の症状・所見（遠位対称性感覚障害、深部腱反射の低下・消失、位置覚低下、感覚性運動失調・Romberg陽性、筋萎縮）、軸索障害は遠位対称性・靴下手袋型分布、糖尿病は多発神経障害の代表的原因"
+    },
+    {
+      "id": "SRC9",
+      "title": "How Can Health Care Professionals Help Prevent and Treat Diabetic Neuropathy?",
+      "url": "https://www.niddk.nih.gov/health-information/professionals/diabetes-discoveries-practice/health-care-professionals-prevent-treat-diabetic-neuropathy",
+      "publisher": "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)",
+      "kind": "official",
+      "points": "末梢神経障害のスクリーニング検査（128Hz音叉による振動覚、冷たいものによる温度覚、鋭いものによる痛覚、歩行・バランス、10gモノフィラメント）、スクリーニング開始時期、非典型例での神経内科紹介"
+    },
+    {
+      "id": "SRC10",
+      "title": "Difference in normal limit values of nerve conduction parameters between Westerners and Japanese people might need to be considered when diagnosing diabetic polyneuropathy using a Point-of-Care Sural Nerve Conduction Device",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6123044/",
+      "publisher": "Journal of Diabetes Investigation",
+      "kind": "primary",
+      "points": "Torontoコンセンサスの3つの臨床症状・所見（陽性感覚症状、対称性遠位感覚低下、明らかなアキレス腱反射低下・消失）とpossible/probable/confirmed/subclinicalの段階定義、probable DSPNの臨床使用"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

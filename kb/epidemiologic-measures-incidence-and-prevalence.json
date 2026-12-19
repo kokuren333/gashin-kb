@@ -1,0 +1,563 @@
+{
+  "conceptId": "epidemiologic-measures-incidence-and-prevalence",
+  "nameJa": "疫学指標：罹患率と有病率",
+  "nameEn": "Epidemiologic Measures: Incidence and Prevalence",
+  "questionIds": [
+    "medical-113-F-007",
+    "medical-116-C-017"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "基本定義：有病率と罹患率",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "疫学は、特定の集団における健康に関連する状態や事象の分布と決定要因を研究し、その成果を健康問題の制御へ応用する学問である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "有病率（prevalence）は、ある一時点またはある期間に、特定の疾患や状態を有している人の、集団全体に対する割合である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "時点有病率（point prevalence）の分子はある特定の時点における現存症例数（新規症例と既存症例の両方）であり、分母は同じ時点の集団の人数である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "期間有病率（period prevalence）の分子はある期間中にその疾患を有していたすべての症例数であり、分母はその期間の平均人口または期中人口である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "罹患（incidence）とは、ある集団において一定期間に新たに発生した症例のことであり、罹患率はその発生の頻度を測る指標である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "累積罹患率（incidence proportion、累積罹患、リスク）は、観察開始時に疾患がなくリスクを有していた集団のうち、一定期間内に新たに発症した人の割合であり、分子は期間中の新規症例数、分母は観察開始時のリスク集団の人数である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "累積罹患率は無次元の割合であり、0から1の値をとり、観察期間を明示して示す必要がある（例：5年累積罹患率）。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "罹患率（incidence rate、罹患密度、person-time rate）は、期間中の新規症例数を、各人の観察時間（人時間、person-time）の合計で割ったものであり、時間の単位を分母に直接含む。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "人時間（person-time）は、集団の各人がリスク下で観察された時間の合計であり、1人を5年間追跡すれば5人年の寄与となる。追跡脱落や発症した者は、観察を終えた時点までの時間だけ分母に寄与する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "罹患率の分母であるリスク集団からは、観察開始時点で既にその疾患に罹患している者は除外される。既罹患者は新たに罹患するリスクがないためである。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "有病率の分子には新規症例と既存症例の両方が含まれ、既罹患者も分母子ともに含まれる点で、罹患率と異なる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC11"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "definition",
+      "title": "死亡・出生・致命率",
+      "statements": [
+        {
+          "id": "C12",
+          "text": "死亡率（mortality rate）は、定められた集団における一定期間中の死亡の発生頻度であり、分子はその期間の死亡数、分母は死亡が生じた集団の規模（期中人口）である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "粗死亡率（crude death rate）は、全死因による死亡率であり、分子は期間中の全死亡数、分母は期中人口で、通常は人口1,000対または10万対で表す。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "死亡率は一定期間の発生頻度を測る指標であり、ある一時点での割合を示す指標ではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "出生率は、一定期間の出生数を人口で割ったものであり、日本の人口動態統計では出生率・死亡率・婚姻率・離婚率は人口千対で表す。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "致命率（case-fatality rate）は、特定の疾患に罹患した者のうち、その疾患で死亡した者の割合であり、分子はその疾患による死亡数、分母はその疾患の症例数で、通常は百分率で表す。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "致命率は疾患の重症度（lethality）を測る指標であり、分母が集団全体ではなく症例数である点で死亡率と異なる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "有病率と罹患率の関係と使い分け",
+      "statements": [
+        {
+          "id": "C18",
+          "text": "有病率は罹患率と疾患の平均持続期間の両方に依存し、有病率が低く時間的にほぼ安定している場合、有病率≒罹患率×平均有病期間という近似式が成り立つ。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "有病率は、疾患の持続期間が長くなること、罹患率が上がること、治癒せずに生存期間が延びること、診断技術の向上による発見の増加などによって上昇する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "有病率は、疾患の持続期間が短くなること、致命率が高いこと、罹患率が下がること、治癒率が上がることなどによって低下する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "罹患率は新規発生だけを測るため、疾患になるリスクを直接測り、病因の探索や予防介入の評価に適している。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "有病率は集団における疾病の存在量を示すため、必要な病床数や医療資源の見積もりなど、医療計画や疾病負荷の把握に用いられる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "有病率には「発症しやすさ」と「病気でいる期間の長さ」が混ざっているため、有病率だけでは原因と予後を分離しにくく、因果関係の証拠としては罹患率より弱い。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "罹患率はコホート研究やサーベイランスで得られ、有病率は横断研究（ある一時点の調査）で得られるのが典型的である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "コホート研究では、共通の経験や曝露をもつ明確に定義された集団を追跡し、新たな疾患や健康事象の発生（罹患）を調べる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "粗率（crude rate）は年齢構成などを調整していない集団全体の率であり、年齢構成の異なる集団同士の比較には年齢調整率（標準化率）を用いる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC10",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "直接法による年齢調整率は、各年齢階級の率に基準人口の年齢構成の重みを掛けて合計したものであり、年齢構成の違いによる見かけの差を除いて比較できるようにする。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "年齢・時代・コホート効果と追跡調査の読み方",
+      "statements": [
+        {
+          "id": "C28",
+          "text": "年齢効果（age effect）は、加齢に伴う生物学的・社会的変化に結びついた変動であり、多くの慢性疾患では加齢とともに罹患率・有病率が上昇する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC7",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "時代効果（period effect）は、戦争、経済危機、感染症流行、診断技術や公衆衛生介入の導入など、ある暦年にすべての年齢層へ同時に影響する要因による変動である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC7",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "コホート効果（cohort effect）は、同じ生まれ年の集団が生涯を通じて共有する固有の経験や曝露（例：世代特有の喫煙習慣、幼少期の予防接種）による変動である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC7",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "生まれ年（コホート）は、測定した暦年（時代）から測定時年齢を引いたもので決まるため、年齢・時代・コホートの三者は完全な線形依存関係にあり、追加の仮定なしに三者を独立に推定することはできない（識別問題）。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC7",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "異なる生まれ年のコホートを長期間追跡し、同じ測定時年齢での有病率をコホート間で比べることで、年齢による上昇とコホートによる違いを分けて読み取る手がかりが得られる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "ある暦年（測定年度）だけを横断的に見た有病率の年齢差は、年齢効果とコホート効果が混ざったものであり、年齢だけの効果として読んではならない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC7",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C34",
+          "text": "116回C017の設問では、4つの生まれ年コホートを1965年度から2015年度まで10年おきに最大6回追跡した結果が示され、各コホートとも加齢とともに有病率は高くなるという年齢効果が読み取れる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C35",
+          "text": "慢性疾患の有病率は、罹患率が同じでも平均有病期間が長ければ高くなるため、高齢者で有病率が高いことは、必ずしも高齢者での発症リスクが高いことだけを意味しない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4",
+            "SRC1"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "有病率はある時点（または期間）に病気を持っている人の割合で分子は新規＋既存症例。罹患率は一定期間の新規発生のみを数え、分母はリスク集団または人時間。113回F007の正答は有病率。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "有病率 vs 罹患率"
+    },
+    {
+      "points": "時点有病率は特定の1日の断面での割合。期間有病率はある期間中に一度でも罹患していた人をすべて数え、分母は期中平均人口。期間有病率は時点有病率より大きくなる。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "時点有病率 vs 期間有病率"
+    },
+    {
+      "points": "累積罹患率は観察開始時のリスク集団に対する割合（0〜1、期間明示）。罹患密度は人時間を分母とする率で、追跡期間の異なる集団や脱落のある集団にも使える。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "累積罹患率 vs 罹患密度（罹患率）"
+    },
+    {
+      "points": "死亡率の分母は集団全体（期中人口）で、集団における死亡の頻度を測る。致命率の分母は症例数で、罹患者のうちどれだけ死亡するか（重症度）を測る。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "死亡率 vs 致命率"
+    },
+    {
+      "points": "死亡数は絶対数であり人口規模の影響を受ける。死亡率は人口で割った頻度であり、人口規模の異なる集団の比較に使える。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "死亡率 vs 死亡数"
+    },
+    {
+      "points": "攻撃率（attack rate）は集団発生（アウトブレイク）時の限られた期間における累積罹患率と同じ概念で、曝露集団に対する発症割合である。罹患率はより一般的な新規発生の指標。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "攻撃率 vs 罹患率"
+    },
+    {
+      "points": "粗率は年齢構成を調整しない全体の率で、年齢構成の異なる集団の比較には不向き。年齢調整率（直接標準化）は基準人口の年齢構成で重み付けし、年齢構成の違いを除いて比較する。",
+      "sourceIds": [
+        "SRC10"
+      ],
+      "topic": "粗率 vs 年齢調整率"
+    },
+    {
+      "points": "年齢効果は加齢そのものに伴う変化で、全コホートに共通して現れる。コホート効果は生まれ年ごとの固有の経験・曝露による違いで、同じ年齢でもコホートにより有病率が異なる。116回C017はこの区別を問う。",
+      "sourceIds": [
+        "SRC7",
+        "SRC8"
+      ],
+      "topic": "年齢効果 vs コホート効果"
+    },
+    {
+      "points": "時代効果はある暦年に全ての年齢層へ同時に働く要因（診断法の変更、流行など）。コホート効果は特定の生まれ年の集団だけに生涯にわたり影響する要因。両者は暦年と生まれ年の関係で結ばれる。",
+      "sourceIds": [
+        "SRC7",
+        "SRC8"
+      ],
+      "topic": "時代効果 vs コホート効果"
+    },
+    {
+      "points": "有病率は集団に疾患を持つ人の割合。受療率は医療機関を受診した患者数を人口で割ったもので、受診行動や医療アクセスの影響を受け、有病率と一致しない。",
+      "sourceIds": [
+        "SRC11",
+        "SRC4"
+      ],
+      "topic": "有病率 vs 受療率"
+    },
+    {
+      "points": "日本の用語では、罹患率と発症率はほぼ同じ意味で用いられ、一定期間の新規発生を測る。ただし出典により分子・分母の定義が異なる場合があるため、式を確認する。",
+      "sourceIds": [
+        "SRC11"
+      ],
+      "topic": "罹患率 vs 発症率"
+    },
+    {
+      "points": "横断研究はある一時点の有病率と要因の有無を同時に調べる。コホート研究は集団を追跡して新規発生（罹患率）を測り、曝露と発症の時間的順序が明確になる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC9"
+      ],
+      "topic": "横断研究 vs コホート研究で得られる指標"
+    },
+    {
+      "points": "割合は分子が分母に含まれる（有病率、累積罹患率）。率は時間の単位を分母に含む（罹患密度、死亡率）。比は分子が分母に含まれなくてもよい2量の比較である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "割合（proportion） vs 率（rate） vs 比（ratio）"
+    },
+    {
+      "points": "致命率は「症例100人あたり何人死亡するか」であり、疾患の重症度を示す。死亡率は「人口10万人あたり何人死亡するか」であり、集団への影響の大きさを示す。致命率が高くても症例数が少なければ死亡率は低い。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "致命率 vs 死亡率（分母の違い）"
+    },
+    {
+      "points": "期間有病率は期間中に一度でも有病だった人を数え、既存症例を含む。累積罹患率は期間中の新規発生だけを数え、観察開始時に既に罹患していた者は分母から除く。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "期間有病率 vs 累積罹患率"
+    }
+  ],
+  "eraConsiderations": [
+    "日本の人口動態統計では、出生率・死亡率は人口千対で公表されており、年齢調整死亡率の基準人口には昭和60年モデル人口が長く用いられてきた。米国では2000年米国標準人口が標準であり、国や時代により基準人口が異なるため、年齢調整率の比較では基準人口を確認する必要がある。",
+    "診断技術や疾病の定義（ICDの改訂など）が変わると、罹患率・有病率の見かけの値が変わる。時代効果として、有病率の上昇が真の増加か診断・報告の変化かを区別する必要がある。",
+    "「有病率」「罹患率」という用語自体の定義は、CDC Principles of Epidemiology や WHO Basic Epidemiology（2006年第2版）以来、基本的に変わっていない。日本疫学会の疫学用語集でも同様の定義が用いられている。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Principles of Epidemiology in Public Health Practice, Lesson 3, Section 2: Morbidity Frequency Measures",
+      "url": "https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson3/section2.html",
+      "publisher": "Centers for Disease Control and Prevention (CDC)",
+      "kind": "official",
+      "points": "有病率（時点・期間）、累積罹患率、罹患密度、人時間、攻撃率の定義と計算式。罹患と有病の使い分け。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Principles of Epidemiology in Public Health Practice, Lesson 3, Section 3: Mortality Frequency Measures",
+      "url": "https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson3/section3.html",
+      "publisher": "Centers for Disease Control and Prevention (CDC)",
+      "kind": "official",
+      "points": "死亡率、粗死亡率、死因別死亡率、比例死亡率、致命率（death-to-case ratio）の定義と計算式。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Principles of Epidemiology: Glossary",
+      "url": "https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/glossary.html",
+      "publisher": "Centers for Disease Control and Prevention (CDC)",
+      "kind": "official",
+      "points": "コホート、出生コホート、致命率、粗率、率・割合の用語定義。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Basic Epidemiology, 2nd edition",
+      "url": "https://alraziuniv.com/uploads/pdf/book1/ماجستير-وبائيات/BackgroundReading_CH3b_BonitaGEpiBook.pdf",
+      "publisher": "World Health Organization (WHO)",
+      "kind": "primary",
+      "points": "有病率と罹患率の定義、有病率を増減させる要因、有病率≒罹患率×平均有病期間の近似式、致命率の定義、疫学の定義。"
+    },
+    {
+      "id": "SRC5",
+      "title": "人口動態統計年報 主要統計表（最新データ、年次推移）",
+      "url": "https://www.mhlw.go.jp/toukei/saikin/hw/jinkou/suii06/soran1.html",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "出生率・死亡率は人口千対、合計特殊出生率の定義、年齢調整死亡率の注記。"
+    },
+    {
+      "id": "SRC6",
+      "title": "平成17年度「人口動態職業・産業別統計」の概況：用語の解説",
+      "url": "https://www.mhlw.go.jp/toukei/saikin/hw/jinkou/tokusyu/05jdss/yougo.html",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "年齢階級別・就業状態別の出生率（人口千対）・死亡率（人口千対）の定義式。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Age-Period-Cohort Effect Analysis",
+      "url": "https://www.publichealth.columbia.edu/research/population-health-methods/age-period-cohort-analysis",
+      "publisher": "Columbia University Mailman School of Public Health",
+      "kind": "official",
+      "points": "年齢効果・時代効果・コホート効果の定義、識別問題（Period − Age = Cohort）。"
+    },
+    {
+      "id": "SRC8",
+      "title": "The Age-Period-Cohort (APC) model in medical research: an explanatory analysis of concepts, applications, and public health implications",
+      "url": "https://link.springer.com/article/10.1007/s11634-026-00717-1",
+      "publisher": "Springer Nature (Advances in Data Analysis and Classification)",
+      "kind": "primary",
+      "points": "年齢・時代・コホート効果の構成要素、コホートを無視すると誤った推論になること、APCモデルの構造。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Principles of Epidemiology in Public Health Practice, Lesson 1, Section 7: Analytic Epidemiology",
+      "url": "https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson1/section7.html",
+      "publisher": "Centers for Disease Control and Prevention (CDC)",
+      "kind": "official",
+      "points": "コホート研究（前向き・後向き）の定義と特徴、観察研究の種類。"
+    },
+    {
+      "id": "SRC10",
+      "title": "Age adjustment - Health, United States",
+      "url": "https://www.cdc.gov/nchs/hus/sources-definitions/age-adjustment.htm",
+      "publisher": "Centers for Disease Control and Prevention, National Center for Health Statistics (NCHS)",
+      "kind": "official",
+      "points": "直接法による年齢調整率の定義と計算式、基準人口（2000年米国標準人口）。"
+    },
+    {
+      "id": "SRC11",
+      "title": "疾病の量的把握；有病率，罹患率，人年法（疫学マイクロレクチャー）",
+      "url": "https://jrckicn.repo.nii.ac.jp/records/626",
+      "publisher": "日本赤十字九州国際看護大学学術情報リポジトリ（守山正樹）",
+      "kind": "primary",
+      "points": "有病率・罹患率・累積罹患率・人年法の日本語による定義と計算式、受療率・致命率・発症率の関係。"
+    },
+    {
+      "id": "SRC12",
+      "title": "アレルゲンを含む食品の表示等に関する食品健康影響評価指針案（別添1）",
+      "url": "https://www.fsc.go.jp/fsciis/attachedFile/download?retrievalId=cho99920181701&fileId=010",
+      "publisher": "内閣府食品安全委員会",
+      "kind": "official",
+      "points": "日本疫学会監訳『疫学事典』に基づく有病率・罹患率の定義の引用。"
+    }
+  ],
+  "researchedBy": "Muse survey (wave40)",
+  "researchedAt": "",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

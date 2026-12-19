@@ -1,0 +1,548 @@
+{
+  "conceptId": "drug-induced-edema",
+  "nameJa": "薬剤性浮腫",
+  "nameEn": "Drug-Induced Edema",
+  "questionIds": [
+    "medical-120-F-037"
+  ],
+  "sections": [
+    {
+      "type": "drug_induced_edema_definition_classification",
+      "title": "定義と分類",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "薬剤性末梢浮腫は、多くの薬剤が異なる機序で引き起こす多形性の医原性病態であり、見逃されやすく誤診されやすい。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "薬剤性末梢浮腫の主な機序は、細動脈の血管拡張、ナトリウム・水分貯留、リンパ流の不全、毛細血管透過性の亢進の4つに分けられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "薬剤性末梢浮腫は多くの場合、両側性で圧痕性の浮腫として現れる。指で皮膚を押すとへこみが残る圧痕性浮腫は、蛋白の乏しい水分貯留を示唆する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "drug_induced_edema_nsaid_mechanism",
+      "title": "NSAIDによる浮腫の機序",
+      "statements": [
+        {
+          "id": "C4",
+          "text": "NSAIDはシクロオキシゲナーゼを阻害し、腎プロスタグランジンの合成を抑制することで、ナトリウム貯留、浮腫、高血圧、低ナトリウム血症、高カリウム血症、腎機能低下を引き起こす。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "腎プロスタグランジンは、ヘンレ係蹄上行脚と集合管におけるナトリウム再吸収を抑制し、抗利尿ホルモンの作用に拮抗して水分再吸収を抑えることで、ナトリウム排泄を促進している。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "NSAIDにより腎プロスタグランジンの抑制作用が失われると、ヘンレ係蹄上行脚と集合管でのナトリウム再吸収が増加し、細胞外液量が拡大して末梢浮腫が生じる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "NSAIDによるナトリウム排泄の減少は、体重増加、末梢浮腫、降圧薬の効果減弱、まれにうっ血性心不全の悪化をもたらす。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "NSAIDは腎輸入細動脈の拡張を抑制し、糸球体濾過量を低下させ、レニン・アンジオテンシン・アルドステロン系を刺激してナトリウム・水分貯留をさらに促進する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "drug_induced_edema_nsaid_clinical_risk",
+      "title": "NSAIDによる浮腫の臨床像とリスク",
+      "statements": [
+        {
+          "id": "C9",
+          "text": "NSAIDを服用している一部の患者で体液貯留と浮腫が認められており、体液貯留や心不全のある患者ではNSAIDの使用に注意が必要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "NSAIDを服用している一部の患者で体液貯留、浮腫、末梢浮腫が認められており、体液貯留、高血圧、心不全のある患者ではNSAIDの使用に注意が必要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "NSAIDはナトリウム貯留により末梢浮腫の発生率を約2倍にするとされる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "NSAIDに曝露された人の最大で約5％が何らかの腎有害事象を発症するとされる。腎への有害事象は、腎血流が低下した状態や高齢の腎臓など、プロスタグランジン依存状態で起こりやすい。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "腎機能障害、体液量減少、心不全、肝機能障害、塩分欠乏、利尿薬やACE阻害薬の併用、高齢は、NSAIDによる腎有害事象のリスクが最も高い状態である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "NSAIDによる腎・電解質の有害事象は、投与中止により通常は可逆性である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "NSAIDの添付文書では、原因不明の体重増加や浮腫の徴候・症状を速やかに医師に報告するよう患者に指導することが記載されている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "drug_induced_edema_other_drugs_mechanism",
+      "title": "他の薬剤性浮腫の機序",
+      "statements": [
+        {
+          "id": "C16",
+          "text": "ジヒドロピリジン系カルシウム拮抗薬は、細動脈を選択的に拡張して毛細血管内圧を上昇させることで浮腫を起こす。血管拡張型の浮腫は利尿薬が効きにくい。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "アムロジピンやニフェジピンを服用する高齢者の最大10％、ガバペンチンやプレガバリンを服用する人の最大5％が、開始1年以内に末梢浮腫を発症するとされる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "ACE阻害薬はブラジキニンの代謝低下と蓄積により血管透過性を亢進させ、浮腫や血管性浮腫を起こすことがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "drug_induced_edema_each_option_drug",
+      "title": "各選択肢の薬剤と浮腫",
+      "statements": [
+        {
+          "id": "C19",
+          "text": "オメプラゾールなどのプロトンポンプ阻害薬の添付文書では、末梢浮腫は市販後報告として挙げられており、頻度を確実に推定したり因果関係を確立したりすることは常に可能とは限らないと記載されている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "オメプラゾールで最も頻度の高い有害事象は、頭痛、腹痛、悪心、下痢、嘔吐、鼓腸である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "ドキサゾシンの前立腺肥大症の臨床試験では、浮腫がドキサゾシン群2.7％、プラセボ群0.7％にみられ、起立性症状と浮腫は用量依存性であった。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "タムスロシンの添付文書で頻度の高い有害事象として挙げられているのは、頭痛、めまい、鼻炎、感染、異常射精、無力症、背部痛、下痢などであり、浮腫は含まれていない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "オレキシン受容体拮抗薬スボレキサントで最も頻度の高い有害事象は傾眠であり、5％以上の患者にみられプラセボの2倍以上の頻度であった。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "アトルバスタチンの添付文書で頻度の高い有害事象として挙げられているのは、鼻咽頭炎、関節痛、下痢、四肢痛、尿路感染であり、浮腫は含まれていない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "アトルバスタチンは筋肉痛、圧痛、筋力低下を伴うミオパチーや横紋筋融解症を起こすことがあり、患者には原因不明の筋肉痛、圧痛、筋力低下を速やかに報告するよう指導される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "drug_induced_edema_differential_evaluation",
+      "title": "鑑別と評価",
+      "statements": [
+        {
+          "id": "C26",
+          "text": "新規または悪化した末梢浮腫を評価する際は、まず市販薬を含むすべての薬剤の服薬歴を確認し、最近開始・増量された薬剤がないかを調べることが推奨される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "薬剤性浮腫が疑われる場合、安全であれば原因薬を一時的に中止・減量・変更し、浮腫が改善するかをみることが、検査の追加より優先される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "薬剤性末梢浮腫は過小評価されがちで、原因薬を中止せずに利尿薬などを追加する処方カスケードにつながることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "両側性の末梢浮腫は、心不全、腎疾患、低アルブミン血症などの全身性の原因とともに、薬剤の副作用を第一に考えるべきである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "drug_induced_edema_management",
+      "title": "対応と管理",
+      "statements": [
+        {
+          "id": "C30",
+          "text": "薬剤性浮腫の対応では、原因薬の中止または変更が優先され、下肢挙上や弾性ストッキングは補助的な対応にとどまる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "NSAIDによる浮腫や腎障害は投与中止により通常は回復するため、原因薬の中止が最も確実な対応である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "血管拡張による浮腫は利尿薬に反応しにくいため、利尿薬の追加よりも原因薬の見直しが重要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "drug_induced_edema_exam_solution",
+      "title": "本問の解法",
+      "statements": [
+        {
+          "id": "C33",
+          "text": "本症例は68歳男性で、3か月前から市販NSAIDを服用し、1か月前から両足背に圧痕性の浮腫が出現した。NSAIDによるナトリウム・水分貯留が浮腫の原因として最も考えられ、正答はe（⑤NSAID）である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C34",
+          "text": "本症例の下腿筋肉痛は、4か月前から開始されたスタチンによる筋肉痛の可能性があり、その筋肉痛に対して市販NSAIDが服用されたという経緯が考えられる。筋肉痛そのものは浮腫の原因ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C35",
+          "text": "本症例では、プロトンポンプ阻害薬は約13年間、α遮断薬は約8年間内服されており、長期安定内服中に新規の浮腫が出現した原因としては考えにくい。[?] 本問では具体的なα遮断薬名は示されていないため、どのα遮断薬が用いられたかは未確認である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC6",
+            "SRC9"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "NSAIDによる浮腫は腎プロスタグランジン合成阻害によるナトリウム・水分貯留が機序で、体液量増加型の浮腫である。一方、ジヒドロピリジン系カルシウム拮抗薬やα遮断薬による浮腫は細動脈の血管拡張による毛細血管内圧上昇が主因で、体液貯留を伴わないことが多い。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "ナトリウム貯留型浮腫 vs 血管拡張型浮腫"
+    },
+    {
+      "points": "NSAIDは浮腫の発生率を約2倍にするとされる。ジヒドロピリジン系カルシウム拮抗薬では高齢者の最大10％が1年以内に末梢浮腫を発症するとされ、ガバペンチノイドでは最大5％とされる。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "NSAIDの浮腫発生率 vs カルシウム拮抗薬・ガバペンチノイドの浮腫発生率"
+    },
+    {
+      "points": "NSAIDによる浮腫は原因薬の中止により通常は可逆性である。血管拡張型の浮腫は利尿薬が効きにくく、原因薬の減量・中止・変更が優先される。ナトリウム貯留型の浮腫は利尿薬が奏効しうるが、中止が最も確実な対応である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "薬剤性浮腫の対応：中止 vs 利尿薬"
+    },
+    {
+      "points": "薬剤性末梢浮腫は多くの場合、両側性で圧痕性の浮腫として現れる。片側性の浮腫は深部静脈血栓症など局所の原因をまず疑うべきであり、薬剤性浮腫の典型像ではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "両側性圧痕性浮腫 vs 片側性浮腫"
+    },
+    {
+      "points": "NSAIDの浮腫はプロスタグランジン依存状態（高齢、腎機能低下、心不全、体液量減少）で起こりやすい。健康な人では腎プロスタグランジンの役割は小さく、浮腫は起こりにくい。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "プロスタグランジン依存状態 vs 健常者のNSAID浮腫リスク"
+    },
+    {
+      "points": "非選択的NSAIDとCOX-2選択的阻害薬の心腎リスクは同程度とされる。COX-2選択的阻害薬はCOX-1を温存するため腎への影響が少ないと当初期待されたが、実際には同等のリスクがある。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "非選択的NSAID vs COX-2選択的阻害薬の腎リスク"
+    },
+    {
+      "points": "NSAIDの添付文書では体液貯留と浮腫が警告され、浮腫や原因不明の体重増加を速やかに医師に報告するよう記載されている。市販のNSAIDも同じクラスの注意が必要で、処方薬と市販薬でリスクが異なるわけではない。",
+      "sourceIds": [
+        "SRC4",
+        "SRC10"
+      ],
+      "topic": "処方NSAID vs 市販NSAIDの浮腫リスク"
+    },
+    {
+      "points": "ドキサゾシンの前立腺肥大症試験では浮腫が2.7％（プラセボ0.7％）にみられ、用量依存性とされる。一方、タムスロシンの添付文書で頻度の高い有害事象に浮腫は含まれず、主な有害事象は頭痛、めまい、起立性低血圧関連症状である。α遮断薬の中でも浮腫の記載は薬剤により異なる。",
+      "sourceIds": [
+        "SRC5",
+        "SRC6"
+      ],
+      "topic": "ドキサゾシン vs タムスロシンの浮腫の記載"
+    },
+    {
+      "points": "本症例ではα遮断薬は60歳時から約8年間内服されており、浮腫は1か月前からの新規症状である。NSAIDは3か月前から開始され、浮腫はその約2か月後に出現している。長期安定内服中の薬剤より、新規開始薬が原因として疑わしい。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5",
+        "SRC6"
+      ],
+      "topic": "長期内服薬 vs 新規開始薬の時間的関連"
+    },
+    {
+      "points": "プロトンポンプ阻害薬の添付文書では、末梢浮腫は市販後報告としてのみ挙げられ、頻度や因果関係は確立していない。主な有害事象は頭痛、腹痛、悪心、下痢、嘔吐、鼓腸である。13年間内服して新規に浮腫が出現した原因としては考えにくい。",
+      "sourceIds": [
+        "SRC9"
+      ],
+      "topic": "プロトンポンプ阻害薬の末梢浮腫 vs 主な有害事象"
+    },
+    {
+      "points": "オレキシン受容体拮抗薬スボレキサントの最も頻度の高い有害事象は傾眠であり、浮腫は主な有害事象に含まれない。傾眠は用量依存性で、女性でより高頻度とされる。",
+      "sourceIds": [
+        "SRC7"
+      ],
+      "topic": "オレキシン受容体拮抗薬の傾眠 vs 浮腫"
+    },
+    {
+      "points": "スタチンの主な有害事象は筋肉痛、関節痛、下痢などで、浮腫は頻度の高い有害事象に含まれない。本症例の下腿筋肉痛はスタチンによる筋肉痛の可能性があり、その筋肉痛に対して市販NSAIDが服用されたという経緯が考えられる。",
+      "sourceIds": [
+        "SRC8"
+      ],
+      "topic": "スタチンの筋肉痛 vs 浮腫"
+    },
+    {
+      "points": "スタチンによる筋肉痛は投与開始から数週間～数か月で出現しうる。本症例ではスタチン開始4か月前、筋肉痛出現3か月前、浮腫出現1か月前という時系列であり、筋肉痛がNSAID服用の引き金となった可能性がある。",
+      "sourceIds": [
+        "SRC4",
+        "SRC8"
+      ],
+      "topic": "スタチン開始→筋肉痛→NSAID服用→浮腫の時系列"
+    },
+    {
+      "points": "正答はe（⑤NSAID）である。aのプロトンポンプ阻害薬は13年間の長期内服で浮腫との時間的関連が乏しく、bのα遮断薬は約8年間の内服で新規浮腫の説明がつきにくく、cのオレキシン受容体拮抗薬は浮腫が主な有害事象ではなく、dのスタチンは筋肉痛の原因としては考えられるが浮腫の主な原因ではない。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5",
+        "SRC6",
+        "SRC7",
+        "SRC8",
+        "SRC9"
+      ],
+      "topic": "本問の解法：正しい選択肢 vs 誤った選択肢"
+    }
+  ],
+  "eraConsiderations": [
+    "第120回医師国家試験は2026年2月に実施された。出題時点の各薬剤の添付文書の内容と、2026年12月時点のDailyMedの添付文書の内容に、浮腫に関する基本的な記載の大きな変更はない。",
+    "オレキシン受容体拮抗薬として本問で用いられている具体的な薬剤名は問題文に示されていないため、代表薬スボレキサントの添付文書を参照した。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Drug-induced peripheral oedema: An aetiology-based review",
+      "url": "https://bpspubs.onlinelibrary.wiley.com/doi/10.1111/bcp.14752",
+      "publisher": "British Journal of Clinical Pharmacology (Wiley)",
+      "kind": "review",
+      "points": "薬剤性末梢浮腫の総説（Br J Clin Pharmacol 2021）：4つの機序（細動脈血管拡張、ナトリウム・水分貯留、リンパ不全、血管透過性亢進）、多くは両側性圧痕性、CCB・チアゾリジン・NSAID・ACE阻害薬などの薬剤別機序、血管拡張型浮腫は利尿薬が効きにくい、処方カスケードの危険性"
+    },
+    {
+      "id": "SRC2",
+      "title": "Electrolyte and Acid-Base Disturbances Associated with Non-Steroidal Anti-Inflammatory Drugs",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3894511/",
+      "publisher": "The Korean Society of Electrolyte and Blood Pressure Research (PMC)",
+      "kind": "review",
+      "points": "NSAIDによる電解質・酸塩基異常の総説（Electrolyte Blood Press 2007）：腎プロスタグランジン合成阻害によるナトリウム貯留（浮腫・高血圧）、体重増加・末梢浮腫、PGE2のヘンレ係蹄上行脚・集合管でのナトリウム再吸収抑制、COX-2選択的阻害薬も従来NSAIDと同等の心腎リスク、曝露者の最大約5％に何らかの腎有害事象、プロスタグランジン依存状態でのリスク、中止による可逆性"
+    },
+    {
+      "id": "SRC3",
+      "title": "Drug-induced peripheral oedema: A common, overlooked, reversible harm",
+      "url": "https://phcfm.org/index.php/phcfm/article/view/5831/9876",
+      "publisher": "African Journal of Primary Health Care & Family Medicine",
+      "kind": "review",
+      "points": "薬剤性末梢浮腫のTherapeutics Letter（Afr J Prim Health Care Fam Med 2026）：NSAIDは浮腫発生率を約2倍に、CCBで高齢者の最大10％・ガバペンチノイドで最大5％が1年以内に発症、血管拡張型浮腫は利尿薬に反応しにくい、服薬歴確認→原因薬の中止・減量・変更を優先する5段階アプローチ、処方カスケードの回避"
+    },
+    {
+      "id": "SRC4",
+      "title": "Ibuprofen Tablets — FDA prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c63c2921-fc55-4ad8-a5e5-0d7258ab1f4e",
+      "publisher": "U.S. National Library of Medicine (DailyMed)",
+      "kind": "primary",
+      "points": "イブプロフェン錠のFDA添付文書（DailyMed）：体液貯留と浮腫が一部のNSAID服用患者で認められる、体液貯留や心不全のある患者では注意、原因不明の体重増加や浮腫を速やかに医師に報告するよう指導、新規または悪化する高血圧への注意"
+    },
+    {
+      "id": "SRC5",
+      "title": "Doxazosin — FDA prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e2f5d7d2-21aa-4921-8035-da945d3c565c",
+      "publisher": "U.S. National Library of Medicine (DailyMed)",
+      "kind": "primary",
+      "points": "ドキサゾシンのFDA添付文書（DailyMed）：α1アドレナリン拮抗薬、前立腺肥大症・高血圧の適応、BPH試験で浮腫2.7％（プラセボ0.7％）、起立性症状と浮腫は用量依存性、最も頻度の高い有害事象は疲労・倦怠感・低血圧・めまい"
+    },
+    {
+      "id": "SRC6",
+      "title": "Tamsulosin Hydrochloride Capsules — FDA prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=59d0e07c-0018-4681-beb2-cb1c8e2637ee",
+      "publisher": "U.S. National Library of Medicine (DailyMed)",
+      "kind": "primary",
+      "points": "タムスロシン塩酸塩カプセルのFDA添付文書（DailyMed）：α1アドレナリン受容体拮抗薬、前立腺肥大症の適応、頻度の高い有害事象は頭痛・めまい・鼻炎・感染・異常射精・無力症・背部痛・下痢などで浮腫は含まれない、起立性低血圧と失神のリスク"
+    },
+    {
+      "id": "SRC7",
+      "title": "Belsomra (suvorexant) — FDA prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e5b72731-1acb-45b7-9c13-290ad12d3951&version=22",
+      "publisher": "U.S. National Library of Medicine (DailyMed)",
+      "kind": "primary",
+      "points": "スボレキサント（ベルソムラ）のFDA添付文書（DailyMed）：オレキシン受容体拮抗薬、不眠症の適応、最も頻度の高い有害事象は傾眠（5％以上かつプラセボの2倍以上）、傾眠は用量依存性で女性でより高頻度、睡眠麻痺・入眠時幻覚・カタプレキシー様症状の注意"
+    },
+    {
+      "id": "SRC8",
+      "title": "Atorvastatin Calcium — FDA prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=595ab888-6b55-4642-a32f-e8521821ed81",
+      "publisher": "U.S. National Library of Medicine (DailyMed)",
+      "kind": "primary",
+      "points": "アトルバスタチンカルシウムのFDA添付文書（DailyMed）：HMG-CoA還元酵素阻害薬、頻度の高い有害事象は鼻咽頭炎・関節痛・下痢・四肢痛・尿路感染で浮腫は含まれない、筋肉痛は3.5％（プラセボ3.1％）、筋肉痛による中止0.7％、ミオパチー・横紋筋融解症の警告と筋肉痛の速やかな報告指導"
+    },
+    {
+      "id": "SRC9",
+      "title": "Omeprazole Delayed-Release Capsules — FDA prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=581d1c3d-457a-41f2-8db0-5b6219cdcb09",
+      "publisher": "U.S. National Library of Medicine (DailyMed)",
+      "kind": "primary",
+      "points": "オメプラゾール遅延放出カプセルのFDA添付文書（DailyMed）：プロトンポンプ阻害薬、末梢浮腫は市販後報告としてのみ挙げられ頻度・因果関係は確立していない、最も頻度の高い有害事象は頭痛7％・腹痛5％・悪心4％・下痢4％・嘔吐3％・鼓腸3％"
+    },
+    {
+      "id": "SRC10",
+      "title": "Naproxen Sodium — FDA prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=00a746cd-5c7e-4b41-b4ac-3cfec36a5e2d",
+      "publisher": "U.S. National Library of Medicine (DailyMed)",
+      "kind": "primary",
+      "points": "ナプロキセンナトリウムのFDA添付文書（DailyMed）：体液貯留・浮腫・末梢浮腫が一部のNSAID服用患者で認められる、腎機能障害・体液量減少・心不全・肝機能障害・塩分欠乏・利尿薬やACE阻害薬の併用・高齢が腎有害事象のリスクが最も高い状態、高齢者ではNSAID関連の重篤な心血管・消化管・腎有害事象のリスクが高い"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

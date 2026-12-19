@@ -1,0 +1,550 @@
+{
+  "conceptId": "dysphagia-assessment-and-diet",
+  "nameJa": "嚥下障害の評価と食事形態",
+  "nameEn": "Dysphagia assessment and diet texture",
+  "questionIds": [
+    "medical-115-F-065",
+    "medical-116-F-018"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "嚥下障害は、食物や唾液を口腔から咽頭・食道を経て胃へ送る一連の摂食嚥下過程のどこかに障害が生じた状態である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "誤嚥は食物・唾液・胃液などが誤って気道に入ることであり、嚥下前・嚥下中・嚥下後のいずれのタイミングでも起こりうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "むせを伴わずに起こる誤嚥を不顕性誤嚥といい、夜間の唾液の誤嚥などが原因となる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態生理",
+      "statements": [
+        {
+          "id": "C4",
+          "text": "加齢により嚥下関連筋の筋力、嚥下反射、咳嗽反射が低下し、誤嚥しやすくなる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "脳血管障害、認知症、パーキンソン病などの神経疾患は嚥下障害の主要な原因疾患である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "サルコペニアは全身の筋肉量・筋力低下とともに嚥下筋の萎縮・筋力低下を来し、嚥下障害の原因となる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "意識障害は誤嚥のリスク因子であり、嚥下反射や咳嗽反射の低下と関連する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "嚥下障害では食塊の咽頭残留や喉頭への侵入が生じやすく、残留物が吸気時に気道へ流入して誤嚥する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "疫学",
+      "statements": [
+        {
+          "id": "C9",
+          "text": "誤嚥性肺炎は「誤嚥のリスクがある宿主に生じる肺炎」と定義され、高齢者の肺炎の主要な病態である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症状",
+      "statements": [
+        {
+          "id": "C10",
+          "text": "嚥下障害の症状には食事中のむせ・咳、食後の痰、食事時間の延長、食欲低下、体重減少などがある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "高齢者の誤嚥性肺炎では発熱や咳嗽などの典型的な症状が出にくく、食欲低下・活動性低下・意識レベルの低下など非特異的な変化が先行することがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "嚥下障害のある高齢者では食事量の減少から低栄養や脱水を来しやすく、全身状態の悪化につながる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断・評価",
+      "statements": [
+        {
+          "id": "C13",
+          "text": "嚥下機能の評価は問診・食事場面の観察、スクリーニングテスト、精密検査を組み合わせて行う。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "スクリーニングテストには質問紙法（EAT-10など）と実測法（反復唾液嚥下テスト、改訂水飲みテスト、フードテスト、頸部聴診法）がある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "反復唾液嚥下テスト（RSST）は30秒間の空嚥下回数を数え、3回未満を陽性（嚥下障害の可能性あり）とする。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "RSSTは口頭指示の理解が不良な場合には判定不可であり、認知機能が低下した患者では利用が難しい。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "改訂水飲みテスト（MWST）は冷水3mLを口腔底に注いで嚥下させ、5段階で評価するスクリーニングテストである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "精密検査には嚥下造影検査（VF）と嚥下内視鏡検査（VE）があり、VFは嚥下機能評価のゴールドスタンダードとされる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "VEは被曝がなくベッドサイドで繰り返し実施でき、通常の食物を検査食として用いることができる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "嚥下機能の評価では認知機能、口腔・口腔機能、頸部・体幹・握力、呼吸機能、栄養状態なども併せて評価する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "サルコペニア嚥下障害の診断アルゴリズムでは、握力・歩行速度・筋肉量で全身のサルコペニアを評価し、舌圧20kPa未満を嚥下筋力低下の目安とする。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療・管理",
+      "statements": [
+        {
+          "id": "C22",
+          "text": "栄養摂取方法や食事形態を決定する前に、まず嚥下機能の評価を行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "嚥下調整食は硬さ・付着性・凝集性・均質性・離水に配慮して調整され、凝集性が高い食塊は咽頭への送り込みが容易で誤嚥しにくい。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "付着性が高い食品は口腔・咽頭に残留しやすく、硬度が高い食品は咀嚼・食塊形成が困難で誤嚥や窒息のリスクを高める。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "均質でなめらかな食品は食塊形成が容易であり、不均質でばらばらになりやすい食品は誤嚥しやすい。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "水分にとろみをつけることで流速を遅らせ誤嚥を防ぐことができ、学会分類2021のとろみは薄い・中間・濃いの3段階で、粘度はそれぞれ50〜150、150〜300、300〜500 mPa・sとされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "食事時の姿勢調整（体幹・頸部の安定、顎引き姿勢など）と食後の体位保持が誤嚥予防に重要であり、食後は30分から1時間程度、座位もしくは45度以上のリクライニング姿勢を保つ。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "口腔ケアは誤嚥性肺炎の予防に有用であり、施設入所高齢者を対象としたランダム化比較試験では食後の歯磨きと週1回の専門的口腔ケアにより肺炎の発症が減少した。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "嚥下訓練・嚥下体操、摂食姿勢・食具・環境の調整、栄養管理を組み合わせた多職種によるリハビリテーションが嚥下障害の治療の中心である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "経口摂取が困難な場合の経管栄養などの人工栄養は、嚥下機能・全身状態・本人の意思を踏まえて本人・家族と医療・ケアチームで検討する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC11"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prognosis",
+      "title": "予後",
+      "statements": [
+        {
+          "id": "C31",
+          "text": "誤嚥性肺炎は抗菌薬で炎症を抑えても嚥下機能の低下が残れば再発を繰り返す。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "嚥下機能が大きく低下し誤嚥性肺炎を繰り返す段階は老衰の終末期に位置づけられることがあり、治療・ケアの方針は本人の意思と生活の質を最優先に検討する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC11"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "分類・制度",
+      "statements": [
+        {
+          "id": "C33",
+          "text": "日本摂食嚥下リハビリテーション学会嚥下調整食分類2021は食事をコード0j・0t・1j・2-1・2-2・3・4に、とろみを3段階に分類する日本の標準である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C34",
+          "text": "国際的にはIDDSIフレームワークが飲食物をレベル0〜7の8段階に分類し、飲料はレベル0〜4、食品はレベル3〜7を対象とする。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C35",
+          "text": "えん下困難者用食品は特別用途食品として硬さ・付着性・凝集性の規格基準が定められており、許可基準Ⅰでは凝集性0.2〜0.6とされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "RSSTは唾液の空嚥下を30秒間で数え、3回未満を陽性とする。水を使わないため誤嚥の危険は低いが、口頭指示の理解が不良な場合は判定不可となる。MWSTは冷水3mLを用いて実際の嚥下を5段階で評価するが、水の誤嚥リスクを伴うため注意が必要である。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "反復唾液嚥下テスト（RSST）と改訂水飲みテスト（MWST）"
+    },
+    {
+      "points": "VFは造影剤を含む食品を嚥下させX線透視下で食塊の動きと誤嚥を観察する検査で、嚥下機能評価のゴールドスタンダードとされるが、被曝があり検査室が必要である。VEは鼻腔から内視鏡を挿入して咽頭を観察する検査で、被曝がなくベッドサイドで繰り返し実施でき、通常の食物を検査食として用いることができる。",
+      "sourceIds": [
+        "SRC6",
+        "SRC10"
+      ],
+      "topic": "嚥下造影検査（VF）と嚥下内視鏡検査（VE）"
+    },
+    {
+      "points": "きざみ食は食材を細かく刻んだだけでは口腔内でまとまりにくく食塊形成が難しい場合がある[?]。嚥下調整食は凝集性・均質性・付着性に配慮して調整され、コード1j・2-1などは咀嚼を要さず食塊状で提供される。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "きざみ食と嚥下調整食（ペースト・ムース・ゼリー）"
+    },
+    {
+      "points": "凝集性が高い食品は食塊がまとまり、咽頭への送り込みが容易で誤嚥しにくい。凝集性が低い食品は食塊がばらけて気道へ流入しやすい。えん下困難者用食品の許可基準Ⅰでは凝集性0.2〜0.6と定められている。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "凝集性が高い食品と低い食品"
+    },
+    {
+      "points": "付着性が高い食品は口腔・咽頭に残留しやすく、残留物が後に誤嚥する原因となる。付着性が低い食品は残留しにくい。えん下困難者用食品の許可基準Ⅰでは付着性4×10^2 J/m3以下と定められている。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "付着性が高い食品と低い食品"
+    },
+    {
+      "points": "硬度が高い食品は咀嚼と食塊形成に大きな力を要し、嚥下障害のある高齢者では誤嚥や窒息のリスクを高める。硬度が低い食品は舌と口蓋で押しつぶすことができ、咀嚼能力が低くても嚥下しやすい。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "硬度が高い食品と低い食品"
+    },
+    {
+      "points": "均質でなめらかな食品は食塊形成が容易で誤嚥しにくい。不均質な食品は粒や固形分と液体が分離しやすく、誤嚥しやすい。学会分類2021のコード0j・0t・1j・2-1は均質な形態とされる。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "均質性が高い食品と低い食品"
+    },
+    {
+      "points": "薄いとろみは粘度50〜150、中間のとろみは150〜300、濃いとろみは300〜500 mPa・sである。とろみが濃いほど流速は遅くなるが、濃すぎると咽頭残留が増えるおそれがある[?]。とろみの段階は嚥下機能に合わせて選択する。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "とろみの3段階（薄い・中間・濃い）"
+    },
+    {
+      "points": "学会分類2021は日本の標準で、食事をコード0j・0t・1j・2-1・2-2・3・4に、とろみを3段階に分類する。IDDSIフレームワークは国際標準で、飲食物をレベル0〜7の8段階に分類する。両者は対応表で対照できるが、分類の刻みは異なる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC9"
+      ],
+      "topic": "学会分類2021とIDDSIフレームワーク"
+    },
+    {
+      "points": "嚥下前誤嚥は食塊が咽頭へ早期に流入して起こる[?]。嚥下中誤嚥は嚥下反射の遅れや喉頭閉鎖不全による[?]。嚥下後誤嚥は咽頭残留物が嚥下後に気道へ流入して起こる[?]。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "嚥下前誤嚥・嚥下中誤嚥・嚥下後誤嚥"
+    },
+    {
+      "points": "顕性誤嚥はむせ・咳を伴い気づきやすい。不顕性誤嚥はむせがなく、睡眠中の唾液誤嚥などで気づかれにくいため、肺炎が進行してから発見されることがある。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "顕性誤嚥と不顕性誤嚥"
+    },
+    {
+      "points": "経口摂取は生活の質や口腔機能の維持に有用だが、誤嚥リスクが高い場合は安全が確保できない。経管栄養は誤嚥性肺炎の予防にはならないとされる[?]。唾液の誤嚥は経管栄養でも残るため、適応は嚥下機能・全身状態・本人の意思で総合的に判断する。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "経口摂取と経管栄養"
+    },
+    {
+      "points": "握力はサルコペニアの評価指標であり、嚥下筋力の間接的な目安にはなるが、嚥下機能そのものを評価しない。栄養摂取方法の決定にはRSST・MWST・VF・VEなどの嚥下機能評価がまず必要である。",
+      "sourceIds": [
+        "SRC2",
+        "SRC8"
+      ],
+      "topic": "握力測定と嚥下機能評価"
+    },
+    {
+      "points": "温度の高さは学会分類2021の物性因子（硬さ・付着性・凝集性・均質性・離水）には含まれておらず、誤嚥予防に有用な食事形態の条件ではない。温度刺激と嚥下反射の関係は一次資料では未確認である[?]。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "食品の温度と誤嚥予防"
+    }
+  ],
+  "eraConsiderations": [
+    "日本摂食嚥下リハビリテーション学会嚥下調整食分類は2013年に初版が作成され、2021年に改訂された。2021年版ではとろみの粘度・LST値・シリンジ法残留量の数値基準が明確化された。",
+    "えん下困難者用食品の制度は平成21年（2009年）に「高齢者用」から「えん下困難者用」へ改められ、硬さ・付着性・凝集性の規格基準が定められた。",
+    "成人肺炎診療ガイドライン2024では誤嚥性肺炎の領域が新設され、「誤嚥のリスクがある宿主に生じる肺炎」と定義された。",
+    "サルコペニア嚥下障害の概念は2014年に提唱され、2017年に診断アルゴリズムが公表された。",
+    "IDDSIフレームワークは2017年に公表され、2019年に世界展開された国際標準である。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "日本摂食嚥下リハビリテーション学会嚥下調整食分類2021",
+      "url": "https://www.jsdr.or.jp/doc/classification2021.html",
+      "publisher": "日本摂食嚥下リハビリテーション学会",
+      "kind": "society",
+      "points": "嚥下調整食のコード0j・0t・1j・2-1・2-2・3・4の定義、硬さ・付着性・凝集性・均質性・離水への配慮、とろみ3段階の粘度範囲（50〜150、150〜300、300〜500 mPa・s）。"
+    },
+    {
+      "id": "SRC2",
+      "title": "摂食嚥下障害の評価2019",
+      "url": "https://www.jsdr.or.jp/wp-content/uploads/file/doc/assessment2019-announce.pdf?0717",
+      "publisher": "日本摂食嚥下リハビリテーション学会 医療検討委員会",
+      "kind": "society",
+      "points": "嚥下機能評価の全体像、RSST（30秒間3回未満を陽性、指示理解不良は判定不可）、MWST（冷水3mL、5段階評価）、食後の体位保持（30分〜1時間、座位または45度以上のリクライニング）。"
+    },
+    {
+      "id": "SRC3",
+      "title": "成人肺炎診療ガイドライン2024",
+      "url": "https://jrs.or.jp/publication/file/adult_pneumonia_2024v5.pdf",
+      "publisher": "日本呼吸器学会",
+      "kind": "guideline",
+      "points": "誤嚥性肺炎の定義（誤嚥のリスクがある宿主に生じる肺炎）、リスク因子（意識障害、脳血管障害、認知症、嚥下機能低下など）、高齢者の非典型的な症状、再発と終末期の方針検討。"
+    },
+    {
+      "id": "SRC4",
+      "title": "えん下困難者用食品について",
+      "url": "https://www.caa.go.jp/policies/policy/food_labeling/foods_for_special_dietary_uses/assets/food_labeling_cms206_20240301_04.pdf",
+      "publisher": "消費者庁",
+      "kind": "official",
+      "points": "えん下困難者用食品の許可基準Ⅰ〜Ⅲの規格基準（硬さ、付着性、凝集性0.2〜0.6など）。"
+    },
+    {
+      "id": "SRC5",
+      "title": "特別用途食品の表示許可等について（平成21年2月12日食安発第212001号）",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tb5341&dataType=1",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "えん下困難者用食品の表示許可基準と規格基準（硬さ・付着性・凝集性の数値表）、試験方法。"
+    },
+    {
+      "id": "SRC6",
+      "title": "嚥下障害",
+      "url": "https://bsd.neuroinf.jp/w/index.php?title=%E5%9A%A5%E4%B8%8B%E9%9A%9C%E5%AE%B3&oldid=45215&mobileaction=toggle_view_mobile",
+      "publisher": "脳科学辞典",
+      "kind": "review",
+      "points": "摂食嚥下過程の概要、スクリーニングテスト（RSST、MWST）と標準的嚥下機能検査（VF、VE）の解説、リハビリテーション治療の全体像。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Oral care reduces pneumonia in older patients in nursing homes",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11943036/",
+      "publisher": "Journal of the American Geriatrics Society",
+      "kind": "primary",
+      "points": "11施設417名のランダム化比較試験。食後の歯磨きと週1回の専門的口腔ケアにより肺炎発症・発熱日数・肺炎による死亡が有意に減少した。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Development, reliability, and validity of a diagnostic algorithm for sarcopenic dysphagia",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.17987/jcsm-cr.v2i2.17",
+      "publisher": "Journal of Cachexia, Sarcopenia and Muscle – Clinical Reports",
+      "kind": "primary",
+      "points": "サルコペニア嚥下障害の診断アルゴリズム。全身のサルコペニア評価（握力・歩行速度・筋肉量）と舌圧20kPaを嚥下筋力低下のカットオフとする。"
+    },
+    {
+      "id": "SRC9",
+      "title": "IDDSI Framework",
+      "url": "https://iddsi.org/",
+      "publisher": "International Dysphagia Diet Standardisation Initiative",
+      "kind": "society",
+      "points": "飲食物をレベル0〜7の8段階に分類する国際標準。飲料はレベル0〜4、食品はレベル3〜7を対象とする。"
+    },
+    {
+      "id": "SRC10",
+      "title": "第3章 食事，摂食・嚥下 3.摂食・嚥下障害の評価",
+      "url": "https://www.tyojyu.or.jp/kankoubutsu/gyoseki/shokuji-eiyo-kokucare/h31-3-1-3.html",
+      "publisher": "公益財団法人長寿科学振興財団",
+      "kind": "review",
+      "points": "高齢者の摂食・嚥下障害の評価。スクリーニング検査と精密検査（VFはゴールドスタンダード、VE）の解説。"
+    },
+    {
+      "id": "SRC11",
+      "title": "ACP推進に関する提言（2019年6月）",
+      "url": "https://jpn-geriat-soc.or.jp/press_seminar/pdf/ACP_proposal.pdf",
+      "publisher": "日本老年医学会",
+      "kind": "guideline",
+      "points": "ACPの定義と推進。本人の価値観・意向を尊重した意思決定支援、本人・家族等と医療・ケアチームの対話による合意形成。"
+    }
+  ],
+  "researchedBy": "Muse survey (wave39)",
+  "researchedAt": "",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

@@ -1,0 +1,304 @@
+{
+  "conceptId": "ginkgo-seed-poisoning",
+  "nameJa": "銀杏中毒",
+  "nameEn": "Ginkgo seed poisoning",
+  "questionIds": [
+    "medical-120-A-026"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "銀杏中毒は、イチョウ種子を過量摂取した後に、嘔吐や全身性の強直間代けいれんを来す食中毒である。「過量」は一律の安全個数や発症閾値で定義できず、年齢、個人の感受性、種子ごとの毒素含有量などで変動するため、摂取個数が不明でも摂取歴と症状から疑う。症例報告の摂取個数を安全量・発症閾値として一般化しない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "小児でも発症し、摂取後に反復する強直間代けいれんを呈した症例が報告されている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態・毒性成分",
+      "statements": [
+        {
+          "id": "C3",
+          "text": "主な毒性成分は4′-O-メチルピリドキシン（4′-O-methylpyridoxine、ギンゴトキシン）およびその配糖体で、ビタミンB6関連物質の代謝を阻害する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "4′-O-メチルピリドキシンはピリドキサールキナーゼの基質となり、活性型ビタミンB6であるピリドキサール5′-リン酸の生成を一時的に低下させ得る。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "ピリドキサール5′-リン酸はγ-アミノ酪酸（GABA）産生に必要であり、その低下がけいれん発症に関与すると考えられている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症状",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "典型的には、銀杏摂取後に嘔吐と全身性の強直間代けいれんを呈するが、嘔吐は随伴し得る所見で診断に必須ではない。食品安全委員会掲載資料では通常は摂取後1〜12時間に症状が現れるとされるため、第120回A-026の「搬送2時間前に夕食を摂取」という経過は、摂取から発症までの正確な時間が示されなくても食後数時間以内の発症として整合する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "意識障害、反復けいれん、呼吸状態悪化など重症のけいれん性中毒として受診することがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "発症時間や重症度は摂取量、種子中の4′-O-メチルピリドキシン含有量、年齢や個人の感受性などにより変動する。飲酒が発症までの時間を延長した可能性は、50粒を摂取した64歳女性の単一症例での著者の推測であり、小児を含む一般的な発症遅延の説明には一般化できない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC9"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断",
+      "statements": [
+        {
+          "id": "C9",
+          "text": "診断は、銀杏摂取歴と、摂取後に出現した嘔吐・全身けいれんなどの臨床像を組み合わせて疑う。血清または髄液中4′-O-メチルピリドキシン測定は研究・補助的確認に用いられ得るが、通常の救急診断に必須の検査として確立した診断基準は確認できない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "食物アレルギーによるアナフィラキシーは皮膚所見を伴うことが多いが、皮膚所見がないことだけでは除外できない。既知または可能性の高いアレルゲンへの曝露後に、急性の低血圧、気管支攣縮・喘鳴、喉頭症状などがあれば、蕁麻疹がなくても診断基準を満たし得る。したがって本症例では、皮疹・喘鳴・呼吸音減弱がないことだけでアナフィラキシーを否定せず、摂取歴、全身けいれん、酸素投与下でもSpO2 91％という呼吸状態を併せて評価する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7",
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C11",
+          "text": "2026年12月11日に確認した日本小児神経学会『小児てんかん重積状態・けいれん重積状態治療ガイドライン2023』を含む公開資料の範囲では、銀杏中毒そのものについて対象患者・重症度・投与量を規定した日本の診療ガイドライン級の標準治療は確認できなかったため、具体的な投与量や一律の治療適応は記載しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "症例報告およびレビューでは、ビタミンB6製剤またはピリドキサールリン酸投与後にけいれんが改善した例が報告されているが、これは症例報告・レビューに基づく情報であり、全例への一律適応を示す根拠ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "持続する全身けいれんや低酸素血症を伴う小児では、銀杏中毒に特異的な治療と断定せず、小児のけいれん重積状態に対する救急初期対応として、気道・呼吸・循環の安定化、酸素化の確保、発作停止を行い、救急・集中管理を要する状態として扱う。薬剤の具体的用量や投与順序は、銀杏中毒そのものではなく、対象年齢・発作持続時間・施設採用薬を含む日本小児神経学会『小児てんかん重積状態・けいれん重積状態治療ガイドライン2023』の適用条件に従う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC11"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prognosis",
+      "title": "予後",
+      "statements": [
+        {
+          "id": "C14",
+          "text": "報告例では、急性期治療によりけいれんが改善した例がある一方、銀杏中毒は持続性けいれんを来し得るため、救急管理を要する中毒である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "枝豆（大豆）",
+      "points": "大豆は主要食物アレルゲンの一つであり、食物アレルギーでは蕁麻疹、口唇腫脹、呼吸障害、ショックなどを来し得る。アレルギー歴や皮疹がないことだけではアナフィラキシーを除外できず、急性の低血圧、気管支攣縮、喉頭症状などがあれば評価が必要である。本症例では、摂取後の全身けいれんと銀杏曝露の組合せが銀杏中毒と整合するが、呼吸状態を含めてアナフィラキシーも臨床的に評価する。",
+      "sourceIds": [
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "マグロ",
+      "points": "魚類摂取後の鑑別として、保存不良などに伴うヒスタミン魚食中毒（スコンブロイド中毒）があり、通常は顔面紅潮、頭痛、動悸、蕁麻疹、消化器症状などのヒスタミン様症状が中心である。銀杏中毒で特徴的な全身性けいれんとは異なる。",
+      "sourceIds": [
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "焼き鳥",
+      "points": "本設問の比較では、焼き鳥よりも銀杏に既知のけいれん性毒素4′-O-メチルピリドキシンがあり、摂取後の全身けいれんという経過と整合する点が重要である。鶏肉自体が食後けいれんを典型的に起こすとする根拠は確認していない。製品に卵・大豆などが含まれる場合は食物アレルギーを別途評価し、皮膚所見がないことだけで除外しない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "ゆで卵",
+      "points": "卵は主要食物アレルゲンであり、卵アレルギーは蕁麻疹、口唇腫脹、呼吸障害、アナフィラキシーを起こし得る。食物アレルギー歴がなく、皮疹や喘鳴がないことだけではアナフィラキシーを除外できないが、本症例では銀杏摂取後の急性全身けいれんが前景にあり、銀杏中毒と整合する。",
+      "sourceIds": [
+        "SRC7"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第120回（2026年頃）の出題時点と2026年12月11日の確認時点で、銀杏種子の4′-O-メチルピリドキシン、ビタミンB6機能低下、けいれんという中核知識を変更する日本の診療ガイドライン改訂は確認できなかった。食品安全委員会掲載資料は通常の発症時間を摂取後1〜12時間としており、出題の食後数時間以内という読みと整合する。",
+    "2026年12月11日に日本小児神経学会の公開『小児てんかん重積状態・けいれん重積状態治療ガイドライン2023』本文（公開PDF、2023年版）を確認した。同ガイドラインは小児のけいれん重積に対する初期対応・発作停止・入院判断の根拠として適用できるが、銀杏中毒特異的なビタミンB6の用量・禁忌・治療閾値を定めるものではない。銀杏中毒の最新版特異的ガイドラインは、確認した公開範囲では見当たらなかった。",
+    "2018〜2020年に公表された症例報告では、小児20〜30粒例、成人の加熱済み50粒＋飲酒例でけいれんとピリドキサールリン酸投与後の改善が報告されているが、いずれも単例またはレビューに基づくため、出題時点（2017〜2026年頃）の標準治療として一般化しない。成人例の飲酒による発症遅延は著者の推測であり、小児を含む一般的な発症時間の根拠ではない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Food Poisoning by Ginkgo Seeds through Vitamin B(6) Depletion",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30606915/",
+      "publisher": "日本薬学会（Yakugaku Zasshi）",
+      "kind": "review",
+      "points": "銀杏中毒の臨床像、4′-O-メチルピリドキシン、ビタミンB6関連代謝、症例報告および治療報告を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "An Adult Case of Generalized Convulsions Caused by the Ingestion of Ginkgo biloba Seeds with Alcohol",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32132337/",
+      "publisher": "日本内科学会（Internal Medicine）",
+      "kind": "primary",
+      "points": "銀杏摂取後の嘔吐・強直間代けいれん、飲酒との関係、ピリドキサールリン酸投与後の改善例を支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Concentrations of various forms of vitamin B(6) in ginkgo seed poisoning",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30366747/",
+      "publisher": "日本小児神経学会（Brain & Development）",
+      "kind": "primary",
+      "points": "小児の銀杏中毒症例、反復強直間代けいれん、血清・髄液中の4′-O-メチルピリドキシン、活性型ビタミンB6とGABA産生の関係を支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "The human pyridoxal kinase, a plausible target for ginkgotoxin from Ginkgo biloba",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17250738/",
+      "publisher": "Federation of European Biochemical Societies（FEBS Journal）",
+      "kind": "primary",
+      "points": "ギンゴトキシンがビタミンB6関連酵素であるピリドキサールキナーゼに作用し、ピリドキサールリン酸生成を低下させ得る機序を支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Concentrations of various forms of vitamin B(6) in ginkgo seed poisoning",
+      "url": "https://doi.org/10.1016/j.braindev.2018.10.007",
+      "publisher": "Brain & Development",
+      "kind": "primary",
+      "points": "活性型ビタミンB6であるピリドキサール5′-リン酸とGABA産生の関連を支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Rapid analysis of 4-O-methylpyridoxine in the serum of patients with Ginkgo biloba seed poisoning",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15056852/",
+      "publisher": "日本薬学会（Biological and Pharmaceutical Bulletin）",
+      "kind": "primary",
+      "points": "血清4-O-メチルピリドキシン測定法および銀杏中毒患者での測定を支持する。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Food Allergies",
+      "url": "https://www.fda.gov/food/food-labeling-nutrition/food-allergies",
+      "publisher": "U.S. Food and Drug Administration",
+      "kind": "official",
+      "points": "卵・魚・大豆などの主要食物アレルゲン、食物アレルギーの免疫機序、蕁麻疹・口唇腫脹・呼吸障害・アナフィラキシーなどの症状を支持する。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Bad Bug Book: Foodborne Pathogenic Microorganisms and Natural Toxins Handbook — Scombrotoxin (Histamine) Fish Poisoning",
+      "url": "https://www.fda.gov/media/80637/download?attachment",
+      "publisher": "U.S. Food and Drug Administration",
+      "kind": "official",
+      "points": "マグロなどの魚に関連するヒスタミン魚食中毒の病態と典型的臨床症状を支持する。"
+    },
+    {
+      "id": "SRC9",
+      "title": "香港衛生署衛生防護センター、銀杏の実との関連が疑われる食中毒事例について公表",
+      "url": "https://www.fsc.go.jp/fsciis/foodSafetyMaterial/show/syu06080410360",
+      "publisher": "食品安全委員会（食品安全総合情報システム掲載資料）",
+      "kind": "official",
+      "points": "銀杏中毒は通常摂取後1〜12時間で嘔吐・持続性または間代性けいれんを呈し子どもに多いこと、加熱済み銀杏の一度の摂取でも急性中毒が報告されていること、年齢・感受性や摂取量に注意が必要であることを支持する。"
+    },
+    {
+      "id": "SRC10",
+      "title": "World Allergy Organization anaphylaxis guidance 2020",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7607509/",
+      "publisher": "World Allergy Organization（World Allergy Organization Journal）",
+      "kind": "guideline",
+      "points": "アナフィラキシーは皮膚所見がない場合にも起こり得、アレルゲン曝露後の低血圧、気管支攣縮、喉頭症状などを含む診断枠組みを支持する。"
+    },
+    {
+      "id": "SRC11",
+      "title": "小児てんかん重積状態・けいれん重積状態治療ガイドライン2023",
+      "url": "https://www.childneuro.jp/uploads/files/about/SE2023GL/01SE_all.pdf",
+      "publisher": "一般社団法人 日本小児神経学会",
+      "kind": "guideline",
+      "points": "小児のけいれん重積状態について、緊急度の高い急性疾患としての初期対応、発作停止、呼吸状態・酸素が必要な状態を含む入院判断を支持する。銀杏中毒特異的なビタミンB6投与量の根拠としては用いていない。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

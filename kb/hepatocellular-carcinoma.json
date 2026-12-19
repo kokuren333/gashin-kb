@@ -1,0 +1,516 @@
+{
+  "conceptId": "hepatocellular-carcinoma",
+  "nameJa": "肝細胞癌",
+  "nameEn": "Hepatocellular Carcinoma",
+  "questionIds": [
+    "medical-111-D-022",
+    "medical-112-C-053",
+    "medical-113-A-001",
+    "medical-114-A-007",
+    "medical-115-A-008",
+    "medical-115-D-068",
+    "medical-117-F-016",
+    "medical-118-D-022",
+    "medical-118-F-020"
+  ],
+  "sections": [
+    {
+      "type": "definition_epidemiology",
+      "title": "定義・成因",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "肝細胞癌は肝細胞由来の原発性肝癌で最も頻度が高く、多くは肝硬変や慢性肝疾患を母地に発生する。成因にはB型・C型肝炎ウイルス、アルコール、代謝機能障害関連脂肪性肝疾患（MASLD/MASH）などがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "日本ではC型肝炎関連肝癌の割合が低下し、非ウイルス性、とくに代謝異常や脂肪性肝疾患に関連する肝癌が増加している。飲酒歴やウイルス感染がなくても、脂肪肝と代謝異常があれば肝細胞癌は否定できない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "肝細胞癌の診療は腫瘍そのものと背景肝の二つを同時に評価する。腫瘍径・個数・脈管侵襲・肝外転移に加え、肝予備能が治療選択と予後を左右する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "AFP、AFP-L3分画、PIVKA-II（DCP）は腫瘍マーカーであり、サーベイランスや診断の補助、再発・治療効果の追跡に用いる。肝予備能そのものを測る検査ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "AFP高値は肝細胞癌を支持するが、単独で確定診断や治療適応の可否を決めるものではない。日本ではAFP 200 ng/mL以上や持続上昇があれば、超音波で腫瘍が見えなくても造影CT/MRIによる精査が考慮される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "surveillance_diagnosis",
+      "title": "サーベイランス・画像診断",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "日本のサーベイランスでは、肝硬変、慢性B型肝炎、慢性C型肝炎を高危険群とし、腹部超音波とAFP・AFP-L3・PIVKA-IIの3腫瘍マーカーを組み合わせる。超高危険群（B型・C型肝硬変）では3〜4か月ごと、高危険群では6か月ごとが目安である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "超高危険群では、超音波と腫瘍マーカーに加えて造影CTまたはEOB造影MRIを6〜12か月ごとに併用することがある。ただし通常の定期的サーベイランスの中心は超音波と腫瘍マーカーであり、MRIや肝生検を毎回行うのではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "2021年版ガイドラインでは、サーベイランスの超音波で結節が検出された後にまずEOB造影MRIを撮像する経路が追加された。EOB-MRIは動脈相の濃染、門脈相・平衡相のwashoutに加え、肝細胞相での低信号を評価できる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "典型的な肝細胞癌の画像所見は、動脈相での非辺縁性濃染（arterial phase hyperenhancement）と、門脈相・遅延相での非末梢性washout、被膜様濃染、閾値的増大などである。高危険群では典型像により生検なしで診断できることがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "肝嚢胞は造影効果のない水信号病変、肝血管腫は辺縁結節状濃染から中心へ充満するパターン、肝膿瘍は発熱・炎症反応を伴う辺縁濃染と内部の拡散制限、肝脂肪腫は脂肪信号と脂肪抑制での信号低下が手がかりになる。動脈相濃染とwashout、肝細胞相低信号を示す充実性結節は肝細胞癌を考える。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "C型肝炎でSVR（ウイルス学的著効）が得られても肝発癌リスクは完全には消失しない。とくに高齢、線維化進展、脂肪化、糖尿病などがある場合は、超音波と腫瘍マーカーによる肝癌サーベイランスを継続する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "HCV抗体は治癒後も陽性が持続しうるため、SVR後の定期検査として抗体測定を繰り返す意味は乏しい。再感染や再燃の確認にはHCV-RNAを用いる。肝生検もサーベイランス検査ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "liver_reserve",
+      "title": "肝予備能の評価",
+      "statements": [
+        {
+          "id": "C13",
+          "text": "Child-Pugh分類は肝性脳症、腹水、血清アルブミン、血清総ビリルビン、プロトロンビン時間（PT-INR）の5項目を各1〜3点で評価し、合計5〜6点をA、7〜9点をB、10〜15点をCとする。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "Child-Pughの主な閾値は、総ビリルビン2.0 mg/dL未満が1点、2.0〜3.0が2点、3.0超が3点、アルブミン3.5 g/dL超が1点、2.8〜3.5が2点、2.8未満が3点、PT-INR 1.7未満が1点である。腹水と肝性脳症の程度も点数化される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "日本の肝障害度は腹水、総ビリルビン、アルブミン、ICG15分停滞率、プロトロンビン活性値で評価し、肝切除の適応や切除範囲の判断に用いられる。Child-Pughの肝性脳症の代わりにICG試験が入る点が特徴である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "ICG試験15分値は肝での取り込み・排泄を反映する肝予備能検査で、肝障害度では15%未満がA、15〜40%がB、40%超がCの目安になる。ICG 8%は良好な肝予備能を示し、それ自体は肝切除の禁忌理由にならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "血小板数は門脈圧亢進や線維化の手がかりになるが、Child-Pugh分類の項目ではない。AFPもChild-Pughや肝障害度の項目ではなく、腫瘍量や予後の指標である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "総ビリルビン6.3 mg/dLはChild-Pughで3点に相当し、腹水、肝性脳症、低アルブミン血症を伴えばChild-Pugh Cとなりうる。この状態では肝切除・焼灼・TACEや全身薬物療法の適応は原則としてなく、まず肝不全・脳症・腹水への対応が優先される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4",
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment_algorithm",
+      "title": "治療アルゴリズム",
+      "statements": [
+        {
+          "id": "C19",
+          "text": "日本の肝細胞癌治療アルゴリズムは、肝予備能、肝外転移、脈管侵襲、腫瘍個数、腫瘍径の5因子で決まる。肝硬変の成因そのものは、個々の腫瘍に対する切除・焼灼・TACEの選択因子ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "Child-Pugh A/Bで肝外転移と脈管侵襲がなく、腫瘍が1〜3個かつ3 cm以下の場合は肝切除またはラジオ波焼灼療法（RFA）が推奨される。3 cm以内の単発では、2021年版で切除と焼灼療法が同等に推奨されるようになった。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "Child-Pugh A/Bで肝外転移と脈管侵襲がなく腫瘍が4個以上の場合は、TACEが第一選択となる。1〜3個でも3 cmを超える場合は肝切除が第一選択で、TACEは第二選択に位置づけられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "脈管侵襲がある肝細胞癌では、切除可能であればまず切除が推奨され、切除不能例では薬物療法、次いで肝動注化学療法やTACEが検討される。多発で脈管侵襲や肝外転移がある場合は、単純なTACE適応とはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "肝外転移がある場合は肝切除やTACEによる局所制御だけでは根治を目指せず、Child-Pugh Aであれば全身薬物療法が中心になる。両側肺転移は肝切除を適応外とする代表的な根拠である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "Child-Pugh Cでは、ミラノ基準または5-5-500基準を満たし年齢などの条件を満たす場合に肝移植が検討される。移植適応がなければ緩和的対応が中心となり、TACEは肝不全を悪化させるため原則として行わない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "肝切除は日本ではChild-Pugh A/B、腫瘍3個以下を目安に、脈管侵襲があっても切除可能な選択例では検討される。一方、肝外転移がある場合は原則として切除適応外である。腫瘍径5 cmや肝内転移1個だけでは、直ちに切除不能とはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "全身薬物療法は主にChild-Pugh Aの切除不能・進行肝細胞癌が対象である。肝予備能が不良な症例では、腫瘍が小さくても薬物療法や局所療法の適応が制限される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "procedures",
+      "title": "手技と関連疾患の治療",
+      "statements": [
+        {
+          "id": "C27",
+          "text": "経皮的ラジオ波焼灼術は通常、腹部超音波ガイド下にリアルタイムで腫瘍と穿刺針を確認しながら行われる。CTやMRIが補助的に使われることはあるが、標準的な施行時のガイドは超音波である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC11",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "TACEは肝動脈から抗癌薬と塞栓物質を注入し、動脈血流に依存する肝細胞癌を選択的に治療する方法である。腹部血管造影はTACEの手技そのものであり、RFAのガイドではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "急性化膿性閉塞性胆管炎を含む中等症・重症急性胆管炎の治療の柱は、抗菌薬と胆道ドレナージである。胆管切除術が第一選択になるのではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "胆石を合併した胆嚢癌に対して腹腔鏡下胆嚢摘出術だけでは、癌の進展度に応じた肝床切除やリンパ節郭清が不足しうる。特発性門脈圧亢進症や膵管内乳頭粘液性腫瘍でも、門脈ステントや膵管ステントが標準治療として正しい組合せにはならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "肝細胞癌 vs 肝血管腫",
+      "points": "肝細胞癌は動脈相濃染とwashout、肝細胞相低信号が手がかり。血管腫は辺縁結節状濃染が中心へ広がり、T2強調像で強い高信号を示し、真のwashoutは目立たない。",
+      "sourceIds": [
+        "SRC7",
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "肝細胞癌 vs 肝嚢胞・肝脂肪腫",
+      "points": "嚢胞は造影されない水信号病変、脂肪腫は脂肪信号が主体である。充実性で動脈相に濃染しwashoutする結節は肝細胞癌を考える。",
+      "sourceIds": [
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "肝細胞癌 vs 肝膿瘍",
+      "points": "膿瘍は発熱、CRP上昇、辺縁濃染、内部の拡散制限を伴いやすい。炎症所見が乏しく脂肪肝を背景に充実性結節があれば肝細胞癌の鑑別が上がる。",
+      "sourceIds": [
+        "SRC7",
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "Child-Pugh分類 vs 肝障害度",
+      "points": "Child-Pughは脳症・腹水・アルブミン・ビリルビン・PTで評価する。肝障害度は脳症の代わりにICG15分値を用い、肝切除の判断に使われる。",
+      "sourceIds": [
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "AFP vs 肝予備能検査",
+      "points": "AFPは腫瘍マーカーで、サーベイランスや予後評価に使う。アルブミン、ビリルビン、PT、ICG、腹水、脳症が肝予備能の評価項目である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "血小板数 vs Child-Pugh項目",
+      "points": "血小板減少は門脈圧亢進や線維化を示唆するがChild-Pughの項目ではない。治療適応の判断ではビリルビンや腹水、脳症などの肝予備能項目が直接効く。",
+      "sourceIds": [
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "単発3 cm以下 vs 4個以上の多発",
+      "points": "単発・少数で3 cm以下は切除または焼灼が中心。肝外転移と脈管侵襲がなく4個以上ならTACEが第一選択になる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "脈管侵襲あり vs なし",
+      "points": "脈管侵襲がなければ個数と径で切除・焼灼・TACEを分ける。脈管侵襲があれば切除可能性をまず検討し、切除不能なら薬物療法などが中心で、単純なTACE適応ではない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "肝内転移 vs 肝外転移",
+      "points": "肝内病変が合計3個以下なら切除が検討されうる。肺など肝外転移がある場合は肝切除の根治性が失われ、全身療法が中心になる。",
+      "sourceIds": [
+        "SRC4",
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "Child-Pugh A/B vs C",
+      "points": "A/Bでは切除・焼灼・TACEの対象になりうる。Cでは移植適応がなければ緩和的対応が中心で、TACEや全身薬物療法は原則として適応外である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "SVR後 vs 未治療C型肝炎",
+      "points": "SVRで発癌リスクは下がるが消えないためサーベイランスを継続する。HCV抗体は陽性が持続しうるので、定期検査は超音波と腫瘍マーカーが中心である。",
+      "sourceIds": [
+        "SRC5",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "サーベイランスの超音波 vs 精査のEOB-MRI",
+      "points": "定期サーベイランスは超音波と腫瘍マーカーが中心。結節が見つかった後の精査ではEOB造影MRIが重要な役割を持つ。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "RFAの超音波ガイド vs TACEの血管造影",
+      "points": "RFAは経皮穿刺を腹部超音波でガイドする。血管造影はTACEでカテーテルを肝動脈へ進めるための手技である。",
+      "sourceIds": [
+        "SRC11",
+        "SRC1"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第111回（2017年）・第112回（2018年）・第113回（2019年）出題時点では肝癌診療ガイドライン2017年版が現行であり、EOB-MRIの位置づけや3 cm以内単発に対する切除と焼灼の同等推奨は2021年版で整理された。",
+    "肝癌診療ガイドラインは2021年版（第5版）の後、2025年10月に『肝細胞癌診療ガイドライン2025年版』（第6版）として改題・改訂されたことが書誌情報で確認できる。本KBの治療アルゴリズムは主に2021年版に基づく。",
+    "第114回（2020年）・第115回（2021年）頃から、切除不能進行肝細胞癌ではアテゾリズマブ＋ベバシズマブなどの免疫複合療法が全身療法の中心となり、ソラフェニブ単独の時代とは異なる。ただし多発肝細胞癌へのTACE、肝予備能評価、サーベイランスの骨格は変わっていない。",
+    "第117回（2023年）・第118回（2024年）出題時点ではBCLC 2022やAASLD 2023の考え方も普及していたが、日本の国家試験では肝予備能・肝外転移・脈管侵襲・個数・径で分ける日本の治療アルゴリズムが前提になる。",
+    "C型肝炎の直接作用型抗ウイルス薬によるSVRが一般化した後も、SVR後肝発癌が問題となることが明らかになり、サーベイランス継続の重要性が強調されるようになった。",
+    "脂肪性肝疾患の呼称はNAFLD/NASHからMASLD/MASHへ移行している。第111回の脂肪肝症例は、ウイルスや飲酒がなくても代謝異常を背景に肝細胞癌が発生しうることを示す。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Clinical practice guidelines and real-life practice in hepatocellular carcinoma: A Japanese perspective",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10121288/",
+      "publisher": "Clinical and Molecular Hepatology / PMC",
+      "kind": "guideline",
+      "points": "日本の2021年版ガイドラインに基づくサーベイランス（超音波＋AFP・AFP-L3・PIVKA-II）、治療アルゴリズムの5因子、4個以上でTACE、Child-Pugh Cで移植または緩和、AFP 200以上で精査"
+    },
+    {
+      "id": "SRC2",
+      "title": "肝癌診療ガイドライン2021年版の改訂点",
+      "url": "https://www.jstage.jst.go.jp/article/kanzo/64/3/64_109/_article/-char/ja",
+      "publisher": "日本肝臓学会（肝臓）/ J-STAGE",
+      "kind": "guideline",
+      "points": "2021年版で超音波結節検出後にまずEOB-MRIを撮る経路を追加、3 cm以内単発で切除と焼灼を同等推奨、脈管侵襲陽性ではまず切除を推奨"
+    },
+    {
+      "id": "SRC3",
+      "title": "Surveillance, Diagnosis, and Treatment Outcomes of Hepatocellular Carcinoma in Japan: 2021 Update",
+      "url": "https://karger.com/lic/article/10/3/167/202307/Surveillance-Diagnosis-and-Treatment-Outcomes-of",
+      "publisher": "Liver Cancer (Karger)",
+      "kind": "society",
+      "points": "超高危険群は超音波＋3腫瘍マーカーを3〜4か月ごと、高危険群は6か月ごと、非ウイルス性肝癌の増加"
+    },
+    {
+      "id": "SRC4",
+      "title": "Guidelines for hepatobiliary cancers: treatment strategies in the East and West",
+      "url": "https://hbsn.amegroups.org/article/view/115709/html",
+      "publisher": "HepatoBiliary Surgery and Nutrition",
+      "kind": "review",
+      "points": "NCCN・BCLC・JSHの比較表：切除・焼灼・TACEはChild-Pugh A/B、JSHでは切除3個以下、焼灼3個以下3 cm以下、TACEは4個以上、全身療法はChild-Pugh A"
+    },
+    {
+      "id": "SRC5",
+      "title": "C型肝炎治療ガイドライン（第8.1版 簡易版）2022年5月",
+      "url": "https://www.jsh.or.jp/lib/files/medical/guidelines/jsh_guidlines/C_v8.1_20220817.pdf",
+      "publisher": "日本肝臓学会",
+      "kind": "guideline",
+      "points": "HCV排除後も肝発癌フォローアップが必要で、SVR後も発癌リスクは完全には消失せず定期スクリーニングを継続する"
+    },
+    {
+      "id": "SRC6",
+      "title": "APASL HCV guidelines of virus-eradicated patients by DAA on how to monitor HCC occurrence and HBV reactivation",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6861433/",
+      "publisher": "Hepatology International / PMC",
+      "kind": "guideline",
+      "points": "DAAでSVR後も肝細胞癌発生に注意し、既往なしでは超音波を含む6〜12か月ごとのサーベイランス、既往ありでは4か月ごとの超音波と腫瘍マーカー"
+    },
+    {
+      "id": "SRC7",
+      "title": "ESR Essentials: diagnosis of hepatocellular carcinoma—practice recommendations by ESGAR",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10957713/",
+      "publisher": "European Radiology / PMC",
+      "kind": "guideline",
+      "points": "高危険群では造影CT/MRIの典型像で非侵襲的に診断でき、主要所見は径、非辺縁性動脈相濃染、非末梢性washout、被膜様濃染、増大である"
+    },
+    {
+      "id": "SRC8",
+      "title": "Albumin-Bilirubin Grade and Hepatocellular Carcinoma Treatment Algorithm",
+      "url": "https://karger.com/lic/article/6/3/185/202332/Albumin-Bilirubin-Grade-and-Hepatocellular",
+      "publisher": "Liver Cancer (Karger)",
+      "kind": "review",
+      "points": "Child-Pughの項目と限界、日本の肝障害度は脳症の代わりにICG15分値を用い肝切除適応の判断に優れること、Makuuchi基準"
+    },
+    {
+      "id": "SRC9",
+      "title": "急性胆管炎フローチャート（急性胆道炎診療ガイドライン）",
+      "url": "https://www.jshbps.jp/uploads/files/en/tg18/wm3.pdf",
+      "publisher": "日本肝胆膵外科学会",
+      "kind": "guideline",
+      "points": "急性胆管炎の治療は胆管ドレナージと抗菌薬が二本柱で、中等症・重症では早期・緊急ドレナージを行う"
+    },
+    {
+      "id": "SRC10",
+      "title": "肝細胞癌診療ガイドライン 2025年版（書誌情報）",
+      "url": "https://cir.nii.ac.jp/crid/1970587852037225116",
+      "publisher": "CiNii Research / 日本肝臓学会編・金原出版",
+      "kind": "official",
+      "points": "『肝癌診療ガイドライン』の改題として2025年10月に第6版が刊行されたことの確認"
+    },
+    {
+      "id": "SRC11",
+      "title": "International Multi-Society Delphi Consensus for Liver Tumour Thermal Ablation – Procedural & Practice Standards",
+      "url": "https://researchonline.lshtm.ac.uk/id/eprint/4682148/1/Laimer-etal-2026-International-multi-society-delphi-procedural-and-practice.pdf",
+      "publisher": "ESSO/CIRSE/SIO endorsed consensus",
+      "kind": "guideline",
+      "points": "肝腫瘍熱焼灼は経皮的アプローチを優先し、超音波ガイド下焼灼が行われ、辺縁評価にCTを併用することがある"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

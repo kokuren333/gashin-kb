@@ -1,0 +1,482 @@
+{
+  "conceptId": "dopamine-infusion-dose-calculation",
+  "nameJa": "ドパミン持続静注の用量計算",
+  "nameEn": "Dopamine Infusion Dose Calculation",
+  "questionIds": [
+    "medical-111-B-062"
+  ],
+  "sections": [
+    {
+      "type": "dopamine_infusion_definition_indication",
+      "title": "定義と適応",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "ドパミンはカテコールアミンであり、急性循環不全の改善に点滴静脈投与で用いられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "日本の添付文書における効能は急性循環不全（心原性ショック、出血性ショック）であり、無尿・乏尿や利尿剤で利尿が得られない場合、脈拍数の増加した状態、他の強心・昇圧剤で好ましい反応が得られない状態などが使用対象として挙げられている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "ドパミンは用量依存性に異なる受容体を刺激し、低用量ではドパミンD1受容体、中用量ではβ1受容体、高用量ではα1受容体への作用が主体となる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "ドパミンの静脈内投与後の作用発現は5分以内で、血漿半減期は約2分、作用持続時間は10分未満であるため、持続静脈内投与で血中濃度を維持する必要がある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "dopamine_infusion_dose_ranges",
+      "title": "用量と用量依存性作用",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "日本の添付文書では、通常ドパミン塩酸塩として1分間あたり1〜5 μg/kgを点滴静脈投与し、患者の病態に応じ20 μg/kgまで増量することができる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "米国FDA添付文書では、成人および小児の開始用量は2〜5 mcg/kg/分で、血行動態に応じて5〜10 mcg/kg/分ずつ増量し、最大50 mcg/kg/分までとされている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "低用量（2 μg/kg/分未満）では主にD1受容体が刺激され、腎・腸間膜・冠動脈の血管拡張が起こるが、腎保護効果があるとはされていない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "中用量（5〜10 μg/kg/分）では主にβ1受容体が刺激され、心拍数と心収縮力が増加して心拍出量が増加する。本問の5 μg/kg/分は中用量の下限にあたり、強心作用を期待する用量である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "高用量（10 μg/kg/分超）ではα1受容体刺激が主体となり、末梢血管収縮による血圧上昇が起こる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "dopamine_infusion_formula_units",
+      "title": "計算式と単位換算",
+      "statements": [
+        {
+          "id": "C10",
+          "text": "注入速度は次の式で求める：注入速度（mL/時）＝［投与量（μg/kg/分）×体重（kg）×60（分/時）］÷濃度（μg/mL）。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "FDA添付文書の計算例では、体重60 kgに2 mcg/kg/分を濃度1,600 mcg/mLで投与すると4.5 mL/時、体重70 kgに5 mcg/kg/分を濃度3,200 mcg/mLで投与すると6.56 mL/時になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "濃度は薬液量を体積で割って求め、100 mg/100 mLは1 mg/mL、すなわち1,000 μg/mLである。mgをμgに換算するには1,000を掛ける。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "分単位の投与量を時間単位に換算するには60を掛け、60を掛け忘れると注入速度は60分の1の値になる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "濃度をmg/mLのまま式に代入すると、μg/mLで代入した場合の1,000倍の誤った注入速度が得られるため、単位の統一が必須である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "添付文書の投与量表では、200 mgバッグ（200 mg/200 mL）の場合、体重60 kgで投与量5 μg/kg/分の注入速度は18.0 mL/時、体重70 kgでは21.0 mL/時と示されている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "dopamine_infusion_exam_solution",
+      "title": "本問の計算",
+      "statements": [
+        {
+          "id": "C16",
+          "text": "本問では投与量5 μg/kg/分に体重65 kgを掛け、1分間あたりの投与量は325 μg/分となる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "325 μg/分に60分を掛けると1時間あたり19,500 μg/時、すなわち19.5 mg/時となる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "本問の注射薬100 mg/100 mLの濃度は1 mg/mL（1,000 μg/mL）である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "19.5 mg/時を濃度1 mg/mLで割ると注入速度は19.5 mL/時となり、添付文書の投与量表で体重60 kgの18.0 mL/時と体重70 kgの21.0 mL/時の間に入ることとも一致する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "問題文は小数第2位以下が得られた場合は小数第2位を四捨五入すると指定しているが、本問の計算結果19.5 mL/時は小数第1位までで割り切れるため、四捨五入は不要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "本問の解答欄は①②.③ mL/時間であり、19.5 mL/時が入る。なお、入力ファイルに公式正答の記載はなく [?]、19.5 mL/時は上記の計算から導かれる値である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "dopamine_infusion_administration_safety",
+      "title": "投与方法と注意",
+      "statements": [
+        {
+          "id": "C22",
+          "text": "日本の添付文書では、必要に応じ微量投与可能な輸液ポンプの使用も考慮することとされている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "FDA添付文書では、ドパミンを太い静脈に輸液ポンプを用いて投与し、集中治療環境での使用が望ましいとされている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "血管外へ漏出すると注射部位を中心に硬結や壊死を起こすことがあるため、できるだけ太い静脈を確保し、投与部位を観察する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "ドパミンの中止は急に行うと著しい血圧低下を招くおそれがあるため、輸液で血液量を補いながら徐々に減量する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "投与量は患者の血圧、脈拍数および尿量により適宜増減し、大量投与時に脈拍数の増加や尿量増加がみられない場合は減量または中止を検討する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "dopamine_infusion_comparison_inotropes",
+      "title": "他の強心薬・昇圧薬との比較",
+      "statements": [
+        {
+          "id": "C27",
+          "text": "急性心不全患者への強心薬のルーチン使用は推奨されず、低心拍出と末梢低灌流の所見がある場合に短期間の治療として考慮される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "ショックにおけるドパミンとノルアドレナリンの比較では、28日死亡率は同等であったが、ドパミン群で不整脈の有害事象が多く、心原性ショックのサブグループでは死亡率が高かった。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "心原性ショックでは昇圧薬としてドパミンよりノルアドレナリンが好まれることが多く、ドパミンは不整脈のリスクが高い点に注意が必要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "急性心不全の強心薬にはβ作動薬（ドブタミン、ドパミンなど）、ホスホジエステラーゼIII阻害薬、レボシメンダンがあり、ドパミンはその一つに位置づけられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "正答は19.5 mL/時である。325 μg/分に60を掛け忘れると0.325 mg/分をそのまま注入速度とした0.33 mL/時となり、正答の約60分の1になる。分単位の投与量を時間単位に直す60の掛け算が計算の要点である。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "19.5 mL/時 vs 0.33 mL/時（分→時間の換算忘れ）"
+    },
+    {
+      "points": "19,500 μg/時を濃度1,000 μg/mLで割ると19.5 mL/時になる。μgからmgへの換算（1,000で割る）を忘れ、100 mg/100 mLを100 μg/mLと誤読して割ると195 mL/時となり、正答の10倍になる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "19.5 mL/時 vs 195 mL/時（μg→mg換算忘れ）"
+    },
+    {
+      "points": "100 mg/100 mLの濃度は1 mg/mLである。これを0.5 mg/mL（100 mgを200 mLで希釈したと誤認）と誤ると、19.5 mg/時を0.5で割って39.0 mL/時となり、正答の2倍になる。濃度の読み取りがそのまま答えに反映される。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "19.5 mL/時 vs 39.0 mL/時（濃度を半分に誤読）"
+    },
+    {
+      "points": "100 mg/100 mLは100 mgを100 mLで割るので1 mg/mL、すなわち1,000 μg/mLである。100 mg/100 mLを100 mg/mLと誤読すると濃度を100倍に誤り、注入速度は100分の1になる。分母の体積100 mLを見落とさないことが重要である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "100 mg/100 mL＝1 mg/mL vs 100 mg/mLと誤読"
+    },
+    {
+      "points": "200 mgバッグ（200 mg/200 mL、1 mg/mL）では体重60 kg・5 μg/kg/分で18.0 mL/時、70 kgで21.0 mL/時である。600 mgバッグ（600 mg/200 mL、3 mg/mL）では同じ投与量で60 kgが6.0 mL/時、70 kgが7.0 mL/時と3分の1になる。製剤の濃度が違えば同じ処方でも注入速度は変わる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC7"
+      ],
+      "topic": "200 mgバッグ vs 600 mgバッグ（濃度3倍で速度3分の1）"
+    },
+    {
+      "points": "低用量（2 μg/kg/分未満）では主にD1受容体が刺激され腎・腸間膜・冠動脈の血管拡張が起こる。中用量（5〜10 μg/kg/分）ではβ1受容体が主体で心拍数と心収縮力が増す。高用量（10 μg/kg/分超）ではα1受容体が主体で末梢血管収縮による血圧上昇が起こる。本問の5 μg/kg/分は中用量の下限で、強心作用を期待する用量である。",
+      "sourceIds": [
+        "SRC3",
+        "SRC5"
+      ],
+      "topic": "低用量D1 vs 中用量β1 vs 高用量α1"
+    },
+    {
+      "points": "日本の添付文書では通常1〜5 μg/kg/分で、病態に応じ20 μg/kg/分まで増量できる。米国FDA添付文書では開始用量2〜5 mcg/kg/分で、5〜10 mcg/kg/分ずつ増量し最大50 mcg/kg/分までとされている。本問の5 μg/kg/分は両方の範囲に含まれる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "日本の通常量1〜5 vs FDA開始量2〜5（最大50）"
+    },
+    {
+      "points": "ドパミンは用量依存性にD1・β1・α1受容体を刺激するカテコールアミンで、心原性ショックの強心薬の一つである。ドブタミンはβ1受容体への作用が主体の強心薬で、急性心不全の強心薬としてドパミンと並んで挙げられる。強心薬のルーチン使用は推奨されず、低心拍出と末梢低灌流がある場合に短期間の治療として考慮される。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "ドパミン vs ドブタミン"
+    },
+    {
+      "points": "ショックにおけるドパミンとノルアドレナリンの比較では、28日死亡率は同等であったが、ドパミン群で不整脈の有害事象が多く、心原性ショックのサブグループでは死亡率が高かった。心原性ショックでは昇圧薬としてドパミンよりノルアドレナリンが好まれる。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "ドパミン vs ノルアドレナリン（不整脈・死亡率）"
+    },
+    {
+      "points": "添付文書の投与量表は滴/分とmL/時の両方を示すが、本問は微量輸液ポンプに設定する注入速度をmL/時で問うている。自然落下の滴下速度ではなく、ポンプ設定値としてのmL/時で答える。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "微量輸液ポンプのmL/時 vs 滴下速度の滴/分"
+    },
+    {
+      "points": "ドパミンの作用発現は静脈内投与後5分以内で、血漿半減期は約2分、作用持続時間は10分未満である。そのため単回静注では効果が続かず、血中濃度を維持するために持続静脈内投与が必要である。",
+      "sourceIds": [
+        "SRC3",
+        "SRC5"
+      ],
+      "topic": "持続静注 vs 単回静注（半減期約2分）"
+    },
+    {
+      "points": "ドパミンの中止は急に行うと著しい血圧低下を招くおそれがあるため、輸液で血液量を補いながら徐々に減量する。急な中止と漸減では中止後の血圧の推移が異なる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "漸減中止 vs 急な中止"
+    },
+    {
+      "points": "ドパミンは太い静脈に輸液ポンプを用いて投与することが望ましい。血管外へ漏出すると注射部位を中心に硬結や壊死を起こすことがあるため、細い静脈への投与や漏出の見逃しは避ける。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "太い静脈への投与 vs 血管外漏出"
+    },
+    {
+      "points": "本問の解法は、5 μg/kg/分×65 kg＝325 μg/分、×60分＝19,500 μg/時＝19.5 mg/時、濃度1 mg/mLで割って19.5 mL/時である。0.33 mL/時は60の掛け忘れ、195 mL/時はμg→mg換算忘れ、39.0 mL/時は濃度を半分に誤読した値で、いずれも単位換算の誤りである。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC7"
+      ],
+      "topic": "本問の解法：正答19.5 mL/時 vs 誤答候補"
+    }
+  ],
+  "eraConsiderations": [
+    "第111回医師国家試験は2017年2月に実施された。2019年1月改訂の添付文書でも用法・用量は1〜5 μg/kg/分（病態に応じ20 μg/kg/分まで増量可）であり、用量範囲に変更はない。出題時点（2017年）の添付文書の文言そのものは未確認 [?]。",
+    "米国FDA添付文書の計算式と開始用量2〜5 mcg/kg/分は2025年8月改訂の現行ラベルに基づくもので、出題時点の米国の用量範囲とは異なる可能性がある [?]。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "医療用医薬品：ドパミン塩酸塩（ドパミン塩酸塩点滴静注液200mgバッグ「NIG」他）",
+      "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00070009",
+      "publisher": "KEGG MEDICUS（日医工岐阜工場／日医工）",
+      "kind": "primary",
+      "points": "ドパミン塩酸塩点滴静注液200mgバッグ「NIG」添付文書（2026年3月改訂第3版）：効能は急性循環不全（心原性ショック、出血性ショック）、用法は通常1〜5μg/kg/分で20μg/kgまで増量可、14.2.3で血管外漏出時の硬結・壊死と太い静脈の確保、14.2.4で微量投与可能な輸液ポンプの使用、投与量表で200mgバッグは60kg・5μg/kg/分で18.0 mL/時、70kgで21.0 mL/時、600mgバッグは同条件で6.0・7.0 mL/時、投与量は血圧・脈拍数・尿量により適宜増減"
+    },
+    {
+      "id": "SRC2",
+      "title": "DOPAMINE HYDROCHLORIDE IN DEXTROSE injection, solution",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=08f23f6e-150d-45ea-098e-f2edf64c21a1&version=20",
+      "publisher": "DailyMed（米国国立医学図書館）",
+      "kind": "primary",
+      "points": "米国FDA承認ラベル（Hospira、2025年8月改訂）：適応は分布性ショックまたは心拍出量低下によるショックでの血行動態改善、開始用量2〜5 mcg/kg/分、5〜10 mcg/kg/分ずつ増量し最大50 mcg/kg/分、注入速度の公式（用量×体重×60÷濃度）と計算例（60kg・2mcg/kg/分・1,600mcg/mL＝4.5 mL/時、70kg・5mcg/kg/分・3,200mcg/mL＝6.56 mL/時）、太い静脈＋輸液ポンプ＋集中治療環境、血管外漏出による壊死、中止時の漸減、アルカリ性薬剤との配合禁忌"
+    },
+    {
+      "id": "SRC3",
+      "title": "Dopamine",
+      "url": "https://www.statpearls.com/articlelibrary/viewarticle/20657/",
+      "publisher": "StatPearls",
+      "kind": "reference",
+      "points": "用量依存性作用：低用量（2 mcg/kg/分未満）でD1受容体が主体だが腎保護効果なし、中用量（5〜10 mcg/kg/分）でβ1受容体が主体となり心拍数・心収縮力が増加して心拍出量が増加、高用量（10 mcg/kg/分超）でα1受容体刺激により末梢血管収縮。開始用量はFDAラベルで2〜5 mcg/kg/分。作用発現は静脈内投与後5分以内、血漿半減期は約2分、作用持続時間は10分未満"
+    },
+    {
+      "id": "SRC4",
+      "title": "Dopamine and Dextrose: Package Insert / Prescribing Info",
+      "url": "https://www.drugs.com/pro/dopamine-and-dextrose.html",
+      "publisher": "Drugs.com（FDAラベル転載）",
+      "kind": "primary",
+      "points": "米国FDA承認ラベルの全文転載：開始用量2〜5 mcg/kg/分、最大50 mcg/kg/分、注入速度の公式と計算例（60kg・2mcg/kg/分・1,600mcg/mL＝4.5 mL/時、70kg・5mcg/kg/分・3,200mcg/mL＝6.56 mL/時）、太い静脈への輸液ポンプ投与、血管外漏出時のフェントラミンによる処置、急な中止による血圧低下と漸減、過量投与時の対応"
+    },
+    {
+      "id": "SRC5",
+      "title": "dopamine",
+      "url": "https://tmedweb.tulane.edu/pharmwiki/doku.php/dopamine",
+      "publisher": "Tulane University School of Medicine（Pharmwiki）",
+      "kind": "reference",
+      "points": "用量依存性作用の図表：低用量（1〜3 μg/kg/分）でD1受容体による腎・内臓血管拡張、中用量（3〜10 μg/kg/分）でβ1受容体による心拍数・心収縮力の増加、高用量（10 μg/kg/分超）でα1受容体による全身血管収縮。心原性ショックではノルアドレナリンと比べて有害事象が多い（DeBackerら2010）。作用発現は5分以内、血漿半減期は約2分、作用持続時間は10分未満"
+    },
+    {
+      "id": "SRC6",
+      "title": "Inotropes in acute heart failure",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/cce2.59",
+      "publisher": "Continuing Cardiology Education（Wiley）",
+      "kind": "review",
+      "points": "急性心不全における強心薬の総説：従来の強心薬はβ作動薬（ドブタミン、ドパミン、エピネフリン、ノルエピネフリン）、ホスホジエステラーゼIII阻害薬（ミルリノン）、レボシメンダンの3群。ルーチン使用は推奨されず、低心拍出と末梢低灌流の所見がある場合に短期間の治療として考慮される。SOAP II試験ではノルアドレナリンとドパミンの28日死亡率は同等だが、ドパミンで不整脈が多く心原性ショックのサブグループで死亡率が高い"
+    },
+    {
+      "id": "SRC7",
+      "title": "医療用医薬品：ドパミン塩酸塩（ドパミン塩酸塩点滴静注液200mgキット「KCC」他）",
+      "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00068966",
+      "publisher": "KEGG MEDICUS（ネオクリティケア製薬）",
+      "kind": "primary",
+      "points": "ドパミン塩酸塩点滴静注液200mgキット「KCC」添付文書（2023年6月改訂第2版）：用法は通常1〜5μg/kg/分で20μg/kgまで増量可、投与量表で200mgキットは体重10kg・5μg/kg/分で3.0 mL/時、20kgで6.0 mL/時など200mgバッグと同一の濃度（1 mg/mL）に対応する値を示す"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

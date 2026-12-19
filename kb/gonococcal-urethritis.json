@@ -1,0 +1,554 @@
+{
+  "conceptId": "gonococcal-urethritis",
+  "nameJa": "淋菌性尿道炎",
+  "nameEn": "Gonococcal urethritis",
+  "questionIds": [
+    "medical-119-A-042",
+    "medical-120-A-024"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・病原体",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "淋菌性尿道炎は、淋菌 Neisseria gonorrhoeae が男性の尿道粘膜に感染して起こる性感染症である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "淋菌はグラム陰性双球菌で、腎臓形の菌がくぼんだ面で対になって存在し、膿汁中の好中球内に認められることが多い。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "淋菌は乾燥・温度変化・日光・消毒剤に弱く、体外では数時間で感染性を失うため、性交や性交類似行為以外で感染することはまれである。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "感染は粘膜と分泌物の接触で起こり、腟性交だけでなくオーラルセックスやアナルセックスでも感染する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態生理",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "淋菌は尿道・子宮頸管・咽頭・直腸・結膜などの粘膜に感染し、化膿性炎症を起こす。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "未治療では淋菌が管内性に上行し、男性では精巣上体炎、女性では骨盤内炎症性疾患を生じることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "淋菌感染症は終生免疫を与えず、治療後に再感染することがある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "淋菌感染によりHIVの感染が容易になることが疫学的研究で報告されている。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "疫学・届出",
+      "statements": [
+        {
+          "id": "C9",
+          "text": "日本では淋菌感染症の報告は20歳代の年齢層に最も多い。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "淋菌感染症は感染症法上の五類感染症で、性感染症定点による定点把握対象疾患であり、指定届出機関が月ごとに保健所へ届け出る。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "米国では淋菌感染症は2番目に多く報告される細菌性性感染症で、年間約157万件の新規感染が推定されている。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症状",
+      "statements": [
+        {
+          "id": "C12",
+          "text": "男性の潜伏期は一般に2〜7日程度で、その後、排尿痛と膿性の尿道分泌物が出現する。資料により2〜9日まで幅があるとされる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "尿道分泌物は多量・黄白色〜黄色の膿性で、淋菌性尿道炎に特徴的である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "男性でも症状が典型的でなく、粘液性の分泌物のみであったり無症状に経過したりすることがある。女性では症状が軽く、自覚されないまま経過することが多い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "咽頭感染や直腸感染は多くの場合無症状であるが、感染源となりうる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "進行すると尿道狭窄や精巣上体炎を起こし、不妊症の原因となることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断",
+      "statements": [
+        {
+          "id": "C17",
+          "text": "確定診断は淋菌の検出による。男性有症状例では尿道分泌物のグラム染色で好中球内のグラム陰性双球菌を認めれば診断的価値が高く、感度は95%を超え、特異度は99%を超える。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "グラム染色が陰性でも感染を否定できず、特に無症状例では感度が低い。子宮頸管・咽頭・直腸検体のグラム染色は感度が低く推奨されない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "核酸増幅検査は感度・特異度が高く、確定診断に用いられる。男性では初尿、女性では腟スワブが最適な検体である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "咽頭・直腸の感染を診断するには曝露部位からの検体採取が必要で、性器のみの検査では見逃される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "培養は薬剤感受性検査に必須であり、治療失敗が疑われる場合は培養と感受性検査を行う。核酸増幅検査では感受性は分からない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "男性淋菌性尿道炎では尿道分泌物や尿沈渣中の白血球数が診断と治療効果判定の客観的指標となる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C23",
+          "text": "日本のガイドラインにおける淋菌性尿道炎・子宮頸管炎の第一選択は、セフトリアキソン静注単回投与である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "米国CDC 2021年ガイドラインでは、150kg未満はセフトリアキソン500mg筋注単回、150kg以上は1g筋注単回が推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "WHOの2024年更新推奨では、成人・青年の性器・直腸・咽頭淋菌感染症にセフトリアキソン1g筋注単回が提案されている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "ニューキノロン系抗菌薬は日本で耐性率が80%を超え、淋菌感染症の第一選択薬ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "クラミジア感染が除外されていない場合は、ドキシサイクリン100mgを1日2回7日間併用してクラミジアも治療する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "淋菌感染症ではクラミジアとの混合感染が多く、クラミジア検査は必須である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "セファロスポリンアレルギーがある場合の代替は、ゲンタマイシン240mg筋注単回とアジスロマイシン2g経口単回の併用である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "治療後は7日間は性的接触を避け、パートナーの治療が完了するまで待つ。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "咽頭淋菌感染症では治療7〜14日後に培養または核酸増幅検査による治癒確認検査を行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "治療を受けた者はパートナーの治療の有無にかかわらず3か月後に再検査を受けることが推奨される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prognosis",
+      "title": "予後・合併症",
+      "statements": [
+        {
+          "id": "C33",
+          "text": "未治療の女性では骨盤内炎症性疾患を介して卵管不妊や子宮外妊娠、慢性骨盤痛の原因となる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C34",
+          "text": "播種性淋菌感染症では菌血症から関節炎などを起こし、まれに心膜炎や髄膜炎に至ることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C35",
+          "text": "新生児では産道感染により淋菌性結膜炎を起こすことがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "淋菌性は潜伏期2〜7日で多量の膿性分泌物と強い排尿痛が特徴的である。両者は混合感染が多く、症状だけでは鑑別できないため両方の検査が必須である。クラミジア性は分泌物が少量で症状が軽いとされるが[?]、本KBの出典範囲では一次確認できていない。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "淋菌性尿道炎とクラミジア性尿道炎"
+    },
+    {
+      "points": "同じナイセリア属のグラム陰性双球菌でDNA相同性は70%だが、淋菌は尿路性器感染症を起こし、髄膜炎菌は上気道感染の後に髄膜炎など中枢神経系感染症を起こす。確実な診断には鏡検だけでなく培養と同定検査が必要である。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "淋菌と髄膜炎菌"
+    },
+    {
+      "points": "男性は排尿痛と膿性分泌物がはっきり出やすいが、女性は無症状のまま経過することが多く、進行してから気づかれることがある。女性では子宮頸管炎が主だが尿道炎を併発することも少なくない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3",
+        "SRC4"
+      ],
+      "topic": "男性と女性の症状"
+    },
+    {
+      "points": "性器感染は症状が出やすいが、咽頭・直腸感染は多くが無症状で、咽頭感染は治療が難しく耐性化の温床となりうる。性器の淋菌感染症を診断したら可能な限り咽頭などの感染の有無も検索するべきである。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "性器感染と咽頭・直腸感染"
+    },
+    {
+      "points": "男性有症状例の尿道分泌物グラム染色は感度95%超・特異度99%超で診断的だが、陰性でも感染を否定できず、女性・咽頭・直腸では感度が低いため核酸増幅検査が確定診断の中心となる。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "グラム染色と核酸増幅検査"
+    },
+    {
+      "points": "核酸増幅検査は感度が高く尿やスワブで実施できるが感受性は分からず、培養は感受性検査に必須で治療失敗時には培養が必要である。淋菌は死滅しやすいため培養検体は採取後直ちに培地に接種する。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "核酸増幅検査と培養"
+    },
+    {
+      "points": "セフトリアキソンが第一選択であるのに対し、ニューキノロン系は日本で耐性率80%超のため第一選択ではなく、米国CDCも2007年にフルオロキノロン耐性出現のため推奨を中止した。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC8"
+      ],
+      "topic": "セフトリアキソンとニューキノロン系抗菌薬"
+    },
+    {
+      "points": "両者とも尿道・子宮頸管感染に有効だが、スペクチノマイシンは咽頭感染への効果が乏しく、咽頭感染にはセフトリアキソン単回投与が勧められる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "セフトリアキソンとスペクチノマイシン"
+    },
+    {
+      "points": "日本はセフトリアキソン静注単回、米国CDCは500mg筋注単回（150kg以上は1g）、WHO 2024年更新は1g筋注単回と、用量・投与経路がガイドラインにより異なる。いずれも単回投与のセフトリアキソンが第一選択である点は共通する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC6"
+      ],
+      "topic": "日本のガイドラインと米国CDC・WHOの用量"
+    },
+    {
+      "points": "淋菌性精巣上体炎は尿道炎から管内性に上行して起こり、はじめは片側性だが治療されなければ両側性となり無精子症を生じる場合がある。尿路由来の腸内細菌による精巣上体炎と機序が異なるとされるが[?]、本KBの出典では一次確認できていない。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "淋菌性精巣上体炎とその他の精巣上体炎"
+    },
+    {
+      "points": "局所感染は尿道炎・子宮頸管炎など粘膜に限局するが、播種性感染では菌血症から関節炎などを起こし、まれに心膜炎や髄膜炎に至る。播種性感染は無症候性感染からも起こりうる。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "局所感染と播種性淋菌感染症"
+    },
+    {
+      "points": "男性は尿道炎が主で症状が明らかだが、女性は子宮頸管炎が主で無症状が多く、女性では子宮頸管炎だけでなく尿道炎を併発することも少なくない。子宮頸管炎のグラム染色は常在菌のため正診率が低い。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "淋菌性尿道炎と淋菌性子宮頸管炎"
+    },
+    {
+      "points": "咽頭感染では治療7〜14日後に治癒確認検査を行うが、性器・直腸の単純感染では治癒確認は不要で、代わりに治療3か月後の再検査が推奨される。治癒確認の核酸増幅検査は治療7日以内の実施では偽陽性が増える。",
+      "sourceIds": [
+        "SRC2",
+        "SRC9"
+      ],
+      "topic": "治癒確認検査と3か月後再検査"
+    },
+    {
+      "points": "パートナーを治療しないと再感染（ピンポン感染）を繰り返すため、発症前60日以内の性パートナーは評価・検査・推定治療の対象となる。治療失敗様の経過の多くは実際にはパートナー未治療による再感染である。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "パートナー治療ありとなし"
+    },
+    {
+      "points": "症状が3〜5日で改善しない場合や、治療後72時間超の培養陽性・7日超の核酸増幅検査陽性は治療失敗を疑い、培養と感受性検査を行う。疑わしい場合は感染症専門医への相談と24時間以内の保健所経由での報告が求められる。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "治療成功と治療失敗"
+    }
+  ],
+  "eraConsiderations": [
+    "日本性感染症学会ガイドラインは2008年版（本KBの一次出典PDF）と2020年版があり、2020年版ではセフトリアキソン1g静注単回が第一選択とされる。2020年版は書籍のため一次ページURLを確認できておらず、1gという用量は二次情報によるものである[?]。",
+    "米国CDCは2015年までセフトリアキソン＋アジスロマイシンの併用療法を推奨していたが、2020年改訂でセフトリアキソン500mg筋注単独療法へ変更した（アジスロマイシン耐性の増加とマイクロバイオームへの懸念が背景）。",
+    "米国CDCは2007年にフルオロキノロン耐性淋菌の出現のため、淋菌治療におけるフルオロキノロン系の推奨を中止した。",
+    "WHOは2016年にはセフトリアキソン250mg＋アジスロマイシン1gの併用を推奨していたが、2024年更新でセフトリアキソン1g筋注単独へ変更した。",
+    "国立健康危機管理研究機構の淋菌感染症（詳細版）ページの治療欄は古い情報を含み、セフトリアキソンが保険適用外と記載されているため、治療用量は現行ガイドラインで確認する必要がある。",
+    "感染症法上の位置づけ（五類・性感染症定点による定点把握）は変わっていないが、指定届出機関数や届出様式は改定されうる。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "性感染症 診断・治療ガイドライン 第2部 淋菌感染症",
+      "url": "https://jssti.jp/pdf/guideline2008/02.pdf",
+      "publisher": "日本性感染症学会",
+      "kind": "guideline",
+      "points": "淋菌感染症の病態・症状・診断・治療。セフトリアキソン静注単回投与が第一選択、スペクチノマイシンとセフォジジムが保険適用のある有効薬、クラミジア合併と検査必須、咽頭感染への注意、精巣上体炎・骨盤内炎症性疾患・播種性感染・新生児結膜炎、ニューキノロン耐性の高さ。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Sexually Transmitted Infections Treatment Guidelines, 2021: Gonococcal Infections Among Adolescents and Adults",
+      "url": "https://www.cdc.gov/std/treatment-guidelines/gonorrhea-adults.htm",
+      "publisher": "米国疾病予防管理センター（CDC）",
+      "kind": "guideline",
+      "points": "グラム染色と核酸増幅検査の診断性能、セフトリアキソン500mg筋注単回（150kg以上は1g）、クラミジア併用治療、代替療法、パートナー管理（60日以内）、治療後7日間の禁欲、咽頭感染の治癒確認7〜14日、3か月後再検査、治療失敗の基準、フルオロキノロン推奨中止の経緯。"
+    },
+    {
+      "id": "SRC3",
+      "title": "淋菌感染症（詳細版）",
+      "url": "https://id-info.jihs.go.jp/infectious-diseases/gonorrhoea/detail/index.html",
+      "publisher": "国立健康危機管理研究機構 感染症情報提供サイト",
+      "kind": "official",
+      "points": "病原体の性状（グラム陰性双球菌、体外で数時間で感染性を失う）、潜伏期2〜9日、男女の症状、再感染、HIV感染の容易化、五類・定点把握（月ごと届出）、培養法、血清診断は有用でないこと。"
+    },
+    {
+      "id": "SRC4",
+      "title": "淋菌感染症｜東京都性感染症ナビ",
+      "url": "https://www.hokeniryo1.metro.tokyo.lg.jp/seikansensho/knowledge/gonococcal/index.html",
+      "publisher": "東京都保健医療局",
+      "kind": "official",
+      "points": "潜伏期2〜7日、男女の症状、咽頭・直腸感染の無症状性、尿道狭窄・精巣上体炎・不妊への進行、性器感染者の10〜30%に咽頭感染の報告。"
+    },
+    {
+      "id": "SRC5",
+      "title": "感染症の予防及び感染症の患者に対する医療に関する法律",
+      "url": "https://laws.e-gov.go.jp/law/410AC0000000114",
+      "publisher": "e-Gov法令検索",
+      "kind": "law",
+      "points": "五類感染症の定義と届出制度の根拠となる法律本文。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Updated recommendations for the treatment of Neisseria gonorrhoeae, Chlamydia trachomatis and Treponema pallidum (syphilis), and new recommendations on syphilis testing and partner services",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK605896/",
+      "publisher": "世界保健機関（WHO）",
+      "kind": "guideline",
+      "points": "2024年更新の淋菌治療推奨。成人・青年の性器・直腸・咽頭淋菌感染症にセフトリアキソン1g筋注単回を提案。セフィキシム800mg経口、スペクチノマイシン・ゲンタマイシン＋アジスロマイシンの代替案。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Management of Neisseria gonorrhoeae in the United States: Summary of Evidence From the Development of the 2020 Gonorrhea Treatment Recommendations and the 2021 CDC STI Treatment Guidelines",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35416971/",
+      "publisher": "Clinical Infectious Diseases",
+      "kind": "review",
+      "points": "2020年CDC淋菌治療改訂と2021年STI治療ガイドラインの根拠整理。セフトリアキソン500mg筋注単独療法への移行とその理由。"
+    },
+    {
+      "id": "SRC8",
+      "title": "生殖器および咽頭より検出したNeisseria gonorrhoeae（淋菌）の細菌学的および疫学的検討",
+      "url": "https://toho.repo.nii.ac.jp/record/2001212/files/85647735.pdf",
+      "publisher": "東邦大学",
+      "kind": "primary",
+      "points": "日本の淋菌の薬剤耐性データ。ニューキノロン耐性株は80%超、シプロフロキサシン耐性84.4%・レボフロキサシン耐性84.4%（札幌市の調査）など。日本性感染症学会ガイドラインで推奨される治療薬はセフトリアキソン・セフォジジム・スペクチノマイシンの3剤のみとされる背景。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Antibiotic-Resistant Gonorrhea (ARGC) Quicksheet",
+      "url": "https://www.cdph.ca.gov/Programs/CID/DCDC/CDPH%20Document%20Library/ARGC-Quicksheet.pdf",
+      "publisher": "California Department of Public Health",
+      "kind": "official",
+      "points": "治癒確認検査の時期（培養は治療72時間以降、尿路・性器の核酸増幅検査は7日以降、咽頭の核酸増幅検査は14日超）、パートナー60日以内への対応、迅速対応療法（EPT）のセフィキシム800mg。"
+    },
+    {
+      "id": "SRC10",
+      "title": "感染症の予防及び感染症の患者に対する医療に関する法律施行規則",
+      "url": "https://laws.e-gov.go.jp/law/410M50000100099",
+      "publisher": "e-Gov法令検索",
+      "kind": "law",
+      "points": "淋菌感染症が五類感染症として定められ、性感染症定点による定点把握対象であることの根拠。"
+    }
+  ],
+  "researchedBy": "Muse survey (wave41)",
+  "researchedAt": "",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

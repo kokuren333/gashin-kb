@@ -1,0 +1,511 @@
+{
+  "conceptId": "glomerular-filtration-rate-measurement",
+  "nameJa": "糸球体濾過量の測定と評価",
+  "nameEn": "Glomerular Filtration Rate Measurement",
+  "questionIds": [
+    "medical-117-B-023"
+  ],
+  "sections": [
+    {
+      "type": "definition_diagnosis",
+      "title": "定義・GFRの概念",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "GFRは単位時間に糸球体毛細血管からボーマン嚢へ濾過される血漿の量であり、腎機能の最も優れた総合指標とされる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "GFRは直接測定することはできず、濾過マーカーのクリアランスとして間接的に求める。クリアランスは、ある物質の尿中排泄速度をその血漿中濃度で割った値である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "理想的なGFRマーカーは、血漿中に一定速度で現れ、糸球体で自由濾過され、尿細管で再吸収も分泌もされず、腎外で排泄・代謝されない物質である。内因性マーカーでこの条件をすべて満たすものは存在しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "GFRは通常、標準的な体表面積1.73 m2で補正し、mL/min/1.73 m2の単位で表す。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "健常若年成人のGFRはおよそ120 mL/min/1.73 m2であり、慢性腎臓病の診断基準の一つは、eGFR 60 mL/min/1.73 m2未満が3か月以上持続することである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "etiology",
+      "title": "測定法・イヌリンクリアランス",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "イヌリンは自由濾過され、蛋白結合せず、再吸収・分泌・代謝されないため、イヌリンクリアランスはGFRと等しくなる。イヌリンクリアランスはGFR測定のゴールドスタンダードとされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "イヌリンクリアランスの測定は、イヌリンの持続静注と正確な timed urine collection を必要とし、侵襲的で時間がかかり高コストであるため、日常診療ではほとんど用いられない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "実測GFRの代替となる外因性マーカーとして、イオヘキソール、125I-イオタラメート、51Cr-EDTA、99mTc-DTPAなどのクリアランスが用いられる。イオヘキソールは非放射性で、血漿消失曲線から実測GFRを求められる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "イヌリンクリアランスの健常若年成人における平均値は、男性127 mL/min/1.73 m2、女性118 mL/min/1.73 m2程度とされ、標準偏差は約20 mL/min/1.73 m2である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical_features",
+      "title": "血清クレアチニンの特性",
+      "statements": [
+        {
+          "id": "C10",
+          "text": "クレアチニンは骨格筋のクレアチンおよびクレアチンリン酸の分解産物であり、その生成量は筋肉量に依存する。筋肉量の違いは血清クレアチニン値を通じてeGFRの誤差の原因となる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "血清クレアチニンとGFRの関係は逆相関かつ非線形であり、クレアチニン1 mg/dLが基準の患者では、クレアチニン2 mg/dLはGFRの約50%低下、4 mg/dLは約70〜85%低下に相当する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "GFRが約50%低下するまで血清クレアチニンは基準範囲を超えて上昇しないことがあり、軽度のGFR低下ではクレアチニン値は上昇しない。血清クレアチニン単独で腎機能の水準を評価してはならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "クレアチニンは糸球体で自由濾過されるが、尿細管からも分泌されるため、クレアチニンクリアランスは真のGFRを約10〜20%過大評価する。GFRが低下するほど分泌の割合は大きくなる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "laboratory_imaging",
+      "title": "eGFR推定式",
+      "statements": [
+        {
+          "id": "C14",
+          "text": "成人のeGFRは2021年CKD-EPIクレアチニン式で計算され、血清クレアチニン・年齢・性別を用いる。身長や体重は変数として用いない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "2021年CKD-EPI式は人種係数を含まないレースフリーの式であり、KDIGO 2024ガイドラインでも成人におけるeGFR報告の標準として推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "2021年CKD-EPIクレアチニン式は、eGFR＝142×min（Scr/κ、1）のα乗×max（Scr/κ、1）の−1.200乗×0.9938の年齢乗×1.012（女性の場合）で表される。ここでκは女性0.7・男性0.9、αは女性−0.241・男性−0.302である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "クレアチニンとシスタチンCを併用したeGFRcr-cysは、クレアチニン単独のeGFRより正確である。KDIGO 2024は、シスタチンCが利用可能な場合には併用式でGFR区分を評価することを推奨している。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "小児のeGFR推定には身長を用いるSchwartz式が用いられ、改訂版ではeGFR＝0.413×身長（cm）/血清クレアチニン（mg/dL）で計算される。成人のCKD-EPI式は小児には用いられない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "severity_prognosis",
+      "title": "加齢と筋肉量の影響",
+      "statements": [
+        {
+          "id": "C19",
+          "text": "健常成人でも加齢によりGFRは低下し、高血圧のない健常者では年0.37〜1.07 mL/min/1.73 m2の低下が正常な低下速度とされる。加齢によるGFR低下は健康な加齢の一部と考えられている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "20〜30歳以降、GFRは年約1.0 mL/min/1.73 m2ずつ低下する。80歳までに数十mL/min/1.73 m2の低下が生じるため、加齢によるGFR低下は80歳まで起こらないという考えは誤りである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "筋肉量が少ない場合、クレアチニン生成が減って血清クレアチニンが低くなるため、クレアチニンによるeGFRは実測GFRより高く出る。サルコペニアや悪液質ではCKDの見逃しにつながりうるため、シスタチンCの併用や実測GFRによる確認が推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "逆に筋肉量が多い場合、クレアチニン生成が増えて血清クレアチニンが高くなるため、eGFRは実測GFRより低く出て、腎機能が正常でもCKDがあるように見えることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC9"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "推定の限界と確認法",
+      "statements": [
+        {
+          "id": "C23",
+          "text": "クレアチニンによるeGFRが不正確になりうる場合（筋肉量の極端、サルコペニア、切断、肝硬変など）や、GFRの精密さが臨床判断に影響する場合には、シスタチンCの併用または実測GFRによる確認が推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "シスタチンCは全ての有核細胞から一定速度で産生され、自由濾過され、尿細管で分泌されず、筋肉量の影響をほとんど受けないため、クレアチニンが信頼できない場合の確認マーカーとして用いられる。ただし、甲状腺機能やステロイド、炎症の影響は受ける[?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "eGFRの推定式は、血清クレアチニンが定常状態であることを前提としている。急性腎障害のようにクレアチニンが急変している状況では推定式は無効であり、クレアチニンの推移と尿量で判断する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "トリメトプリムやシメチジンなど、クレアチニンの尿細管分泌を阻害する薬剤は、真のGFRを下げずに血清クレアチニンを上昇させうる。クレアチニンの上昇が薬剤による分泌阻害のためであれば、腎機能そのものは低下していない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "differential",
+      "title": "鑑別・混同しやすい概念",
+      "statements": [
+        {
+          "id": "C27",
+          "text": "eGFRは推定値であり、実測GFRとは異なる。実測GFRは外因性マーカーのクリアランスで求め、推定値より正確であるが、日常診療ではeGFRが標準的に用いられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "24時間蓄尿によるクレアチニンクリアランスの測定は、蓄尿のタイミングや完全性の誤差に影響される。KDOQIガイドラインは、 timed urine collection によるクレアチニンクリアランスの測定は推定式による評価を改善しないとしている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "Cockcroft-Gault式は体重・年齢・性別・血清クレアチニンからクレアチニンクリアランスをmL/minで推定する式であり、GFRそのものではなく、薬用量調節に用いられることが多い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "MDRD式は血清クレアチニン・年齢・性別・人種を用いる旧来の推定式であり、現在は人種係数を含まない2021年CKD-EPI式に置き換えられている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "イヌリンクリアランスは自由濾過・非分泌・非再吸収・非代謝という理想的マーカーの条件を満たし、GFR測定のゴールドスタンダードである。クレアチニンクリアランスは尿細管分泌のため真のGFRを約10〜20%過大評価し、24時間蓄尿の不完全さにも影響される。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5"
+      ],
+      "topic": "イヌリンクリアランス vs クレアチニンクリアランス"
+    },
+    {
+      "points": "eGFRは血清マーカーと推定式から算出する推定値であり、実測GFRは外因性マーカーのクリアランスで直接求める測定値である。実測GFRのほうが正確だが手間がかかるため、日常診療ではeGFRが用いられ、精密さが求められる場面でのみ実測GFRが用いられる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "eGFR vs 実測GFR"
+    },
+    {
+      "points": "クレアチニンは筋肉量・食事・尿細管分泌の影響を受ける。シスタチンCは全ての有核細胞から一定速度で産生され、筋肉量の影響をほとんど受けないため、クレアチニンが信頼できない場合の確認マーカーとなる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "血清クレアチニン vs シスタチンC"
+    },
+    {
+      "points": "MDRD式は血清クレアチニン・年齢・性別・人種を用いる旧式であり、現在は人種係数を含まない2021年CKD-EPI式に置き換えられている。CKD-EPI式は多民族集団でのバイアスが小さく、KDIGO 2024でも推奨される。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4",
+        "SRC7"
+      ],
+      "topic": "CKD-EPI 2021式 vs MDRD式"
+    },
+    {
+      "points": "成人のCKD-EPI式は血清クレアチニン・年齢・性別から計算し、身長も体重も用いない。小児のSchwartz式は身長と血清クレアチニンを用いる。身長を使うのは小児の式であり、成人の式と混同してはならない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC5",
+        "SRC8",
+        "SRC10"
+      ],
+      "topic": "成人CKD-EPI式 vs 小児Schwartz式"
+    },
+    {
+      "points": "血清クレアチニンとGFRの関係は双曲線状であり、GFRが約50%低下するまでクレアチニンは基準範囲を超えて上昇しないことがある。軽度のGFR低下でクレアチニンが上昇するとは限らず、正常クレアチニンは軽度腎機能低下を除外しない。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5"
+      ],
+      "topic": "軽度GFR低下 vs 血清クレアチニン上昇"
+    },
+    {
+      "points": "筋肉量が少ないとクレアチニン生成が減り、eGFRは実測GFRより高く出る。筋肉量が多いとクレアチニン生成が増え、eGFRは実測GFRより低く出る。誤差の方向は筋肉量の多寡で逆になる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC9"
+      ],
+      "topic": "筋肉量が少ない場合 vs 筋肉量が多い場合のeGFR誤差"
+    },
+    {
+      "points": "健常者でも加齢によりGFRは年0.37〜1.07 mL/min/1.73 m2ずつ低下し、80歳までに大きく低下する。加齢による低下は生理的な経過であり、CKDの診断にはeGFR 60未満が3か月以上持続することや腎障害マーカーの存在もあわせて判断する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ],
+      "topic": "加齢によるGFR低下 vs CKD"
+    },
+    {
+      "points": "24時間蓄尿によるクレアチニンクリアランスは、蓄尿のタイミングや完全性に誤差が入りやすく、推定式より優れたGFR評価になるとは限らない。KDOQIガイドラインは、蓄尿によるクレアチニンクリアランスは推定式による評価を改善しないとしている。",
+      "sourceIds": [
+        "SRC5"
+      ],
+      "topic": "24時間蓄尿クレアチニンクリアランス vs eGFR推定式"
+    },
+    {
+      "points": "Cockcroft-Gault式は体重・年齢・性別・血清クレアチニンからクレアチニンクリアランスを推定する式で、単位はmL/minである。CKD-EPI式は体表面積1.73 m2で補正したeGFRをmL/min/1.73 m2で与える。薬用量調節ではCockcroft-Gault式が用いられることが多い。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "Cockcroft-Gault式 vs CKD-EPI式"
+    },
+    {
+      "points": "イヌリンは理想的マーカーだが、持続静注と timed urine collection が必要で日常診療には向かない。イオヘキソールは非放射性で血漿消失曲線から実測GFRを求められ、イオタラメートや51Cr-EDTA、99mTc-DTPAと並ぶ実測GFRの代替マーカーである。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5"
+      ],
+      "topic": "イヌリン vs イオヘキソールなどの実測マーカー"
+    },
+    {
+      "points": "eGFRcrはクレアチニンのみを用いる推定値で、筋肉量などの非GFR因子の影響を受ける。eGFRcr-cysはクレアチニンとシスタチンCを併用し、より正確で、KDIGO 2024はシスタチンCが利用可能な場合に併用式での評価を推奨している。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "eGFRcr vs eGFRcr-cys"
+    },
+    {
+      "points": "eGFRの推定式は血清クレアチニンが定常状態であることを前提とする。急性腎障害のようにクレアチニンが急変している状況では推定式は無効であり、クレアチニンの推移や尿量で判断する。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "定常状態 vs 急性腎障害でのeGFR"
+    },
+    {
+      "points": "血清クレアチニン値だけでは腎機能の水準を評価してはならず、年齢・性別を組み込んだ検証済みの推定式でeGFRを算出する。同じクレアチニン値でも年齢・性別・筋肉量により対応するGFRは大きく異なる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC5"
+      ],
+      "topic": "血清クレアチニン単独 vs 推定式による評価"
+    }
+  ],
+  "eraConsiderations": [
+    "2021年に人種係数を含まないCKD-EPI式が発表され、NKF・ASNの推奨により各国の検査室で標準となった。第117回（2023年）出題時点ではすでに2021年式が標準であった。",
+    "KDIGO 2024ガイドラインは、クレアチニンによるeGFRが不正確になりうる場合や臨床判断に精密さが求められる場合に、クレアチニンとシスタチンCの併用式を用いることを推奨している。",
+    "日本のeGFR報告では日本腎臓学会の日本人向け推定式も用いられるが、いずれの成人用推定式も血清クレアチニン・年齢・性別を変数とし、身長を用いない点は共通である[?]。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease (Kidney Int 2024;105(4S):S117-S314)",
+      "url": "https://www.kidney-international.org/article/S0085-2538(23)00766-4/fulltext",
+      "publisher": "Kidney Disease: Improving Global Outcomes (KDIGO), Kidney International",
+      "kind": "guideline",
+      "points": "KDIGO 2024 CKDガイドライン全文。成人では2021年CKD-EPI式によるeGFRcrの報告、シスタチンCが利用可能な場合はeGFRcr-cysによるGFR区分の評価、eGFRcrが不正確になりうる場合（筋肉量の極端など）や臨床判断に精密さが求められる場合のeGFRcr-cys・実測GFRの使用、GFR区分G1〜G5とCKDの定義（eGFR 60未満が3か月以上持続）"
+    },
+    {
+      "id": "SRC2",
+      "title": "eGFR Equations for Adults",
+      "url": "https://www.niddk.nih.gov/research-funding/research-programs/kidney-clinical-research-epidemiology/laboratory/glomerular-filtration-rate-equations/adults",
+      "publisher": "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)",
+      "kind": "official",
+      "points": "NIDDKの成人向けeGFR式のページ。2021年CKD-EPIクレアチニン式は年齢・性別・血清クレアチニンを用いること、式の全文と定数、クレアチニン・シスタチンC併用式は年齢・性別・血清クレアチニン・血清シスタチンCを用いること、併用式のほうが正確であること"
+    },
+    {
+      "id": "SRC3",
+      "title": "CKD-EPI Creatinine Equation (2021)",
+      "url": "https://www.kidney.org/ckd-epi-creatinine-equation-2021",
+      "publisher": "National Kidney Foundation",
+      "kind": "society",
+      "points": "NKFのCKD-EPIクレアチニン式（2021）ページ。式は血清クレアチニン・年齢・性別からGFRを推定すること、身長・体重を必要としないこと、NKFが成人におけるGFR推定の推奨法としていること"
+    },
+    {
+      "id": "SRC4",
+      "title": "Creatinine Clearance (StatPearls)",
+      "url": "https://www.statpearls.com/point-of-care/20107",
+      "publisher": "StatPearls Publishing",
+      "kind": "review",
+      "points": "StatPearlsのクレアチニンクリアランス総説。GFR測定のゴールドスタンダードはイヌリンクリアランスであること、イヌリンが侵襲的・煩雑・高コストであること、クレアチニンは筋肉量に依存し尿細管分泌のためCrClはGFRを10〜20%過大評価すること、クレアチニン値とGFR低下率の対応（2 mg/dLで約50%低下）、小児のSchwartz式は身長を用いること、Cockcroft-Gault式・MDRD式の概要、シスタチンCは筋肉量に依存しないこと、推定式は定常状態を前提とすること、分泌阻害薬によるクレアチニン上昇"
+    },
+    {
+      "id": "SRC5",
+      "title": "KDOQI Clinical Practice Guidelines for Chronic Kidney Disease: Evaluation, Classification, and Stratification — Guideline 4. Estimation of GFR",
+      "url": "https://kidneyfoundation.cachefly.net/professionals/KDOQI/guidelines_ckd/p5_lab_g4.htm",
+      "publisher": "National Kidney Foundation (KDOQI)",
+      "kind": "guideline",
+      "points": "KDOQI CKDガイドライン第5部。GFRは直接測定できず理想的マーカーの条件、イヌリンクリアランスはゴールドスタンダードで健常若年成人の平均値は男性127・女性118 mL/min/1.73 m2、20〜30歳以降GFRは年約1.0 mL/min/1.73 m2ずつ低下すること、血清クレアチニン単独で腎機能を評価してはならないこと、 timed urine collection は推定式による評価を改善しないこと、小児ではSchwartz式を用いること"
+    },
+    {
+      "id": "SRC6",
+      "title": "Rate of decline in kidney function with age: a systematic review (BMJ Open 2024;14:e089783)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39609029/",
+      "publisher": "BMJ Open (PubMed)",
+      "kind": "primary",
+      "points": "健常者における加齢に伴う腎機能低下速度の系統的レビュー（BMJ Open 2024）。高血圧のない健常者では年0.37〜1.07 mL/min/1.73 m2の低下が正常な低下速度とされ、加齢によるGFR低下は健康な加齢の一部と考えられること"
+    },
+    {
+      "id": "SRC7",
+      "title": "New Creatinine- and Cystatin C-Based Equations to Estimate GFR without Race (N Engl J Med 2021;385:1737-1749)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34554658/",
+      "publisher": "New England Journal of Medicine (PubMed)",
+      "kind": "primary",
+      "points": "人種係数を含まない新しいクレアチニン・シスタチンCによるGFR推定式の開発と検証（NEJM 2021）。新しい式は年齢・性別・血清クレアチニン（およびシスタチンC）を用い、人種を用いないこと、クレアチニン・シスタチンC併用式が最も正確であること"
+    },
+    {
+      "id": "SRC8",
+      "title": "New equations to estimate GFR in children with CKD (Kidney Int 2009;75:1094-1102)",
+      "url": "https://www.ncbi.nlm.nih.gov/pubmed/19158356",
+      "publisher": "Kidney International (PubMed)",
+      "kind": "primary",
+      "points": "小児CKDにおけるGFR推定の新式（Schwartzら、Kidney Int 2009）。身長・血清クレアチニン・シスタチンC・BUN・性別を用いた式と、ベッドサイド式0.413×身長/血清クレアチニンを提示したこと"
+    },
+    {
+      "id": "SRC9",
+      "title": "How unmeasured muscle mass affects estimated GFR and diagnostic inaccuracy (eClinicalMedicine 2020;29:100636)",
+      "url": "https://www.thelancet.com/journals/eclinm/article/PIIS2589-5370(20)30406-5/fulltext",
+      "publisher": "The Lancet eClinicalMedicine (ScienceDirect)",
+      "kind": "primary",
+      "points": "筋肉量がeGFRの誤差に与える影響の検討（eClinicalMedicine 2020）。DEXAで測定した筋肉量とCKD-EPI eGFRの誤差が相関し、筋肉量10 kgあたりeGFRが約5.9 mL/min過小評価される方向に誤差が生じること、悪液質ではCKDステージ3の感度が68.4%と低いこと、筋肉質では特異度が低いこと"
+    },
+    {
+      "id": "SRC10",
+      "title": "Creatinine with Estimated Glomerular Filtration Rate (eGFR), Serum",
+      "url": "https://www.mayocliniclabs.com/test-catalog/Overview/48216",
+      "publisher": "Mayo Clinic Laboratories",
+      "kind": "review",
+      "points": "Mayo Clinic Laboratoriesの検査カタログ。患者の年齢と性別が必要であること、2021年CKD-EPI式を用いること、同式は体重や身長の変数を必要としないこと、CKD-EPI式が人種係数を含まないこと"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; 2026-12-19)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

@@ -1,0 +1,551 @@
+{
+  "conceptId": "drug-induced-hypersensitivity-syndrome",
+  "nameJa": "薬剤性過敏症症候群",
+  "nameEn": "Drug-induced hypersensitivity syndrome",
+  "questionIds": [
+    "medical-112-D-059"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・診断基準",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "薬剤性過敏症症候群は、高熱と臓器障害を伴う重症の薬疹であり、原因医薬品の中止後も遷延化する。多くの場合、発症後2〜3週間後にヒトヘルペスウイルス6の再活性化を生じる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "日本の薬剤性過敏症症候群の診断基準では、7つの主要所見、すなわち限られた医薬品投与後の遅発性に生じて急速に拡大する紅斑、原因医薬品中止後も2週間以上遷延すること、38℃以上の発熱、肝機能障害、血液学的異常、リンパ節腫脹、ヒトヘルペスウイルス6の再活性化の全てを満たすものを典型とし、1〜5の全てを満たすものを非典型とする。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "血液学的異常の項目は、白血球増多（11,000/mm3以上）、異型リンパ球の出現（5％以上）、好酸球増多（1,500/mm3以上）のうち1つ以上を満たすことで成立する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "肝機能障害の項目については、その他の重篤な臓器障害をもって代えることができる。腎障害、糖尿病、脳炎、肺炎、甲状腺炎、心筋炎などの多臓器障害が生じうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "薬剤性過敏症症候群は、海外では薬剤性過敏症症候群とほぼ同義のDRESS（drug reaction with eosinophilia and systemic symptoms）として知られ、遅発性のT細胞性薬物過敏反応による重症の皮膚有害反応である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical",
+      "title": "臨床像・経過",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "原因医薬品の服用後2〜6週間以内に発症することが多く、服用を中止した後も何週間も症状が続き、軽快するまで1か月以上を要することがしばしばある。数年間服用後に発症することもある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "皮疹は初期には紅斑丘疹型や多形紅斑型で、後に紅皮症に移行することがある。顔面の浮腫、口囲の紅色丘疹、膿疱、小水疱、鱗屑が特徴的であり、粘膜には発赤、点状紫斑、軽度のびらんが見られることがあるが、通常粘膜疹は伴わないか軽度である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "早期には紅斑に加え、発熱（38℃以上）、咽頭痛、全身倦怠感、食欲不振などの感冒様症状、リンパ節の腫れがみられる。全身のリンパ節腫脹、肝機能障害をはじめとする臓器障害、末梢白血球異常がみられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "血液検査では白血球増多、好酸球増多、異型リンパ球の出現、肝・腎機能障害の有無を確認する。初期には白血球減少をきたすこともある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "臨床症状の再燃がしばしばみられ、急性期の症状が軽快した2〜4週間後に再燃が起こることがあり、ステロイドの減量時に再燃することもある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical",
+      "title": "ヒトヘルペスウイルス6再活性化",
+      "statements": [
+        {
+          "id": "C11",
+          "text": "ヒトヘルペスウイルス6の再活性化は、ペア血清でヒトヘルペスウイルス6 IgG抗体価が4倍（2管）以上の上昇、血清または血漿中のヒトヘルペスウイルス6 DNAの検出、末梢血単核球あるいは全血中の明らかなヒトヘルペスウイルス6 DNAの増加のいずれかにより判断する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "ペア血清は発症後14日以内と28日以降の2点で確認するのが確実であり、21日以降で可能な場合も多い。本問では3週間後の採血で抗体価が20倍から1,280倍へ上昇しており、4倍以上の上昇の条件を満たす。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "ヒトヘルペスウイルス6以外に、サイトメガロウイルス、ヒトヘルペスウイルス7、EBウイルスの再活性化も認められる。サイトメガロウイルスの再活性化は発症後3〜7週間に起こり、重篤な合併症の原因となりうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "ヒトヘルペスウイルス6の再活性化は症例の60〜80％に認められるとする報告もあり、より重い臓器障害や長い経過、晩期の自己免疫後遺症と関連するとされる [?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical",
+      "title": "原因薬・病態",
+      "statements": [
+        {
+          "id": "C15",
+          "text": "原因と考えられる医薬品は比較的限られており、カルバマゼピン、フェニトイン、フェノバルビタール、ゾニサミドなどの抗てんかん薬、アロプリノール、サラゾスルファピリジン、ジアフェニルスルホン、メキシレチン、ミノサイクリンなどがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "薬剤性過敏症症候群の発症機序は、薬物特異的なT細胞による遅延型過敏反応と、潜伏感染していたヘルペスウイルスの再活性化の複合と考えられている。薬物代謝や免疫応答の遺伝的素因が関与することもある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "RegiSCARの前向き研究では、確定されたDRESS症例の原因薬は抗てんかん薬が35％、アロプリノールが18％、サルファ剤・ジアフェニルスルホンが12％で、薬剤開始から発症までの期間の中央値は22日であった。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "薬剤性過敏症症候群の発生頻度は、原因医薬品を使用している1,000人〜1万人に1人と推定されている。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "RegiSCARによるDRESS分類",
+      "statements": [
+        {
+          "id": "C19",
+          "text": "RegiSCARのDRESSスコアは、発熱38.5℃以上、2か所以上のリンパ節腫脹、好酸球増多、異型リンパ球、皮疹の範囲と形態、臓器障害、15日以上の遷延、他疾患の除外を点数化し、合計−4〜9点で評価する。2〜3点がpossible、4〜5点がprobable、6点以上がdefiniteとされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "RegiSCARのスコアでは、好酸球0.7〜1.499×10^9/Lで1点、1.5×10^9/L以上で2点、異型リンパ球の存在で1点、2か所以上のリンパ節腫脹で1点、1つの臓器障害で1点、2つ以上で2点が加算される。日本のDIHS基準と異なり、ヒトヘルペスウイルス6再活性化は加点項目に含まれない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "日本のDIHS基準とRegiSCAR基準の比較では、典型DIHSの症例はRegiSCARでもdefiniteに相当することが多いが、両者の項目と重みづけは異なり、同一症例でも分類が食い違うことがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "診断にあたっては、他の疾患の除外が重要であり、RegiSCARでは抗核抗体・血液培養・A型／B型／C型肝炎ウイルス血清・クラミジア／マイコプラズマ血清のうち3つ以上が陰性で加点される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "management",
+      "title": "治療・予後・後遺症",
+      "statements": [
+        {
+          "id": "C23",
+          "text": "薬剤性過敏症症候群が疑われる場合、原因と考えられる医薬品の服用を中止し、血液検査を実施したうえで、皮膚科専門医に紹介し、基本的には入院加療させる。原因医薬品の中止後も皮疹、検査所見、全身症状が悪化することがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "薬剤性過敏症症候群の治療は、原因薬の即時中止と全身性ステロイドの投与が基本とされ、グルココルチコイドは再燃を減らすために6〜12週間かけて漸減することが推奨される。重症例では静注免疫グロブリンやシクロスポリンなどが検討されることがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "ヒトヘルペスウイルス6の再活性化を後日確認するために、受診早期の血清を保存しておくことが望ましい。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "薬剤性過敏症症候群の死亡率は10％程度までとされ、しばしば認識されにくい心筋炎やサイトメガロウイルス合併症と関連する。死亡のリスクは臓器障害の程度と関連する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "急性期が軽快した後も、数か月から数年して自己免疫性甲状腺炎、1型糖尿病、自己免疫性溶血性貧血などの自己免疫疾患が新たに発症することがあり、長期後遺症の累積発生率は11.5％と報告されている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "differential",
+      "title": "鑑別疾患の要点",
+      "statements": [
+        {
+          "id": "C28",
+          "text": "麻疹は発熱、咳嗽、鼻汁、結膜炎の前駆症状の後に、口腔内のコプリック斑と、顔面から体幹・四肢へ下方に広がる斑状丘疹状皮疹をきたす。発疹出現時に発熱が40℃を超えることもある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "伝染性単核球症はEBウイルスによる初感染で、発熱、滲出性咽頭炎、リンパ節腫脹の三徴と、10％以上の異型リンパ球を伴うリンパ球増加が特徴である。脾腫を伴うことが多く、肝酵素の軽度上昇もみられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "伝染性紅斑はヒトパルボウイルスB19による疾患で、頬の鮮紅色紅斑と、四肢・体幹のレース状・網状紅斑が特徴である。成人では発疹よりも対称性の関節痛が主となることがあり、通常は自然軽快する良性の疾患である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "中毒性表皮壊死症は、体表面積30％超の表皮剥離と、口腔・眼・生殖器など2か所以上の重度粘膜障害を特徴とする重症薬疹である。死亡率は25〜35％と報告され、SJSは10％未満、SJS／TEN重複型は10〜30％の表皮剥離で定義される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "title": "本問症例への適用",
+      "statements": [
+        {
+          "id": "C32",
+          "text": "本問の症例では、カルバマゼピン開始6週間後という遅発性の発症、38.6℃の発熱、顔面・頸部・体幹を中心に拡大融合する紅斑、頸部と鼠径部の2か所のリンパ節腫脹が、薬剤性過敏症症候群の主要所見に合致する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "本問の血液所見では白血球16,000/mm3、好酸球23％、ALT 345 U/Lであり、好酸球絶対数は約3,680/mm3で1,500/mm3以上を満たし、肝機能障害も伴う。異型リンパ球は3％で5％以上には達しないが、血液学的異常の項目は3つのうち1つ以上で成立するため満たされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C34",
+          "text": "本問では抗ヒトヘルペスウイルス6 IgG抗体価が20倍から3週間後に1,280倍へ上昇しており、64倍の上昇で4倍以上の上昇の条件を満たし、ヒトヘルペスウイルス6再活性化の主要所見が確認される。口腔粘膜と咽頭に異常がない点は、麻疹・伝染性単核球症・中毒性表皮壊死症を支持しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "DIHSは限られた薬剤の開始から2〜6週間後に遅発性に発症し、中止後も2週間以上遷延する。一方、通常の薬疹は原因薬の開始後数日以内に出現し、中止すれば数日で軽快することが多い。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "DIHS vs 通常の薬疹（発症時期と経過）"
+    },
+    {
+      "points": "日本のDIHS診断基準は7つの主要所見の全てを満たすものを典型、1〜5を満たすものを非典型とし、HHV-6再活性化の確認を典型には必須とする。RegiSCARのDRESSスコアは発熱・リンパ節・好酸球・異型リンパ球・皮疹・臓器障害・経過・他疾患除外を点数化し、合計でno case・possible・probable・definiteに分類し、HHV-6再活性化は項目に含まれない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4",
+        "SRC5"
+      ],
+      "topic": "日本DIHS診断基準 vs RegiSCAR DRESSスコア"
+    },
+    {
+      "points": "DIHSの血液異常は白血球増多・異型リンパ球5％以上・好酸球1,500/mm3以上のうち1つ以上でよく、好酸球増多がなくても診断しうる。RegiSCARでは好酸球0.7〜1.499×10^9/Lで1点、1.5×10^9/L以上で2点と段階的に加点される。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "日本基準の血液異常 vs RegiSCARの好酸球加点"
+    },
+    {
+      "points": "DIHSでは発症後2〜3週間にHHV-6の再活性化が生じ、ペア血清でIgG抗体価4倍以上の上昇などで確認する。DRESSの国際基準ではHHV-6再活性化は診断項目ではなく、再活性化がなくてもDRESSと診断できる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ],
+      "topic": "HHV-6再活性化の位置づけ：DIHS vs DRESS"
+    },
+    {
+      "points": "DIHSの皮疹は初期には紅斑丘疹型・多形紅斑型で、後に紅皮症へ移行することがあり、顔面浮腫が特徴的である。TENでは紅斑から水疱・表皮剥離へ進み、体表面積30％超の剥離と2か所以上の粘膜障害を伴う。",
+      "sourceIds": [
+        "SRC1",
+        "SRC10"
+      ],
+      "topic": "DIHSの皮疹 vs TENの表皮剥離"
+    },
+    {
+      "points": "DIHSでは粘膜疹は伴わないか軽度であることが多いのに対し、TENでは口腔・眼・生殖器など2か所以上の重度粘膜障害が90％以上にみられる。本問では口腔粘膜と咽頭に異常がなく、TENを支持しない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC10"
+      ],
+      "topic": "粘膜障害：DIHS vs TEN"
+    },
+    {
+      "points": "DIHSの発熱は38℃以上で、全身のリンパ節腫脹と肝機能障害を伴う。麻疹も38℃以上の発熱と全身性紅斑をきたすが、咳嗽・鼻汁・結膜炎の前駆症状と口腔内のコプリック斑を伴い、発疹は顔面から下方へ広がる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC7"
+      ],
+      "topic": "DIHS vs 麻疹（発熱・発疹・粘膜所見）"
+    },
+    {
+      "points": "伝染性単核球症は発熱・咽頭炎・リンパ節腫脹の三徴と異型リンパ球の増加をきたし、DIHSと所見が重なる。ただし伝染性単核球症では咽頭炎が著明で脾腫を伴うことが多く、EBウイルス特異抗体で急性感染が確認される。本問では咽頭に異常がなく、VCA-IgG抗体陰性・抗EBNA抗体陰性であった。",
+      "sourceIds": [
+        "SRC8",
+        "SRC1"
+      ],
+      "topic": "DIHS vs 伝染性単核球症"
+    },
+    {
+      "points": "伝染性紅斑はパルボウイルスB19による小児の疾患で、頬の紅斑（slapped-cheek）と四肢・体幹のレース状紅斑が特徴で、通常は自然軽快する。DIHSのような高熱の持続、リンパ節腫脹、肝機能障害、好酸球増多はみられない。",
+      "sourceIds": [
+        "SRC9",
+        "SRC1"
+      ],
+      "topic": "DIHS vs 伝染性紅斑"
+    },
+    {
+      "points": "DIHSの原因薬はカルバマゼピン・フェニトイン・フェノバルビタールなどの抗てんかん薬、アロプリノール、サラゾスルファピリジン、ジアフェニルスルホン、ミノサイクリンなど比較的限られた薬剤である。TENの原因薬はこれらと重なる部分もあるが、サルファ剤・NSAIDs・抗菌薬などより広い。",
+      "sourceIds": [
+        "SRC1",
+        "SRC10"
+      ],
+      "topic": "原因薬：DIHS vs TEN"
+    },
+    {
+      "points": "DIHSでは原因薬の中止後も症状が遷延・再燃し、全身性ステロイドを緩徐に減量する治療が行われる。TENでは原因薬の中止と集中治療室・熱傷センターでの支持療法が中心で、DIHSと異なり全身性ステロイドの位置づけは確立していない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC11",
+        "SRC10"
+      ],
+      "topic": "治療：DIHS vs TEN"
+    },
+    {
+      "points": "DIHSの死亡率は10％程度までとされ、死因は心筋炎やサイトメガロウイルス合併症と関連することが多い。TENの死亡率は25〜35％と報告され、DIHSより高い。",
+      "sourceIds": [
+        "SRC3",
+        "SRC10"
+      ],
+      "topic": "予後：DIHS vs TENの死亡率"
+    },
+    {
+      "points": "DIHSでは急性期の軽快後も数か月〜数年して自己免疫性甲状腺炎や1型糖尿病などの自己免疫疾患が新たに発症しうる晩期後遺症がある。麻疹・伝染性紅斑・伝染性単核球症ではこのような晩期自己免疫後遺症は特徴的ではない。",
+      "sourceIds": [
+        "SRC6",
+        "SRC3"
+      ],
+      "topic": "晩期後遺症：DIHS vs ウイルス性発疹症"
+    },
+    {
+      "points": "本問の症例はカルバマゼピン開始6週間後、38.6℃の発熱、顔面・頸部・体幹の融合性紅斑、2か所のリンパ節腫脹、好酸球23％・ALT 345 U/L、HHV-6 IgG抗体価20倍から1,280倍への上昇を示し、DIHSの7つの主要所見を満たす組み合わせである。麻疹・伝染性単核球症・伝染性紅斑・TENのいずれも、この全ての組み合わせを説明できない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ],
+      "topic": "本問症例の全体像 vs 各鑑別疾患"
+    }
+  ],
+  "eraConsiderations": [
+    "第112回（2018年）出題時は薬剤性過敏症症候群診断基準2005が用いられており、典型DIHSは7つの主要所見の全て、非典型DIHSは1〜5の全てを満たすものとされていた。この枠組みは薬剤性過敏症症候群診療ガイドライン2023にも引き継がれている。",
+    "RegiSCARのDRESSスコア（Kardaunら、2007年）は第112回出題当時から存在し、現在も国際的なDRESSの症例分類に用いられている。日本のDIHS基準とRegiSCAR基準はHHV-6再活性化の扱いが異なる。",
+    "本問のHHV-6 IgG抗体価のペア血清による4倍以上の上昇という判定は、診断基準2005および重篤副作用疾患別対応マニュアルの記載と一致する。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "重篤副作用疾患別対応マニュアル 薬剤性過敏症症候群",
+      "url": "https://www.info.pmda.go.jp/juutoku/file/jfm2203028.pdf",
+      "publisher": "厚生労働省（PMDA 重篤副作用疾患別対応マニュアル）",
+      "kind": "official",
+      "points": "薬剤性過敏症症候群の診断基準2005の7つの主要所見、典型・非典型の定義、HHV-6再活性化の判定法、原因薬、発症時期、治療方針"
+    },
+    {
+      "id": "SRC2",
+      "title": "Guidelines for the management of drug-induced hypersensitivity syndrome 2023",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39895539/",
+      "publisher": "日本皮膚科学会（Journal of Dermatology）",
+      "kind": "guideline",
+      "points": "薬剤性過敏症症候群診療ガイドライン2023、診断・治療・予後の最新エビデンス"
+    },
+    {
+      "id": "SRC3",
+      "title": "Drug-Induced Hypersensitivity Syndrome (DIHS)/Drug Reaction With Eosinophilia and Systemic Symptoms (DRESS): Clinical Features and Pathogenesis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9201940/",
+      "publisher": "Journal of Allergy and Clinical Immunology: In Practice（PMC）",
+      "kind": "review",
+      "points": "DIHS/DRESSの臨床像と病態、再燃、死亡率10％まで、HHV再活性化、晩期自己免疫後遺症"
+    },
+    {
+      "id": "SRC4",
+      "title": "Drug reaction with eosinophilia and systemic symptoms (DRESS): a scoring system for classifying cases",
+      "url": "https://toxibul.fr/wp-content/uploads/2023/01/score-DRESS-kardaun2007.pdf",
+      "publisher": "British Journal of Dermatology（Kardaunら）",
+      "kind": "primary",
+      "points": "RegiSCARによるDRESS症例分類スコアの原著、項目と点数、definite/probable/possible/no caseの分類"
+    },
+    {
+      "id": "SRC5",
+      "title": "Comparison of Diagnostic Criteria and Determination of Prognostic Factors for Drug Reaction With Eosinophilia and Systemic Symptoms Syndrome",
+      "url": "https://e-aair.org/DOIx.php?id=10.4168/aair.2014.6.3.216",
+      "publisher": "Allergy, Asthma & Immunology Research",
+      "kind": "primary",
+      "points": "日本DIHS診断基準とRegiSCAR基準の比較、原因薬の内訳と発症までの中央値22日"
+    },
+    {
+      "id": "SRC6",
+      "title": "Current Perspective Regarding the Immunopathogenesis of Drug-Induced Hypersensitivity Syndrome/Drug Reaction With Eosinophilia and Systemic Symptoms (DIHS/DRESS)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7927043/",
+      "publisher": "International Journal of Molecular Sciences（PMC）",
+      "kind": "review",
+      "points": "DIHS/DRESSの免疫病態、CMV再活性化、晩期自己免疫後遺症の累積発生率11.5％"
+    },
+    {
+      "id": "SRC7",
+      "title": "Clinical Overview of Measles",
+      "url": "https://www.cdc.gov/measles/hcp/clinical-overview/index.html",
+      "publisher": "Centers for Disease Control and Prevention",
+      "kind": "official",
+      "points": "麻疹の臨床像、前駆症状の3Cs、コプリック斑、発疹の顔面から下方への進展"
+    },
+    {
+      "id": "SRC8",
+      "title": "Infectious Mononucleosis",
+      "url": "https://www.msdmanuals.com/professional/infectious-diseases/herpesviruses/infectious-mononucleosis",
+      "publisher": "MSD Manual Professional Edition",
+      "kind": "review",
+      "points": "伝染性単核球症の三徴、異型リンパ球、脾腫、EBウイルス血清診断"
+    },
+    {
+      "id": "SRC9",
+      "title": "Erythema Infectiosum (Parvovirus B19 Infection)",
+      "url": "https://www.msdmanuals.com/professional/pediatrics/viral-exanthems-in-infants-and-children/erythema-infectiosum-parvovirus-b19-infection",
+      "publisher": "MSD Manual Professional Edition",
+      "kind": "review",
+      "points": "伝染性紅斑の頬紅斑とレース状紅斑、成人での関節痛、自然軽快する良性経過"
+    },
+    {
+      "id": "SRC10",
+      "title": "Stevens-Johnson Syndrome and Toxic Epidermal Necrolysis",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK459323/",
+      "publisher": "StatPearls（NCBI Bookshelf）",
+      "kind": "review",
+      "points": "SJS/TENの体表面積による分類、粘膜障害、死亡率、原因薬"
+    },
+    {
+      "id": "SRC11",
+      "title": "Fluconazole-induced drug rash with eosinophilia and systemic symptoms syndrome: a case report",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12123835/",
+      "publisher": "Journal of Medical Case Reports（PMC）",
+      "kind": "primary",
+      "points": "DRESSの治療は原因薬中止と全身性ステロイドが第一選択で、6〜12週間かけて漸減することが推奨される"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

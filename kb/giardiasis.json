@@ -1,0 +1,569 @@
+{
+  "conceptId": "giardiasis",
+  "nameJa": "ジアルジア症",
+  "nameEn": "Giardiasis",
+  "questionIds": [
+    "medical-112-F-072",
+    "medical-112-F-073"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・病原体",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "ジアルジア症は、鞭毛をもつ原虫 Giardia duodenalis による小腸感染症である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "Giardia duodenalis は Giardia lamblia、Giardia intestinalis と同義で用いられる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "栄養型は洋ナシ形で長さ10〜20μm、2核と吸着円盤をもち、鞭毛で運動する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "シストは卵円形で長さ8〜19μm（平均10〜14μm）であり、成熟シストは4核をもつ。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "生活環・病態生理",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "感染はシストを経口摂取することで成立し、シストは感染伝播を担う抵抗性の形態である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "摂取されたシストは小腸で脱シストし、1個のシストから2個の栄養型が生じる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "栄養型は腹側の吸着円盤で十二指腸・空腸上部の粘膜に付着し、主に近位小腸に寄生する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "ジアルジアは組織に侵入せず血流にも入らない管腔内感染であり、絨毛の萎縮や二糖類分解酵素の低下を介して吸収不良を起こすことがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9",
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "疫学・感染経路",
+      "statements": [
+        {
+          "id": "C9",
+          "text": "ジアルジア症は世界各地に分布し、温暖な気候と小児でより多い。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "主な感染経路は糞口感染であり、シストで汚染された水や食品の摂取、手指・器物を介した経口摂取がある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "シストは冷水中で数週間から数か月生存し、通常の塩素消毒に比較的抵抗性がある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "感染成立に必要なシスト数は少なく、10個程度の摂取で感染が成立しうることがヒトの実験的感染で示されている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "日本ではジアルジア症は感染症法上の五類感染症（全数把握対象）であり、診断した医師は7日以内に最寄りの保健所へ届け出る。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症状",
+      "statements": [
+        {
+          "id": "C14",
+          "text": "潜伏期間は通常1〜14日（平均7日）であり、急性期は通常1〜3週間続く。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "感染者の多くは無症状であるが、無症状の感染者も感染性のシストを排出する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "急性期の症状は下痢、腹痛、腹部膨満、悪心、嘔吐であり、悪臭のある水様性ないし脂肪性の下痢、鼓腸、げっぷ、心窩部不快感を伴うことがある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "ジアルジア症の便には通常、血液も白血球も認められない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "慢性化すると下痢の再発、吸収不良、体重減少、後天性乳糖不耐症を来し、未治療では数か月から数年に及ぶことがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断",
+      "statements": [
+        {
+          "id": "C19",
+          "text": "診断は便中のシストまたは栄養型の同定による。便の直接塗抹や集虫法が用いられる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "シストの排出は間欠的であるため、CDCは数日間にわたり3検体の便を採取することを推奨している。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "直接蛍光抗体法による顕微鏡検査はCDCが示す診断のゴールドスタンダードである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "便中のジアルジア抗原を検出する酵素免疫測定法は顕微鏡検査より感度が高い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "便のPCRなどの分子生物学的検査も利用でき、遺伝子型の同定には分子解析が必要である。十二指腸液や十二指腸生検で栄養型が確認されることもある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C24",
+          "text": "症状のあるジアルジア症には抗原虫薬による治療を行い、有効な薬剤にはチニダゾール、ニタゾキサニド、メトロニダゾールがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "IDSAガイドラインでは、3歳を超える患者における第一選択薬としてチニダゾールが推奨されている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "チニダゾールは成人では2gを1回経口投与する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "メトロニダゾールは成人では250mgを1日3回、5〜7日間経口投与する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "ニタゾキサニドは成人では500mgを1日2回、3日間経口投与する。無症状の感染者には通常治療は不要だが、脆弱な集団への伝播を減らす目的で治療が検討されることがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prognosis",
+      "title": "経過・予後",
+      "statements": [
+        {
+          "id": "C29",
+          "text": "多くの症例は治療により治癒し、急性期は通常1〜3週間で軽快する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "治療後も症状や検査陽性が続く場合は、3検体の便検査で感染の持続を確認し、再感染や不十分な投与量・投与期間を検討する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "寄生虫学的治癒の後にも、乳糖不耐症、過敏性腸症候群、疲労感が数週間から数か月続くことがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "慢性感染では体重減少や栄養障害を来し、小児では成長障害が報告されている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9",
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "リスク因子・予防",
+      "statements": [
+        {
+          "id": "C33",
+          "text": "リスク因子には、衛生状態の不良な地域への旅行、未処理の水の摂取、保育施設での接触、免疫グロブリン欠損症がある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C34",
+          "text": "男性同性間では、直接または間接の口と肛門の接触を介した糞口感染が起こりうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C35",
+          "text": "脱水の予防が重要であり、特に妊婦と乳児では下痢による脱水が重篤化しうるため補液が重視される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "赤痢アメーバは組織侵入性で血性・粘血性の下痢（赤痢）を起こし、栄養型は赤血球を貪食する。ジアルジアは非侵入性で便に血液・白血球を通常認めず、脂肪性下痢と吸収不良が中心である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC12"
+      ],
+      "topic": "赤痢アメーバ（Entamoeba histolytica）"
+    },
+    {
+      "points": "同じく水系伝播の原虫で持続性下痢を起こすが、オーシストは4〜6μmと小さく、塩素への抵抗性はジアルジアよりさらに強い。治療はニタゾキサニドが中心で、免疫不全者では重症・慢性化しやすい。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ],
+      "topic": "クリプトスポリジウム（Cryptosporidium）"
+    },
+    {
+      "points": "輸入生鮮食品などを介する原虫で、遷延する水様性下痢と疲労を起こす。治療はトリメトプリム・スルファメトキサゾールであり、ニトロイミダゾール系が第一選択のジアルジアとは異なる。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5"
+      ],
+      "topic": "シクロスポラ（Cyclospora cayetanensis）"
+    },
+    {
+      "points": "鶏肉などの食品を介する細菌性腸炎で、発熱と血性下痢を伴う急性経過が多い。ジアルジアは発熱が目立たず血便を伴わない亜急性・慢性の脂肪性下痢が特徴である。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5"
+      ],
+      "topic": "カンピロバクター（Campylobacter jejuni）"
+    },
+    {
+      "points": "STECは血性下痢と溶血性尿毒症症候群のリスクがあり、抗菌薬投与は避けるべきとされる。ジアルジアは抗原虫薬が治療の中心であり、血便は通常みられない。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "病原性大腸菌・志賀毒素産生性大腸菌（STEC）"
+    },
+    {
+      "points": "抗菌薬服用後に発症する細菌性腸炎で、水様性下痢と偽膜性腸炎を起こし、診断は便中の毒素・遺伝子検査による。ジアルジアは抗菌薬歴とは無関係に原虫の同定で診断する。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "Clostridioides difficile（旧Clostridium difficile）"
+    },
+    {
+      "points": "赤痢菌・サルモネラは発熱と血性・粘血性下痢を伴う侵入性細菌性腸炎である。ジアルジアは上部小腸の非侵入性感染で、発熱は軽度かなく、便に血はみられない。",
+      "sourceIds": [
+        "SRC4",
+        "SRC12"
+      ],
+      "topic": "細菌性赤痢・サルモネラ腸炎"
+    },
+    {
+      "points": "IBSは慢性の腹痛・腹部膨満・排便習慣の変化を来す機能性疾患で、便検査で病原体は検出されない。ジアルジア症はIBSに酷似するが、便検査で原虫・抗原・DNAが検出される点で区別できる。なお、ジアルジア感染後にIBSが続くこともある。",
+      "sourceIds": [
+        "SRC12"
+      ],
+      "topic": "過敏性腸症候群（IBS）"
+    },
+    {
+      "points": "原発性乳糖不耐症は乳糖摂取後に下痢・腹部膨満を起こす。ジアルジア症では感染に伴う二糖類分解酵素低下による後天性乳糖不耐症が起こり、寄生虫の除去後も数週間続くことがある。",
+      "sourceIds": [
+        "SRC12"
+      ],
+      "topic": "乳糖不耐症"
+    },
+    {
+      "points": "ウイルス性胃腸炎は嘔吐を伴う急性経過で通常数日で軽快する。ジアルジア症は潜伏期が1〜2週間と長く、下痢が1〜3週間以上遷延し、脂肪便・吸収不良を伴う。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ],
+      "topic": "ウイルス性胃腸炎（ノロウイルスなど）"
+    },
+    {
+      "points": "セリアック病はグルテンに対する免疫介在性の小腸疾患で、絨毛萎縮と吸収不良を起こす。ジアルジア症も絨毛障害と吸収不良を起こすが、原因は原虫感染であり、グルテン除去ではなく抗原虫薬で治療する。",
+      "sourceIds": [
+        "SRC9",
+        "SRC10"
+      ],
+      "topic": "セリアック病"
+    },
+    {
+      "points": "Entamoeba dispar は形態学的に赤痢アメーバと区別が困難だが非病原性であり、治療は不要である。ジアルジアは形態（2核の洋ナシ形栄養型、4核のシスト）で同定でき、症状があれば治療対象となる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC10"
+      ],
+      "topic": "Entamoeba dispar（非病原性アメーバ）"
+    },
+    {
+      "points": "旅行者下痢症の多くは腸管毒素原性大腸菌などの細菌による急性水様性下痢である。ジアルジアは旅行者下痢症のなかでも持続性下痢の最も可能性の高い寄生虫性原因であり、脂肪便・鼓腸・上部消化管症状が疑う手がかりとなる。",
+      "sourceIds": [
+        "SRC5"
+      ],
+      "topic": "旅行者下痢症の細菌性原因"
+    },
+    {
+      "points": "犬・猫などの動物もジアルジアを保有しうるが、ヒト感染の主な遺伝子型はアセンブラージュA・Bであり、分子解析以外ではヒト由来株と動物由来株を区別できない。ペット飼育歴だけでは感染経路の特定にはならない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC9"
+      ],
+      "topic": "ペット由来のジアルジア"
+    }
+  ],
+  "eraConsiderations": [
+    "学名の呼称は Giardia lamblia から Giardia duodenalis（Giardia intestinalis と同義）へ整理されたが、臨床的な疾患概念は同一である。",
+    "診断は従来の便鏡検中心から、直接蛍光抗体法・抗原検査・PCRへと移行し、感度が向上した。CDCは現在、直接蛍光抗体法をゴールドスタンダードとしている。",
+    "治療はメトロニダゾールが長く広く用いられてきたが、IDSA 2017年ガイドラインではチニダゾールが第一選択とされ、ニタゾキサニドも第一選択肢に位置づけられた。",
+    "日本では2001年当時、ジアルジア症は感染症法上の四類感染症として扱われていたが、現在は五類感染症（全数把握、7日以内届出）である。",
+    "分子解析により Giardia duodenalis はアセンブラージュA・Bなどに分けられることが明らかになったが、日常診療での遺伝子型による治療の使い分けは確立していない[?]。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "CDC - DPDx - Giardiasis",
+      "url": "https://www.cdc.gov/dpdx/giardiasis/index.html",
+      "publisher": "Centers for Disease Control and Prevention",
+      "kind": "official",
+      "points": "病原体・生活環、シストと栄養型の形態と大きさ、潜伏期・症状、便鏡検による診断を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Clinical Testing and Diagnosis for Giardia Infection",
+      "url": "https://www.cdc.gov/giardia/hcp/diagnosis-testing/index.html",
+      "publisher": "Centers for Disease Control and Prevention",
+      "kind": "official",
+      "points": "3検体の便採取、直接蛍光抗体法がゴールドスタンダードであること、抗原検査・PCRなどの検査法、アセンブラージュの同定には分子解析が必要なことを支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Patient Care for Giardia Infection",
+      "url": "https://www.cdc.gov/giardia/hcp/clinical-care/index.html",
+      "publisher": "Centers for Disease Control and Prevention",
+      "kind": "official",
+      "points": "有効薬（チニダゾール、ニタゾキサニド、メトロニダゾール）、脱水予防、治療後の再検査と再感染・治療失敗の評価手順を支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "2017 Infectious Diseases Society of America Clinical Practice Guidelines for the Diagnosis and Management of Infectious Diarrhea",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5850553/",
+      "publisher": "Infectious Diseases Society of America",
+      "kind": "guideline",
+      "points": "チニダゾール・メトロニダゾール・ニタゾキサニドの用量、チニダゾールの第一選択、血性下痢の鑑別、脱水評価を支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Post-Travel Diarrhea | CDC Yellow Book 2026",
+      "url": "https://www.cdc.gov/yellow-book/hcp/post-travel-evaluation/post-travel-diarrhea.html",
+      "publisher": "Centers for Disease Control and Prevention",
+      "kind": "official",
+      "points": "ジアルジアが持続性旅行者下痢症の最も可能性の高い寄生虫性原因であること、脂肪便・鼓腸が手がかりになること、診断法を支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Sex and Travel | CDC Yellow Book 2026",
+      "url": "https://www.cdc.gov/yellow-book/hcp/travel-for-work-other/sex-and-travel.html",
+      "publisher": "Centers for Disease Control and Prevention",
+      "kind": "official",
+      "points": "Giardia lamblia が口と肛門の接触後に腸炎を起こす性行為関連病原体として挙げられていることを支持する。"
+    },
+    {
+      "id": "SRC7",
+      "title": "感染症法に基づく医師の届出のお願い",
+      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/kekkaku-kansenshou11/01.html",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "ジアルジア症が五類感染症の全数報告対象であり、7日以内の届出であることを支持する。"
+    },
+    {
+      "id": "SRC8",
+      "title": "原虫性下痢症症例報告（IASR Vol.22 p161-162）",
+      "url": "https://idsc.niid.go.jp/iasr/22/257/dj2571.html",
+      "publisher": "国立感染症研究所",
+      "kind": "official",
+      "points": "日本国内でのジアルジア症の発生、糞便鏡検による栄養型・シストの検出、海外渡航歴のない国内例があることを支持する。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Five facts about Giardia lamblia",
+      "url": "https://doi.org/10.1371/journal.ppat.1007250",
+      "publisher": "PLOS Pathogens",
+      "kind": "primary",
+      "points": "非侵入性の小腸寄生、絨毛・陰窩の萎縮と上皮バリア障害、慢性感染と吸収不良、シストの環境抵抗性を支持する。"
+    },
+    {
+      "id": "SRC10",
+      "title": "Giardiasis - StatPearls",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK513239/?report=reader",
+      "publisher": "National Center for Biotechnology Information",
+      "kind": "review",
+      "points": "生活環、リスク因子、診断法の感度、無症状感染者の扱い、治療選択肢と小児の成長への影響を支持する。"
+    },
+    {
+      "id": "SRC11",
+      "title": "Pathogen Safety Data Sheet: Giardia lamblia",
+      "url": "https://www.canada.ca/en/public-health/services/laboratory-biosafety-biosecurity/pathogen-safety-data-sheets-risk-assessment/giardia-lamblia.html",
+      "publisher": "Public Health Agency of Canada",
+      "kind": "official",
+      "points": "感染量が10シストと少ないこと、シストの冷水中での長期生存と塩素への抵抗性、慢性感染の持続を支持する。"
+    },
+    {
+      "id": "SRC12",
+      "title": "ジアルジア症",
+      "url": "https://www.msdmanuals.com/ja-jp/professional/13-感染性疾患/腸管内寄生原虫および微胞子虫/ジアルジア症",
+      "publisher": "MSDマニュアル プロフェッショナル版",
+      "kind": "review",
+      "points": "症状（悪臭のある水様性下痢、鼓腸、乳糖不耐症）、便に血液・白血球を認めないこと、抗原検査の感度、治療後の後遺症状を支持する。"
+    }
+  ],
+  "researchedBy": "Muse survey (wave41)",
+  "researchedAt": "",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

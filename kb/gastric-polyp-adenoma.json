@@ -1,0 +1,519 @@
+{
+  "conceptId": "gastric-polyp-adenoma",
+  "nameJa": "胃ポリープ・胃腺腫",
+  "nameEn": "Gastric polyp and gastric adenoma",
+  "questionIds": [
+    "medical-112-D-056",
+    "medical-114-D-049"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "胃ポリープは胃粘膜が管腔内へ隆起した病変の総称であり、組織型によって良性非腫瘍性病変から前がん病変まで幅広いスペクトルを含む。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "代表的な上皮性胃ポリープは胃底腺ポリープ、過形成性ポリープ、胃腺腫であり、そのほかに過誤腫性ポリープ、幽門腺腺腫、胃神経内分泌腫瘍などが含まれる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "胃腺腫は異形成を示す腫瘍性病変であり、胃がんの前がん病変に位置づけられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "胃底腺ポリープと過形成性ポリープは非腫瘍性の良性隆起であり、胃腺腫とは性質が異なる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態生理",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "胃底腺ポリープは胃底腺の嚢胞状拡張を主体とする病変で、散発例では異形成を伴うことはまれである。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "過形成性ポリープは慢性胃炎、とくにヘリコバクター・ピロリ感染に伴う炎症を背景に生じる反応性増生である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "胃腺腫は萎縮性胃炎や腸上皮化生を伴う胃粘膜に発生し、腺腫から癌への進展経路をたどりうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC7",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "プロトンポンプ阻害薬の長期使用は胃底腺ポリープの発生頻度上昇と関連することが報告されている。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "疫学",
+      "statements": [
+        {
+          "id": "C9",
+          "text": "胃ポリープは上部消化管内視鏡検査でしばしば偶然発見され、検査例の数％に認められる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "胃底腺ポリープは胃ポリープの中で最も頻度が高く、中年女性に多い。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "胃腺腫は胃ポリープ全体の中では頻度が低く、通常は単発で前庭部や胃体部にみられる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "家族性大腸腺腫症に伴う胃底腺ポリープは多数発生し、最大で約40％に異形成を伴うとされる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症状",
+      "statements": [
+        {
+          "id": "C13",
+          "text": "胃ポリープの多くは無症状であり、検診や人間ドックで偶然発見される。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "大きなポリープは出血や鉄欠乏性貧血、腹部症状の原因となることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "幽門付近の大きなポリープは胃排出障害をきたすことがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断",
+      "statements": [
+        {
+          "id": "C16",
+          "text": "胃ポリープの診断は内視鏡観察に加え、ポリープと周囲の非ポリープ粘膜の生検による組織診断が基本である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "高解像度白色光内視鏡と画像強調内視鏡による系統的な観察と写真記録が推奨される。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "過形成性ポリープや胃腺腫では周囲粘膜の系統的生検が推奨され、萎縮や腸上皮化生、ピロリ感染の評価が行われる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "胃底腺ポリープは典型的には胃体部から胃底部に多発する、周囲粘膜と同色の小型で表面平滑な無茎性隆起である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "胃腺腫は通常単発で、表面が分葉状またはカリフラワー状を呈し、1cmを超えることが多い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C21",
+          "text": "典型的な小型の散発性胃底腺ポリープは切除を要さず、経過観察が一般的である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "胃腺腫は大きさにかかわらず内視鏡的切除が推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "胃腺腫や過形成性ポリープではピロリ菌の検査を行い、陽性であれば除菌治療を行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "胃底腺ポリープがあることだけを理由に、適応があって使用しているプロトンポンプ阻害薬を中止する必要はない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "内視鏡的切除にはスネア切除や内視鏡的粘膜切除術、内視鏡的粘膜下層剥離術があり、病変の性状と大きさで選択される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "内視鏡的切除が困難な胃腺腫は、臨床的に適切であれば外科的切除への紹介が推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prognosis",
+      "title": "予後・サーベイランス",
+      "statements": [
+        {
+          "id": "C27",
+          "text": "散発性胃底腺ポリープのがん化はきわめてまれであり、異形成がなければ定期的な内視鏡フォローアップは通常不要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "異形成を伴うポリープを完全に切除した後の内視鏡サーベイランスは、低異型度で1年後、高異型度で6か月後が目安とされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "胃腺腫の切除後も、背景粘膜の萎縮や腸上皮化生が残る場合は内視鏡サーベイランスが推奨される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "その他・関連症候群",
+      "statements": [
+        {
+          "id": "C30",
+          "text": "若年者における多数の胃底腺ポリープや、ポリープの異形成は家族性大腸腺腫症を疑う契機となり、大腸の精査が検討される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "胃底腺ポリープはピロリ菌のない胃の体部から底部に多発する同色の小型隆起であり、過形成性ポリープは炎症のある胃粘膜、とくに前庭部に生じやすく発赤を伴う。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "胃底腺ポリープ vs 過形成性ポリープ"
+    },
+    {
+      "points": "胃底腺ポリープは非腫瘍性の良性隆起で経過観察が一般的であるのに対し、胃腺腫は腫瘍性の前がん病変であり大きさにかかわらず内視鏡的切除が推奨される。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "胃底腺ポリープ vs 胃腺腫"
+    },
+    {
+      "points": "過形成性ポリープは炎症に対する反応性増生で、まずピロリ菌の検査と除菌、経過観察が基本であるのに対し、胃腺腫は異形成を示す腫瘍であり切除が基本である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "過形成性ポリープ vs 胃腺腫"
+    },
+    {
+      "points": "散発例では異形成はまれでフォローアップは通常不要であるのに対し、家族性大腸腺腫症に伴うものは多数発生し、最大で約40％に異形成を伴い大腸の精査が必要となる。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5"
+      ],
+      "topic": "散発性胃底腺ポリープ vs 家族性大腸腺腫症に伴う胃底腺ポリープ"
+    },
+    {
+      "points": "日本では高度異型度の腺腫は粘膜内癌として扱われ胃癌治療ガイドラインに沿って内視鏡切除されることが多く、欧米では高度異形成として内視鏡切除される点で用語と扱いが異なる。",
+      "sourceIds": [
+        "SRC7",
+        "SRC8"
+      ],
+      "topic": "胃腺腫 vs 早期胃癌"
+    },
+    {
+      "points": "どちらも腺腫から癌への進展経路をたどるが、胃腺腫では背景粘膜の萎縮や腸上皮化生と同時性胃癌の評価がとくに重要である。",
+      "sourceIds": [
+        "SRC2",
+        "SRC8"
+      ],
+      "topic": "胃腺腫 vs 大腸腺腫"
+    },
+    {
+      "points": "内視鏡的粘膜切除術は小型病変に適した手技であるのに対し、内視鏡的粘膜下層剥離術は一括切除と正確な病理診断のため表在性胃腫瘍の多くで第一選択とされる。",
+      "sourceIds": [
+        "SRC3",
+        "SRC9"
+      ],
+      "topic": "内視鏡的粘膜切除術 vs 内視鏡的粘膜下層剥離術"
+    },
+    {
+      "points": "小型で典型的な胃底腺ポリープは経過観察が適切であるのに対し、胃腺腫、異形成を伴うポリープ、大型ポリープ、有症状ポリープは切除の対象となる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ],
+      "topic": "経過観察 vs 内視鏡的切除"
+    },
+    {
+      "points": "適応があってプロトンポンプ阻害薬を使用している患者は、胃底腺ポリープがあることを理由に薬剤を中止する必要はない。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "プロトンポンプ阻害薬の継続 vs 中止"
+    },
+    {
+      "points": "過形成性ポリープや胃腺腫ではピロリ菌の検査と陽性例の除菌が推奨され、過形成性ポリープは除菌後に縮小することがある。一方、胃底腺ポリープに対する除菌は治療とはならない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "ピロリ除菌あり vs なし"
+    },
+    {
+      "points": "胃ポリープは粘膜由来の隆起であるのに対し、消化管間質腫瘍などの粘膜下腫瘍は粘膜下由来であり、内視鏡所見や超音波内視鏡、生検で区別される。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5"
+      ],
+      "topic": "胃ポリープ vs 胃粘膜下腫瘍"
+    },
+    {
+      "points": "胃神経内分泌腫瘍は上皮性ポリープとは異なる腫瘍であり、自己免疫性胃炎などを背景とすることがあるため、ポリープとは別に評価される。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "胃ポリープ vs 胃神経内分泌腫瘍"
+    },
+    {
+      "points": "異形成を伴うポリープを完全に切除した後のサーベイランス間隔は異なり、低異型度では1年後、高異型度では6か月後が目安とされる。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "低異型度異形成 vs 高異型度異形成"
+    },
+    {
+      "points": "日本では高度異型腺腫を粘膜内癌として扱うことが多いのに対し、欧米では高度異形成として分類し内視鏡切除する。低異型度腺腫の扱いも施設や地域でばらつきがある。",
+      "sourceIds": [
+        "SRC7",
+        "SRC8"
+      ],
+      "topic": "日本の分類 vs 欧米の分類"
+    }
+  ],
+  "eraConsiderations": [
+    "2010年の英国消化器病学会ガイドライン以降、2025年の米国消化器病学会による胃前がん病変ガイドラインと2026年の米国消化器病学会による胃ポリープ臨床実践アップデートで、胃腺腫の全例切除や異形成度別のサーベイランス間隔など推奨が具体化した。",
+    "日本では高度異型度の腺腫を粘膜内癌として扱い胃癌治療ガイドラインに沿って内視鏡切除する一方、欧米では高度異形成として扱う用語と分類の違いがあり、文献を読む際にはどちらの分類かが確認を要する。",
+    "内視鏡的粘膜下層剥離術の適応は日本胃癌学会の胃癌治療ガイドライン第6版で拡大され、表在性胃腫瘍の多くで内視鏡的粘膜下層剥離術が第一選択とされるようになった。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "AGA Clinical Practice Update on Management of Gastric Polyps: Expert Review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41711625/",
+      "publisher": "American Gastroenterological Association (Clinical Gastroenterology and Hepatology, 2026)",
+      "kind": "guideline",
+      "points": "胃ポリープの組織型分類、内視鏡評価と生検、胃腺腫・過形成性ポリープでのピロリ検査と除菌、適応のあるプロトンポンプ阻害薬の継続、異形成度別のサーベイランス間隔を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "ACG Clinical Guideline: Diagnosis and Management of Gastric Premalignant Conditions",
+      "url": "https://journals.lww.com/ajg/abstract/10.14309/ajg.0000000000003350~acg-clinical-guideline-diagnosis-and-management-of-gastric",
+      "publisher": "American College of Gastroenterology (American Journal of Gastroenterology, 2025)",
+      "kind": "guideline",
+      "points": "胃腺腫は大きさにかかわらず全例の内視鏡的切除、切除困難例の外科紹介、胃前がん病変でのピロリ菌検査・除菌、系統的生検を支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Endoscopic submucosal dissection for superficial gastrointestinal lesions: ESGE Guideline – Update 2022",
+      "url": "https://www.thieme-connect.com/products/ejournals/abstract/10.1055/a-1811-7025?id=&lang=en",
+      "publisher": "European Society of Gastrointestinal Endoscopy (Endoscopy, 2022)",
+      "kind": "guideline",
+      "points": "表在性胃腫瘍に対する内視鏡的粘膜下層剥離術の第一選択としての位置づけと、小型で進行組織型の可能性が低い病変での内視鏡的粘膜切除術の選択肢を支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Gastric Polyp",
+      "url": "https://www.statpearls.com/point-of-care/22076",
+      "publisher": "StatPearls Publishing (NCBI Bookshelf)",
+      "kind": "review",
+      "points": "胃ポリープの定義と組織型、胃底腺ポリープの好発部位・大きさ・家族性大腸腺腫症との関連、過形成性ポリープと胃腺腫の特徴、症状を支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Current Management of Benign Epithelial Gastric Polyps",
+      "url": "https://pubmed.ncbi.nlm.nih.gov:443/28975540/",
+      "publisher": "Current Treatment Options in Gastroenterology (2017)",
+      "kind": "review",
+      "points": "良性上皮性胃ポリープの頻度と無症状性、プロトンポンプ阻害薬との関連、異形成・癌を伴うポリープの完全切除、散発性胃底腺ポリープでフォローアップが通常不要なことを支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Academy of Medicine, Singapore clinical guideline on endoscopic surveillance and management of gastric premalignant lesions",
+      "url": "https://annals.edu.sg/academy-of-medicine-singapore-clinical-guideline-on-endoscopic-surveillance-and-management-of-gastric-premalignant-lesions/",
+      "publisher": "Academy of Medicine, Singapore (Annals, Academy of Medicine, Singapore)",
+      "kind": "guideline",
+      "points": "1cm以上の胃底腺ポリープ、0.5cm以上の過形成性ポリープ、あらゆる大きさの腺腫性ポリープに対するポリープ切除の推奨を支持する。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Gastric dysplasia: an integrated classification of surface epithelium-derived precursor lesions",
+      "url": "https://link.springer.com/article/10.1007/s00428-026-04739-0",
+      "publisher": "Virchows Archiv (Springer Nature)",
+      "kind": "review",
+      "points": "胃腺腫・異形成の組織型分類、日本と欧米での高度異型度病変の扱いの違い、低異型度腺腫の管理に定まった指針がないことを支持する。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Confusion and prospects for carcinogenesis of gastric adenoma and dysplasia: What is the correct answer currently?",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9827587/",
+      "publisher": "World Journal of Gastroenterology (2022)",
+      "kind": "review",
+      "points": "日本と欧米での胃腺腫・異形成の診断の違い、腺腫から癌への進展、日本での高度異型度病変の内視鏡切除による対応を支持する。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Endoscopic resection for gastrointestinal tumors (esophageal, gastric, colorectal tumors): Japanese standard and future prospects",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8692093/",
+      "publisher": "Global Health & Medicine (2021)",
+      "kind": "review",
+      "points": "日本における内視鏡的粘膜切除術・内視鏡的粘膜下層剥離術の標準的適応と、日本胃癌学会ガイドラインに基づく早期胃癌の内視鏡切除適応を支持する。"
+    }
+  ],
+  "researchedBy": "Muse survey (wave40)",
+  "researchedAt": "",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

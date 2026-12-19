@@ -1,0 +1,498 @@
+{
+  "conceptId": "diabetes-diagnostic-criteria",
+  "nameJa": "糖尿病の診断基準",
+  "nameEn": "Diagnostic Criteria for Diabetes Mellitus",
+  "questionIds": [
+    "medical-119-A-012"
+  ],
+  "sections": [
+    {
+      "type": "diabetes_diagnosis_definition_framework",
+      "title": "定義と診断の基本枠組み",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "糖尿病はインスリン作用の不足による慢性高血糖を主徴とする疾患群であり、診断には慢性高血糖の確認が不可欠である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "日本糖尿病学会の診断では、糖代謝を糖尿病型・境界型・正常型に分け、糖尿病型が持続するものを糖尿病と診断する。糖尿病型を1回満たしただけの段階では、まだ糖尿病型と呼ぶにとどまる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "ADAとWHOの診断基準は非妊娠者を対象としており、妊娠糖尿病の診断には別の基準を用いる。本問は非妊娠者を対象としているため、非妊娠者の基準を適用する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "診断に用いる血糖値の基準は静脈血漿値である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diabetes_glucose_cutoffs",
+      "title": "血糖値の基準値",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "早朝空腹時血糖値126 mg/dL以上は糖尿病型である。空腹とは8時間以上のカロリー摂取なしの状態を指す。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "随時血糖値200 mg/dL以上は糖尿病型である。随時とは食事からの時間を問わない任意の時点の測定である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "75 g経口ブドウ糖負荷試験の2時間値200 mg/dL以上は糖尿病型である。負荷試験は75 gの無水ブドウ糖を水に溶かして飲み、2時間後に血糖値を測定する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "本問の随時血糖250 mg/dLは、糖尿病型の基準である200 mg/dL以上を満たす。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "正常型は空腹時血糖110 mg/dL未満かつ75 g OGTT 2時間値140 mg/dL未満であり、糖尿病型でも正常型でもないものが境界型である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diabetes_hba1c_criteria_limits",
+      "title": "HbA1cの基準と限界",
+      "statements": [
+        {
+          "id": "C10",
+          "text": "HbA1c（NGSP値）6.5%以上は糖尿病型である。HbA1c 6.5%は48 mmol/molに相当する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "本問のHbA1c 6.7%は、糖尿病型の基準である6.5%以上を満たす。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "HbA1cは過去約2〜3か月の平均的な血糖状態を反映する慢性高血糖の指標であり、直近の食事やストレスの影響を受けにくい。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "HbA1cが6.5%未満であることだけでは、糖尿病を否定できない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "貧血、溶血、輸血、ヘモグロビン異常症、妊娠後期、透析、エリスロポエチン治療など、赤血球寿命やヘモグロビンに影響する状態では、HbA1cと血糖の関係が変わるため、血糖値の基準で診断する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "日本糖尿病学会の基準では、HbA1cのみが繰り返し6.5%以上であっても、それだけで新たに糖尿病と確定診断することはできないとされる [?]。確定診断にはどこかで血糖値の糖尿病型の確認が必要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diabetes_single_test_diagnosis",
+      "title": "1回の検査で診断できる条件",
+      "statements": [
+        {
+          "id": "C16",
+          "text": "糖尿病型の血糖値が、別の日に行った検査で2回以上確認できれば、糖尿病と診断できる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "糖尿病型の血糖値とHbA1c 6.5%以上が同じ採血でともに確認されれば、1回の検査で糖尿病と診断できる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "糖尿病型の血糖値に確実な糖尿病網膜症が伴えば、1回の検査で糖尿病と診断できる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "明らかな高血糖（高血糖危機など）がない場合、ADAでは確認検査を要する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diabetes_typical_symptoms",
+      "title": "典型的な高血糖症状",
+      "statements": [
+        {
+          "id": "C20",
+          "text": "糖尿病の典型的な症状は、口渇、多飲、多尿、体重減少である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "糖尿病型の血糖値に典型的な症状が伴えば、1回の検査で糖尿病と診断できる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "本問では随時血糖250 mg/dLに口渇・多飲・多尿が伴うため、1回の検査で診断基準を満たす。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "症状のみでは糖尿病と診断できず、血糖値の糖尿病型の確認が併せて必要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diabetes_urine_findings_not_criteria",
+      "title": "診断基準に含まれない尿所見",
+      "statements": [
+        {
+          "id": "C24",
+          "text": "尿糖陽性は糖尿病の診断基準に含まれない。尿糖は血糖値の代わりに診断に用いることはできない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "尿糖は血糖が腎閾値（約180 mg/dL）を超えると出現するが、腎性糖尿では血糖が正常でも尿糖が陽性となり、逆に尿糖が陰性でも糖尿病を否定できない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "尿蛋白陽性は糖尿病の診断基準に含まれない。尿中アルブミンや蛋白は、糖尿病性腎症など腎障害の評価に用いる指標である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "尿ケトン体陽性は糖尿病の診断基準に含まれない。ケトン体は糖尿病性ケトアシドーシスの診断要素の一つではあるが、単独では糖尿病の診断にはならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "糖尿病性ケトアシドーシスの診断には、高血糖・ケトーシス・代謝性アシドーシスの3要素がすべて必要である。尿ケトン体陽性だけでは、糖尿病性ケトアシドーシスとも糖尿病とも診断できない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diabetes_borderline_prediabetes_gdm",
+      "title": "境界型・前糖尿病域と妊娠糖尿病",
+      "statements": [
+        {
+          "id": "C29",
+          "text": "境界型は糖尿病型でも正常型でもない区分であり、糖尿病型への移行率が高い。境界型では糖尿病特有の合併症は少ないが、動脈硬化症の危険は正常型より大きい。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "ADAの前糖尿病域は、HbA1c 5.7〜6.4%、空腹時血糖100〜125 mg/dL、75 g OGTT 2時間値140〜199 mg/dLのいずれかであり、これは診断基準ではなくリスクの区分である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "妊娠糖尿病の診断基準は非妊娠者の糖尿病診断基準と異なり、妊娠中の耐糖能異常に別のカットオフを用いる。本問は非妊娠者であり、妊娠糖尿病の基準は適用されない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "随時血糖は食事からの時間を問わない任意の時点の測定値であり、200 mg/dL以上で糖尿病型となる。空腹時血糖は8時間以上の絶食後の測定値であり、126 mg/dL以上で糖尿病型となる。両者は別々の検査条件であり、数値の基準も異なる。本問の250 mg/dLは随時血糖の基準で判定する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "随時血糖200 mg/dL以上 vs 空腹時血糖126 mg/dL以上"
+    },
+    {
+      "points": "HbA1c 6.5%以上が糖尿病型の基準であり、本問の6.7%はこれを満たす。一方、HbA1cが6.5%未満であることだけでは糖尿病を否定できない。HbA1cは血糖値と異なる慢性高血糖の指標であり、単独の数値の解釈が異なる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "HbA1c 6.5%以上 vs HbA1c 6.5%未満"
+    },
+    {
+      "points": "糖尿病型の血糖値にHbA1c 6.5%以上、典型的な症状、確実な糖尿病網膜症のいずれかが伴えば、1回の検査で糖尿病と診断できる。これらがない場合は、別の日に行った検査で糖尿病型を2回以上確認する必要がある。1回で診断できるかどうかは、併存する条件で決まる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "1回の検査で診断できる場合 vs 別日の2回確認が必要な場合"
+    },
+    {
+      "points": "尿糖陽性は糖尿病を示唆することはあるが、診断基準には含まれない。血糖が腎閾値を超えれば尿糖は陽性になるが、腎性糖尿では血糖が正常でも尿糖が陽性となり、逆に尿糖が陰性でも糖尿病を否定できない。診断は血漿血糖値とHbA1cで行う。",
+      "sourceIds": [
+        "SRC2",
+        "SRC6"
+      ],
+      "topic": "尿糖陽性 vs 血漿血糖値による診断"
+    },
+    {
+      "points": "尿蛋白陽性は糖尿病の診断基準には含まれない。尿中アルブミンや蛋白は、糖尿病と診断された後の糖尿病性腎症などの腎障害の評価・経過観察に用いる指標である。診断の基準と合併症の評価指標を混同してはならない。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "尿蛋白陽性 vs 糖尿病の診断基準"
+    },
+    {
+      "points": "尿ケトン体陽性は糖尿病の診断基準には含まれない。ケトン体は糖尿病性ケトアシドーシスの診断要素の一つではあるが、DKAの診断には高血糖・ケトーシス・代謝性アシドーシスの3要素がすべて必要であり、尿ケトン体陽性だけではDKAとも糖尿病とも診断できない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC7"
+      ],
+      "topic": "尿ケトン体陽性 vs 糖尿病性ケトアシドーシスの診断"
+    },
+    {
+      "points": "典型的な高血糖症状（口渇・多飲・多尿・体重減少）がある場合、随時血糖200 mg/dL以上が確認されればその1回で糖尿病と診断できる。症状がない場合は、明らかな高血糖がなければ確認検査が必要であり、1回の随時血糖値だけでは診断は確定しない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "典型症状あり vs 典型症状なし"
+    },
+    {
+      "points": "糖尿病型は空腹時血糖126 mg/dL以上、随時血糖200 mg/dL以上、75 g OGTT 2時間値200 mg/dL以上、HbA1c 6.5%以上のいずれかを満たす状態である。境界型は糖尿病型でも正常型でもない中間の区分であり、糖尿病そのものではないが糖尿病への移行率が高い。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ],
+      "topic": "糖尿病型 vs 境界型"
+    },
+    {
+      "points": "HbA1cは過去約2〜3か月の平均的な血糖状態を反映する慢性の指標で、直近の食事やストレスの影響を受けにくい。一方、血糖値はその時点の急性の値であり、食事・ストレス・体調で変動する。両者が大きく食い違う場合は、HbA1cへの干渉や測定の問題を評価する。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "HbA1c（慢性指標） vs 血糖値（急性の値）"
+    },
+    {
+      "points": "非妊娠者の糖尿病診断基準は、空腹時血糖126 mg/dL以上、随時血糖200 mg/dL以上、OGTT 2時間値200 mg/dL以上、HbA1c 6.5%以上のいずれかである。妊娠糖尿病の診断には別の基準を用いるため、妊娠者にはこの基準をそのまま当てはめられない。本問は非妊娠者を対象としている。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "非妊娠者の診断基準 vs 妊娠糖尿病の診断基準"
+    },
+    {
+      "points": "随時血糖200 mg/dL以上と75 g OGTT 2時間値200 mg/dL以上は、どちらも糖尿病型の基準であるが検査方法が異なる。随時血糖は任意の時点の1回の採血であり、OGTTは75 gのブドウ糖を飲んで2時間後に測定する負荷試験である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "随時血糖200 mg/dL以上 vs 75 g OGTT 2時間値200 mg/dL以上"
+    },
+    {
+      "points": "日本糖尿病学会の基準では、HbA1cのみが繰り返し6.5%以上であっても、それだけで新たに糖尿病と確定診断することはできないとされる。確定診断にはどこかで血糖値の糖尿病型の確認が必要である。一方、同じ採血で血糖値とHbA1cがともに糖尿病型であれば1回で診断できる。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "HbA1cのみの繰り返し陽性 vs 血糖値とHbA1cの同時確認"
+    },
+    {
+      "points": "本問の選択肢a（尿糖陽性）、b（尿蛋白陽性）、d（尿ケトン体陽性）はいずれも尿所見であり、糖尿病の診断基準には含まれない。正答はc（HbA1c 6.7%）とe（口渇・多飲・多尿の症状）で、どちらも随時血糖250 mg/dLという糖尿病型の血糖値と組み合わさることで、1回の検査で診断基準を満たす。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "本問の解法：誤った選択肢3つ vs 正しい選択肢2つ"
+    },
+    {
+      "points": "日本糖尿病学会とADAの診断基準は、随時血糖200 mg/dL以上に典型症状が伴う場合やHbA1c 6.5%以上が糖尿病型である点で一致している。確認方法の表現には差があり、JDSは別日の2回確認または3条件のいずれかを、ADAは明らかな高血糖がない場合の確認検査を求める。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "日本糖尿病学会の基準 vs ADAの基準"
+    }
+  ],
+  "eraConsiderations": [
+    "第119回医師国家試験（2025年2月）の出題時点では、日本糖尿病学会の糖尿病診断基準（委員会報告1999年、国際標準化対応版2012年、糖尿病診療ガイドライン2024）とADA Standards of Care 2025はいずれも公表済みであった。",
+    "糖尿病性ケトアシドーシスの診断基準に関する2024年のADA/EASD/JBDS/AACE/DTS合同コンセンサスも出題前に公表されており、尿ケトン体陽性だけでは診断にならない根拠として用いた。",
+    "WHO/IDF 2006年報告はHbA1cを診断に用いない立場であったが、2011年のWHOの決定以降HbA1c 6.5%が診断基準として受け入れられており、本KBでは現行のJDS・ADA基準を主軸としている。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "糖尿病診断基準",
+      "url": "https://www.jds.or.jp/modules/study/index.php?content_id=10",
+      "publisher": "一般社団法人日本糖尿病学会",
+      "kind": "society",
+      "points": "日本糖尿病学会公式ページ「糖尿病診断基準」。委員会報告（1999年、国際標準化対応版2012年）の全文を掲載。糖尿病型は空腹時血糖≧126 mg/dL、75 g OGTT 2時間値≧200 mg/dL、随時血糖≧200 mg/dL（静脈血漿値）。正常型は空腹時＜110 mg/dLかつ2時間値＜140 mg/dL、境界型はその中間。臨床診断：別日の検査で糖尿病型を2回以上確認すれば診断。1回だけの検査でも診断できる3条件：（1）糖尿病の典型的症状（口渇・多飲・多尿・体重減少）、（2）HbA1c≧6.5%、（3）確実な糖尿病網膜症。HbA1c 6.5%未満だけでは糖尿病を否定できない。妊娠糖尿病は別基準。"
+    },
+    {
+      "id": "SRC2",
+      "title": "2. Diagnosis and Classification of Diabetes: Standards of Care in Diabetes—2025 (Diabetes Care 2025;48(Suppl. 1):S27–S49)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11635041/",
+      "publisher": "American Diabetes Association",
+      "kind": "guideline",
+      "points": "ADA Standards of Care in Diabetes—2025 第2章「診断と分類」。Table 2.1（非妊娠者の糖尿病診断基準）：A1C≧6.5%（48 mmol/mol、NGSP認定法）、空腹時血糖≧126 mg/dL（8時間以上の絶食）、75 g OGTT 2時間値≧200 mg/dL、典型症状または高血糖危機のある者の随時血糖≧200 mg/dL。明らかな高血糖がない場合は確認検査を要する。Table 2.2（前糖尿病域）：A1C 5.7-6.4%、空腹時血糖100-125 mg/dL、2時間値140-199 mg/dL。Table 2.3：HbA1cへの干渉因子（貧血・溶血・輸血・ヘモグロビン異常症・妊娠・透析・エリスロポエチンなど）では血糖基準を用いる。A1Cは過去約2-3か月の平均血糖を反映。"
+    },
+    {
+      "id": "SRC3",
+      "title": "11. Chronic Kidney Disease and Risk Management: Standards of Care in Diabetes—2025 (Diabetes Care 2025;48(Suppl. 1):S239–S251)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11635029/",
+      "publisher": "American Diabetes Association",
+      "kind": "guideline",
+      "points": "ADA Standards of Care in Diabetes—2025 第11章「慢性腎臓病とリスク管理」。尿中アルブミン（随時尿アルブミン/クレアチニン比 UACR）とeGFRは、糖尿病における慢性腎臓病のスクリーニングと経過観察の指標であり、糖尿病そのものの診断基準ではない。1型糖尿病では罹病5年以上、2型糖尿病では全例で年1回以上の評価を推奨。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Diagnostic criteria for diabetes",
+      "url": "https://www.diabetes.org.uk/for-professionals/improving-care/clinical-recommendations-for-professionals/diagnosis-ongoing-management-monitoring/new_diagnostic_criteria_for_diabetes",
+      "publisher": "Diabetes UK",
+      "kind": "society",
+      "points": "Diabetes UK「Diagnostic criteria for diabetes」。WHO 2006年勧告を支持：症状＋随時静脈血漿血糖≧11.1 mmol/L、空腹時血糖≧7.0 mmol/L、OGTT 2時間値≧11.1 mmol/L。症状がなければ別日の確認検査が必要。HbA1c 48 mmol/mol（6.5%）が診断のカットオフで、症状のある者では1回の測定で十分、症状がなければ繰り返しが必要。HbA1cが6.5%未満でも血糖検査による糖尿病診断を否定しない。妊娠糖尿病は別基準。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Definition and diagnosis of diabetes mellitus and intermediate hyperglycaemia: report of a WHO/IDF consultation (WHO, 2006)",
+      "url": "https://iris.who.int/handle/10665/43588",
+      "publisher": "World Health Organization / International Diabetes Federation",
+      "kind": "official",
+      "points": "WHO/IDF合同協議報告（2006年）。糖尿病の診断基準を維持：空腹時血漿血糖≧7.0 mmol/L（126 mg/dL）または2時間血漿血糖≧11.1 mmol/L（200 mg/dL）。中間型高血糖として耐糖能異常（IGT：2時間値7.8-11.0 mmol/L）と空腹時血糖異常（IFG：6.1-6.9 mmol/L）を定義。2006年時点ではHbA1cは診断検査として不適切とされた。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Handbook of Diabetes, 4th Edition, Excerpt #2: Diagnosis and Classification of Diabetes",
+      "url": "https://stage.diabetesincontrol.com/handbook-of-diabetes-4th-edition-excerpt-2-diagnosis-and-classification-of-diabetes/",
+      "publisher": "Handbook of Diabetes, 4th Edition (Wiley-Blackwell) — Diabetes in Control excerpt",
+      "kind": "reference",
+      "points": "Handbook of Diabetes 第4版抜粋「診断と分類」。尿糖（glycosuria）は血糖と尿糖の関係が不良なため糖尿病の診断に用いることはできない。平均の腎閾値は10 mmol/L（約180 mg/dL）で、これを超えると尿中に糖が出現するが、尿検査陰性でも著明な高血糖がありうる。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Diabetic Ketoacidosis: Considerations and Residual Controversies in Management After the 2024 ADA, EASD, JBDS, AACE, and DST Joint Consensus",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13284666/",
+      "publisher": "Current Diabetes Reviews (Bentham Science)",
+      "kind": "review",
+      "points": "2024年ADA/EASD/JBDS/AACE/DTS合同コンセンサス後のDKA総説。DKAの診断基準（3要素すべて必要）：（D）血糖≧11.1 mmol/L（200 mg/dL）または既知の糖尿病、（K）β-ヒドロキシ酪酸≧3.0 mmol/Lまたは尿ケトン2+以上、（A）pH＜7.3および/または重炭酸＜18 mmol/L。尿ケトンは血中β-ヒドロキシ酪酸が測定できない場合の代替にすぎない。"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

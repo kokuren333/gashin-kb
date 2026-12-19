@@ -1,0 +1,555 @@
+{
+  "conceptId": "enterohemorrhagic-escherichia-coli-infection",
+  "nameJa": "腸管出血性大腸菌感染症",
+  "nameEn": "Enterohemorrhagic Escherichia coli infection",
+  "questionIds": [
+    "medical-112-A-004",
+    "medical-112-A-036"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "腸管出血性大腸菌感染症は、ベロ毒素（志賀毒素、Verotoxin／Shiga toxin）を産生する腸管出血性大腸菌による全身性疾病である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "代表的な血清型はO157:H7であり、日本ではO26やO111なども比較的多く報告されている。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "ベロ毒素にはVT1とVT2の2種類があり、VT2を含む菌株が重症化や溶血性尿毒症症候群と関連しやすいとされる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "腸管出血性大腸菌は志賀毒素産生性大腸菌とほぼ同義に用いられ、英語ではEHECまたはSTECと呼ばれる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態生理",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "菌は経口摂取され、腸管上皮に接着して出血性大腸炎を起こし、産生した志賀毒素が血流に入って全身の血管内皮を障害する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "志賀毒素はグロボトリアオシルセラミドを発現する細胞に結合し、蛋白合成を阻害して細胞死を誘導する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "溶血性尿毒症症候群は志賀毒素によって惹起される血栓性微小血管障害であり、微小血管内で血小板血栓が形成されて赤血球が破砕される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "腎糸球体の血管内皮障害が急性腎障害の主因であり、脳症や膵炎、心筋障害などの腎外合併症も同じ微小血管障害の延長で起こりうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "疫学",
+      "statements": [
+        {
+          "id": "C9",
+          "text": "主な感染源はウシなどの家畜であり、加熱不十分な牛肉、生肉、生牛乳、汚染された野菜や飲料水などを介して感染する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "発症に必要な菌数は100個程度と少なく、ヒトからヒトへの二次感染や家族内感染が起こりやすい。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "日本では夏から秋にかけて報告が増加し、年間報告数はおおむね3,000例を超える水準で推移してきた。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5",
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "小児と高齢者は感受性が高く、溶血性尿毒症症候群は5歳未満の小児に最も多く、0〜4歳が報告の半数を占めた年もある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5",
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症状",
+      "statements": [
+        {
+          "id": "C13",
+          "text": "潜伏期はおおむね2〜8日で、平均3〜4日とされる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "初発症状は水様性下痢と激しい腹痛であり、数日で血便を伴う出血性大腸炎へ移行することが多い。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "発熱は軽度か認めないことが多く、嘔吐や38℃台の発熱を伴うこともある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "溶血性尿毒症症候群は下痢発症から1週間前後、下痢が軽快し始める頃に発症することが多く、尿量減少、蒼白、疲労感などが手がかりになる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断",
+      "statements": [
+        {
+          "id": "C17",
+          "text": "診断は便からの菌の分離・同定と、分離菌におけるベロ毒素産生の確認または毒素遺伝子の検出による。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "溶血性尿毒症症候群を発症した例に限っては、便からのベロ毒素検出や血清中のO抗原凝集抗体・抗ベロ毒素抗体の検出でも診断できる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "溶血性尿毒症症候群の診断は、破砕状赤血球を伴う溶血性貧血、血小板減少、急性腎傷害の3主徴による。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "2014年のガイドラインでは、溶血性尿毒症症候群の3主徴の目安としてHb 10 g/dL未満、血小板数15万/μL未満、血清クレアチニン値が年齢・性別基準値の1.5倍以上が挙げられている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "溶血性貧血の裏付けとしてLDHの著明な上昇、ハプトグロビン低下、ビリルビン上昇、末梢血塗抹での破砕赤血球の確認が参考になる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C22",
+          "text": "腸管出血性大腸菌感染症の治療の基本は補液などの支持療法であり、脱水の是正と溶血性尿毒症症候群の早期発見のための経過観察が中心である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "抗菌薬は溶血性尿毒症症候群の発症リスクを高めるおそれがあるため、STEC O157や志賀毒素2産生株の感染では原則として投与を避ける。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "止痢薬などの腸管運動抑制薬は毒素の排出を遅らせるおそれがあり、血便を伴う感染では投与を避ける。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "溶血性尿毒症症候群に対する特異的治療は確立しておらず、輸液管理、透析などの急性血液浄化療法、輸血、高血圧管理などの支持療法が中心である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "血清クレアチニン値が年齢・性別基準値上限の2倍以上に上昇した際には、急性血液浄化療法が施行できる施設での診療を考慮することが推奨されている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prognosis",
+      "title": "予後・合併症",
+      "statements": [
+        {
+          "id": "C27",
+          "text": "多くの症例は1週間程度で回復するが、感染者の数％から10％程度に溶血性尿毒症症候群を合併する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "溶血性尿毒症症候群の致死率は報告により1〜5％程度とされ、慢性腎障害や神経学的後遺症を残すことがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "溶血性尿毒症症候群の腎外合併症として、意識障害や痙攣を伴う急性脳症、腸重積や腸閉塞、膵炎などが報告されている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "法制度・感染対策",
+      "statements": [
+        {
+          "id": "C30",
+          "text": "腸管出血性大腸菌感染症は感染症法の三類感染症であり、診断した医師は患者と無症状病原体保有者のいずれについても直ちに最寄りの保健所長を経由して都道府県知事に届け出なければならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "三類感染症では飲食物に直接接触する業務への就業制限が行われるが、入院勧告の対象ではなく、入院医療費の公費負担の対象でもない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "学校保健安全法施行規則では腸管出血性大腸菌感染症は第三種の学校感染症とされ、学校医その他の医師が感染のおそれがないと認めるまで出席停止となる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "治癒の確認には、24時間以上の間隔をおいた連続2回の検便でいずれも病原体が検出されないことが必要とされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10",
+            "SRC11"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "EPECは乳幼児の水様性下痢の原因となり、ベロ毒素を産生せず出血性大腸炎や溶血性尿毒症症候群を起こさない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC6"
+      ],
+      "topic": "腸管病原性大腸菌（EPEC）との対比"
+    },
+    {
+      "points": "EIECや赤痢菌は腸管上皮への侵入による赤痢様症状を起こすが、EHECは侵入ではなく志賀毒素による出血性大腸炎が主体である。赤痢菌は三類感染症の細菌性赤痢として別に届け出る。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "腸管侵入性大腸菌（EIEC）・赤痢菌との対比"
+    },
+    {
+      "points": "ETECは旅行者下痢の代表で水様性下痢を起こすが、血便や溶血性尿毒症症候群は通常みられない。",
+      "sourceIds": [
+        "SRC6",
+        "SRC9"
+      ],
+      "topic": "腸管毒素原性大腸菌（ETEC）との対比"
+    },
+    {
+      "points": "サルモネラ腸炎は発熱を伴う水様性下痢が多く、血便を伴うことはあるが、EHECのような溶血性尿毒症症候群の合併は特徴的ではない。",
+      "sourceIds": [
+        "SRC6",
+        "SRC9"
+      ],
+      "topic": "サルモネラとの対比"
+    },
+    {
+      "points": "カンピロバクター腸炎は発熱と腹痛、水様性ないし血性下痢を起こすが、溶血性尿毒症症候群ではなくギラン・バレー症候群との関連が知られる。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "カンピロバクターとの対比"
+    },
+    {
+      "points": "C. difficile感染症は抗菌薬使用後の偽膜性腸炎で、EHECと異なり抗菌薬が誘因となり、溶血性尿毒症症候群は合併しない。",
+      "sourceIds": [
+        "SRC8"
+      ],
+      "topic": "クロストリディオイデス・ディフィシルとの対比"
+    },
+    {
+      "points": "潰瘍性大腸炎は血便と腹痛を繰り返す慢性炎症性腸疾患で、発熱や感染曝露歴がなく、便培養で病原菌は検出されず、溶血性貧血・血小板減少・急性腎障害の3主徴は呈さない。",
+      "sourceIds": [
+        "SRC4",
+        "SRC6"
+      ],
+      "topic": "潰瘍性大腸炎との対比"
+    },
+    {
+      "points": "aHUSは志賀毒素によらない血栓性微小血管障害で、下痢の先行がなく、補体異常などが背景にあり、EHECによるHUSとは原因と治療方針が異なる。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "非典型溶血性尿毒症症候群（aHUS）との対比"
+    },
+    {
+      "points": "TTPはADAMTS13活性の著減による血栓性微小血管障害で、神経症状と発熱が目立ち、腎障害は比較的軽く、下痢の先行はない。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "血栓性血小板減少性紫斑病（TTP）との対比"
+    },
+    {
+      "points": "DICは凝固系の亢進と消費による出血傾向と臓器障害で、凝固検査の異常（PT延長、フィブリノゲン低下、FDP上昇）を伴う。EHECによるHUSは血栓性微小血管障害で破砕赤血球を伴う溶血性貧血が主体であり、DICの典型的な凝固異常は必須ではない。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "播種性血管内凝固（DIC）との対比"
+    },
+    {
+      "points": "AIHAは自己抗体による赤血球破壊で直接クームス試験が陽性となり、血小板減少と急性腎障害を3主徴として伴うことはない。HUSの溶血は微小血管障害による機械的破砕である。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "自己免疫性溶血性貧血（AIHA）との対比"
+    },
+    {
+      "points": "EHEC感染の主病変は腸管と腎であり、急性肝不全は典型的な合併症ではない。黄疸は溶血によるビリルビン上昇で説明でき、肝細胞壊死による肝不全とは異なる。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5"
+      ],
+      "topic": "急性肝不全との対比"
+    },
+    {
+      "points": "コレラは大量の米のとぎ汁様下痢で血便はなく、腸チフスは持続する高熱とバラ疹が特徴である。いずれもEHECと同じ三類感染症だが、臨床像と合併症が異なる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "コレラ・腸チフスとの対比"
+    },
+    {
+      "points": "VT1とVT2はいずれもベロ毒素だが、VT2産生株のほうが溶血性尿毒症症候群の発症と関連が強いとされ、検査では毒素型の区別が重症度評価の参考になる場合がある。",
+      "sourceIds": [
+        "SRC5",
+        "SRC6"
+      ],
+      "topic": "志賀毒素1と志賀毒素2の対比"
+    }
+  ],
+  "eraConsiderations": [
+    "1996年の堺市での大規模集団感染を機に日本小児腎臓病学会がEHEC感染に伴うHUSの診断・治療ガイドラインを作成し、2000年に改訂版が発行された。",
+    "2006年4月の届出基準の変更で、HUS発症例に限って菌分離がなくても便からのベロ毒素検出や血清抗体検出による診断が届出対象となった。",
+    "2014年に溶血性尿毒症症候群の診断・治療ガイドラインが新たに作成され、HUSの3主徴の数値目安や急性腎傷害の評価、急性血液浄化療法の検討基準が示された。2014年版と2000年改訂版では血小板減少の目安が異なるとの記載があり、版による数値の違いに注意が必要である[?]。",
+    "2011年のドイツでのO104:H4による大規模集団発生は、従来のO157中心の理解に加えて非O157株や凝集性大腸菌とのハイブリッド株にも注意が必要であることを示した。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "感染症の予防及び感染症の患者に対する医療に関する法律",
+      "url": "https://laws.e-gov.go.jp/law/410AC0000000114",
+      "publisher": "e-Gov法令検索",
+      "kind": "law",
+      "points": "三類感染症の定義、医師の届出義務、就業制限、入院勧告・公費負担の対象範囲の根拠。"
+    },
+    {
+      "id": "SRC2",
+      "title": "腸管出血性大腸菌感染症",
+      "url": "https://www.mhlw.go.jp/bunya/kenkou/kekkaku-kansenshou11/01-03-03.html",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "定義、臨床的特徴、届出基準（確定例・無症状病原体保有者）、検査方法。"
+    },
+    {
+      "id": "SRC3",
+      "title": "学校保健安全法施行規則",
+      "url": "https://laws.e-gov.go.jp/law/333M50000080018/20160401_428M60000080004",
+      "publisher": "e-Gov法令検索",
+      "kind": "law",
+      "points": "第三種学校感染症に腸管出血性大腸菌感染症が含まれること、出席停止の期間基準。"
+    },
+    {
+      "id": "SRC4",
+      "title": "溶血性尿毒症症候群の診断・治療ガイドライン",
+      "url": "https://jsn.or.jp/academicinfo/report/hus2013book.pdf",
+      "publisher": "日本腎臓学会",
+      "kind": "guideline",
+      "points": "HUSの3主徴と数値目安、急性腎傷害の評価、支持療法と血液浄化療法、aHUS・TTPとの鑑別。"
+    },
+    {
+      "id": "SRC5",
+      "title": "IASR 30-5 腸管出血性大腸菌感染症、HUS",
+      "url": "https://idsc.niid.go.jp/iasr/30/351/dj3511.html",
+      "publisher": "国立感染症研究所",
+      "kind": "official",
+      "points": "HUSの発症率・年齢分布・致死率・合併症、血清型と毒素型の分布。"
+    },
+    {
+      "id": "SRC6",
+      "title": "腸管出血性大腸菌感染症（O157など）",
+      "url": "https://idsc.tmiph.metro.tokyo.lg.jp/diseases/ehec/",
+      "publisher": "東京都感染症情報センター",
+      "kind": "official",
+      "points": "感染経路、少量菌数での感染、症状、診断法、三類感染症としての届出、第三種学校感染症としての扱い。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Signs and Symptoms: Multistate Outbreak of E. coli O157:H7 Infections, April 2018",
+      "url": "https://archive.cdc.gov/www_cdc_gov/ecoli/2018/o157h7-04-18/signs-symptoms.html",
+      "publisher": "Centers for Disease Control and Prevention",
+      "kind": "official",
+      "points": "潜伏期2〜8日、血性下痢と腹痛、HUSの発症時期と症状、抗菌薬に関する注意。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Shiga Toxin-Producing Escherichia coli (STEC)",
+      "url": "https://cdphe.colorado.gov/dcphr/communicable-disease-manual/shiga-toxin-producing-e-coli-stec",
+      "publisher": "Colorado Department of Public Health and Environment",
+      "kind": "official",
+      "points": "抗菌薬と止痢薬がHUSリスクを高めるため原則用いないこと、支持療法中心の治療方針。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Shiga-toxin-producing Escherichia coli and haemolytic uraemic syndrome",
+      "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(05)71144-2/abstract",
+      "publisher": "The Lancet",
+      "kind": "primary",
+      "points": "志賀毒素の病態、抗菌薬・止痢薬・NSAIDsを避けること、HUSの支持療法中心の管理。"
+    },
+    {
+      "id": "SRC10",
+      "title": "疾患別情報「腸管出血性大腸菌感染症」",
+      "url": "https://www.pref.kanagawa.jp/sys/eiken/003_center/0307_shikkan/files/130909_05.htm",
+      "publisher": "神奈川県衛生研究所",
+      "kind": "official",
+      "points": "血清型、治癒確認のための連続2回検便、第三種学校感染症としての出席停止。"
+    },
+    {
+      "id": "SRC11",
+      "title": "腸管出血性大腸菌感染症について",
+      "url": "https://www.pref.tokushima.lg.jp/tokuho/taisaku/2016070400259",
+      "publisher": "徳島県保健所",
+      "kind": "official",
+      "points": "直ちに届け出ること、就業制限、治癒確認の検便基準、学校保健安全法での出席停止。"
+    },
+    {
+      "id": "SRC12",
+      "title": "感染症発生動向調査週報 第21週",
+      "url": "https://idsc.niid.go.jp/idwr/douko/2005d/21douko.html",
+      "publisher": "国立感染症研究所",
+      "kind": "official",
+      "points": "年間報告数と夏季ピーク、年齢分布、HUS発症率約6〜7％、感染経路。"
+    }
+  ],
+  "researchedBy": "Muse survey (wave40)",
+  "researchedAt": "",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

@@ -1,0 +1,503 @@
+{
+  "conceptId": "dyslipidemia",
+  "nameJa": "脂質異常症",
+  "nameEn": "Dyslipidemia",
+  "questionIds": [
+    "medical-120-E-037"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・診断基準",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "脂質異常症は、LDLコレステロール、HDLコレステロール、トリグリセライドのいずれかの異常を指す疾患概念であり、動脈硬化性疾患の主要な危険因子である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "日本の診断基準では、LDLコレステロール140mg/dL以上を高LDLコレステロール血症とする。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "LDLコレステロール120〜139mg/dLは境界域高LDLコレステロール血症であり、他の高リスク病態がないかを検討し、治療の必要性を考慮する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "HDLコレステロール40mg/dL未満を低HDLコレステロール血症とする。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "トリグリセライドは空腹時150mg/dL以上、随時175mg/dL以上を高トリグリセライド血症とする。空腹時とは基本的に10時間以上の絶食を指す。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "non-HDLコレステロール170mg/dL以上を高non-HDLコレステロール血症とし、150〜169mg/dLは境界域高non-HDLコレステロール血症とする。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "脂質異常症の診断基準はLDLコレステロール、HDLコレステロール、トリグリセライド、non-HDLコレステロールのいずれか1項目に当てはまれば満たされ、すべてを満たす必要はない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "case-application",
+      "title": "本問症例への当てはめ",
+      "statements": [
+        {
+          "id": "C8",
+          "text": "本症例のLDLコレステロール183mg/dLは140mg/dL以上であり、高LDLコレステロール血症の基準を満たす。これにより脂質異常症と診断される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "本症例のHDLコレステロール58mg/dLは40mg/dL以上であり、低HDLコレステロール血症には当てはまらない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "本症例のトリグリセライド130mg/dLは空腹時150mg/dL未満であり、高トリグリセライド血症には当てはまらない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "本症例では総コレステロール値が示されていないため、non-HDLコレステロールは与えられた数値だけでは算出できない。ただしLDLコレステロール単独で診断基準を満たすため、診断には影響しない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "本症例は脳卒中・冠動脈疾患・末梢動脈疾患の既往がなく、服薬もないため、動脈硬化性疾患の二次予防ではなく一次予防の枠組みで評価される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "LDLコレステロールはFriedewald式（総コレステロール−HDLコレステロール−トリグリセライド/5）で求めるか直接法で測定する。トリグリセライド400mg/dL以上の場合は直接法またはnon-HDLコレステロールを用いる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態・分類・二次性原因",
+      "statements": [
+        {
+          "id": "C14",
+          "text": "LDLコレステロールは動脈壁に沈着して動脈硬化を進展させる主要なアテローム性リポ蛋白であり、その血中濃度と曝露期間が心血管リスクを決める。HDLコレステロールは末梢から肝臓へコレステロールを運ぶ逆転送に関わる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "脂質異常症は原発性と二次性に大別される。原発性は遺伝子変異による脂質代謝の異常であり、二次性は他の疾患・薬剤・生活習慣によって生じる。二次性は全脂質異常症の約3〜4割を占める。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC6",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "二次性脂質異常症の原因には、甲状腺機能低下症、ネフローゼ症候群、慢性腎臓病、原発性胆汁性胆管炎などの胆汁うっ滞、糖尿病、肥満、クッシング症候群、飲酒、喫煙、薬剤などがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "甲状腺機能低下症ではLDL受容体の発現低下によりLDLコレステロールが上昇し、甲状腺ホルモンの補充により改善しうる。LDLコレステロール高値の評価では甲状腺機能の確認が重要である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "糖尿病やインスリン抵抗性に伴う脂質異常は、高トリグリセライド血症、低HDLコレステロール血症、小型高密度LDLの増加を特徴とするアテローム性脂質異常である。本症例の脂質パターンはこの型には当てはまらない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "家族性高コレステロール血症はLDL受容体などの遺伝子変異による原発性脂質異常症である。未治療の成人でLDLコレステロール190mg/dL以上、腱黄色腫、若年性冠動脈疾患の家族歴などが診断の手がかりになり、遺伝学的検査で確定しうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7",
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "合併症・治療",
+      "statements": [
+        {
+          "id": "C20",
+          "text": "脂質異常症は通常無症状であり、健診の血液検査で初めて指摘されることが多い。放置すると動脈硬化が進行し、心筋梗塞や脳梗塞の危険が高まる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "トリグリセライドが著明に高値（1000mg/dLを超える水準）になると、腹痛・悪心・嘔吐を伴う急性膵炎を来しうる。高度の高トリグリセライド血症では心血管リスクに加えて膵炎の危険にも注意する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "治療の基本は食事療法・運動療法・禁煙などの生活習慣改善である。LDLコレステロール高値の第一の原因は食事中の飽和脂肪酸のとりすぎであり、その是正がLDLコレステロール低下の第一歩になる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "脂質異常症の診断基準に当てはまる場合でも、すぐに治療が必要というわけではない。生活習慣の改善とあわせて、動脈硬化性疾患のリスクに応じて薬物治療の必要性を検討する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "スタチンはLDLコレステロール低下の中心的な薬剤であり、動脈硬化性疾患の一次予防と二次予防に用いられる。治療の主目標はLDLコレステロールの低下である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "HDLコレステロールは単独では薬物介入の対象とはならない。運動・減量・禁煙によりHDLコレステロールの上昇が見込まれる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "脂質異常症の評価では、二次性原因の検索として甲状腺機能、腎機能、血糖、薬剤歴、飲酒歴などを確認する。原因疾患や薬剤が見つかれば、その対応が治療の中心になる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "differential",
+      "title": "鑑別・誤選択肢の根拠",
+      "statements": [
+        {
+          "id": "C27",
+          "text": "肥満の判定はBMI25以上であり、本症例のBMIは65kgを身長1.7mの2乗で割った約22.5で、25未満のため肥満には当てはまらない。標準とされるBMIは22.0である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "肥満症はBMI25以上の肥満に、肥満に関連する健康障害または内臓脂肪蓄積が加わり、医学的に減量を要する病態である。BMIが25未満の本症例には当てはまらない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "高血圧の診断基準は診察室血圧140/90mmHg以上であり、本症例の血圧128/74mmHgはこれを満たさない。家庭血圧の診断基準135/85mmHg以上にも当てはまらない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "糖尿病の診断に用いる糖尿病型の基準は、空腹時血糖126mg/dL以上、75g経口ブドウ糖負荷試験2時間値200mg/dL以上、随時血糖200mg/dL以上、HbA1c6.5%以上のいずれかである。本症例の空腹時血糖102mg/dL、HbA1c5.5%はいずれも満たさない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "メタボリックシンドロームの診断には腹囲（男性85cm以上、女性90cm以上）が必須項目であり、腹囲に加えて脂質・血圧・血糖の選択項目のうち2項目以上を要する。本症例の腹囲81cmは基準未満のため診断されない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "メタボリックシンドロームの選択項目は、脂質（中性脂肪150mg/dL以上またはHDLコレステロール40mg/dL未満）、血圧（収縮期130mmHg以上または拡張期85mmHg以上）、血糖（空腹時血糖110mg/dL以上）である。本症例はいずれの項目にも当てはまらない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "メタボリックシンドロームの診断基準で用いられる脂質の指標は中性脂肪とHDLコレステロールのみであり、LDLコレステロールは含まれない。一方、脂質異常症の診断ではLDLコレステロール140mg/dL以上が単独で診断基準を満たす。本症例は中性脂肪130mg/dL、HDLコレステロール58mg/dLでメタボリックシンドロームの脂質項目には当てはまらないが、LDLコレステロール183mg/dLにより脂質異常症と診断される。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "脂質異常症の診断 vs メタボリックシンドロームの脂質項目"
+    },
+    {
+      "points": "LDLコレステロール140mg/dL以上は脂質異常症の診断基準（スクリーニング基準）であり、治療開始の基準そのものではない。管理目標値は動脈硬化性疾患の発症リスクに応じて個別に設定され、診断基準の数値と目標値とは別の概念である。基準に当てはまっても直ちに薬物治療が必要なわけではない。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "診断基準 vs 管理目標値"
+    },
+    {
+      "points": "LDLコレステロール120〜139mg/dLは境界域高LDLコレステロール血症であり、140mg/dL以上の高LDLコレステロール血症とは区別される。境界域の場合は他の高リスク病態がないかを検討し、治療の必要性を考慮する。本症例の183mg/dLは境界域ではなく高LDLコレステロール血症である。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "境界域高LDLコレステロール血症 vs 高LDLコレステロール血症"
+    },
+    {
+      "points": "トリグリセライドの基準値は採血条件で異なり、空腹時150mg/dL以上、随時175mg/dL以上が高トリグリセライド血症である。空腹時とは基本的に10時間以上の絶食を指し、確認できない場合は随時として扱う。本症例は空腹時採血で130mg/dLであり、どちらの基準でも高値には当たらない。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "空腹時トリグリセライド150 vs 随時175"
+    },
+    {
+      "points": "肥満はBMI25以上の体格の判定であり、肥満症はBMI25以上の肥満に健康障害または内臓脂肪蓄積が加わり医学的に減量を要する病態である。メタボリックシンドロームは腹囲を必須項目とする別の疾患概念で、BMI25未満でも診断されうる。本症例はBMI約22.5、腹囲81cmであり、いずれにも当てはまらない。",
+      "sourceIds": [
+        "SRC9",
+        "SRC2"
+      ],
+      "topic": "肥満 vs 肥満症 vs メタボリックシンドローム"
+    },
+    {
+      "points": "BMIは体重を身長の2乗で割った全身の体格指標であり、腹囲は内臓脂肪蓄積の目安となる胴回りの長さである。BMIが正常範囲でも腹囲が基準以上なら内臓脂肪型肥満が疑われ、逆にBMIが高くても腹囲が基準未満のこともある。両者は別の測定値であり、どちらか一方だけでは内臓脂肪の状態は決まらない。",
+      "sourceIds": [
+        "SRC9",
+        "SRC2"
+      ],
+      "topic": "BMI vs 腹囲"
+    },
+    {
+      "points": "高血圧の診断基準は診察室血圧140/90mmHg以上である。一方、メタボリックシンドロームの血圧項目は収縮期130mmHg以上または拡張期85mmHg以上と、診断基準より低い閾値が用いられる。本症例の128/74mmHgはどちらの基準も満たさない。",
+      "sourceIds": [
+        "SRC4",
+        "SRC2"
+      ],
+      "topic": "高血圧の診断基準140/90 vs メタボリックシンドロームの血圧項目130/85"
+    },
+    {
+      "points": "糖尿病の診断に用いる糖尿病型の基準は空腹時血糖126mg/dL以上、HbA1c6.5%以上である。メタボリックシンドロームの血糖項目は空腹時血糖110mg/dL以上とより低く、特定健診の保健指導判定値は空腹時血糖100mg/dL以上またはHbA1c5.6%以上とさらに低い。本症例の空腹時血糖102mg/dL、HbA1c5.5%は糖尿病型には程遠いが、保健指導判定値の血糖100mg/dL以上には当てはまる点に注意する。",
+      "sourceIds": [
+        "SRC3",
+        "SRC2",
+        "SRC10"
+      ],
+      "topic": "糖尿病型126/6.5 vs メタボ血糖項目110 vs 保健指導判定値100/5.6"
+    },
+    {
+      "points": "原発性脂質異常症は遺伝子変異による脂質代謝の異常であり、二次性脂質異常症は他の疾患・薬剤・生活習慣によって生じる。二次性は全脂質異常症の約3〜4割を占め、原因疾患や薬剤への対応が治療の中心になる。原因検索をせずに原発性と決めつけてはならない。",
+      "sourceIds": [
+        "SRC6",
+        "SRC5"
+      ],
+      "topic": "原発性脂質異常症 vs 二次性脂質異常症"
+    },
+    {
+      "points": "高LDLコレステロール血症は動脈硬化を直接進展させるアテローム性リポ蛋白の増加であり、高トリグリセライド血症は主にトリグリセライドリッチリポ蛋白の増加、低HDLコレステロール血症は逆転送系の低下を反映する。いずれか1項目の異常で脂質異常症と診断されるが、病態と心血管リスクへの関与の仕方は異なる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ],
+      "topic": "高LDL vs 高トリグリセライド vs 低HDL"
+    },
+    {
+      "points": "non-HDLコレステロールは総コレステロールからHDLコレステロールを引いた値で、LDLを含むすべてのアテローム性リポ蛋白のコレステロールを反映する。トリグリセライド400mg/dL以上の場合、Friedewald式によるLDLコレステロールの算出は不正確になるため、直接法またはnon-HDLコレステロールを用いる。本症例のトリグリセライドは130mg/dLであり、この問題は生じない。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "non-HDLコレステロール vs LDLコレステロール"
+    },
+    {
+      "points": "家族性高コレステロール血症はLDL受容体などの遺伝子変異による原発性脂質異常症で、未治療の成人でLDLコレステロール190mg/dL以上、腱黄色腫、若年性冠動脈疾患の家族歴が診断の手がかりになる。一般の高LDLコレステロール血症は生活習慣や多因子性のことが多く、LDL値だけでは家族性と断定できない。本症例のLDL183mg/dLは190mg/dL未満であり、家族歴や身体所見の記載もない。",
+      "sourceIds": [
+        "SRC7",
+        "SRC8"
+      ],
+      "topic": "家族性高コレステロール血症 vs 一般の高LDLコレステロール血症"
+    },
+    {
+      "points": "脂質異常症は通常無症状であり、健診で初めて指摘されることが多い。一方、トリグリセライドが著明に高値になると腹痛・悪心・嘔吐を伴う急性膵炎を来しうる。無症状だから軽症というわけではなく、動脈硬化は無症状のまま進行する。",
+      "sourceIds": [
+        "SRC5"
+      ],
+      "topic": "無症状の脂質異常症 vs 高トリグリセライド血症による急性膵炎"
+    },
+    {
+      "points": "HDLコレステロールの低値は動脈硬化リスクのマーカーであるが、HDLコレステロールは単独では薬物介入の対象とはならない。HDLを上げる薬物が心血管イベントを一貫して減らすことは示されておらず、治療の主目標はLDLコレステロールの低下とトリグリセライドの管理である。運動・減量・禁煙によりHDLコレステロールの上昇が見込まれる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ],
+      "topic": "低HDLコレステロール血症 vs HDLを薬物目標にしないこと"
+    }
+  ],
+  "eraConsiderations": [
+    "第120回（2026年）出題時は、日本動脈硬化学会「動脈硬化性疾患予防ガイドライン2022年版」の診断基準（LDL140以上、HDL40未満、空腹時トリグリセライド150以上、non-HDL170以上）が基準であり、本問の正答はこの基準に沿って決まる。",
+    "メタボリックシンドロームの診断基準は2005年に8学会合同で発表されたものが用いられており、腹囲（男性85cm以上、女性90cm以上）を必須項目とし、脂質・血圧・血糖のうち2項目以上を要する。",
+    "高血圧の診断基準は日本高血圧学会「高血圧治療ガイドライン2019」の診察室血圧140/90mmHg以上、糖尿病の診断基準は日本糖尿病学会の委員会報告（空腹時血糖126以上、HbA1c6.5%以上）による。",
+    "本問は空腹時採血の数値が与えられた健診事例であり、トリグリセライドの判定には空腹時の基準150mg/dL以上を用いる。随時の基準175mg/dL以上を誤って適用してはならない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "脂質異常症",
+      "url": "https://kennet.mhlw.go.jp/information/information/metabolic/m-05-004.html",
+      "publisher": "厚生労働省 e-ヘルスネット",
+      "kind": "official",
+      "points": "脂質異常症の診断基準表（LDL140以上、120-139境界域、HDL40未満、空腹時TG150以上・随時175以上、non-HDL170以上・150-169境界域）、Friedewald式とTG400以上での対応、HDLは単独で薬物介入対象外、基準該当でも直ちに治療が必要なわけではない、飽和脂肪酸とLDLの関係"
+    },
+    {
+      "id": "SRC2",
+      "title": "メタボリックシンドロームの診断基準（生活習慣病健診・保健指導の在り方に関する検討会 第3回資料）",
+      "url": "https://www.mhlw.go.jp/shingi/2005/08/s0826-9d.html",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "メタボリックシンドローム診断基準（2005）：腹囲男性85cm以上・女性90cm以上を必須項目とし、脂質（TG150以上またはHDL40未満）、血圧（130/85以上）、血糖（空腹時110以上）のうち2項目以上"
+    },
+    {
+      "id": "SRC3",
+      "title": "糖尿病診断基準",
+      "url": "https://www.jds.or.jp/modules/study/index.php?content_id=10",
+      "publisher": "日本糖尿病学会",
+      "kind": "society",
+      "points": "糖尿病の分類と診断基準：糖尿病型は空腹時血糖126mg/dL以上、75gOGTT2時間値200以上、随時血糖200以上、HbA1c6.5%以上；正常型は空腹時110未満かつ2時間値140未満"
+    },
+    {
+      "id": "SRC4",
+      "title": "Key Points of the 2019 Japanese Society of Hypertension Guidelines for the Management of Hypertension",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6875598/",
+      "publisher": "日本高血圧学会（Korean Circulation JournalによるJSH2019要点）",
+      "kind": "guideline",
+      "points": "高血圧の診断基準は診察室血圧140/90mmHg以上（JSH2019で変更なし）、家庭血圧135/85mmHg以上、血圧分類（正常120/80未満、高値血圧130-139/80-89）"
+    },
+    {
+      "id": "SRC5",
+      "title": "Dyslipidemia",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK560891/?report=printable",
+      "publisher": "StatPearls, NCBI Bookshelf",
+      "kind": "reference",
+      "points": "脂質異常症の定義（LDL・HDL・トリグリセライドの異常）、原発性・二次性の分類、LDLの動脈硬化への関与、無症状性、TG著明高値での急性膵炎、スタチンを中心とする治療"
+    },
+    {
+      "id": "SRC6",
+      "title": "Secondary dyslipidemia: its treatments and association with atherosclerosis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7936375/",
+      "publisher": "Global Health & Medicine (PMC)",
+      "kind": "review",
+      "points": "二次性脂質異常症の分類と原因一覧（甲状腺機能低下症、ネフローゼ症候群、CKD、胆汁うっ滞、糖尿病、肥満、クッシング症候群、薬剤、飲酒、喫煙）、二次性は全脂質異常症の約30-40%"
+    },
+    {
+      "id": "SRC7",
+      "title": "Clinical Diagnostic Criteria for Healthcare Providers",
+      "url": "https://familyheart.org/diagnosing-familial-hypercholesterolemia/clinical-diagnostic-criteria-for-healthcare-providers",
+      "publisher": "Family Heart Foundation",
+      "kind": "society",
+      "points": "家族性高コレステロール血症のSimon Broome基準（成人で総コレステロール290超またはLDL190超、腱黄色腫、遺伝子変異）、Dutch Lipid Clinic Network基準（LDL190-249で3点、腱黄色腫6点など）"
+    },
+    {
+      "id": "SRC8",
+      "title": "Genetic Testing for Children with Familial Hypercholesterolemia",
+      "url": "https://www.jstage.jst.go.jp/article/jat/33/3/33_RV22046/_pdf",
+      "publisher": "日本動脈硬化学会（Journal of Atherosclerosis and Thrombosis）",
+      "kind": "society",
+      "points": "家族性高コレステロール血症の診断基準（Simon Broome・Dutch Lipid Clinic）の日本動脈硬化学会による解説、遺伝子検査の適応"
+    },
+    {
+      "id": "SRC9",
+      "title": "肥満と健康",
+      "url": "https://kennet.mhlw.go.jp/information/information/food/e-02-001.html",
+      "publisher": "厚生労働省 e-ヘルスネット",
+      "kind": "official",
+      "points": "肥満の定義（成人）：BMI25以上のものを肥満と定義、肥満度分類（25-30が肥満1度、35以上が高度肥満）、標準とされるBMI22.0、BMI25以上でも医学的に減量を要する状態とは限らない"
+    },
+    {
+      "id": "SRC10",
+      "title": "血糖（糖尿病）",
+      "url": "https://kennet.mhlw.go.jp/slp/event/disease/diabetes/index",
+      "publisher": "厚生労働省 e-ヘルスネット（スマート・ライフ・プロジェクト）",
+      "kind": "official",
+      "points": "血糖値の区分：空腹時血糖126以上・HbA1c6.5%以上で受診勧奨、保健指導判定値は空腹時血糖100-109・HbA1c5.6-5.9、基準範囲内は空腹時血糖99以下・HbA1c5.5以下"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

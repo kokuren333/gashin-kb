@@ -1,0 +1,556 @@
+{
+  "conceptId": "drug-induced-liver-injury",
+  "nameJa": "薬剤性肝障害",
+  "nameEn": "Drug-induced liver injury",
+  "questionIds": [
+    "medical-115-B-035",
+    "medical-117-D-039"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "薬剤性肝障害とは、処方薬、市販薬、漢方薬、健康食品・サプリメントなどの摂取によって生じる肝障害の総称である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "薬剤性肝障害は特異的な診断マーカーが存在せず、他の原因を除外して診断する除外診断である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "原因となる物質は医薬品に限らず、患者が「薬」と認識していない市販の総合感冒薬、漢方薬、健康食品・サプリメントも含まれるため、問診では摂取しているすべてのものを具体的に聴取する必要がある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態生理・分類",
+      "statements": [
+        {
+          "id": "C4",
+          "text": "薬剤性肝障害は機序により、用量依存性で予測可能な直接型（中毒性）、用量非依存性で予測困難な特異体質性、薬物の免疫系への作用による間接型の3つに大別される。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "直接型の代表はアセトアミノフェン過量摂取であり、通常はグルタチオンで解毒される代謝物NAPQIが過量により蓄積し、小葉中心性壊死を起こす。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "特異体質性肝障害は、通常用量でも一部の感受性のある人にのみ起こり、発症までの期間は数日から数か月と幅広く、免疫学的機序（アレルギー性）と代謝性機序に分けられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "アレルギー性の特異体質性肝障害では、発熱、皮疹、好酸球増多を伴うことがあり、薬剤に感作されたT細胞によるIV型アレルギーが関与する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "間接型肝障害は、免疫チェックポイント阻害薬や抗CD20抗体など、薬物の本来の薬理作用が宿主の免疫系に働いて二次的に肝障害を起こすもので、発症は投与開始から数か月後と遅れることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "疫学・原因薬剤",
+      "statements": [
+        {
+          "id": "C9",
+          "text": "特異体質性薬剤性肝障害はまれな有害事象であり、1つの薬剤あたりの発症頻度は曝露1,000人から100万人に1人程度とされる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "欧米では抗菌薬（アモキシシリン／クラブラン酸が最多）、抗結核薬、抗真菌薬が特異体質性肝障害の原因として多く、米国では全症例の約50%が抗菌薬・抗結核薬・抗真菌薬によるとされる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "ハーブ・健康食品・サプリメントによる肝障害は増加しており、米国のDILI登録では全症例の約20%を占める。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "日本では健康食品・サプリメント（ウコンなど）による薬剤性肝障害の報告が多く、医師が処方していない製品でも原因となりうる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症状",
+      "statements": [
+        {
+          "id": "C13",
+          "text": "薬剤性肝障害の初期症状として、倦怠感、食欲不振、発熱、黄疸、発疹、吐き気・おう吐、かゆみなどが挙げられる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "特異体質性肝障害の約50〜60%は無症状で血液検査の異常のみで発見され、約30%に黄疸がみられる[?]。正確な割合は集団により異なる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "凝固能の低下や肝性脳症（意識障害）が現れた場合は急性肝不全への進行を示す重症サインであり、緊急対応が必要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断",
+      "statements": [
+        {
+          "id": "C16",
+          "text": "薬剤性肝障害と判断する生化学的閾値は、ALTが基準上限の5倍以上、ALPが基準上限の2倍以上、またはALTが基準上限の3倍以上かつ総ビリルビンが基準上限の2倍超である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "R値（ALTの基準上限に対する倍率をALPの基準上限に対する倍率で割った値）が5以上で肝細胞障害型、2以下で胆汁うっ滞型、2〜5で混合型に分類される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "診断の出発点は、開始日・中止日を含む詳細な薬剤・サプリメント摂取歴の聴取であり、発症前180日以内の曝露までさかのぼって確認する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "肝細胞障害型・混合型では、急性ウイルス性肝炎（A型・B型・C型）および自己免疫性肝炎を標準的な血清検査とHCV-RNAで除外し、疑わしい場合はE型肝炎のIgM抗体検査も考慮する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "胆汁うっ滞型では、胆道閉塞や浸潤性病変を除外するため、腹部画像検査（超音波・CT・MRI）を全例で行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "因果関係の評価にはRUCAM（Roussel Uclaf Causality Assessment Method）などの構造化スコアが用いられるが、スコア単独で確定するものではなく、専門家の臨床判断と組み合わせて評価する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "日本では2023年にRECAMの日本版であるRECAM-J 2023が作成され、発症までの期間、発症後の経過、過去の肝障害の報告、他の原因の除外、その他の5カテゴリーの合計点で評価する。8点以上で非常に可能性が高い、4〜7点で可能性が高い、−3〜3点で可能性が残る、−4点以下で可能性が低いと判定する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "RECAM-J 2023は薬剤性肝障害か否かを定性的に判定する診断基準ではなく可能性を評価するスコアリングシステムであり、アセトアミノフェン中毒性肝障害や免疫チェックポイント阻害薬による肝障害には用いず、DLSTと好酸球増多は十分な根拠がないとして評価項目から外された。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "薬剤リンパ球刺激試験（DLST）は、患者の末梢血リンパ球を被疑物質とともに培養し、感作T細胞の増殖（幼若化）を測定する検査で、アレルギー性薬剤性肝障害の原因物質特定に有用であるが、感度は高くなく、陰性でも薬剤性肝障害は否定できない。また偽陽性を示す薬物もある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "肝生検は診断に必須ではないが、自己免疫性肝炎との鑑別がつかず免疫抑制療法を検討する場合や、原因薬剤中止後も肝機能が悪化し続ける場合に考慮される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C26",
+          "text": "薬剤性肝障害が疑われたら、まず被疑薬を速やかに中止することが最優先の治療である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "原因薬剤への再投与は強く避けるべきであり、特にALTが基準上限の5倍超、Hy's lawに該当、黄疸を伴う場合は再曝露してはならない。ただし生命維持に必須で代替薬がない場合のみ例外となりうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "特異体質性薬剤性肝障害に対する特異的な薬物療法は確立しておらず、制吐薬、かゆみ止め、補液などの支持療法が基本である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "N-アセチルシステイン（NAC）は、急性肝不全に至った成人入院患者で早期の段階に3日間コースでの投与を考慮してよいとされるが、重症の薬剤性肝障害による急性肝不全の小児には推奨されない。アセトアミノフェン中毒ではNACが確立した解毒薬であり、早期投与が重要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "副腎皮質ステロイドの役割は確立しておらず、自己免疫性肝炎と薬剤性肝障害の区別がつかない場合や、自己免疫性肝炎の特徴が強い場合に考慮されるにとどまる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "健康食品・サプリメントによる肝障害が疑われる場合は、すべての健康食品・サプリメントを中止し、肝障害の改善を経過観察する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prognosis",
+      "title": "予後",
+      "statements": [
+        {
+          "id": "C32",
+          "text": "原因薬剤の中止により、薬剤性肝障害の約80%は約6か月以内に完全に回復する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "Hy's law（ALTが基準上限の3倍超かつ総ビリルビンが基準上限の2倍超で、発症時に胆汁うっ滞がなく他の原因がないもの）に該当する肝細胞障害型黄疸例では、死亡または肝移植のリスクが約10%とされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C34",
+          "text": "進行する黄疸や凝固障害を伴う薬剤性肝障害では、肝移植の可能性も含めた専門的治療のため三次医療機関（肝移植施設）への紹介を検討する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C35",
+          "text": "発症から6か月以上肝機能異常が持続する場合は慢性薬剤性肝障害への移行を疑い、胆汁うっ滞型では胆管消失症候群や肝硬変に進展することがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC10"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "直接型は用量依存性・予測可能・潜伏期1〜5日で誰にでも起こりうる（アセトアミノフェン過量が典型）。特異体質性は用量非依存性・予測困難・潜伏期は数日〜数か月で感受性のある人にのみ起こる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC8"
+      ],
+      "topic": "直接型（中毒性）と特異体質性肝障害"
+    },
+    {
+      "points": "R値5以上が肝細胞障害型（ALT優位、ウイルス性肝炎に類似）、2以下が胆汁うっ滞型（ALP・ビリルビン優位、かゆみが目立つ）、2〜5が混合型。病型により除外すべき疾患と経過が異なる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "肝細胞障害型と胆汁うっ滞型と混合型"
+    },
+    {
+      "points": "ウイルス性肝炎は血清検査（IgM型HA抗体、HBs抗原、IgM型HBc抗体、HCV抗体・HCV-RNA）で除外する。急性C型肝炎やE型肝炎は薬剤性と紛らわしい経過をとることがある。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4"
+      ],
+      "topic": "薬剤性肝障害と急性ウイルス性肝炎"
+    },
+    {
+      "points": "自己免疫性肝炎は抗核抗体陽性・IgG高値・肝生検の形質細胞浸潤などが手がかりとなるが、薬剤性肝障害でも自己免疫性肝炎様の所見を示すことがあり、区別がつかない場合は肝生検とステロイド反応性を検討する。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "薬剤性肝障害と自己免疫性肝炎"
+    },
+    {
+      "points": "胆汁うっ滞型では胆道閉塞との鑑別が必須であり、まず腹部超音波検査で胆管拡張・胆石・腫瘤の有無を確認する。超音波で異常がなければ薬剤性の可能性が高まる。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "薬剤性肝障害と胆道閉塞（総胆管結石・腫瘍）"
+    },
+    {
+      "points": "アルコール性肝障害は飲酒歴とAST優位（AST/ALT比2以上）の上昇が特徴である。薬剤性肝障害の診断では飲酒歴も含めた除外診断が必要である。",
+      "sourceIds": [
+        "SRC4",
+        "SRC6"
+      ],
+      "topic": "薬剤性肝障害とアルコール性肝障害"
+    },
+    {
+      "points": "虚血性肝炎は低血圧・ショック後にAST・ALTが数千単位まで急上昇し、循環改善とともに速やかに低下する。薬剤性ではこのような急激な上昇と回復はみられにくい。",
+      "sourceIds": [
+        "SRC4",
+        "SRC6"
+      ],
+      "topic": "薬剤性肝障害と虚血性肝炎（ショック肝）"
+    },
+    {
+      "points": "PBCは抗ミトコンドリア抗体陽性で慢性に経過する胆汁うっ滞性疾患である。胆汁うっ滞型薬剤性肝障害との鑑別には抗ミトコンドリア抗体と経過（薬剤中止後の改善）が有用である。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4"
+      ],
+      "topic": "薬剤性肝障害と原発性胆汁性胆管炎（PBC）"
+    },
+    {
+      "points": "MASLDは慢性の軽度肝機能異常が主体で、急性の黄疸や著明なトランスアミナーゼ上昇はまれである。急性発症の肝障害では薬剤性を優先的に疑う。",
+      "sourceIds": [
+        "SRC2",
+        "SRC6"
+      ],
+      "topic": "薬剤性肝障害と代謝機能障害関連脂肪性肝疾患（MASLD）"
+    },
+    {
+      "points": "アセトアミノフェン中毒は用量依存性でNACが確立した解毒薬であるのに対し、特異体質性には特異的治療がなく、RECAM-J 2023の評価対象外でもある。",
+      "sourceIds": [
+        "SRC2",
+        "SRC5"
+      ],
+      "topic": "アセトアミノフェン中毒と特異体質性薬剤性肝障害"
+    },
+    {
+      "points": "RUCAMは従来の因果関係評価法で評価者間のばらつきが課題であった。RECAMは電子化・客観化された改訂版で、RECAM-J 2023は日本の実情に合わせた改変版である。RECAM-JではDLSTと好酸球増多が評価項目から外された。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5",
+        "SRC9"
+      ],
+      "topic": "RUCAMとRECAM／RECAM-J 2023"
+    },
+    {
+      "points": "DLSTは体外で感作T細胞を示す検査で安全に実施できるが感度に限界がある。再投与試験は因果関係の確証となるが重症化の危険があるため意図的には行わず、偶然の再投与のみが評価対象となる。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5"
+      ],
+      "topic": "DLSTと再投与試験（rechallenge）"
+    },
+    {
+      "points": "DRESSでは発熱・皮疹・好酸球増多・リンパ節腫脹などの全身症状とともに肝障害を伴う。肝障害単独の薬剤性肝障害と異なり、皮膚・全身症状の評価と原因薬剤の中止に加え全身管理が必要である。",
+      "sourceIds": [
+        "SRC2",
+        "SRC10"
+      ],
+      "topic": "薬剤性肝障害とDRESS・重症薬疹"
+    },
+    {
+      "points": "Wilson病は若年者の急性肝障害・溶血・神経症状を呈し、セルロプラスミン低値やKayser-Fleischer輪が手がかりとなる。急性肝障害の鑑別では年齢・家族歴に応じて考慮する。",
+      "sourceIds": [
+        "SRC3",
+        "SRC6"
+      ],
+      "topic": "薬剤性肝障害とWilson病"
+    }
+  ],
+  "eraConsiderations": [
+    "日本では2004年にDDW-J 2004スコアリング（RUCAMを基にした日本版診断基準）が提起され、DLSTを組み込んだ評価が行われていたが、2023年にRECAM-J 2023へ移行し、DLSTと好酸球増多は評価項目から外された。",
+    "免疫チェックポイント阻害薬による肝障害はRECAM-J 2023の評価対象外とされ、日本肝臓学会の薬物性肝障害ワーキンググループが別途「免疫チェックポイント阻害薬による肝障害の診断・治療指針2025」を出している。",
+    "健康食品・サプリメントによる肝障害の報告は近年増加しており、米国DILI登録では全症例の約20%を占めるに至っている。",
+    "重篤副作用疾患別対応マニュアル「薬物性肝障害」は2008年4月に作成され、2019年9月に改定された。",
+    "アセトアミノフェン中毒に対するNACの位置づけは確立している一方、特異体質性肝障害による急性肝不全へのNACは成人早期例での考慮にとどまり、小児には推奨されないとするガイドラインの整理が2021〜2023年のACG・AASLDガイダンスで示された。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "EASL Clinical Practice Guidelines: Drug-induced liver injury",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30926241/",
+      "publisher": "European Association for the Study of the Liver (Journal of Hepatology 2019;70:1222-1261)",
+      "kind": "guideline",
+      "points": "肝障害の生化学的閾値、R値による病型分類、Hy's law、除外診断、RUCAMの位置づけ、重症例の肝移植施設への紹介"
+    },
+    {
+      "id": "SRC2",
+      "title": "AASLD practice guidance on drug, herbal, and dietary supplement-induced liver injury",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9936988/",
+      "publisher": "American Association for the Study of Liver Diseases (Hepatology 2023;77:1036-1065)",
+      "kind": "guideline",
+      "points": "直接型・特異体質性・間接型の3分類、原因薬剤、健康食品・サプリメントの割合、診断アルゴリズム、治療（中止・支持療法・NAC）、予後（約80%が6か月以内に回復）"
+    },
+    {
+      "id": "SRC3",
+      "title": "ACG Clinical Guideline: Diagnosis and Management of Idiosyncratic Drug-Induced Liver Injury",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33929376/",
+      "publisher": "American College of Gastroenterology (American Journal of Gastroenterology 2021;116:878-898)",
+      "kind": "guideline",
+      "points": "除外すべき疾患、胆汁うっ滞型での全例画像検査、肝生検の適応、再投与禁止、ステロイドの位置づけ、NACの適応、肝移植施設への紹介"
+    },
+    {
+      "id": "SRC4",
+      "title": "重篤副作用疾患別対応マニュアル 薬物性肝障害（2008年4月、2019年9月改定）",
+      "url": "https://www.info.pmda.go.jp/juutoku/file/jfm0804002.pdf",
+      "publisher": "独立行政法人医薬品医療機器総合機構（PMDA）／厚生労働省",
+      "kind": "official",
+      "points": "初期症状、病型分類、診断基準（DDW-J 2004スコアリング）、DLSTの位置づけと偽陽性、健康食品・サプリメントを含む原因、治療法"
+    },
+    {
+      "id": "SRC5",
+      "title": "薬物性肝障害スコアリングシステム―RECAM-J 2023―",
+      "url": "https://www.jsh.or.jp/lib/files/medical/guidelines/medicalinfo/kanzo65_482.pdf",
+      "publisher": "日本肝臓学会（肝臓 2024;65(10):482-490、田中篤）",
+      "kind": "society",
+      "points": "RECAM-J 2023の5カテゴリーと判定区分、診断基準ではないこと、対象外（アセトアミノフェン中毒性・免疫チェックポイント阻害薬・特殊型）、DLST・好酸球増多の除外、AUC 0.88"
+    },
+    {
+      "id": "SRC6",
+      "title": "LiverTox: Clinical and Research Information on Drug-Induced Liver Injury",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK547852/",
+      "publisher": "National Institute of Diabetes and Digestive and Kidney Diseases (NIH)",
+      "kind": "official",
+      "points": "薬剤別肝毒性情報、診断・原因・頻度・臨床像・管理の包括的情報源"
+    },
+    {
+      "id": "SRC7",
+      "title": "Guidance for Industry: Drug-Induced Liver Injury: Premarketing Clinical Evaluation",
+      "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/drug-induced-liver-injury-premarketing-clinical-evaluation",
+      "publisher": "U.S. Food and Drug Administration (2009)",
+      "kind": "guideline",
+      "points": "Hy's lawの定義と重症肝障害のシグナルとしての位置づけ、投与中止の目安"
+    },
+    {
+      "id": "SRC8",
+      "title": "Drug-induced liver injury – types and phenotypes",
+      "url": "https://doi.org/10.1056/NEJMra1816149",
+      "publisher": "New England Journal of Medicine (Hoofnagle JH, Björnsson ES. N Engl J Med 2019;381:264-273)",
+      "kind": "review",
+      "points": "直接型・特異体質性・間接型の分類、潜伏期、表現型、診断要素（潜伏期・dechallenge・rechallenge・既知の肝毒性）"
+    },
+    {
+      "id": "SRC9",
+      "title": "RUCAM in Drug and Herbal Induced Liver Injury: The Update",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26712744/",
+      "publisher": "International Journal of Molecular Sciences (Danan G, Teschke R. Int J Mol Sci 2016;17:14)",
+      "kind": "review",
+      "points": "RUCAMの更新版と因果関係評価における位置づけ・限界"
+    },
+    {
+      "id": "SRC10",
+      "title": "Phenotypes of Drug Induced Liver Injury (LiverTox chapter)",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK548473/pdf/Bookshelf_NBK548473.pdf",
+      "publisher": "National Institute of Diabetes and Digestive and Kidney Diseases (NIH)",
+      "kind": "official",
+      "points": "12の表現型（急性肝壊死、急性肝炎、胆汁うっ滞性肝炎、混合型、胆管消失症候群、慢性肝炎など）と転帰（急性肝不全・胆管消失・肝硬変）"
+    }
+  ],
+  "researchedBy": "Muse survey (wave39)",
+  "researchedAt": "",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

@@ -1,0 +1,499 @@
+{
+  "conceptId": "hba1c-and-acute-glycemic-change",
+  "nameJa": "HbA1cと急性血糖変動の乖離",
+  "nameEn": "HbA1c and Acute Glycemic Change",
+  "questionIds": [
+    "medical-113-F-072"
+  ],
+  "sections": [
+    {
+      "type": "definition_diagnosis",
+      "title": "定義・診断",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "HbA1cはヘモグロビンに結合したブドウ糖の割合を示し、赤血球寿命約120日にわたる平均血糖を反映する加重平均である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "血糖値は採血時点の血漿ブドウ糖濃度であり、HbA1cは過去約2〜3か月の慢性的な血糖曝露を示すため、両者は異なる時間枠の指標である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "糖尿病の診断基準はHbA1c 6.5%以上、空腹時血糖126 mg/dL以上、75 g経口ブドウ糖負荷試験2時間値200 mg/dL以上、または典型症状を伴う随時血糖200 mg/dL以上のいずれかである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "血糖値とHbA1cの結果に一貫した大きな乖離がある場合は、いずれかの検査の干渉や問題の可能性を評価すべきである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "1型糖尿病では高血糖が急速に進行しうるため、HbA1cが診断閾値未満でも、血糖値基準を満たせば糖尿病を否定できない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "etiology",
+      "title": "病態・原因",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "急激な高血糖では血糖値は高値を示すのにHbA1cはまだ上昇しておらず、血糖値とHbA1cの乖離が生じる。日本糖尿病学会の乖離表では糖尿病の急激な発症・増悪がHbA1c低値側の要因に挙げられている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "急速に改善した糖尿病では逆に、血糖値は低下しているのにHbA1cは過去の平均を反映して高値のまま残る。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "赤血球寿命を短縮させる病態では、赤血球の平均年齢が若くなりHbA1cは実際より低めに出る。溶血性貧血、出血からの回復期、輸血後などがこれにあたる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "鉄欠乏性貧血ではHbA1cが実際より高めに出ることがあり、鉄補充療法によりHbA1cは低下する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "ヘモグロビン異常症、妊娠、グルコース-6-リン酸脱水素酵素欠損症、HIV、赤血球寿命に影響する病態では、HbA1cと血糖の関係が変化するため血糖値基準で診断すべきである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical_features",
+      "title": "症状・身体所見",
+      "statements": [
+        {
+          "id": "C11",
+          "text": "HbA1cは過去2〜3か月の平均血糖しか示さず、日内の血糖変動や低血糖・高血糖を日単位で検出しない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "HbA1cは日内・日間の血糖変動を反映せず、食後高血糖や急速な血糖変化もとらえられない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "HbA1cは最近の食事、ストレス、疾患、活動の影響を受けにくいのに対し、血糖値はこれらの急性要因で変動する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "乖離がある患者では、HbA1cだけでなく血糖値、糖化アルブミン、持続血糖モニタリングなど複数の指標を組み合わせて評価する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "laboratory_imaging",
+      "title": "検査・画像",
+      "statements": [
+        {
+          "id": "C15",
+          "text": "HbA1cの測定はNGSP認証を受けた方法で行い、糖尿病コントロールと合併症の判定に用いる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "NGSPの干渉要因一覧では、ヘモグロビン変異体、胎児ヘモグロビン上昇、カルバミル化ヘモグロビンなどが測定精度に影響しうるとされている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "糖化アルブミンやフルクトサミンはアルブミンの半減期が14〜21日であるため、過去2〜3週間の平均血糖を反映し、HbA1cより速く変化する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "糖化アルブミンやフルクトサミンはヘモグロビン量や赤血球の性状の影響を受けないため、ヘモグロビン異常症や赤血球寿命の異常がある場合の代替指標となる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "HbA1cと持続血糖モニタリングから算出した推定HbA1cに乖離がある場合は、フルクトサミン、糖化アルブミン、自己血糖測定、持続血糖モニタリングを併用すべきである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "severity_prognosis",
+      "title": "重症度・予後",
+      "statements": [
+        {
+          "id": "C20",
+          "text": "肝硬変や慢性腎不全、アルコール依存症ではHbA1cが偽低値となりうるため、HbA1c単独での診断や評価には注意が必要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "透析患者ではHbA1cが血糖コントロールを過小評価することがあり、糖化アルブミンのほうが頑健な指標とされる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "重度の慢性肝疾患や腎疾患、悪性腫瘍がある患者では、HbA1cを糖尿病診断に用いるべきではないとされている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C23",
+          "text": "赤血球寿命に影響する病態がある場合は、HbA1cではなく血糖値基準で糖尿病を診断し、血糖値で経過を追うべきである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "HbA1cが信頼できない病態では、糖化アルブミンやフルクトサミンを短期の血糖コントロール指標として用いることができるが、診断には用いない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "血糖変動が大きい患者では、HbA1c単独ではなく自己血糖測定や持続血糖モニタリングと組み合わせて血糖コントロールを評価する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "急速に進行する1型糖尿病が疑われる場合は、HbA1cが低くても血糖値とケトン体の評価を遅らせてはならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "differential",
+      "title": "鑑別",
+      "statements": [
+        {
+          "id": "C27",
+          "text": "喫煙者では非喫煙者に比べてHbA1cが約0.2%高く、空腹時血糖には有意差がないことが日本の2型糖尿病患者2,490例の検討で報告されている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "亜鉛補充のメタ解析では空腹時血糖がわずかに低下し、HbA1cは低下傾向を示したが有意ではなかった。亜鉛欠乏がHbA1c測定そのものを妨げる証拠は確立していない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "白血球数が119×10の9乗/Lに達した症例では毛細管電気泳動法によるHbA1c測定で電気泳動図のずれが生じたことが報告されているが、一般的な白血球増多が乖離の要因になる証拠はない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "肝機能障害一般ではなく、進行した肝硬変においてHbA1cが低値になりうることが日本糖尿病学会の乖離表と総説に記載されている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC6"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "急激な高血糖では、血糖値はその時点で高値を示すのに、HbA1cは過去1〜2か月の平均を反映するためまだ上昇していないことがある。慢性の高血糖では血糖値とHbA1cの双方が高値となり、乖離は目立たない。急性発症の1型糖尿病ではHbA1cが診断閾値未満でも糖尿病を否定できない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3",
+        "SRC5"
+      ],
+      "topic": "急激な高血糖 vs 慢性の高血糖"
+    },
+    {
+      "points": "急速に改善した糖尿病では、血糖値はすでに低下しているのにHbA1cは過去の平均を反映して高値のまま残る。急激な高血糖ではその逆で、血糖値が高くHbA1cが低い。いずれも時間的なずれによる乖離であり、HbA1cが現在の血糖値を示すものではないことを示す。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "急激な高血糖 vs 急速に改善した糖尿病"
+    },
+    {
+      "points": "鉄欠乏ではHbA1cが実際より高めに出ることがあり、血糖値との乖離はHbA1c高値側に生じる。急激な高血糖では血糖値が高くHbA1cがまだ低いという逆方向の乖離である。鉄欠乏の治療後はHbA1cが低下する。",
+      "sourceIds": [
+        "SRC2",
+        "SRC6"
+      ],
+      "topic": "急激な高血糖 vs 鉄欠乏"
+    },
+    {
+      "points": "溶血性貧血や出血後・輸血後では赤血球寿命が短縮し、HbA1cが実際より低めに出る。急激な高血糖でもHbA1cは低めに見えるが、機序は赤血球寿命ではなく時間的な反映の遅れである。両者が重なると乖離はさらに大きくなる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "急激な高血糖 vs 溶血・出血・輸血による低値化"
+    },
+    {
+      "points": "ヘモグロビン異常症では測定法によってHbA1cが偽高値にも偽低値にもなりうるうえ、赤血球寿命の変化も伴う。急激な高血糖による乖離は測定法の問題ではなく、HbA1cの時間窓そのものに由来する。ヘモグロビン異常症が疑われる場合は血糖値基準で診断する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "急激な高血糖 vs ヘモグロビン異常症"
+    },
+    {
+      "points": "肝硬変では赤血球寿命の短縮などによりHbA1cが低めに出ることがあり、血糖値との乖離を生じうる。ただし日本糖尿病学会の乖離表に挙がるのは肝硬変であり、軽度の肝機能障害一般が典型的な乖離要因として挙げられているわけではない[?]。急激な高血糖は肝疾患の有無にかかわらず時間的な乖離を生じる。",
+      "sourceIds": [
+        "SRC3",
+        "SRC6"
+      ],
+      "topic": "急激な高血糖 vs 肝硬変による低値化"
+    },
+    {
+      "points": "喫煙者では非喫煙者に比べてHbA1cが約0.2%高いことが報告されており、空腹時血糖には差がないため小さな乖離が生じうる。しかし喫煙は日本糖尿病学会や米国糖尿病学会の乖離要因の標準的な一覧には挙げられておらず[?]、急激な高血糖のような大きな時間的乖離とは性質が異なる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC8"
+      ],
+      "topic": "急激な高血糖 vs 喫煙"
+    },
+    {
+      "points": "亜鉛欠乏は2型糖尿病でしばしばみられ、血糖コントロール不良と負の相関を示すが、HbA1c測定そのものの干渉要因として確立しているわけではない。亜鉛補充のメタ解析では空腹時血糖のわずかな低下とHbA1c低下傾向がみられた。急激な高血糖による乖離とは機序が異なる。",
+      "sourceIds": [
+        "SRC9"
+      ],
+      "topic": "急激な高血糖 vs 亜鉛欠乏"
+    },
+    {
+      "points": "白血球増多は通常のHbA1c測定の標準的な干渉要因には挙げられていない。極端な高白血球数で毛細管電気泳動法の電気泳動図がずれて測定が妨げられた症例報告が1例あるが、一般的な白血球増多が血糖値とHbA1cの乖離を説明する要因ではない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC10"
+      ],
+      "topic": "急激な高血糖 vs 白血球増多"
+    },
+    {
+      "points": "HbA1cは過去2〜3か月の平均血糖を反映し、日内の血糖変動や低血糖・高血糖の日内変動を検出しない。持続血糖モニタリングは日内変動や食後高血糖をとらえることができ、HbA1cと併用することで乖離の背景を評価できる。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "HbA1c vs 持続血糖モニタリング"
+    },
+    {
+      "points": "糖化アルブミンやフルクトサミンは過去2〜3週間の平均血糖を反映し、HbA1cより速く変化するため、急激な血糖変化や赤血球寿命の異常がある場合の代替指標となる。ただし肝硬変などアルブミン代謝が変化する病態ではフルクトサミンは信頼できない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC7"
+      ],
+      "topic": "HbA1c vs 糖化アルブミン・フルクトサミン"
+    },
+    {
+      "points": "血糖値は採血時点の値であり、食事・ストレス・急性疾患で変動する。HbA1cは最近の食事やストレスの影響を受けにくいが、慢性的な血糖曝露の平均しか示さない。両者は異なる時間枠をみているため、一致しないこと自体が異常とは限らない。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "血糖値 vs HbA1cの時間枠"
+    },
+    {
+      "points": "妊娠では赤血球寿命の変化や鉄欠乏によりHbA1cの解釈が難しくなり、血糖値との乖離が生じやすい。妊娠糖尿病の診断にはHbA1cを用いず、経口ブドウ糖負荷試験や空腹時血糖を用いる。急激な高血糖による乖離と異なり、妊娠ではHbA1c自体の信頼性が低下している。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ],
+      "topic": "急激な高血糖 vs 妊娠による乖離"
+    },
+    {
+      "points": "腎不全や透析、エリスロポエチン治療では赤血球寿命の変化やカルバミル化ヘモグロビンの影響でHbA1cが実際より低めに出ることがあり、糖化アルブミンのほうが頑健な指標とされる。急激な高血糖による乖離は腎機能とは無関係に生じる時間的なずれである。",
+      "sourceIds": [
+        "SRC2",
+        "SRC7"
+      ],
+      "topic": "急激な高血糖 vs 腎不全・透析による低値化"
+    }
+  ],
+  "eraConsiderations": [
+    "日本糖尿病学会の診断基準改定（2010年）でHbA1cが診断基準に加わり、2012年の国際標準化でNGSP値への統一が進んだ。第113回（2019年）出題時点では、HbA1cと血糖値の乖離表は糖尿病治療ガイドにすでに掲載されていた。",
+    "米国糖尿病学会の診療基準は毎年更新されており、HbA1cと血糖値の乖離がある場合は干渉の可能性を評価し、赤血球寿命に影響する病態では血糖値基準で診断するという方針は2027年版でも維持されている。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "2. Diagnosis and Classification of Diabetes: Standards of Care in Diabetes—2027",
+      "url": "https://diabetesjournals.org/care/article/50/Supplement_1/S27/173031/2-Diagnosis-and-Classification-of-Diabetes",
+      "publisher": "American Diabetes Association",
+      "kind": "guideline",
+      "points": "ADA Standards of Care in Diabetes 2027第2章。HbA1cは赤血球寿命約120日の加重平均、血糖値とHbA1cの乖離がある場合は干渉の評価（勧告2.3）、赤血球寿命に影響する病態では血糖値基準で診断（勧告2.4）、1型糖尿病の急速な進行ではHbA1cが閾値未満でも糖尿病を否定できない、診断基準（HbA1c 6.5%、空腹時血糖126、2時間値200、随時200）、血糖値とHbA1cの時間枠の違い、肝硬変・腎不全・透析・妊娠などがHbA1cに影響する要因"
+    },
+    {
+      "id": "SRC2",
+      "title": "Factors that Interfere with HbA1c Test Results",
+      "url": "https://ngsp.org/factors.asp",
+      "publisher": "National Glycohemoglobin Standardization Program",
+      "kind": "official",
+      "points": "NGSPのHbA1c干渉要因一覧。赤血球寿命短縮でHbA1cは偽低値、鉄欠乏性貧血でHbA1cは高値で鉄補充により低下、ヘモグロビン変異体・胎児ヘモグロビン・カルバミル化ヘモグロビンの測定干渉、透析患者ではHbA1cが過小評価され糖化アルブミンが頑健、白血球増多は標準的な干渉要因一覧に非掲載"
+    },
+    {
+      "id": "SRC3",
+      "title": "Diagnosis, prevention, and treatment of cardiovascular diseases in people with type 2 diabetes and prediabetes: a consensus statement",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7790968/",
+      "publisher": "Japanese Circulation Society / Japan Diabetes Society",
+      "kind": "society",
+      "points": "日本循環器学会・日本糖尿病学会合同ステートメント。日本糖尿病学会のHbA1cと血糖値の乖離表（高値側：急速に改善した糖尿病・鉄欠乏、低値側：急激な発症・増悪、鉄欠乏性貧血の治療回復期、溶血、出血後・輸血後、エリスロポエチン治療中の腎性貧血、肝硬変、どちらでもない：ヘモグロビン異常症）、糖化アルブミンは過去約2週間を反映し貧血・ヘモグロビン異常症で有用"
+    },
+    {
+      "id": "SRC4",
+      "title": "International Consensus on Use of Continuous Glucose Monitoring",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6467165/",
+      "publisher": "Advanced Technologies & Treatments for Diabetes (ATTD) / American Diabetes Association",
+      "kind": "guideline",
+      "points": "国際CGMコンセンサス。HbA1cの限界として過去2〜3か月の平均のみ、日内の低血糖・高血糖を検出しない、貧血・ヘモグロビン異常症・鉄欠乏・妊娠では信頼できない、急速な血糖変化を反映しない、HbA1cと推定HbA1cの乖離時はフルクトサミン・糖化アルブミン・持続血糖モニタリングを併用"
+    },
+    {
+      "id": "SRC5",
+      "title": "Hemoglobin A1C",
+      "url": "https://clevelandcliniclabs.com/test/hemoglobin-a1c/",
+      "publisher": "Cleveland Clinic Laboratories",
+      "kind": "official",
+      "points": "Cleveland Clinic LaboratoriesのHbA1c検査解説。急速に進行する1型糖尿病ではHbA1c上昇が急性の血糖上昇より遅れる、最近発症した高血糖や赤血球寿命低下ではHbA1cは偽低値、赤血球寿命を変える病態・重度の慢性肝腎疾患・悪性腫瘍では診断に用いない、HbA1cは過去2〜3か月の平均血糖"
+    },
+    {
+      "id": "SRC6",
+      "title": "Hemoglobin A1C",
+      "url": "https://www.statpearls.com/point-of-care/22729",
+      "publisher": "StatPearls Publishing",
+      "kind": "review",
+      "points": "StatPearlsのHbA1c総説。赤血球寿命約3か月、偽低値の原因（肝硬変・慢性腎不全・溶血性貧血・出血・輸血・エリスロポエチンなど）、偽高値の原因（鉄欠乏・ビタミンB12欠乏・サラセミアなど）、肝疾患・腎不全・貧血・輸血ではHbA1cを慎重に解釈し血糖値で確認"
+    },
+    {
+      "id": "SRC7",
+      "title": "Clinical Utility of Fructosamine and Glycated Albumin",
+      "url": "https://www.statpearls.com/ArticleLibrary/viewarticle/536",
+      "publisher": "StatPearls Publishing",
+      "kind": "review",
+      "points": "StatPearlsのフルクトサミン・糖化アルブミン総説。アルブミン半減期14〜21日で過去2〜3週間を反映、HbA1cは8〜12週間、赤血球寿命異常やヘモグロビン異常症での代替指標、肝硬変ではフルクトサミンが信頼できない、糖化アルブミンは透析患者でHbA1cより優れる"
+    },
+    {
+      "id": "SRC8",
+      "title": "Dose- and Time-Dependent Association of Smoking and Its Cessation with Glycemic Control and Insulin Resistance in Male Patients with Type 2 Diabetes Mellitus: The Fukuoka Diabetes Registry",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4379103/",
+      "publisher": "PLOS ONE",
+      "kind": "primary",
+      "points": "福岡糖尿病レジストリの2型糖尿病男性2,490例。喫煙量・喫煙年数に応じてHbA1cが用量依存的に上昇し、空腹時血糖には差がなく、現喫煙者は非喫煙者よりHbA1cが平均0.20%高く、禁煙後の年数とともにHbA1cが低下"
+    },
+    {
+      "id": "SRC9",
+      "title": "Zinc and glycemic control: a meta-analysis of randomised placebo controlled supplementation trials in humans",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23137858/",
+      "publisher": "Journal of Trace Elements in Medicine and Biology (PubMed)",
+      "kind": "primary",
+      "points": "亜鉛補充の無作為化プラセボ対照試験のメタ解析（14報、3,978例）。亜鉛補充で空腹時血糖がわずかに低下し、HbA1cは低下傾向を示したが有意ではなく、インスリンには有意な影響なし"
+    },
+    {
+      "id": "SRC10",
+      "title": "Interference in HbA1c measurement: a case of electropherogram shift due to hyperleukocytosis",
+      "url": "https://vbn.aau.dk/ws/portalfiles/portal/746367036/Strandberg_Gade_Hviid_2024_._Interference_in_HbA1c_measurement_-_a_case_of_electropherogram_shift_due_to_hyperleukocytosis_leading_to_the_discovery_of_leukemic_mantle_cell_lymphoma.pdf",
+      "publisher": "Scandinavian Journal of Clinical and Laboratory Investigation (Aalborg University repository)",
+      "kind": "primary",
+      "points": "白血球数119×10の9乗/Lの高白血球数で毛細管電気泳動法によるHbA1c測定の電気泳動図がずれ、バフィーコート除去後の再測定で正常化した症例報告。著者らは白血球増多によるHbA1c測定干渉の過小評価を指摘しつつ、機序は未解明としている"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; 2026-12-19)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

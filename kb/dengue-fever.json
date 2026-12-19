@@ -1,0 +1,528 @@
+{
+  "conceptId": "dengue-fever",
+  "nameJa": "デング熱",
+  "nameEn": "Dengue Fever",
+  "questionIds": [
+    "medical-117-A-063"
+  ],
+  "sections": [
+    {
+      "type": "dengue_definition_pathogen_vector",
+      "title": "定義と病原体・媒介",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "デング熱は、フラビウイルス科に属するデングウイルスによる急性の熱性感染症である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "デングウイルスには4つの血清型（DENV-1、DENV-2、DENV-3、DENV-4）があり、一つの血清型への感染からはその血清型に対する終生免疫が得られるが、他の血清型に対する交叉免疫は部分的で一時的である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "デングウイルスは、主にネッタイシマカ、次いでヒトスジシマカという雌のヤブカ属の蚊の刺咬により伝播する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "ヒトからヒトへの直接感染はない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "dengue_epidemiology",
+      "title": "疫学と流行地",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "デング熱は熱帯・亜熱帯地域に広く分布し、特にアジア、オセアニア、中南米に多く、都市部や半都市部で流行しやすい。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "日本では、海外の流行地で感染した輸入症例が年間200例前後報告されてきた。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "2014年には東京都の代々木公園を中心に国内感染例が発生し、2014年の届出341例のうち162例が国内感染例であった。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "異なる血清型による2回目の感染では、重症デング熱を発症するリスクが高まる。抗体依存性感染増強がその機序の一つとされる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC12"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "dengue_clinical_febrile_phase",
+      "title": "臨床像：熱性期",
+      "statements": [
+        {
+          "id": "C9",
+          "text": "潜伏期は2〜14日で、多くは4〜10日である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "突然の高熱で発症し、頭痛、眼窩痛、顔面紅潮、結膜充血を伴い、発熱は2〜7日間持続し、二峰性であることが多い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "初期症状に続いて全身の筋肉痛、骨関節痛、全身倦怠感を呈する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "発症後3〜4日後、胸部や体幹から始まる発疹が出現し、四肢や顔面へ広がる。症状は1週間程度で回復する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "dengue_warning_signs_severe",
+      "title": "警告徴候と重症デング熱",
+      "statements": [
+        {
+          "id": "C13",
+          "text": "デング熱の経過は、熱性期、危険期、回復期の3相に分かれる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "危険期は解熱時に始まり、通常24〜48時間続き、この時期に血漿漏出が顕著となって重症化する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "警告徴候には、激しい腹痛または圧痛、持続性嘔吐、臨床的な体液貯留、粘膜出血、嗜眠または落ち着きのなさ、肝腫大がある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "重症デング熱は、ショックまたは呼吸困難を伴う重度の血漿漏出、重度の出血、重度の臓器障害（ASTまたはALTが1,000 IU/L以上、意識障害、心機能障害など）のいずれかを伴うものと定義される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "血漿漏出が著しい患者では、胸水、腹水、低蛋白血症、ヘマトクリット上昇がみられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "dengue_labs_diagnosis",
+      "title": "検査所見と診断",
+      "statements": [
+        {
+          "id": "C18",
+          "text": "血液所見では、発症後数日で末梢血の血小板減少と白血球減少がみられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "検査所見として、白血球減少、血小板減少、低ナトリウム血症、ASTおよびALTの上昇がよくみられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "デング出血熱として届け出る基準では、ヘマトクリットの20%以上の上昇などの血漿漏出の証拠、血小板10万/mm3以下、出血傾向のうち1つ以上を満たすことが求められる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "確定診断のための検査は、血液からの病原体の分離・同定、PCR法による病原体遺伝子の検出、NS1抗原の検出、IgM抗体の検出、中和試験などによる抗体の検出である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "IgM抗体の検出は、ペア血清による抗体陽転または抗体価の有意な上昇で判定する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "dengue_treatment_management",
+      "title": "治療と管理",
+      "statements": [
+        {
+          "id": "C23",
+          "text": "デング熱に対する特異的な抗ウイルス薬は存在せず、治療は支持療法が中心である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "解熱・鎮痛にはアセトアミノフェン（パラセタモール）を用い、アスピリンやイブプロフェンなどの非ステロイド性抗炎症薬は出血リスクのため避ける。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "重症例の輸液は等張晶質液（生理食塩水やリンゲル液）から開始し、ヘマトクリットやバイタルサインを頻回に評価しながら慎重に調整する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "予防的な血小板輸血やステロイドのルーチン使用は推奨されない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "dengue_notification_prevention",
+      "title": "届出と予防",
+      "statements": [
+        {
+          "id": "C27",
+          "text": "デング熱は感染症法上の4類感染症に指定されており、医師が患者を診断した場合は、最寄りの保健所に直ちに届出が必要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "デング熱の予防と対策は、媒介蚊の駆除を中心としたベクターコントロールに依存する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "デング熱にはワクチンが存在するが、接種対象は流行地域に居住する者などに限られており、渡航者への一般的な推奨はない [?]。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "患者は発症から3週間、蚊帳の下で睡眠し、蚊に刺されないようにすることで家庭内での感染拡大を防ぐ。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "マラリアはハマダラカが媒介する原虫感染症で、発熱・悪寒・発汗の発作性経過と溶血性貧血・脾腫を特徴とし、診断は末梢血塗抹標本での赤血球内原虫の確認による。本問では塗抹標本で赤血球に異常がなく、貧血も脾腫もないため、マラリアよりデング熱が考えやすい。",
+      "sourceIds": [
+        "SRC3",
+        "SRC6"
+      ],
+      "topic": "デング熱 vs マラリア"
+    },
+    {
+      "points": "腸チフスはサルモネラ・ティフィによる経口感染で、徐々に上昇する持続性高熱、比較的徐脈、バラ疹、便秘または下痢を特徴とし、診断の中心は血液培養である。本問は滞在6日目からの突然の高熱・嘔吐・筋肉痛で、下痢がなく、脈拍112/分と頻脈であり、白血球減少・血小板減少・ヘマトクリット上昇のパターンは腸チフスよりデング熱に合う。",
+      "sourceIds": [
+        "SRC3",
+        "SRC7"
+      ],
+      "topic": "デング熱 vs 腸チフス"
+    },
+    {
+      "points": "A型肝炎は糞口感染のウイルス性肝炎で、潜伏期15〜50日（平均約28日）と長く、黄疸・濃色尿・右季肋部痛を呈し、ALTが200 IU/Lを超えるか総ビリルビン3.0 mg/dL以上となることが診断の目安で、IgM抗HAV抗体で確認する。本問は総ビリルビン0.8 mg/dLで黄疸がなく、ALT 112 U/Lと軽度上昇にとどまり、発症までの期間も短い。",
+      "sourceIds": [
+        "SRC3",
+        "SRC8"
+      ],
+      "topic": "デング熱 vs A型肝炎"
+    },
+    {
+      "points": "エボラ出血熱は、発症者や死亡者の血液・体液への直接接触で感染し、潜伏期2〜21日で、発熱・頭痛・筋肉痛の後に嘔吐・下痢・原因不明の出血を呈する。診断には発症前21日以内の曝露歴が必須である。本問には患者・死体・体液への接触歴がなく、滞在地も東南アジアであり、下痢もない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC9"
+      ],
+      "topic": "デング熱 vs エボラ出血熱"
+    },
+    {
+      "points": "チクングニア熱も同じネッタイシマカが媒介するウイルス感染症で、発熱・発疹・関節痛を呈する点はデング熱と共通する。チクングニア熱では関節痛がより強く持続的とされる [?]。本問では筋肉痛が主で関節痛の記載はなく、血小板減少・白血球減少・ヘマトクリット上昇の組み合わせがデング熱を示唆する。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "デング熱 vs チクングニア熱"
+    },
+    {
+      "points": "警告徴候のないデング熱は、発熱に悪心・嘔吐、発疹、疼痛、白血球減少などのうち2つ以上を伴う。警告徴候のあるデング熱は、それに加えて腹痛・持続性嘔吐・体液貯留・粘膜出血・嗜眠・肝腫大などのいずれかを伴い、入院管理の対象となる。本問は頻繁な嘔吐・口腔粘膜の点状出血・肝腫大を伴うため、警告徴候のあるデング熱に分類される。",
+      "sourceIds": [
+        "SRC3",
+        "SRC5"
+      ],
+      "topic": "警告徴候のないデング熱 vs 警告徴候のあるデング熱"
+    },
+    {
+      "points": "2009年のWHO分類では、デング熱（警告徴候なし・警告徴候あり）と重症デングに整理された。旧分類のデング出血熱・デングショック症候群はこの分類に置き換えられたが、一部の地域では旧用語も使われ続けている。重症デングの本質は出血そのものではなく、血管透過性亢進による血漿漏出である。",
+      "sourceIds": [
+        "SRC3",
+        "SRC5"
+      ],
+      "topic": "2009年WHO分類 vs 旧分類（デング出血熱・デングショック症候群）"
+    },
+    {
+      "points": "重症デングの中心病態は血漿漏出であり、胸水・腹水・低蛋白血症・ヘマトクリット上昇をきたし、ショックや呼吸困難に至る。出血は血小板減少や血管障害に伴う随伴所見であり、重症度の決定因子は血漿漏出である。輸血の適応は臨床的に有意な活動性出血がある場合に限られる。",
+      "sourceIds": [
+        "SRC3",
+        "SRC5"
+      ],
+      "topic": "血漿漏出 vs 出血：重症デングの本質"
+    },
+    {
+      "points": "熱性期は発熱が2〜7日間続き、頭痛・筋肉痛・関節痛・発疹を伴う。解熱期（多くは発症3〜7日目）に血管透過性が亢進し、重症例では24〜48時間の危険期に入る。熱が下がったからといって安心できず、むしろ警告徴候は解熱前後に出現しやすい。回復期には漏出した体液が再吸収され、利尿が始まる。",
+      "sourceIds": [
+        "SRC3",
+        "SRC5"
+      ],
+      "topic": "熱性期 vs 危険期（解熱期） vs 回復期"
+    },
+    {
+      "points": "NS1抗原検出とPCR法によるウイルス遺伝子検出は、発症早期の急性期の検査である [?]。IgM抗体の検出はペア血清による抗体陽転または抗体価の有意な上昇で判定する。急性期の陰性結果だけで感染を否定することはできない [?]。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "NS1抗原・PCR vs IgM抗体：検査の時期"
+    },
+    {
+      "points": "血小板減少（10万/mm3以下）とヘマトクリット上昇（20%以上の上昇）の組み合わせは、血漿漏出を示唆する重症化の指標である。血小板減少だけではデング熱の重症度は判断できず、ヘマトクリットの経時的上昇との組み合わせが重要である。本問では血小板8.0万、Ht 60%であり、両者がそろっている。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "血小板減少＋ヘマトクリット上昇 vs 血小板減少単独"
+    },
+    {
+      "points": "本問の解法：東南アジア滞在6日目からの39℃台の発熱・全身倦怠感・筋肉痛に、頻繁な嘔吐・口腔粘膜の点状出血・肝腫大が加わり、白血球2,000・血小板8.0万・Ht 60%・AST 122 U/L・ALT 112 U/Lで、末梢血塗抹標本に赤血球の異常がない。警告徴候を伴うデング熱の臨床像と検査所見に合致し、正答はdである。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "本問の解法：渡航歴＋警告徴候＋白血球・血小板減少＋ヘマトクリット上昇"
+    },
+    {
+      "points": "口腔粘膜の点状出血はデング熱の粘膜出血という警告徴候の一つであり、血小板減少と血管透過性亢進を反映する。エボラ出血熱でも原因不明の出血がみられるが、体液曝露歴が必須であり、本問にはその曝露がない。点状出血の存在だけではエボラ出血熱とはいえない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC5",
+        "SRC9"
+      ],
+      "topic": "口腔粘膜の点状出血：デング熱 vs エボラ出血熱"
+    },
+    {
+      "points": "デング熱でも肝腫大とAST・ALTの軽度〜中等度上昇はよくみられ、重症例ではAST・ALTが1,000 IU/L以上となる。A型肝炎では黄疸・濃色尿とともにALTが200 IU/Lを超えることが多く、総ビリルビンも上昇する。本問は総ビリルビン0.8 mg/dLで黄疸がなく、ALT 112 U/Lと軽度であり、肝炎よりデング熱の肝障害に合う。",
+      "sourceIds": [
+        "SRC3",
+        "SRC5",
+        "SRC8"
+      ],
+      "topic": "肝腫大・AST/ALT上昇：デング熱 vs A型肝炎"
+    }
+  ],
+  "eraConsiderations": [
+    "第117回医師国家試験（2023年2月）の出題時点では、WHO 2009年のデング熱分類、厚生労働省の届出基準、CDCのデング熱診療指針はいずれも公表済みであった。",
+    "WHOのアルボウイルス疾患診療ガイドライン（2025年）は試験後に公表されたものであるが、パラセタモールの使用とNSAIDs回避、晶質液による輸液という治療原則は、それ以前の指針と変わらない [?]。",
+    "厚生労働省のデング熱に関するQ&Aは第4版（令和8年作成）として更新されているが、潜伏期・症状・検査・4類感染症としての届出という基本内容は試験時点の判断と変わらない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "デング熱に関するQ&A",
+      "url": "https://www.mhlw.go.jp/bunya/kenkou/kekkaku-kansenshou19/dengue_fever_qa.html",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "デング熱に関するQ&A（第4版）。デングウイルスによる急性の熱性感染症、潜伏期2〜14日（多くは4〜10日）、突然の高熱・頭痛・眼痛・顔面紅潮・結膜充血、発熱2〜7日間（二峰性が多い）、筋肉痛・骨関節痛・全身倦怠感、発症後3〜4日後の発疹、1週間程度で回復、血小板減少・白血球減少、PCR・NS1・IgM抗体・中和試験による確定検査、4類感染症で直ちに届出"
+    },
+    {
+      "id": "SRC2",
+      "title": "デング熱 感染症法に基づく医師の届出基準",
+      "url": "https://www.mhlw.go.jp/bunya/kenkou/kekkaku-kansenshou11/01-04-19.html",
+      "publisher": "厚生労働省",
+      "kind": "law",
+      "points": "感染症法に基づくデング熱の届出基準。定義（フラビウイルス科デングウイルス感染症）、臨床的特徴（潜伏期2〜14日、多くは3〜7日、突然の高熱、頭痛・眼窩痛・顔面紅潮・結膜充血、発熱2〜7日間、筋肉痛・骨関節痛・全身倦怠感、発疹、高度の白血球減少・血小板減少、デング出血熱）、デング出血熱の4基準（発熱、ヘマトクリット20%以上上昇などの血漿漏出、血小板10万/mm3以下、出血傾向）、検査方法（分離・同定、PCR、NS1、IgM抗体ペア血清、中和試験・赤血球凝集阻止法）、ヒトからヒトへの直接感染なし、熱帯・亜熱帯に分布"
+    },
+    {
+      "id": "SRC3",
+      "title": "Clinical Features of Dengue",
+      "url": "https://tools.cdc.gov/api/v2/resources/media/401238/content.html",
+      "publisher": "Centers for Disease Control and Prevention (CDC)",
+      "kind": "official",
+      "points": "CDCのデング熱臨床像ページ。潜伏期5〜7日、熱性期・危険期・回復期の3相、警告徴候（腹痛、持続性嘔吐、体液貯留、粘膜出血、嗜眠、肝腫大）、危険期は解熱時に始まり24〜48時間持続、血漿漏出による胸水・腹水・低蛋白血症・ヘマトクリット上昇、重症デング熱の定義（重度の血漿漏出によるショック・呼吸困難、重度出血、重度臓器障害としてAST・ALT 1,000 IU/L以上など）、白血球減少・血小板減少・低ナトリウム血症・AST/ALT上昇、WHO 2009年分類"
+    },
+    {
+      "id": "SRC4",
+      "title": "Dengue and severe dengue (Factsheet)",
+      "url": "https://www.afro.who.int/health-topics/dengue",
+      "publisher": "World Health Organization (WHO)",
+      "kind": "official",
+      "points": "WHOのデング熱ファクトシート。蚊媒介性ウイルス感染症、ネッタイシマカが主でヒトスジシマカも媒介、4つの血清型（DEN-1〜DEN-4）で同型には終生免疫・他型への交叉免疫は部分的で一時的、異型による再感染で重症化リスクが上昇、特異的治療なし・早期発見と適切な医療で致死率1%未満、予防はベクターコントロール、熱帯・亜熱帯に分布、世界の人口の約半数がリスクにさらされている"
+    },
+    {
+      "id": "SRC5",
+      "title": "Clinical Care of Dengue",
+      "url": "https://www.cdc.gov/dengue/hcp/clinical-care/index.html",
+      "publisher": "Centers for Disease Control and Prevention (CDC)",
+      "kind": "official",
+      "points": "CDCのデング熱診療ページ。特異的抗ウイルス薬なし、警告徴候（激しい腹痛、持続性嘔吐、体液貯留、粘膜出血、意識変化、肝腫大2cm以上、ヘマトクリットの進行性上昇）、アセトアミノフェン使用・アスピリンとNSAIDs回避、経口補水、重症例は等張晶質液の初回ボーラスとヘマトクリットに基づく調整、予防的血小板輸血・ステロイドは推奨せず、重症デング熱の定義（AST・ALT 1,000 IU/L超など）、危険期は解熱前後に始まる"
+    },
+    {
+      "id": "SRC6",
+      "title": "Evaluation and Diagnosis of Malaria",
+      "url": "https://www.cdc.gov/malaria/hcp/clinical-guidance/evaluation-and-diagnosis.html",
+      "publisher": "Centers for Disease Control and Prevention (CDC)",
+      "kind": "official",
+      "points": "CDCのマラリア評価・診断ページ。流行地滞在歴のある発熱者ではマラリアを疑う、症状は発熱・悪寒・頭痛・倦怠感・消化器症状・神経症状など非特異的、診断は血液塗抹標本・抗原迅速検査・核酸増幅検査、塗抹標本で感染確認・種同定・原虫血症の定量を行う、未治療では腎不全・肺水腫・重度貧血・昏睡・死亡に進行しうる"
+    },
+    {
+      "id": "SRC7",
+      "title": "Clinical Guidance for Typhoid Fever and Paratyphoid Fever",
+      "url": "https://www.cdc.gov/typhoid-fever/hcp/clinical-guidance/index.html",
+      "publisher": "Centers for Disease Control and Prevention (CDC)",
+      "kind": "official",
+      "points": "CDCの腸チフス・パラチフス診療ガイダンス。サルモネラ・ティフィによる全身性疾患、潜伏性発症で発熱・頭痛・便秘または下痢・倦怠感・悪寒・筋肉痛・嘔吐、体幹のバラ疹、重症例では2〜3週後に脳症・消化管出血・腸穿孔、診断の中心は血液培養、Widalテストは推奨せず、無治療では約1か月持続、1〜4%が慢性保菌者となる"
+    },
+    {
+      "id": "SRC8",
+      "title": "Facts for health professionals about hepatitis A",
+      "url": "https://www.ecdc.europa.eu/en/hepatitis-A/facts",
+      "publisher": "European Centre for Disease Prevention and Control (ECDC)",
+      "kind": "official",
+      "points": "ECDCのA型肝炎ファクトシート。潜伏期平均28〜30日（範囲15〜50日）、発症は発熱・倦怠感・腹部不快感で abrupt、黄疸が主症状、症状は1〜2週間から数か月持続、15%で1年までの遷延・再燃性肝炎、診断は抗HAV抗体（IgMは感染後4週間〜4〜6か月検出可能、IgGは終生検出可能）、感染力が最大なのは潜伏期後半"
+    },
+    {
+      "id": "SRC9",
+      "title": "CDC Fact Sheet: Ebola Virus Disease",
+      "url": "https://www.cdc.gov/ebola/media/pdfs/2024/05/ebola-factsheet-P.pdf",
+      "publisher": "Centers for Disease Control and Prevention (CDC)",
+      "kind": "official",
+      "points": "CDCのエボラ出血熱ファクトシート。症状は曝露後2〜21日（平均8〜10日）に出現、発熱・激しい頭痛・疲労・筋肉痛・嘔吐・下痢・腹痛・原因不明の出血やあおざ、感染は発症者・死亡者の血液・体液への直接接触による、空気・水・食物では広がらない、診断には症状と発症前21日以内の曝露の組み合わせが必要"
+    },
+    {
+      "id": "SRC10",
+      "title": "WHO guidelines for clinical management of arboviral diseases: dengue, chikungunya, Zika and yellow fever",
+      "url": "https://reliefweb.int/report/world/who-guidelines-clinical-management-arboviral-diseases-dengue-chikungunya-zika-and-yellow-fever",
+      "publisher": "World Health Organization (WHO)",
+      "kind": "guideline",
+      "points": "WHOのアルボウイルス疾患診療ガイドライン（デング熱・チクングニア熱・ジカ熱・黄熱、2025年）。非重症例への計画的経口補水とパラセタモールの使用を提案、NSAIDsは重症度を問わず強く推奨しない、重症例ではコロイドより晶質液を提案、毛細血管再充満時間と乳酸値で輸液を導く、非重症例へのステロイドは提案しない、2009年のデング熱ガイドラインの推奨を置き換える"
+    },
+    {
+      "id": "SRC11",
+      "title": "病原微生物検出情報 Vol.36 No.3 デング熱・デング出血熱 2011〜2014年",
+      "url": "https://id-info.jihs.go.jp/idsc/niid/images/idsc/iasr/36/421j.pdf",
+      "publisher": "国立感染症研究所（現・国立健康危機管理研究機構）",
+      "kind": "official",
+      "points": "国立感染症研究所の病原微生物検出情報（IASR Vol.36 No.3、2015年3月）デング熱・デング出血熱特集。日本では輸入症例が年間200例前後、2014年は届出341例（輸入179例・国内感染162例）で約70年ぶりの国内感染、代々木公園を中心とした都内の国内感染事例、デングウイルス感染症の実験室診断と検体採取時期"
+    },
+    {
+      "id": "SRC12",
+      "title": "Factsheet for health professionals about dengue",
+      "url": "https://www.ecdc.europa.eu/en/dengue-fever/facts",
+      "publisher": "European Centre for Disease Prevention and Control (ECDC)",
+      "kind": "official",
+      "points": "ECDCのデング熱ファクトシート。デングウイルス（DENV）による蚊媒介性ウイルス疾患、ネッタイシマカとヒトスジシマカが主要媒介蚊、4つの血清型（DENV-1〜4）で同型には長期免疫・他型には短期間の交叉防御のみ、抗体依存性感染増強（ADE）により異型再感染で重症化、重症デング熱は血漿漏出・重度出血・臓器障害で特徴づけられる、NS1による内皮グリコカリックス破壊と血管透過性亢進、EU/EEAでは届出疾患"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

@@ -1,0 +1,572 @@
+{
+  "conceptId": "focused-assessment-with-sonography-for-trauma",
+  "nameJa": "外傷時迅速簡易超音波検査〈FAST〉",
+  "nameEn": "Focused Assessment with Sonography for Trauma (FAST)",
+  "questionIds": [
+    "medical-115-E-009",
+    "medical-116-F-060"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・目的",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "FASTはFocused Assessment with Sonography for Traumaの略で、外傷患者のベッドサイドで施行する迅速な重点的超音波検査である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "FASTの目的は、腹腔・心嚢における遊離液体、すなわち体腔内出血の有無を短時間で確認することである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "FASTは外傷初期診療のprimary surveyにおけるC（循環）の評価の補助検査として、胸部・骨盤X線撮影とともに施行される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "FASTは蘇生と並行して施行でき、放射線被曝がなく、繰り返し施行できる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態生理・検査原理",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "外傷によるショックの多くは出血性ショックであり、体外から見えない大量出血の好発部位は胸腔・腹腔・後腹膜である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "仰臥位では遊離液体は重力により最も低い部位に集まるため、FASTはモリソン窩・脾腎間隙・骨盤腔といった潜在腔を観察する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "心嚢内に血液が貯留すると心タンポナーデとなり、心室の拡張が障害されて閉塞性ショックをきたす。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "診断精度",
+      "statements": [
+        {
+          "id": "C8",
+          "text": "Rozyckiらの1,540例の検討では、FAST全体の感度は83.3%、特異度は99.7%であった。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "低血圧を伴う鈍的腹部外傷や心窩部・胸部への穿通性外傷では、FASTの感度・特異度はほぼ100%に近づく。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "Cochraneレビュー（34研究・8,635例）では、鈍的胸腹部外傷に対するポイントオブケア超音波の統合感度は0.74、特異度は0.96であり、腹部単独では感度は0.68であった。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "小児ではFASTの感度がさらに低く、Cochraneレビューでは統合感度0.63、特異度0.91であった。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6",
+            "SRC9"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "適応となる臨床状況",
+      "statements": [
+        {
+          "id": "C12",
+          "text": "FASTの適応は、鈍的・穿通性胸腹部外傷、とくに低血圧や内出血が疑われる患者、意識障害や酩酊などで腹部診察が信頼できない患者である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "心窩部・胸部への穿通性外傷では、心タンポナーデの検出がFASTの重要な適応となる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "妊婦の外傷診療でもFASTは有用であり、放射線被曝がない利点がある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "検査方法・所見",
+      "statements": [
+        {
+          "id": "C15",
+          "text": "標準FASTは4つのウィンドウ（心窩部・心嚢、右上腹部・モリソン窩、左上腹部・脾周囲、下腹部・膀胱周囲）からなる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "心窩部（剣状突起下）ウィンドウでは心嚢液貯留を観察し、心タンポナーデの有無を評価する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "右上腹部ウィンドウでは、肝腎境界のモリソン窩を中心に肝下縁・右横隔膜下の液体貯留を観察し、最も陽性となりやすい部位とされる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "左上腹部ウィンドウでは、脾腎境界・脾周囲（脾横隔膜間隙を含む）の液体貯留を観察する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "下腹部ウィンドウでは膀胱を音響窓として用い、膀胱直腸窩（男性）・ダグラス窩（女性）の液体貯留を観察する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "eFASTでは両側前胸部の肺滑走の消失による気胸と、胸腔内液体貯留による血胸の評価が追加される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "FAST陽性の定義は、いずれかのウィンドウで遊離液体が認められることである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "心嚢液は20 mL程度の少量から超音波で検出可能とされる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "初回FASTが陰性でも、循環動態の変化時には繰り返し（serial FAST）施行する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "結果に基づく対応",
+      "statements": [
+        {
+          "id": "C24",
+          "text": "循環不安定かつFAST陽性の患者は、CTを待たず緊急開腹（または出血源に応じた緊急手術）へ進む。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "循環安定かつFAST陽性の患者は、損傷の同定と重症度評価のため造影CTで精査する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "循環不安定かつFAST陰性の患者では、出血源を他に探し、FASTの再検や診断的腹腔穿刺・CTを検討する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "心嚢液貯留による心タンポナーデが疑われる場合は、心嚢穿刺または開胸による心膜切開を検討する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "FASTは蘇生や必要な手術を遅らせてはならず、施行中も蘇生を継続する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prognosis",
+      "title": "有用性と限界の総括",
+      "statements": [
+        {
+          "id": "C29",
+          "text": "FASTの導入により、手術までの時間短縮、入院期間の短縮、CT施行率および診断的腹腔洗浄の施行率の低下が報告されている。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "FAST陰性でも臓器損傷は否定できず、安定した患者では造影CTによる精査が必要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "見逃しやすい損傷・施行上の注意",
+      "statements": [
+        {
+          "id": "C31",
+          "text": "FASTでは後腹膜（腎・膵・十二指腸）損傷、中空臓器損傷、横隔膜損傷、遊離液体を伴わない実質臓器損傷は見逃されやすい。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "肥満、腸管ガス、皮下気腫、創部・ドレッシング材はFASTの視野を制限する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "FASTの精度は施行者の経験に依存し、習熟の目安として各領域25〜50例程度の経験が挙げられている。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C34",
+          "text": "FASTは診断的腹腔洗浄に代わる非侵襲的検査として普及し、現在では診断的腹腔洗浄の役割は限定的である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC3",
+            "SRC7"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "FASTはベッドサイドで迅速・被曝なしに体腔内出血の有無を判定できるが、臓器損傷の同定や重症度評価はできない。循環安定患者では造影CTが損傷評価の標準である。",
+      "sourceIds": [
+        "SRC3",
+        "SRC7"
+      ],
+      "topic": "FAST vs 造影CT"
+    },
+    {
+      "points": "DPLは侵襲的で感度は高いが特異度が低く、現在はFAST・CTに置き換わって役割は限定的である。FASTは非侵襲的で繰り返し施行できる。",
+      "sourceIds": [
+        "SRC3",
+        "SRC7"
+      ],
+      "topic": "FAST vs 診断的腹腔洗浄（DPL）"
+    },
+    {
+      "points": "eFASTはFASTに両側胸部（気胸・血胸）の評価を追加したものである。古典的FASTは遊離液体の検索が目的で、気胸の評価は含まない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC8",
+        "SRC10"
+      ],
+      "topic": "FAST vs eFAST"
+    },
+    {
+      "points": "eFASTによる気胸検出は仰臥位胸部X線より感度が高い。Kirkpatrickらの検討ではCTを基準とした感度は超音波48.8%に対し胸部X線20.9%であった。",
+      "sourceIds": [
+        "SRC8"
+      ],
+      "topic": "FAST vs 胸部X線（気胸検出）"
+    },
+    {
+      "points": "DPAは循環不安定患者でFASTが不確定な場合の補助的手段であり、FASTの代替ではなく併用される。",
+      "sourceIds": [
+        "SRC7"
+      ],
+      "topic": "FAST vs 診断的腹腔穿刺（DPA）"
+    },
+    {
+      "points": "FASTは遊離液体の有無に限定した重点検査であり、臓器損傷の詳細評価は正式な腹部超音波検査や造影CTの役割である。",
+      "sourceIds": [
+        "SRC3",
+        "SRC7"
+      ],
+      "topic": "FAST vs 正式な腹部超音波検査"
+    },
+    {
+      "points": "FASTの心窩部ウィンドウは心嚢液の有無の確認に限定され、心機能や弁の評価は正式な心エコーの役割である。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "FAST vs 正式な心エコー"
+    },
+    {
+      "points": "骨盤X線は骨盤骨折の評価、FASTは骨盤腔の液体貯留の評価であり、両者は相補的である。FASTで骨折は評価できない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "FAST vs 骨盤X線"
+    },
+    {
+      "points": "陽性は体腔内出血の存在を強く示唆するrule-in検査であるが、陰性は臓器損傷や出血を除外しない。陰性の解釈は循環動態と組み合わせて行う。",
+      "sourceIds": [
+        "SRC3",
+        "SRC6",
+        "SRC7"
+      ],
+      "topic": "FAST陽性 vs FAST陰性"
+    },
+    {
+      "points": "鈍的外傷では腹腔内出血の検索が中心であり、穿通性外傷（とくに心窩部・胸部）では心嚢液の検出が重要で、Rozyckiらの検討では心窩部穿通例で感度100%であった。",
+      "sourceIds": [
+        "SRC5"
+      ],
+      "topic": "鈍的外傷 vs 穿通性外傷におけるFAST"
+    },
+    {
+      "points": "小児では感度が低く、Cochraneレビューでは統合感度0.63と成人より低いため、陰性でもCTの検討が必要である。",
+      "sourceIds": [
+        "SRC6",
+        "SRC9"
+      ],
+      "topic": "成人 vs 小児におけるFAST"
+    },
+    {
+      "points": "CEUSは実質臓器損傷の検出感度が非造影超音波より高いが、FASTの標準プロトコルには含まれない。",
+      "sourceIds": [
+        "SRC7"
+      ],
+      "topic": "FAST vs 造影超音波（CEUS）"
+    },
+    {
+      "points": "RUSHは心臓・下大静脈・肺などを含むショック鑑別の包括的POCUSであり、FASTはそのうち体腔内出血の検索に相当する部分である。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "FAST vs RUSH（ショックプロトコル）"
+    },
+    {
+      "points": "FASTは検査であり治療ではない。陽性時の確定診断と止血は手術や血管内治療の役割である。",
+      "sourceIds": [
+        "SRC7"
+      ],
+      "topic": "FAST vs 開腹・腹腔鏡"
+    },
+    {
+      "points": "傍結腸溝は右上腹部走査の視野に入ることがあるが、JATECの標準FAST観察部位（心嚢・モリソン窩・脾周囲・膀胱周囲）として独立したウィンドウではなく、出血確認の標準部位ではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "傍結腸溝 vs 標準FASTウィンドウ"
+    }
+  ],
+  "eraConsiderations": [
+    "「FAST」の用語は1999年のコンセンサス会議で定められた。それ以前はsurgeon-performed ultrasoundなどと呼ばれていた。",
+    "2004年にKirkpatrickらにより胸部評価を加えたeFASTが提唱され、ATLS・JATECのprimary survey補助検査として定着した。",
+    "診断的腹腔洗浄（DPL）が主流だった時代から、FAST・造影CT中心の診断体系へ移行した。",
+    "ATLS第11版（2025年）のFAST／eFASTの位置づけは一次資料で未確認のため、本KBは第10版までの位置づけに基づく。[?]"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "改訂第6版 外傷初期診療ガイドラインJATEC",
+      "url": "https://ci.nii.ac.jp/ncid/BC05829026",
+      "publisher": "日本外傷学会・日本救急医学会（監修）、へるす出版",
+      "kind": "guideline",
+      "points": "JATECのprimary survey（ABCDE）とC（循環）の評価におけるFAST・胸部・骨盤X線の位置づけ、心タンポナーデを含むショック原因検索を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "JATECコース（外傷初期診療ガイドライン誕生の背景）",
+      "url": "https://www.jtcr-jatec.org/jatec_backgruoud.html",
+      "publisher": "日本外傷診療研究機構（JTCR）",
+      "kind": "society",
+      "points": "JATECがATLSの診療理論を参考に日本の診療実態に合わせて作成されたガイドラインであること、primary surveyからsecondary surveyへの流れを支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Focused Assessment With Sonography for Trauma",
+      "url": "https://www.statpearls.com/point-of-care/21857",
+      "publisher": "StatPearls Publishing（NCBI Bookshelf）",
+      "kind": "review",
+      "points": "FASTの定義・4ウィンドウ・適応・限界・感度／特異度・eFASTの概要・心嚢液20 mLの検出下限を支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Guidance for clinical practice using emergency and point-of-care ultrasonography",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11201855/",
+      "publisher": "日本救急医学会（Acute Medicine & Surgery, 2024）",
+      "kind": "guideline",
+      "points": "日本におけるFAST・eFASTの位置づけ、習熟の目安（各領域25〜50例）を支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Surgeon-performed ultrasound for the assessment of truncal injuries: lessons learned from 1540 patients",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1191535/",
+      "publisher": "Annals of Surgery, 1998",
+      "kind": "primary",
+      "points": "1,540例での感度83.3%・特異度99.7%、低血圧例および心窩部穿通例でのほぼ100%の精度を支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Point-of-care ultrasonography for diagnosing thoracoabdominal injuries in patients with blunt trauma",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30548249/",
+      "publisher": "Cochrane Database of Systematic Reviews, 2018",
+      "kind": "review",
+      "points": "34研究・8,635例の統合感度0.74・特異度0.96、腹部単独0.68、小児0.63を支持する。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Practice Management Guidelines for the Evaluation of Blunt Abdominal Trauma",
+      "url": "https://www.ovid.com/jnls/jtrauma/fulltext/00005373-200209000-00038~practice-management-guidelines-for-the-evaluation-of-blunt",
+      "publisher": "Eastern Association for the Surgery of Trauma (Journal of Trauma, 2002)",
+      "kind": "guideline",
+      "points": "不安定＋FAST陽性で緊急開腹、安定＋FAST陽性でCT、陰性でも高リスク例はCTを検討する推奨、およびCEUSの位置づけを支持する。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Hand-Held Thoracic Sonography for Detecting Post-Traumatic Pneumothoraces: The Extended Focused Assessment With Sonography For Trauma (EFAST)",
+      "url": "https://www.ovid.com/jnls/jtrauma/fulltext/10.1097/01.ta.0000133565.88871.e4~hand-held-thoracic-sonography-for-detecting-post-traumatic",
+      "publisher": "Journal of Trauma, 2004",
+      "kind": "primary",
+      "points": "eFASTによる気胸検出が仰臥位胸部X線より感度が高いこと（48.8% vs 20.9%）を支持する。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Validation of surgeon-performed emergency abdominal ultrasonography in pediatric trauma patients",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9498410/",
+      "publisher": "Journal of Pediatric Surgery, 1998",
+      "kind": "primary",
+      "points": "小児鈍的外傷60例におけるFASTの感度80%・特異度100%を支持する。"
+    },
+    {
+      "id": "SRC10",
+      "title": "E-FAST（European Course Book on Emergency Ultrasound, 2nd edition, Chapter 12）",
+      "url": "https://efsumb.org/wp-content/uploads/2026/02/ECB2nd-Ch12-EFAST_rv2026.pdf",
+      "publisher": "European Federation of Societies for Ultrasound in Medicine and Biology (EFSUMB)",
+      "kind": "society",
+      "points": "FAST用語の1999年コンセンサス起源、eFASTの2004年提唱、肺滑走・lung pointによる気胸評価を支持する。"
+    },
+    {
+      "id": "SRC11",
+      "title": "An ultrasound scan is not as useful as a CT scan in assessing trauma",
+      "url": "https://evidence.nihr.ac.uk/alert/an-ultrasound-scan-is-not-as-useful-as-a-ct-scan-in-assessing-trauma/",
+      "publisher": "National Institute for Health and Care Research (NIHR Evidence)",
+      "kind": "official",
+      "points": "Cochraneレビューの要約として、超音波単独では損傷の見逃しがあること（1,000例中73例）を支持する。"
+    }
+  ],
+  "researchedBy": "Muse survey (wave40)",
+  "researchedAt": "",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

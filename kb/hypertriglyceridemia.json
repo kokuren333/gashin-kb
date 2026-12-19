@@ -1,0 +1,491 @@
+{
+  "conceptId": "hypertriglyceridemia",
+  "nameJa": "高トリグリセリド血症",
+  "nameEn": "Hypertriglyceridemia",
+  "questionIds": [
+    "medical-116-F-005"
+  ],
+  "sections": [
+    {
+      "type": "definition_diagnosis",
+      "title": "定義・診断",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "高トリグリセリド血症は血清トリグリセリドの上昇であり、日本の診断基準では空腹時150mg/dL以上または随時175mg/dL以上とされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "内分泌学会の分類では空腹時トリグリセリド150-199mg/dLを軽度、200-999mg/dLを中等度、1000-1999mg/dLを重度、2000mg/dL以上を極重度とする。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "診断は空腹時トリグリセリドに基づいて行うことが推奨され、随時値のみでの診断は推奨されない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "日本動脈硬化学会2022年版ガイドラインの管理目標は空腹時トリグリセリド150mg/dL未満、非空腹時175mg/dL未満である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "軽度・中等度の高トリグリセリド血症は主に心血管リスクの評価に用いられ、重度・極重度は膵炎のリスクと結びつけて考える。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態・機序",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "血中のトリグリセリドは主に肝臓で産生されるVLDLと、腸管由来のカイロミクロンに運ばれて循環する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "リポ蛋白リパーゼはVLDLやカイロミクロンのトリグリセリドを加水分解して組織への脂肪酸取り込みを可能にする中心的な酵素である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "内臓脂肪の蓄積では機能不全に陥った脂肪組織から脂肪酸とグリセロールが門脈へ直接分泌され、肝臓でのVLDL産生が増加して高トリグリセリド血症をきたす。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "インスリン抵抗性では脂肪組織での脂肪分解抑制が弱まり門脈への遊離脂肪酸流入が増え、肝臓でのトリグリセリド合成とVLDL産生が亢進する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "インスリン抵抗性によるVLDL過剰産生はHDLコレステロールの低下とsmall dense LDLの増加を伴い、動脈硬化性脂質異常症と呼ばれる型をとる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "secondary_causes",
+      "title": "二次性原因",
+      "statements": [
+        {
+          "id": "C11",
+          "text": "トリグリセリド上昇を認めたら内分泌疾患や薬剤を含む二次性原因を評価し、原因への対処を治療の中心とすることが推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "過剰なアルコール摂取は高トリグリセリド血症の代表的な二次性原因であり、単純糖の過剰摂取や運動不足と並んで挙げられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "内臓脂肪蓄積の増加は高トリグリセリド血症の二次性原因であり、肥満・インスリン抵抗性・糖尿病・低HDLコレステロールと併存しやすい。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "コントロール不良の糖尿病は高トリグリセリド血症の最も頻度の高い二次性原因の一つであり、インスリン抵抗性の増加と密接に関連する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "先端巨大症では成長ホルモン過剰がインスリン抵抗性を引き起こし、トリグリセリド高値を伴うことがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "甲状腺機能低下症は高トリグリセリド血症の二次性原因であり、甲状腺機能亢進症とは逆方向の脂質変化を示す。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "thyroid_and_triglycerides",
+      "title": "甲状腺機能とトリグリセリド",
+      "statements": [
+        {
+          "id": "C17",
+          "text": "甲状腺機能亢進症では総コレステロールとLDLコレステロールが低下し、トリグリセリドは不変であるか低下することが多く、上昇の原因とはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "甲状腺機能亢進症の治療によって総コレステロール・LDL・HDLは上昇するが、トリグリセリドには有意な変化がみられなかったとメタ解析で報告されている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "甲状腺ホルモンはリポ蛋白リパーゼ・肝リパーゼ・CETP・LDL受容体に作用し、甲状腺機能亢進症では脂質の分解・クリアランスが亢進する方向に働く。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "甲状腺機能低下症では総コレステロールとLDLコレステロールが上昇し、トリグリセリドは不変または上昇するため、甲状腺疾患の中で高トリグリセリド血症の原因となるのは機能低下症の側である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "complications_prognosis",
+      "title": "合併症・予後",
+      "statements": [
+        {
+          "id": "C21",
+          "text": "重度・極重度の高トリグリセリド血症（トリグリセリド1000mg/dL以上）は急性膵炎のリスクとなり、2000mg/dL以上の極重度ではカイロミクロン血症による膵炎リスクが高まる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "軽度・中等度の高トリグリセリド血症は心血管疾患のリスク因子となりうるが、トリグリセリド自体が直接の原因か、随伴する脂質異常のマーカーかは完全には解明されていない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "先端巨大症では高トリグリセリド血症の頻度が一般集団の約3倍と報告されており、心血管リスクの増加と関連する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "家族性リポ蛋白リパーゼ欠損症では小児期から反復性急性膵炎・発疹性黄色腫・肝脾腫をきたし、トリグリセリドが4000mg/dLを超えると網膜血管が淡桃色になるリペミア・レティナリスを認めることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "evaluation_treatment",
+      "title": "評価・治療",
+      "statements": [
+        {
+          "id": "C25",
+          "text": "軽度・中等度の高トリグリセリド血症の初期治療は食事療法・運動・減量を含む生活習慣療法であり、薬物療法を併用することも考慮される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "重度・極重度の高トリグリセリド血症では膵炎リスク低減のため、食事中の脂肪と単純糖質の制限に薬物療法を組み合わせることが推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "膵炎リスクのある重度・極重度の高トリグリセリド血症では、フィブラートがトリグリセリド低下の第一選択薬とされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "中等度の高トリグリセリド血症の治療目標はnon-HDLコレステロール値であり、スタチンは重度・極重度の高トリグリセリド血症の単独療法としては推奨されない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "原発性高トリグリセリド血症では脂質異常症と心血管疾患の家族歴を評価し、遺伝性原因と将来の心血管リスクを検討することが推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "リポ蛋白リパーゼ欠損症ではアルコール・経口エストロゲン・利尿薬・イソトレチノイン・糖質コルチコイド・β遮断薬などトリグリセリドを上昇させる薬剤の回避が推奨される[?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "機能亢進症では総・LDLコレステロールが低下しトリグリセリドは不変または低下するのに対し、機能低下症では総・LDLコレステロールが上昇しトリグリセリドは不変または上昇する。高トリグリセリド血症の原因となるのは機能低下症の側である。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4"
+      ],
+      "topic": "甲状腺機能亢進症 vs 甲状腺機能低下症"
+    },
+    {
+      "points": "先端巨大症はGH過剰によるインスリン抵抗性でトリグリセリドが上昇しうる。GH欠乏症も脂質異常をきたすが機序と脂質パターンは異なり、GH過剰と欠乏を同じ脂質像とみなしてはならない[?]。",
+      "sourceIds": [
+        "SRC5",
+        "SRC6"
+      ],
+      "topic": "先端巨大症 vs 成長ホルモン欠乏症"
+    },
+    {
+      "points": "内臓脂肪は門脈へ脂肪酸を直接分泌して肝臓のVLDL産生を亢進させるため、同じ体脂肪量でも内臓脂肪蓄積のほうが高トリグリセリド血症と強く関連する。皮下脂肪の蓄積だけではこの門脈経路の効果は小さい。",
+      "sourceIds": [
+        "SRC7"
+      ],
+      "topic": "内臓脂肪 vs 皮下脂肪"
+    },
+    {
+      "points": "インスリン抵抗性では脂肪分解抑制の減弱と肝VLDL過剰産生によりトリグリセリドが上昇する。コントロール不良の糖尿病では抵抗性と欠乏が重なりうるが、本問の選択肢eは抵抗性の増加そのものが原因となることを問うている。",
+      "sourceIds": [
+        "SRC1",
+        "SRC8"
+      ],
+      "topic": "インスリン抵抗性 vs インスリン欠乏"
+    },
+    {
+      "points": "アルコール多飲は肝臓でのトリグリセリド合成を直接亢進させる二次性原因であり、食事性脂肪の過剰摂取とは別経路でトリグリセリドを上げる。両者が重なると上昇はさらに増強される。",
+      "sourceIds": [
+        "SRC1",
+        "SRC10"
+      ],
+      "topic": "アルコール vs 食事性脂肪"
+    },
+    {
+      "points": "軽度・中等度（150-999mg/dL）は心血管リスク評価の対象、重度・極重度（1000mg/dL以上）は膵炎リスクの対象と、臨床的な意味合いと治療目標が異なる。重度・極重度ではフィブラートが第一選択となる。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "軽度・中等度 vs 重度・極重度"
+    },
+    {
+      "points": "診断は空腹時値に基づくことが推奨される。日本では空腹時150mg/dL以上、随時175mg/dL以上が高値の基準であり、採血条件によって基準値が異なる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "空腹時 vs 随時トリグリセリド"
+    },
+    {
+      "points": "原発性は家族性高トリグリセリド血症やリポ蛋白リパーゼ欠損症などの遺伝性原因による。二次性はアルコール・糖尿病・内分泌疾患・薬剤などによるもので、まず二次性原因の評価と対処が推奨される。",
+      "sourceIds": [
+        "SRC1",
+        "SRC9"
+      ],
+      "topic": "原発性 vs 二次性高トリグリセリド血症"
+    },
+    {
+      "points": "家族性高トリグリセリド血症は中等度のVLDL上昇が主で成人期に気づかれることが多い。家族性カイロミクロン血症（リポ蛋白リパーゼ欠損症）は小児期から極端な高値と反復性膵炎・発疹性黄色腫をきたす。",
+      "sourceIds": [
+        "SRC1",
+        "SRC9"
+      ],
+      "topic": "家族性高トリグリセリド血症 vs 家族性カイロミクロン血症"
+    },
+    {
+      "points": "重度・極重度の高トリグリセリド血症では膵炎予防のためフィブラートが第一選択である。スタチンは重度・極重度の単独療法として推奨されず、中等度で心血管リスク修飾が必要な場合に用いられる。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "フィブラート vs スタチン"
+    },
+    {
+      "points": "高トリグリセリド血症はVLDL・カイロミクロンなどトリグリセリドリッチリポ蛋白の増加が主体で、低HDL・small dense LDLを伴いやすい。高LDLコレステロール血症はLDL粒子の増加が主体で、治療目標と薬剤選択が異なる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC8"
+      ],
+      "topic": "高トリグリセリド血症 vs 高LDLコレステロール血症"
+    },
+    {
+      "points": "甲状腺機能亢進症ではLDL受容体増加と脂質クリアランス亢進によりコレステロールが低下する。低栄養や肝疾患でもコレステロールは低下しうるが機序は異なり、甲状腺機能の評価が鑑別に有用である[?]。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "甲状腺機能亢進症の低コレステロール vs 低栄養・肝疾患の低コレステロール"
+    },
+    {
+      "points": "発疹性黄色腫はトリグリセリドの著明な上昇で生じる黄色い丘疹で、リポ蛋白リパーゼ欠損症などの重度高トリグリセリド血症の所見である。腱黄色腫はLDLコレステロールの上昇で生じ、家族性高コレステロール血症を示唆する。",
+      "sourceIds": [
+        "SRC9"
+      ],
+      "topic": "発疹性黄色腫 vs 腱黄色腫"
+    },
+    {
+      "points": "トリグリセリド1000mg/dL以上では急性膵炎のリスクが前面に出る。150-999mg/dLの範囲では心血管リスク因子としての意義が主であり、膵炎リスクは低い。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "膵炎リスク vs 心血管リスク"
+    }
+  ],
+  "eraConsiderations": [
+    "内分泌学会の高トリグリセリド血症ガイドラインは2012年公表で、軽度150-199・中等度200-999・重度1000-1999・極重度2000mg/dL以上の分類と、重度・極重度でのフィブラート第一選択が示された。",
+    "日本動脈硬化学会の動脈硬化性疾患予防ガイドライン2022年版では、空腹時トリグリセリド150mg/dL以上・随時175mg/dL以上を高トリグリセリド血症とし、管理目標を空腹時150mg/dL未満・非空腹時175mg/dL未満としている。",
+    "甲状腺機能と脂質に関する系統的レビュー・メタ解析は2020年に公表され、甲状腺機能亢進症は低トリグリセリド血症と、機能低下症は高トリグリセリド血症と関連することが定量的に示された。",
+    "第116回医師国家試験（2022年）出題時点では、上記の2012年内分泌学会ガイドラインと日本動脈硬化学会ガイドラインの枠組みが診断・治療の基準であった。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Evaluation and Treatment of Hypertriglyceridemia: An Endocrine Society Clinical Practice Guideline (J Clin Endocrinol Metab 2012;97(9):2969-2989)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3431581/",
+      "publisher": "The Endocrine Society",
+      "kind": "guideline",
+      "points": "高トリグリセリド血症の診断は空腹時TGに基づくこと。軽度150-199、中等度200-999、重度1000-1999、極重度2000mg/dL以上。重度・極重度は膵炎リスク。TG上昇例は内分泌疾患を含む二次性原因の評価が必要で、二次性原因として先端巨大症・甲状腺機能低下症・コントロール不良の糖尿病・過剰なアルコール摂取・薬剤が挙げられること。重度・極重度では食事療法と薬物療法の併用、フィブラートが第一選択であること"
+    },
+    {
+      "id": "SRC2",
+      "title": "Targeting Dyslipidemia in Ischemic Stroke: Pathophysiology, Clinical Evidence, and Future Perspectives (J Atheroscler Thromb 2026;日本動脈硬化学会ガイドラインの概説を含む)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13745049/",
+      "publisher": "Japan Atherosclerosis Society",
+      "kind": "guideline",
+      "points": "日本の脂質異常症診断基準では高トリグリセリド血症は空腹時TG 150mg/dL以上または随時TG 175mg/dL以上であること。日本動脈硬化学会2022年版ガイドラインでは管理目標は空腹時TG 150mg/dL未満、非空腹時TG 175mg/dL未満であること"
+    },
+    {
+      "id": "SRC3",
+      "title": "Lipid Abnormalities and Cardiometabolic Risk in Patients with Overt and Subclinical Thyroid Disease (J Thyroid Res 2011;575840)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3140027/",
+      "publisher": "Hindawi / PMC",
+      "kind": "review",
+      "points": "甲状腺機能亢進症では総コレステロール・LDLコレステロールは低下し、トリグリセリドは不変または低下することが多いこと。甲状腺機能低下症では総・LDLコレステロールが上昇し、トリグリセリドは不変または上昇すること。甲状腺ホルモンはリポ蛋白リパーゼ・肝リパーゼ・CETP・LDL受容体を介して脂質代謝のほぼ全段階に影響すること"
+    },
+    {
+      "id": "SRC4",
+      "title": "Treatment of Thyroid Dysfunction and Serum Lipids: A Systematic Review and Meta-analysis (J Clin Endocrinol Metab 2020;105(12):3683)",
+      "url": "https://academic.oup.com/jcem/article/105/12/3683/5909289",
+      "publisher": "The Endocrine Society / Oxford Academic",
+      "kind": "primary",
+      "points": "甲状腺機能亢進症はコレステロールとトリグリセリドの低値と関連し、甲状腺機能低下症は高コレステロール血症と高トリグリセリド血症と関連すること。顕性甲状腺機能亢進症の治療で総コレステロール・LDL・HDLは有意に上昇したがトリグリセリドに有意な変化はなかったこと"
+    },
+    {
+      "id": "SRC5",
+      "title": "GH levels and insulin sensitivity are differently associated with biomarkers of cardiovascular disease in active acromegaly (Clin Endocrinol 2012;77(6):876-882)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22510144/",
+      "publisher": "PubMed (PMID 22510144)",
+      "kind": "primary",
+      "points": "活動性先端巨大症では対照群よりトリグリセリドが高値であったこと。GH過剰はインスリン抵抗性の発症に寄与し、インスリン抵抗性が動脈硬化性リポ蛋白プロファイルと関連すること。HOMA-IRがトリグリセリドの変動の25%を説明したこと"
+    },
+    {
+      "id": "SRC6",
+      "title": "Dyslipidemias associated with endocrine disorders: a position statement of the working group of the nutrition hormones and metabolism club of the Italian Society of Endocrinology (J Endocrinol Invest 2026)",
+      "url": "https://link.springer.com/article/10.1007/s40618-026-02862-y",
+      "publisher": "Italian Society of Endocrinology (SIE)",
+      "kind": "society",
+      "points": "先端巨大症はGH・IGF-1過剰による慢性内分泌疾患で、糖・脂質代謝に深い影響を与えること。GHはインスリンの拮抗ホルモンで脂肪分解を促進し、リポ蛋白リパーゼを抑制してトリグリセリドの加水分解を妨げること。先端巨大症では高トリグリセリド血症の頻度が一般集団の約3倍とされること"
+    },
+    {
+      "id": "SRC7",
+      "title": "The pathophysiology of visceral adipose tissues in cardiometabolic diseases (Biochem Pharmacol 2024;222:116116)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11407912/",
+      "publisher": "Elsevier / PMC",
+      "kind": "review",
+      "points": "機能不全に陥った内臓脂肪は脂肪酸・グリセロール・炎症性サイトカインを門脈へ直接分泌し、肝臓での脂肪蓄積・インスリン抵抗性・炎症・線維化を誘導すること。これにより肝臓でのブドウ糖とVLDLの産生が増加し、高血糖と高トリグリセリド血症をきたすこと"
+    },
+    {
+      "id": "SRC8",
+      "title": "Pathogenesis of insulin resistance on VLDL overproduction and its related changes in other lipoproteins (J Atheroscler Thromb 2018;25(9):771-782)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6143775/",
+      "publisher": "Japan Atherosclerosis Society / PMC",
+      "kind": "review",
+      "points": "インスリン抵抗性では脂肪組織でのホルモン感受性リパーゼ抑制が減弱して門脈への遊離脂肪酸流入が増え、肝臓でのトリグリセリド合成とVLDL産生が亢進すること。インスリン抵抗性はアポB分解抑制とミクロソームトリグリセリド転送蛋白の作用増強を介してVLDL1産生を選択的に増加させ、HDL低下とsmall dense LDLを伴うこと"
+    },
+    {
+      "id": "SRC9",
+      "title": "Lipoprotein Lipase Deficiency (GeneReviews, NCBI Bookshelf)",
+      "url": "https://preview.ncbi.nlm.nih.gov/books/n/gene/lpl/",
+      "publisher": "National Center for Biotechnology Information (NCBI)",
+      "kind": "official",
+      "points": "リポ蛋白リパーゼ欠損症は常染色体劣性遺伝で、小児期に腹痛・反復性急性膵炎・発疹性黄色腫・肝脾腫で発症すること。トリグリセリドが4000mg/dLを超えると網膜血管が淡桃色になるリペミア・レティナリスをきたすこと。アルコール・経口エストロゲン・利尿薬・イソトレチノイン・糖質コルチコイド・β遮断薬などトリグリセリドを上げる薬剤の回避が推奨されること"
+    },
+    {
+      "id": "SRC10",
+      "title": "Assessment and Treatment of Hypertriglyceridemia (American Association of Clinical Endocrinologists, slide deck 2018)",
+      "url": "https://pro.aace.com/sites/default/files/2019-02/Hypertriglyceridemia_Deck_111618_reduce.pdf",
+      "publisher": "American Association of Clinical Endocrinologists (AACE)",
+      "kind": "society",
+      "points": "高トリグリセリド血症の二次性原因として、過剰なアルコール摂取・単純糖過剰・内臓脂肪蓄積の増加・コントロール不良の糖尿病・甲状腺機能低下症・ネフローゼ症候群・薬剤が挙げられること。肥満・インスリン抵抗性・身体活動不足・糖尿病・高血圧・低HDLコレステロールがTG高値と併存しやすいこと"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; 2026-12-19)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

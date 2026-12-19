@@ -1,0 +1,550 @@
+{
+  "conceptId": "drug-induced-kidney-injury",
+  "nameJa": "薬剤性腎障害",
+  "nameEn": "Drug-induced kidney injury",
+  "questionIds": [
+    "medical-117-D-015",
+    "medical-117-F-049"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義と分類",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "薬剤性腎障害は、薬剤の投与と時間的・機序的に関連して腎機能の低下や腎臓の構造的障害が生じた状態を指す。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "急性腎障害は、48時間以内の血清クレアチニン0.3 mg/dL以上の上昇、7日以内のベースラインの1.5倍以上への上昇、または6時間以上の尿量0.5 mL/kg/時未満のいずれかで定義される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "急性腎障害は血清クレアチニンと尿量によりステージ1から3に分類され、ステージが高いほど重症である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "薬剤性急性腎障害の主な病型は、血行動態性の腎前性障害、直接的な尿細管障害、急性間質性腎炎、結晶関連障害に分けられる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態生理と主要な機序",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "NSAIDはプロスタグランジン合成を阻害し、輸入細動脈の拡張を妨げるため、循環血液量が減少した状態では糸球体濾過量が低下しやすい。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "ACE阻害薬は輸出細動脈を拡張して糸球体内圧を下げるため、腎灌流圧が低下した状態では糸球体濾過量がさらに低下し、血清クレアチニンが上昇しうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "利尿薬による循環血液量の減少、ACE阻害薬やARBによる輸出細動脈拡張、NSAIDによる輸入細動脈収縮が重なると、糸球体濾過量は著しく低下する。これがtriple whammyと呼ばれる組み合わせである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "リチウムは集合管主細胞に上皮性ナトリウムチャネルを介して取り込まれ、バソプレシンに対する反応性を低下させるため、腎性尿崩症を起こしうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "リチウムの長期使用は慢性尿細管間質性腎症を生じ、腎微小囊胞を伴うことがあり、糸球体濾過量が緩徐に低下する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "高カルシウム血症は腎血管収縮と多尿による循環血液量減少を介して急性腎障害を起こしうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "スタチンによる腎障害は直接の腎毒性ではなく、横紋筋融解に伴うミオグロビン尿による尿細管障害が主である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC11"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "疫学とリスク因子",
+      "statements": [
+        {
+          "id": "C12",
+          "text": "薬剤は入院患者の急性腎障害の比較的 common な原因であり、定義により成人コホートの14〜26%に関連すると報告されている。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "高齢、既存の慢性腎臓病、脱水、敗血症、糖尿病は薬剤性腎障害のリスクを高める。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "triple whammyの3剤併用は、ACE阻害薬またはARBと利尿薬の2剤併用と比べて急性腎障害の発生率が約31%高いと報告され、開始後30日以内にリスクが最も高かった。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "日本の全国請求データを用いた検討では、triple whammyによる急性腎障害リスクは利尿薬とNSAIDの併用が主に駆動しており、ループ利尿薬で最も高かった。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "リチウムの腎機能低下のリスク因子として、高齢、長期投与、急性リチウム中毒の既往、NSAIDやACE阻害薬などの腎相互作用のある薬剤の併用が挙げられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症状と検査所見",
+      "statements": [
+        {
+          "id": "C17",
+          "text": "薬剤性急性腎障害は血清クレアチニンと尿素窒素の上昇、尿量減少で気づかれることが多く、初期には自覚症状に乏しいことがある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "ACE阻害薬による腎機能低下では高カリウム血症を伴うことがあり、急性腎障害と高カリウム血症が重なると不整脈の危険が高まる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "リチウムによる腎性尿崩症では多尿と口渇がみられ、水分摂取が制限されると高ナトリウム血症や脱水を来しうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "急性リチウム中毒では消化器症状、神経症状、心臓症状に加え、急性腎障害を伴うことがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断と評価",
+      "statements": [
+        {
+          "id": "C21",
+          "text": "急性腎障害が疑われる場合は、原因を速やかに特定し、特に可逆的な原因と原因薬剤の有無を確認することが推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "薬剤性腎障害の診断では、投与開始時期、用量変更、併用薬、脱水や感染などの誘因を聴取し、ベースラインの腎機能と比較することが重要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "リチウム使用中は血清リチウム濃度と腎機能を定期的に測定し、腎機能低下や相互作用薬の追加時にはより頻回に確認することが推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "ゾレドロン酸の投与前には毎回クレアチニンクリアランスを算出し、腎機能障害のある患者では慎重に使用する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療と管理",
+      "statements": [
+        {
+          "id": "C25",
+          "text": "薬剤性急性腎障害の管理の第一歩は、原因薬剤の中止または減量と、循環血液量の適正化である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "脱水を伴う急性疾患の際には、ACE阻害薬、ARB、利尿薬、NSAID、メトホルミン、SGLT2阻害薬の一時休薬を検討し、回復後に再開計画を立てる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "リチウムは可能な限り低い有効用量で使用し、腎機能と血清リチウム濃度を密に監視することが、不可逆的な腎障害の予防に重要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "維持療法における血清リチウム濃度の目標は通常0.6〜0.8 mmol/Lであり、0.4〜1.0 mmol/Lの範囲内で個別に設定される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "メトホルミンはeGFRが30 mL/分/1.73 m2未満では禁忌であり、急性腎障害や脱水時には乳酸アシドーシスの危険があるため中止する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "ゾレドロン酸はクレアチニンクリアランス35 mL/分未満の患者と急性腎障害のある患者には禁忌であり、1回量は5 mgを超えず、15分未満の点滴は避ける。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "薬剤性急性間質性腎炎では、原因薬剤の中止後も腎機能の改善が乏しい場合に副腎皮質ステロイドが用いられることがあるが、その有効性はランダム化比較試験で確立していない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "カルシウム拮抗薬は腎毒性薬剤として位置づけられておらず、腎機能への影響は小さく、急性腎障害時にも降圧薬として継続できる場合がある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC12",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prognosis",
+      "title": "予後",
+      "statements": [
+        {
+          "id": "C33",
+          "text": "血行動態性の薬剤性急性腎障害は、原因薬剤の中止と循環血液量の回復により多くは可逆的である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C34",
+          "text": "急性腎障害の3か月後には、腎機能の回復、新たな慢性腎臓病の発症、既存の慢性腎臓病の悪化を評価する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "リチウムは長期使用で慢性尿細管間質性腎症と腎性尿崩症を起こす代表的な腎毒性薬剤であるのに対し、NSAIDは主に血行動態性の急性腎障害と急性間質性腎炎を起こす。NSAIDはリチウムの血中濃度を上げ、リチウム中毒と急性腎障害の両方を悪化させうる。",
+      "sourceIds": [
+        "SRC3",
+        "SRC2"
+      ],
+      "topic": "リチウムとNSAID"
+    },
+    {
+      "points": "リチウムは頻度高く腎障害を起こす薬剤として国家試験で問われるのに対し、スタチンは直接の腎毒性は明確でなく、腎障害はまれな横紋筋融解に伴う二次的なものである。",
+      "sourceIds": [
+        "SRC3",
+        "SRC11"
+      ],
+      "topic": "リチウムとスタチン"
+    },
+    {
+      "points": "リチウム自体が腎障害の原因となるのに対し、メトホルミンは腎障害の原因ではなく、腎機能低下時に蓄積して乳酸アシドーシスを起こすため、腎障害時に中止すべき薬剤である。",
+      "sourceIds": [
+        "SRC3",
+        "SRC9"
+      ],
+      "topic": "リチウムとメトホルミン"
+    },
+    {
+      "points": "リチウムは腎障害を起こす薬剤であるのに対し、副腎皮質ステロイドは腎毒性薬剤として位置づけられず、むしろ薬剤性急性間質性腎炎の治療に用いられることがある。",
+      "sourceIds": [
+        "SRC3",
+        "SRC2"
+      ],
+      "topic": "リチウムと副腎皮質ステロイド"
+    },
+    {
+      "points": "リチウムは慢性腎障害の原因となるのに対し、カルシウム拮抗薬は腎機能への影響が小さく、急性腎障害時にも継続可能な降圧薬とされる。",
+      "sourceIds": [
+        "SRC3",
+        "SRC12"
+      ],
+      "topic": "リチウムとカルシウム拮抗薬"
+    },
+    {
+      "points": "ACE阻害薬は輸出細動脈拡張により腎灌流低下時に糸球体濾過量を下げ、高カリウム血症を伴いやすい。一方、カルシウム拮抗薬は主に輸入細動脈に作用し、腎毒性は乏しく、高カリウム血症を起こさない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC12"
+      ],
+      "topic": "ACE阻害薬とカルシウム拮抗薬"
+    },
+    {
+      "points": "ACE阻害薬とNSAIDはともに腎血行動態に作用するが、作用部位が異なり、併用すると糸球体濾過量の低下が相加的に強まる。NSAIDはさらに急性間質性腎炎も起こしうる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC5"
+      ],
+      "topic": "ACE阻害薬とNSAID"
+    },
+    {
+      "points": "NSAIDはプロスタグランジン阻害による腎障害が確立しているのに対し、アセトアミノフェンの腎障害リスクはNSAIDほど明確ではない。ただしアセトアミノフェンが腎機能障害時に安全とガイドラインに明記されているわけではない[?]。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "NSAIDとアセトアミノフェン"
+    },
+    {
+      "points": "静注ゾレドロン酸は急性腎障害や急性尿細管壊死を起こしうることが添付文書に明記され、腎機能による禁忌がある。経口ビスホスホネート製剤の腎毒性は静注製剤ほど確立しておらず、製剤と投与経路で腎リスクが異なる[?]。",
+      "sourceIds": [
+        "SRC8"
+      ],
+      "topic": "経口ビスホスホネート製剤と静注ゾレドロン酸"
+    },
+    {
+      "points": "ビスホスホネート製剤は骨吸収を抑えて血清カルシウムを下げる治療薬であり、高カルシウム血症の原因薬剤ではない。高カルシウム血症自体は腎血管収縮と多尿により急性腎障害を悪化させうる。",
+      "sourceIds": [
+        "SRC10",
+        "SRC8"
+      ],
+      "topic": "ビスホスホネート製剤と高カルシウム血症"
+    },
+    {
+      "points": "急性腎障害では原因薬剤の中止が第一歩であるのに対し、慢性腎臓病ではACE阻害薬やARBが腎保護のために継続されることが多く、病期により同じ薬剤の扱いが逆になることがある。",
+      "sourceIds": [
+        "SRC1",
+        "SRC7"
+      ],
+      "topic": "急性腎障害と慢性腎障害における薬剤対応"
+    },
+    {
+      "points": "血行動態性の腎障害は原因除去で多くは可逆的であるのに対し、持続する低灌流や直接毒性による急性尿細管壊死は回復に時間を要し、不可逆的な障害を残すことがある。",
+      "sourceIds": [
+        "SRC2",
+        "SRC1"
+      ],
+      "topic": "血行動態性AKIと尿細管壊死"
+    },
+    {
+      "points": "ベンゾジアゼピン系睡眠薬はNSAIDやACE阻害薬のような確立した腎毒性薬剤ではないが、高齢者では鎮静による意識低下や転倒の危険があり、急性腎障害時の意識障害の鑑別では中止を検討する[?]。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "ベンゾジアゼピン系睡眠薬と腎毒性薬剤"
+    },
+    {
+      "points": "一部の薬剤は尿細管でのクレアチニン分泌を阻害して血清クレアチニンを上げるだけで、真の糸球体濾過量低下を伴わない偽性AKIを起こす。ACE阻害薬などによる血行動態性のクレアチニン上昇とは機序が異なる。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "偽性AKIと真のAKI"
+    }
+  ],
+  "eraConsiderations": [
+    "KDIGOの急性腎障害ガイドラインは2012年版が現行の定義の基盤であり、2024年のCKDガイドラインではシックデイ時の休薬と再開計画が強調されている。",
+    "リチウムの腎毒性は1970年代から議論され、近年の大規模疫学研究と2026年の総説で長期使用による慢性腎臓病と腎性尿崩症の関連が改めて整理された。",
+    "triple whammyの概念は2013年のBMJの nested case-control 研究で広まり、日本のJADERや全国請求データを用いた2022年以降の研究でNSAIDと利尿薬の寄与が再評価されている。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "KDIGO Clinical Practice Guideline for Acute Kidney Injury",
+      "url": "https://kdigo.org/wp-content/uploads/2019/01/KDIGO-2012-AKI-Guideline-English.pdf",
+      "publisher": "Kidney Disease: Improving Global Outcomes (KDIGO)",
+      "kind": "guideline",
+      "points": "AKIの定義とステージ分類、原因特定と可逆的原因への対応、原因薬剤の中止、3か月後の評価を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Drug-Induced Acute Kidney Injury",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35273009/",
+      "publisher": "Clinical Journal of the American Society of Nephrology",
+      "kind": "review",
+      "points": "薬剤性AKIの3大機序（直接尿細管障害、急性間質性腎炎、結晶関連障害）、原因薬剤一覧、偽性AKI、疫学を支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Diagnosis and Management of Acute and Chronic Lithium-Associated Nephrotoxicity",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13441143/",
+      "publisher": "Journal of the American Society of Nephrology",
+      "kind": "review",
+      "points": "リチウムによる腎性尿崩症、慢性尿細管間質性腎症、急性中毒、モニタリングと最低有効用量の重要性を支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Bipolar disorder: assessment and management (CG185)",
+      "url": "https://www.nice.org.uk/guidance/cg185",
+      "publisher": "National Institute for Health and Care Excellence (NICE)",
+      "kind": "guideline",
+      "points": "血清リチウム濃度の目標範囲0.6〜0.8 mmol/L、定期的なリチウム濃度と腎機能のモニタリングを支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Time until onset of acute kidney injury by combination therapy with Triple Whammy drugs obtained from Japanese Adverse Drug Event Report database",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0263682",
+      "publisher": "PLOS ONE",
+      "kind": "primary",
+      "points": "triple whammyによるAKIの早期発症と、NSAID追加後の発症までの中央値が約1週間であることを支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Drug-specific risks of acute kidney injury associated with triple whammy therapy: a nationwide self-controlled case series study in Japan",
+      "url": "https://link.springer.com/article/10.1186/s40780-026-00560-8",
+      "publisher": "Journal of Pharmaceutical Health Care and Sciences",
+      "kind": "primary",
+      "points": "日本の全国データを用い、triple whammyのAKIリスクが利尿薬とNSAIDの併用に主に駆動されることを支持する。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Chronic Kidney Disease – Diagnosis and Management (BC Guidelines, adapted from KDIGO 2024)",
+      "url": "https://www2.gov.bc.ca/assets/gov/health/practitioner-pro/bc-guidelines/bcguidelines_ckd_full_guideline.pdf",
+      "publisher": "Guidelines and Protocols Advisory Committee, Province of British Columbia",
+      "kind": "guideline",
+      "points": "CKDの定義、脱水を伴う急性疾患時のACE阻害薬・ARB・利尿薬・NSAIDなどの一時休薬と再開計画を支持する。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Zoledronic Acid Injection – Prescribing Information (DailyMed)",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=164500d7-51cf-438a-8bee-7a7dce76ad7a",
+      "publisher": "U.S. National Library of Medicine, DailyMed",
+      "kind": "official",
+      "points": "ゾレドロン酸の腎障害、クレアチニンクリアランス35 mL/分未満での禁忌、投与前モニタリングを支持する。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Metformin Hydrochloride Tablets – Prescribing Information (DailyMed)",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5647230e-5bc6-1802-e063-6394a90a2724",
+      "publisher": "U.S. National Library of Medicine, DailyMed",
+      "kind": "official",
+      "points": "メトホルミンのeGFR 30未満での禁忌と、腎機能低下時の乳酸アシドーシスの危険を支持する。"
+    },
+    {
+      "id": "SRC10",
+      "title": "Evaluation and Therapy of Hypercalcemia",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6189161/",
+      "publisher": "PubMed Central",
+      "kind": "review",
+      "points": "高カルシウム血症による腎血管収縮と循環血液量減少を介した急性腎障害、ビスホスホネート製剤による治療を支持する。"
+    },
+    {
+      "id": "SRC11",
+      "title": "Statin safety: lessons from new drug applications for marketed statins",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16581328/",
+      "publisher": "PubMed",
+      "kind": "review",
+      "points": "スタチンによるミオパチーはまれで横紋筋融解はさらにまれであり、明確な直接的腎毒性は示されていないことを支持する。"
+    },
+    {
+      "id": "SRC12",
+      "title": "Comparative Effect of Calcium Channel Blockers on Glomerular Function in Hypertensive Patients with Diabetes Mellitus",
+      "url": "https://link.springer.com/article/10.1007/s40268-017-0191-y",
+      "publisher": "Drugs in R&D (Springer)",
+      "kind": "primary",
+      "points": "カルシウム拮抗薬単剤療法がeGFRや血清クレアチニンにほとんど影響しないことを支持する。"
+    }
+  ],
+  "researchedBy": "Muse survey (wave39)",
+  "researchedAt": "",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

@@ -1,0 +1,414 @@
+{
+  "conceptId": "follicular-lymphoma",
+  "nameJa": "濾胞性リンパ腫",
+  "nameEn": "Follicular lymphoma",
+  "questionIds": [
+    "medical-118-D-027"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・分類",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "濾胞性リンパ腫（FL）は成熟胚中心B細胞由来の代表的なインドレント（低悪性度）B細胞性非ホジキンリンパ腫で、非ホジキンリンパ腫全体の約10〜20％を占める。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "旧来の分類では古典的FLはグレード1、2、3A、3Bに分類され、グレード1〜3Aは通常インドレントに分類される一方、旧グレード3Bは通常アグレッシブリンパ腫として治療される。WHO-HAEM5では古典的FLのグレード付けは任意で、旧グレード3Bに相当する病変はfollicular large B-cell lymphomaとして扱う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "FLは経過が緩徐であるが、再発を繰り返すことが多く、経過中にびまん性大細胞型B細胞リンパ腫（DLBCL）などのアグレッシブリンパ腫へ組織学的形質転換を来し得る。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態・病理",
+      "statements": [
+        {
+          "id": "C4",
+          "text": "FLの典型的な病理像は、リンパ節構築を置換する濾胞性または結節性の小型〜中型胚中心細胞（主にcentrocyte、可変数のcentroblast）の増殖であり、びまん性に大型細胞が増殖するDLBCLとは異なる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "FL細胞は通常、B細胞マーカーCD19・CD20、胚中心マーカーCD10・BCL6、抗アポトーシス蛋白BCL2を発現し、免疫グロブリン軽鎖制限を示すが、CD10やBCL2など典型的マーカーの陰性例でも、形態、他の免疫表現型、遺伝学的所見を総合してFLと診断し得る。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "FLの遺伝学的特徴はt(14;18)(q32;q21)によるIGH::BCL2再構成で、主に古典的節性FLを対象とした報告では約85％に認められ、BCL2蛋白の過剰発現につながる。ただし、すべてのFLで認められるわけではなく、再構成陰性例や典型的免疫表現型を欠く例でも、形態と他の検査所見によりFLと診断し得る。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "提示症例のCD20陽性はB細胞系統を支持するが、反応性濾胞のB細胞もCD20陽性となり、CD20単独ではリンパ腫や病型を確定できない。AのH-E染色では複数の類円形の濾胞様結節、BのCD20染色では対応する結節内に広く陽性細胞がみられ、これを異常な濾胞構築、緩徐な無痛性リンパ節腫脹、正常LDHと合わせてFLを支持する。ただし、低倍率像のみから細胞形態の詳細やグレードは確定できず、CD10・BCL6・BCL2の染色結果も提示されていない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "疫学・病期",
+      "statements": [
+        {
+          "id": "C8",
+          "text": "FLは高齢者に多く、診断時には70〜85％が臨床病期IIIまたはIVの進行期である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "FLの病期分類にはAnn Arbor分類が用いられる。提示症例では頸部リンパ節と鼠径部リンパ節のように横隔膜の上下にリンパ節病変があるため、骨髄陰性でも臨床的には進行期（少なくともAnn Arbor III期相当）と考える。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "FLでは骨髄浸潤を高率に認めるが、骨髄生検陰性や末梢血に異常細胞がないことはFLを否定しない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症状・身体所見",
+      "statements": [
+        {
+          "id": "C11",
+          "text": "典型的には頸部、腋窩、鼠径部などの無痛性で可動性のあるリンパ節腫脹として発見され、胸腔内・腹腔内病変は無症状のまま画像検査で発見されることがある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "発熱、寝汗、体重減少はB症状であり、FLでも進行例や腫瘍量の多い例で出現し得るが、無症候性であることはFLと矛盾しない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "提示症例の8か月にわたる無痛性で大きさの変化に乏しい多発リンパ節腫脹、B症状の欠如、正常LDHは、急速進行性リンパ腫よりインドレントFLに合う。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断",
+      "statements": [
+        {
+          "id": "C14",
+          "text": "悪性リンパ腫の病型確定には、原則として腫大リンパ節などの生検による病理組織検査が必要であり、細胞診だけでは濾胞構築やグレードを十分に評価できない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "FLの診断では、H&E染色による濾胞性増殖の評価に加え、CD20、CD10、BCL6、BCL2などの免疫組織化学染色、必要に応じてフローサイトメトリーやBCL2再構成検査を組み合わせる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "medical-118-D-027別冊No.6 AのH-E染色は低倍率で複数の類円形の濾胞様結節を示し、BのCD20染色は対応する結節内に広く陽性細胞を示す。この所見はB細胞性の濾胞性増殖を支持するが、低倍率像だけでは細胞形態の詳細、古典的FLのグレード、CD10・BCL6・BCL2の発現やIGH::BCL2再構成の有無までは判定できない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "病期評価には造影CTまたはPET/CT、血液検査、必要に応じて骨髄穿刺・生検を用いる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "提示症例では、頸部・鼠径部・腹部大動脈周囲の多発リンパ節腫脹があり、骨髄および末梢血に異常細胞を認めないことは、リンパ節主体の進行期FLとして矛盾しない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C19",
+          "text": "初発進行期の高腫瘍量FLでは、リツキシマブまたはオビヌツズマブなどの抗CD20抗体併用化学療法が推奨される（日本血液学会第3.1版CQ1の対象）。症候性というだけでこのCQ1の対象に広げず、症状がFLに帰属し、臓器障害・臓器圧迫・血球減少など治療を要する条件を満たすかを評価する。具体的レジメンの選択は患者背景、腫瘍量、臓器機能、アントラサイクリン適格性などで決まる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "初発進行期で無症候性かつ低腫瘍量の主に節性FLでは、計画的な診察・血液検査・画像検査による追跡を前提に、直ちに治療せずwatchful waitingを選択できる。追跡中に病勢進行を認めた場合も、腫瘍量、FLに帰属する症状、臓器圧迫・臓器障害、血球減少などを再評価して治療開始を判断する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "GELFでは、いずれか1項目（最大長径7 cm以上、長径3 cm以上のリンパ節領域3つ以上、B症状、臍線より下の脾腫かつCT上16 cm以上、胸水・腹水、局所圧迫症状、白血化でリンパ腫細胞5,000/μL超、または骨髄機能障害〔好中球1,000/μL未満または血小板100,000/μL未満〕）に該当すれば高腫瘍量と判断する。BNLIの治療開始規準は別個で、B症状または高度掻痒、急激な全身病勢進行、骨髄機能障害（Hb 10 g/dL未満、白血球3,000/μL未満、または血小板100,000/μL未満）、生命を脅かす臓器浸潤、腎・骨・肝浸潤を含む。本問では無症候・正常LDHだけで低腫瘍量とせず、病変の長径と領域数を確認する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "初発限局期（Ann Arbor I期または連続性II期）の主に節性FLでは、進行期であることをPET/CTや骨髄生検で除外し、病巣部放射線療法が可能なら根治を期待して選択する。巨大病変、腸間膜病変などで照射リスクが利益を上回る場合は、進行期FLに準じた治療も選択される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "組織学的形質転換が疑われる場合は、可能なら進行の速い病変を再生検して確認し、形質転換後FLをアグレッシブリンパ腫として扱う。未治療またはアントラサイクリン未使用で、心機能などからドキソルビシンを使用できる患者ではR-CHOP療法が代表的選択肢となるが、心機能低下などでドキソルビシン不適格の場合やR-CHOP既治療例に一律適用できる推奨ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prognosis",
+      "title": "予後",
+      "statements": [
+        {
+          "id": "C24",
+          "text": "FLは一般に緩徐な経過をたどり、初期には化学療法感受性が良好であるが、進行期では再発を繰り返すことが多く、通常は治癒困難である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "予後予測にはFLIPIやFLIPI2が用いられ、FLIPIの予後不良因子には年齢61歳以上、LDH高値、ヘモグロビン12 g/dL未満、節性病変領域数5以上、Ann Arbor IIIまたはIV期が含まれる。FLIPI/FLIPI2は予後予測指標であり、治療開始を決めるGELF/BNLI腫瘍量規準とは役割が異なる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "リツキシマブ導入後の解析では、5〜10年間で約10％の患者がアグレッシブリンパ腫へ組織学的形質転換を来すと報告されている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "Burkittリンパ腫",
+      "points": "Burkittリンパ腫は胚中心B細胞由来ではあるが、極めてアグレッシブで、骨髄・中枢神経などの節外浸潤を来しやすい。通常は急速な腫瘤増大、高い増殖能、MYC再構成などが問題となる。提示症例の長期にわたる無痛性・増大に乏しいリンパ節腫脹と正常LDHはFLに合う。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "末梢性T細胞リンパ腫",
+      "points": "末梢性T細胞リンパ腫は成熟T/NK細胞腫瘍であり、FLのB細胞性（CD20陽性、通常CD10・BCL6陽性）とは系統が異なる。診断ではT細胞性マーカーや病理像を確認する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "成人T細胞白血病・リンパ腫",
+      "points": "ATLはHTLV-1感染を背景とする成熟T細胞腫瘍で、HTLV-1抗体陽性を要し、異常リンパ球・flower cell、病型によって高カルシウム血症やLDH上昇を示す。急性型などでは末梢血異常リンパ球やflower cellがみられることがあるが、リンパ腫型ATLでは末梢血塗抹が正常でも除外できない。提示症例ではHTLV-1抗体陰性で、結節を構成する細胞がCD20陽性のB細胞性病変であるためATLは考えにくい。",
+      "sourceIds": [
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "びまん性大細胞型B細胞リンパ腫",
+      "points": "DLBCLは大型B細胞がびまん性に増殖するアグレッシブリンパ腫で、月単位に進行する。FLの濾胞性構築、小型〜中型細胞主体、緩徐な経過とは異なる。ただしFLからDLBCLへの組織学的形質転換は起こり得る。",
+      "sourceIds": [
+        "SRC1",
+        "SRC7",
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "CD20陽性だけでは病型確定できない点",
+      "points": "CD20陽性はB細胞性を示すが、FL、DLBCL、Burkittリンパ腫など複数のB細胞性リンパ腫で認め得る。病型確定にはH&Eでの構築・細胞形態、CD10・BCL6・BCL2などの免疫表現型、必要に応じた遺伝学的検査を組み合わせる。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4",
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "medical-118-D-027別冊No.6 A・Bの低倍率像",
+      "points": "AのH-E染色で複数の類円形の濾胞様結節、BのCD20染色で対応する結節内の広い陽性を認めることは、B細胞性の濾胞性増殖を支持する。ただしCD20陽性は反応性濾胞にもみられるため、H-Eで異常な濾胞構築と対応させる必要があり、低倍率像だけから細胞形態、グレード、CD10・BCL6・BCL2、IGH::BCL2再構成を確定できない。",
+      "sourceIds": [
+        "SRC3"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第118回医師国家試験は2024年2月3〜4日に実施されたため、出題時点の国内標準として扱うのは日本血液学会『造血器腫瘍診療ガイドライン第3版（2023年版）』である。第3.1版は2024年12月24日発行で出題後の資料だが、同版で確認できるFLのインドレント性、進行期の多さ、watchful waiting、高腫瘍量FLへの抗CD20抗体併用化学療法、形質転換時の扱いは、出題内容の現代的補足として記録する。",
+    "2026年12月時点で日本血液学会は『造血器腫瘍診療ガイドライン第4版（2026年版）』を掲載しているが、今回取得できた公開本文で詳細確認できたFL本文は第3.1版（2024年版）であり、第4版のFL本文の差分は確認できていない。したがって、現行治療の細部を第4版に基づくものとはせず、本ファイルの高リスクな治療主張は第3.1版で確認できた範囲に限定する。",
+    "2017〜2026年の期間で、抗CD20抗体を含む免疫化学療法、低腫瘍量進行期FLに対するwatchful waiting、再発・難治例に対する新規薬剤やCAR-T細胞療法など治療選択肢は拡大したが、対象問題の正誤判定に必要なFLの基本病理・臨床像・鑑別は大きく変わっていない。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "造血器腫瘍診療ガイドライン 第3.1版（2024年版） 第II章 リンパ腫 1 濾胞性リンパ腫",
+      "url": "https://www.jshem.or.jp/gui-hemali/2_1.html",
+      "publisher": "一般社団法人 日本血液学会",
+      "kind": "guideline",
+      "points": "FLの定義、病理グレード、進行期の頻度、Ann Arbor分類、GELF/BNLI基準、watchful waiting、抗CD20抗体併用化学療法、限局期治療、形質転換時の治療を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "濾胞性リンパ腫",
+      "url": "https://ganjoho.jp/public/cancer/follicular_lymphoma/index.html",
+      "publisher": "国立がん研究センター がん情報サービス",
+      "kind": "official",
+      "points": "B細胞性腫瘍であること、緩徐な経過、無痛性リンパ節腫脹、B症状、CT/PET-CT・生検・骨髄検査、治療の概略を支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Newly diagnosed and relapsed follicular lymphoma: EHA Clinical Practice Guidelines for diagnosis, treatment, and follow-up",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13680546/",
+      "publisher": "European Hematology Association",
+      "kind": "guideline",
+      "points": "FLの病理像、CD19/CD20/CD10/BCL6/BCL2表現型、IGH::BCL2再構成、組織生検による診断、グレード3Bの扱いを支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "造血器腫瘍診療ガイドライン 第3.1版（2024年版） 第II章 リンパ腫 6 バーキットリンパ腫／高悪性度B細胞リンパ腫",
+      "url": "https://www.jshem.or.jp/gui-hemali/2_6.html",
+      "publisher": "一般社団法人 日本血液学会",
+      "kind": "guideline",
+      "points": "Burkittリンパ腫の胚中心B細胞由来、極めてアグレッシブな性質、骨髄・中枢神経浸潤、MYC関連病態を支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "造血器腫瘍診療ガイドライン 第3.1版（2024年版） 第II章 リンパ腫 7 末梢性T細胞リンパ腫",
+      "url": "https://www.jshem.or.jp/gui-hemali/2_7.html",
+      "publisher": "一般社団法人 日本血液学会",
+      "kind": "guideline",
+      "points": "末梢性T細胞リンパ腫が成熟T/NK細胞腫瘍であることと、FLとの系統差を支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "造血器腫瘍診療ガイドライン 第3.1版（2024年版） 第II章 リンパ腫 9 成人T細胞白血病・リンパ腫",
+      "url": "https://www.jshem.or.jp/gui-hemali/2_9.html",
+      "publisher": "一般社団法人 日本血液学会",
+      "kind": "guideline",
+      "points": "ATLのHTLV-1抗体、flower cell、病型別の高カルシウム血症・LDHなどの診断要素を支持する。"
+    },
+    {
+      "id": "SRC7",
+      "title": "造血器腫瘍診療ガイドライン 第3.1版（2024年版） 第II章 リンパ腫 5 びまん性大細胞型B細胞リンパ腫",
+      "url": "https://www.jshem.or.jp/gui-hemali/2_5.html",
+      "publisher": "一般社団法人 日本血液学会",
+      "kind": "guideline",
+      "points": "DLBCLが大型B細胞のアグレッシブリンパ腫であり、FLとは異なる病型であることを支持する。"
+    },
+    {
+      "id": "SRC8",
+      "title": "造血器腫瘍診療ガイドライン",
+      "url": "https://www.jshem.or.jp/medical/clinical-guideline/",
+      "publisher": "一般社団法人 日本血液学会",
+      "kind": "society",
+      "points": "2026年版第4版、2024年版第3.1版などのガイドライン版の公開状況と発行日を支持する。"
+    },
+    {
+      "id": "SRC9",
+      "title": "びまん性大細胞型B細胞リンパ腫",
+      "url": "https://ganjoho.jp/public/cancer/DLBCL/index.html",
+      "publisher": "国立がん研究センター がん情報サービス",
+      "kind": "official",
+      "points": "DLBCLのB細胞性、月単位に進行するアグレッシブ性、無痛性リンパ節腫脹、診断における生検を支持する。"
+    },
+    {
+      "id": "SRC10",
+      "title": "第118回医師国家試験の合格発表・実施日資料",
+      "url": "https://www.mhlw.go.jp/content/10803000/001226841.pdf#page=1",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "第118回医師国家試験が2024年2月3日・4日に実施されたことを支持し、出題時点と第3.1版発行後の資料を区別する根拠となる。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（公開一次資料をcurlで実取得・本文確認。EHA本文URLはアクセス時にチャレンジページとなったため、同出典の主張は監査提示内容と書誌情報に基づき、国内ガイドライン本文で確認できる範囲を優先。人間による最終検証は未実施）"
+}

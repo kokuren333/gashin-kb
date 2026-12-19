@@ -1,0 +1,552 @@
+{
+  "conceptId": "emergency-front-of-neck-airway",
+  "nameJa": "緊急前頸部気道確保",
+  "nameEn": "Emergency Front-of-Neck Airway",
+  "questionIds": [
+    "medical-118-F-056"
+  ],
+  "sections": [
+    {
+      "type": "",
+      "title": "定義・概念",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "緊急前頸部気道確保は、気管挿管・声門上器具・マスク換気のすべてで酸素化が維持できない cannot intubate, cannot oxygenate（CICO）の状況で、前頸部から気道を確保する最終手段である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "CICOでは低酸素性脳損傷や死亡に急速に至るため、CICOの宣言と前頸部気道確保への移行を遅らせてはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "DAS 2015のアルゴリズムは Plan A（気管挿管）、Plan B（声門上器具）、Plan C（フェイスマスク換気）、Plan D（緊急前頸部気道確保）の順に進む。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "メスによる輪状甲状靱帯切開は、気管切開より速く簡単に行えるため、緊急時の外科的気道確保として一般に用いられている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "前頸部気道確保の経路である輪状甲状膜は声帯より下方に位置するため、そこから気管に入ることで上気道の閉塞を迂回できる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "",
+      "title": "解剖・ランドマーク",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "輪状甲状膜は上方を甲状軟骨、下方を輪状軟骨に囲まれ、喉頭隆起の約2cm下方に位置する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "輪状甲状膜は触診で輪状軟骨直上の陥凹として同定でき、laryngeal handshake（喉頭握手）法で甲状軟骨・輪状軟骨とともに立体的に確認する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "輪状甲状膜の周囲には輪状甲状動静脈などの血管が走行し、内頸静脈と総頸動脈が外側を走るため、切開は正中線上で行う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "肥満・頸部外傷・頸部の手術や放射線治療の既往がある患者では、解剖学的ランドマークの触診による同定が困難になりやすい。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "",
+      "title": "適応と本症例への当てはめ",
+      "statements": [
+        {
+          "id": "C10",
+          "text": "気管挿管ができず、フェイスマスクによる酸素化も維持できない場合は、輪状甲状靱帯切開を直ちに行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "本症例では経口エアウェイ挿入と下顎挙上による用手換気で胸が上がらず、気管挿管でも声門が直視できず、SpO2が90％から80％へ低下しており、CICOに該当する状況である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "前頸部気道確保は完全な筋弛緩なしには試みてはならず、処置中も上気道からの酸素投与を継続する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "頸動脈が確実に触知できる場合は心停止ではなく、胸骨圧迫ではなく呼吸状態に応じた気道確保・人工呼吸が優先される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "",
+      "title": "手技：メスによる輪状甲状靱帯切開",
+      "statements": [
+        {
+          "id": "C14",
+          "text": "成人の緊急前頸部気道確保ではメスによる輪状甲状靱帯切開が推奨される標準手技であり、すべての麻酔科医が習熟すべきとされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "手技に必要な器材は、10番のメス、クーデ型（角度付き）先端のブジー、内径6.0mmのカフ付き気管チューブである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "手技時は頸部を伸展させることで喉頭が前方に出て輪状甲状膜が広がり、ランドマークの同定が容易になる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "頸部伸展は、頸椎損傷の心配がない場合に行うという条件づけがある。交通外傷では頸椎損傷の有無を踏まえた判断が必要になる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "輪状甲状膜が触知できる場合は、皮膚と輪状甲状膜を横方向に一気に切開し、メスを90度回転させて切開を開き、ブジーを気管内に10〜15cm進め、カフ付き6.0mmチューブをブジーに沿って挿入する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "輪状甲状膜が触知できない場合は、正中線上に8〜10cmの縦切開を置き、手指で鈍的に剥離して喉頭を同定・固定してからメスによる切開に進む。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "ブジーが5cm未満で止まる場合は、ブジーが気管の前方にある可能性があり、位置を再確認する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "チューブ留置後は波形カプノグラフィで換気を確認し、カフを膨らませてチューブを固定する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "処置中も助手がフェイスマスク・声門上器具・鼻カニュラによる上気道からの酸素投与を継続する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "",
+      "title": "その他の手技",
+      "statements": [
+        {
+          "id": "C23",
+          "text": "輪状甲状膜経由のアプローチには、メスによる外科的手法のほかに、針を用いる方法とガイドワイヤーを用いるセルジンガー法がある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "針による輪状甲状靱帯切開は細いカニューレから高圧で酸素を送る方法で、二酸化炭素の排出が不十分になりやすく、長時間の換気には適さない一時的な手段である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "小児では輪状甲状膜が小さく喉頭・気管の軟骨が柔らかいため、針による輪状甲状靱帯切開が優先される。8歳未満では外科的輪状甲状靱帯切開は原則避けるとされる [?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC11"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "",
+      "title": "合併症・確認・術後管理",
+      "statements": [
+        {
+          "id": "C26",
+          "text": "早期合併症には出血、気道外へのチューブ留置による偽腔形成、気管後壁損傷、皮下気腫、縦隔気腫、気胸、片肺挿管などがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "輪状甲状靱帯切開は一時的な緊急処置であり、長期の換気管理が必要な患者では気管切開が好まれる手技である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "晩期合併症には声門下狭窄、瘢痕、瘻孔形成、嚥下障害、嗄声などがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "CICOにおける緊急輪状甲状靱帯切開の利益は、合併症のリスクを大きく上回る。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "",
+      "title": "誤選択肢の整理",
+      "statements": [
+        {
+          "id": "C30",
+          "text": "ECMOは体外式の心肺補助であり、気道閉塞に対する即時の気道確保手段ではない。カニューレ挿入とチーム・装置の準備に時間を要し、CICOの直ちに必要な処置ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "胸骨圧迫は心停止に対する処置であり、頸動脈が触知可能な本症例では適応がない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "緊急ペーシングは薬物療法に反応しない症候性徐脈や高度房室ブロックに対する処置であり、本症例の心拍数120/分・整の頻脈では適応がない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "IABPは心原性ショックなどに対する循環補助装置であり、気道閉塞の解決には寄与しない。本症例の血圧130/70 mmHgでは心原性ショックの所見もない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "",
+      "title": "特殊状況と日本の指針",
+      "statements": [
+        {
+          "id": "C34",
+          "text": "日本麻酔科学会の気道管理アルゴリズムでは、換気状態がレッドゾーンに移行したら輪状甲状膜経由の緊急外科的気道を速やかに確立することが推奨される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C35",
+          "text": "本症例の肥満体格はランドマーク同定を困難にしうる要因であり、輪状甲状膜が触知できない場合は縦切開と手指剥離による方法が選択される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "輪状甲状靱帯切開は輪状甲状膜（甲状軟骨と輪状軟骨の間）を切開する緊急処置で、気管切開は輪状軟骨より下方の気管を切開する手技である。緊急時には輪状甲状靱帯切開のほうが速く簡単に行え、気管切開は緊急時には合併症が多く利点がない。長期の換気管理が必要な患者では気管切開が好まれる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "輪状甲状靱帯切開 vs 気管切開"
+    },
+    {
+      "points": "成人ではメスによる輪状甲状靱帯切開が推奨される標準手技である。針による方法は細いカニューレから高圧で酸素を送るもので、二酸化炭素の排出が不十分になりやすく長時間の換気には適さない一時的な手段である。針による方法は小児で優先される。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "メスによる切開 vs 針による切開（ジェット換気）"
+    },
+    {
+      "points": "セルジンガー法（ガイドワイヤー法）は大口径カニューレをガイドワイヤーに沿って挿入し、低圧での換気が可能である。ただし細かい手技を要するため、緊急時にはメスによる scalpel-finger-bougie 法が優先される。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "メスによる切開 vs セルジンガー法（ガイドワイヤー法）"
+    },
+    {
+      "points": "CICOは挿管不能かつ酸素化不能の状態を指し、DAS 2015では酸素化を軸にこの用語を用いる。旧来のCICVは挿管不能かつ換気不能を指す。日本の文献ではCICVが用いられることもあるが、指し示す状況は同じく最終手段としての外科的気道確保である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ],
+      "topic": "CICO vs CICV"
+    },
+    {
+      "points": "DAS 2015のアルゴリズムは Plan A（気管挿管）、Plan B（声門上器具）、Plan C（フェイスマスク換気）、Plan D（緊急前頸部気道確保）の順に進む。本症例は経口エアウェイと下顎挙上による用手換気で胸が上がらず、気管挿管でも声門が直視できず、SpO2が低下しているため Plan D に該当する。なお本症例では声門上器具は試行されていないが、試験問題の想定はCICOでの即時前頸部気道確保である [?]。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "Plan A〜Dの順序と本症例の位置づけ"
+    },
+    {
+      "points": "経口・経鼻気管挿管は声門を経由する気道確保の第一選択だが、声門が直視できない場合や上気道閉塞がある場合は不能となる。その時点で前頸部気道確保に移る。挿管の試行を繰り返すことは気道外傷を増やし酸素化の遅れにつながるため、試行回数は制限する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "輪状甲状靱帯切開 vs 経口・経鼻気管挿管"
+    },
+    {
+      "points": "声門上器具（ラリンジアルマスクなど）は挿管失敗後の酸素化維持の Plan B であり、外科的気道確保より迅速な換気手段として先に試みられる。ただし顔面の大きな外傷や異物による閉塞では禁忌となりうる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "輪状甲状靱帯切開 vs 声門上器具"
+    },
+    {
+      "points": "頸動脈が確実に触知できる場合は胸骨圧迫は不要で、呼吸状態に応じた気道確保・人工呼吸を優先する。脈拍が触知できず正常な呼吸もない場合は心停止と判断し、ただちに胸骨圧迫を開始する。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "胸骨圧迫 vs 気道確保"
+    },
+    {
+      "points": "ECMOは体外循環による心肺の補助であり、気道そのものを開通させる処置ではない。ASA 2022では侵襲的気道確保が失敗・不能の場合の選択肢として挙げられるが、準備に時間を要し、CICOで直ちに行う気道確保ではない。",
+      "sourceIds": [
+        "SRC4",
+        "SRC7"
+      ],
+      "topic": "ECMO vs 輪状甲状靱帯切開"
+    },
+    {
+      "points": "緊急ペーシングは薬物療法に反応しない症候性徐脈や高度房室ブロックに対する処置であり、気道閉塞の解決にはならない。本症例は心拍数120/分・整の頻脈であり、徐脈はないため適応外である。",
+      "sourceIds": [
+        "SRC9"
+      ],
+      "topic": "緊急ペーシング vs 気道確保"
+    },
+    {
+      "points": "IABPは大動脈内バルーンによる循環補助装置で、心原性ショックなどの循環不全に対するものであり、気道閉塞を解除できない。本症例の血圧130/70 mmHgでは心原性ショックの所見もない。",
+      "sourceIds": [
+        "SRC8"
+      ],
+      "topic": "IABP vs 気道確保"
+    },
+    {
+      "points": "成人ではメスによる輪状甲状靱帯切開が推奨されるが、小児では輪状甲状膜が小さく喉頭・気管の軟骨が柔らかいため針による方法が優先され、8歳未満では外科的輪状甲状靱帯切開は原則避ける。",
+      "sourceIds": [
+        "SRC2",
+        "SRC11"
+      ],
+      "topic": "小児 vs 成人の前頸部気道確保"
+    },
+    {
+      "points": "肥満では頸部のランドマークの触診による同定が困難で、単純な横切開では失敗しうるため、縦切開と手指による鈍的剥離を組み合わせた scalpel-finger-bougie 法が推奨される。非肥満で膜が触知できる場合は横方向の一気の切開（stab, twist, bougie, tube）が行われる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "肥満 vs 非肥満でのランドマーク同定と手技選択"
+    },
+    {
+      "points": "頸部伸展は喉頭を前方に出して輪状甲状膜を広げ、手技を容易にする。一方で交通外傷では頸椎損傷が疑われる場合があり、その場合は頸部伸展を避ける配慮が必要とされる [?]。",
+      "sourceIds": [
+        "SRC11"
+      ],
+      "topic": "頸椎損傷疑い vs 損傷なしでの体位"
+    }
+  ],
+  "eraConsiderations": [
+    "第118回（2024年）出題時点でDAS 2015ガイドラインとASA 2022ガイドラインはいずれも現行の指針であり、緊急前頸部気道確保の適応と手技の結論は変わらない。",
+    "日本の文献ではCICV（cannot intubate, cannot ventilate）という旧来の用語が用いられることもあるが、DAS 2015以降の国際的な指針ではCICO（cannot intubate, cannot oxygenate）が用いられる。指し示す状況は同じである。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Difficult Airway Society 2015 guidelines for management of unanticipated difficult intubation in adults",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4650961/",
+      "publisher": "Difficult Airway Society (Br J Anaesth, PMC)",
+      "kind": "guideline",
+      "points": "DAS 2015のPlan A〜D、CICOの定義、Plan Dでのメスによる輪状甲状靱帯切開の推奨、器材（10番メス・ブジー・6.0mmカフ付きチューブ）、stab, twist, bougie, tubeの手順、触知不能時の8〜10cm縦切開とscalpel-finger-bougie法、ブジー10〜15cm・5cm未満でのhold-up、波形カプノグラフィでの確認、完全な筋弛緩と上気道からの酸素継続"
+    },
+    {
+      "id": "SRC2",
+      "title": "Cricothyroidotomy",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK537350/",
+      "publisher": "StatPearls Publishing (NCBI Bookshelf)",
+      "kind": "review",
+      "points": "輪状甲状靱帯切開の定義と3つのアプローチ（ジェット換気・セルジンガー法・scalpel-finger-bougie法）、解剖（輪状甲状膜の位置・周囲血管）、適応・禁忌（小児5〜12歳）、早期・晩期合併症、CICOでの利益とリスクの衡量"
+    },
+    {
+      "id": "SRC3",
+      "title": "外科的気道確保",
+      "url": "https://www.msdmanuals.com/ja-jp/professional/21-%E6%95%91%E5%91%BD%E5%8C%BB%E7%99%82/%E5%91%BC%E5%90%B8%E5%81%9C%E6%AD%A2/%E5%A4%96%E7%A7%91%E7%9A%84%E6%B0%97%E9%81%93%E7%A2%BA%E4%BF%9D",
+      "publisher": "MSDマニュアル プロフェッショナル版",
+      "kind": "review",
+      "points": "外科的気道確保の適応、メスによる輪状甲状靱帯切開が気管切開より速く簡単であること、頸部伸展位での手技、6.0mmチューブまたはカフ付き4.0シャイリー、合併症（出血・皮下気腫・縦隔気腫・気胸）、長期換気では気管切開が好まれること"
+    },
+    {
+      "id": "SRC4",
+      "title": "2022 American Society of Anesthesiologists Practice Guidelines for Management of the Difficult Airway",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34762729/",
+      "publisher": "American Society of Anesthesiologists (Anesthesiology, PubMed)",
+      "kind": "guideline",
+      "points": "侵襲的気道確保の選択肢（外科的・経皮的輪状甲状靱帯切開／気管切開、逆行性ガイドワイヤー法、ジェット換気、ECMO）、侵襲的アプローチが必要な場合の迅速な実施と代替手段の確保、ECMOは適切な場合に開始する選択肢"
+    },
+    {
+      "id": "SRC5",
+      "title": "緊急（CICV時）の外科的気道確保─麻酔科医の立場から─",
+      "url": "https://www.jstage.jst.go.jp/article/jjsca/30/4/30_4_593/_article/-char/ja/",
+      "publisher": "日本臨床麻酔学会誌 (J-STAGE)",
+      "kind": "review",
+      "points": "CICV（気管挿管もマスク換気も不可能）では最終的に外科的気道確保の適応となること、輪状甲状膜穿刺・切開の外科的手法と経皮的手法（直接穿刺法・セルジンガー法）の整理、シミュレーショントレーニングの必要性"
+    },
+    {
+      "id": "SRC6",
+      "title": "JRC蘇生ガイドライン2020 第1章 一次救命処置（BLS）",
+      "url": "https://www.jrc-cpr.org/wp-content/uploads/2022/07/JRC_0017-0046_BLS.pdf",
+      "publisher": "日本蘇生協議会（JRC）",
+      "kind": "guideline",
+      "points": "BLSの適応（反応なし・普段通りの呼吸なしで胸骨圧迫を開始）、医療従事者は頸動脈の脈拍を確認すること、脈拍が確実に触知できる場合は胸骨圧迫は不要で呼吸状態に応じた気道確保・人工呼吸を行うこと"
+    },
+    {
+      "id": "SRC7",
+      "title": "What Is ECMO? | Extracorporeal Membrane Oxygenation (ECMO)",
+      "url": "https://www.elso.org/extracorporeal-membrane-oxygenation.aspx",
+      "publisher": "Extracorporeal Life Support Organization (ELSO)",
+      "kind": "society",
+      "points": "ECMOは心臓・肺の体外式の生命維持（support）であり治療そのものではないこと、VA ECMOは心肺の補助、VV ECMOは肺の補助、適応は重症心不全・呼吸不全など"
+    },
+    {
+      "id": "SRC8",
+      "title": "Cardiogenic Shock",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK482255/",
+      "publisher": "StatPearls Publishing (NCBI Bookshelf)",
+      "kind": "review",
+      "points": "心原性ショックは低心拍出による循環不全であり、IABPは考慮しうるが他の機械的循環補助より有益性は低くルーチン使用は推奨されないこと、ECMOは他の一時的補助で改善が見込めない低酸素血症で適応となりうること"
+    },
+    {
+      "id": "SRC9",
+      "title": "Transcutaneous Pacing",
+      "url": "https://www.statpearls.com/articlelibrary/viewarticle/26514/",
+      "publisher": "StatPearls Publishing",
+      "kind": "review",
+      "points": "経皮ペーシングは薬物療法に反応しない症候性徐脈や高度房室ブロックに対する一時的処置であること、徐脈は心拍数50/分未満と定義されること、無症候性・血行動態安定の徐脈には適応がないこと"
+    },
+    {
+      "id": "SRC10",
+      "title": "Surgical Cricothyroidotomy：Do You Really Do It? Can You Really Do It?",
+      "url": "https://cir.nii.ac.jp/crid/1390282679737211648?lang=en",
+      "publisher": "日本臨床麻酔学会誌 (CiNii Research)",
+      "kind": "review",
+      "points": "日本麻酔科学会の気道管理アルゴリズム（JSA-AMA）では換気状態がレッドゾーンに移行したら輪状甲状膜経由の緊急外科的気道を速やかに確立することが推奨されること"
+    },
+    {
+      "id": "SRC11",
+      "title": "How To Do a Percutaneous Needle Cricothyrotomy",
+      "url": "https://www.msdmanuals.com/professional/critical-care-medicine/how-to-do-other-airway-procedures/how-to-do-a-percutaneous-needle-cricothyrotomy",
+      "publisher": "MSDマニュアル プロフェッショナル版",
+      "kind": "review",
+      "points": "針による輪状甲状靱帯切開は8〜12歳未満の小児で優先される方法であること、頸椎損傷の心配がない場合に頸部を過伸展させること、8歳未満は経皮的輪状甲状靱帯切開の絶対禁忌であること"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

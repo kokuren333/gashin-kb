@@ -1,0 +1,555 @@
+{
+  "conceptId": "heart-failure-preserved-ejection-fraction",
+  "nameJa": "左室駆出率の保たれた心不全（HFpEF）",
+  "nameEn": "Heart Failure with Preserved Ejection Fraction (HFpEF)",
+  "questionIds": [
+    "medical-119-A-044",
+    "medical-120-D-004"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "HFpEFは心不全の症状・徴候があり、左室駆出率（LVEF）が50%以上に保たれ、左室拡張機能障害または左室充満圧上昇の客観的証拠を伴う症候群である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "心不全はLVEFにより、HFrEF（40%以下）、HFmrEF（41〜49%）、HFpEF（50%以上）に分類される。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "LVEFが正常範囲であっても心不全を除外することはできない。診断には症状・徴候に加え、ナトリウム利尿ペプチドの上昇や心エコー上の構造・機能異常などの客観的証拠が必要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "かつて「拡張不全」と呼ばれた病態を含むが、HFpEFのすべてを拡張機能障害だけで説明できるわけではなく、病態は多様で不明な部分が大きい。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態生理",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "中心病態は左室の拡張能低下とコンプライアンス低下による左室充満圧の上昇である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "高血圧による求心性肥大、心筋間質の線維化、心筋スティフネスの増大が拡張障害に寄与する。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "心血管代謝性の併存症を背景とした全身性の微小血管炎症と内皮機能障害が、心筋の受動的スティフネス増大に関与するというモデルが提唱されている。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "安静時には血行動態がほぼ正常でも、運動時には左室拡張末期圧が著明に上昇することがあり、労作時呼吸困難の原因となる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC12"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "疫学",
+      "statements": [
+        {
+          "id": "C9",
+          "text": "HFpEFは全心不全の約半数を占める。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "HFpEFの患者数は、人口の高齢化と高血圧・肥満・糖尿病・心房細動・慢性腎臓病の増加に伴い増加している。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "HFpEFは高齢者、特に高齢女性に多く、長期の高血圧を背景とすることが多い。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "背景因子として高血圧、肥満、糖尿病、心房細動、慢性腎臓病のほか、貧血、鉄欠乏、COPD、睡眠時無呼吸などの併存症が多い。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症状・徴候",
+      "statements": [
+        {
+          "id": "C13",
+          "text": "主症状は労作時呼吸困難、易疲労感、運動耐容能の低下であり、起坐呼吸、発作性夜間呼吸困難、下肢浮腫、体重増加を伴うことがある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "身体所見では頸静脈怒張、肺野のラ音、下肢浮腫などのうっ血徴候を認める。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "運動耐容能の低下はQOL低下の主因であり、最高酸素摂取量は健常者に比べ約30%低いとされる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC9"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断",
+      "statements": [
+        {
+          "id": "C16",
+          "text": "診断の第一歩は症状・徴候の評価、BNPまたはNT-proBNPの測定、心電図・胸部X線・心エコーである。BNP 35 pg/mL未満またはNT-proBNP 125 pg/mL未満では心不全の可能性は低い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "心エコーではLVEF 50%以上に加え、左房拡大、左室肥大、E/e'の上昇、三尖弁逆流速度の上昇など、拡張機能・構造異常を評価する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "H2FPEFスコアは肥満、2剤以上の降圧薬、心房細動、肺高血圧、60歳超、E/e' 9超の6項目からなり、6点以上でHFpEFの確率が高く、1点以下で可能性が低い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "HFA-PEFFアルゴリズムは事前評価、エコー・ペプチドスコア、機能検査、最終病因の4段階からなり、スコア5点以上でHFpEFの可能性が高く、1点以下で可能性が低く、2〜4点では負荷試験が必要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "中間確率例では運動負荷心エコーや右心カテーテルによる侵襲的血行動態評価が確定診断に用いられ、運動時肺動脈楔入圧25 mmHg以上が診断を支持する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "ナトリウム利尿ペプチドが正常範囲であってもHFpEFを除外することはできない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC12"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C22",
+          "text": "うっ血に対してはループ利尿薬が用いられ、LVEFによらず心不全症状を改善する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "SGLT2阻害薬（エンパグリフロジン、ダパグリフロジン）はHFpEFにおいて心不全入院または心血管死の複合リスクを低下させ、2023年ESCフォーカスアップデートでクラスI推奨となった。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "EMPEROR-Preservedではエンパグリフロジン10 mg/日が心血管死または心不全入院の複合を21%相対リスク低下させ、DELIVERではダパグリフロジン10 mg/日が心不全悪化または心血管死の複合を低下させた。いずれも効果は主に入院・悪化イベントの減少によるもので、心血管死単独の有意な減少は示されていない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "併存症の治療が重要であり、高血圧の管理、心房細動の管理、糖尿病・慢性腎臓病・貧血・鉄欠乏・肥満・睡眠時無呼吸への介入を行う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "フィネレノンはFINEARTS-HFで心不全悪化イベントと心血管死の複合を低下させたが、心血管死単独の有意な減少はなく、高カリウム血症のリスクが増す。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "β遮断薬はHFpEF自体の治療として予後改善効果を示すエビデンスが乏しく、HFrEFのような確立した有効性はない。合併する冠動脈疾患や心房細動の管理目的で用いられることはある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "運動療法・心臓リハビリテーションは参加可能なすべての心不全患者に推奨され、HFpEFでも運動耐容能とQOLを改善する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9",
+            "SRC11"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prognosis",
+      "title": "予後",
+      "statements": [
+        {
+          "id": "C29",
+          "text": "HFpEFの生命予後はHFrEFと同程度に不良であり、全死亡率は同等である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "HFpEFでは非心血管疾患死の割合がHFrEFより高く、死因の約3〜6割を非心臓死が占めるという報告がある。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC7",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "日本のJROADHFでは、年齢・性調整後の非心血管死率はHFpEFでHFrEFより有意に高く、非心血管死の主因は肺炎とがんであった。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "HFpEFでは心不全による再入院率も高く、運動耐容能やQOLの制約が顕著である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "HFrEFはLVEF 40%以下で収縮機能低下が主体であり、ACE阻害薬・ARNI・β遮断薬・MRA・SGLT2阻害薬による予後改善が確立している。HFpEFでは予後改善が確立した薬物はSGLT2阻害薬が中心である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "HFrEFとの対比"
+    },
+    {
+      "points": "HFmrEFはLVEF 41〜49%の中間群である。SGLT2阻害薬はHFpEFと同様にクラスI推奨だが、他の薬剤の推奨は弱い。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "HFmrEFとの対比"
+    },
+    {
+      "points": "HFimpEFはかつてLVEF 40%以下で、10ポイント以上改善し40%を超えたもので、HFpEFとは別分類である。HFrEF治療の中止は予後悪化につながるため、HFpEFと同一視しない。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "HFimpEFとの対比"
+    },
+    {
+      "points": "心エコー上の拡張機能障害があっても症状・徴候がなければHFpEFとは診断しない。HFpEFの診断には心不全の症状・徴候が必須である。",
+      "sourceIds": [
+        "SRC2",
+        "SRC12"
+      ],
+      "topic": "無症候性の拡張機能障害との対比"
+    },
+    {
+      "points": "β遮断薬はHFrEFでは予後改善の確立した治療だが、HFpEFでは有効性を示すエビデンスが乏しく推奨は弱い。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "β遮断薬のHFrEFとHFpEFでの違い"
+    },
+    {
+      "points": "ACE阻害薬・ARBはHFrEFでは予後改善が確立しているが、HFpEFでは死亡率低下を示した試験はない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "ACE阻害薬・ARBのHFrEFとHFpEFでの違い"
+    },
+    {
+      "points": "ARNIはHFrEFではクラスI推奨である。HFpEFではPARAGON-HFで主要評価項目は有意差を示さず、LVEFが低い側でのみ入院減少の示唆が得られた。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "ARNIのHFrEFとHFpEFでの違い"
+    },
+    {
+      "points": "MRAはHFrEFでは予後改善が確立している。HFpEFではTOPCATで主要評価項目は有意差を示さず、心不全入院の減少のみであった。非ステロイド性MRAのフィネレノンはFINEARTS-HFで複合エンドポイントを低下させた。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ],
+      "topic": "MRAのHFrEFとHFpEFでの違い"
+    },
+    {
+      "points": "SGLT2阻害薬はLVEFを問わず心不全入院を減らす。HFrEFではクラスIであり、HFpEFでも2023年ESCフォーカスアップデートでクラスIとなった。",
+      "sourceIds": [
+        "SRC3",
+        "SRC4",
+        "SRC5"
+      ],
+      "topic": "SGLT2阻害薬のLVEFを横断した効果"
+    },
+    {
+      "points": "利尿薬はHFrEF・HFpEFいずれでもうっ血症状の軽減に用いるが、予後改善効果は示されていない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "利尿薬のHFrEFとHFpEFでの共通点"
+    },
+    {
+      "points": "心房細動はHFpEFに高頻度に合併し、H2FPEFスコアの最大加点項目（3点）である。HFpEFでは心房細動の管理が症状改善に有用とされる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC12"
+      ],
+      "topic": "心房細動との関係"
+    },
+    {
+      "points": "トランスサイレチン型心アミロイドーシスは高齢者の求心性肥大を伴うHFpEF様病態として鑑別が必要であり、骨シンチグラフィなどによる検索と特異的治療の検討が行われる。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "心アミロイドーシスとの鑑別"
+    },
+    {
+      "points": "収縮性心膜炎や拘束型心筋症は拡張障害・うっ血を呈しHFpEFと類似するが、病態と治療が異なるため鑑別が必要であり、疑われる場合は右心カテーテル検査などが検討される。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "収縮性心膜炎・拘束型心筋症との鑑別"
+    },
+    {
+      "points": "肥大型心筋症は左室肥大と拡張障害を呈しHFpEF様の症状を呈することがあるが、独立した疾患概念であり管理が異なる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "肥大型心筋症との鑑別"
+    },
+    {
+      "points": "急性増悪時は静注ループ利尿薬と低酸素時の酸素投与・モニタリングが中心であり、慢性期の予後改善薬とは役割が異なる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "急性期治療と慢性期治療の違い"
+    }
+  ],
+  "eraConsiderations": [
+    "2021年以前はHFpEFに予後を改善する薬物治療は存在せず、利尿薬と併存症管理が治療の中心だった。",
+    "2021年8月のEMPEROR-Preserved、2022年のDELIVERでSGLT2阻害薬の有効性が初めて示され、2023年ESCフォーカスアップデートでHFpEFに対するSGLT2阻害薬がクラスI推奨に格上げされた。",
+    "日本の2021年JCS/JHFSフォーカスアップデートはEMPEROR-Preserved公表前に作成されており、HFpEFへのSGLT2阻害薬の位置づけはその後のエビデンスによるものである。",
+    "診断面では2018年のH2FPEFスコア、2019年のHFA-PEFFアルゴリズムによりスコア化された診断手順が整備された。",
+    "2024年のFINEARTS-HFでフィネレノンの有効性が示され、HFpEFの薬物治療選択肢が広がりつつある。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "2021年JCS/JHFSガイドライン フォーカスアップデート版 急性・慢性心不全診療",
+      "url": "https://www.j-circ.or.jp/cms/wp-content/uploads/2021/03/JCS2021_Tsutsui.pdf",
+      "publisher": "日本循環器学会・日本心不全学会",
+      "kind": "guideline",
+      "points": "HFpEFの定義（LVEF 50%以上）、病態の多様性、併存症管理の重要性、利尿薬の位置づけ、β遮断薬・RAS阻害薬の効果の否定、HFimpEFの分類を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "2021 ESC Guidelines for the Diagnosis and Treatment of Acute and Chronic Heart Failure: Key Points",
+      "url": "https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2021/08/29/18/05/2021-esc-guidelines-for-hf-esc-2021",
+      "publisher": "American College of Cardiology（欧州心臓病学会ガイドラインの要約）",
+      "kind": "guideline",
+      "points": "LVEFによる3分類、BNP・NT-proBNPの除外閾値、HFpEFでは原因・併存症治療と利尿薬が推奨され死亡率を下げる治療は確立していないこと、運動療法の推奨を支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "2023 Focused Update of the 2021 ESC Guidelines for the Diagnosis and Treatment of Acute and Chronic Heart Failure: Key Points",
+      "url": "https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2023/08/29/14/58/2023-focused-update-esc-guidelines-hf-esc-2023",
+      "publisher": "American College of Cardiology（欧州心臓病学会フォーカスアップデートの要約）",
+      "kind": "guideline",
+      "points": "HFmrEF・HFpEFに対するSGLT2阻害薬（ダパグリフロジンまたはエンパグリフロジン）のクラスI・エビデンスレベルA推奨を支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Empagliflozin in Heart Failure with a Preserved Ejection Fraction (EMPEROR-Preserved)",
+      "url": "https://www.nejm.org/doi/abs/10.1056/NEJMoa2107038",
+      "publisher": "New England Journal of Medicine",
+      "kind": "primary",
+      "points": "エンパグリフロジン10 mg/日が心血管死または心不全入院の複合を低下させた（HR 0.79）。効果は主に入院減少によるもので、心血管死単独の有意な減少はなかった。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Dapagliflozin in Heart Failure with Mildly Reduced or Preserved Ejection Fraction (DELIVER)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36027570/",
+      "publisher": "New England Journal of Medicine（PubMed抄録）",
+      "kind": "primary",
+      "points": "ダパグリフロジン10 mg/日が心不全悪化または心血管死の複合を低下させた（HR 0.82）。心血管死単独の有意な減少はなかった。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Finerenone in Heart Failure with Mildly Reduced or Preserved Ejection Fraction (FINEARTS-HF)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39225278/",
+      "publisher": "New England Journal of Medicine（PubMed抄録）",
+      "kind": "primary",
+      "points": "フィネレノンが心不全悪化イベントと心血管死の複合を低下させた（rate ratio 0.84）。心血管死単独の有意な減少はなく、高カリウム血症が増えた。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Noncardiac Versus Cardiac Mortality in Heart Failure With Preserved, Midrange, and Reduced Ejection Fraction",
+      "url": "https://www.ahajournals.org/doi/10.1161/JAHA.119.013441",
+      "publisher": "Journal of the American Heart Association",
+      "kind": "primary",
+      "points": "HFpEFでは死亡の62%が非心臓死であり、HFmrEF 54%、HFrEF 35%と、HFpEFで非心臓死の割合が最も高いことを支持する。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Long-Term Outcomes of Heart Failure Patients With Preserved, Mildly Reduced, and Reduced Ejection Fraction (JROADHF)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10167497/",
+      "publisher": "PubMed Central",
+      "kind": "primary",
+      "points": "日本のJROADHFで、HFpEFの全死亡率はHFrEFと同程度であり、非心血管死率はHFpEFで有意に高く、その主因は肺炎とがんであったことを支持する。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Aerobic, resistance, and specialized exercise training in heart failure with preserved ejection fraction: A state-of-the-art review",
+      "url": "https://link.springer.com/article/10.1007/s10741-025-10526-x",
+      "publisher": "Heart Failure Reviews（Springer）",
+      "kind": "review",
+      "points": "HFpEFは全心不全の約半数を占め増加していること、運動耐容能低下がQOL低下の主因であること、運動療法が運動耐容能とQOLを改善しガイドラインでクラスI推奨であることを支持する。"
+    },
+    {
+      "id": "SRC10",
+      "title": "Red Blood Cell Transfusion: 2023 AABB International Guidelines",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37824153/?dopt=Abstract",
+      "publisher": "JAMA（PubMed抄録）",
+      "kind": "guideline",
+      "points": "血行動態が安定した入院成人では、ヘモグロビン7 g/dL未満で輸血を検討する制限的輸血戦略が推奨されることを支持する。"
+    },
+    {
+      "id": "SRC11",
+      "title": "2021年改訂版 心血管疾患におけるリハビリテーションに関するガイドライン",
+      "url": "https://www.j-circ.or.jp/cms/wp-content/uploads/2021/03/JCS2021_Makita.pdf",
+      "publisher": "日本循環器学会・日本心臓リハビリテーション学会",
+      "kind": "guideline",
+      "points": "心不全に対する心臓リハビリテーションの推奨（HFrEFでクラスI）と、包括的心臓リハビリテーションの枠組みを支持する。"
+    },
+    {
+      "id": "SRC12",
+      "title": "Exploring the Noninvasive Evaluation of the Pulmonary Pressure-Flow Relationship During Exercise (HFA-PEFF and H2FPEF diagnostic framework)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11964031/",
+      "publisher": "Journal of the American Heart Association（PubMed Central）",
+      "kind": "primary",
+      "points": "HFA-PEFFアルゴリズムとH2FPEFスコアの構成・判定基準、運動時肺動脈楔入圧25 mmHg以上による確定診断、正常なナトリウム利尿ペプチドでもHFpEFを除外できないことを支持する。"
+    }
+  ],
+  "researchedBy": "Muse survey (wave41)",
+  "researchedAt": "",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

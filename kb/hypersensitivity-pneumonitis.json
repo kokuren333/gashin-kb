@@ -1,0 +1,576 @@
+{
+  "conceptId": "hypersensitivity-pneumonitis",
+  "nameJa": "過敏性肺炎（夏型・キノコ栽培者肺を中心に）",
+  "nameEn": "Hypersensitivity Pneumonitis",
+  "questionIds": [
+    "medical-113-A-024",
+    "medical-115-A-019",
+    "medical-116-A-050",
+    "medical-117-D-058",
+    "medical-118-D-064"
+  ],
+  "sections": [
+    {
+      "type": "definition_pathophysiology",
+      "title": "定義と病態（III型・IV型、IgEではない）",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "過敏性肺炎は、真菌胞子・細菌・鳥関連抗原・キノコ胞子などの吸入抗原への反復曝露で感作され、細気管支と肺間質・肺胞に免疫学的炎症を来す間質性肺疾患である。感染そのもの（真菌性・細菌性肺炎）ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "病態は主にIII型（特異的IgGによる免疫複合体）とIV型（T細胞性・肉芽腫性）のアレルギー反応で説明される。IgEを介するI型アレルギーではないため、血清IgE高値は特徴的所見ではなく、認められる可能性が低い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "抗原特異的抗体は主にIgG（沈降抗体）として検出され、曝露・感作を支持する。陽性だけで発症を確定できず、陰性でも除外できないため、曝露歴・画像・BAL・病理と組み合わせて判断する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "血清総IgA高値は過敏性肺炎の特徴的所見ではない。問題になるのは抗原特異的IgGであり、総免疫グロブリンの値で診断しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "現行分類は線維性／非線維性が中心で、旧来の急性・亜急性・慢性という時間分類だけでは整理しない。反復曝露で線維化が進行しうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "summer_type",
+      "title": "夏型過敏性肺炎",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "夏型過敏性肺炎は日本で主要な病型で、原因抗原は高温多湿環境に増殖するTrichosporon asahii（旧名T. cutaneumを含む）である。抗Trichosporon asahii抗体測定は日本で保険適用がある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "発症は夏季（おおむね5〜10月、特に6〜8月）に集中し、古い木造家屋・日当たりの悪い住居・観葉植物や朽ちた木材などカビの増えやすい住環境が手がかりになる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "同じ住環境で家族内発生や、毎年同じ季節に再発することがある。転居・入院など抗原環境から離れると改善し、帰宅すると再燃するのが典型である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "帰宅試験陽性とは、入院等で軽快した後に自宅へ戻ると発熱・咳嗽・呼吸困難や画像所見が再現することである。住居抗原が疑われる夏型では陽性になりうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "症状は発熱、乾性咳嗽、労作時呼吸困難が三主徴で、両側にfine cracklesを聴取することがある。抗原曝露後数時間（4〜8時間程度）で症状が出る急性型の経過も知られる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other_types_exposure",
+      "title": "キノコ栽培者肺と曝露歴",
+      "statements": [
+        {
+          "id": "C11",
+          "text": "キノコ栽培者肺は、屋内栽培で高濃度に浮遊するキノコ胞子（シイタケ・シメジ・エリンギ・ナメコ等）や堆肥中の好熱性放線菌への反復吸入で起こる職業性過敏性肺炎である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "職業性では職場で咳・発熱が悪化し自宅では出ない、入院で速やかに自然寛解する、といった場所と症状の対応が診断の核になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "職場抗原が原因なら帰宅試験は陰性（帰宅しても再燃しない）でありうる。帰宅試験の解釈は抗原が自宅にあるか職場にあるかで逆転する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "日本の主要病型には夏型のほか住居関連、鳥関連、農夫肺、塗装工肺、加湿器肺、キノコ栽培者肺がある。住居・職業・趣味・鳥・羽毛・加湿器などを系統的に問診する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "抗原同定と回避が診断確度と予後の両方を左右する。治療の基本は抗原回避（環境改善・転居・職場対策）で、重症・進行例では副腎皮質ステロイド等が検討される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3",
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imaging_physiology",
+      "title": "画像と呼吸機能",
+      "statements": [
+        {
+          "id": "C16",
+          "text": "胸部X線ではびまん性散在性粒状陰影、CTでは小葉中心性粒状影・すりガラス陰影・浸潤影・モザイク状濃度上昇（air trapping）が非線維性過敏性肺炎の典型像である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "呼吸機能は拘束性換気障害（肺活量低下）と拡散能（DLCO）低下が特徴で、低酸素血症を伴いうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "FEV1%（1秒率）60%以下という閉塞性換気障害は過敏性肺炎の特徴ではない。1秒率低下はCOPD・喘息など閉塞性肺疾患を示唆する。小気道病変でair trappingはありうるが、定義的所見ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "fine cracklesは間質性病変を反映するが特異的ではない。喘鳴主体・IgE高値という喘息／I型アレルギーの像とは分けて考える。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "labs_bal_pathology",
+      "title": "血液検査・BAL・病理",
+      "statements": [
+        {
+          "id": "C20",
+          "text": "KL-6は肺胞II型上皮障害を反映して過敏性肺炎で高値になり、夏型では夏季に上昇する季節変動も診断の手がかりになる。KL-6低下は誤りである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "LD（LDH）も肺障害に伴い高値になりうる非特異的マーカーで、CRP上昇・白血球増多（好中球増多）・血沈亢進を伴うことがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "気管支肺胞洗浄液（BAL）ではリンパ球分画の著明な増加が特徴で、診断を支持する重要な所見である。線維性では目立たないこともある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "BALリンパ球はCD8陽性T細胞優位でCD4/CD8比が低下する。サルコイドーシスでCD4/CD8比が上昇するのと対照的である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC6",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "肺病理では細気管支周囲のリンパ球性胞隔炎と、形成不全な非乾酪性類上皮細胞肉芽腫（Masson体を含む器質化病変を伴うこともある）がみられる。肉芽腫はありうる所見である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "びまん性肺胞障害（DAD）は急性間質性肺炎・ARDS・重症薬剤性肺障害などの病理像で、過敏性肺炎の特徴的病理ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "夏型過敏性肺炎ではツベルクリン反応（PPD皮内反応）の陰転化が知られる。Tリンパ球が肺の炎症巣へ集積することと関連づけて説明される古典的所見である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "喀痰抗酸菌塗抹陽性は結核・非結核性抗酸菌症を示唆する所見で、過敏性肺炎の特徴ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "differential",
+      "title": "鑑別（116回の選択肢）",
+      "statements": [
+        {
+          "id": "C28",
+          "text": "特発性肺線維症は慢性進行性の線維化が主体で、数週間で発熱を伴い急速に悪化し、曝露歴と対応する経過とは合わない。線維性過敏性肺炎とは鑑別が難しく抗原曝露歴の確認が重要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "非結核性抗酸菌症は慢性経過で気管支拡張・結節・空洞などを来し、喀痰抗酸菌検査で裏付ける感染症である。急性の発熱・呼吸困難と住居曝露の対応は過敏性肺炎を支持する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "マイコプラズマ肺炎は若年者の乾性咳嗽・発熱を来す市中肺炎で鑑別に入るが、古い家の掃除などの抗原曝露後に発症し小葉中心性陰影を呈する経過では過敏性肺炎がより考えられる。KL-6は感染性肺炎より夏型過敏性肺炎で著明に高い傾向がある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "新型コロナウイルス肺炎はすりガラス陰影と発熱・呼吸困難を来しうるが、特定環境への曝露・季節性・再発・環境離脱での改善という対応があれば過敏性肺炎を優先して考える。ウイルス検査なしに画像だけで決めない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "35歳男性が築30年の家の掃除の約1か月後に乾性咳嗽、続いて発熱・呼吸困難・低酸素血症を呈する経過は、住居抗原への曝露による過敏性肺炎に最も合致する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "course_management",
+      "title": "経過と管理の要点",
+      "statements": [
+        {
+          "id": "C33",
+          "text": "入院で改善することは抗原回避の効果として診断を支持する。ただし改善しないことだけで過敏性肺炎を除外はできない（線維化進行例など）。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C34",
+          "text": "環境改善が不十分だと再発・慢性化・線維化のリスクが上がるため、徹底した抗原回避、時に転居や職場環境の変更が必要になる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C35",
+          "text": "診断は曝露歴、HRCTパターン、BALリンパ球増多、特異的IgG、必要に応じ病理を組み合わせ、多職種合議（MDD）で確度を決めるのが現行の枠組みである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "IgE vs 特異的IgG",
+      "points": "過敏性肺炎はIII型・IV型でIgE高値は特徴でない。検出されるのは抗原特異的IgG（沈降抗体）。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "帰宅試験：夏型 vs キノコ栽培者肺",
+      "points": "自宅抗原（夏型）では帰宅で再燃し陽性、職場抗原（キノコ栽培）では帰宅しても再燃せず陰性になりうる。",
+      "sourceIds": [
+        "SRC4",
+        "SRC8"
+      ]
+    },
+    {
+      "topic": "拘束性 vs 閉塞性",
+      "points": "肺活量・DLCO低下の拘束性障害が特徴。FEV1%低下（閉塞性）はCOPD・喘息の像。",
+      "sourceIds": [
+        "SRC4",
+        "SRC9"
+      ]
+    },
+    {
+      "topic": "BAL CD4/CD8比：過敏性肺炎 vs サルコイドーシス",
+      "points": "過敏性肺炎はCD8優位で比低下、サルコイドーシスはCD4優位で比上昇。",
+      "sourceIds": [
+        "SRC4",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "KL-6高値 vs 低下",
+      "points": "KL-6は上昇し夏型では夏季に高くなる。低下は誤り。",
+      "sourceIds": [
+        "SRC2",
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "肉芽腫 vs DAD",
+      "points": "非乾酪性肉芽腫・リンパ球性胞隔炎が過敏性肺炎。DADは急性間質性肺炎・ARDS等の像。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "入院で改善 vs 感染症",
+      "points": "抗原環境を離れて自然軽快するのは過敏性肺炎を支持。ただし不改善だけで除外できない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC10"
+      ]
+    },
+    {
+      "topic": "特異抗体陽性の意味",
+      "points": "曝露・感作の支持材料であり単独で確定も除外もできない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "夏型 vs 鳥関連・加湿器肺の季節",
+      "points": "夏型は夏季にKL-6上昇・発症、鳥関連・加湿器肺は冬季に上昇しやすい。",
+      "sourceIds": [
+        "SRC2"
+      ]
+    },
+    {
+      "topic": "過敏性肺炎 vs 特発性肺線維症",
+      "points": "急性発熱・曝露対応・BALリンパ球増多は過敏性肺炎。線維性同士は酷似し曝露歴が鍵。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "過敏性肺炎 vs 非結核性抗酸菌症",
+      "points": "抗酸菌塗抹・培養陽性と慢性気道病変はNTM。過敏性肺炎では抗酸菌陽性は特徴でない。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "topic": "過敏性肺炎 vs マイコプラズマ肺炎",
+      "points": "両者とも発熱・乾性咳嗽。曝露歴・小葉中心性陰影・KL-6著高は過敏性肺炎寄り。",
+      "sourceIds": [
+        "SRC7"
+      ]
+    },
+    {
+      "topic": "ツベルクリン陰転化の位置づけ",
+      "points": "夏型の古典的所見で、肺へのT細胞集積と関連。結核そのものの所見ではない。",
+      "sourceIds": [
+        "SRC5"
+      ]
+    },
+    {
+      "topic": "総IgA高値 vs 特異的IgG",
+      "points": "総IgA高値は特徴でない。見るのは抗原特異的IgG。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    }
+  ],
+  "eraConsiderations": [
+    "第113回（2019年）時点でも夏型過敏性肺炎の古典像（夏季再発、Trichosporon asahii抗体、帰宅試験、拘束性障害、肉芽腫、BAL CD4/CD8比低下、IgEは上がらない）は確立していた。",
+    "2020年にATS/JRS/ALAT診断ガイドライン、2021年にCHESTガイドラインが公表され、線維性／非線維性分類、曝露歴・HRCT・BALリンパ球・病理の組合せによる診断確度とMDDが標準化された。第115回（2021年）以降の出題はこの枠組みと整合する。",
+    "日本呼吸器学会『過敏性肺炎診療指針2022』（英訳版Respir Investig 2024）は日本の病型（夏型・キノコ栽培者肺等）、Trichosporon asahii抗体と鳥特異的IgGの保険適用、KL-6の季節変動を明記した。",
+    "Trichosporonの分類改訂により旧名T. cutaneumからT. asahii／T. mucoidesへ表記が変わった。古い文献の抗T. cutaneum抗体は現在の抗T. asahii抗体に対応する。",
+    "新型コロナウイルス肺炎が選択肢に入るのは第116回（2022年）以降の時代背景であり、画像が似ても曝露歴と経過の対応で過敏性肺炎と分けることが問われる。",
+    "ツベルクリン反応陰転化は1980年代の夏型研究で記載された古典的所見で、現行ガイドラインの診断基準の中心ではないが、国試では夏型の特徴として問われ続けている。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Diagnosis of Hypersensitivity Pneumonitis in Adults: ATS/JRS/ALAT Clinical Practice Guideline（日本呼吸器学会掲載の公式発表資料）",
+      "url": "https://www.jrs.or.jp/information/file/HPPracticeGuideline.pdf",
+      "publisher": "American Thoracic Society / Japanese Respiratory Society",
+      "kind": "guideline",
+      "points": "線維性／非線維性分類、曝露歴聴取、血清特異的IgG、BALリンパ球解析、肺生検の推奨、IPFとの鑑別困難"
+    },
+    {
+      "id": "SRC2",
+      "title": "Japanese clinical practice guide 2022 for hypersensitivity pneumonitis. Respir Investig 2024;62:16-43",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37931427/",
+      "publisher": "PubMed / Japanese Respiratory Society",
+      "kind": "guideline",
+      "points": "日本の主要病型（夏型・住居関連・鳥関連・農夫肺・塗装工肺・加湿器肺・キノコ栽培者肺）、Trichosporon asahii抗体と鳥特異的IgGの保険適用、KL-6季節変動（夏型は夏季上昇）、抗原回避の重要性"
+    },
+    {
+      "id": "SRC3",
+      "title": "Diagnosis and Evaluation of Hypersensitivity Pneumonitis: CHEST Guideline and Expert Panel Report. Chest 2021",
+      "url": "https://www.guidelinecentral.com/guideline/333859/",
+      "publisher": "Guideline Central / CHEST",
+      "kind": "guideline",
+      "points": "曝露歴の詳細聴取、抗原回避による改善は診断を支持するが不改善で除外しない、特異的IgG/IgA単独で確定・除外しない、HRCTと臨床所見の統合、MDD"
+    },
+    {
+      "id": "SRC4",
+      "title": "夏型過敏性肺炎（日本内科学会雑誌 2002;91:1713-）",
+      "url": "https://www.jstage.jst.go.jp/article/naika1913/91/6/91_6_1713/_pdf",
+      "publisher": "J-STAGE / 日本内科学会",
+      "kind": "review",
+      "points": "夏型の臨床像：夏季発症、帰宅で再現、発熱・咳嗽・呼吸困難、肺活量・拡散能低下、急性期KL-6/SP-D高値、小葉中心性粒状影、抗Trichosporon抗体、BALでCD8 T細胞増多、類上皮細胞肉芽腫・Masson体"
+    },
+    {
+      "id": "SRC5",
+      "title": "過敏性肺炎（日本胸部疾患学会雑誌 1982;20:3-11、CiNii書誌・抄録）",
+      "url": "https://cir.nii.ac.jp/crid/1390001205017653376",
+      "publisher": "CiNii Research",
+      "kind": "review",
+      "points": "夏型の特徴：夏季発症・同季再発・帰宅時誘発・家族発生・三主徴・びまん性粒状影・%VC/DLCO/PaO2低下・ツベルクリン反応陰転化・肺肉芽腫、BALリンパ球増多"
+    },
+    {
+      "id": "SRC6",
+      "title": "経時的気管支肺胞洗浄からみた夏型過敏性肺炎の肺傷害（日呼吸会誌 1990;28:714-722）",
+      "url": "http://www.jstage.jst.go.jp/article/jjrs1963/28/5/28_5_714/_article/-char/ja/",
+      "publisher": "J-STAGE / 日本呼吸器学会",
+      "kind": "review",
+      "points": "急性期BAL総細胞数・リンパ球数上昇、CD4/CD8比（OKT4/OKT8）低値、寛解で上昇、環境改善・転居の重要性"
+    },
+    {
+      "id": "SRC7",
+      "title": "夏型過敏性肺臓炎における血清KL-6値の検討（日呼吸会誌 1998;36:763-）",
+      "url": "https://www.jstage.jst.go.jp/article/jjars/36/9/36_36090763/_pdf/-char/ja",
+      "publisher": "J-STAGE / 日本呼吸器学会",
+      "kind": "review",
+      "points": "夏型ではKL-6が500 U/mL以上・平均約2,996 U/mLと著高で感染性肺炎（マイコプラズマ等）より有意に高い、LDH・CRPと相関傾向、肺胞II型上皮過形成"
+    },
+    {
+      "id": "SRC8",
+      "title": "Hypersensitivity pneumonitis associated with mushroom cultivation. J Postgrad Med 2022;68:243-244",
+      "url": "http://pmc.ncbi.nlm.nih.gov/articles/PMC9841544/",
+      "publisher": "PMC",
+      "kind": "review",
+      "points": "キノコ屋内栽培の胞子反復吸入、III型・IV型機序、BALリンパ球増多とCD4/8比低下、非線維性のCT像（すりガラス・小葉中心性結節・モザイク）、抗原回避が治療の基本"
+    },
+    {
+      "id": "SRC9",
+      "title": "COPD診断と治療のためのガイドライン（日本呼吸器学会）",
+      "url": "https://www.jrs.or.jp/publication/file/COPD6_20220726.pdf",
+      "publisher": "日本呼吸器学会",
+      "kind": "guideline",
+      "points": "閉塞性換気障害（1秒率低下）と喫煙歴・慢性咳嗽喀痰というCOPDの像。過敏性肺炎の拘束性障害との対比"
+    },
+    {
+      "id": "SRC10",
+      "title": "乾いたせきや息切れ―過敏性肺炎 生活環境の改善が鍵（神戸大学・西村善博）",
+      "url": "https://medical.jiji.com/topics/1829",
+      "publisher": "時事メディカル",
+      "kind": "review",
+      "points": "夏型はTrichosporon asahii、キノコ栽培ではキノコ胞子、曝露4〜8時間後に症状、入院による抗原回避で軽快、夏型が約7割で古い木造家屋に多い"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-11)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

@@ -1,0 +1,514 @@
+{
+  "conceptId": "hiv-and-hepatitis-b-coinfection",
+  "nameJa": "HIV感染症とB型肝炎の重複感染",
+  "nameEn": "HIV and Hepatitis B Coinfection",
+  "questionIds": [
+    "medical-112-B-027"
+  ],
+  "sections": [
+    {
+      "type": "definition_diagnosis",
+      "title": "定義・診断",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "HIV感染者では全員にHBVのスクリーニングを行う。HBs抗原陽性であれば、ARTの開始または変更前に定量的HBV DNA検査でHBVの複製レベルを確認する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "本問のHBs抗原陽性・HBs抗体陰性・HBV-DNA陽性という所見は、活動性のHBV感染を示し、HIVとの重複感染に該当する。HCV抗体陰性であり、C型肝炎の合併は否定的である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "慢性HBV感染は、HBs抗原が少なくとも6か月間隔をあけた2回の検査で検出される状態と定義される。確認された慢性HBV感染者では、HBV DNA、HBe抗原、HBe抗体の追加検査を行う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "CD4陽性細胞数180/mm3は200/mm3を下回っており、ニューモシスチス肺炎の発症リスクが著しく高い免疫不全状態である。本問の労作時息切れとニューモシスチス肺炎の診断はこのCD4値と合致する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "HBVとHIVは性交渉や血液を介した共通の感染経路をもつため重複感染はまれではなく、世界ではHIV感染者の8〜10%が慢性HBV感染を合併していると推定される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "etiology",
+      "title": "病態・原因",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "HIV感染は慢性HBVの自然経過を変え、HBV DNA量の上昇と肝疾患の進行加速、肝関連死亡の増加をもたらす。免疫不全によりHBVの制御が低下し、持続的なウイルス複製が肝線維化を加速させる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "重複感染ではHBV単独感染に比べ肝線維化・肝硬変への進行が速く、肝細胞癌のリスクも高い。治療を受けない重複感染者では肝硬変や肝線維化がHBV単独感染者より早期に出現する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "重複感染者では肝関連死亡率が最も高くなるのはCD4の最下値が低い場合であり、免疫不全の程度が肝予後と関連する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "口唇ヘルペスの反復はHSV-1の再活性化によるもので、免疫抑制状態では再発が頻回となり、病変が長期化・重症化しうる。ただし口唇ヘルペスの既往は抗HIV薬の選択を決める因子ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical_features",
+      "title": "症状・身体所見",
+      "statements": [
+        {
+          "id": "C10",
+          "text": "ニューモシスチス肺炎はCD4が200/mm3を下回ると発症リスクが著しく高まる代表的なAIDS指標疾患であり、亜急性の経過で労作時呼吸困難と低酸素血症をきたす。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "重複感染者の多くは肝症状に乏しく、ALTが軽度上昇にとどまることもある。本問のAST 68 U/L、ALT 128 U/Lという軽度のトランスアミナーゼ上昇は、活動性の肝障害が存在する可能性を示す所見である[?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "HIV/HBV重複感染では肝疾患が進行しても自覚症状に乏しいことが多く、定期的な肝機能検査とHBV DNAの評価が重要である。肝機能の評価はALT、ASTに加え血小板数、アルブミン、ビリルビン、プロトロンビン時間で行う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "免疫抑制下の口唇ヘルペスは通常より長期化・広範囲化しうるが、アシクロビルなどの抗ウイルス薬による管理が中心であり、ARTのレジメン選択とは別問題である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "laboratory_imaging",
+      "title": "評価・検査",
+      "statements": [
+        {
+          "id": "C14",
+          "text": "ARTの開始または変更前にHBs抗原陽性者全員に定量的HBV DNA検査を行い、HBV DNAを3〜6か月ごとに再検してHBV抑制を確認する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "重複感染の初期評価では、HBV DNAに加えHBe抗原・HBe抗体、A型肝炎・C型肝炎の血清学検査、血小板・アルブミン・ビリルビン・プロトロンビン時間などの肝機能評価を行う。D型肝炎のスクリーニングも行う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "肝線維化の病期評価にはAPRI、FIB-4、FibroScanなどの非侵襲的方法が用いられ、肝生検は他の合併疾患がない限り通常不要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "HBV DNAのベースライン値は肝硬変・肝癌リスクの予測に有用であり、HBV活性のあるART使用中は検出限界以下となりうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "ARTを受けていない状態でニューモシスチス肺炎を発症した患者では、可能であれば診断から2週間以内にARTを開始する。早期開始によりAIDSへの進行や死亡が減少することが無作為化試験で示されている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "severity_prognosis",
+      "title": "重症度・予後",
+      "statements": [
+        {
+          "id": "C19",
+          "text": "重複感染ではHBV単独感染に比べ肝関連死亡率が著しく高く、ART導入前後のコホートではHIV単独感染の8倍、HBV単独感染の18倍と報告されている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "重複感染者はHIV単独感染者に比べ、終末期肝疾患を発症したり肝関連の理由で死亡したりするリスクが約3倍高い。既存の肝硬変がある場合は肝代償不全や肝細胞癌のリスクがさらに高まる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "HBV活性のある薬剤の中止はHBV再活性化による肝炎で重篤な肝細胞障害をきたしうるため、重複感染者では抗HBV治療を中止してはならず、中断時も慎重なモニタリングが必要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "肝硬変や低CD4の症例では、ART開始後の免疫再構築に伴う肝炎増悪や肝代償不全を見逃さないよう、開始後数か月は注意深い監視が必要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C23",
+          "text": "HIV/HBV重複感染者のARTは、テノホビルアラフェナミド（TAF）またはテノホビルジソプロキシルフマル酸塩（TDF）にラミブジン（3TC）またはエムトリシタビン（FTC）を組み合わせた、HIVとHBVの双方に活性のあるNRTI骨格を含む完全抑制レジメンとする。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "日本の抗HIV治療ガイドラインでも、ドルテグラビル/ラミブジン（DTG/3TC）やドルテグラビル/アバカビル/ラミブジン（DTG/ABC/3TC）はB型肝炎の合併がない患者にのみ推奨されており、HBV合併例ではテノホビル含有レジメンを選ぶ。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "3TCまたはFTCのみをレジメン中の唯一のHBV活性薬として用いることは推奨されない。HBVに対する耐性が出現しうるためである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "テノホビルが安全に使えない場合の代替HBV治療はエンテカビルである。ただしエンテカビルはHIVに対する活性が弱く、M184V変異を選択しうるため、完全抑制ARTへの追加としてのみ用いる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "テノホビルを含まないART（2剤レジメンや長時間作用型注射剤を含む）に切り替える際も、HBV活性薬を継続するか、エンテカビルなどの特異的抗HBV薬を開始する。HBV活性薬の中止は重篤な肝障害を招きうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "TDFは腎機能障害や骨密度低下に注意が必要であり、TAFはこれらの副作用を軽減する。腎機能障害を生じうる合併疾患がある場合は、TDFの投与に関して十分な注意が必要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "differential",
+      "title": "鑑別",
+      "statements": [
+        {
+          "id": "C29",
+          "text": "ドルテグラビル/ラミブジン、ドルテグラビル/リルピビリン、注射カボテグラビル/リルピビリンなどの2剤レジメンや、ドルテグラビル/アバカビル/ラミブジンはHBVに対する十分な治療を提供しない。HBV合併例ではこれらを避けるか、HBV治療を追加する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "HBs抗原陰性・HBc抗体陽性の既往感染例では、テノホビルを含まないARTへの切替え時にHBV再活性化のモニタリングが推奨される。本問はHBs抗原陽性の活動性感染であり、既往感染例とは対応が異なる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "HCV抗体陰性である本問ではC型肝炎の合併は否定的であり、肝障害の主因としてHBV重複感染が前面に出る。HBVとHCVの両方を合併すると肝線維化の進行はさらに加速する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "飲酒は肝障害を悪化させるため重複感染者には禁酒が指導されるが、飲酒歴そのものは抗HIV薬のレジメン選択を決める最重要因子ではない。薬剤選択を左右するのはB型肝炎の合併の有無である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "HBV単独感染に比べ、HIVとの重複感染ではHBV DNA量が高く、肝線維化・肝硬変への進行が速く、肝細胞癌や肝関連死亡のリスクが高い。重複感染ではART導入前後のコホートで肝関連死亡率がHIV単独の8倍、HBV単独の18倍と報告されている。",
+      "sourceIds": [
+        "SRC3",
+        "SRC8"
+      ],
+      "topic": "HIV/HBV重複感染 vs HBV単独感染"
+    },
+    {
+      "points": "HIV単独感染ではARTの選択はHIV側の因子で決まるが、HIV/HBV重複感染ではARTにHBVに対する活性も必須となる。重複感染者ではHBV活性のある薬剤を含まないレジメンは選択できず、治療の目標にHBV DNAの抑制と肝線維化の進行阻止が加わる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "HIV/HBV重複感染 vs HIV単独感染"
+    },
+    {
+      "points": "テノホビル（TAFまたはTDF）に3TCまたはFTCを組み合わせた2剤のHBV活性薬が標準である。3TCまたはFTCのみをHBV活性薬として用いることは推奨されない。HBVに対する耐性が出現しやすく、ラミブジン単剤ではHBV耐性率が4年で90%に達するとされる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "TAF/TDF＋3TC/FTC vs 3TC/FTC単独のHBV活性"
+    },
+    {
+      "points": "ドルテグラビル/ラミブジン、ドルテグラビル/リルピビリン、長時間作用型カボテグラビル/リルピビリンなどのテノホビルを含まない2剤レジメンは、HBVに対する十分な治療を提供しない。HBV合併例ではこれらを避けるか、HBV治療を追加する必要がある。日本のガイドラインでもDTG/3TCやDTG/ABC/3TCはB型肝炎の合併がない患者にのみ推奨されている。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "テノホビル含有ART vs テノホビルを含まない2剤レジメン"
+    },
+    {
+      "points": "エンテカビルはHBVに対して強力で耐性バリアが高いが、HIVに対する活性は部分的であり、完全抑制ARTなしで単独使用するとHIVのM184V変異を選択しうる。テノホビルが安全に使えない場合の代替HBV治療薬であり、必ず完全抑制ARTへの追加として用いる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "エンテカビル vs テノホビル（HBV治療）"
+    },
+    {
+      "points": "HBV活性のある薬剤の継続は肝障害の予防に必須である。中止するとHBV再活性化による肝炎が起こり、重篤な肝細胞障害や肝不全に至りうる。レジメン変更時もHBV活性薬を継続するか、エンテカビルなどの特異的抗HBV薬を開始する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ],
+      "topic": "HBV活性薬の継続 vs 中止"
+    },
+    {
+      "points": "HBs抗原陽性の活動性感染ではARTに2剤のHBV活性薬が必須である。一方、HBs抗原陰性・HBc抗体陽性の既往感染例では再活性化リスクは低く、テノホビルを含まないARTへの切替え時はALTやHBs抗原、HBV DNAのモニタリングで対応する。本問はHBs抗原陽性・HBV-DNA陽性の活動性感染であり、前者に該当する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "活動性HBV感染 vs 既往HBV感染"
+    },
+    {
+      "points": "ART開始後にALTが上昇した場合、免疫再構築に伴う肝炎の増悪と、HBV活性薬の中止によるHBV再活性化のいずれも考えられる。免疫再構築による増悪はART開始後の免疫回復に伴うものであり、再活性化は抗HBV薬の中断後に起こる。経過と服薬状況、HBV DNAの推移で区別する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ],
+      "topic": "ART開始後のALT上昇：免疫再構築 vs HBV再活性化"
+    },
+    {
+      "points": "ニューモシスチス肺炎はCD4が200/mm3を下回ると発症リスクが著しく高まる亜急性の間質性肺炎で、労作時呼吸困難をきたす。細菌性肺炎に比べ経過は緩徐で、乾性咳嗽と低酸素血症が目立つ。本問のCD4陽性細胞数180/mm3と労作時息切れはニューモシスチス肺炎の病像に合致する。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "ニューモシスチス肺炎 vs 細菌性肺炎"
+    },
+    {
+      "points": "口唇ヘルペスはHSV-1の再活性化による再発性の口唇病変で、免疫抑制状態では頻回・長期化・広範囲化しうる。アシクロビルなどの抗ウイルス薬による管理が中心であり、抗HIV薬のレジメン選択を決める因子ではない。本問の1年間に3回の口唇ヘルペスは免疫不全の進行を示唆する所見である。",
+      "sourceIds": [
+        "SRC9",
+        "SRC3"
+      ],
+      "topic": "口唇ヘルペス vs その他の口腔病変"
+    },
+    {
+      "points": "飲酒は肝障害を悪化させるため重複感染者には禁酒が指導されるが、飲酒歴そのものは抗HIV薬のレジメン選択を決める最重要因子ではない。薬剤選択を左右するのはB型肝炎の合併の有無であり、HBV合併例ではテノホビル含有レジメンが必須となる。",
+      "sourceIds": [
+        "SRC4",
+        "SRC1"
+      ],
+      "topic": "飲酒歴 vs B型肝炎の合併"
+    },
+    {
+      "points": "喫煙は心血管疾患や悪性腫瘍などの一般的な健康リスクを高めるが、抗HIV薬のレジメン選択における最重要因子ではない。ガイドラインがレジメン選択の決定因子として挙げるのはHBVの合併状況であり、HBV合併例ではHBV活性のあるNRTI骨格が必須となる。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "喫煙歴 vs B型肝炎の合併"
+    },
+    {
+      "points": "性交渉のパートナー数はHBVやHIVへの曝露リスクを高める因子であるが、既にHIVとHBVの診断が確定した後の抗HIV薬選択には影響しない。薬剤選択を決めるのは現在のHBV感染状態（HBs抗原陽性・HBV-DNA陽性）であり、パートナー数は治療方針の決定因子ではない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC1"
+      ],
+      "topic": "性交渉のパートナー数 vs B型肝炎の合併"
+    },
+    {
+      "points": "TDFとTAFはいずれもHBVとHIVの双方に強力な活性をもち、HBV耐性バリアが高い。TDFは腎機能障害や骨密度低下に注意が必要であり、TAFはこれらの副作用を軽減する。日本のガイドラインでも腎機能障害を生じうる合併疾患がある場合のTDF投与には十分な注意が必要とされている。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "TDF vs TAF"
+    },
+    {
+      "points": "HBs抗原の有無だけではHBVの複製レベルは分からない。定量的HBV DNA検査で複製レベルを把握し、治療開始後は3〜6か月ごとに再検してHBV抑制を確認する。HBV DNAのベースライン値は肝硬変・肝癌リスクの予測にも有用である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "HBV DNA定量 vs HBs抗原のみ"
+    }
+  ],
+  "eraConsiderations": [
+    "DHHSの抗HIV治療ガイドラインでは、HIV/HBV重複感染者のARTにTAFまたはTDFと3TCまたはFTCを含むことがAI推奨とされている（2026年9月更新版で再確認）。",
+    "EASLのB型肝炎診療ガイドライン2017年版では、HIVとの重複感染者はCD4数にかかわらずTDFまたはTAFを含むARTを開始すべきとされた。",
+    "AASLDのB型肝炎ガイダンス2018年版では、重複感染者にはテノホビル（TAFまたはTDF）とラミブジンまたはエムトリシタビンの2剤のHBV活性薬を含むARTが推奨された。",
+    "日本の抗HIV治療ガイドライン2025年3月版では、DTG/3TCおよびDTG/ABC/3TCはB型肝炎の合併がない患者にのみ推奨され、初回治療の大部分の患者にはBIC/TAF/FTCなどが推奨されている。",
+    "EACSガイドラインでは、テノホビル中止はHBV再活性化による重症肝炎フレアと非代償化のリスクが高いため避けるべきとされている。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Guidelines for the Use of Antiretroviral Agents in Adults and Adolescents with HIV: Hepatitis B Virus/HIV Coinfection",
+      "url": "https://clinicalinfo.hiv.gov/sites/clinicalinfo/files/guidelines/documents/adult-adolescent-arv/coinfections-hepatitis-b-virus-hbv-adult-adolescent-arv.pdf",
+      "publisher": "U.S. Department of Health and Human Services (clinicalinfo.hiv.gov)",
+      "kind": "guideline",
+      "points": "DHHS抗HIV治療ガイドラインのHBV/HIV重複感染の章（2026年9月24日更新）。HBs抗原陽性者全員に定量的HBV DNA検査、ARTは（TAFまたはTDF）＋（3TCまたはFTC）をNRTI骨格とする完全抑制レジメン（AI）、3TC/FTC単独のHBV活性は非推奨、テノホビルが使えない場合の代替はエンテカビル（完全抑制ARTへの追加が必須、M184V選択の危険）、HBV活性薬の中止は再活性化による重篤な肝細胞障害をきたすため中止不可、テノホビルを含まないレジメンへの切替え時もHBV活性薬を継続またはエンテカビル開始"
+    },
+    {
+      "id": "SRC2",
+      "title": "抗HIV治療ガイドライン2025年3月版",
+      "url": "https://hiv-guidelines.jp/pdf/hiv_guideline2025.pdf",
+      "publisher": "日本エイズ学会（HIV感染症治療研究班）",
+      "kind": "guideline",
+      "points": "日本の抗HIV治療ガイドライン2025年3月版。DTG/3TCはB型肝炎の合併がなくHIV-RNA 50万コピー/mL未満などの条件でのみ推奨、DTG/ABC/3TCはB型肝炎の合併がない患者にのみ推奨、初回治療の大部分の患者にはBIC/TAF/FTCなどが推奨、TDFの腎機能・骨への影響とTAFによる軽減、腎機能障害を生じうる合併疾患がある場合のTDF投与への注意"
+    },
+    {
+      "id": "SRC3",
+      "title": "Chronic Hepatitis B and HIV Coinfection",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10089291/",
+      "publisher": "IAS-USA (Topics in Antiviral Medicine)",
+      "kind": "review",
+      "points": "HIV/HBV重複感染の総説（Corcorran & Kim, Top Antivir Med 2023）。世界でHIV感染者の8〜10%が慢性HBV感染を合併、重複感染では肝疾患の進行加速と肝細胞癌・肝関連死亡・全死亡の増加、肝関連死亡率はHIV単独の8倍・HBV単独の18倍、低CD4で肝関連死亡率が最も高い、ラミブジン単剤のHBV耐性率（5年累積70%）、各ガイドラインの推奨比較表（AASLD 2018、DHHS、EASL 2017、APASL）"
+    },
+    {
+      "id": "SRC4",
+      "title": "Hepatitis B Coinfection (Core Concepts)",
+      "url": "https://www.hiv.uw.edu/go/co-occurring-conditions/hepb-coinfection/core-concept/all",
+      "publisher": "University of Washington National HIV Curriculum",
+      "kind": "review",
+      "points": "National HIV CurriculumのB型肝炎重複感染コアコンセプト。慢性HBV感染の定義（HBs抗原が6か月以上間隔をあけた2回で検出）、重複感染ではHBV DNA高値・ALT低値・肝疾患進行加速・肝細胞癌増加・肝関連死亡増加、初期評価（HBV DNA、HBe抗原・抗体、HAV・HCV血清学、肝機能、APRI・FIB-4・FibroScan）、2剤レジメンはHBV治療不十分、禁酒と感染予防のカウンセリング、既往感染例の再活性化モニタリング"
+    },
+    {
+      "id": "SRC5",
+      "title": "Treatment and Monitoring of Persons with HBV/HIV Co-infection",
+      "url": "https://eacs.sanfordguide.com/a5d3cadd036f49c9bfa7abf59f7a4c62",
+      "publisher": "European AIDS Clinical Society (EACS)",
+      "kind": "society",
+      "points": "EACSガイドラインのHBV/HIV重複感染の治療とモニタリング。HBs抗原陽性の重複感染者は全員テノホビル（TDFまたはTAF）を含むARTを受けるべきこと、テノホビル中止はHBV再活性化による重症肝炎フレアと非代償化のリスクが高いため避けるべきこと、3TC/FTC単独のHBV活性は非推奨、肝硬変・低CD4例ではART開始後数か月の免疫再構築症候群と肝フレアへの注意深い監視"
+    },
+    {
+      "id": "SRC6",
+      "title": "Opportunistic Infections: Treatment (Core Concepts)",
+      "url": "https://www.hiv.uw.edu/go/co-occurring-conditions/opportunistic-infections-treatment/core-concept/all",
+      "publisher": "University of Washington National HIV Curriculum",
+      "kind": "review",
+      "points": "National HIV Curriculumの日和見感染症治療コアコンセプト。ニューモシスチス肺炎のリスクはCD4が200/mm3を下回ると著しく増加すること、ARTを受けていないPCP患者は診断から2週間以内にARTを開始すべきこと（早期開始でAIDS進行・死亡が減少）"
+    },
+    {
+      "id": "SRC7",
+      "title": "Prevention and Management of Hepatitis B Virus Infection in Adults With HIV",
+      "url": "https://www.hivguidelines.org/guideline/hiv-hbv/",
+      "publisher": "New York State Department of Health AIDS Institute",
+      "kind": "guideline",
+      "points": "ニューヨーク州エイズ研究所のHIV成人におけるB型肝炎感染の予防と管理ガイドライン（2026年3月12日版）。HIV感染者全員のHBVスクリーニング、HBs抗原陽性者への定量的HBV DNA検査、HBV活性のあるARTレジメンの推奨、2剤HIVレジメンへのHBV治療追加表、テノホビルの腎毒性（TDFよりTAFで弱い）"
+    },
+    {
+      "id": "SRC8",
+      "title": "The prognosis characteristics of HIV/HBV co-infection after antiviral therapy: a comprehensive review",
+      "url": "https://link.springer.com/article/10.1186/s13027-025-00724-5",
+      "publisher": "Springer (Infectious Agents and Cancer)",
+      "kind": "review",
+      "points": "HIV/HBV重複感染の抗ウイルス療法後の予後に関する総説（2026年）。重複感染はHBV関連肝疾患の進行を加速し、HBV単独に比べ肝線維化・肝硬変の進行が速く肝細胞癌リスクが高いこと、重複感染者はHIV単独感染者に比べ終末期肝疾患・肝関連死のリスクが約3倍高いこと、テノホビル系レジメンによる予後改善"
+    },
+    {
+      "id": "SRC9",
+      "title": "Management of recurrent oral herpes simplex infections",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17379150/",
+      "publisher": "Journal of Oral and Maxillofacial Surgery (PubMed)",
+      "kind": "review",
+      "points": "再発性口腔ヘルペス感染症の管理に関する文献レビュー（J Oral Maxillofac Surg 2007）。再発性口唇ヘルペスはHSV-1の再活性化によるもので、全身性アシクロビル400mg 1日3回またはバラシクロビルによる治療、免疫不全者では長期化しうること、頻回再発例への抑制療法"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; 2026-12-19)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

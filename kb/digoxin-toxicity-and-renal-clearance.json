@@ -1,0 +1,538 @@
+{
+  "conceptId": "digoxin-toxicity-and-renal-clearance",
+  "nameJa": "ジゴキシン中毒と腎排泄低下",
+  "nameEn": "Digoxin toxicity and reduced renal clearance",
+  "questionIds": [
+    "medical-111-G-064",
+    "medical-111-G-065"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・適応",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "ジゴキシンは強心配糖体であり、心不全の治療と心房細動・粗動による頻脈のレートコントロールに用いられる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "ジゴキシンは治療域と中毒域が近く、有効血中濃度の範囲が狭い薬剤である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "ジゴキシン中毒は、急性中毒、急性増悪を伴う慢性中毒、慢性中毒に分けられ、慢性中毒では腎排泄の低下による血中濃度上昇が主な原因となることが多い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "作用機序・薬物動態と腎排泄",
+      "statements": [
+        {
+          "id": "C4",
+          "text": "ジゴキシンは心筋細胞のNa-K ATPaseを可逆的に阻害し、細胞内Na増加を介して細胞内Caを増やし、陽性変力作用を示す。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "ジゴキシンは迷走神経緊張を高め、洞房結節と房室結節の伝導を抑制し、心拍数を低下させる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "ジゴキシンは主に腎臓から未変化体として排泄され、肝代謝の寄与は小さいため、腎機能低下では排泄が遅延して血中濃度が上昇しやすい。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "ジゴキシンはP糖蛋白の基質であり、腎尿細管分泌にもP糖蛋白が関与する。アミオダロン、ベラパミル、キニジンなどのP糖蛋白阻害薬はジゴキシンの排泄を減らし、血中濃度を上げることがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "腎機能が正常な成人でのジゴキシンの半減期は36〜48時間であり、無尿の患者では3.5〜5日に延長する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "低カリウム血症ではカリウムとジゴキシンがNa-K ATPaseの同じ結合部位で競合するため、ジゴキシンの結合が増え、血中濃度が治療域でも中毒を起こしやすくなる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "疫学・リスク因子",
+      "statements": [
+        {
+          "id": "C10",
+          "text": "定常状態でジゴキシンを服用している患者におけるジゴキシン中毒の推定発症率は0.8〜4%とされている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "高齢、低体重、腎機能障害、低カリウム血症はジゴキシン中毒のリスク因子であり、血中濃度が2.0 ng/mL未満でも中毒が起こりうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "本症例は84歳女性、体重42 kg、血清クレアチニン1.4 mg/dLであり、Cockcroft-Gault式によるクレアチニンクリアランスは約20 mL/minと計算され、血清クレアチニン値の見かけ以上に腎機能が低下している。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症状",
+      "statements": [
+        {
+          "id": "C13",
+          "text": "ジゴキシン中毒の消化器症状として、食欲不振、悪心、嘔吐がよくみられ、しばしば最も早期に現れる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "ジゴキシン中毒の視覚症状として、黄色視や緑色視、かすみ目、光視症、羞明がみられることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "ジゴキシン中毒では徐脈や房室ブロックなどの伝導障害と、心室性期外収縮などの自動能亢進による不整脈がともに起こりうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "高度の徐脈や房室ブロックは失神や眼前暗黒感の原因となりうる。本症例の脈拍36/分、不整、失神はこの機序と合致する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "ジゴキシン中毒の神経症状として、頭痛、倦怠感、錯乱、せん妄、全身脱力などがみられることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC9"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断・検査",
+      "statements": [
+        {
+          "id": "C18",
+          "text": "ジゴキシン中毒は血中濃度のみで診断するものではなく、症状、心電図、腎機能、電解質、服薬歴を総合した臨床診断である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "心不全における血中ジゴキシン濃度の目標は0.5〜0.9 ng/mL未満とされ、1.2 ng/mL以上では死亡率の上昇と関連したというDIG試験の事後解析がある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "日本のジゴキシン製剤の情報では、治療上有効な血中濃度は0.8〜2.0 ng/mLとされる一方、一般に2.0 ng/mL以上が中毒レベルとされ、2.0〜3.0 ng/mLでは中毒例と非中毒例が混在し、3.0 ng/mL以上ではほぼ全例が中毒とされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "血中ジゴキシン濃度の採血は、分布相の影響を避けるため、最終投与から少なくとも6〜8時間後に行うことが推奨される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "ジゴキシン中毒の評価では、血清カリウム、マグネシウム、カルシウム、クレアチニン、甲状腺機能を確認し、低カリウム血症、低マグネシウム血症、高カルシウム血症、甲状腺機能低下症などの増悪因子を探す。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療・対応",
+      "statements": [
+        {
+          "id": "C23",
+          "text": "ジゴキシン中毒が疑われる場合の第一の対応はジゴキシンの投与中止であり、中止により症状が改善することがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "腎機能障害のある患者ではジゴキシンの維持量を減量し、血中濃度、腎機能、電解質をより密に監視する。日本の添付文書情報では、腎疾患のある患者では排泄遅延により中毒を起こすおそれがあるとされている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "2022年米国心不全ガイドラインでは、ジゴキシンは症状のあるHFrEFでガイドライン治療でも症状が残る場合などに心不全入院を減らす目的で考慮されうる弱い推奨であり、用量は1日0.125〜0.25 mgで、高齢者や腎機能障害、低体重では低用量とされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "生命を脅かすジゴキシン中毒では、ジゴキシン免疫Fabが中心的な治療であり、重症の心室性不整脈、アトロピンに反応しない進行性徐脈や高度房室ブロック、血清カリウムが成人で5.5 mEq/Lを超える場合などが適応とされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "ジゴキシン免疫Fabの投与後は総血中ジゴキシン濃度が上昇することがあるが、これはFabに結合した分であり、臨床判断には遊離ジゴキシン濃度や症状を用いる。腎機能障害ではFabの排泄も遅れ、中毒の再燃に注意する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "ジゴキシンは分布容積が大きく組織に広く分布するため、血液透析では有意には除去されない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prognosis",
+      "title": "予後・注意点",
+      "statements": [
+        {
+          "id": "C29",
+          "text": "ジゴキシン中毒は致死的な不整脈を起こしうるため、徐脈や失神を伴う場合は速やかな評価と経過観察が必要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "慢性中毒では、原因となった腎機能低下や電解質異常、相互作用薬が残っていると再発しうるため、中止後も腎機能と電解質の推移を確認する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "高齢者では血清クレアチニンが正常範囲に近くても筋肉量の少なさから腎機能を過大評価しやすく、体重と年齢を加味したクレアチニンクリアランスの評価が重要である。[?] 本症例で用いたCockcroft-Gault式の係数や日本人への当てはめの詳細は未確認である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "急性中毒は大量摂取後に高カリウム血症を伴いやすい。慢性中毒は腎排泄低下などによる蓄積で起こり、低カリウム血症を伴うことが多く、本症例は慢性中毒の経過に合う。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "急性中毒と慢性中毒"
+    },
+    {
+      "points": "治療域でもみられるすくい上げ状のST低下やQT短縮はジゴキシン効果であり、それ自体は中毒の診断にはならない。中毒では自動能亢進と伝導障害が組み合わさった不整脈が問題となる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC8"
+      ],
+      "topic": "ジゴキシン効果の心電図変化と中毒"
+    },
+    {
+      "points": "低カリウム血症はジゴキシン感受性を高め中毒を誘発する。一方、急性大量中毒ではNa-K ATPaseの広範な阻害により高カリウム血症が生じ、重症度の指標となる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "低カリウム血症と急性中毒の高カリウム血症"
+    },
+    {
+      "points": "ジゴキシンは主に腎から未変化体で排泄され、肝代謝は小さい。したがって腎機能低下が血中濃度上昇の主因となり、肝代謝低下は本症例の説明にならない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ],
+      "topic": "腎排泄と肝代謝"
+    },
+    {
+      "points": "ジギトキシンは主に肝代謝で排泄されるため腎機能の影響を受けにくいが、日本での使用は限られ、本症例の薬剤はジゴキシンである。",
+      "sourceIds": [
+        "SRC2",
+        "SRC9"
+      ],
+      "topic": "ジゴキシンとジギトキシン"
+    },
+    {
+      "points": "β遮断薬は心房細動のレートコントロールで第一選択となることが多いが、ジゴキシンは心不全合併や低血圧などでβ遮断薬が使いにくい場合の選択肢となる。ジゴキシンは死亡率を下げる薬ではない。",
+      "sourceIds": [
+        "SRC4",
+        "SRC8"
+      ],
+      "topic": "ジゴキシンとβ遮断薬によるレートコントロール"
+    },
+    {
+      "points": "ARBは腎血流や腎機能に影響しうるが、直接の房室伝導抑制や徐脈の主因ではない。本症例の脈拍36/分の主因はジゴキシンであり、まず中止すべきはジゴキシンである。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "アンジオテンシンII受容体拮抗薬とジゴキシン"
+    },
+    {
+      "points": "スタチンは徐脈や房室ブロックの原因とはならず、本症例の失神・徐脈の説明にならない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC9"
+      ],
+      "topic": "スタチンとジゴキシン"
+    },
+    {
+      "points": "ビスホスホネート製剤は徐脈や房室ブロックの原因とはならず、本症例の主因ではない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC9"
+      ],
+      "topic": "ビスホスホネート製剤とジゴキシン"
+    },
+    {
+      "points": "PPIは徐脈の主因ではなく、長期使用で低マグネシウム血症を起こしうる点はあるが、本症例の急性の徐脈・失神を直接説明しない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "プロトンポンプ阻害薬とジゴキシン"
+    },
+    {
+      "points": "アミオダロンやベラパミルなどのP糖蛋白阻害薬はジゴキシン血中濃度を上げる相互作用であるが、本症例の処方に該当薬はなく、新たな相互作用薬の追加も記載されていない。主因は腎排泄の低下である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "薬物相互作用と腎排泄低下"
+    },
+    {
+      "points": "吸収低下や服薬アドヒアランス低下では血中濃度は下がり、中毒は起こりにくい。代謝低下もジゴキシンでは主経路ではない。排泄低下だけが蓄積と中毒を説明する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ],
+      "topic": "吸収低下・代謝低下・アドヒアランス低下と排泄低下"
+    },
+    {
+      "points": "アトロピンは症候性徐脈の一時的な対応となりうるが、ジゴキシンを中和しない。生命を脅かす中毒の根本治療はジゴキシン免疫Fabである。",
+      "sourceIds": [
+        "SRC5",
+        "SRC3"
+      ],
+      "topic": "ジゴキシン免疫Fabとアトロピン・ペーシング"
+    },
+    {
+      "points": "ジゴキシンは透析で有意に除去されないため、透析は中毒治療の主手段にならない。重症例ではジゴキシン免疫Fabが用いられる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ],
+      "topic": "血液透析とジゴキシン免疫Fab"
+    }
+  ],
+  "eraConsiderations": [
+    "DIG試験の事後解析により、心不全での目標血中濃度は従来の0.8〜2.0 ng/mLから0.5〜0.9 ng/mLへと低めに改められた。",
+    "2022年米国心不全ガイドラインでジゴキシンの推奨は弱いものとなり、4剤のガイドライン治療に追加する位置づけとなった。",
+    "2025年のジゴキシン中毒に関する専門家コンセンサスでは、曝露の性質と摂取時刻、腎機能、カリウム、血中濃度を総合して評価し、生命を脅かす曝露にはジゴキシン免疫Fabを用いることが整理された。",
+    "日本ではジゴキシンとメチルジゴキシンの両製剤があり、メチルジゴキシンは吸収後に主にジゴキシンへ変換される点で用量換算に注意が必要である。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "ジゴキシン錠 医薬品インタビューフォーム（2026年3月改訂 第10版）",
+      "url": "https://pins.japic.or.jp/pdf/medical_interview/IF00003477.pdf",
+      "publisher": "日本医薬情報センター（JAPIC）",
+      "kind": "official",
+      "points": "適応、治療域0.5〜1.5 ng/mLの目安、腎機能障害での排泄遅延と中毒のおそれ、電解質異常・甲状腺機能低下での中毒リスク、半減期35〜48時間、透析患者での注意を支持する。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Cardiac Glycoside and Digoxin Toxicity",
+      "url": "https://preview.ncbi.nlm.nih.gov/books/NBK459165/",
+      "publisher": "StatPearls / NCBI Bookshelf",
+      "kind": "review",
+      "points": "機序、慢性中毒は腎排泄低下によることが多いこと、症状、不整脈、電解質感受性、透析で除去されないことを支持する。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Expert Consensus on the Diagnosis and Management of Digoxin Toxicity",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39265879/",
+      "publisher": "American Journal of Medicine",
+      "kind": "review",
+      "points": "中毒は臨床診断であること、高齢と腎機能障害がリスクであること、曝露の性質の評価、生命を脅かす中毒へのジゴキシン免疫Fabの使用を支持する。"
+    },
+    {
+      "id": "SRC4",
+      "title": "2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure — slide set",
+      "url": "https://www.heart.org/-/media/832EA0F4E73948848612F228F7FA2D35.pdf",
+      "publisher": "American Heart Association",
+      "kind": "guideline",
+      "points": "HFrEFでのジゴキシンの位置づけ、用量0.125〜0.25 mg/日、目標血中濃度0.5〜0.9 ng/mL未満、高齢・腎機能障害・低体重での低用量を支持する。"
+    },
+    {
+      "id": "SRC5",
+      "title": "DIGIFAB (Digoxin Immune Fab) Full Prescribing Information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c05ee6a5-c98b-45f4-83fd-40781639d653&version=8",
+      "publisher": "U.S. National Library of Medicine DailyMed",
+      "kind": "official",
+      "points": "生命を脅かすジゴキシン中毒への適応、用量計算、腎不全でのFab排泄遅延と再燃、総濃度上昇の解釈を支持する。"
+    },
+    {
+      "id": "SRC6",
+      "title": "メチルジゴキシン錠 医薬品インタビューフォーム（2025年3月改訂 第10版）",
+      "url": "https://pins.japic.or.jp/pdf/medical_interview/IF00009465.pdf",
+      "publisher": "日本医薬情報センター（JAPIC）",
+      "kind": "official",
+      "points": "治療域0.8〜2.0 ng/mL、一般に2.0 ng/mL以上が中毒レベル、3.0 ng/mL以上でほぼ全例中毒、腎疾患での排泄遅延を支持する。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Association of serum digoxin concentration and outcomes in patients with heart failure",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12588271/",
+      "publisher": "JAMA",
+      "kind": "primary",
+      "points": "DIG試験事後解析で、血中濃度0.5〜0.8 ng/mLで死亡率が低く、1.2 ng/mL以上で死亡率が高いことを支持する。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Digoxin is still useful, but is still causing toxicity",
+      "url": "https://www.ccjm.org/content/91/8/489",
+      "publisher": "Cleveland Clinic Journal of Medicine",
+      "kind": "review",
+      "points": "心不全と心房細動でのジゴキシンの適応、2022年ガイドラインでの弱い推奨、目標濃度、相互作用を支持する。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Digoxin — StatPearls Point of Care",
+      "url": "https://www.statpearls.com/point-of-care/90909",
+      "publisher": "StatPearls",
+      "kind": "review",
+      "points": "中毒発症率0.8〜4%、2.0 ng/mL超でのリスク上昇、高齢・低体重・腎機能障害・低カリウム血症での低濃度中毒、症状を支持する。"
+    },
+    {
+      "id": "SRC10",
+      "title": "Digoxin, Free, Serum — test overview",
+      "url": "https://www.mayocliniclabs.com/test-catalog/Overview/82130",
+      "publisher": "Mayo Clinic Laboratories",
+      "kind": "official",
+      "points": "遊離ジゴキシン濃度の治療域0.4〜0.9 ng/mL、採血は最終投与6〜8時間後、Fab投与後の再燃評価、腎不全でのクリアランス遅延を支持する。"
+    }
+  ],
+  "researchedBy": "Muse survey (wave39)",
+  "researchedAt": "",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

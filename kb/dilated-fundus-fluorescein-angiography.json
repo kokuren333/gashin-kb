@@ -1,0 +1,520 @@
+{
+  "conceptId": "dilated-fundus-fluorescein-angiography",
+  "nameJa": "散瞳下蛍光眼底造影検査",
+  "nameEn": "Dilated Fundus Fluorescein Angiography",
+  "questionIds": [
+    "medical-112-B-014"
+  ],
+  "sections": [
+    {
+      "type": "fluorescein_angiography_definition",
+      "title": "定義と原理",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "蛍光眼底造影検査は、フルオレセインという蛍光色素を静脈内に注射し、専用の眼底カメラで網膜と脈絡膜の血流を連続撮影する検査である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "検査の原理は、青色の励起光（波長465〜490nm）を当てるとフルオレセイン分子が黄緑色の蛍光（波長520〜530nm）を発し、バリアフィルターを通して蛍光だけを撮影することである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "造影剤は通常、肘の静脈から十分な速度で急速静注し、注射後約10〜15秒で眼の血管に到達する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "撮影は注射直後から開始し、病態に応じて約10分間続けられる。現在はデジタル記録が標準で、フィルムによる造影は日常診療では用いられていない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "網膜蛍光眼底造影は1961年にインディアナ大学の医学生ノボトニーとアルヴィスによって報告され、1967年以降のガスの報告で網膜疾患の評価法として広く受け入れられた。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "fluorescein_angiography_mydriasis",
+      "title": "散瞳の必要性と散瞳薬",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "蛍光眼底造影検査では、撮影に先立って散瞳点眼で瞳孔を十分に開大させる。散瞳は本検査の標準的な手順の一部である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "散瞳に用いられる点眼薬には、トロピカミドやフェニレフリンなどがある。トロピカミドは0.5%と1.0%の製剤がある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "トロピカミドは抗コリン薬として瞳孔括約筋を弛緩させ、交感神経性の瞳孔散大筋の作用を優位にすることで散瞳を起こす。最適な効果は点眼後25〜30分で得られ、散瞳は通常4〜8時間で回復する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "後眼部の構造を観察するには、臨床的に有効な瞳孔径として6mmの開大が重要とされる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "散瞳点眼の効果は数時間続き、霧視や羞明を生じるため、検査後はサングラスを着用し、自分で運転して帰宅してはならない。視力への影響は最大で12時間程度続くことがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "fluorescein_angiography_indications_findings",
+      "title": "適応と造影所見",
+      "statements": [
+        {
+          "id": "C11",
+          "text": "蛍光眼底造影検査の適応には、黄斑浮腫、糖尿病網膜症、加齢黄斑変性、網膜静脈閉塞、黄斑円孔に伴う膜、眼内黒色腫などの診断が挙げられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "本検査は眼疾患の経過観察や治療部位の決定にも用いられ、血管からの漏出、血管の閉塞、非灌流領域、新生血管の評価に役立つ。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "正常の造影では、造影剤は注射後8〜12秒で短後毛様体動脈を通って視神経と脈絡膜に現れ、斑状の脈絡膜フラッシュを示す。網膜循環はその1〜3秒後に現れる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "蛍光のピークは注射後約30秒で、再循環期は約3〜5分後である。10分後には網膜血管内のフルオレセインは通常みられなくなるが、視神経乳頭やブルッフ膜、強膜は染色されて蛍光し続ける。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "異常所見は低蛍光と過蛍光に大別される。低蛍光は出血や混濁による遮断、あるいは血管閉塞による充盈欠損で生じる。過蛍光は漏出、染色、プーリング、透過欠損、自己蛍光で生じる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "漏出では造影剤が機能不全の血管や障害された網膜色素上皮を通って漏れ、時間とともに境界が拡大して不明瞭になる。染色では蛍光は増強するが境界は明瞭なままである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "fluorescein_angiography_risks",
+      "title": "合併症と注意点",
+      "statements": [
+        {
+          "id": "C17",
+          "text": "最も多い副作用は一過性の悪心で3〜15%にみられ、嘔吐は7%、掻痒もよくみられる。蕁麻疹、発熱、血栓性静脈炎、失神はよりまれである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "アナフィラキシー、心停止、気管支痙攣などの重篤な反応はきわめてまれで、死亡は約221,781件に1件と推定されている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "散瞳により、狭隅角の眼では急性閉塞隅角緑内障を誘発する危険があるため、散瞳前に隅角の状態を確認することが重要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "妊娠中は、胎児への有害事象は報告されていないものの安全性データが限られるため、検査結果が管理に必須の場合を除いて蛍光眼底造影検査は一般に避けられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "造影剤の血管外漏出では軽度の疼痛や発赤が多く、まれに局所組織壊死を来す。皮膚の黄染は数時間、尿の橙色から暗黄色への着色は24時間程度で消失する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "fluorescein_angiography_comparison",
+      "title": "他の眼底血管検査との比較",
+      "statements": [
+        {
+          "id": "C22",
+          "text": "インドシアニングリーン血管造影は、励起790nm・発光835nmの近赤外光を用いるため、網膜色素上皮や出血を透過して脈絡膜血管を描出でき、脈絡膜病変の評価に優れる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "インドシアニングリーンは血漿蛋白への結合率が約95%と高く、血管からの漏出が少ない。一方、フルオレセインは結合率が約80%で漏出しやすく、隣接する血管の詳細を不明瞭にすることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "光干渉断層計血管造影は造影剤不要で深さ方向に分解した血流画像が得られるが、漏出を示さず視野も限られるため、蛍光眼底造影検査と相補的に用いられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "蛍光眼底造影の読影では、脈絡膜期、動脈期、動静脈期、静脈期、後期・再循環期の5つの時相を順に追う。早期像は血流の充盈を、後期像は漏出や染色を評価する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "fluorescein_angiography_options",
+      "title": "各選択肢の検査と散瞳の要否",
+      "statements": [
+        {
+          "id": "C26",
+          "text": "視野検査は、中心点に注視した状態で見える範囲を測定する検査で、暗点の有無と位置を明らかにする。緑内障による周辺視野の欠損の検出と経過観察に用いられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "自動静的視野検査では、ボウル状の視野計の中心を注視し、さまざまな位置に現れる小さな光が見えたらボタンを押す。散瞳のための点眼は不要で、通常は散瞳前に行われる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "隅角検査は、隅角鏡という特殊なミラー付きコンタクトレンズを用いて角膜と虹彩の間の前房隅角を観察する検査で、緑内障の診断に用いられる。通常は非散瞳下で行われる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "調節検査は、近点や調節力など、毛様体筋の収縮による水晶体の焦点調節能を測定する検査である。シクロペントラートやトロピカミド・フェニレフリンによる調節麻痺下では、調節刺激に対する水晶体の変化が消失する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "両眼視機能検査には、カバー・アンカバー試験、交互カバーテスト、プリズムカバーテスト、立体視検査などが含まれ、斜視の有無と程度、両眼の協調、融像を評価する。点眼による散瞳を要しない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "以上より、選択肢のうち散瞳して行う検査は蛍光眼底造影検査のみであり、本問の正答はeである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "蛍光眼底造影検査はフルオレセインを静脈内投与し、網膜血管からの漏出や非灌流を動的に描出する検査で、網膜循環の評価に優れる。一方、インドシアニングリーン血管造影は近赤外光を用いるため網膜色素上皮を透過し、脈絡膜血管の描出に優れる。両者は相補的に用いられる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC7"
+      ],
+      "topic": "蛍光眼底造影検査 vs インドシアニングリーン血管造影"
+    },
+    {
+      "points": "蛍光眼底造影検査は造影剤を用いて血管からの漏出を直接示すことができる動的な検査である。一方、光干渉断層計血管造影は造影剤不要で深さ方向に分解した血流画像が得られるが、漏出を示さず視野も狭いため、両者は相補的な検査である。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "蛍光眼底造影検査 vs 光干渉断層計血管造影"
+    },
+    {
+      "points": "カラー眼底写真は眼底の形態を静的に記録する検査で、散瞳下でも無散瞳でも撮影できる。一方、蛍光眼底造影検査は造影剤の時間的な動きを連続撮影する動的な検査で、血流の動態と血液網膜関門の破綻を評価し、散瞳を要する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "蛍光眼底造影検査 vs カラー眼底写真"
+    },
+    {
+      "points": "無散瞳眼底撮影は散瞳薬を使わずに眼底を撮影できる簡便な方法で、スクリーニングに用いられる。一方、蛍光眼底造影検査は広い眼底範囲を造影剤の動きとともに撮影するため、瞳孔を十分に開大させる散瞳下で行う。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "散瞳下の蛍光眼底造影検査 vs 無散瞳眼底撮影"
+    },
+    {
+      "points": "視野検査は中心注視下で各部位の光に対する感度を測定する機能検査で、散瞳を要しない。むしろ散瞳は瞳孔径を変えて感度測定に影響するため、通常は散瞳前に行われる。これに対し蛍光眼底造影検査は散瞳下で行う形態・血流の検査である。",
+      "sourceIds": [
+        "SRC4",
+        "SRC12"
+      ],
+      "topic": "視野検査 vs 蛍光眼底造影検査（散瞳の要否）"
+    },
+    {
+      "points": "隅角検査は隅角鏡で前房隅角を観察する検査で、通常は非散瞳下で行う。散瞳は隅角を狭くしたり、素因のある眼では急性閉塞を誘発したりしうるため、散瞳が必要な場合は先に隅角を確認する。これに対し蛍光眼底造影検査は散瞳下で行う。",
+      "sourceIds": [
+        "SRC5"
+      ],
+      "topic": "隅角検査 vs 蛍光眼底造影検査（散瞳の要否）"
+    },
+    {
+      "points": "調節検査は毛様体筋による焦点調節能（調節力・近点など）を測定する検査で、調節が働いた状態で評価する。散瞳薬のうち調節麻痺薬は調節を抑制するため、調節検査は散瞳下では行わない。これに対し蛍光眼底造影検査は散瞳薬による開大を前提とする。",
+      "sourceIds": [
+        "SRC6",
+        "SRC9"
+      ],
+      "topic": "調節検査 vs 蛍光眼底造影検査（散瞳の要否）"
+    },
+    {
+      "points": "両眼視機能検査はカバーテストや立体視検査などで両眼の協調と融像を評価する検査で、点眼による散瞳を要しない。蛍光眼底造影検査は片眼ずつの眼底血流を撮影する検査で、散瞳下で行う点が異なる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC11"
+      ],
+      "topic": "両眼視機能検査 vs 蛍光眼底造影検査"
+    },
+    {
+      "points": "トロピカミドは抗コリン薬で瞳孔括約筋を弛緩させて散瞳し、同時に調節麻痺作用ももつ。フェニレフリンは交感神経作動薬で瞳孔散大筋を収縮させて散瞳する。両者は機序が異なり、併用されることもある。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "トロピカミド vs フェニレフリン"
+    },
+    {
+      "points": "散瞳薬は瞳孔を開大させて眼底の観察範囲を広げる。縮瞳薬は瞳孔を縮小させる薬で、蛍光眼底造影検査の前には用いない。縮瞳薬の点眼は眼底の視野を狭くし、造影検査の妨げとなる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ],
+      "topic": "散瞳薬 vs 縮瞳薬"
+    },
+    {
+      "points": "低蛍光は、出血や混濁による遮断、あるいは血管閉塞による充盈欠損で蛍光が減少した所見である。過蛍光は、漏出・染色・プーリング・透過欠損などで蛍光が増加した所見である。両者の区別が造影所見の読影の基本である。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "低蛍光 vs 過蛍光"
+    },
+    {
+      "points": "漏出は血管から造影剤が漏れ、時間とともに境界が拡大して不明瞭になる所見である。染色は組織に造影剤が染み込み、蛍光は増強するが境界は明瞭なままである。プーリングは造影剤が液体のたまった空間に徐々に充満する所見である。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "漏出 vs 染色 vs プーリング"
+    },
+    {
+      "points": "正常の蛍光眼底造影では、造影剤は注射後8〜12秒で脈絡膜に現れて脈絡膜フラッシュを示し、その1〜3秒後に網膜循環が現れる。蛍光のピークは約30秒で、再循環期は約3〜5分後である。時相の順序が読影の基準となる。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "正常造影の時相：脈絡膜循環 vs 網膜循環"
+    },
+    {
+      "points": "本問の正答はeの蛍光眼底造影検査で、散瞳下で行う検査である。aの視野検査は散瞳を要せず通常は散瞳前に行い、bの調節検査は調節麻痺で測定不能になるため散瞳下では行わず、cの隅角検査は通常非散瞳下で行い、dの両眼視機能検査も散瞳を要しない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5",
+        "SRC9",
+        "SRC12"
+      ],
+      "topic": "本問の解法：正しい選択肢 vs 誤った選択肢"
+    }
+  ],
+  "eraConsiderations": [
+    "第112回医師国家試験（2018年2月実施）の出題時点では、日本眼科学会の眼底血管造影実施基準（改訂版、2011年）および蛍光眼底造影の基本手技はすでに確立していた。",
+    "EyeWikiの蛍光眼底造影の記事は試験後に更新されているが、散瞳下で静脈内造影剤を用いて眼底を連続撮影するという基本手技は試験時点でも変わらない。",
+    "日本眼科学会の眼底血管造影実施基準（改訂版）の全文は本KB作成時点では確認できておらず、書誌情報のみ確認したため、基準の細目は未確認 [?] として扱っている。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "What Is Fluorescein Angiography?",
+      "url": "https://www.aao.org/eye-health/diseases/what-is-fluorescein-angiography",
+      "publisher": "American Academy of Ophthalmology",
+      "kind": "society",
+      "points": "蛍光眼底造影検査の定義（特殊カメラで網膜を撮影）、適応（黄斑浮腫・糖尿病網膜症・加齢黄斑変性・網膜静脈閉塞・黄斑円孔に伴う膜・眼内黒色腫、経過観察・治療部位決定）、手順（散瞳点眼→静脈内造影剤→撮影、30分未満、造影剤は10〜15秒で眼に到達）、散瞳後の霧視・羞明と運転不可、副作用（皮膚の黄染、尿の橙色化24時間まで、アレルギー反応）"
+    },
+    {
+      "id": "SRC2",
+      "title": "Fluorescein Angiography",
+      "url": "https://eyewiki.org/Fluorescein_Angiography",
+      "publisher": "American Academy of Ophthalmology (EyeWiki)",
+      "kind": "society",
+      "points": "歴史（1961年Novotny・Alvis、1967年Gass）、原理（青色励起光465-490nm、黄緑色蛍光520-530nm、眼底カメラとフィルター）、正常時相（脈絡膜フラッシュ8-12秒、網膜循環11-18秒、ピーク約30秒、再循環期3-5分）、低蛍光・過蛍光（漏出・染色・プーリング・透過欠損）、合併症（悪心3-15%、嘔吐7%、死亡1:221,781、妊娠中は原則回避）、OCTAとの相補性"
+    },
+    {
+      "id": "SRC3",
+      "title": "Fluorescein Angiography: What It Is and What To Expect",
+      "url": "https://my.clevelandclinic.org/health/diagnostics/24618-fluorescein-angiography",
+      "publisher": "Cleveland Clinic",
+      "kind": "reference",
+      "points": "散瞳点眼が検査の最初の手順、検査時間30分未満、散瞳後の霧視・羞明と運転不可（最大12時間）、副作用（皮膚の黄染、尿の暗黄色・橙色化24時間、悪心・嘔吐・金属味・動悸）、妊娠中の注意"
+    },
+    {
+      "id": "SRC4",
+      "title": "Visual Field Test and Blind Spots (Scotomas)",
+      "url": "https://www.aao.org/eye-health/glasses-contacts/visual-field-testing",
+      "publisher": "American Academy of Ophthalmology",
+      "kind": "society",
+      "points": "視野検査の定義（中心注視下で見える範囲、暗点の検出）、自動静的視野計（ボウル状の視野計、中心注視、光が見えたらボタンを押す、視野閾値の測定）、動的視野検査、緑内障・神経疾患での用途"
+    },
+    {
+      "id": "SRC5",
+      "title": "Gonioscopy: A Simple Tool, Too Often Forgotten",
+      "url": "https://www.reviewofoptometry.com/article/gonioscopy-a-simple-tool-too-often-forgotten",
+      "publisher": "Review of Optometry",
+      "kind": "reference",
+      "points": "隅角検査の定義（前房隅角の観察、緑内障診断）、通常は非散瞳下で行い、散瞳は隅角を狭くしたり急性閉塞を誘発したりしうるため散瞳前に隅角を確認する、間接隅角検査が標準、点眼麻酔の使用"
+    },
+    {
+      "id": "SRC6",
+      "title": "Tropicamide",
+      "url": "https://preview.ncbi.nlm.nih.gov/books/NBK541069/",
+      "publisher": "StatPearls (StatPearls Publishing)",
+      "kind": "reference",
+      "points": "トロピカミドの適応（診断目的の散瞳）、機序（抗コリン作用で瞳孔括約筋を弛緩、瞳孔散大筋の収縮で散瞳）、有効瞳孔径6mm、製剤0.5%・1.0%、効果は25-30分で最大、4-8時間で回復、狭隅角での閉塞リスクと注意"
+    },
+    {
+      "id": "SRC7",
+      "title": "Indocyanine Green Angiography",
+      "url": "https://eyewiki.org/Indocyanine_Green_Angiography",
+      "publisher": "American Academy of Ophthalmology (EyeWiki)",
+      "kind": "society",
+      "points": "インドシアニングリーン血管造影は蛍光眼底造影より脈絡膜血管の描出に優れる、励起790nm・発光835nmの近赤外光、蛋白結合率約95%で漏出が少ない、フルオレセインは結合率約80%で漏出しやすい、網膜色素上皮を透過して脈絡膜を観察できる"
+    },
+    {
+      "id": "SRC8",
+      "title": "眼底血管造影実施基準（改訂版）",
+      "url": "https://jglobal.jst.go.jp/detail?JGLOBAL_ID=201102295737783618",
+      "publisher": "Japanese Ophthalmological Society (J-GLOBAL)",
+      "kind": "guideline",
+      "points": "日本眼科学会の眼底血管造影実施基準（改訂版）の書誌情報（日眼会誌2011年115巻1号67-75頁、眼底血管造影実施基準委員会）、蛍光眼底造影検査の安全性と副作用軽減を目的とした基準であること"
+    },
+    {
+      "id": "SRC9",
+      "title": "Anterior Segment Biometry During Accommodation and Effects of Cycloplegics by Swept-Source Optical Coherence Tomography",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7213076/",
+      "publisher": "Clinical Ophthalmology (Dove Medical Press, PMC)",
+      "kind": "primary",
+      "points": "調節刺激5.0Dでの前眼部生体計測、シクロペントラートおよびトロピカミド・フェニレフリン点眼により調節麻痺が生じ、調節刺激に対する水晶体の変化が消失すること、調節麻痺薬が毛様体筋を弛緩させて調節を抑制すること"
+    },
+    {
+      "id": "SRC10",
+      "title": "Fluorescein Angiography Refresher Course",
+      "url": "https://www.reviewofoptometry.com/article/fluorescein-angiography-refresher-course",
+      "publisher": "Review of Optometry",
+      "kind": "reference",
+      "points": "蛍光眼底造影の5つの時相（前動脈期・動脈期・動静脈期・静脈期・後期再循環期）、脈絡膜充盈は注射後10-20秒、動脈期はその1-2秒後、蛍光の最大濃度は20-25秒後、後期は7-20分、適応（糖尿病網膜症・加齢黄斑変性・中心性漿液性脈絡網膜症・網膜静脈閉塞など）"
+    },
+    {
+      "id": "SRC11",
+      "title": "Orthoptic Tests Made Easy: Cover Test, Hess Chart, Synoptophore, Worth 4-Dot and Stereopsis",
+      "url": "https://www.sadbhaavclinic.com/orthoptic-tests-made-easy.html",
+      "publisher": "Sadbhaav Clinic (RPC Rounds)",
+      "kind": "reference",
+      "points": "両眼視機能検査の内容（カバーテスト、交互カバーテスト、プリズムカバーテスト、立体視検査Titmus・TNO・Lang、シノプトフォア、Worth 4-dot）、斜視の偏位量・両眼の協調・麻痺性か拘束性かの評価、点眼散瞳を要しない手技であること"
+    },
+    {
+      "id": "SRC12",
+      "title": "Visual Field Test",
+      "url": "https://eyespecialist.sg/eye-tests/visual-field-test/",
+      "publisher": "The Straits Eye Centre",
+      "kind": "reference",
+      "points": "視野検査は点眼を要せず、散瞳も不要であること、散瞳を伴う場合は視野検査を先に行うこと、ハンフリー視野計による自動視野検査、片眼ずつ光刺激に対する反応を測定すること"
+    }
+  ],
+  "researchedBy": "muse-lane",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

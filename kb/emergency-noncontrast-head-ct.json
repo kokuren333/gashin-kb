@@ -1,0 +1,567 @@
+{
+  "conceptId": "emergency-noncontrast-head-ct",
+  "nameJa": "急性神経症状に対する緊急頭部単純CT",
+  "nameEn": "Emergency noncontrast head CT for acute neurological symptoms",
+  "questionIds": [
+    "medical-118-E-028",
+    "medical-118-E-042"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "頭部単純CTは造影剤を用いずに頭蓋内を撮影するCT検査であり、急性期の頭蓋内出血の検出を第一の目的として救急外来で用いられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "急性期の血液は単純CTで高吸収域として描出され、くも膜下腔・脳実質・脳室・硬膜下腔などの出血部位を数分で描出できる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "頭部単純CTは撮影時間が数分と短く、救急外来で広く利用でき、意識障害や不穏のある患者でも実施しやすい。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC9"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態生理",
+      "statements": [
+        {
+          "id": "C4",
+          "text": "くも膜下出血の多くは脳動脈瘤の破裂によるもので、血液が脳底槽や脳溝に広がり、頭蓋内圧上昇や遅発性脳血管攣縮を来す。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "急性期の血腫は血餅の収縮とヘモグロビンの濃縮によりCTで高吸収を示すが、時間経過とともに血液が希釈・吸収され、CTでの検出感度は低下する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "脳内出血では血腫による局所圧迫と周囲浮腫が頭蓋内圧を上昇させ、意識障害や瞳孔異常、脳ヘルニアを来すことがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "再生不良性貧血による血小板減少では一次止血が障害され、血小板数が著しく低い場合に外傷がなくても頭蓋内出血を来すことがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "疫学",
+      "statements": [
+        {
+          "id": "C8",
+          "text": "動脈瘤性くも膜下出血の世界全体の発症率は人口10万人あたり年間約6.1人で、日本では約28人と地域差が大きい。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "くも膜下出血の院外死亡率は22〜26%と報告され、病院到着後の死亡率も高く、重篤な疾患である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "救急外来で急性頭痛を訴える患者のうち、くも膜下出血は約1%とされるが、見逃すと転帰が不良になるため積極的な除外が必要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "脳内出血の最大の危険因子は高血圧であり、未治療の高血圧は脳内出血およびくも膜下出血のリスクを高める。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7",
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症状",
+      "statements": [
+        {
+          "id": "C12",
+          "text": "くも膜下出血の典型症状は突然発症する激しい頭痛（雷鳴頭痛）で、嘔吐や意識障害、項部硬直を伴うことが多い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "突然の激しい頭痛と嘔吐、血圧上昇、意識レベルの低下がそろえば、くも膜下出血や脳内出血などの頭蓋内出血をまず疑う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "意識障害の評価にはGlasgow Coma Scaleが用いられ、開眼・言語・運動反応の合計で重症度を表す。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "両側の瞳孔散大と対光反射の遅延は頭蓋内圧亢進や脳ヘルニアの進行を示唆する所見であり、緊急の画像評価を要する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断",
+      "statements": [
+        {
+          "id": "C16",
+          "text": "発症6時間以内に施行された頭部単純CTは、神経学的に異常のない急性頭痛患者においてくも膜下出血を除外できる感度が高い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "Perryらの前向き研究では、発症6時間以内のCTはくも膜下出血121例を全例検出し、感度は100%であった。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "CT全体のくも膜下出血に対する感度は約92.9%で、発症からの時間が経つほど感度は低下し、24時間では約93%、数日後にはさらに低下する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "Ottawa SAH Ruleは、1時間以内にピークに達した非外傷性急性頭痛で意識清明かつ神経学的異常のない成人に適用され、6項目のいずれかがあれば緊急の頭部画像検査を要する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "頭部単純CTでくも膜下出血が否定できない場合、とくに発症6時間超の場合は腰椎穿刺による髄液のキサントクロミー評価が推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "キサントクロミーは発症から約12時間以降に最も感度が高くなるとされ、腰椎穿刺の時期を考慮する必要がある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "意識障害や巣症状、乳頭浮腫がある患者では、腰椎穿刺の前に頭部CTまたはMRIで占拠性病変や頭蓋内圧亢進の徴候がないことを確認する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "CTで確認する所見には、脳底槽や脳溝の高吸収、脳室内出血、急性水頭症、正中偏位、脳ヘルニアの徴候が含まれる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "6時間ルールが成立するには、第三世代以上のCT装置で撮影され、資格のある放射線科医が読影することが前提とされる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C25",
+          "text": "くも膜下出血が確認された場合は脳神経外科へ緊急に連絡し、破裂脳動脈瘤の再出血予防処置を早期に行うことが推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "再出血は発症早期、とくに24時間以内に多く、再出血予防処置は可能な限り24時間以内に行うことが推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "くも膜下出血後の遅発性脳虚血の予防には経口ニモジピンの早期投与が有益とされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "頭部CTで出血が否定されることは、脳梗塞に対する血栓溶解療法などの治療選択の前提にもなる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7",
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prognosis",
+      "title": "予後",
+      "statements": [
+        {
+          "id": "C29",
+          "text": "くも膜下出血の重症度評価にはHunt and Hess分類やWFNS分類が用いられ、グレードが高いほど予後不良である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "その他",
+      "statements": [
+        {
+          "id": "C30",
+          "text": "急性頭蓋内出血の検出に造影剤は不要であり、頭部造影CTは初回検査として通常は適さない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "MRIはGREやSWIにより急性出血をCTと同等に検出できることがあるが、撮影時間が長く、救急の初回検査としてはCTが優先される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "脳波検査は非けいれん性てんかん重積状態の検出に有用であり、意識低下が遷延する患者では持続脳波モニタリングが考慮されるが、出血そのものは描出できない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "血清アルコール値や血清アンモニア値は意識障害の代謝性・中毒性原因の評価に用いられるが、頭蓋内出血を除外することはできない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C34",
+          "text": "脳SPECTは脳血流の機能画像であり、急性頭蓋内出血の診断の初回検査としては用いられない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "急性頭蓋内出血の検出には造影剤は不要で、単純CTが第一選択である。ACR頭痛基準では雷鳴頭痛の初回画像検査として頭部造影CTは通常は適さないとされる。",
+      "sourceIds": [
+        "SRC5"
+      ],
+      "topic": "頭部単純CT vs 頭部造影CT"
+    },
+    {
+      "points": "MRIはGRE・SWIで急性出血をCTと同等に検出できることがあるが、撮影に20〜45分かかり、救急の初回検査としてはCTが速さと利用しやすさで優先される。MRIはCT陰性後の精査や慢性・微小出血の評価で有用である。",
+      "sourceIds": [
+        "SRC9",
+        "SRC5"
+      ],
+      "topic": "頭部単純CT vs 頭部MRI"
+    },
+    {
+      "points": "CTAは動脈瘤などの血管病変の同定に用いられ、SAH確定後の原因検索や、CT陰性でなお疑いが強い場合の選択肢の一つである。出血そのものの検出は単純CTの役割である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "頭部単純CT vs 頭部CTA"
+    },
+    {
+      "points": "SPECTは脳血流の機能画像で、急性期の出血診断には用いられない。頭部単純CTが形態学的に出血を直接描出するのに対し、SPECTは診断の初回検査として位置づけられていない。",
+      "sourceIds": [
+        "SRC5"
+      ],
+      "topic": "頭部単純CT vs 脳SPECT"
+    },
+    {
+      "points": "脳波検査は非けいれん性てんかん重積状態など機能的な意識障害の原因を評価するが、頭蓋内出血を描出できない。意識障害の原因が出血かてんかんかを見分けるにはCTが先行する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC12"
+      ],
+      "topic": "頭部単純CT vs 脳波検査"
+    },
+    {
+      "points": "腰椎穿刺はCT陰性でなおSAHが疑われる場合の確定・除外に用いるが、意識障害や頭蓋内圧亢進が疑われる患者では先行すると脳ヘルニアの危険があるため、CTによる確認が先である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC11"
+      ],
+      "topic": "頭部単純CT vs 腰椎穿刺（脳脊髄液検査）"
+    },
+    {
+      "points": "血清アルコール値やアンモニア値は中毒性・代謝性意識障害の評価に用いるが、頭蓋内出血を除外できない。構造性病変が疑われる場合は血液検査よりCTが優先される。",
+      "sourceIds": [
+        "SRC12"
+      ],
+      "topic": "頭部単純CT vs 血清アルコール値・血清アンモニア値"
+    },
+    {
+      "points": "6時間以内のCTはSAHに対する感度がほぼ100%で、神経学的に異常のない患者では陰性でSAHを除外できる。6時間超では感度が低下するため、陰性でも腰椎穿刺やCTAによる追加評価が検討される。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4",
+        "SRC3"
+      ],
+      "topic": "発症6時間以内のCT vs 発症6時間超のCT"
+    },
+    {
+      "points": "くも膜下出血は脳底槽・脳溝の高吸収が特徴で、多くは脳動脈瘤破裂による。脳内出血は脳実質内の血腫で、最大の危険因子は高血圧である。どちらも頭部単純CTでまず描出される。",
+      "sourceIds": [
+        "SRC1",
+        "SRC7"
+      ],
+      "topic": "くも膜下出血 vs 脳内出血"
+    },
+    {
+      "points": "片頭痛や緊張型頭痛で神経学的異常がない場合は画像検査は通常不要である。突然発症の激しい頭痛（雷鳴頭痛）ではSAHを疑い、頭部単純CTが通常は適した初回検査となる。",
+      "sourceIds": [
+        "SRC5",
+        "SRC2"
+      ],
+      "topic": "くも膜下出血 vs 片頭痛・緊張型頭痛"
+    },
+    {
+      "points": "外傷性ではNICE NG232の基準（GCS低下、頭蓋骨骨折、けいれん、巣症状、反復嘔吐など）で1時間以内のCTが求められる。非外傷性では雷鳴頭痛や意識障害が契機となり、SAH・脳内出血を疑って緊急CTを行う。",
+      "sourceIds": [
+        "SRC6",
+        "SRC1"
+      ],
+      "topic": "外傷性頭蓋内出血 vs 非外傷性頭蓋内出血"
+    },
+    {
+      "points": "急性期の血液は高吸収で描出されやすいが、数日経つと血液が希釈・吸収されて感度が低下する。亜急性期以降のSAH検出にはMRIや腰椎穿刺の意義が増す。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "急性期のCT vs 亜急性期・慢性期のCT"
+    },
+    {
+      "points": "日本のガイドラインではCTで検出できない場合にMRIのFLAIRやT2*強調像が妥当とされるが、CTで検出できない微量出血はFLAIRでも偽陰性となりうるため、MRIは腰椎穿刺の完全な代用にはならない。",
+      "sourceIds": [
+        "SRC8",
+        "SRC5"
+      ],
+      "topic": "単純CT vs MRI FLAIR・T2*強調像"
+    },
+    {
+      "points": "構造性（出血・腫瘍・梗塞）による意識障害では巣症状や瞳孔異常を伴いやすく、CTが第一選択となる。代謝性・中毒性ではびまん性の機能低下が主体で、血液検査や脳波が評価の中心となるが、構造性病変の除外なしに代謝性と断定はできない。",
+      "sourceIds": [
+        "SRC12",
+        "SRC7"
+      ],
+      "topic": "構造性意識障害 vs 代謝性・中毒性意識障害"
+    }
+  ],
+  "eraConsiderations": [
+    "2011年のPerryらの前向き研究で発症6時間以内のCT感度100%が示され、2019年ACEP臨床ポリシー、2022年NICE NG228、2023年AHA/ASAガイドラインへと6時間ルールが取り込まれた。かつてはCT陰性例には一律に腰椎穿刺を行う教えが一般的だった。",
+    "日本の脳卒中治療ガイドライン2021〔改訂2025〕では、CTで検出できない場合にMRI（FLAIR・T2*強調像）や腰椎穿刺を妥当とする順序が示されている。",
+    "CT装置の世代が感度を左右し、第三世代以上のマルチスライスCTと資格のある放射線科医の読影が6時間ルールの前提とされるようになった。旧世代装置でのデータは感度が低かった。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "2023 Guideline for the Management of Patients With Aneurysmal Subarachnoid Hemorrhage",
+      "url": "https://www.ahajournals.org/doi/10.1161/STR.0000000000000436",
+      "publisher": "American Heart Association / American Stroke Association",
+      "kind": "guideline",
+      "points": "発症6時間以内の高品質な頭部単純CTによるSAH除外、6時間超または新規神経脱落でのCT陰性後の腰椎穿刺、再出血予防処置の24時間以内実施、ニモジピン早期投与、SAHの疫学と死亡率、持続脳波による非けいれん性発作の検出"
+    },
+    {
+      "id": "SRC2",
+      "title": "Clinical Policy: Critical Issues in the Evaluation and Management of Adult Patients Presenting to the Emergency Department With Acute Headache",
+      "url": "https://www.acep.org/siteassets/sites/acep/media/clinical-policies/cp-headache.pdf",
+      "publisher": "American College of Emergency Physicians",
+      "kind": "guideline",
+      "points": "Ottawa SAH Ruleの適用範囲、発症6時間以内の正常な頭部単純CTによるSAH除外（Level B、第三世代以上の装置が前提）、CT陰性後もリスクが残る場合の腰椎穿刺またはCTA（Level C）"
+    },
+    {
+      "id": "SRC3",
+      "title": "Subarachnoid haemorrhage caused by a ruptured aneurysm: diagnosis and management (NG228)",
+      "url": "https://www.nice.org.uk/guidance/ng228",
+      "publisher": "National Institute for Health and Care Excellence",
+      "kind": "guideline",
+      "points": "発症6時間以内の放射線科医報告によるCT陰性では腰椎穿刺をルーチンに行わないこと、6時間超のCT陰性では発症12時間以降の腰椎穿刺を考慮すること"
+    },
+    {
+      "id": "SRC4",
+      "title": "Sensitivity of computed tomography performed within six hours of onset of headache for diagnosis of subarachnoid haemorrhage: prospective cohort study",
+      "url": "https://www.bmj.com/content/343/bmj.d4277",
+      "publisher": "BMJ",
+      "kind": "primary",
+      "points": "発症6時間以内のCT感度100%（121/121例）、全体の感度92.9%、特異度100%、第三世代CTと放射線科医の読影が前提"
+    },
+    {
+      "id": "SRC5",
+      "title": "ACR Appropriateness Criteria: Headache (2022 Update)",
+      "url": "https://www.jacr.org/article/S1546-1440(23)00188-6/fulltext",
+      "publisher": "American College of Radiology",
+      "kind": "guideline",
+      "points": "1時間以内に最大となる突然の激しい頭痛では頭部単純CTが通常は適した初回検査、造影CTは通常は不適切、片頭痛・緊張型頭痛では画像検査は通常不要、6時間以内のCTのSAH陰性的中率の高さ"
+    },
+    {
+      "id": "SRC6",
+      "title": "Head injury: assessment and early management (NG232)",
+      "url": "https://www.nice.org.uk/guidance/ng232",
+      "publisher": "National Institute for Health and Care Excellence",
+      "kind": "guideline",
+      "points": "外傷後の頭部CT適応（GCS12以下、2時間後もGCS15未満、頭蓋骨骨折、けいれん、巣症状、反復嘔吐では1時間以内）と、出血・凝固障害がある場合の8時間以内のCT"
+    },
+    {
+      "id": "SRC7",
+      "title": "2022 Guideline for the Management of Patients With Spontaneous Intracerebral Hemorrhage",
+      "url": "https://www.ahajournals.org/doi/10.1161/STR.0000000000000407",
+      "publisher": "American Heart Association / American Stroke Association",
+      "kind": "guideline",
+      "points": "自然発症性脳内出血の初期評価における頭部CTの位置づけ、高血圧が最大の危険因子であること、血腫による頭蓋内圧亢進と意識障害"
+    },
+    {
+      "id": "SRC8",
+      "title": "脳卒中治療ガイドライン2021〔改訂2025〕",
+      "url": "https://www.jsts.gr.jp/stroke_guidelines/index.html",
+      "publisher": "日本脳卒中学会",
+      "kind": "society",
+      "points": "くも膜下出血の診断における単純CTの第一選択、CTで検出できない場合のMRI（FLAIR・T2*）や腰椎穿刺の妥当性、重症度分類と再出血予防処置"
+    },
+    {
+      "id": "SRC9",
+      "title": "Comparison of MRI and CT for Detection of Acute Intracerebral Hemorrhage",
+      "url": "https://doi.org/10.1001/jama.292.15.1823",
+      "publisher": "JAMA",
+      "kind": "primary",
+      "points": "発症6時間以内の急性脳内出血の検出でGRE MRIはCTと同等の精度を示し、慢性出血の検出ではMRIが優れること"
+    },
+    {
+      "id": "SRC10",
+      "title": "Extra-Axial Hematoma and Trimethoprim-Sulfamethoxazole Induced Aplastic Anemia: The Role of Hematological Diseases in Subdural and Epidural Hemorrhage",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1155/2015/374951",
+      "publisher": "Case Reports in Hematology (Wiley)",
+      "kind": "primary",
+      "points": "再生不良性貧血における頭蓋内出血の合併（最大19.2%）と死因としての頭蓋内出血（最大27.3%）、著明な血小板減少による自然発生の硬膜下・硬膜外血腫"
+    },
+    {
+      "id": "SRC11",
+      "title": "How To Do Lumbar Puncture",
+      "url": "https://www.msdmanuals.com/professional/neurologic-disorders/how-to-do-lumbar-puncture/how-to-do-lumbar-puncture",
+      "publisher": "MSD Manual Professional Version",
+      "kind": "review",
+      "points": "頭蓋内占拠性病変による頭蓋内圧亢進の疑いがある場合の腰椎穿刺の相対禁忌と、腰椎穿刺前のCT・MRIによる確認"
+    },
+    {
+      "id": "SRC12",
+      "title": "Altered Mental Status",
+      "url": "https://www.wikem.org/w/index.php?title=Altered_mental_status&oldid=148102",
+      "publisher": "WikEM",
+      "kind": "review",
+      "points": "意識障害の鑑別（びまん性機能障害と巣性病変）、評価項目としての血清アルコール・アンモニア・頭部CT・脳波、非けいれん性てんかん重積状態の位置づけ"
+    }
+  ],
+  "researchedBy": "Muse survey (wave39)",
+  "researchedAt": "",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

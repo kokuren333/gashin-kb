@@ -1,0 +1,540 @@
+{
+  "conceptId": "epidemiology-bias-and-statistical-tests",
+  "nameJa": "疫学におけるバイアス・交絡と統計検定",
+  "nameEn": "Bias, confounding and statistical tests in epidemiology",
+  "questionIds": [
+    "medical-115-E-017",
+    "medical-118-F-023",
+    "medical-119-C-004"
+  ],
+  "sections": [
+    {
+      "type": "overview",
+      "title": "バイアスと誤差の全体像",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "バイアスは研究の設計・募集・データ収集・解析における系統誤差で、曝露と結果の真の関連の推定を誤らせる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "研究の誤差は偶然誤差と系統誤差に大別される。偶然誤差は精度の問題で、系統誤差は妥当性の問題である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "バイアスは研究の設計段階で検討すべきもので、解析段階で単純に修正できるものではないことが多い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "観察された関連が真の因果関係を反映しているかは、偶然誤差・バイアス・交絡を検討したうえで判断する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "バイアスが大きい研究では、標本サイズを大きくしても推定の誤りは小さくならない。標本サイズの増大が減らすのは偶然誤差である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "selection_bias",
+      "title": "選択バイアス",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "選択バイアスは対象者の選択または保持における系統誤差である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "症例対照研究で入院患者から対照を選ぶと、入院と曝露の関連により選択バイアスが生じうる。これをBerksonバイアスという。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "コホート研究で追跡からの脱落が曝露と結果の両方に関連すると、選択バイアス（脱落バイアス）になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "横断研究で参加者が母集団を代表していない場合、選択バイアスが生じる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "選択バイアスの予防は、対象者の適切な選択や高い追跡率の確保など、設計段階の工夫による。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC9"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "information_bias",
+      "title": "情報バイアス",
+      "statements": [
+        {
+          "id": "C11",
+          "text": "情報バイアスは曝露・疾患・その他の変数の測定や分類の不正確さによる系統誤差で、誤分類バイアスとも呼ばれる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "情報バイアスの具体例として、想起バイアス、測定器の誤較正、観察者バイアス、社会的望ましさによる回答の歪みがある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "想起バイアスは、症例が対照より曝露を詳しく思い出すなど、疾患の有無で想起の正確さが異なる場合に生じる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "非示差的誤分類は比較群で等しく誤りが生じるもので、二値変数では一般に関連を弱める方向に働くことが多い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "示差的誤分類は誤分類の確率が群によって異なり、関連を強める方向にも弱める方向にも歪めうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "情報バイアスは設計段階での対策が中心で、解析段階での対処は難しく、高度な手法を要することが多い。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "confounding",
+      "title": "交絡とその調整",
+      "statements": [
+        {
+          "id": "C17",
+          "text": "交絡は、曝露と結果の両方に関連する第三の変量によって、曝露と結果の関連が歪められる現象である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "交絡因子は、曝露と関連し、曝露とは独立に結果の危険因子であり、曝露から結果への因果経路の途中にない、という3つの条件を満たす。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC6",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "因果経路の途中にある媒介変量は交絡因子ではなく、調整すると真の効果の一部が除かれてしまう。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "設計段階の交絡の調整法は無作為化、制限、マッチングである。無作為化は既知・未知の交絡因子を平均的に均等化する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "解析段階の交絡の調整法は層別化と多変量回帰で、交絡因子が測定されている場合に用いる。層別化ではMantel-Haenszel法による統合推定値を求めることもある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4",
+            "SRC7",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "測定されていない交絡因子や、交絡因子の測定誤差による残余交絡は、調整後も残りうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC9"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "random_error_and_validity",
+      "title": "偶然誤差・精度・妥当性と質問紙調査",
+      "statements": [
+        {
+          "id": "C23",
+          "text": "偶然誤差は偶然による曝露と疾患の見かけの関連で、測定誤差と標本抽出のばらつきの2つの源がある。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "標本サイズを大きくすると偶然誤差は小さくなり、推定の精度が上がって信頼区間は狭くなる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "無作為抽出は代表性の高い標本を得るための方法で、標本サイズが十分に大きければ、偶然による非代表性の可能性も小さくなる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "測定の妥当性は測定したいものを正確に測れているか、信頼性は繰り返し測定で同じ結果が得られるか（再現性）を指す。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "喫煙の定義や質問の妥当性、記名の有無は、測定の妥当性や回答の質に関わる系統的な問題であり、偶然誤差とは区別される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "statistical_tests",
+      "title": "統計検定の選び方",
+      "statements": [
+        {
+          "id": "C28",
+          "text": "検定の選択は、結果変数の測定尺度（連続・カテゴリ・二値・時間）と、研究デザインが対応ありか対応なしかで決まる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "2群の連続変数の平均の比較にはt検定を用い、正規分布を仮定する。対応のある場合は対応のあるt検定、対応のない場合は独立2標本t検定である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "正規分布しない連続変数や順序変数の2群比較には、Mann-WhitneyのU検定（Wilcoxonの順位和検定）を用いる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "カテゴリ変数の割合の比較にはχ2検定を用い、各セルの期待度数が5以上で標本サイズがおおむね60を超えることが前提とされる。期待度数が小さい場合はFisherの正確検定を用いる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "二値の結果に複数の要因を調整するにはロジスティック回帰を用い、オッズ比で関連を表す。連続の結果の調整には重回帰、生存時間の調整にはCox比例ハザードモデルを用いる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "生存時間の比較にはログランク検定を用い、Kaplan-Meier法で生存曲線を描く。Cox比例ハザードモデルはハザード比を推定し、ハザード比が時間によらず一定であるという比例ハザードの仮定を要する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC8"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "バイアスは研究の設計・実施・測定に組み込まれた系統誤差で、解析段階での統計的調整では単純に除去できないことが多い。交絡は曝露と結果の両方に関連する第三の変量による関連の歪みで、測定されていれば設計段階でも解析段階でも調整できる。バイアスは防ぐもの、交絡は調整するものと区別する。",
+      "sourceIds": [
+        "SRC2",
+        "SRC6"
+      ],
+      "topic": "バイアス vs 交絡"
+    },
+    {
+      "points": "選択バイアスは「誰を対象にするか・誰が残るか」の問題で、対象者の選び方や追跡脱落から生じる。情報バイアスは「どう測るか」の問題で、曝露や結果の測定・分類の誤りから生じる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "選択バイアス vs 情報バイアス"
+    },
+    {
+      "points": "交絡は除去すべき歪みで、層別化や多変量回帰で調整し、粗い推定値と調整後推定値を比較して評価する。効果修飾（交互作用）は第三の変量の水準によって曝露の効果自体が異なる現実の現象で、除去するのではなく層別に報告する。",
+      "sourceIds": [
+        "SRC2",
+        "SRC9"
+      ],
+      "topic": "交絡 vs 効果修飾（交互作用）"
+    },
+    {
+      "points": "偶然誤差は偶然による推定のばらつきで、精度の問題であり、標本サイズを大きくすると小さくなる。系統誤差（バイアス）は方向性のあるずれで、妥当性の問題であり、標本サイズを大きくしても小さくならない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC5"
+      ],
+      "topic": "偶然誤差 vs 系統誤差"
+    },
+    {
+      "points": "妥当性は測定したいものを正確に測れているか（正確さ）であり、基準となる標準との比較で評価する。信頼性は繰り返し測定で同じ結果が得られるか（再現性・一貫性）であり、妥当であることと信頼できることは別である。",
+      "sourceIds": [
+        "SRC5"
+      ],
+      "topic": "測定の妥当性 vs 信頼性"
+    },
+    {
+      "points": "非示差的誤分類は比較群で等しく誤りが生じるもので、二値変数では一般に関連を弱める方向（帰無仮説側）に働くことが多い。示差的誤分類は誤分類の確率が群によって異なり、関連を強める方向にも弱める方向にも歪めうるため、より危険である。",
+      "sourceIds": [
+        "SRC2",
+        "SRC9"
+      ],
+      "topic": "非示差的誤分類 vs 示差的誤分類"
+    },
+    {
+      "points": "無作為化は既知・未知の交絡因子を平均的に均等化する最も強力な方法だが、実験的研究でしか使えない。制限は交絡因子の一水準だけを対象に含める方法で、一般化可能性が狭まる。マッチングは症例と対照を交絡因子で揃える方法で、症例対照研究では対応のある解析を要する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC9"
+      ],
+      "topic": "無作為化 vs 制限 vs マッチング"
+    },
+    {
+      "points": "層別化は交絡因子の水準ごとに推定値を求め、Mantel-Haenszel法などで統合する。少数の交絡因子に適し、層が細かくなると各層の人数が減って検出力が落ちる。多変量回帰は多数の交絡因子を同時に調整できるが、モデルの数学的仮定を要する。",
+      "sourceIds": [
+        "SRC4",
+        "SRC9"
+      ],
+      "topic": "層別化 vs 多変量回帰"
+    },
+    {
+      "points": "測定された交絡因子は層別化や多変量回帰で調整できる。残余交絡は交絡因子の測定が不正確なために調整後も残る歪みで、測定されていない交絡因子は観察研究では調整できない。",
+      "sourceIds": [
+        "SRC4",
+        "SRC9"
+      ],
+      "topic": "調整できる交絡 vs 残余交絡・未測定の交絡"
+    },
+    {
+      "points": "t検定は連続変数の平均の比較に用い、正規分布を仮定する。χ2検定はカテゴリ変数の割合の比較に用い、血圧の平均のような連続変数の比較には用いない。検定は結果変数の測定尺度で決まる。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "t検定 vs χ2検定"
+    },
+    {
+      "points": "t検定は正規分布する連続変数の平均の比較に用いる。正規分布しない連続変数や順序変数の2群比較にはMann-WhitneyのU検定（Wilcoxonの順位和検定）を用い、順位に基づくため正規分布を仮定しない。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "t検定 vs Mann-WhitneyのU検定"
+    },
+    {
+      "points": "ロジスティック回帰は二値の結果を扱い、オッズ比で関連を表す。Cox比例ハザードモデルはイベントまでの時間を扱い、ハザード比で関連を表す。どちらも共変量の調整ができる回帰モデルだが、扱う結果変数の型が異なる。",
+      "sourceIds": [
+        "SRC4",
+        "SRC7"
+      ],
+      "topic": "ロジスティック回帰 vs Cox比例ハザードモデル"
+    },
+    {
+      "points": "生存分析はイベントまでの時間と打ち切りを扱い、Kaplan-Meier法で生存曲線を描き、ログランク検定で群間を比較する。追跡期間の異なる集団の単なる死亡割合をχ2検定で比べると、イベントの時期と打ち切りが無視されてしまう。",
+      "sourceIds": [
+        "SRC3",
+        "SRC8"
+      ],
+      "topic": "生存分析 vs 終了時点の割合の比較"
+    },
+    {
+      "points": "標本サイズは偶然誤差の大きさを決め、大きくすれば推定の精度が上がり信頼区間は狭くなる。無作為抽出は標本が母集団を代表するようにする設計上の方法で、選択バイアスを減らす働きがあり、偶然誤差の大きさそのものを決めるのは対象者数である。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "調査対象者数 vs 無作為抽出"
+    },
+    {
+      "points": "交絡因子は曝露と結果の両方に関連し、因果経路の途中にない第三の変量で、調整の対象になる。媒介変量は曝露から結果への因果経路の途中にある変量で、調整すると真の効果の一部が除かれてしまうため、全体の効果を推定するときは調整しない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC9"
+      ],
+      "topic": "交絡因子 vs 媒介変量"
+    }
+  ],
+  "eraConsiderations": [
+    "du Prelら（2010年）の整理では、記述統計・Pearsonのχ2検定・Fisherの正確検定・t検定に習熟すれば医学論文の大部分を解釈できるとされ、検定選択の原則（結果変数の測定尺度と対応の有無）は第115回・第118回・第119回の時点でも変わっていない。",
+    "p値の解釈をめぐっては、2016年の米国統計学会（ASA）の声明以降、p値単独で白黒をつけるのではなく、推定値と信頼区間を併せて解釈する姿勢が強調されるようになった。",
+    "交絡の評価は従来の3条件による判定から、有向非循環グラフ（DAG）による最小十分調整集合の同定や、E-valueによる未測定交絡への感度分析へと発展している。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Epidemiology of Study Design",
+      "url": "https://www.statpearls.com/point-of-care/21207",
+      "publisher": "StatPearls (NCBI Bookshelf)",
+      "kind": "review",
+      "points": "バイアスの定義、選択バイアス・脱落バイアス・想起バイアスの説明、交絡の定義と調整法（マッチング・無作為化・制限・層別化・多変量調整）、無作為化は既知・未知の交絡因子を均等化する"
+    },
+    {
+      "id": "SRC2",
+      "title": "Bias, Confounding, Random Error, & Effect Modification",
+      "url": "https://online.stat.psu.edu/stat507/Lesson08",
+      "publisher": "Penn State, STAT 507 Epidemiological Research Methods",
+      "kind": "reference",
+      "points": "バイアスの定義と2大分類（選択・情報）、バイアスは設計段階で検討し解析では単純に修正できないこと、誤分類の示差的・非示差的の定義、偶然誤差の2つの源と標本サイズによる低減、無作為抽出、交絡因子の3条件、交絡の調整法、p値と信頼区間、ASA声明の引用"
+    },
+    {
+      "id": "SRC3",
+      "title": "Choosing Statistical Tests (du Prel et al., 2010)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2881615/",
+      "publisher": "Dtsch Arztebl Int (PMC)",
+      "kind": "journal",
+      "points": "検定選択の決定的基準は結果変数の測定尺度と対応の有無、t検定は正規分布する連続変数の2群の平均比較、χ2検定の前提（標本サイズおおむね60超、各セルの期待度数5以上）、Fisherの正確検定、Mann-WhitneyのU検定、ログランク検定は生存時間の比較、有意水準5%・検出力80%の慣行"
+    },
+    {
+      "id": "SRC4",
+      "title": "Readers guide to critical appraisal of cohort studies: 3. Analytical strategies to reduce confounding (Normand et al., 2005)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC557157/",
+      "publisher": "BMJ (PMC)",
+      "kind": "journal",
+      "points": "コホート研究における交絡の解析的戦略は回帰と層別化、回帰の種類は従属変数の型で決まる（線形・ロジスティック・比例ハザードなど）、未測定の交絡因子によるバイアスはどちらの手法でも除去できない、層別化は検出力を下げることがある"
+    },
+    {
+      "id": "SRC5",
+      "title": "Sources of variation, its measurement and control",
+      "url": "http://www.healthknowledge.org.uk/public-health-textbook/research-methods/1a-epidemiology/sources-variation-measurement-control",
+      "publisher": "Health Knowledge (UK public health textbook)",
+      "kind": "reference",
+      "points": "測定の妥当性（測りたいものを正確に測る）と信頼性（再現性）の定義、偶然誤差と系統誤差の区別、測定誤差の種類、質問紙・面接・検査値などの測定手段はいずれも系統誤差を受けうること"
+    },
+    {
+      "id": "SRC6",
+      "title": "Principles of Causation",
+      "url": "https://preview.ncbi.nlm.nih.gov/books/NBK606119/",
+      "publisher": "StatPearls (NCBI Bookshelf)",
+      "kind": "review",
+      "points": "構造的バイアスは標本サイズによらず残存する、交絡は無作為化・層別化・回帰・傾向スコアで対処できる、情報バイアスは設計段階での緩和が中心で解析での対処は高度な手法を要する、交絡因子の3条件"
+    },
+    {
+      "id": "SRC7",
+      "title": "Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) Educational Expansion — Methods: Statistical Methods (12)",
+      "url": "https://bookdown.org/melissaksharp/STROBE_eduexpansion/methods-statistical-methods-12.html",
+      "publisher": "STROBE Educational Expansion (bookdown)",
+      "kind": "reference",
+      "points": "交絡の調整は層別化または多変量回帰によること、コホート研究ではCox比例ハザード回帰、症例対照研究ではロジスティック回帰がしばしば選ばれること、残余交絡・無作為抽出誤差・選択バイアス・情報バイアスが残りうること"
+    },
+    {
+      "id": "SRC8",
+      "title": "Log-Rank Test",
+      "url": "https://healtheconomics.wiki/concept/log-rank-test",
+      "publisher": "HealthEconomics.wiki",
+      "kind": "reference",
+      "points": "ログランク検定は2群以上の生存分布の比較で、打ち切りを考慮すること、Kaplan-Meier法は打ち切りを考慮した生存割合の推定、Coxモデルはハザード比の推定に用い、比例ハザードの仮定を要すること"
+    },
+    {
+      "id": "SRC9",
+      "title": "Bias, Confounding, and Effect Modification",
+      "url": "https://hibbertmed.com/lectures/residency/preventive-medicine/02-bias-confounding-and-effect-modification",
+      "publisher": "HibbertMed",
+      "kind": "reference",
+      "points": "非示差的誤分類は一般に関連を帰無仮説側へ弱めること、示差的誤分類はどちら向きにも歪めうること、想起バイアス・観察者バイアス・報告バイアスの説明、Berksonバイアス・健康労働者効果・脱落バイアス・コライダーバイアスの説明、交絡因子の3条件、媒介変量・コライダーの調整回避、残余交絡、効果修飾との区別、DAG"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-19)",
+  "researchedAt": "2026-12-19T01:44:37+09:00",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

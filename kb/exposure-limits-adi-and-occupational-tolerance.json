@@ -1,0 +1,514 @@
+{
+  "conceptId": "exposure-limits-adi-and-occupational-tolerance",
+  "nameJa": "許容濃度と1日摂取許容量",
+  "nameEn": "Occupational Exposure Limits and Acceptable Daily Intake",
+  "questionIds": [
+    "medical-115-C-002",
+    "medical-116-C-019"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "許容濃度と1日摂取許容量の定義",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "許容濃度とは、労働者が1日8時間、週間40時間程度、肉体的に激しくない労働強度で有害物質に曝露される場合に、当該有害物質の平均曝露濃度がこの数値以下であれば、ほとんどすべての労働者に健康上の悪い影響が見られないと判断される濃度である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "許容濃度は日本産業衛生学会が勧告する値であり、法令による規制値ではなく、職場における健康障害を予防するための手引きとして用いられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "許容濃度は、呼吸保護具を装着していない状態で労働者が作業中に吸入する空気中の濃度であり、気中濃度で示される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "許容濃度には時間加重平均としての値のほか、作業中のどの時点でも超えてはならない最大許容濃度がある。最大許容濃度は、短時間で発現する刺激や中枢神経抑制などの生体影響を主とする物質に設定される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "1日摂取許容量（ADI）とは、ヒトがある物質を毎日一生涯にわたって摂取しても健康に悪影響がないと判断される量である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "ADIは体重1kg当たり1日当たりの量（mg/kg体重/日）で示される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "ADIは、食品の生産過程で意図的に使用する物質（食品添加物等）、又は使用した結果食品に含まれる可能性のある物質（残留農薬等）について設定される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "ADIは摂取量の指標であり空気中の濃度ではないため、許容濃度とは対象とする曝露経路が異なる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "用量-反応関係と無毒性量",
+      "statements": [
+        {
+          "id": "C9",
+          "text": "毒性試験では複数の投与量段階で有害影響の有無を調べ、用量を増やすと毒性発現の確率が上がるS字状の用量-反応関係が得られる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "無毒性量（NOAEL）とは、毒性試験において有害影響が認められなかった最大投与量のことである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "ADIは、複数の動物試験から得られた無毒性量のうち最小のものを安全係数で割って算出する。すなわちADI＝NOAEL÷安全係数である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3",
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "安全係数は通常100であり、動物とヒトとの種差10と、ヒトとヒトとの間の個人差10を掛け合わせたものである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "データの質や根拠により、100以外の安全係数が用いられることもある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "無作用量（NOEL）とは、有害か無害かを問わず生物学的な影響を示さなかった最大投与量のことであり、有害影響に着目するNOAELとは区別される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "最小毒性量（LOAEL）とは、毒性学的な有害影響が認められた最小投与量のことであり、NOAELより大きい値となる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "用量-反応曲線で毒性発現確率が50%となる量は、集団の半数に毒性が発現する用量を示す指標であり、ADIの算出には用いない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "閾値のない遺伝毒性発がん物質には、NOAELから安全係数で割るADIの設定がそのまま適用できない場合がある[?]。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "epidemiology",
+      "title": "集団・感受性・曝露評価",
+      "statements": [
+        {
+          "id": "C18",
+          "text": "許容濃度以下の曝露であっても、人の感受性は個人ごとに異なるため、不快感、既存の健康異常の悪化、あるいは職業病の発生を防止できない場合がありうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "許容濃度は安全と危険の明らかな境界を示したものと考えてはならず、許容濃度を超えたことのみを理由に健康障害と判断したり、超えていないことのみを理由に健康障害ではないと判断したりしてはならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "許容濃度の数値を、労働の場以外での環境要因の許容限界値として用いてはならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "ADIは実際の推定一日摂取量と比較してリスクを判定するために用いられ、摂取量がADIを下回るかどうかが評価の要点となる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "許容濃度は、有害物質や労働条件の健康影響に関する知識の増加、情報の蓄積、新しい物質の使用などに応じて改訂・追加されるべきものである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "類似指標との区別と運用",
+      "statements": [
+        {
+          "id": "C23",
+          "text": "管理濃度とは、作業環境測定の結果から単位作業場所の管理区分（第一管理区分から第三管理区分）を決定するための指標であり、労働安全衛生法に基づく作業環境評価基準の別表に定められる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "管理濃度は個々の測定値と直接比べるものではなく、統計的に処理した評価値である第一評価値・第二評価値やB測定値と比べる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "管理濃度は行政的な見地から設定された値であり、個々の労働者の曝露濃度と対比することを前提として設定されている許容濃度とは異なる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "環境基準とは、人の健康を保護し、生活環境を保全する上で維持されることが望ましい基準として政府が環境基本法第16条に基づき定めるものであり、大気・水質・土壌・騒音などの一般環境を対象とする行政上の目標である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "生物学的許容値は、血液や尿など生体試料中の濃度に対する日本産業衛生学会の勧告値であり、気中濃度の許容濃度とは対象が異なる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "ACGIHのTLV-TWAは、8時間労働日・週40時間の時間加重平均濃度として、ほぼすべての労働者が生涯にわたり毎日繰り返し曝露されても有害影響を受けないとされる濃度である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "耐容一日摂取量（TDI）とは、重金属やかび毒など意図的に使用されていないのに食品中に存在・混入する物質について、ヒトが一生涯にわたって毎日摂取し続けても健康への悪影響がないと推定される一日当たりの摂取量のことである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "ADIに基づき、リスク管理機関が食品ごとの残留基準や使用基準を定める。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC11"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "許容濃度は日本産業衛生学会の勧告値で個々の労働者の平均曝露濃度と対比する。管理濃度は労働安全衛生法に基づく作業環境評価基準の値で、統計処理した評価値と対比して単位作業場所の管理区分を決める。",
+      "sourceIds": [
+        "SRC1",
+        "SRC7",
+        "SRC8"
+      ],
+      "topic": "許容濃度 vs 管理濃度"
+    },
+    {
+      "points": "許容濃度は労働者の職業曝露を対象とする学会勧告値。環境基準は政府が環境基本法に基づき定める一般環境の維持目標で、「維持されることが望ましい」濃度という表現は環境基準のものである。",
+      "sourceIds": [
+        "SRC1",
+        "SRC9"
+      ],
+      "topic": "許容濃度 vs 環境基準"
+    },
+    {
+      "points": "許容濃度は作業環境の気中濃度、生物学的許容値は血液・尿など生体試料中の濃度に対する勧告値。同じ学会の勧告でも測る媒体が異なる。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "許容濃度 vs 生物学的許容値"
+    },
+    {
+      "points": "通常の許容濃度は8時間程度の平均曝露濃度に対する値。最大許容濃度は作業中のどの時点でも超えてはならない値で、刺激性など短時間で影響が出る物質に設定される。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "許容濃度 vs 最大許容濃度"
+    },
+    {
+      "points": "両者とも8時間・週40時間の時間加重平均を前提に、ほぼすべての労働者に有害影響がないとされる濃度という考え方は共通する。許容濃度は日本産業衛生学会、TLVは米国産業衛生専門家会議（ACGIH）の勧告値である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5",
+        "SRC6"
+      ],
+      "topic": "許容濃度 vs TLV-TWA（ACGIH）"
+    },
+    {
+      "points": "ADIは食品添加物や残留農薬など意図的に使用される物質に、TDIは重金属やかび毒など意図せず食品に存在・混入する物質に用いられる。算出の考え方（NOAEL÷安全係数）は共通する。",
+      "sourceIds": [
+        "SRC3",
+        "SRC11"
+      ],
+      "topic": "ADI vs TDI"
+    },
+    {
+      "points": "ADIは健康影響に基づく摂取量の目安そのものである。残留基準や使用基準は、ADIを超えないようリスク管理機関が食品ごとに定める規制値である。",
+      "sourceIds": [
+        "SRC11"
+      ],
+      "topic": "ADI vs 残留基準・使用基準"
+    },
+    {
+      "points": "ADIは許容される摂取量の基準値、推定一日摂取量は実際の食事からの摂取量の推定値である。両者を比較してリスクを判定する。",
+      "sourceIds": [
+        "SRC3",
+        "SRC12"
+      ],
+      "topic": "ADI vs 推定一日摂取量"
+    },
+    {
+      "points": "NOAELは有害影響が認められなかった最大投与量、NOELは有害・無害を問わず何らかの生物学的影響が示されなかった最大投与量である。ADIの計算に用いるのはNOAELである。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "NOAEL vs NOEL"
+    },
+    {
+      "points": "NOAELは有害影響が認められなかった最大投与量、LOAELは有害影響が認められた最小投与量である。用量-反応曲線上でNOAELは毒性が立ち上がる直前の閾値側、LOAELは立ち上がった後側に位置する。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "NOAEL vs LOAEL"
+    },
+    {
+      "points": "NOAELは試験で実際に用いた投与量段階の中から決まる値である。BMDLは用量-反応モデルから推定されるベンチマーク用量の信頼下限値であり、NOAELに代わる出発点（POD）として用いられることがある。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "NOAEL vs BMDL"
+    },
+    {
+      "points": "ADIは一生涯にわたる毎日の摂取を前提とした慢性の指標である。ARfDは24時間以内の急性曝露に対する指標であり、対象とする時間枠が異なる。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "ADI vs ARfD（急性参照用量）"
+    },
+    {
+      "points": "動物試験のNOAELからADIを求める場合、種差10×個人差10＝100が通常用いられる。ヒトのデータを用いる場合など、種差を考慮しないときはより小さい係数が用いられることがある。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "安全係数100 vs ヒトデータに基づく場合の安全係数"
+    },
+    {
+      "points": "許容濃度は気中濃度でppmやmg/m3で示され、吸入曝露を対象とする。ADIは摂取量でmg/kg体重/日で示され、経口摂取を対象とする。単位も経路も異なるため混同してはならない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "許容濃度 vs ADI（単位と曝露経路）"
+    },
+    {
+      "points": "閾値のある毒性ではNOAEL÷安全係数でADIを設定できる。閾値のない遺伝毒性発がん物質ではこの方法がそのまま適用できず、生涯リスクに基づく評価が行われる[?]。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "閾値のある毒性 vs 閾値のない遺伝毒性発がん物質"
+    }
+  ],
+  "eraConsiderations": [
+    "日本産業衛生学会の許容濃度等の勧告は毎年更新される。定義は2023年度版と2025年度版で同一であることが確認できたが、物質ごとの数値や発がん性・生殖毒性分類は改訂されうるため、最新の勧告を確認する必要がある。",
+    "ADIの概念は1961年の欧州評議会での導入に始まり、FAO/WHO合同食品添加物専門家会議（JECFA）が国際的な評価を担ってきた。安全係数100が慣例だが、近年はNOAELに代えてBMDLなどモデルに基づく出発点（POD）を用いる評価も広がっている。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "許容濃度等の勧告（2025年度）",
+      "url": "https://www.sanei.or.jp/files/topics/oels/oel_2025.pdf",
+      "publisher": "日本産業衛生学会",
+      "kind": "society",
+      "points": "許容濃度・最大許容濃度・生物学的許容値の定義、許容濃度等の性格および利用上の注意（安全と危険の境界ではないこと、感受性の個人差、毎年の改訂）"
+    },
+    {
+      "id": "SRC2",
+      "title": "用語集検索（リスク評価）",
+      "url": "https://www.fsc.go.jp/yougoshu/kensaku_hyouka.html",
+      "publisher": "内閣府食品安全委員会",
+      "kind": "official",
+      "points": "ADI・TDI・NOAEL・NOEL・LOAEL・LOEL・安全係数・BMDL・ARfDの定義、ADI＝NOAEL等のPOD÷安全係数"
+    },
+    {
+      "id": "SRC3",
+      "title": "「食の安全ダイヤル」に寄せられた質問等Q&A（リスク評価全般）",
+      "url": "https://www.fsc.go.jp/dial/dialqa20170608_2.html",
+      "publisher": "内閣府食品安全委員会",
+      "kind": "official",
+      "points": "ADIの定義（意図的に使用する物質、一生涯毎日摂取しても健康への悪影響がない量、NOAEL÷安全係数100）とTDIとの違い"
+    },
+    {
+      "id": "SRC4",
+      "title": "用語解説：毒性量・濃度",
+      "url": "https://www.prtr.env.go.jp/factsheet/factsheet/data/yougo2/02_03_fc.html",
+      "publisher": "環境省（PRTRインフォメーション広場）",
+      "kind": "official",
+      "points": "NOAEL・NOEL・LOAEL・LOEL・LC50・EC50・NOEC・LOECの定義、NOAEL＜LOAEL・NOEL＜LOELの大小関係"
+    },
+    {
+      "id": "SRC5",
+      "title": "TLV Chemical Substances Introduction",
+      "url": "https://www.acgih.org/science/tlv-bei-guidelines/tlv-chemical-substances-introduction/",
+      "publisher": "American Conference of Governmental Industrial Hygienists (ACGIH)",
+      "kind": "society",
+      "points": "TLVの定義（ほぼすべての労働者が生涯にわたり毎日繰り返し曝露されても有害影響を受けない気中濃度）、TLV-TWA・STEL・Ceilingの区分"
+    },
+    {
+      "id": "SRC6",
+      "title": "Occupational Hygiene - Occupational Exposure Limits",
+      "url": "https://www.ccohs.ca/oshanswers/hsprograms/occ_hygiene/occ_exposure_limits.html",
+      "publisher": "Canadian Centre for Occupational Health and Safety (CCOHS)",
+      "kind": "official",
+      "points": "職業曝露限界値（OEL）の一般的定義、ACGIHのTLV-TWA・STEL・Ceiling・Surface Limitの解説"
+    },
+    {
+      "id": "SRC7",
+      "title": "作業環境評価基準（昭和63年9月1日労働省告示第79号）",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=74088000",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "管理濃度と評価値の比較による第一〜第三管理区分の決定方法、別表の管理濃度一覧"
+    },
+    {
+      "id": "SRC8",
+      "title": "職場のあんぜんサイト：管理濃度［安全衛生キーワード］",
+      "url": "https://anzeninfo.mhlw.go.jp/yougo/yougo12_1.html",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "管理濃度の定義（作業環境管理の良否を判断する際の管理区分決定のための指標、行政的な見地から設定）と許容濃度・TLVとの違い"
+    },
+    {
+      "id": "SRC9",
+      "title": "環境基準",
+      "url": "https://www.env.go.jp/kijun/index.html",
+      "publisher": "環境省",
+      "kind": "official",
+      "points": "環境基準の定義（維持されることが望ましい基準、行政上の政策目標）と環境基本法第16条の条文"
+    },
+    {
+      "id": "SRC10",
+      "title": "Aspartame hazard and risk assessment results released",
+      "url": "https://www.who.int/indonesia/news/detail/14-07-2023-aspartame-hazard-and-risk-assessment-results-released",
+      "publisher": "World Health Organization (WHO)",
+      "kind": "official",
+      "points": "JECFAがアスパルテームのADI 0-40 mg/kg体重を再確認した事例、ADIが体重当たり・1日当たりの量で示されること"
+    },
+    {
+      "id": "SRC11",
+      "title": "用語解説：ばく露・摂取量",
+      "url": "https://www.prtr.env.go.jp/factsheet/factsheet/data/yougo/03_05.html",
+      "publisher": "環境省（PRTRインフォメーション広場）",
+      "kind": "official",
+      "points": "ADIとTDIの定義と使い分け（意図的使用の有無）、ADIに基づく残留基準・使用基準の設定"
+    },
+    {
+      "id": "SRC12",
+      "title": "食品添加物のリスク評価について",
+      "url": "https://www.fsc.go.jp/fsciis/attachedFile/download?retrievalId=kai20090313ik1&fileId=005",
+      "publisher": "内閣府食品安全委員会",
+      "kind": "official",
+      "points": "食品添加物のリスク評価の流れ（NOAELの推定→安全係数の設定→ADIの設定）、ADI＝最小の無毒性量÷安全係数"
+    }
+  ],
+  "researchedBy": "Muse survey (wave40)",
+  "researchedAt": "",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

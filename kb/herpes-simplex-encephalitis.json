@@ -1,0 +1,491 @@
+{
+  "conceptId": "herpes-simplex-encephalitis",
+  "nameJa": "単純ヘルペス脳炎",
+  "nameEn": "Herpes Simplex Encephalitis",
+  "questionIds": [
+    "medical-118-D-041"
+  ],
+  "sections": [
+    {
+      "type": "definition_diagnosis",
+      "title": "定義・診断",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "単純ヘルペス脳炎は単純ヘルペスウイルス1型または2型による脳実質の炎症で、散発性ウイルス性脳炎の最も頻度の高い原因である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "本症例のように発熱・頭痛に続く急性の意識障害・異常行動・見当識障害は、側頭葉・辺縁系の障害を反映する単純ヘルペス脳炎の典型的な発症様式である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "脳炎が疑われたら検査結果を待たずに直ちにアシクロビル静注を開始する。MRIや髄液PCRの結果を待って治療開始を遅らせてはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "診断の確定には髄液HSV PCRによるHSV DNAの検出が中心的であり、感度・特異度ともに高い検査である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "髄液所見は単核球優位のリンパ球性細胞増多、蛋白上昇、糖正常が典型的で、出血性壊死を反映して赤血球やキサントクロミーを伴うことがある[?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "etiology",
+      "title": "病因・疫学",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "成人の単純ヘルペス脳炎の原因は主にHSV-1で、HSV-2は新生児や免疫不全者に多い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "ウイルスは神経節に潜伏感染し、再活性化して上行性に脳へ至り脳炎を発症すると考えられている[?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "世界的な発症率は年間人口100万人あたり2〜4人で、男女差はなく、小児と高齢者に多い二峰性の年齢分布を示す。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "小児ではTLR3–インターフェロン経路の単一遺伝子異常が感受性と関連することが報告されており、先天免疫の関与が示唆されている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical_features",
+      "title": "臨床症状",
+      "statements": [
+        {
+          "id": "C10",
+          "text": "前駆症状として発熱・頭痛・倦怠感などが数日間続き、次いで人格変化・異常行動・記銘力障害・失語などの側頭葉・辺縁系症状が出現する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "発熱、頭痛、意識障害に加え、痙攣発作や失語・片麻痺などの焦点性神経症状を伴うことがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "精神症状が発熱や意識障害に先行することがあり、初発の精神疾患と誤診されやすい。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "口唇周囲の水疱などの皮膚病変を伴わないことが多く、その有無で診断を否定できない[?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "項部硬直などの髄膜刺激症状を伴うことがあるが、髄膜炎と異なり脳実質症状である意識障害・人格変化・焦点性神経症状が主体である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "laboratory_imaging",
+      "title": "診断・検査",
+      "statements": [
+        {
+          "id": "C15",
+          "text": "髄液検査では細胞数・蛋白・糖に加え、全例で髄液HSV PCRを行う。発症72時間以内の初回PCRは偽陰性がありうるため、臨床的に強く疑われる場合はアシクロビルを継続しつつPCRを再検する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "頭部MRIは最も感度の高い画像検査で、側頭葉内側・島・帯状回・眼窩前頭皮質のT2/FLAIR高信号が特徴的で、しばしば片側優位・非対称性である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "頭部CTは早期には正常のことが多く、単純ヘルペス脳炎を除外できない。MRIが施行できない場合に用いる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "脳波は病初期から高頻度に異常を示し、側頭葉の周期性放電がみられることがあり、精神疾患との鑑別や非痙攣性発作の検出に有用である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "頭蓋内圧亢進の徴候がある場合は、腰椎穿刺の前に画像検査を行う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "differential",
+      "title": "鑑別診断",
+      "statements": [
+        {
+          "id": "C20",
+          "text": "細菌性髄膜炎は発熱・頭痛・項部硬直を呈するが、髄液で好中球優位の著明な細胞増多・蛋白高度上昇・糖低下と血清CRP上昇を伴うことが多く、単純ヘルペス脳炎の単核球優位・糖正常の髄液所見とは異なる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "水痘帯状疱疹ウイルス脳炎もアシクロビルが有効なヘルペスウイルス脳炎だが、帯状疱疹の皮疹や小脳症状を伴うことがあり、髄液VZV PCRで鑑別する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "単純ヘルペス脳炎の後に抗NMDA受容体脳炎などの自己免疫性脳炎を発症することがあり、ウイルス再活性化による再発と区別する必要がある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "エンテロウイルスなど他のウイルス性脳炎は通常アシクロビルが無効で、髄液PCRパネルと臨床像で鑑別する。自己免疫性・傍腫瘍性辺縁系脳炎は側頭葉病変が左右対称性のことが多く、単純ヘルペス脳炎の非対称性病変と異なる点が手がかりとなる[?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "severity_prognosis",
+      "title": "治療・管理・重症化",
+      "statements": [
+        {
+          "id": "C24",
+          "text": "成人の確定例にはアシクロビル10 mg/kgを8時間ごとに静脈内投与し、少なくとも14日間、改善しない例や免疫不全例では21〜28日間投与する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "無作為化試験では生検で確定した単純ヘルペス脳炎において、アシクロビル群の死亡率は28%でビダラビン群の54%より低く、6か月後に正常機能へ回復した割合はアシクロビル群38%に対しビダラビン群14%であった。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "治療開始の遅れは予後不良と関連するため、疑った時点で速やかにアシクロビルを開始する。欧州ガイドラインでは来院6時間以内を目標としている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "アシクロビルは腎排泄性で、結晶性腎症を防ぐため十分な輸液と腎機能に応じた用量調節が必要であり、神経毒性にも注意する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "単純ヘルペス脳炎後の自己免疫性脳炎は前向き研究で27%に発症し、全例で神経細胞抗体を認め、通常は発症後3か月以内に出現する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "アシクロビル治療にもかかわらず死亡率は10〜25%程度で、生存者の多くに記憶障害・人格変化などの後遺症が残る。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "細菌性髄膜炎は発熱・頭痛・項部硬直を呈する点は共通するが、髄液では好中球優位の著明な細胞増多・蛋白高度上昇・糖低下を伴い、血清CRPの上昇も目立つ。単純ヘルペス脳炎の髄液は単核球優位の細胞増多で糖は正常のことが多く、本症例のCRP 0.1 mg/dLという低値も細菌性髄膜炎には合いにくい。ただし両者の合併や鑑別の不確実さがある場合は、抗菌薬の経験的投与も併せて検討される。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "単純ヘルペス脳炎 vs 細菌性髄膜炎"
+    },
+    {
+      "points": "水痘帯状疱疹ウイルス脳炎もアシクロビルが有効なヘルペスウイルスによる脳炎だが、帯状疱疹の皮疹や小脳症状を伴うことがあり、確定診断には髄液VZV PCRを用いる。単純ヘルペス脳炎は側頭葉・辺縁系優位の病変と人格変化・異常行動が特徴的で、髄液HSV PCR陽性で確定する。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "単純ヘルペス脳炎 vs 水痘帯状疱疹ウイルス脳炎"
+    },
+    {
+      "points": "抗NMDA受容体脳炎などの自己免疫性脳炎は発熱に続く精神症状・異常行動・痙攣を呈し、初期像が単純ヘルペス脳炎と重なる。単純ヘルペス脳炎の後に自己免疫性脳炎を発症することもあり、両者の鑑別には髄液HSV PCR、髄液・血清中の神経細胞抗体、経過（改善後の再増悪）が用いられる。自己免疫性脳炎には免疫療法が有効で、アシクロビルでは改善しない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC7"
+      ],
+      "topic": "単純ヘルペス脳炎 vs 自己免疫性脳炎（抗NMDA受容体脳炎）"
+    },
+    {
+      "points": "エンテロウイルスなど他のウイルスによる脳炎は発熱・頭痛・意識障害を呈するが、通常アシクロビルは無効であり、治療は対症療法が中心となる。単純ヘルペス脳炎は側頭葉病変と単核球優位の髄液所見、髄液HSV PCR陽性で区別され、疑った時点でアシクロビルを開始する点が大きく異なる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "単純ヘルペス脳炎 vs 他のウイルス性脳炎"
+    },
+    {
+      "points": "HSV-2は成人では再発性髄膜炎の原因となることが多く、髄膜炎症状が主体で脳実質症状は乏しい。単純ヘルペス脳炎は脳実質の炎症が主体で、意識障害・人格変化・焦点性神経症状を伴い、成人では主にHSV-1による。新生児や免疫不全者ではHSV-2による脳炎もみられる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "単純ヘルペス脳炎 vs 単純ヘルペス髄膜炎（HSV-2髄膜炎）"
+    },
+    {
+      "points": "初発の精神疾患は急性の異常行動・人格変化・幻覚妄想を呈し、単純ヘルペス脳炎の精神症状と重なる。脳炎では発熱・頭痛・意識障害・髄液細胞増多・MRIの側頭葉病変・脳波異常を伴う点が異なり、軽度の行動変化で精神疾患か器質性疾患か不明な場合は脳波検査が鑑別に有用とされる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "単純ヘルペス脳炎 vs 初発精神疾患"
+    },
+    {
+      "points": "側頭葉てんかんは発作性の意識障害や異常行動を呈するが、持続する発熱・髄液細胞増多・側頭葉の炎症性MRI変化を伴わない点が単純ヘルペス脳炎と異なる[?]。単純ヘルペス脳炎では痙攣発作を合併しやすく、脳波で側頭葉の周期性放電がみられることがあるため、発作の有無だけでは鑑別できない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "単純ヘルペス脳炎 vs 側頭葉てんかん"
+    },
+    {
+      "points": "成人の単純ヘルペス脳炎の原因は主にHSV-1で、側頭葉・辺縁系に好発する。HSV-2は新生児の脳炎や成人の再発性髄膜炎の原因となることが多く、成人発症の脳実質型脳炎ではHSV-1が優位である。治療は両者ともアシクロビルであり、鑑別は髄液PCRの型別による。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "HSV-1 vs HSV-2"
+    },
+    {
+      "points": "抗菌薬は細菌性髄膜炎・細菌性脳炎に対する治療であり、単純ヘルペス脳炎の原因ウイルスには無効である。本症例の髄液は単核球優位・糖正常・CRP低値でウイルス性脳炎像であり、まず行うべき治療は抗菌薬ではなくアシクロビルである。細菌性髄膜炎を完全に除外できない場合は抗菌薬の併用が検討されるが、単独では本症の治療にならない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "アシクロビル vs 抗菌薬（選択肢a）"
+    },
+    {
+      "points": "自宅安静は単純ヘルペス脳炎の治療にならない。脳炎は致死率の高い神経救急であり、疑った時点で入院のうえ直ちにアシクロビル静注を開始し、髄液検査・MRI・脳波による評価を並行して行う。経過観察のために帰宅させる選択肢は、治療開始の遅れが予後不良と関連するため誤りである。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ],
+      "topic": "アシクロビル vs 自宅安静指示（選択肢b）"
+    },
+    {
+      "points": "ヘパリンは抗凝固薬であり、単純ヘルペス脳炎の治療薬ではない。本症例に脳静脈血栓症や塞栓症を示唆する所見はなく、ヘパリン投与の適応はない。脳炎の原因治療はアシクロビルであり、ヘパリンでウイルス増殖を抑えることはできない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ],
+      "topic": "アシクロビル vs ヘパリン（選択肢c）"
+    },
+    {
+      "points": "ジアゼパムは痙攣発作時の対症薬であり、単純ヘルペス脳炎の原因治療にはならない。本症例には痙攣発作の記載がなく、ジアゼパムをまず投与する根拠はない。痙攣を合併した場合は抗痙攣薬による対症管理を行いつつ、並行してアシクロビルによる原因治療を行う。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "アシクロビル vs ジアゼパム（選択肢d）"
+    },
+    {
+      "points": "髄液HSV PCRは単純ヘルペス脳炎の確定診断の中心的検査であり、脳炎が疑われる全例で行う。血清や髄液のHSV抗体価は補助的な位置づけにとどまり、急性期の確定診断には用いられない[?]。発症72時間以内の初回PCRは偽陰性がありうるため、陰性でも疑いが残る場合はアシクロビルを継続しつつ再検する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "髄液HSV PCR vs 血清・髄液HSV抗体"
+    },
+    {
+      "points": "単純ヘルペス脳炎の再発には、ウイルスの再活性化による再発と、自己免疫性脳炎による再増悪の2つの機序がある。ウイルス再発では髄液HSV PCRが陽性となりアシクロビルが有効だが、自己免疫性脳炎では髄液HSV PCRは陰性で神経細胞抗体が陽性となり、免疫療法が有効である。両者の区別は治療方針を大きく左右するため、再増悪時には髄液PCRと自己抗体の再検が重要である。",
+      "sourceIds": [
+        "SRC3",
+        "SRC7"
+      ],
+      "topic": "ウイルス再発 vs 単純ヘルペス脳炎後自己免疫性脳炎"
+    },
+    {
+      "points": "発症72時間以内の早期の髄液HSV PCR陰性は偽陰性の可能性があり、単独で単純ヘルペス脳炎を否定できない。臨床像・髄液所見・MRIの側頭葉病変が合致する場合はアシクロビルを継続し、数日後にPCRを再検する。アシクロビルを中止できるのは、発症72時間以降のPCR陰性に加え、髄液細胞数正常・MRIに側頭葉異常なし・代替診断の確定など複数の条件がそろった場合に限られる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4",
+        "SRC6"
+      ],
+      "topic": "早期陰性PCR vs 確定陰性PCR"
+    }
+  ],
+  "eraConsiderations": [
+    "日本では日本神経感染症学会・日本神経学会・日本神経治療学会の3学会合同で「単純ヘルペス脳炎診療ガイドライン2017」が作成され、成人ではアシクロビル10 mg/kgを8時間ごと14〜21日間、入院6時間以内の開始が推奨された。2026年には「細菌性髄膜炎・単純ヘルペス脳炎診療ガイドライン2026」へ改訂された[?]。",
+    "2026年のEAN/ESCMIDガイドラインでは、アシクロビルを脳炎の疑い次第速やかに開始すること（理想的には来院6時間以内）が唯一の強い推奨とされ、確定例は最低14日間、改善しない例や免疫不全例では21〜28日間投与するとされた。",
+    "かつて確定診断のゴールドスタンダードは脳生検であったが、現在は髄液HSV PCRが標準であり、脳生検は初期評価では行われない。",
+    "2018年の前向き研究で単純ヘルペス脳炎後の自己免疫性脳炎が27%に認められることが示され、治療後の再増悪時にウイルス再活性化との鑑別が重視されるようになった。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Management of Encephalitis: Clinical Practice Guidelines by the Infectious Diseases Society of America (2008)",
+      "url": "https://academic.oup.com/cid/article/47/3/303/313455",
+      "publisher": "Infectious Diseases Society of America (Clinical Infectious Diseases)",
+      "kind": "guideline",
+      "points": "脳炎が疑われる全例への経験的アシクロビル開始（検査結果を待たない）、髄液HSV PCRを全例で実施、初回PCR陰性でも臨床像が合致すれば3〜7日後に再検、MRIが最も感度の高い画像検査、アシクロビル10 mg/kg静注8時間ごと14〜21日間"
+    },
+    {
+      "id": "SRC2",
+      "title": "Herpes Simplex Encephalitis (StatPearls)",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK557643/",
+      "publisher": "StatPearls Publishing (NCBI Bookshelf)",
+      "kind": "review",
+      "points": "定義（散発性ウイルス性脳炎の最頻原因、HSV-1/HSV-2）、臨床像（発熱・頭痛・人格変化・失語・痙攣）、髄液所見（リンパ球性細胞増多・蛋白上昇・糖正常）、MRIの側頭葉病変、髄液HSV PCRが診断のゴールドスタンダード、アシクロビルの腎用量調節・輸液・腎毒性と神経毒性の監視、HSE後自己免疫性脳炎との鑑別、長期後遺症"
+    },
+    {
+      "id": "SRC3",
+      "title": "Herpes Simplex Encephalitis: an Update (Gnann & Whitley, 2017)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28251511/",
+      "publisher": "Current Infectious Disease Reports (Springer)",
+      "kind": "review",
+      "points": "TLR3–インターフェロン経路の遺伝子異常と感受性、早期アシクロビル開始が最良の転帰に直結すること、再発と自己免疫性抗NMDA受容体脳炎の鑑別、ウイルス増殖と免疫介在性機序の両方が病態に関与すること"
+    },
+    {
+      "id": "SRC4",
+      "title": "Management of suspected viral encephalitis in adults — ABN/BIA National Guidelines (2012)",
+      "url": "https://www.journalofinfection.com/article/S0163-4453(11)00563-9/fulltext",
+      "publisher": "Association of British Neurologists / British Infection Association (Journal of Infection)",
+      "kind": "guideline",
+      "points": "疑い例への即時経験的アシクロビル静注、腰椎穿刺の安全条件と画像先行の適応、髄液HSV・VZV・腸内ウイルスPCR、早期陰性PCRの再検、脳波による精神疾患との鑑別、HSV-2は成人で再発性髄膜炎の原因となること"
+    },
+    {
+      "id": "SRC5",
+      "title": "Vidarabine versus acyclovir therapy in herpes simplex encephalitis (Whitley et al., 1986)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov:443/3001520/",
+      "publisher": "New England Journal of Medicine (PubMed)",
+      "kind": "primary",
+      "points": "生検確定例208例中69例の無作為化試験でアシクロビル群の死亡率28%に対しビダラビン群54%、6か月後の正常機能回復はアシクロビル群38%に対しビダラビン群14%、年齢とGlasgow昏睡スコアが予後を予測すること"
+    },
+    {
+      "id": "SRC6",
+      "title": "Diagnosis and Management of Infectious Encephalitis in Adults: Guidelines From EAN and ESCMID (2026)",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/ene.70647",
+      "publisher": "European Academy of Neurology / European Society of Clinical Microbiology and Infectious Diseases (European Journal of Neurology)",
+      "kind": "guideline",
+      "points": "アシクロビルを疑い次第速やかに開始（理想的には来院6時間以内）が唯一の強い推奨、確定例は最低14日間・改善しない例や免疫不全例では21〜28日間、早期腰椎穿刺と2〜3日後の再検、マルチプレックスPCRのみでHSVを除外しないこと、中止の4条件"
+    },
+    {
+      "id": "SRC7",
+      "title": "Frequency, symptoms, risk factors, and outcomes of autoimmune encephalitis after herpes simplex encephalitis (Armangue et al., 2018)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6128696/",
+      "publisher": "The Lancet Neurology (PubMed Central)",
+      "kind": "primary",
+      "points": "前向き研究51例でHSE後自己免疫性脳炎は27%に発症し全例で神経細胞抗体陽性、通常発症後3か月以内に出現、4歳以上では精神症状が多く小児では舞踏アテトーシスが多いこと、アシクロビル治療下の死亡率10〜25%・日常生活動作への復帰40〜55%、発症率2〜4/100万人/年"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; 2026-12-19)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

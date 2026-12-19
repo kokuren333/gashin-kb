@@ -1,0 +1,416 @@
+{
+  "conceptId": "fundoscopy-for-raised-intracranial-pressure",
+  "nameJa": "頭蓋内圧亢進に対する眼底検査",
+  "nameEn": "Fundoscopy for Raised Intracranial Pressure",
+  "questionIds": [
+    "medical-112-A-030"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "概念",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "眼底検査は、頭蓋内圧亢進に伴う乳頭浮腫（うっ血乳頭）を確認するための、身体診察として実施可能な検査である。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "乳頭浮腫は頭蓋内圧亢進の重要な徴候であり、脳腫瘍、水頭症、髄膜炎、脳静脈洞血栓症など重篤な原因疾患の検索を要する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pathophysiology",
+      "title": "病態生理",
+      "statements": [
+        {
+          "id": "C3",
+          "text": "頭蓋内圧亢進は視神経鞘周囲のくも膜下腔を介して視神経乳頭に伝わり、軸索輸送障害と視神経乳頭腫脹を生じる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "乳頭浮腫が慢性化・進行すると視野障害や不可逆的視力障害を来し得るため、原因検索と早期対応が重要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "小児では頭蓋内圧亢進があっても、年齢、発症期間、開放した大泉門などにより乳頭浮腫を欠くことがあり、眼底所見だけで頭蓋内圧亢進を除外できない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "symptoms",
+      "title": "症候と緊急度",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "小児の進行性頭痛に歩行時のふらつきと反復嘔吐を伴う場合、脳腫瘍や水頭症など頭蓋内病変を疑い、緊急画像検査が必要となり得る。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "12歳未満で、夜間または起床時の頭痛、進行性頭痛、嘔吐、失調、意識レベルの変化などを伴う場合は、眼底検査の実施可否にかかわらず当日中の即時評価へ紹介する。眼底検査は迅速に実施できる場合の補助であり、観察困難または検査待ちによって紹介や神経画像検査を遅らせない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "頭蓋内圧亢進性頭痛では、起床時または臥位で悪化する頭痛、悪心・嘔吐、視覚症状などがみられ得る。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "嘔吐後に一時的に気分が改善して飲食可能となっても、進行性頭痛、早朝頭痛、歩行障害を伴う場合は頭蓋内圧亢進を否定できない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "診断と検査の位置づけ",
+      "statements": [
+        {
+          "id": "C10",
+          "text": "頭痛の診察では、神経学的診察の一環として眼底を確認し、乳頭浮腫の有無を評価することが重要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "乳頭浮腫が疑われる場合、眼底検査は緊急度判断に役立つが、原因疾患の確定には頭部MRIまたはCTなどの神経画像検査が必要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "視神経乳頭の隆起を認めても、視神経乳頭ドルーゼンなどによる偽乳頭浮腫があり得るため、頭蓋内圧亢進に伴う真の乳頭浮腫との鑑別が必要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "眼底が正常または乳頭浮腫を認めない場合でも、小児の脳腫瘍、水頭症その他の頭蓋内圧亢進では偽陰性があり得るため、進行性頭痛、嘔吐、失調などから頭蓋内病変を疑う場合は緊急度を下げない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "視野検査は乳頭浮腫による視機能障害の評価・経過観察に有用であるが、急性の頭蓋内圧亢進を疑う5歳児の初期緊急度判断における第一選択検査ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "小児、特に低年齢児では、正式な自動視野検査を正確に実施できないことがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "脳脊髄液検査・腰椎穿刺は、特発性頭蓋内圧亢進症の診断などで髄液圧・髄液組成を評価する検査である。腰椎穿刺前の神経画像は一律に必須ではないが、占拠性病変の進行リスク、新たな局在神経徴候、異常な瞳孔反応、GCS 9以下または進行性・持続性の意識低下など脳ヘルニアを懸念する所見がある場合は、画像評価と病態の安定化を優先し、危険所見が解消するまで腰椎穿刺を延期する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "髄膜炎を疑って腰椎穿刺または画像評価が必要な場合でも、腰椎穿刺が安全でなく、または実施が抗菌薬投与を臨床的に有意に遅らせるときは、抗菌薬投与を画像・腰椎穿刺の完了まで待たせない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "特発性頭蓋内圧亢進症（IIH）は、Friedmanらの2013年改訂診断基準に基づき、二次性原因を除外したうえで、乳頭浮腫、神経診察（通常は局在神経徴候を欠き、脳神経麻痺を除く）、適切な神経画像、正常な髄液組成、適切に測定された髄液開放圧上昇を組み合わせて診断する。成人の開放圧基準は250 mmH2O以上、小児では鎮静なし・非肥満なら280 mmH2O以上、鎮静または肥満がある場合は250 mmH2O以上とされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "乳頭浮腫を欠く場合でも、Friedmanらの2013年改訂基準で他の要件を満たし外転神経麻痺があればIIHを診断できる経路がある。一方、乳頭浮腫と外転神経麻痺の双方を欠く場合は、空蝶鞍、眼球後極平坦化、視神経鞘拡張・蛇行、横静脈洞狭窄などの典型的画像所見を少なくとも3つ認める場合に限り、IIHを示唆する所見として扱い、確定診断と混同しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "頭蓋内圧亢進を疑う状況で単純頭蓋骨エックス線撮影を行っても、脳腫瘍、水頭症、出血などの頭蓋内病変を十分に評価できないため、CTまたはMRIによる評価が必要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC3",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "title": "対象問題への適用",
+      "statements": [
+        {
+          "id": "C21",
+          "text": "本症例の進行する歩行失調、早朝頭痛、噴射状嘔吐は頭蓋内圧亢進を疑わせるため、眼底検査は選択肢の中で有用なベッドサイド評価である。ただし、12歳未満で嘔吐・失調を伴う頭痛は当日中の即時評価の対象であり、眼底検査を迅速に実施できない場合や観察困難な場合でも、紹介・神経画像評価を遅らせてはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "意識清明であることは頭蓋内圧亢進や頭蓋内占拠性病変を否定しない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "eraConsiderations",
+      "title": "時代考慮",
+      "statements": [
+        {
+          "id": "C23",
+          "text": "対象問題は第112回医師国家試験（2018年）で、公式正答値表ではA030の正答はBとされる。これは試験上の判定を示す資料であり、2018年当時の診療標準そのものを検証する資料ではない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "2018年当時にも、進行性小児頭痛、嘔吐、歩行障害では頭蓋内病変を疑い、眼底検査と神経画像評価を行う考え方が一般的であったが、当時の日本の同時代ガイドライン本文を今回の公開取得範囲で確認できなかったため、当時の標準についてはこの範囲に限定する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC2",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "NICE NG127の現行公開版は、12歳未満で嘔吐または失調を伴う頭痛について当日中の即時評価を勧告し、再発性頭痛では眼底検査を行い、異常時は緊急神経評価へ紹介する。したがって、現在の実臨床では眼底検査を紹介前に行うことは、迅速に可能な場合の補助的位置づけであり、紹介・画像評価を遅らせる条件ではない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "NICE NG240は2024年3月19日公開の細菌性髄膜炎ガイドラインで、腰椎穿刺前の神経画像を一律には求めず、占拠性病変リスクや脳ヘルニアを示唆する所見がある場合に画像評価を行い、抗菌薬投与を不当に遅らせない条件を明記している。旧来の『腰椎穿刺は常に画像後』という一般化は現行勧告と一致しない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "IIHの診断要件はFriedmanらの2013年改訂基準を用いた。2026年12月11日に確認できた公開情報では、この原著基準を置き換える日本語の同等診断基準本文は確認できなかったため、開放圧値、鎮静・肥満条件、乳頭浮腫欠如時の診断経路は同基準の範囲に限定する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "2026年12月11日時点で確認できた日本の主要な公開頭痛ガイドラインは『頭痛の診療ガイドライン2021』であり、これより新しい日本語版の同等ガイドライン本文は今回確認できなかった。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "topic": "脳波",
+      "points": "脳波はてんかん性疾患や発作に関連する症状の評価に用いるが、進行性頭痛・早朝嘔吐・歩行失調から頭蓋内圧亢進を疑う本症例の初期緊急度判断には適さない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ]
+    },
+    {
+      "topic": "視野検査",
+      "points": "視野検査は乳頭浮腫による視野障害の定量化、重症度評価、経過観察に有用である。一方、5歳児の急性期トリアージでは実施可能性と結果の即時性に限界があり、まず眼底検査と神経画像検査を優先する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "脳脊髄液検査・腰椎穿刺",
+      "points": "髄液圧測定や髄液組成検査は診断確定に用いられるが、占拠性病変や脳ヘルニアリスクを示す所見がある場合は画像評価と安定化を優先して延期する。ただし、髄膜炎が疑われる場合は、腰椎穿刺や画像評価のために抗菌薬投与を不当に遅らせない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC6"
+      ]
+    },
+    {
+      "topic": "頭部エックス線撮影",
+      "points": "単純頭蓋骨撮影は脳実質、脳室、出血、腫瘤、水頭症を十分に評価できない。頭蓋内病変が疑われる小児ではCTまたはMRIを用いる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "頭部CT・MRI",
+      "points": "CTまたはMRIは頭蓋内圧亢進の原因検索に必要であり、本症例では紹介先で速やかに実施すべきである。ただし、紹介前のベッドサイドで緊急度を判断する検査としては、迅速に実施できる場合の眼底検査が選択肢となる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC3",
+        "SRC4"
+      ]
+    },
+    {
+      "topic": "偽乳頭浮腫",
+      "points": "視神経乳頭の隆起は視神経乳頭ドルーゼンなどによる偽乳頭浮腫でも生じ得るため、乳頭の隆起だけで頭蓋内圧亢進と確定せず、専門的評価や画像検査との組み合わせで鑑別する。",
+      "sourceIds": [
+        "SRC4",
+        "SRC7"
+      ]
+    }
+  ],
+  "eraConsiderations": [],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "頭痛の診療ガイドライン2021",
+      "url": "https://www.neurology-jp.org/guidelinem/pdf/headache_medical_2021.pdf",
+      "publisher": "日本神経学会・日本頭痛学会等",
+      "kind": "guideline",
+      "points": "乳頭浮腫を含む二次性頭痛のレッドフラッグ、頭蓋内圧亢進性頭痛の診断、視野・眼底検査、早期の原因検索と治療。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Q53：子どもの頭痛に検査は必要でしょうか。",
+      "url": "https://www.childneuro.jp/general/6520/",
+      "publisher": "日本小児神経学会",
+      "kind": "society",
+      "points": "小児の歩行時ふらつき、頭痛と嘔吐の反復、進行性症状ではCT・MRIが必要となる緊急性のある頭痛を疑うこと。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Suspected neurological conditions: recognition and referral (NG127)",
+      "url": "https://www.nice.org.uk/guidance/ng127/resources/suspected-neurological-conditions-recognition-and-referral-pdf-66141663923653",
+      "publisher": "National Institute for Health and Care Excellence (NICE)",
+      "kind": "guideline",
+      "points": "12歳未満の頭痛に嘔吐・失調などを伴う場合の当日中の即時評価、再発性頭痛での眼底検査、異常時の緊急神経評価。"
+    },
+    {
+      "id": "SRC4",
+      "title": "The diagnostic challenge of evaluating papilledema in the pediatric patient",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5525598/",
+      "publisher": "Journal of Neuro-Ophthalmology / PubMed Central",
+      "kind": "review",
+      "points": "小児乳頭浮腫の病態、偽乳頭浮腫との鑑別、眼底検査・視野検査・神経画像検査・腰椎穿刺の位置づけ、低年齢児での視野検査の限界。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Revised diagnostic criteria for the pseudotumor cerebri syndrome in adults and children",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23966248/",
+      "publisher": "Neurology",
+      "kind": "primary",
+      "points": "Friedman、Liu、Digreによる2013年改訂基準。二次性原因の除外、神経診察、神経画像、髄液組成、髄液開放圧、乳頭浮腫欠如時の外転神経麻痺・画像所見による診断経路を提示。DOI:10.1212/WNL.0b013e3182a55f17。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Meningitis (bacterial) and meningococcal disease: recognition, diagnosis and management (NG240)",
+      "url": "https://www.nice.org.uk/guidance/ng240/chapter/Recommendations",
+      "publisher": "National Institute for Health and Care Excellence (NICE)",
+      "kind": "guideline",
+      "points": "腰椎穿刺前の神経画像を一律に行わないこと、占拠性病変・脳ヘルニアを示唆する所見で画像評価と腰椎穿刺延期を行うこと、画像や腰椎穿刺で抗菌薬投与を臨床的に有意に遅らせないこと。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Sensitivity of Papilledema as a Sign of Increased Intracranial Pressure",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10136908/",
+      "publisher": "Children (Basel)",
+      "kind": "primary",
+      "points": "小児39例の後ろ向き研究。頭蓋内圧亢進例の多くで乳頭浮腫を欠き、乳頭浮腫の欠如は頭蓋内圧亢進を否定しないこと、脳腫瘍・水頭症での偽陰性、偽乳頭浮腫との鑑別を報告。DOI:10.3390/children10040723。"
+    },
+    {
+      "id": "SRC8",
+      "title": "第112回医師国家試験正答値表",
+      "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2018/siken01/dl/ishi_seitou.pdf",
+      "publisher": "厚生労働省",
+      "kind": "official",
+      "points": "第112回医師国家試験A030の公式正答がBであることを示す。試験上の判定の出典であり、当時の診療標準を直接示す資料ではない。"
+    }
+  ],
+  "researchedBy": "gpt-5.6-luna (codex exec, ai-server)",
+  "researchedAt": "2026-12-11",
+  "verificationState": "AI調査（公開一次情報を取得・確認済み、人間による十分な検証は未実施）"
+}

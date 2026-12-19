@@ -1,0 +1,490 @@
+{
+  "conceptId": "drug-induced-hyperkalemia",
+  "nameJa": "薬剤性高カリウム血症",
+  "nameEn": "Drug-induced hyperkalemia",
+  "questionIds": [
+    "medical-117-D-026"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・重症度・症状",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "高カリウム血症は血清カリウムが正常上限を超えた状態で、一般に5.0〜5.5 mEq/L超を指し、5.5〜5.9 mEq/Lを軽度、6.0〜6.4 mEq/Lを中等度、6.5 mEq/L以上を重症とする分類が用いられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "血清カリウム6.5 mEq/Lは重症域にあたり、不整脈や心停止など生命を脅かす不整脈のリスクがあり、緊急の対応を要する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "高カリウム血症の症状は全身倦怠感、脱力、しびれ、不整脈などで、非特異的で見逃されやすい。本症例の全身倦怠感も高カリウム血症の症状として矛盾しない。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC2",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "溶血や採血手技、白血球・血小板の著増による偽性高カリウム血症があり、体内のカリウムが上がっていないのに測定値だけが上がることがあるため、説明のつかない高値では再検で確認する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "高カリウム血症の原因は、腎からの排泄低下、カリウムの細胞外へのシフト、過剰摂取の3つの機序に大別される。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "mechanism",
+      "title": "アルドステロンとカリウム排泄の機序",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "アルドステロンは集合管の主細胞で上皮性ナトリウムチャネルとナトリウム・カリウムポンプの働きを高め、ナトリウムの再吸収と引き換えにカリウムを尿中へ分泌させる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "スピロノラクトンは遠位尿細管のアルドステロン依存性ナトリウム・カリウム交換部位に働き、アルドステロン拮抗作用によりナトリウムと水の排泄を促進し、カリウムの排泄を抑制する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "スピロノラクトンの添付文書では、高カリウム血症の患者への投与は禁忌とされ、電解質異常として高カリウム血症が重大な副作用に挙げられ、不整脈、全身倦怠感、脱力などがあらわれることがあるとされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "スピロノラクトンを連用する場合、高カリウム血症などの電解質異常があらわれることがあるため定期的に検査を行うこととされ、腎機能障害患者や高齢者では高カリウム血症があらわれやすいとされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "抗アルドステロン薬はカリウム保持性利尿薬に分類され、カリウムを体内に保持することが特徴的な薬理作用である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "mechanism",
+      "title": "薬剤性高カリウム血症の原因薬",
+      "statements": [
+        {
+          "id": "C11",
+          "text": "ACE阻害薬やARB、アリスキレンはアンジオテンシンIIを減らしてアルドステロンを低下させ、集合管でのカリウム分泌を減らす。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "NSAIDはプロスタグランジン依存性のレニン分泌を抑え、腎血流も低下させることでアルドステロンを減らし、カリウム排泄を低下させる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "ヘパリンはアルドステロンの産生を抑制し、投与開始から数日で高カリウム血症を起こすことがあり、予防用量でもみられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "トリメトプリムやペンタミジンは上皮性ナトリウムチャネルを直接遮断し、アミロリドやトリアムテレンと同様にカリウム分泌を減らす。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "タクロリムスやシクロスポリンなどのカルシニューリン阻害薬は尿細管のアルドステロンへの反応性を低下させてカリウム排泄を妨げ、スピロノラクトンとの併用では相加的に血清カリウムが上昇するおそれがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "β遮断薬、ジゴキシン過量、サクシニルコリン、高張マンニトールなどは、カリウムを細胞外へシフトさせることで血清カリウムを上げる。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "危険因子と本症例の解釈",
+      "statements": [
+        {
+          "id": "C17",
+          "text": "慢性腎臓病、糖尿病、高齢、カリウム上昇薬の併用は高カリウム血症の危険因子であり、原因は加算的に働くため、複数の原因が同時に存在することを前提に系統的に評価する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "軽度から中等度の腎機能障害だけでは高度の高カリウム血症は説明しにくいとされ、腎不全単独に帰す前に隠れたカリウム負荷や薬剤など排泄障害の原因を探す必要がある。本症例ではクレアチニンが1か月前の2.3 mg/dLから2.0 mg/dLへむしろ改善しており、腎機能の悪化だけでは1か月のカリウム急上昇は説明しにくい。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "本症例では血糖220 mg/dLでケトン体は陰性であり、糖尿病性ケトアシドーシスによるインスリン不足と細胞外シフトが主因である可能性は低い [?]。",
+          "riskLevel": "low",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "スピロノラクトンの添付文書では、高齢者では腎機能や肝機能が低下していることが多いため高カリウム血症があらわれやすいとされ、少量から開始するなど慎重な投与が求められる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "高カリウム血症の評価では、原因となりうる薬剤が存在するかどうかを必ず確認し、薬剤を含むすべての潜在的原因を系統的に評価することが求められる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "differential",
+      "title": "他の選択肢の薬剤とカリウム",
+      "statements": [
+        {
+          "id": "C22",
+          "text": "スルホニル尿素薬は血糖によらず膵β細胞からインスリン分泌を促すため、代表的な有害事象は低血糖であり、薬剤性高カリウム血症の原因薬の列挙には含まれない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "DPP-4阻害薬のシタグリプチンの添付文書で5％以上にみられた有害事象は上気道感染、鼻咽頭炎、頭痛であり、インスリン分泌促進薬との併用時に問題になるのは低血糖であって、高カリウム血症ではない。DPP-4阻害薬自体がカリウム排泄を妨げる機序は確認できていない [?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "SGLT2阻害薬は、2型糖尿病で心血管リスクや慢性腎臓病のある49,875例を対象とした6試験のメタ解析で、重症高カリウム血症のリスクを低下させ、ハザード比は0.84であった。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "2型糖尿病の大規模コホートでは、SGLT2阻害薬の開始はDPP-4阻害薬の開始と比べて高カリウム血症の発生率が低く、ハザード比は0.75であった。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "カルシウム拮抗薬のアムロジピンは、11,000例以上の臨床試験で血清カリウム、血糖、トリグリセリド、尿素窒素、クレアチニンに臨床的に意味のある変化を認めなかったとされ、最も多い副作用は頭痛と浮腫である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC8"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "management",
+      "title": "モニタリングと対応",
+      "statements": [
+        {
+          "id": "C27",
+          "text": "KDIGO 2024 CKDガイドラインでは、ACE阻害薬やARBの開始または増量後、2〜4週間以内に血清クレアチニンとカリウムを測定することが求められる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "KDIGO 2024 CKDガイドラインでは、高カリウム血症に対しては原因薬の見直し、食事性カリウム摂取の調整、利尿薬、重炭酸、カリウム結合薬などを検討し、それでもコントロールできない場合にRAAS阻害薬の減量や中止を検討する方針が示されている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "急性期の高カリウム血症では、血清カリウム6.0 mEq/L以上の全例で緊急の12誘導心電図を行い、心電図変化があればカルシウム静注で心膜を安定化させ、6.5 mEq/L以上の重症例ではインスリン・ブドウ糖によるシフトとカリウム結合薬による除去を組み合わせ、1、2、4、6、24時間後にカリウムを再測定する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "KDIGO 2024 CKDガイドラインでは、症候性の低血圧や、治療にもかかわらずコントロールできない高カリウム血症がある場合に、RAAS阻害薬の減量や中止を検討することが示されている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "抗アルドステロン薬はアルドステロン受容体を直接遮断してカリウム分泌を抑えるのに対し、ACE阻害薬やARBはアンジオテンシンIIを減らしてアルドステロン産生を間接的に低下させる。どちらも最終的には集合管でのカリウム分泌が減るが、作用点が異なる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "抗アルドステロン薬 vs ACE阻害薬・ARB"
+    },
+    {
+      "points": "アミロリドやトリアムテレン、トリメトプリムは上皮性ナトリウムチャネルを直接遮断するのに対し、抗アルドステロン薬は受容体を介して間接的に同チャネルの働きを落とす。どちらも管腔の陰性電位が弱まりカリウム分泌が減る点は共通する。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "抗アルドステロン薬 vs ENaC直接遮断薬"
+    },
+    {
+      "points": "薬剤性高カリウム血症の多くは腎からのカリウム排泄低下によるが、β遮断薬、ジゴキシン過量、サクシニルコリンなどはカリウムの細胞外へのシフトで血清カリウムを上げる。機序が違えば中止すべき薬も対処も変わる。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5"
+      ],
+      "topic": "排泄低下 vs 細胞外シフト"
+    },
+    {
+      "points": "軽度から中等度の腎機能障害だけでは高度の高カリウム血症は説明しにくいとされ、腎不全単独に帰す前に隠れたカリウム負荷や薬剤など排泄障害の原因を探す必要がある。本症例でもクレアチニンは1か月前よりむしろ改善している。",
+      "sourceIds": [
+        "SRC4"
+      ],
+      "topic": "薬剤性 vs 腎機能障害単独"
+    },
+    {
+      "points": "SGLT2阻害薬は重症高カリウム血症のリスクを低下させる方向に働くのに対し、抗アルドステロン薬はカリウム排泄を抑えてリスクを上げる。同じ糖尿病・慢性腎臓病の患者に併用されることが多いが、カリウムへの作用は正反対である。",
+      "sourceIds": [
+        "SRC6",
+        "SRC2"
+      ],
+      "topic": "SGLT2阻害薬 vs 抗アルドステロン薬"
+    },
+    {
+      "points": "DPP-4阻害薬を対照とした大規模コホートでは、SGLT2阻害薬のほうが高カリウム血症の発生率が低かった。DPP-4阻害薬がカリウムを上げる薬という意味ではなく、比較対照としての基準リスクが高い側に位置したにすぎない。",
+      "sourceIds": [
+        "SRC3"
+      ],
+      "topic": "DPP-4阻害薬 vs SGLT2阻害薬"
+    },
+    {
+      "points": "スルホニル尿素薬の代表的な有害事象は血糖によらないインスリン分泌による低血糖であり、カリウム排泄を妨げる機序はない。抗アルドステロン薬の代表的な電解質異常は高カリウム血症であり、両者の注意すべき電解質・血糖の方向は異なる。",
+      "sourceIds": [
+        "SRC7",
+        "SRC2"
+      ],
+      "topic": "スルホニル尿素薬 vs 抗アルドステロン薬"
+    },
+    {
+      "points": "カルシウム拮抗薬のアムロジピンは臨床試験で血清カリウムに臨床的に意味のある変化を認めなかったとされ、主な副作用は浮腫や頭痛である。抗アルドステロン薬は添付文書で高カリウム血症が重大な副作用とされており、カリウムへの影響の有無が両者を分ける。",
+      "sourceIds": [
+        "SRC8",
+        "SRC2"
+      ],
+      "topic": "カルシウム拮抗薬 vs 抗アルドステロン薬"
+    },
+    {
+      "points": "軽度の高カリウム血症では原因の見直しと経過観察が中心になることが多いが、血清カリウム6.0 mEq/L以上では緊急の12誘導心電図、6.5 mEq/L以上では重症として心膜安定化とカリウムのシフト・除去が求められる。本症例の6.5 mEq/Lは重症域にあたる。",
+      "sourceIds": [
+        "SRC9"
+      ],
+      "topic": "軽度 vs 重症の高カリウム血症"
+    },
+    {
+      "points": "急性期治療は心膜の安定化、カリウムの細胞内シフト、体外への除去の3段階に分かれる。カルシウムは心筋を守るがカリウム自体は下げず、インスリン・ブドウ糖は一時的にシフトさせるだけで、除去しなければカリウムは戻ってくる。",
+      "sourceIds": [
+        "SRC9",
+        "SRC5"
+      ],
+      "topic": "心膜安定化 vs シフト vs 除去"
+    },
+    {
+      "points": "高カリウム血症が起きても、原因薬をただちに中止するのではなく、食事性カリウムの見直し、利尿薬、重炭酸、カリウム結合薬などでカリウムを下げて治療を継続する方針がガイドラインでは示されている。減量や中止はそれらの対策が不十分な場合に検討される。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "原因薬の中止 vs 継続しつつカリウムを下げる"
+    },
+    {
+      "points": "溶血や採血手技による偽性高カリウム血症では、患者の体内のカリウムは上がっていないため、再検で正常化すれば積極的治療は不要である。真の高カリウム血症では心電図変化を伴うことがあり、再検で確認してから原因検索と治療を進める。",
+      "sourceIds": [
+        "SRC5",
+        "SRC9"
+      ],
+      "topic": "偽性 vs 真性の高カリウム血症"
+    },
+    {
+      "points": "NSAIDやヘパリンはレニンやアルドステロン産生を抑えて間接的にカリウム排泄を減らすのに対し、抗アルドステロン薬は受容体を直接遮断する。いずれも同じ経路に作用するため、併用すると高カリウム血症のリスクは相加的に高まる。",
+      "sourceIds": [
+        "SRC4",
+        "SRC2"
+      ],
+      "topic": "NSAID・ヘパリン vs 抗アルドステロン薬"
+    },
+    {
+      "points": "高カリウム血症は単一の原因で起きるとは限らず、慢性腎臓病、糖尿病、高齢、複数のカリウム上昇薬の併用が重なるとリスクは高まる。本症例も慢性腎臓病と糖尿病と高齢に抗アルドステロン薬が重なった構図であり、原因は加算的に評価すべきである。",
+      "sourceIds": [
+        "SRC4",
+        "SRC3"
+      ],
+      "topic": "単剤 vs 複数薬・危険因子の重なり"
+    }
+  ],
+  "eraConsiderations": [
+    "第117回（2023年）出題時は、KDIGO 2024 CKDガイドラインの前身にあたる考え方と、抗アルドステロン薬の添付文書の記載が高カリウム血症の根拠であり、枠組みは2024年版でも変わっていない。",
+    "SGLT2阻害薬の高カリウム血症リスク低下は2022年のメタ解析と2024年の大規模コホートで示されており、2023年出題時点でも既に報告されていた方向性である。",
+    "急性期の重症度分類と5段階治療は英国腎臓協会2023年ガイドラインで示されたもので、第117回出題当時の標準的な対応と一致する。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease — Top 10 Takeaways for Nephrologists: Management",
+      "url": "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline-Top-10-Takeaways-for-Nephrologists-Management.pdf",
+      "publisher": "KDIGO",
+      "kind": "guideline",
+      "points": "RAAS阻害薬開始・増量後2〜4週以内のクレアチニン・カリウム測定、高カリウム血症時の原因薬見直しと利尿薬・重炭酸・カリウム結合薬、コントロール不良時の減量・中止検討"
+    },
+    {
+      "id": "SRC2",
+      "title": "スピロノラクトン錠「CH」添付文書（2026年9月改訂 第5版）",
+      "url": "https://www.info.pmda.go.jp/go/pdf/450064_2133001F1620_1_09",
+      "publisher": "医薬品医療機器総合機構（PMDA）",
+      "kind": "official",
+      "points": "スピロノラクトンの作用機序（カリウム排泄抑制）、高カリウム血症患者への投与禁忌、重大な副作用としての高カリウム血症、連用時の定期検査、高齢者・腎障害での発現しやすさ、タクロリムス等との併用注意"
+    },
+    {
+      "id": "SRC3",
+      "title": "SGLT-2 inhibitors, GLP-1 receptor agonists, and DPP-4 inhibitors and risk of hyperkalemia among people with type 2 diabetes in clinical practice",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11200155/",
+      "publisher": "BMJ（PMC）",
+      "kind": "primary",
+      "points": "SGLT2阻害薬はDPP-4阻害薬より高カリウム血症発生率が低い（HR 0.75）、GLP-1受容体作動薬もDPP-4阻害薬より低い、2型糖尿病・心不全・CKD・MRA使用者で絶対リスク差が大きい"
+    },
+    {
+      "id": "SRC4",
+      "title": "University of Miami Division of Clinical Pharmacology therapeutic rounds: drug-induced hyperkalemia",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10099101/",
+      "publisher": "American Journal of Therapeutics（PubMed）",
+      "kind": "review",
+      "points": "薬剤性高カリウム血症の2機序（再分布と腎排泄障害）、アルドステロン産生・分泌を妨げる薬剤（NSAID、ACE阻害薬、ARB、ヘパリン、シクロスポリン、タクロリムス）とカリウム利尿作用を遮断する薬剤（カリウム保持性利尿薬、トリメトプリム等）、原因の加算性、軽度〜中等度腎障害単独への帰属の誤り"
+    },
+    {
+      "id": "SRC5",
+      "title": "Hyperkalemia (Nursing)",
+      "url": "https://www.statpearls.com/articlelibrary/nursingarticle/23182",
+      "publisher": "StatPearls",
+      "kind": "review",
+      "points": "高カリウム血症の定義（5.0〜5.5 mEq/L超）、偽性高カリウム血症、3機序（摂取増・シフト・排泄低下）、原因薬（ジゴキシン、カリウム保持性利尿薬、NSAID、ACE阻害薬等）、症状（脱力・疲労・動悸等）"
+    },
+    {
+      "id": "SRC6",
+      "title": "Sodium-Glucose Cotransporter 2 Inhibitors and Risk of Hyperkalemia in People With Type 2 Diabetes: A Meta-Analysis of Individual Participant Data From Randomized, Controlled Trials",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35394821/",
+      "publisher": "Circulation（PubMed）",
+      "kind": "primary",
+      "points": "SGLT2阻害薬は重症高カリウム血症（K 6.0 mmol/L以上）のリスクを低下（HR 0.84、6試験49,875例）、低カリウム血症の増加なし、RAAS阻害薬・利尿薬・MRA併用下でも一貫"
+    },
+    {
+      "id": "SRC7",
+      "title": "SITAGLIPTIN tablets — Full Prescribing Information (DailyMed)",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=cebc8388-c9db-4e27-8d6b-0d9bdc9d766d&type=pdf",
+      "publisher": "DailyMed（米国国立医学図書館）",
+      "kind": "official",
+      "points": "シタグリプチンの主な有害事象（上気道感染、鼻咽頭炎、頭痛）、インスリン分泌促進薬併用時の低血糖リスク増大、高カリウム血症の記載なし"
+    },
+    {
+      "id": "SRC8",
+      "title": "Amlodipine besylate — FDA label (openFDA)",
+      "url": "https://fda.report/FDA-Labels/30c36471-17e6-0d20-e054-00144ff8d46c",
+      "publisher": "U.S. Food and Drug Administration（openFDA label）",
+      "kind": "official",
+      "points": "アムロジピンは11,000例以上の試験で血清カリウムに臨床的に意味のある変化なし、最も多い副作用は頭痛と浮腫、末梢性浮腫が用量依存性"
+    },
+    {
+      "id": "SRC9",
+      "title": "Summary of guideline recommendations for acute management of hyperkalaemia",
+      "url": "https://www.bmj.com/highwire/markup/1126674/expansion?width=1000&height=500&iframe=true&postprocessors=highwire_figures%2Chighwire_math",
+      "publisher": "BMJ",
+      "kind": "review",
+      "points": "UK Kidney Association 2023：K 6.0 mmol/L以上で緊急12誘導心電図、重症K 6.5 mmol/L以上でカルシウム・インスリン-ブドウ糖・サルブタモール・カリウム結合薬、1・2・4・6・24時間後の再測定、KDIGO 2024のRAAS阻害薬の減量・中止方針"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

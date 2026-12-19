@@ -1,0 +1,534 @@
+{
+  "conceptId": "glycosuria-evaluation",
+  "nameJa": "尿糖陽性の評価",
+  "nameEn": "Evaluation of Glycosuria",
+  "questionIds": [
+    "medical-120-C-042"
+  ],
+  "sections": [
+    {
+      "type": "definition_diagnosis",
+      "title": "定義・診断",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "尿糖とは尿中にグルコースが検出される所見であり、通常は25mg/dLを超える場合に病的とされる。正常でも微量のグルコースが尿中に排泄されるが、通常の検査では検出されない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "尿糖が生じる機序は大きく2つに分けられる。血糖値が腎閾値を超えて濾過負荷が再吸収能力を上回る場合と、血糖値は正常でも近位尿細管の再吸収が障害される場合である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "尿糖陽性だけでは糖尿病と診断できない。糖尿病の診断は血糖値またはHbA1cによるものであり、尿糖陽性の患者では空腹時血糖または随時血糖とHbA1cの測定で確認する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "糖尿病の診断基準は、HbA1c6.5%以上、空腹時血糖126mg/dL以上、75g経口ブドウ糖負荷試験の2時間値200mg/dL以上、随時血糖200mg/dL以上かつ典型的な高血糖症状のいずれかである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "明確な高血糖がない場合、糖尿病の診断には確認検査が必要であり、異なる2つの検査の異常、または同じ検査の2回以上の異常で確認する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC6"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "etiology",
+      "title": "病態・原因",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "腎臓は1日に約180gのグルコースを濾過し、そのほとんどを近位尿細管で再吸収する。再吸収の90%以上はSGLT2が担い、残りをSGLT1が担う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "血糖値が上昇すると濾過されるグルコース量が増え、近位尿細管の最大再吸収能力を超えた分が尿中に排泄される。この血糖値の境目が腎閾値であり、正常ではおよそ180mg/dLとされる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "腎閾値には個人差があり、年齢、腎疾患、心不全、慢性高血糖で上昇し、妊娠、甲状腺機能亢進症、発熱、運動で低下することがある。そのため尿糖の程度から血糖値を推定することはできない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "家族性腎性尿糖は、SLC5A2遺伝子の変異によるSGLT2の機能低下で生じる遺伝性の疾患であり、血糖値が正常でも尿糖が持続する。多くは無症状で良性とされ、通常は特別な治療を要しない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "SGLT2阻害薬はSGLT2を選択的に阻害して尿糖を生じさせる薬剤であり、家族性腎性尿糖と似た機序で血糖を低下させる。服薬中の患者では薬剤性の尿糖を鑑別に入れる必要がある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "clinical_features",
+      "title": "症状・身体所見",
+      "statements": [
+        {
+          "id": "C11",
+          "text": "本問の患者は22歳女性で身長147cm、体重42kgであり、BMIは約19.4とやせ型である。若年・非肥満での糖尿病発症では、1型糖尿病やMODYを鑑別に入れる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "MODYは30歳以下での発症、強い家族歴、非肥満、自己抗体陰性が疑う手がかりとなる。確定診断には遺伝子検査が必要であり、家族歴の聴取が出発点となる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9",
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "本問の患者は身体所見に異常がなく、多尿・口渇・体重減少などの高血糖症状の記載もない。無症状の尿糖陽性は健診での偶然の発見として、糖尿病以外の原因も含めて評価する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "22歳の女性では妊娠の可能性をまず確認する必要がある。妊娠では腎閾値の低下による生理的尿糖が生じうるとともに、妊娠糖尿病の可能性もあるためである。本問の尿糖が妊娠に関連するかどうかは、問題文の情報だけでは判断できない[?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC12"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "laboratory_imaging",
+      "title": "検査・画像",
+      "statements": [
+        {
+          "id": "C15",
+          "text": "尿糖陽性の評価の中心は血糖値の測定である。空腹時血糖、随時血糖、HbA1c、必要に応じて75g経口ブドウ糖負荷試験を用いて糖尿病の有無と程度を判定する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "妊娠糖尿病の診断は血液検査による。妊娠糖尿病の検査は通常妊娠24〜28週に行われ、ブドウ糖負荷試験または経口ブドウ糖負荷試験が用いられる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "尿沈渣の確認は尿糖の評価に含まれる。尿沈渣では赤血球・白血球・円柱・結晶などを観察し、糸球体疾患や尿細管障害、尿路感染の手がかりを得る。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "尿沈渣に加えて尿蛋白の有無を確認する。蛋白尿を伴う尿糖では腎疾患やFanconi症候群などの近位尿細管障害を疑い、血液検査でのリン・重炭酸塩・カリウムの評価につなげる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7",
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "市販の尿糖試験紙は半定量的な検査であり、検出できる尿糖濃度には限界がある。腎閾値の個人差もあり、尿糖の結果だけで血糖値の高低や糖尿病の有無を決めることはできない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "differential",
+      "title": "鑑別",
+      "statements": [
+        {
+          "id": "C20",
+          "text": "血糖値が正常で孤立性の尿糖が持続する場合、家族性腎性尿糖を鑑別に入れる。診断には正常な経口ブドウ糖負荷試験、正常なインスリン値やHbA1c、安定した尿糖の確認が含まれる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "Fanconi症候群では、血糖値が正常でも尿糖がみられ、リン酸尿、全般性アミノ酸尿、低リン血症、代謝性アシドーシスを伴う。尿糖のみか、他の溶質の喪失を伴うかが鑑別の要点である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "妊娠中の尿糖は、生理的な腎閾値の低下によるものと妊娠糖尿病によるものがあり、尿糖だけでは区別できない。妊娠の有無の確認と血糖検査による評価が必要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC12"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "多量の炭水化物摂取後の一過性尿糖や、甲状腺機能亢進症・先端巨大症などの高血糖を来す疾患、急性尿細管障害も尿糖の原因となりうる。病歴と血糖値でこれらを検討する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "SGLT2阻害薬の内服、利尿薬などの薬剤、造影剤や検査試薬による偽陽性の可能性も病歴と服薬歴で確認する。本問の服薬歴は問題文に示されていない[?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "treatment",
+      "title": "治療",
+      "statements": [
+        {
+          "id": "C25",
+          "text": "食事療法は糖尿病と診断された後の管理の一環であり、診断が確定していない段階で開始すべきものではない。尿糖陽性の段階でまず行うべきことは診断のための検査である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC11",
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "糖尿病と診断された場合、医学的栄養療法は個別化された食事計画として診断時から開始され、血糖・血圧・脂質の目標達成と体重管理を目的とする。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "妊娠糖尿病と診断された場合、食事計画と身体活動による血糖管理がまず行われ、目標に達しない場合はインスリンなどの薬物療法が検討される。治療の選択は診断の確定後に行う。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "家族性腎性尿糖と診断された場合、通常は特別な治療を要せず、経過観察と一般的な予防医療が中心となる。糖尿病と誤認して治療を開始しないことが重要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "severity_prognosis",
+      "title": "重症度・予後",
+      "statements": [
+        {
+          "id": "C29",
+          "text": "家族性腎性尿糖は一般に良性の経過をとるが、長期的な影響についてはさらなる追跡が必要とされており、糖尿病や腎疾患、心血管疾患の発症との関連は確立していない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "妊娠糖尿病と診断された場合、出産後12週以内に糖尿病の検査を受け、その後も定期的な検査が必要である。尿糖陽性を契機に糖尿病が発見された場合も、診断確定後の定期的な経過観察が重要である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5",
+            "SRC6"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "糖尿病による尿糖は血糖値が腎閾値を超えた結果であり、血糖値やHbA1cの上昇を伴う。腎性尿糖は血糖値が正常にもかかわらず近位尿細管の再吸収障害により尿糖が出現し、家族性腎性尿糖ではSLC5A2遺伝子の変異によるSGLT2の機能低下が原因となる。両者の区別には血糖値の同時測定が不可欠であり、尿糖だけでは区別できない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3",
+        "SRC4"
+      ],
+      "topic": "糖尿病による尿糖 vs 腎性尿糖"
+    },
+    {
+      "points": "1型糖尿病は若年発症、やせ型、自己免疫性の膵β細胞破壊が特徴で、自己抗体陽性やCペプチド低値が手がかりとなる。2型糖尿病はインスリン抵抗性を背景とし、肥満を伴うことが多いが、やせ型でも発症しうる。本問の22歳・BMI約19.4の女性では、年齢と体格だけでは型を決められず、血糖値の確認とともに病型の検討が必要である。",
+      "sourceIds": [
+        "SRC2",
+        "SRC10"
+      ],
+      "topic": "1型糖尿病 vs 2型糖尿病（若年・やせ型の場合）"
+    },
+    {
+      "points": "MODYは単一遺伝子変異による糖尿病で、30歳以下での発症、強い家族歴、非肥満、自己抗体陰性が疑う手がかりとなる。1型糖尿病は自己抗体陽性でインスリン分泌が乏しく、2型糖尿病はインスリン抵抗性が主体である。MODYの確定診断には遺伝子検査が必要であり、家族歴の聴取がその出発点となる。",
+      "sourceIds": [
+        "SRC9",
+        "SRC10"
+      ],
+      "topic": "MODY vs 1型・2型糖尿病"
+    },
+    {
+      "points": "妊娠では腎血流量の増加と腎閾値の低下により、血糖値が正常でも尿糖が出現しうる生理的尿糖がある。一方、妊娠糖尿病は妊娠中に生じる耐糖能異常であり、診断は血液検査による。尿糖陽性だけでは妊娠糖尿病と診断できず、妊娠の有無の確認と血糖検査による評価が必要である。",
+      "sourceIds": [
+        "SRC5",
+        "SRC12"
+      ],
+      "topic": "妊娠中の生理的尿糖 vs 妊娠糖尿病"
+    },
+    {
+      "points": "Fanconi症候群は近位尿細管の全般的な再吸収障害であり、尿糖に加えてリン酸尿、アミノ酸尿、重炭酸塩の喪失、低リン血症や代謝性アシドーシスを伴う。家族性腎性尿糖はグルコースの再吸収のみが選択的に障害された孤立性の尿糖であり、他の溶質の喪失を伴わない。尿沈渣や尿・血液検査で他の所見の有無を確認することが両者の鑑別に役立つ。",
+      "sourceIds": [
+        "SRC3",
+        "SRC8"
+      ],
+      "topic": "Fanconi症候群 vs 家族性腎性尿糖"
+    },
+    {
+      "points": "食後の一過性尿糖は多量の炭水化物摂取後に血糖値が一時的に腎閾値を超えて生じ、再検査で消失しうる。持続性の尿糖は糖尿病や腎性尿糖など基礎疾患を反映することが多い。単回陽性だけでは結論できないため、血糖値とともに再検や経過の確認が重要である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC12"
+      ],
+      "topic": "食後の一過性尿糖 vs 持続性尿糖"
+    },
+    {
+      "points": "SGLT2阻害薬はSGLT2を阻害して意図的に尿糖を生じさせ、血糖降下や体重減少をもたらす薬剤である。薬剤による尿糖は血糖値が正常でも出現し、家族性腎性尿糖と似た機序である。服薬歴の確認なしに尿糖陽性を糖尿病と判断してはならず、服薬歴の聴取が鑑別に必要である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ],
+      "topic": "SGLT2阻害薬による尿糖 vs 病的尿糖"
+    },
+    {
+      "points": "尿糖は尿中のグルコースの有無を示す半定量的な所見であり、血糖値そのものではない。腎閾値には個人差があり、年齢、腎疾患、心不全、慢性高血糖で上昇し、妊娠、甲状腺機能亢進症、発熱で低下することがある。尿糖の程度から血糖値を推定することはできず、診断には血糖値の測定が必須である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "尿糖 vs 血糖値（尿糖検査の限界）"
+    },
+    {
+      "points": "空腹時血糖値はその時点の血糖値を、HbA1cは過去1〜2か月の平均血糖を、75g経口ブドウ糖負荷試験の2時間値は負荷後の耐糖能をそれぞれ反映する。糖尿病の診断基準は空腹時血糖126mg/dL以上、75gOGTT2時間値200mg/dL以上、HbA1c6.5%以上、随時血糖200mg/dL以上かつ典型症状のいずれかであり、明確な高血糖がない場合は確認検査が必要である。",
+      "sourceIds": [
+        "SRC2",
+        "SRC6"
+      ],
+      "topic": "空腹時血糖 vs HbA1c vs OGTT"
+    },
+    {
+      "points": "尿沈渣に赤血球円柱や変形赤血球がみられれば糸球体疾患、白血球円柱がみられれば腎盂腎炎や間質性腎炎が示唆され、尿糖の背景に腎疾患がある可能性が高まる。沈渣に異常がなく孤立性の尿糖のみであれば、家族性腎性尿糖や糖尿病の可能性が相対的に高くなる。尿沈渣は尿糖の原因臓器を絞り込む手がかりとなる。",
+      "sourceIds": [
+        "SRC7",
+        "SRC8"
+      ],
+      "topic": "尿沈渣に異常がある場合 vs 孤立性尿糖"
+    },
+    {
+      "points": "家族歴が陽性であればMODYや家族性腎性尿糖、2型糖尿病の可能性が高まり、遺伝形式や発症年齢の検討につながる。家族歴が陰性でもこれらを除外できず、家族性腎性尿糖では家族歴が確認されない例もあり、MODYでも新規変異がありうる。家族歴は確率を変える情報であり、除外の根拠にはならない。",
+      "sourceIds": [
+        "SRC4",
+        "SRC9",
+        "SRC10"
+      ],
+      "topic": "家族歴陽性 vs 家族歴陰性"
+    },
+    {
+      "points": "食事療法は糖尿病と診断された後の管理の一環であり、個別化された栄養療法として診断時から開始されるものである。診断が確定する前に食事療法を開始することは、診断の根拠となる血糖値を変動させ、病型の判断を妨げるおそれがある。尿糖陽性の段階でまず行うべきことは診断のための検査であり、治療の開始ではない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC11"
+      ],
+      "topic": "診断前の食事療法 vs 診断後の食事療法"
+    },
+    {
+      "points": "尿糖陽性のみで自覚症状がない場合は、健診での偶然の発見として糖尿病、腎性尿糖、妊娠、薬剤性など幅広い鑑別が必要である。多尿、口渇、体重減少などの典型的な高血糖症状を伴えば糖尿病の可能性が高まり、随時血糖200mg/dL以上で診断基準を満たす。症状の有無は診断の進め方と緊急性を変える。",
+      "sourceIds": [
+        "SRC2",
+        "SRC6"
+      ],
+      "topic": "無症状の尿糖陽性 vs 高血糖症状を伴う尿糖陽性"
+    },
+    {
+      "points": "腎性尿糖は近位尿細管のグルコース再吸収の選択的障害であり、腎機能は保たれることが多い。急性尿細管障害や慢性腎疾患では尿糖に加えて血清クレアチニンの上昇、蛋白尿、尿沈渣異常などの所見を伴うことが多い。腎機能と尿沈渣の確認が、孤立性の尿糖と腎疾患に伴う尿糖の区別に役立つ。",
+      "sourceIds": [
+        "SRC4",
+        "SRC7"
+      ],
+      "topic": "腎性尿糖 vs 腎疾患に伴う尿糖"
+    }
+  ],
+  "eraConsiderations": [
+    "第120回（2026年）出題時点では、ADA Standards of Care 2026の診断基準（空腹時血糖126mg/dL以上、HbA1c6.5%以上、75gOGTT2時間値200mg/dL以上）が現行であり、診断には確認検査を要する枠組みが確立していた。",
+    "SGLT2阻害薬の普及により、薬剤性の尿糖は日常診療で身近な鑑別となっており、服薬歴の確認が尿糖評価の必須項目となっている。",
+    "尿糖の定性検査は糖尿病の診断や血糖管理の指標としては用いられず、診断は血糖値とHbA1cによることが確立している。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Physiology, Glycosuria (StatPearls)",
+      "url": "https://www.statpearls.com/point-of-care/22342",
+      "publisher": "StatPearls Publishing",
+      "kind": "review",
+      "points": "尿糖の定義（25mg/dL超で病的）、高血糖と近位尿細管再吸収障害の2大機序、SGLT1/SGLT2/GLUT2、1日約180g濾過・90%以上をSGLT2が再吸収、腎閾値の個人差と変動因子、尿糖試験紙の限界、Fanconi症候群、SGLT2阻害薬、妊娠・食後一過性尿糖、糖尿病確定には空腹時・随時血糖とHbA1c"
+    },
+    {
+      "id": "SRC2",
+      "title": "2. Diagnosis and Classification of Diabetes: Standards of Care in Diabetes—2026 (Diabetes Care 2026;49 Suppl 1:S27-S49)",
+      "url": "https://diabetesjournals.org/care/article-pdf/49/Supplement_1/S27/848854/dc26s002.pdf",
+      "publisher": "American Diabetes Association",
+      "kind": "guideline",
+      "points": "糖尿病診断基準：HbA1c6.5%以上、空腹時血糖126mg/dL以上、75gOGTT2時間値200mg/dL以上、随時血糖200mg/dL以上かつ典型症状。明確な高血糖がない場合は2つの異常結果による確認が必要。糖尿病の分類と診断の枠組み"
+    },
+    {
+      "id": "SRC3",
+      "title": "Familial renal glucosuria and SGLT2: from a Mendelian trait to a therapeutic target (Kidney Int 2010;77:913-919)",
+      "url": "https://www.kidney-international.org/article/S0085-2538(15)54764-9/fulltext",
+      "publisher": "Kidney International",
+      "kind": "review",
+      "points": "家族性腎性尿糖はSLC5A2遺伝子変異によるSGLT2欠損が原因で、高血糖や全般性近位尿細管障害を伴わずに尿糖が生じる。良性の遺伝性疾患で共優性遺伝、重症例では容量喪失やレニン・アンジオテンシン・アルドステロン系の活性化がありうる"
+    },
+    {
+      "id": "SRC4",
+      "title": "Glucosuria Is Not Always Due to Diabetes (Fed Pract 2021;38:92-95)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7953860/",
+      "publisher": "Federal Practitioner (PMC)",
+      "kind": "primary",
+      "points": "家族性腎性尿糖の症例報告。正常血糖（75〜97mg/dL）・HbA1c5.5%で尿糖250〜1000mg/dLが5年間持続し、血尿・蛋白尿・ケトン尿なし。SLC5A2変異が原因とされ、Fanconi症候群・腎疾患・骨髄腫との鑑別過程、腎閾値約180mg/dL、SGLT2阻害薬との機序の類似、通常は治療不要"
+    },
+    {
+      "id": "SRC5",
+      "title": "Gestational Diabetes",
+      "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/gestational/all-content",
+      "publisher": "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)",
+      "kind": "official",
+      "points": "妊娠糖尿病は通常妊娠24〜28週に診断され、診断は血液検査（ブドウ糖負荷試験・OGTT）による。家族歴が危険因子。食事計画と身体活動による管理、目標に達しない場合はインスリンが第一選択。出産後12週以内の糖尿病検査とその後の定期検査"
+    },
+    {
+      "id": "SRC6",
+      "title": "Diabetes Tests & Diagnosis",
+      "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/tests-diagnosis",
+      "publisher": "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)",
+      "kind": "official",
+      "points": "糖尿病の検査と診断。A1C・空腹時血糖・OGTT・随時血糖の基準（糖尿病：A1C6.5%以上、空腹時血糖126mg/dL以上、OGTT2時間値200mg/dL以上、随時血糖200mg/dL以上）。妊娠糖尿病は24〜28週に検査し、OGTTでは2回以上の高値で診断"
+    },
+    {
+      "id": "SRC7",
+      "title": "Approach to the Abnormal Urinalysis",
+      "url": "https://hospitalhandbook.ucsf.edu/02-approach-abnormal-ua/02-approach-abnormal-ua",
+      "publisher": "University of California, San Francisco (Hospital Handbook)",
+      "kind": "official",
+      "points": "異常尿検査へのアプローチ。尿検査と尿沈渣の観察が腎病変の評価に重要。尿糖は血糖値が腎閾値を超えた場合または近位尿細管障害（Fanconi症候群）で出現。円柱・変形赤血球などの沈渣所見と腎疾患の対応、蛋白尿の評価"
+    },
+    {
+      "id": "SRC8",
+      "title": "Fanconi Syndrome (StatPearls)",
+      "url": "https://www.statpearls.com/articlelibrary/viewarticle/21622/",
+      "publisher": "StatPearls Publishing",
+      "kind": "review",
+      "points": "Fanconi症候群は近位尿細管の再吸収障害で、尿糖・リン酸尿・全般性アミノ酸尿・重炭酸塩喪失を来す。診断は尿糖（正常血糖下）・リン酸尿・アミノ酸尿の確認による。血液検査では低リン血症・低カリウム血症・高クロル性代謝性アシドーシス"
+    },
+    {
+      "id": "SRC9",
+      "title": "Approach to the Patient with MODY-Monogenic Diabetes (J Clin Endocrinol Metab 2021;106:237-250)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33034350/",
+      "publisher": "Journal of Clinical Endocrinology & Metabolism (PubMed)",
+      "kind": "review",
+      "points": "MODY（単一遺伝子糖尿病）の診療アプローチ。十分な病歴・身体所見・多世代の家族歴、HbA1c・自己抗体（GAD・IA-2A・ZnT8）の評価が診断に必要。3つ以上の自己抗体陰性がMODYを示唆し、遺伝子検査で確定する"
+    },
+    {
+      "id": "SRC10",
+      "title": "Maturity-Onset Diabetes of the Young (MODY)",
+      "url": "https://my.clevelandclinic.org/health/diseases/mody-diabetes",
+      "publisher": "Cleveland Clinic",
+      "kind": "official",
+      "points": "MODYは単一遺伝子の変化による糖尿病で、30歳以下での発症、強い家族歴、軽度の血糖上昇のみ、健康な体重が疑う手がかり。診断は症状・年齢・家族歴と血糖検査による。自己抗体陰性、Cペプチドは保たれ、遺伝子検査が唯一の確定診断法"
+    },
+    {
+      "id": "SRC11",
+      "title": "Nutrition Therapy Recommendations for the Management of Adults With Diabetes (Diabetes Care 2014;37 Suppl 1:S120-S143)",
+      "url": "https://doi.org/10.2337/dc14-S120",
+      "publisher": "American Diabetes Association",
+      "kind": "guideline",
+      "points": "糖尿病の栄養療法に関するADAの立場表明。栄養療法は糖尿病管理の不可欠な要素であり、診断された人ごとに個別化された食事計画を医療者と共同で作成する。医学的栄養療法は登録栄養士による個別対応が推奨される"
+    },
+    {
+      "id": "SRC12",
+      "title": "Glycosuria",
+      "url": "https://patient.info/doctor/investigations/glycosuria",
+      "publisher": "Patient.info",
+      "kind": "review",
+      "points": "尿糖の原因と評価。腎閾値は通常約10mmol/L。妊娠では腎閾値が低下し、妊娠糖尿病の初発徴候となりうるため見逃してはならない。腎性尿糖はSLC5A2遺伝子変異によるもので、正常血糖で尿糖が生じ、通常は無症状で治療不要。尿糖の診断は空腹時血糖・HbA1c・OGTTによる"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; 2026-12-19)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

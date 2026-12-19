@@ -1,0 +1,547 @@
+{
+  "conceptId": "healthcare-worker-immunization-and-needlestick-exposure",
+  "nameJa": "医療従事者の予防接種と針刺し曝露",
+  "nameEn": "Healthcare Worker Immunization and Needlestick Exposure",
+  "questionIds": [
+    "medical-114-E-045",
+    "medical-116-A-055",
+    "medical-117-B-042"
+  ],
+  "sections": [
+    {
+      "type": "overview",
+      "title": "医療従事者に求められる免疫の全体像",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "医療従事者は、自身が感染症に罹患することと、患者や他の職員への感染源になることの両方を防ぐため、実習や勤務の開始前に免疫を獲得していることが求められる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "米国CDCの予防接種諮問委員会は、医療従事者に推奨するワクチンとして、B型肝炎ワクチン、麻疹・流行性耳下腺炎・風疹ワクチン、水痘ワクチン、破傷風・ジフテリア・百日咳ワクチン、毎年のインフルエンザワクチンを挙げている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "すべての医療従事者が免疫を持つことが必須とされるのは、麻疹、水痘、風疹、流行性耳下腺炎およびB型肝炎である。インフルエンザワクチンは効果が短期間のため毎年流行期前に接種する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "免疫の有無は、ワクチン接種記録と抗体価検査のどちらかで確認する。麻疹・風疹・水痘・流行性耳下腺炎では1歳以降に2回接種した記録があれば免疫ありとみなされ、記録がない場合は抗体価で判定する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C5",
+          "text": "日本環境感染学会の基準では、抗体価の判定基準は外注検査会社の基準値より高めに設定されており、医療従事者の感染防御を目的とした値である。施設によって外注基準値を誤って用いている例があることが調査で指摘されている。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC5"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "hepatitis_b_immunization",
+      "title": "B型肝炎：ワクチンと抗体価",
+      "statements": [
+        {
+          "id": "C6",
+          "text": "血液・体液に曝露する可能性のある医療従事者は、B型肝炎ワクチンを3回接種し、3回目の1〜2か月後に抗HBs抗体を測定する。抗HBs抗体が10mIU/mL以上であれば免疫ありと判定する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "B型肝炎ワクチンの接種間隔の目安は、2回目が1回目から4週間後、3回目が1回目から20〜24週間後である。接種後の抗体価が10mIU/mL未満の場合は追加接種を行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "ワクチン接種歴がなく抗体もない医療従事者には、遺伝子組換えB型肝炎ワクチンの3回シリーズを行う。米国の制度では、血液・体液に触れる業務がある医療従事者にB型肝炎ワクチンを無償で提供することが使用者に義務づけられている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C9",
+          "text": "ワクチンを3回以上接種して抗体陽性になった記録がある者は、針刺し曝露があっても追加の検査や処置は不要である。接種歴と抗体価の記録をすぐ出せる形で残しておくことが、曝露時の対応を左右する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC4",
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "B型肝炎ワクチンの接種が完了していても抗体価の記録がない医療従事者は、曝露時に抗HBs抗体を測定し、結果に応じて対応を決める。抗体価が不明のまま放置することは避ける。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "mmr_varicella",
+      "title": "麻疹・風疹・水痘・流行性耳下腺炎",
+      "statements": [
+        {
+          "id": "C11",
+          "text": "麻疹・流行性耳下腺炎・風疹ワクチンは、1957年以降生まれで免疫の血清学的証拠や接種歴のない医療従事者に2回接種し、間隔は4週間以上あける。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "水痘ワクチンは、血清学的な免疫の証拠、接種歴、医療従事者による水痘または帯状疱疹の既往の診断・確認のいずれもない医療従事者に2回接種し、間隔は4週間以上あける。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "抗体価で判定する場合、日本環境感染学会の基準では、EIA法で麻疹16.0以上、風疹8.0以上、水痘4.0以上、流行性耳下腺炎4.0以上が今すぐの予防接種が不要な基準である。これを下回る場合は1回または2回の追加接種が必要になる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C14",
+          "text": "免疫のない医療従事者が麻疹に曝露した場合、曝露後72時間以内の麻疹ワクチン接種に発症予防効果が期待できるが、接種の有無にかかわらず曝露後5日目から21日目まで就業から除外される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC10"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "免疫のない医療従事者の就業制限は疾患ごとに異なり、風疹では初回曝露後7日目から最終曝露後21日目まで、流行性耳下腺炎では初回曝露後12日目から最終曝露後26日目までが除外期間とされる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10",
+            "SRC11"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "tuberculosis_bcg_igra",
+      "title": "結核とBCG・インターフェロンγ遊離測定法",
+      "statements": [
+        {
+          "id": "C16",
+          "text": "BCGは結核のワクチンだが、米国では結核感染のリスクが低く、成人肺結核への効果が一定せず、ツベルクリン反応に干渉するため、一般には推奨されていない。医療従事者へのBCG接種は、多剤耐性結核の持続的な伝播があるなどごく限られた状況でのみ個別に検討される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "インターフェロンγ遊離測定法は、結核菌特異抗原に対する細胞性免疫応答を全血で測定する検査で、BCG接種歴の影響を受けない。BCG接種者ではツベルクリン反応よりこちらが優先される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "ツベルクリン反応はBCG接種で偽陽性になりうる。BCG接種者のツベルクリン反応の有無や大きさだけでは、結核感染によるものかBCGによるものかを区別できない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C19",
+          "text": "日本ではBCGは乳児期の定期接種であり、成人になってからの追加接種は通常行われない。実習前の結核スクリーニングで提示される抗体検査報告書の結核菌特異的全血インターフェロンγ遊離測定法は、BCG接種の要否を判断する検査ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "needlestick_immediate_response",
+      "title": "針刺し曝露：直後の対応と検査",
+      "statements": [
+        {
+          "id": "C20",
+          "text": "針刺し曝露の直後は、刺した部位を流水と石けんで十分に洗い流す。傷口を絞ったり消毒薬を使ったりしてもリスクがさらに下がる根拠はなく、漂白剤のような刺激の強いものは勧められない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "曝露後は直ちに責任者へ報告し、曝露の時刻・器具・感染源患者の情報を記録する。報告の遅れは曝露後予防の開始を遅らせ、労災の認定にも影響しうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "感染源患者については、できるだけ速やかにHBs抗原、HCV抗体、HIV抗体を検査する。曝露者については、曝露前の感染の有無を確認するため、HBs抗原、HBs抗体、HCV抗体、HIV抗原・抗体をベースラインとして測定する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C23",
+          "text": "針刺し1回あたりの感染リスクは、感染源がHBs抗原陽性の場合のB型肝炎が6〜30%、C型肝炎が約1.8%、HIVが約0.3%とされる。B型肝炎のリスクは感染源のHBe抗原が陽性の場合に最も高く、30%に達しうる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "針刺しで感染が報告されている病原体は20種類以上あるが、職業曝露で問題になる主なウイルスはB型肝炎ウイルス、C型肝炎ウイルス、HIVの3つである。A型肝炎は針刺し曝露後の検査・予防の対象にはならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "hbv_pep",
+      "title": "曝露後予防：B型肝炎",
+      "statements": [
+        {
+          "id": "C25",
+          "text": "B型肝炎ワクチン未接種で抗体陰性の者がHBs抗原陽性の感染源に曝露した場合、抗HBsヒト免疫グロブリンとB型肝炎ワクチンを併用する。これが標準的な曝露後予防である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "抗HBsヒト免疫グロブリンの用量は0.06mL/kgで、筋肉内投与する。できるだけ速やかに、望ましくは24時間以内に投与し、ワクチンとは別の部位に注射する。7日を超えて投与した場合の効果は不明とされる。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "ワクチン接種済みで抗HBs抗体が10mIU/mL以上あることが記録されている者は、HBs抗原陽性源に曝露しても追加の治療は不要である。ワクチン接種済みで抗体価が不明または10mIU/mL未満の者は、抗HBs抗体を測定し、感染源がHBs抗原陽性なら抗HBsヒト免疫グロブリンとワクチンの追加接種を行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC2",
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C28",
+          "text": "感染源のHBs抗原の状態が不明の場合、未接種者にはまずB型肝炎ワクチンシリーズを開始する。抗HBsヒト免疫グロブリンは、感染源が高リスクと判明した場合に検討する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "hcv_hiv_pep",
+      "title": "曝露後対応：C型肝炎とHIV",
+      "statements": [
+        {
+          "id": "C29",
+          "text": "C型肝炎には曝露後に感染を防ぐ薬はなく、免疫グロブリンや抗ウイルス薬の予防投与は推奨されていない。対応は検査による早期発見と、感染が確認された場合の治療への紹介である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "C型肝炎の曝露後フォローでは、曝露者と感染源の検査をできるだけ速やかに、望ましくは48時間以内に行う。感染源がHCV RNA陽性、または抗HCV抗体陽性でHCV RNAの状態が不明、または検査できない場合に曝露者のフォロー検査を行う。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "フォローが必要な曝露者は、曝露後3〜6週にHCV RNA検査を受け、陰性であれば曝露後4〜6か月に抗HCV抗体検査を最後に受ける。4〜6か月時点で抗HCV抗体が陰性であれば、それ以上のフォローは通常不要である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C32",
+          "text": "HIV曝露後予防は、曝露後できるだけ速やかに、遅くとも72時間以内に開始し、28日間継続する。現行の第一選択はビクテグラビル／エムトリシタビン／テノホビル アラフェナミドの単剤1日1回、またはドルテグラビルを中心とするレジメンである。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C33",
+          "text": "C型肝炎の経皮曝露後の感染リスクは、2020年CDC指針では0.2%、粘膜曝露では0%とされており、従来の約1.8%という数値より低く見直されている。HIVの経皮曝露後の感染リスクは約0.3%である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3",
+            "SRC9"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "B型肝炎ワクチン単独では抗体がつくまでに時間がかかり、曝露直後の感染を防げない。HBIGは即効性の受動免疫を与えるが持続は短い。未接種者がHBs抗原陽性源に曝露した場合は両者を併用し、即効性と長期免疫の両方を確保する。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "B型肝炎ワクチン単独 vs HBIG＋ワクチン併用"
+    },
+    {
+      "points": "HBIG単独では長期の免疫は得られず、ワクチン単独では曝露直後の防御が間に合わない。116-A-055の未接種・抗体陰性の医療職には両方の投与が必要で、どちらか一方だけでは不適切である。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "HBIG単独 vs ワクチン単独 vs 併用"
+    },
+    {
+      "points": "核酸アナログ製剤はB型肝炎の治療薬であり、針刺し曝露後の予防としては推奨されていない。曝露後予防の手段はHBIGとワクチンであり、抗ウイルス薬の予防投与という選択肢はない。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "核酸アナログ製剤 vs HBIG・ワクチン（B型肝炎曝露後予防）"
+    },
+    {
+      "points": "C型肝炎には曝露後に感染を防ぐ薬はなく、免疫グロブリンも抗ウイルス薬の予防投与も推奨されていない。B型肝炎にはHBIGとワクチン、HIVには抗レトロウイルス薬による曝露後予防があり、3つのウイルスで対応が全く異なる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ],
+      "topic": "C型肝炎：予防薬なし vs B型肝炎・HIVの予防あり"
+    },
+    {
+      "points": "HIV曝露後予防は曝露後72時間以内の開始が原則で、開始が遅れるほど効果が落ちる。開始後は28日間の全コースを完遂する。72時間を過ぎてからの開始は、通常は推奨されない。",
+      "sourceIds": [
+        "SRC9"
+      ],
+      "topic": "HIV曝露後予防：72時間以内・28日間 vs 遅れての開始"
+    },
+    {
+      "points": "A型肝炎は糞口感染が主で、針刺しによる血液を介した感染は理論上はありうるが報告されていない。B型肝炎・C型肝炎・HIVは血液・体液を介する感染が針刺しの主なリスクであり、曝露後の検査・予防の対象はこの3つである。",
+      "sourceIds": [
+        "SRC2",
+        "SRC8"
+      ],
+      "topic": "A型肝炎 vs B・C型肝炎・HIV（針刺しリスク）"
+    },
+    {
+      "points": "BCGは日本では乳児期の定期接種だが、成人・医療従事者への追加接種は一般には推奨されていない。結核感染の有無を調べる検査はインターフェロンγ遊離測定法であり、BCG接種歴があっても結果に影響しない。",
+      "sourceIds": [
+        "SRC7"
+      ],
+      "topic": "BCG接種 vs インターフェロンγ遊離測定法"
+    },
+    {
+      "points": "ツベルクリン反応はBCG接種歴で偽陽性になりうる。インターフェロンγ遊離測定法はBCGの影響を受けず、BCG接種者ではこちらが優先される検査である。114-E-045の報告書はこのインターフェロンγ遊離測定法の結果である。",
+      "sourceIds": [
+        "SRC7"
+      ],
+      "topic": "ツベルクリン反応 vs インターフェロンγ遊離測定法"
+    },
+    {
+      "points": "麻疹・風疹・水痘・流行性耳下腺炎では、1歳以降の2回接種記録があれば免疫ありとみなされる。記録がない場合は抗体価で判定し、EIA法では麻疹16.0以上、風疹8.0以上、水痘4.0以上、流行性耳下腺炎4.0以上が今すぐの接種不要の基準である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ],
+      "topic": "接種記録2回 vs 抗体価基準"
+    },
+    {
+      "points": "免疫のない医療従事者が麻疹に曝露すると、曝露後5日目から21日目まで就業から除外される。流行性耳下腺炎では12日目から26日目までが除外期間で、疾患ごとに潜伏期に応じた除外期間が定められている。",
+      "sourceIds": [
+        "SRC10",
+        "SRC11"
+      ],
+      "topic": "就業制限：麻疹（5〜21日）vs 流行性耳下腺炎（12〜26日）"
+    },
+    {
+      "points": "麻疹・水痘では曝露後72時間以内のワクチン接種に発症予防効果が期待できる。B型肝炎の曝露後対応はワクチンだけでなくHBIGの併用が中心で、疾患ごとに曝露後予防の手段と時間枠が異なる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC10"
+      ],
+      "topic": "曝露後ワクチン：麻疹・水痘 vs B型肝炎"
+    },
+    {
+      "points": "水痘は水痘・帯状疱疹ウイルスの初感染であり、帯状疱疹は体内に潜伏した同ウイルスの再活性化である。水痘の免疫があることは帯状疱疹の発症を否定せず、逆に20歳の若年者で帯状疱疹の可能性が高いと判断する根拠にもならない。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "帯状疱疹 vs 水痘（初感染と再活性化）"
+    },
+    {
+      "points": "針刺し1回あたりの感染リスクは、B型肝炎が6〜30%と最も高く、C型肝炎は従来約1.8%（2020年CDC指針では経皮曝露0.2%）、HIVは約0.3%である。B型肝炎のリスクは感染源のHBe抗原の有無で大きく変わる。",
+      "sourceIds": [
+        "SRC3",
+        "SRC6"
+      ],
+      "topic": "感染リスク：B型肝炎 vs C型肝炎 vs HIV"
+    },
+    {
+      "points": "針刺し直後は流水と石けんで十分に洗い流すのが基本である。傷口を絞ったり消毒薬を使ったりしてもリスクがさらに下がる根拠はなく、漂白剤のような刺激の強いものは勧められない。",
+      "sourceIds": [
+        "SRC2"
+      ],
+      "topic": "針刺し直後の洗浄：流水と石けん vs 絞る・消毒薬"
+    },
+    {
+      "points": "ワクチン接種済みで抗HBs抗体が10mIU/mL以上あることが記録されている医療従事者は、HBs抗原陽性源に曝露しても追加の検査・処置は不要である。未接種・抗体陰性の者はHBIGとワクチンが必要で、接種歴と抗体価の記録の有無で対応が分かれる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ],
+      "topic": "ワクチン既接種・抗体陽性者 vs 未接種・抗体陰性者"
+    }
+  ],
+  "eraConsiderations": [
+    "日本のB型肝炎ワクチンは2016年10月から乳児の定期接種になった。第114回（2020年）の時点の医学生は定期接種世代ではなく、実習前のB型肝炎ワクチン接種歴の確認が重要だった。現在の学生は乳児期接種済みの世代に入りつつある。",
+    "HIV曝露後予防の推奨レジメンは、2001年のジドブジン中心の2〜3剤から、インテグラーゼ阻害薬中心のレジメンへ変わり、2025年CDC指針ではビクテグラビル／エムトリシタビン／テノホビル アラフェナミドの単剤1日1回が第一選択とされた。72時間以内・28日間の枠組み自体は変わっていない。",
+    "C型肝炎の曝露後対応は、2001年指針の抗体フォロー中心から、2020年CDC指針で曝露後3〜6週のHCV RNA検査と4〜6か月後の抗HCV抗体検査へ変わった。直接作用型抗ウイルス薬による治癒が可能になった時代の指針で、予防投与は推奨されないままである。",
+    "C型肝炎の経皮曝露後の感染リスクは、従来の総説では約1.8%とされてきたが、2020年CDC指針では経皮曝露0.2%、粘膜曝露0%と改められた。リスク評価の数値自体が時代とともに見直されている。",
+    "日本環境感染学会「医療関係者のためのワクチンガイドライン」は2014年の第2版、2020年の第3版を経て、第4版が2025年の病院文書で引用されている。抗体価の判定基準は外注検査会社の基準値より高めに設定されており、医療従事者の感染防御を目的とした基準である。",
+    "結核の検査は、BCG接種者ではツベルクリン反応よりインターフェロンγ遊離測定法が優先されるという整理が2000年代後半から定着した。第114回（2020年）の問題文の報告書がインターフェロンγ遊離測定法であることは、この時代の標準的な実習前スクリーニングを反映している。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Healthcare Personnel Vaccination Recommendations",
+      "url": "https://www.immunize.org/catg.d/p2017.pdf",
+      "publisher": "Immunize.org（Immunization Action Coalition）",
+      "kind": "guideline",
+      "points": "医療従事者への推奨ワクチン（B型肝炎・MMR・水痘・Tdap・毎年のインフルエンザ）、MMR2回・水痘2回・Tdap1回と10年ごとの追加接種、曝露後1〜2か月後の抗HBs抗体測定、ACIP MMWR 2011の要約"
+    },
+    {
+      "id": "SRC2",
+      "title": "Updated U.S. Public Health Service Guidelines for the Management of Occupational Exposures to HBV, HCV, and HIV and Recommendations for Postexposure Prophylaxis (MMWR 2001;50 RR-11)",
+      "url": "http://www.cdc.gov/MMWR/preview/MMWRhtml/rr5011a1.htm",
+      "publisher": "CDC（米国疾病予防管理センター）",
+      "kind": "guideline",
+      "points": "HBV・HCV・HIVの職業曝露管理の統合指針、未接種者のHBIG＋ワクチン併用、HBIG 0.06mL/kg・24時間以内が望ましい・7日を超えると効果不明、抗体陽性者は追加治療不要、HCVに予防薬なし、針刺し直後の流水と石けんによる洗浄、HCV・HIVの曝露後対応"
+    },
+    {
+      "id": "SRC3",
+      "title": "Guidelines for Health Care Personnel Exposed to Hepatitis C Virus",
+      "url": "https://www.cdc.gov/hepatitis-c/hcp/infection-control/index.html",
+      "publisher": "CDC（米国疾病予防管理センター）",
+      "kind": "guideline",
+      "points": "2020年CDC指針のC型肝炎曝露後フォロー、ベースライン検査は48時間以内が望ましい、HCV RNA 3〜6週・抗HCV抗体 4〜6か月、HCVの予防投与は推奨せず、経皮曝露リスク0.2%・粘膜曝露0%"
+    },
+    {
+      "id": "SRC4",
+      "title": "院内感染対策講習会②（5）",
+      "url": "https://www.mhlw.go.jp/content/10800000/001243417.pdf",
+      "publisher": "厚生労働省 院内感染対策講習会資料（日本環境感染学会「医療関係者のためのワクチンガイドライン 第4版」の内容を含む）",
+      "kind": "guideline",
+      "points": "B型肝炎ワクチン3回（0・4週・20〜24週）と3回目1〜2か月後の抗体測定、抗HBs抗体10mIU/mL以上で免疫あり、HBIGはなるべく24時間以内・遅くとも48時間以内、ワクチン歴と抗体価・感染源HBs抗原による曝露時対応表、日本環境感染学会ガイドライン第4版の内容"
+    },
+    {
+      "id": "SRC5",
+      "title": "B-03 B型肝炎および麻疹・風疹・水痘・おたふくかぜにおける抗体検査・ワクチン接種および履歴登録の運用基準",
+      "url": "https://www.hospital.pref.ibaraki.jp/chuo/wp-content/uploads/2025/02/35648686b6cfa75d2d9894a9f933e285.pdf",
+      "publisher": "茨城県立中央病院 感染対策委員会",
+      "kind": "official",
+      "points": "日本環境感染学会基準Ver.4.0の抗体価基準（麻疹EIA 16.0以上、風疹8.0以上、水痘4.0以上、おたふく4.0以上で今すぐの接種不要、抗HBs抗体10mIU/mL以上）、B型肝炎ワクチン3回接種と抗体価確認、実習・勤務開始前の免疫獲得の要求"
+    },
+    {
+      "id": "SRC6",
+      "title": "Risk and Management of Blood-Borne Infections in Health Care Workers",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC88939/",
+      "publisher": "Clinical Microbiology Reviews",
+      "kind": "journal",
+      "points": "針刺し後の感染リスク（HIV 約0.3%、HBV 6〜30%、HCV 約1.8%）、HBVはHBe抗原陽性で最大30%、針刺しで感染が報告された病原体は20種類以上、職業曝露の主なウイルスはHBV・HCV・HIV"
+    },
+    {
+      "id": "SRC7",
+      "title": "BCG Vaccine for Tuberculosis (fact sheet)",
+      "url": "https://cdc.gov/tb/publications/factsheets/prevention/bcg.pdf",
+      "publisher": "CDC（米国疾病予防管理センター）",
+      "kind": "official",
+      "points": "BCGは米国では一般に推奨されず、医療従事者への接種はごく限られた状況でのみ個別検討、BCGはツベルクリン反応を偽陽性にしうる、インターフェロンγ遊離測定法はBCGの影響を受けずBCG接種者に優先される"
+    },
+    {
+      "id": "SRC8",
+      "title": "The A, B, C, D, and E of Viral Hepatitis: Spelling Out the Risks for Healthcare Workers",
+      "url": "https://resolve.cambridge.org/core/services/aop-cambridge-core/content/view/FDD76F5BE5F391F577C068FE889D1B99/S0899823X00087213a.pdf/b_c_d_and_e_of_viral_hepatitis_spelling_out_the_risks_for_healthcare_workers.pdf",
+      "publisher": "Infection Control & Hospital Epidemiology",
+      "kind": "journal",
+      "points": "A型肝炎は糞口感染が主で医療従事者の抗体保有率に過剰はなく、針刺しによる非経口感染は理論上ありうるが報告されていない、院内感染は糞口経路がほとんど"
+    },
+    {
+      "id": "SRC9",
+      "title": "PEP to Prevent HIV Infection",
+      "url": "https://www.hivguidelines.org/guideline/hiv-pep/",
+      "publisher": "New York State Department of Health AIDS Institute（CDC 2025年指針を反映）",
+      "kind": "guideline",
+      "points": "2025年CDC指針のHIV曝露後予防、第一選択はビクテグラビル／エムトリシタビン／テノホビル アラフェナミド単剤1日1回またはドルテグラビル中心レジメン、72時間以内開始・28日間継続、開始は検査結果を待たない"
+    },
+    {
+      "id": "SRC10",
+      "title": "Managing Measles Exposures in Healthcare Workers",
+      "url": "https://www.health.mn.gov/diseases/measles/hcp/control.html",
+      "publisher": "Minnesota Department of Health",
+      "kind": "official",
+      "points": "免疫のない医療従事者の麻疹曝露後対応、曝露後72時間以内のMMRワクチン、曝露後5〜21日の就業除外、免疫グロブリンは6日以内、麻疹患者への対応ではN95マスク"
+    },
+    {
+      "id": "SRC11",
+      "title": "CDC updates guidelines for measles, rubella vaccines",
+      "url": "https://www.clinician.com/articles/55386-cdc-updates-guidelines-for-measles-rubella-vaccines",
+      "publisher": "Clinician.com（CDC勧告の解説）",
+      "kind": "journal",
+      "points": "免疫のない医療従事者の就業除外期間、麻疹は曝露後5〜21日、風疹は7〜21日、流行性耳下腺炎は12〜26日、発症者は発疹出現後4日（麻疹）・症状出現後9日（おたふく）まで除外、ACIP MMWR 1998 RR-8に基づく"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research; interim 2026-12-19)",
+  "researchedAt": "2026-12-19T01:44:09+09:00",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}

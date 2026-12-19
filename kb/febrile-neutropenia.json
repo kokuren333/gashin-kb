@@ -1,0 +1,516 @@
+{
+  "conceptId": "febrile-neutropenia",
+  "nameJa": "発熱性好中球減少症",
+  "nameEn": "Febrile neutropenia",
+  "questionIds": [
+    "medical-117-F-037"
+  ],
+  "sections": [
+    {
+      "type": "definition",
+      "title": "定義・概念",
+      "statements": [
+        {
+          "id": "C1",
+          "text": "発熱性好中球減少症は、口腔内温度の単回測定38.3℃以上、または38.0℃以上が1時間持続する発熱と、絶対好中球数500/µL未満、または48時間以内に500/µL未満へ低下すると予測される好中球減少が同時に存在する状態と定義される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C2",
+          "text": "絶対好中球数は白血球数に好中球（分葉核球と桿状核球）の割合を掛けて算出する。本症例では白血球500/µLに好中球1%を掛けると絶対好中球数は5/µLとなる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C3",
+          "text": "重度好中球減少は絶対好中球数500/µL未満、深在性好中球減少は100/µL未満、無顆粒球症は200/µL未満とされる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C4",
+          "text": "発熱性好中球減少症はがん化学療法の最も一般的な生命を脅かす合併症の一つであり、腫瘍学的緊急事態とされる。好中球減少時には炎症反応が減弱するため、発熱が重症感染症の唯一の徴候であることがある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2",
+            "SRC10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "リスク層別化・高リスク",
+      "statements": [
+        {
+          "id": "C5",
+          "text": "高リスクは、7日を超える遷延性かつ絶対好中球数100/µL以下の深在性好中球減少が予測される場合、または血行動態不安定、肺炎、重症粘膜炎、新規の腹痛・神経症状、カテーテル感染などの合併症を伴う場合とされる。急性白血病の寛解導入療法は高リスクの典型例である。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C6",
+          "text": "MASCCスコアは発熱性好中球減少症の合併症リスクを評価する指標で、21点以上が低リスク、21点未満が高リスクとされる。低リスクの患者でも、臨床判断と物流面の条件を満たす場合にのみ外来管理が検討される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C7",
+          "text": "抗菌薬および抗真菌薬の予防投与は、絶対好中球数100/µL未満が7日を超えると予測される患者に推奨される。急性白血病の寛解導入療法後の患者はこの予防投与の対象となることが多い。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C8",
+          "text": "本症例は急性骨髄性白血病の寛解導入療法開始後18日目で、絶対好中球数5/µLの深在性好中球減少を伴う発熱であり、高リスクの発熱性好中球減少症に該当する。体温38.2℃は単回測定の38.3℃には届かないが、38.0℃以上が1時間持続すれば定義上の発熱を満たす。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "mechanism",
+      "title": "微生物学：Pseudomonas aeruginosa",
+      "statements": [
+        {
+          "id": "C9",
+          "text": "Pseudomonas aeruginosaはグラム陰性、好気性、芽胞を形成しない桿菌で、免疫不全宿主における多様な感染症の原因となる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C10",
+          "text": "緑膿菌は土壌や淡水などの環境中に広く存在し、病院内のシンク・排水口・呼吸器関連機器などの湿った環境からも分離される。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C11",
+          "text": "緑膿菌は発熱性好中球減少症患者におけるグラム陰性菌血症の原因菌として3番目に多いが、菌血症の死亡率は高く、小児血液腫瘍患者の研究では30日死亡率38.9%と報告されている。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC5"
+          ]
+        },
+        {
+          "id": "C12",
+          "text": "緑膿菌は内因性耐性機構、排出ポンプ、抗菌薬不活化酵素、バイオフィルム形成など多様な耐性機序をもち、治療中にさらに耐性を獲得しうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        },
+        {
+          "id": "C13",
+          "text": "緑膿菌による好中球減少患者の皮膚病変として壊疽性膿皮症（ecthyma gangrenosum）が知られ、紫黒色の壊死性皮疹を呈する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC4"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "management",
+      "title": "経験的抗菌薬治療",
+      "statements": [
+        {
+          "id": "C14",
+          "text": "高リスク患者には入院のうえ、抗緑膿菌性β-ラクタム単剤（セフェピム、ピペラシリン・タゾバクタム、メロペネムまたはイミペネム・シラスタチン）による静注経験的治療が推奨される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C15",
+          "text": "発熱性好中球減少症の患者には、トリアージから1時間以内に経験的抗菌薬の初回投与を行うことが推奨される。血液培養の採取を抗菌薬投与のために遅らせてはならない。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C16",
+          "text": "バンコマイシンは標準治療の一部としてルーチンに追加することは推奨されない。血行動態不安定、カテーテル感染、皮膚軟部組織感染、肺炎、MRSA保菌などの場合に限って追加が検討される。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C17",
+          "text": "低リスク患者の外来経験的治療には、経口フルオロキノロンとアモキシシリン・クラブラン酸の併用が推奨される。ただし発熱前にフルオロキノロンの予防投与を受けていた場合は、この経口レジメンを用いてはならない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC3"
+          ]
+        },
+        {
+          "id": "C18",
+          "text": "ペニシリン即時型過敏症の既往がある患者では、シプロフロキサシンとクリンダマイシンの併用、またはアズトレオナムとバンコマイシンの併用が代替レジメンとして用いられる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "評価・検査・経過",
+      "statements": [
+        {
+          "id": "C19",
+          "text": "発熱性好中球減少症の評価では、少なくとも2セットの血液培養を採取する。中心静脈カテーテルがある場合は各ルーメンから1セットずつと末梢から1セット、カテーテルがない場合は別々の静脈穿刺から2セット採取する。",
+          "riskLevel": "high",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C20",
+          "text": "好中球減少期間中は直腸温の測定と直腸診を避ける。腸内細菌が周囲の粘膜や軟部組織に侵入するおそれがあるためである。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C21",
+          "text": "菌血症が認められるのは発熱性好中球減少症の全患者の10〜25%程度で、多くは遷延性または深在性の好中球減少に伴って発生する。感染巣や原因菌が同定されない場合は不明熱として扱われる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C22",
+          "text": "呼吸器症状がある場合は胸部X線が適応となり、尿検査・喀痰培養・便培養などは症状に応じて行う。発熱が4〜7日間持続する場合は、経験的抗真菌療法の検討を含めて再評価する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "diagnosis",
+      "title": "鑑別：誤答肢の微生物",
+      "statements": [
+        {
+          "id": "C23",
+          "text": "Clostridium perfringensはグラム陽性嫌気性芽胞形成桿菌で、汚染食品の摂取後6〜24時間に腹痛と水様性下痢を起こす食中毒と、深部創傷への芽胞混入によるガス壊疽（クロストリジウム性筋壊死）の原因となる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC9"
+          ]
+        },
+        {
+          "id": "C24",
+          "text": "Enterococcus faecalisはグラム陽性通性嫌気性球菌で、腸管内に常在し、尿路感染症・菌血症・感染性心内膜炎の原因となる。腸球菌はセファロスポリン系に内因性耐性を示し、バンコマイシン耐性を獲得しうる。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC6"
+          ]
+        },
+        {
+          "id": "C25",
+          "text": "Haemophilus influenzaeはグラム陰性球桿菌で、侵襲性感染症として髄膜炎・菌血症・喉頭蓋炎・菌血症性肺炎・化膿性関節炎などを起こす。b型（Hib）に対するワクチンの普及により、小児の侵襲性Hib感染症は99%減少した。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC7"
+          ]
+        },
+        {
+          "id": "C26",
+          "text": "Moraxella catarrhalisはグラム陰性双球菌で、上気道に定着し、小児急性中耳炎の3番目に多い細菌性原因菌であり、成人のCOPD増悪の原因菌としても確立している。ほとんどの分離株がβ-ラクタマーゼを産生し、アンピシリンに耐性である。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC8",
+            "SRC11"
+          ]
+        },
+        {
+          "id": "C27",
+          "text": "小児急性中耳炎の細菌性原因菌は肺炎球菌・Haemophilus influenzae・Moraxella catarrhalisの3菌で症例の最大80%を占める。これらの菌は呼吸器症状や耳症状を伴う感染症の原因菌であり、無症状の発熱性好中球減少症の経験的治療の標的ではない。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC12"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "management",
+      "title": "経過・予後・注意点",
+      "statements": [
+        {
+          "id": "C28",
+          "text": "原因不明の発熱に対する抗菌薬は、骨髄の回復が明らかになるまで継続する。感染が確定した場合は、感染部位と原因菌に応じた期間、少なくとも絶対好中球数が500/µL以上に回復するまで投与する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C29",
+          "text": "発熱性好中球減少症の発熱の多くは原因不明であり、臨床的に感染が疑われる場合と微生物学的に証明される場合とに分類される。原因菌が同定されても、感染巣が明らかでないこともある。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC2"
+          ]
+        },
+        {
+          "id": "C30",
+          "text": "持続する発熱のみで臨床的に安定している患者では、抗菌薬の経験的変更は適応とならない。発熱の再評価と感染巣の検索を行い、状態の変化に応じて対応する。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC1"
+          ]
+        },
+        {
+          "id": "C31",
+          "text": "発熱性好中球減少症の管理では、抗菌薬の開始遅延が転帰を悪化させるため、発熱の認知から迅速な評価と治療開始が重視される。入院患者では好中球数の推移とバイタルサインの経過観察を継続する [?]。",
+          "riskLevel": "medium",
+          "sourceIds": [
+            "SRC10"
+          ]
+        }
+      ]
+    }
+  ],
+  "contrastNotes": [
+    {
+      "points": "発熱性好中球減少症は発熱と好中球減少が同時に存在する状態で、がん化学療法の最も一般的な生命を脅かす合併症であり腫瘍学的緊急事態とされる。一方、好中球数が正常な患者の発熱は炎症反応が保たれており、感染巣の同定が比較的容易で、経験的抗菌薬の適応も異なる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC10"
+      ],
+      "topic": "発熱性好中球減少症 vs 好中球減少を伴わない発熱"
+    },
+    {
+      "points": "高リスクは7日を超える遷延性かつANC 100/µL以下の深在性好中球減少、急性白血病の寛解導入療法や造血幹細胞移植後、低血圧・肺炎・重症粘膜炎などの合併症を伴う場合で、入院のうえ静注抗菌薬が必要である。低リスクはMASCCスコア21点以上で合併症がなく、慎重に選ばれれば外来での経口抗菌薬管理が可能である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "高リスク vs 低リスクの発熱性好中球減少症"
+    },
+    {
+      "points": "重度好中球減少はANC 500/µL未満、深在性好中球減少はANC 100/µL未満である。本症例のANCは白血球500/µLに好中球1%を掛けた5/µLで、深在性好中球減少に該当する。ANCが低いほど、また持続が長いほど感染の重症度と死亡率が高くなる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC1"
+      ],
+      "topic": "重度好中球減少 vs 深在性好中球減少"
+    },
+    {
+      "points": "発熱性好中球減少症におけるグラム陰性菌血症の原因として、Pseudomonas aeruginosaはEscherichia coliやKlebsiella pneumoniaeに次いで3番目に多いが、菌血症の死亡率は最も高い部類に入る。E. coliやK. pneumoniaeは腸内細菌科で、緑膿菌は非発酵性グラム陰性桿菌であり、抗菌薬感受性パターンと経験的治療の考え方が異なる。",
+      "sourceIds": [
+        "SRC5",
+        "SRC4"
+      ],
+      "topic": "Pseudomonas aeruginosa vs Escherichia coli・Klebsiella pneumoniae"
+    },
+    {
+      "points": "発熱性好中球減少症の経験的治療はグラム陰性菌、とくに緑膿菌を標的とする抗緑膿菌性β-ラクタム単剤が基本である。バンコマイシンはグラム陽性球菌を標的とするが、標準治療の一部としては推奨されず、血行動態不安定、カテーテル感染、皮膚軟部組織感染、肺炎、MRSA保菌などの場合に限って追加される。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ],
+      "topic": "抗緑膿菌治療 vs グラム陽性菌を標的とする治療"
+    },
+    {
+      "points": "高リスク患者では抗緑膿菌性β-ラクタム（セフェピム、ピペラシリン・タゾバクタム、メロペネムまたはイミペネム・シラスタチン）の単剤療法が推奨される。併用療法は合併症がある場合や耐性菌が疑われる場合に検討されるが、日常的な併用は標準ではない。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "経験的単剤療法 vs 併用療法"
+    },
+    {
+      "points": "Clostridium perfringensによる食中毒は汚染食品の摂取後6〜24時間で腹痛と水様性下痢をきたし、通常24時間以内に自然軽快する。一方、ガス壊疽は深部創傷への芽胞の混入によりα毒素が筋壊死とガス産生を起こす外科的緊急疾患で、発熱のみで腹痛・下痢・創傷所見のない本症例の像とは異なる。",
+      "sourceIds": [
+        "SRC9"
+      ],
+      "topic": "Clostridium perfringens食中毒 vs ガス壊疽"
+    },
+    {
+      "points": "Enterococcus faecalisはグラム陽性球菌で、尿路感染症・菌血症・感染性心内膜炎の原因となるが、発熱性好中球減少症の経験的治療で最優先される菌ではない。Enterococcus faeciumはバンコマイシン耐性（VRE）の割合が高く、アンピシリン耐性も多いのに対し、E. faecalisは感受性株ではアンピシリンが有効なことが多い。",
+      "sourceIds": [
+        "SRC6"
+      ],
+      "topic": "Enterococcus faecalis vs Enterococcus faecium"
+    },
+    {
+      "points": "Haemophilus influenzaeのb型（Hib）は莢膜型で、ワクチン導入前は小児の細菌性髄膜炎の主因であったが、ワクチン普及により侵襲性Hib感染症は99%減少した。現在、侵襲性感染症の多くは無莢膜型によるもので、中耳炎や副鼻腔炎などの非侵襲性感染症の原因としても重要である。",
+      "sourceIds": [
+        "SRC7"
+      ],
+      "topic": "Haemophilus influenzae b型 vs 無莢膜型"
+    },
+    {
+      "points": "Haemophilus influenzaeとMoraxella catarrhalisはともに小児急性中耳炎の主要な細菌性原因菌で、肺炎球菌と合わせて症例の最大80%を占める。両者とも上気道に定着するグラム陰性菌だが、H. influenzaeはグラム陰性桿菌・球桿菌、M. catarrhalisはグラム陰性双球菌であり、形態と病原性のスペクトルが異なる。",
+      "sourceIds": [
+        "SRC12",
+        "SRC8"
+      ],
+      "topic": "Haemophilus influenzae vs Moraxella catarrhalis"
+    },
+    {
+      "points": "Moraxella catarrhalisはグラム染色や培養でNeisseriaとほぼ同じ所見を示すグラム陰性双球菌だが、髄膜炎菌や淋菌のような侵襲性感染症は起こさず、主に中耳炎とCOPD増悪の原因となる。Neisseria meningitidisは侵襲性髄膜炎・敗血症の原因菌であり、臨床像と対応が大きく異なる。",
+      "sourceIds": [
+        "SRC8",
+        "SRC11"
+      ],
+      "topic": "Moraxella catarrhalis vs Neisseria属"
+    },
+    {
+      "points": "発熱性好中球減少症の多くは感染巣や原因菌が同定されず不明熱として扱われ、菌血症が認められるのは全患者の10〜25%程度である。敗血症は感染に伴う臓器障害を伴う全身性の病態で、不明熱は発熱の原因が臨床的・微生物学的に確定していない状態を指し、両者は重なるが同じ概念ではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ],
+      "topic": "発熱性好中球減少症の不明熱 vs 敗血症"
+    },
+    {
+      "points": "発熱性好中球減少症の初期治療は抗菌薬が中心で、抗真菌薬の経験的投与は最初からは行わない。4〜7日間の広域抗菌薬投与にもかかわらず発熱が持続する場合に、経験的抗真菌療法が検討される。",
+      "sourceIds": [
+        "SRC1"
+      ],
+      "topic": "経験的抗菌薬 vs 経験的抗真菌薬"
+    },
+    {
+      "points": "G-CSFは好中球減少の期間短縮を目的とした予防投与が、ANC 100/µL未満が7日を超えると予測される場合などに推奨される。一方、発熱性好中球減少症がすでに発症した患者へのG-CSFの治療的投与は、一般には推奨されない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC1"
+      ],
+      "topic": "G-CSF予防投与 vs 治療投与"
+    }
+  ],
+  "eraConsiderations": [
+    "第117回（2023年）出題時点で、IDSA 2010ガイドラインとASCO/IDSA 2018ガイドラインが発熱性好中球減少症の標準的な根拠であり、抗緑膿菌性β-ラクタム単剤による経験的治療とMASCCスコアによるリスク層別化が確立していた。",
+    "第117回出題当時、緑膿菌の多剤耐性化はすでに問題となっていたが、経験的治療の第一選択として抗緑膿菌性β-ラクタム単剤を用いる方針に変更はなかった。"
+  ],
+  "sources": [
+    {
+      "id": "SRC1",
+      "title": "Clinical practice guideline for the use of antimicrobial agents in neutropenic patients with cancer: 2010 update by the Infectious Diseases Society of America",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21258094/",
+      "publisher": "Infectious Diseases Society of America（Clinical Infectious Diseases）",
+      "kind": "guideline",
+      "points": "IDSA 2010ガイドライン。発熱・好中球減少の定義、ANC 500/100の閾値、高リスク基準、抗緑膿菌性β-ラクタム単剤療法、バンコマイシンの非ルーチン追加、血液培養2セット、直腸温・直腸診の回避、菌血症10〜25%、抗真菌薬の経験的投与のタイミング。"
+    },
+    {
+      "id": "SRC2",
+      "title": "Febrile Neutropenia",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK541102/",
+      "publisher": "StatPearls（NCBI Bookshelf）",
+      "kind": "review",
+      "points": "発熱性好中球減少症の定義（38.3℃単回または38.0℃1時間持続、ANC 1500未満の枠組みと重度500未満・深在性100未満）、ANC算出式、原因不明の発熱の多さ、腫瘍学的緊急事態であること。"
+    },
+    {
+      "id": "SRC3",
+      "title": "Outpatient Management of Fever and Neutropenia in Adults Treated for Malignancy: ASCO/IDSA Clinical Practice Guideline Update",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29461916/",
+      "publisher": "American Society of Clinical Oncology / Infectious Diseases Society of America（Journal of Clinical Oncology）",
+      "kind": "guideline",
+      "points": "ASCO/IDSA 2018ガイドライン。MASCCスコア21点以上が低リスク、トリアージから1時間以内の初回抗菌薬投与、4時間以上の観察、低リスク外来治療の経口フルオロキノロン＋アモキシシリン・クラブラン酸、ANC 100未満7日超での予防投与。"
+    },
+    {
+      "id": "SRC4",
+      "title": "Pseudomonas aeruginosa Infections",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK557831/",
+      "publisher": "StatPearls（NCBI Bookshelf）",
+      "kind": "review",
+      "points": "緑膿菌はグラム陰性好気性非芽胞形成桿菌で、好中球減少・がん・囊胞性線維症・熱傷などの免疫不全宿主に感染する。内因性耐性・排出系・不活化酵素・バイオフィルムなど多様な耐性機序をもつ。"
+    },
+    {
+      "id": "SRC5",
+      "title": "Clinical characteristics and outcomes of Pseudomonas aeruginosa bacteremia in febrile neutropenic children and adolescents with the impact of antibiotic resistance",
+      "url": "https://link.springer.com/article/10.1186/s12879-017-2597-0",
+      "publisher": "BMC Infectious Diseases",
+      "kind": "primary",
+      "points": "発熱性好中球減少症の小児・青年における緑膿菌菌血症の後ろ向き研究。緑膿菌はグラム陰性菌血症の3番目に多い原因菌で、30日死亡率38.9%、多剤耐性株が36.1%を占めた。"
+    },
+    {
+      "id": "SRC6",
+      "title": "Enterococcus Infections",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK567759/",
+      "publisher": "StatPearls（NCBI Bookshelf）",
+      "kind": "review",
+      "points": "腸球菌はグラム陽性通性嫌気性球菌で、尿路感染症・菌血症・感染性心内膜炎の原因となる。E. faecalisとE. faeciumが主要種で、セファロスポリン系への内因性耐性とVREの獲得耐性がある。"
+    },
+    {
+      "id": "SRC7",
+      "title": "Chapter 2: Haemophilus influenzae invasive disease",
+      "url": "https://www.cdc.gov/surv-manual/php/table-of-contents/chapter-2-haemophilus-influenzae.html",
+      "publisher": "Centers for Disease Control and Prevention",
+      "kind": "official",
+      "points": "CDCワクチン予防可能疾患サーベイランスマニュアル。侵襲性H. influenzae感染症は髄膜炎・菌血症・喉頭蓋炎・菌血症性肺炎などを含み、Hibワクチン導入で小児の侵襲性Hib疾患は99%減少し、現在は無莢膜型が多数を占める。"
+    },
+    {
+      "id": "SRC8",
+      "title": "Moraxella catarrhalis Infection",
+      "url": "https://www.msdmanuals.com/professional/infectious-diseases/gram-negative-cocci-and-coccobacilli/moraxella-catarrhalis-infection",
+      "publisher": "MSD Manual Professional Edition",
+      "kind": "review",
+      "points": "MSD Manual。M. catarrhalisはグラム陰性双球菌で小児中耳炎・副鼻腔炎・COPD患者の下気道感染症の原因となり、COPD増悪の細菌性原因としてH. influenzaeに次いで2番目に多い。"
+    },
+    {
+      "id": "SRC9",
+      "title": "Bacterial Spores",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK556071/",
+      "publisher": "StatPearls（NCBI Bookshelf）",
+      "kind": "review",
+      "points": "StatPearls細菌芽胞。C. perfringensは腸内常在の芽胞形成菌で、汚染食品摂取後6〜24時間に腹痛・水様性下痢を起こす食中毒と、深部創傷でのガス壊疽（クロストリジウム性筋壊死）の原因となる。"
+    },
+    {
+      "id": "SRC10",
+      "title": "Febrile neutropenia",
+      "url": "https://bestpractice.bmj.com/topics/en-us/950",
+      "publisher": "BMJ Best Practice",
+      "kind": "review",
+      "points": "BMJ Best Practice。発熱性好中球減少症の定義（38.3℃単回または38.0℃1時間持続、ANC 500以下または1000以下で48時間以内に500以下へ低下予測）、がん治療の最も一般的な生命を脅かす合併症で腫瘍学的緊急事態。"
+    },
+    {
+      "id": "SRC11",
+      "title": "Moraxella catarrhalis - pathogen or commensal?",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21120723/",
+      "publisher": "Advances in Experimental Medicine and Biology（PubMed）",
+      "kind": "primary",
+      "points": "M. catarrhalisの総説。ヒト限定の常在菌・粘膜病原体で、小児急性中耳炎の主要原因の一つであり、成人のCOPD急性増悪の約10%の誘因となる。"
+    },
+    {
+      "id": "SRC12",
+      "title": "Microbial etiologies of acute otitis media",
+      "url": "https://www.clinicalmicrobiologyandinfection.org/article/S1198-743X(14)64948-X/fulltext",
+      "publisher": "Clinical Microbiology and Infection",
+      "kind": "primary",
+      "points": "小児急性中耳炎の微生物学的原因。肺炎球菌・H. influenzae・M. catarrhalisの3菌が症例の最大80%を占める。"
+    }
+  ],
+  "researchedBy": "muse (Muse subagent web research)",
+  "researchedAt": "2026-12-19",
+  "verificationState": "AI調査（人間による十分な検証は未実施）"
+}
