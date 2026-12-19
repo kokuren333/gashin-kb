@@ -1,0 +1,114 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 114,
+    "block": "C",
+    "number": 21,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/114-C-021",
+    "sourcePdf": "tp200421-01c_01.pdf",
+    "sourcePdfSha256": "fbd5befb84a719f24c8bd48f88b3feba9ad1a619c7b381f27632f1f5288856bd",
+    "sourcePdfPages": [
+      15,
+      15
+    ]
+  },
+  "kbConceptId": "vitamin-k-deficiency-coagulopathy",
+  "kbSha": "3fe46b6bef79858bb21e954c416aaebd2f7256f0",
+  "summary": "PTが延長するのはビタミンK欠乏症。ビタミンK依存性凝固因子（II・VII・IX・X）が機能低下するため。他の4つは通常PTが正常。",
+  "keyPoints": [
+    "第VII因子は半減期が短いため、ビタミンK欠乏では軽症・早期でもPTが先行して異常化しやすい。",
+    "血友病とvon Willebrand病では、延長し得る検査はAPTTであり、PTは延長しない。",
+    "血小板無力症は血小板機能障害、IgA血管炎は小血管炎であり、いずれもPT・APTTは通常正常である。IgA血管炎では第XIII因子活性が低下することがあるが、その低下はPT・APTTには反映されない。"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "incorrect",
+      "reason": "血友病は第VIII・IX因子欠乏による内因系の障害で、典型的にはPT正常・APTT延長となる。PTが延長する疾患としては選べない。",
+      "sourceIds": [
+        "SRC5"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "incorrect",
+      "reason": "血小板無力症は血小板膜糖蛋白GPIIb/IIIaの異常による血小板機能障害である。血小板数・PT・APTTは通常正常で、凝固因子の欠乏ではないためPTは延長しない。",
+      "sourceIds": [
+        "SRC8"
+      ]
+    },
+    {
+      "label": "c",
+      "verdict": "correct",
+      "reason": "ビタミンKがないと凝固因子前駆体のγ-カルボキシル化ができず、II・VII・IX・X因子が機能低下する。検査異常が現れた場合はPTが延長し、PT-INRが上昇する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC5"
+      ]
+    },
+    {
+      "label": "d",
+      "verdict": "incorrect",
+      "reason": "von Willebrand病はvon Willebrand因子の異常による一次止血障害で、PTは正常である。APTTは正常から延長まで幅があるが、PTの延長は来さない。",
+      "sourceIds": [
+        "SRC9"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "incorrect",
+      "reason": "IgA血管炎は血小板減少を伴わない触知可能紫斑を呈する小血管炎で、血小板数・PT・APTTは通常正常である。凝固因子低下によるPT延長は基本所見ではない。",
+      "sourceIds": [
+        "SRC10"
+      ]
+    }
+  ],
+  "aiAdvice": "この設問では、血友病とvon Willebrand病はいずれもPTが通常正常と整理できます。APTTは血友病で典型的に延長し、von Willebrand病では正常の場合も延長する場合もあります。血小板無力症とIgA血管炎でもPT・APTTは通常正常です。この選択肢の中で、PT延長が典型的なのはビタミンK欠乏症です。PT・APTT・血小板数の3点セットで疾患を並べ直しておくと、似た問題でも迷いません。",
+  "yomimono": "PTが延びる原因を探すとき、鍵になるのは第VII因子です。ビタミンKは凝固因子前駆体のγ-カルボキシル化に必要で、欠乏するとII・VII・IX・Xの機能が落ちます。このうち第VII因子は半減期が短いため、軽症・早期ではPTが先行して異常化し、重症になるとAPTTも延び得ます。新生児・乳児は胎盤からのビタミンK移行が少なく、肝のプロトロンビン合成も未熟で、母乳中の含有量も少ないため、欠乏性出血症を起こしやすい時期です。日本ではその予防としてビタミンK製剤の経口投与が提言されています。一方で、軽症や潜在性の欠乏ではPTが正常のこともあり、PT延長は必発所見ではありません。",
+  "tables": [
+    {
+      "title": "この問題の5疾患の典型的な検査所見",
+      "columns": [
+        "疾患",
+        "PT",
+        "APTT",
+        "病態の要点"
+      ],
+      "rows": [
+        [
+          "ビタミンK欠乏症",
+          "延長しやすい（軽症・潜在性では正常のこともある）",
+          "正常（高度になると延長し得る）",
+          "II・VII・IX・X因子の機能低下"
+        ],
+        [
+          "血友病",
+          "正常",
+          "延長",
+          "第VIII・IX因子欠乏（内因系）"
+        ],
+        [
+          "血小板無力症",
+          "正常",
+          "正常",
+          "GPIIb/IIIa異常による血小板機能障害"
+        ],
+        [
+          "von Willebrand病",
+          "正常",
+          "正常〜延長",
+          "von Willebrand因子異常による一次止血障害"
+        ],
+        [
+          "IgA血管炎",
+          "正常",
+          "正常",
+          "血小板減少を伴わない小血管炎"
+        ]
+      ]
+    }
+  ],
+  "eraNote": "",
+  "correctionHistory": []
+}

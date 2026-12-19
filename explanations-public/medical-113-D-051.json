@@ -1,0 +1,73 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 113,
+    "block": "D",
+    "number": 51,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/113-D-051",
+    "sourcePdf": "tp190415-01d_01.pdf",
+    "sourcePdfSha256": "3f6273773d2bc66ef4f4df1ed72131301e58a72dc0ad117cd2e9c03f2fb074a6",
+    "sourcePdfPages": [
+      40,
+      40
+    ]
+  },
+  "kbConceptId": "stemi-initial-management-reperfusion",
+  "kbSha": "3fe46b6bef79858bb21e954c416aaebd2f7256f0",
+  "summary": "持続する胸部絞扼感と下壁誘導（II・III・aVF）のST上昇はSTEMIの所見。CKが正常でも待たず、冠動脈造影からprimary PCIへ進む。",
+  "keyPoints": [
+    "発症直後はCKが正常でもSTEMIは否定できず、バイオマーカーの結果を待たずに再灌流へ進む。",
+    "急性期は診断と治療を兼ねる冠動脈造影を優先する。MRI・Holter・心筋シンチは再灌流にならない。",
+    "電気ショックは心室細動や無脈性心室頻拍が対象で、脈と血圧が保たれたこの症例には適応がない。"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "incorrect",
+      "reason": "心臓MRIは梗塞範囲や心筋性状の評価に有用だが、進行中のSTEMIで閉塞血管を開く検査ではない。この症例では検査を優先すると再灌流が遅れる。",
+      "sourceIds": [
+        "SRC2"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "incorrect",
+      "reason": "電気ショックは心室細動や無脈性心室頻拍に対する治療である。この症例は脈拍80/分・整、血圧156/80 mmHgで循環が保たれており、適応がない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC5"
+      ]
+    },
+    {
+      "label": "c",
+      "verdict": "incorrect",
+      "reason": "Holter心電図は長時間の不整脈評価に用いる検査である。この症例の急性期の次の一手ではなく、再灌流の判断にも寄与しない。",
+      "sourceIds": [
+        "SRC2"
+      ]
+    },
+    {
+      "label": "d",
+      "verdict": "correct",
+      "reason": "突然の胸部絞扼感が持続し、心電図ではII・III・aVFでST上昇を認める（図は公式に公表されており、I・aVLには対側性のST低下様の変化がみられる）。CK 100 U/Lと正常でも発症直後の所見であり、STEMIは否定できない。冠動脈造影を行い、primary PCIへ進む。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3",
+        "SRC4"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "incorrect",
+      "reason": "安静時心筋シンチグラフィは血流欠損を評価できても、閉塞血管の同定や再灌流にはならない。この症例では急性期の優先検査ではない。",
+      "sourceIds": [
+        "SRC2"
+      ]
+    }
+  ],
+  "aiAdvice": "「CKが正常だから心筋梗塞ではない」と引っ張られやすい問題です。発症直後は血液検査より心電図が先に変化するので、症状とST上昇がそろえば結果を待たずに造影、と決めておくと迷いません。電気ショックは脈が触れて血圧が保たれている時点で外れます。",
+  "yomimono": "CKが正常なのに心筋梗塞なのか、と迷う問題です。本問は発症から約15分で来院しており、血液検査の値が出そろう前の時間帯です。ESC 2023ガイドラインは、虚血症状を伴う持続性ST上昇をSTEMIの作業診断とし、トロポニンやCKの結果を待たずに再灌流へ進むとしています。発症早期にCKが正常でもSTEMIは否定できません。診断から120分以内にprimary PCIができる場合は、血栓溶解よりPCIが優先されます。日本でもprimary PCIはSTEMIの標準治療です。心臓MRI、Holter心電図、安静時心筋シンチグラフィは、梗塞範囲や不整脈、虚血の評価には役立ちますが、閉塞した血管を開く検査ではありません。冠動脈造影は診断と治療をつなぐ入口になります。検査値が正常でも、症状と心電図が一致すれば造影室へ、という流れを押さえておきましょう。",
+  "tables": [],
+  "eraNote": "",
+  "correctionHistory": []
+}

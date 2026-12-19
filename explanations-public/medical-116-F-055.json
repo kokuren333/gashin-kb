@@ -1,0 +1,72 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 116,
+    "block": "F",
+    "number": 55,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/116-F-055",
+    "sourcePdf": "tp220421-01f_01.pdf",
+    "sourcePdfSha256": "c783f184c0a0419e79e22466c97e3e0fcdf137c552a9509dd5b16bb1c2a2f9bc",
+    "sourcePdfPages": [
+      33,
+      33
+    ]
+  },
+  "kbConceptId": "viral-respiratory-infection-covid-influenza",
+  "kbSha": "3fe46b6bef79858bb21e954c416aaebd2f7256f0",
+  "summary": "重症COVID-19肺炎（高度の低酸素血症と意識障害）。この時点では人工呼吸管理と副腎皮質ステロイド投与が適切。",
+  "keyPoints": [
+    "血小板1.0万・PT-INR 2.4は侵襲的な肺生検の危険因子",
+    "PCR陽性と両側肺の陰影で診断は足りる",
+    "抗線維化薬とシクロフォスファミドは急性期COVID-19の治療薬ではない"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "correct",
+      "reason": "リザーバー付マスク10 L/分でもPaO2 64 Torrで、JCSⅢ-100の意識障害を伴う。酸素投与だけでは不十分な重症例で、人工呼吸管理が適切。",
+      "sourceIds": [
+        "SRC3",
+        "SRC9"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "incorrect",
+      "reason": "抗線維化薬は特発性肺線維症や進行性肺線維症の治療薬で、急性期のCOVID-19肺炎に適応はない。この症例では不適切。",
+      "sourceIds": [
+        "SRC7"
+      ]
+    },
+    {
+      "label": "c",
+      "verdict": "incorrect",
+      "reason": "PCR陽性と画像・経過で診断は足りるため生検は不要。血小板1.0万・PT-INR 2.4の出血傾向もあり、侵襲手技は危険。",
+      "sourceIds": [
+        "SRC3"
+      ]
+    },
+    {
+      "label": "d",
+      "verdict": "correct",
+      "reason": "酸素投与を要する重症COVID-19では、デキサメタゾン6 mg/日（最長10日間）が28日死亡率を低下させる。本例は該当し、投与が適切。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "incorrect",
+      "reason": "シクロフォスファミドは全身性強皮症に伴う間質性肺疾患などで用いる免疫抑制薬で、COVID-19肺炎の治療薬ではない。",
+      "sourceIds": [
+        "SRC10"
+      ]
+    }
+  ],
+  "aiAdvice": "画像が派手でも、まず「SARS-CoV-2のPCR陽性＋発症1週間前後の増悪」という流れに乗れば迷いません。選択肢は「今この病期で効く治療か」で切り分けると、線維化や膠原病の薬は自然に落とせます。血小板やINRの数値は、侵襲手技を外す根拠としても拾っておきましょう。",
+  "yomimono": "COVID-19の重症化は発症から約1週間後に起こることが多く、本例も発熱と乾性咳嗽が続いた8日目に呼吸困難が悪化しました。重症例ではリンパ球減少、血小板減少、LDH上昇、CRP上昇、Dダイマー上昇が人工呼吸管理や死亡と関連するとされ、本例のLD 629 U/Lや血小板1.0万もこの流れで読めます。治療面では、RECOVERY試験でデキサメタゾン6 mg/日が28日死亡率を、人工呼吸管理下で29.3%対41.4%、酸素投与下で23.3%対26.2%に低下させた一方、呼吸補助を要しない患者では有益性が示されませんでした。同じ薬でも重症度によって役割が変わる点が、この問題の核心です。",
+  "tables": [],
+  "eraNote": "",
+  "correctionHistory": []
+}

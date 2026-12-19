@@ -1,0 +1,111 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 120,
+    "block": "C",
+    "number": 73,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/120-C-073",
+    "sourcePdf": "tp260424-01c_01.pdf",
+    "sourcePdfSha256": "74c9532c30535a06b520cc0b5256c69c60625ceef27c3ee385a07cba905b206a",
+    "sourcePdfPages": [
+      42,
+      43
+    ]
+  },
+  "kbConceptId": "vertebral-osteomyelitis",
+  "kbSha": "3fe46b6bef79858bb21e954c416aaebd2f7256f0",
+  "summary": "血液培養のGram染色でブドウ状に集まるグラム陽性球菌がみられ、透析患者の化膿性脊椎炎の原因菌は黄色ブドウ球菌と考える。",
+  "keyPoints": [
+    "MRIで下位腰椎の椎間板と隣接椎体に高信号があり、化膿性脊椎炎に合致する。",
+    "原因菌はGram染色の形態と配列で絞る。房状のグラム陽性球菌が決め手。",
+    "血液透析は反復する血管アクセスから菌血症を起こしやすい。"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "incorrect",
+      "reason": "Klebsiellaはグラム陰性桿菌で、図Bのグラム陽性球菌とは合わない。血行性の化膿性脊椎炎の最頻菌でもない。",
+      "sourceIds": [
+        "SRC9",
+        "SRC2"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "incorrect",
+      "reason": "髄膜炎菌はグラム陰性双球菌で、図Bと合わない。脾摘後の重症感染菌ではあるが、脊椎炎の典型的な原因菌ではない。",
+      "sourceIds": [
+        "SRC9",
+        "SRC8"
+      ]
+    },
+    {
+      "label": "c",
+      "verdict": "incorrect",
+      "reason": "緑膿菌はグラム陰性桿菌で、図Bのグラム陽性球菌とは合わない。",
+      "sourceIds": [
+        "SRC9"
+      ]
+    },
+    {
+      "label": "d",
+      "verdict": "correct",
+      "reason": "図Bはブドウの房状に集まるグラム陽性球菌で、ブドウ球菌に合致する。血行性の化膿性脊椎炎の最頻菌も黄色ブドウ球菌である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC9"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "incorrect",
+      "reason": "S. agalactiaeはグラム陽性球菌だが連鎖状に並ぶ。図Bの房状配列とは異なり、脊椎炎の原因としても黄色ブドウ球菌よりはるかに少ない。",
+      "sourceIds": [
+        "SRC9",
+        "SRC2"
+      ]
+    }
+  ],
+  "aiAdvice": "既往歴の脾摘やカメ飼育につられて、莢膜菌やサルモネラへ飛びつきたくなる問題です。まず図Bの形態と配列を自分の言葉で書き出し、それから背景情報を照らし合わせる習慣をつけましょう。",
+  "yomimono": "この症例には、原因菌の候補をそらす要素が並んでいます。脾臓摘出歴からは髄膜炎菌などの莢膜形成菌による重症感染が、カメの飼育からはサルモネラ曝露が連想されます。しかし、どちらも化膿性脊椎炎の典型的な原因ではありません。一方、週3回の血液透析は、反復する血管アクセスを通じて菌血症の機会をつくり、血行性に椎体へ菌が運ばれる筋道になります。決め手はGram染色です。ブドウの房のように集まる紫色の球菌が見えたなら、ブドウ球菌属を考えます。連鎖状ならレンサ球菌、赤く染まる桿菌や双球菌ならグラム陰性菌です。背景の情報に惑わされず、顕微鏡の所見と最頻の原因菌を結びつける。この姿勢は、実臨床で培養結果を読むときにも基本になります。",
+  "tables": [
+    {
+      "title": "選択肢の菌のGram染色像",
+      "columns": [
+        "菌",
+        "グラム染色の形態・配列",
+        "図Bとの適合"
+      ],
+      "rows": [
+        [
+          "Klebsiella pneumoniae",
+          "グラム陰性桿菌",
+          "不適合"
+        ],
+        [
+          "Neisseria meningitidis",
+          "グラム陰性双球菌",
+          "不適合"
+        ],
+        [
+          "Pseudomonas aeruginosa",
+          "グラム陰性桿菌",
+          "不適合"
+        ],
+        [
+          "Staphylococcus aureus",
+          "グラム陽性球菌（ブドウ状）",
+          "適合"
+        ],
+        [
+          "Streptococcus agalactiae",
+          "グラム陽性球菌（連鎖状）",
+          "配列が不適合"
+        ]
+      ]
+    }
+  ],
+  "eraNote": "",
+  "correctionHistory": []
+}

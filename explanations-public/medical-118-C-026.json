@@ -1,0 +1,107 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 118,
+    "block": "C",
+    "number": 26,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/118-C-026",
+    "sourcePdf": "tp240424-01c_01.pdf",
+    "sourcePdfSha256": "73929fecb918e00aaa133f9e96504ef2461253dc965a307b9ec9e8c0904f902e",
+    "sourcePdfPages": [
+      15,
+      15
+    ]
+  },
+  "kbConceptId": "turner-syndrome-adult-complications",
+  "kbSha": "3fe46b6bef79858bb21e954c416aaebd2f7256f0",
+  "summary": "染色体数が減る（46→45本）のはTurner症候群（45,X）。Down症候群とKlinefelter症候群は増加、MarfanとPrader-Williは数の異常ではない。",
+  "keyPoints": [
+    "Turner症候群は女性表現型でX染色体1本の完全または部分欠失（最多の核型は45,X）",
+    "Down症候群（+21）とKlinefelter症候群（47,XXY）は数の増加",
+    "Marfan症候群はFBN1変異、Prader-Willi症候群は15q11-q13の刷り込み異常"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "incorrect",
+      "reason": "21番染色体のトリソミー（+21）で、染色体数は増加する。減少ではない。",
+      "sourceIds": [
+        "SRC9"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "incorrect",
+      "reason": "47,XXYでX染色体が1本多く、数は増加する。45,Xで減少するTurner症候群とは逆である。",
+      "sourceIds": [
+        "SRC9"
+      ]
+    },
+    {
+      "label": "c",
+      "verdict": "incorrect",
+      "reason": "原因はFBN1遺伝子変異による常染色体優性の結合組織疾患で、染色体数の異常ではない。",
+      "sourceIds": [
+        "SRC10"
+      ]
+    },
+    {
+      "label": "d",
+      "verdict": "incorrect",
+      "reason": "父性由来15q11-q13の欠失または母性片親性ダイソミーによる刷り込み異常で、染色体数は減少しない。",
+      "sourceIds": [
+        "SRC10"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "correct",
+      "reason": "女性表現型でX染色体1本が完全または部分的に欠失する。最多の45,Xでは染色体数が46本から45本に減少する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC9"
+      ]
+    }
+  ],
+  "aiAdvice": "この種の問題は「増えた・減った・数は正常」の3分類で選択肢を仕分けると一瞬で解けます。MarfanやPrader-Williのような遺伝子レベルの疾患を「染色体数の異常」と混同しないよう、原因の層（数・構造・遺伝子・刷り込み）まで整理しておきましょう。",
+  "yomimono": "染色体の異常には「数」の異常と、遺伝子や刷り込みといった「数以外」の異常があります。数の異常は減数分裂での不分離が主な機序で、1本増えればトリソミー、1本減ればモノソミーです。21番染色体が1本多いのがDown症候群、X染色体が1本多い47,XXYがKlinefelter症候群です。一方、Turner症候群は女性表現型でX染色体の1本が完全または部分的に失われる病態で、最多の核型45,Xでは染色体数が46本から45本になります。女児出生約2,000〜2,500人に1人とされ、女性で最も多い性染色体異常です。Marfan症候群はFBN1遺伝子の変異、Prader-Willi症候群は15q11-q13の刷り込み異常で、染色体の本数自体は正常です。「増えたか、減ったか、数は正常か」と整理しておけば、この手の問題で迷うことはありません。",
+  "tables": [
+    {
+      "title": "選択肢疾患の原因と染色体数",
+      "columns": [
+        "疾患",
+        "原因",
+        "染色体数"
+      ],
+      "rows": [
+        [
+          "Down症候群",
+          "21番染色体トリソミー",
+          "増加"
+        ],
+        [
+          "Klinefelter症候群",
+          "47,XXY",
+          "増加"
+        ],
+        [
+          "Marfan症候群",
+          "FBN1遺伝子変異（常染色体優性）",
+          "数の異常なし"
+        ],
+        [
+          "Prader-Willi症候群",
+          "15q11-q13の刷り込み異常",
+          "数の異常なし"
+        ],
+        [
+          "Turner症候群",
+          "X染色体の完全または部分欠失（45,Xなど）",
+          "減少"
+        ]
+      ]
+    }
+  ],
+  "eraNote": "",
+  "correctionHistory": []
+}

@@ -1,0 +1,107 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 111,
+    "block": "I",
+    "number": 15,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/111-I-015",
+    "sourcePdf": "tp170425-01i_01.pdf",
+    "sourcePdfSha256": "a72bc69b4799cb75506daa0a32da61e4763c9fe8218da680ea07180b05901e47",
+    "sourcePdfPages": [
+      12,
+      12
+    ]
+  },
+  "kbConceptId": "small-cell-lung-cancer-paraneoplastic",
+  "kbSha": "3fe46b6bef79858bb21e954c416aaebd2f7256f0",
+  "summary": "小細胞肺癌で特異性高く上昇する腫瘍マーカーはProGRP（ガストリン放出ペプチド前駆体）。CEA・SCCは他の癌のマーカーで、AFP・PIVKA-IIは肝細胞癌のマーカー。",
+  "keyPoints": [
+    "ProGRPはNSEより小細胞肺癌と非小細胞肺癌の鑑別で特異性が高い。",
+    "SCC抗原は扁平上皮癌、CEAは消化器癌など腺癌系腫瘍のマーカーとして対比する。",
+    "AFPとPIVKA-IIは肝細胞癌の相補的マーカーで、肺癌のマーカーではない。"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "incorrect",
+      "reason": "CEAは消化器癌をはじめとする腺癌系腫瘍のマーカーで、小細胞肺癌に特異的な上昇を示すものではない。この設問の「小細胞肺癌で高値」の答えにはならない。",
+      "sourceIds": [
+        "SRC9"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "incorrect",
+      "reason": "SCC抗原は扁平上皮癌のマーカーである。小細胞癌は神経内分泌分化を示す腫瘍で、SCCは代表的マーカーにならない。",
+      "sourceIds": [
+        "SRC9"
+      ]
+    },
+    {
+      "label": "c",
+      "verdict": "incorrect",
+      "reason": "AFPは肝細胞癌の血清マーカーであり、小細胞肺癌のマーカーではない。",
+      "sourceIds": [
+        "SRC9"
+      ]
+    },
+    {
+      "label": "d",
+      "verdict": "correct",
+      "reason": "ProGRPはガストリン放出ペプチドの前駆体で、小細胞肺癌で特異性高く上昇する。腺癌・扁平上皮癌・大細胞癌での陽性率は低く、NSEより鑑別に優れる。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "incorrect",
+      "reason": "PIVKA-IIはAFPと相補的に用いる肝細胞癌のマーカーで、小細胞肺癌の診断には用いない。",
+      "sourceIds": [
+        "SRC9"
+      ]
+    }
+  ],
+  "aiAdvice": "腫瘍マーカーは「臓器名→マーカー」の丸暗記で済ませがちですが、小細胞肺癌は神経内分泌分化を示す腫瘍なので、ProGRPはその性格とセットで覚えると忘れません。AFP・PIVKA-IIは肝細胞癌のペア、と対で整理しておくと、消去法でも迷いにくくなります。",
+  "yomimono": "腫瘍マーカーは「この癌ならこれ」と丸暗記しがちですが、今回の答えは小細胞肺癌が神経内分泌分化を示す腫瘍だという性格につながっています。ProGRPはガストリン放出ペプチドの前駆体で、小細胞肺癌で特異性高く上昇し、NSEより非小細胞肺癌との鑑別に優れるとされます。一方、CEAは消化器癌など腺癌系、SCCは扁平上皮癌、AFPとPIVKA-IIは肝細胞癌のマーカーです。マーカーの背景にある腫瘍の性格まで一緒に覚えておくと、組織型の鑑別問題や腫瘍随伴症候群の問題にも応用できます。ただしマーカーはあくまで推定の補助で、確定診断は生検・細胞診で行います。",
+  "tables": [
+    {
+      "title": "選択肢のマーカーと対応する腫瘍",
+      "columns": [
+        "マーカー",
+        "対応する腫瘍",
+        "小細胞肺癌での位置づけ"
+      ],
+      "rows": [
+        [
+          "CEA",
+          "消化器癌をはじめとする腺癌系腫瘍",
+          "特異的ではない"
+        ],
+        [
+          "SCC抗原",
+          "扁平上皮癌",
+          "代表的マーカーではない"
+        ],
+        [
+          "AFP",
+          "肝細胞癌",
+          "マーカーではない"
+        ],
+        [
+          "ProGRP",
+          "小細胞肺癌",
+          "特異性が高く、NSEより鑑別に優れる"
+        ],
+        [
+          "PIVKA-II",
+          "肝細胞癌（AFPと相補的）",
+          "マーカーではない"
+        ]
+      ]
+    }
+  ],
+  "eraNote": "",
+  "correctionHistory": []
+}

@@ -1,0 +1,112 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 113,
+    "block": "E",
+    "number": 7,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/113-E-007",
+    "sourcePdf": "tp190415-01e_01.pdf",
+    "sourcePdfSha256": "fa543147f784469bcf59a0266107c5d3dda32079013c9f2b73b018605ab09278",
+    "sourcePdfPages": [
+      7,
+      7
+    ]
+  },
+  "kbConceptId": "sbar-clinical-communication",
+  "kbSha": "3fe46b6bef79858bb21e954c416aaebd2f7256f0",
+  "summary": "SBARのRは、報告者が「必要と考える対応」を提案する部分。この会話では④「まずは酸素投与を開始すべきと考えます」が該当する。",
+  "keyPoints": [
+    "S＝今の問題（②息苦しさ）、B＝経過・治療（①術後・維持輸液）、A＝所見と評価（③）、R＝提案する対応（④）に分けて判別する。",
+    "⑤は指導医の応答（共同診察の提案）で、研修医が行うSBARの要素ではない。"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "incorrect",
+      "reason": "「昨日手術を行い維持輸液を継続中」は、現在の呼吸苦を考えるための手術歴・治療内容なのでBackgroundである。対応の提案ではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "incorrect",
+      "reason": "「本日明け方から息苦しさを訴えている」は、いま患者に起きている主訴・問題なのでSituationである。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "label": "c",
+      "verdict": "incorrect",
+      "reason": "SpO2 92%、両側のcoarse crackles、心不全の疑いは、客観的所見と報告者の評価なのでAssessmentである。「どうすべきか」までは述べていない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "label": "d",
+      "verdict": "correct",
+      "reason": "「まずは酸素投与を開始すべき」は、報告者である研修医が次に必要と考える対応を提案しており、Recommendation（Request）にあたる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "incorrect",
+      "reason": "「一緒に病状を確認しましょう」は、報告を受けた指導医の応答（共同診察・再評価の提案）である。研修医が行うRecommendationとは区別される。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC3",
+        "SRC4"
+      ]
+    }
+  ],
+  "aiAdvice": "SBARの問題は、医学知識より「その発言が何をしているか」で振り分けると迷いません。現状ならS、経過や治療ならB、所見と判断ならA、「どうしたいか」ならRです。④のように「〜すべき」と提案していればR、と覚えておくと解きやすくなります。指導医の発言を混ぜてくる選択肢にも注意してください。",
+  "yomimono": "SBARは、「何が起きていて、どう考え、何をしてほしいか」を短く伝えるための型です。S・B・A・Rの順に話すと、聞き手は全体像をつかみやすくなります。この問題で大切なのは、研修医の④「酸素投与を開始すべき」がR、つまり報告者が提案する対応だという点です。一方、指導医の⑤「一緒に確認しましょう」は受け手の応答であり、Rではありません。Rには必要な対応のほか、懸念、緊急度、うまくいかない場合の代替案も含められます。報告の後には、受け手が復唱し、発信者が意図と合っているか確かめる閉ループの確認を組み合わせることがあります。型に当てはめて話す練習は、急な場面で頭を整理する助けになります。",
+  "tables": [
+    {
+      "title": "この会話のSBAR対応",
+      "columns": [
+        "要素",
+        "内容",
+        "該当する発言"
+      ],
+      "rows": [
+        [
+          "S（Situation）",
+          "現在の主訴・問題",
+          "②本日明け方から息苦しさを訴えている"
+        ],
+        [
+          "B（Background）",
+          "関連する手術歴・治療内容",
+          "①昨日手術、維持輸液を継続中"
+        ],
+        [
+          "A（Assessment）",
+          "客観的所見と報告者の評価",
+          "③SpO2 92%、両側coarse crackles、心不全の疑い"
+        ],
+        [
+          "R（Recommendation）",
+          "報告者が提案する対応",
+          "④まずは酸素投与を開始すべき"
+        ],
+        [
+          "（SBAR外）",
+          "指導医の応答",
+          "⑤一緒に病状を確認しましょう"
+        ]
+      ]
+    }
+  ],
+  "eraNote": "",
+  "correctionHistory": []
+}
