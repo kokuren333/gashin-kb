@@ -1,0 +1,96 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 111,
+    "block": "G",
+    "number": 68,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/111-G-068",
+    "sourcePdf": "tp170425-01g_01.pdf",
+    "sourcePdfSha256": "95610276c70621acf85dce54fca2b8f6e573bb5dc24ee6b14b6d32a2a4d5ee0a",
+    "sourcePdfPages": [
+      36,
+      37
+    ]
+  },
+  "kbConceptId": "acute-respiratory-failure-assessment",
+  "kbSha": "7fda44880eeeb9fa1c957201a2d63239ce3303bc",
+  "summary": "酸素投与下でもPaO2 63 Torrの両側肺病変では、換気される肺が減り、肺コンプライアンスが低下する。",
+  "keyPoints": [
+    "リザーバー付マスク酸素下でPaO2 63 Torrなら、A-aDO2は著明に開大する。",
+    "PaO2/FiO2比は酸素投与量を補正した指標で、この症例では低値になる。"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "incorrect",
+      "reason": "リザーバー付マスク6 L/分でPaO2 63 Torrにとどまる。FiO2を0.4と低めに見積もってもA-aDO2は約180 Torrで、低下ではなく著明な開大である。",
+      "sourceIds": [
+        "SRC7"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "correct",
+      "reason": "発熱・呼吸困難・両側のcoarse cracklesがあり、肺胞が滲出液や浮腫液で満たされて換気肺が減る病態である。同じ換気量でも高い圧が要り、コンプライアンスは低下する。",
+      "sourceIds": [
+        "SRC3",
+        "SRC7"
+      ]
+    },
+    {
+      "label": "c",
+      "verdict": "incorrect",
+      "reason": "換気されない肺胞へ流れる血流が増えて酸素不応性の低酸素血症をきたすため、シャントは減少ではなく増加する。",
+      "sourceIds": [
+        "SRC7"
+      ]
+    },
+    {
+      "label": "d",
+      "verdict": "incorrect",
+      "reason": "酸素投与下でPaO2が63 Torrにとどまるので、PaO2/FiO2比は大きく低下する。上昇とは逆である。ARDSの重症度分類にもこの比を用いる。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "incorrect",
+      "reason": "気道抵抗が低下する根拠は問題文にない。この病態では肺の膨らみにくさ(コンプライアンス低下)が主体で、分泌物や浮腫があればむしろ気道抵抗は上昇しうる。",
+      "sourceIds": [
+        "SRC7"
+      ]
+    }
+  ],
+  "aiAdvice": "「PaO2 63 Torr」だけを見て軽症と判断しないことが大切です。酸素投与下の値であることに注目してください。呼吸生理の問題では、まず「換気される肺が減っていないか」を考えると、コンプライアンス・シャント・A-aDO2の方向がまとめて整理できます。",
+  "yomimono": "ARDSの定義は更新されてきました。2012年のBerlin定義は、誘因から1週間以内の発症、両側陰影、心不全や体液過剰では説明できない呼吸不全、PEEP 5 cmH2O以上でのPaO2/FiO2 300 mmHg以下を要件とし、200超〜300以下を軽症、100超〜200以下を中等症、100以下を重症とします。2000年のARMA試験では、予測体重あたり6 mL/kgの低一回換気量とプラトー圧30 cmH2O以下で死亡率が39.8%から31.0%に低下し、肺保護換気の土台になりました。酸素投与量で補正して酸素化を見る視点が、この問題の入口です。",
+  "tables": [
+    {
+      "title": "Berlin定義によるARDSの重症度(PEEP/CPAP 5 cmH2O以上)",
+      "columns": [
+        "重症度",
+        "PaO2/FiO2比",
+        "導出コホートの死亡率"
+      ],
+      "rows": [
+        [
+          "軽症",
+          "200 mmHg超〜300 mmHg以下",
+          "27%"
+        ],
+        [
+          "中等症",
+          "100 mmHg超〜200 mmHg以下",
+          "32%"
+        ],
+        [
+          "重症",
+          "100 mmHg以下",
+          "45%"
+        ]
+      ]
+    }
+  ],
+  "eraNote": "",
+  "correctionHistory": []
+}

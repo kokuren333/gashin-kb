@@ -1,0 +1,111 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 111,
+    "block": "I",
+    "number": 9,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/111-I-009",
+    "sourcePdf": "tp170425-01i_01.pdf",
+    "sourcePdfSha256": "a72bc69b4799cb75506daa0a32da61e4763c9fe8218da680ea07180b05901e47",
+    "sourcePdfPages": [
+      10,
+      10
+    ]
+  },
+  "kbConceptId": "bartter-syndrome",
+  "kbSha": "7fda44880eeeb9fa1c957201a2d63239ce3303bc",
+  "summary": "Bartter症候群はヘンレ係蹄太い上行脚（③）のNaCl再吸収障害による。他の4疾患は障害部位が別である。",
+  "keyPoints": [
+    "図の③は太い上行脚で、NKCC2・ROMK・ClC-Kbなどの障害がBartter症候群を起こす",
+    "低K血症・代謝性アルカローシス・高レニン高アルドステロンで血圧は正常〜低値",
+    "他疾患は部位と酸塩基の向きで区別する"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "incorrect",
+      "reason": "①は糸球体で、腎性尿崩症の障害部位ではない。腎性尿崩症は集合管主細胞のV2受容体またはAQP2の障害で、図では⑤側にあたる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC8"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "incorrect",
+      "reason": "②は近位尿細管。Gitelman症候群は遠位曲尿細管のNCC障害で、図では④側にあたる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC6"
+      ]
+    },
+    {
+      "label": "c",
+      "verdict": "correct",
+      "reason": "③はヘンレ係蹄の太い上行脚で、Bartter症候群はここでのNa・K・Cl再吸収障害による。部位と疾患の組合せが正しい。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "label": "d",
+      "verdict": "incorrect",
+      "reason": "④は遠位曲尿細管。遠位尿細管性アシドーシスは遠位尿細管・集合管のα介在細胞のH⁺分泌障害で、高Cl性の代謝性アシドーシスを呈する。",
+      "sourceIds": [
+        "SRC2",
+        "SRC9"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "incorrect",
+      "reason": "⑤は集合管。Fanconi症候群は近位尿細管（図の②）の全般的な再吸収障害で、糖・リン酸・アミノ酸・重炭酸が尿中へ失われる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC9"
+      ]
+    }
+  ],
+  "aiAdvice": "この種の問題は、まず図に部位名を自分で書き込むところから始めましょう。部位が決まれば、輸送体と疾患は一本の線でつながります。「Bartter＝ヘンレ、Gitelman＝遠位曲、Fanconi＝近位」と部位でまとめておくと迷いません。",
+  "yomimono": "太い上行脚は、糸球体で濾過された塩化ナトリウムの25〜30％を再吸収する部位です。ここでNKCC2がNa・K・2Clを細胞内へ運び込みますが、この働きを保つにはROMKがカリウムを管腔へ戻し続けることが欠かせません。NKCC2、ROMK、基底側のClC-Kb、その補助サブユニットbarttinのどれが壊れても塩の再吸収が落ち、遠位ネフロンへ塩が流れ込みます。その結果、集合管でカリウムと水素イオンが捨てられ、低カリウム血症と代謝性アルカローシスになります。体液量が減るのでレニン・アルドステロンは上がりますが、血圧は正常から低めにとどまります。一か所の輸送障害が全身の電解質と循環へ波及する腎の連鎖を、この疾患でたどれます。",
+  "tables": [
+    {
+      "title": "図の部位と疾患の対応",
+      "columns": [
+        "番号",
+        "部位",
+        "対応する疾患・障害"
+      ],
+      "rows": [
+        [
+          "①",
+          "糸球体",
+          "選択肢の疾患とは対応しない"
+        ],
+        [
+          "②",
+          "近位尿細管",
+          "Fanconi症候群"
+        ],
+        [
+          "③",
+          "ヘンレ係蹄太い上行脚",
+          "Bartter症候群"
+        ],
+        [
+          "④",
+          "遠位曲尿細管",
+          "Gitelman症候群"
+        ],
+        [
+          "⑤",
+          "集合管",
+          "腎性尿崩症、遠位尿細管性アシドーシス"
+        ]
+      ]
+    }
+  ],
+  "eraNote": "",
+  "correctionHistory": []
+}

@@ -1,0 +1,102 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 117,
+    "block": "F",
+    "number": 62,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/117-F-062",
+    "sourcePdf": "tp220502-01f_01.pdf",
+    "sourcePdfSha256": "4fbfcc52f6fd44cef7211dca3830f0d5de6817fc8fa1bd438c28470372f6cf36",
+    "sourcePdfPages": [
+      44,
+      44
+    ]
+  },
+  "kbConceptId": "copd-exacerbation-hypercapnia-oxygen",
+  "kbSha": "7fda44880eeeb9fa1c957201a2d63239ce3303bc",
+  "summary": "室内気でPaO2 56 Torr（≦60）かつPaCO2 54 Torr（＞45）なのでⅡ型呼吸不全。HCO3-上昇でpHは7.41に保たれ、代償された慢性高二酸化炭素血症である。",
+  "keyPoints": [
+    "Ⅰ型・Ⅱ型の区別はPaCO2 45 Torrで行う。慢性ではPaCO2の値よりpHとHCO3-を見る。",
+    "COPDでは呼気流速制限により呼気時間が延長し、呼気性の呼吸困難となる。",
+    "PaO2/FIO2は採血時のFIO2で計算する。本例は室内気での採血なのでFIO2 0.21を用い、56÷0.21≒267となり、200未満ではない。"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "correct",
+      "reason": "室内気でPaO2 56 Torrと60 Torr以下で、PaCO2 54 Torrは45 Torrを超える。よってⅡ型（高二酸化炭素血症性）呼吸不全である。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "incorrect",
+      "reason": "この症例は喫煙歴50年のCOPDで、胸鎖乳突筋の肥大、呼吸音減弱、喘鳴がある。呼気流速制限のため呼気時間は延長し、短縮ではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "label": "c",
+      "verdict": "incorrect",
+      "reason": "喘鳴と呼吸音減弱を伴うCOPD増悪であり、呼吸困難は呼気性が典型である。吸気性呼吸困難はこの病態に合わない。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "label": "d",
+      "verdict": "incorrect",
+      "reason": "採血は室内気（FIO2 0.21）で行われている。56÷0.21≒267で200以上であり、200未満ではない。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "incorrect",
+      "reason": "pH 7.41は正常域で、PaCO2は54 Torrと高い。HCO3- 33.1 mEq/Lの上昇はそれを腎性に代償した結果である。アルカローシスではなく、代償された慢性の呼吸性アシドーシスの所見である。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    }
+  ],
+  "aiAdvice": "血液ガスは「PaO2・PaCO2・pH・HCO3-」を順に読む癖をつけると、迷いにくくなります。この問題はPaCO2 54 TorrでもpHが7.41なので、慢性で代償されたⅡ型と読めます。PaO2/FIO2は採血時のFIO2で割る（この問題は室内気なので0.21）という点も、一度やっておくと本番で落ち着いて対応できます。",
+  "yomimono": "血液ガスを見るとき、まず「PaCO2が高い」で止まりがちです。でも慢性のCOPDでは、PaCO2 54 Torrでも危険とは限りません。腎臓がHCO3-を溜めてpHを7.41に戻していれば、体はすでに高二酸化炭素血症と折り合いをつけています。だからⅡ型呼吸不全の診断はPaCO2が45 Torrを超えるかどうかで決め、急性の悪化かどうかはpHで読み分けます。この症例のようにpHが保たれていても、増悪時に高濃度酸素を急に入れると、換気血流比の不均等が悪化してPaCO2がさらに上がりえます。数字を一つずつ眺めるのではなく、PaCO2・pH・HCO3-を三点セットで読む癖をつけると、慢性か急性かが見えてきます。",
+  "tables": [
+    {
+      "title": "呼吸不全の型と、高二酸化炭素血症の読み分け",
+      "columns": [
+        "区分",
+        "判定条件",
+        "この症例への当てはめ"
+      ],
+      "rows": [
+        [
+          "Ⅰ型呼吸不全",
+          "室内気でPaO2≦60 Torr、PaCO2≦45 Torr",
+          "PaCO2 54 Torrのため該当しない"
+        ],
+        [
+          "Ⅱ型呼吸不全",
+          "室内気でPaO2≦60 Torr、PaCO2＞45 Torr",
+          "PaO2 56 Torr、PaCO2 54 Torrで該当"
+        ],
+        [
+          "代償された慢性高二酸化炭素血症",
+          "PaCO2高値でもHCO3-上昇によりpHが正常域（7.35以上）",
+          "HCO3- 33.1 mEq/L、pH 7.41で該当"
+        ],
+        [
+          "急性の呼吸性アシドーシス",
+          "PaCO2＞45 TorrかつpH＜7.35",
+          "pH 7.41のため該当しない"
+        ]
+      ]
+    }
+  ],
+  "eraNote": "",
+  "correctionHistory": []
+}

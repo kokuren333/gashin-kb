@@ -1,0 +1,75 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 119,
+    "block": "B",
+    "number": 28,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/119-B-028",
+    "sourcePdf": "tp250428-01b_01.pdf",
+    "sourcePdfSha256": "2efc2b4ac847bdc3fce590644ee9212135385a7e279da103ac5530ec0623bb10",
+    "sourcePdfPages": [
+      14,
+      14
+    ]
+  },
+  "kbConceptId": "copd-exacerbation-infection-management",
+  "kbSha": "7fda44880eeeb9fa1c957201a2d63239ce3303bc",
+  "summary": "CO2貯留を伴うCCOPD増悪では、在宅量から小幅に増やした鼻カニューラ2 L/分で開始し、SpO2 88〜92%に滴定する。",
+  "keyPoints": [
+    "pH 7.35・PaCO2 55 Torrで高二酸化炭素血症があり、高濃度酸素は避ける。",
+    "目標はSpO2 88〜92%で、動脈血ガスで再評価しながら流量を調整する。",
+    "薬物療法と調節酸素でも副呼吸筋使用を伴う高度の呼吸困難が改善しなければNIVを検討する。"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "incorrect",
+      "reason": "リザーバー付マスク15 L/分は高濃度酸素になる。PaCO2 55 Torrの本例では高二酸化炭素血症をさらに悪化させるおそれがある。",
+      "sourceIds": [
+        "SRC6",
+        "SRC7"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "incorrect",
+      "reason": "10 L/分でもリザーバー付マスクは高濃度酸素となる。CO2貯留のある増悪の初期対応で行う調節酸素の原則に反する。",
+      "sourceIds": [
+        "SRC6",
+        "SRC7"
+      ]
+    },
+    {
+      "label": "c",
+      "verdict": "incorrect",
+      "reason": "5 L/分は在宅1 L/分からの増量幅が大きすぎる。CO2貯留のある本例では、SpO2が目標上限の92%を超えやすい。",
+      "sourceIds": [
+        "SRC5",
+        "SRC6"
+      ]
+    },
+    {
+      "label": "d",
+      "verdict": "correct",
+      "reason": "1 L/分投与下でSpO2 87%と目標未満のため、2 L/分へ小幅に増量する。SpO2 88〜92%を目標に滴定し、血液ガスで再評価する。",
+      "sourceIds": [
+        "SRC5",
+        "SRC6"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "incorrect",
+      "reason": "すでに1 L/分でSpO2 87%、PaO2 50 Torrと低酸素がある。0.5 L/分への減量では低酸素がさらに悪化する。",
+      "sourceIds": [
+        "SRC5",
+        "SRC6"
+      ]
+    }
+  ],
+  "aiAdvice": "酸素投与量を問う問題では、まず「CO2貯留があるか」と「SpO2が目標の88〜92%に入っているか」を確認しましょう。本問はSpO2 87%でまだ低いので、減らさずに少しだけ増やすのが正解です。極端な選択肢が並んだら、中間の低流量が答えになりやすいです。",
+  "yomimono": "「酸素は多いほど安心」という直感が裏目に出る場面の一つが、CO2貯留を伴うCOPDです。高濃度酸素で高二酸化炭素血症が悪化する背景には、Haldane効果、低酸素性肺血管収縮の解除、呼吸ドライブの低下が挙げられています。院外で高濃度酸素を投与された増悪患者で死亡が増えたという報告もあり、酸素は薬と同じく量を決めて使うものだと分かります。本問のように在宅酸素中でも、増悪時は流量をただ増やすのではなく、目標のSpO2 88〜92%に合わせて滴定し、血液ガスで確かめます。低すぎる酸素も高すぎる酸素も害になるため、狙う数値の幅が狭いのです。",
+  "tables": [],
+  "eraNote": "",
+  "correctionHistory": []
+}

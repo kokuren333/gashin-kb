@@ -1,0 +1,116 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 118,
+    "block": "C",
+    "number": 18,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/118-C-018",
+    "sourcePdf": "tp240424-01c_01.pdf",
+    "sourcePdfSha256": "73929fecb918e00aaa133f9e96504ef2461253dc965a307b9ec9e8c0904f902e",
+    "sourcePdfPages": [
+      12,
+      12
+    ]
+  },
+  "kbConceptId": "comprehensive-geriatric-assessment-cga7",
+  "kbSha": "7fda44880eeeb9fa1c957201a2d63239ce3303bc",
+  "summary": "CGA7は意欲・認知機能・手段的ADL・基本的ADL・情緒の7項目で、経済状況は含まれない。",
+  "keyPoints": [
+    "CGA7の7項目：意欲1、認知2（復唱・遅延再生）、手段的ADL1、基本的ADL2（入浴・排泄）、情緒1",
+    "経済状況などの社会的背景は本格的なCGAの評価領域で、CGA7には入らない"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "incorrect",
+      "reason": "意欲はCGA7の項目1で、診察時に自分から挨拶するかなどを観察して評価する。含まれるので「含まれないもの」ではない。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "correct",
+      "reason": "経済状況はCGA全体の社会的背景の領域には入るが、CGA7の7項目には含まれない。したがって本問の正答。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "label": "c",
+      "verdict": "incorrect",
+      "reason": "認知機能は項目2（3語の復唱）と項目4（遅延再生）で評価する。含まれるので誤り。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "label": "d",
+      "verdict": "incorrect",
+      "reason": "基本的ADLは項目5（入浴）と項目6（排泄）で評価する。含まれるので誤り。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "incorrect",
+      "reason": "手段的ADLは項目3で、外来では来院手段（バス・電車・自家用車など）を尋ねて評価する。含まれるので誤り。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    }
+  ],
+  "aiAdvice": "CGA7は「意欲・認知（復唱と遅延再生）・IADL・BADL（入浴と排泄）・情緒」と、項目の順に口ずさんで覚えると取りこぼしません。「含まれないもの」を選ぶ問題では、社会的背景や経済状況、聴力・視力が定番の外れ選択肢になります。",
+  "yomimono": "CGA7は、短い診察時間の中で「この人に詳しい評価が必要か」を拾い上げるための、7つの問いかけです。診察室に入ってきた患者が自分から挨拶するか、「ここまでどうやって来ましたか」と尋ねて移動手段を確認する、といった日常の会話や観察がそのまま評価になります。3つの言葉（桜・猫・電車）を覚えてもらい、途中で別の質問を挟んでから思い出してもらうのも、この仕組みの一部です。7項目のどれかに引っかかったときは、Vitality Index、MMSE・HDS-R、IADL尺度、Barthel Index、GDS-15といった詳細な尺度へ進みます。一方で、経済状況や住環境といった社会的背景は、本格的なCGAでは大切な評価領域ですが、CGA7の7項目には入っていません。簡易版は「機能の問題を見つける入口」に徹し、生活背景まで含めた全体像は、その後の多職種による評価で描いていく、という役割分担になっています。",
+  "tables": [
+    {
+      "title": "CGA7の7項目と異常時の詳細評価",
+      "columns": [
+        "項目",
+        "領域",
+        "異常時の次の評価"
+      ],
+      "rows": [
+        [
+          "1",
+          "意欲",
+          "Vitality Index"
+        ],
+        [
+          "2",
+          "認知機能（復唱）",
+          "MMSE・HDS-R"
+        ],
+        [
+          "3",
+          "手段的ADL",
+          "IADL尺度"
+        ],
+        [
+          "4",
+          "認知機能（遅延再生）",
+          "MMSE・HDS-R"
+        ],
+        [
+          "5",
+          "基本的ADL（入浴）",
+          "Barthel Index"
+        ],
+        [
+          "6",
+          "基本的ADL（排泄）",
+          "Barthel Index"
+        ],
+        [
+          "7",
+          "情緒",
+          "GDS-15"
+        ]
+      ]
+    }
+  ],
+  "eraNote": "",
+  "correctionHistory": []
+}

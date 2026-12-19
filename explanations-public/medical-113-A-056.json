@@ -1,0 +1,72 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 113,
+    "block": "A",
+    "number": 56,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/113-A-056",
+    "sourcePdf": "tp190415-01a_01.pdf",
+    "sourcePdfSha256": "a928d2e84d217be7ffabf737ebfa4520af2c417b8b3b7bcc4e0b6d15ef735476",
+    "sourcePdfPages": [
+      45,
+      45
+    ]
+  },
+  "kbConceptId": "clostridioides-difficile-infection",
+  "kbSha": "7fda44880eeeb9fa1c957201a2d63239ce3303bc",
+  "summary": "抗菌薬2週間投与後の頻回下痢・発熱・白血球増多を示す入院高齢者では、まず便中C. difficileトキシンを調べる。",
+  "keyPoints": [
+    "本例は抗菌薬投与後1〜2週で下痢・腹痛・発熱が出現しており、抗菌薬関連のCDIを疑う典型的な経過である。",
+    "便検査は下痢症状のある患者の新鮮便に対して行う。トキシンEIAは特異度が高く、感度はやや低い。",
+    "CDIが疑われる場合は、原因抗菌薬をできるだけ早く中止するのが第一の原則である（本例の肺炎のように原疾患の治療を続ける必要があれば、CDIを起こしにくい抗菌薬へ変更を検討する）。重症例（白血球≧15,000/μLまたはクレアチニン＞1.5 mg/dL）では中止に加えて抗CDI薬をすぐに開始する。止痢薬は投与しない。"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "incorrect",
+      "reason": "ベロトキシンは腸管出血性大腸菌感染症の検査である。本例は抗菌薬長期投与中の院内発症の下痢で、血便の記載もないため、まずCDIを考える。",
+      "sourceIds": [
+        "SRC7",
+        "SRC1"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "incorrect",
+      "reason": "β-D-グルカンは深在性真菌症の補助診断マーカーである。抗菌薬関連の下痢・腸炎の原因検索としては適さない。",
+      "sourceIds": [
+        "SRC12"
+      ]
+    },
+    {
+      "label": "c",
+      "verdict": "incorrect",
+      "reason": "便中H. pylori抗原は胃のH. pylori感染の診断に用いる。抗菌薬投与後の急性の下痢と左下腹部痛の原因を調べる検査ではない。",
+      "sourceIds": [
+        "SRC9"
+      ]
+    },
+    {
+      "label": "d",
+      "verdict": "correct",
+      "reason": "高齢、入院中、抗菌薬2週間投与後の頻回下痢、発熱、左下腹部圧痛、白血球増多がそろい、CDIが最も疑われる。診断のためにまず便中トキシンを調べる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "incorrect",
+      "reason": "IGRAは結核菌感染の診断に用いる血液検査である。本例の下痢の原因検索にはならない。",
+      "sourceIds": [
+        "SRC8"
+      ]
+    }
+  ],
+  "aiAdvice": "「抗菌薬投与後の下痢」と読めた時点で、頭の中の答えはCDIの便中トキシン検査です。この問題は、聞き慣れない検査名に迷わないかを見ています。ベロトキシンはEHEC、β-D-グルカンは真菌、IGRAは結核と、各検査がどの疾患に対応するかを1行ずつ押さえておくと、消去法でも迷いません。",
+  "yomimono": "抗菌薬は感染症を治す一方、腸内細菌叢も乱してしまう。空いた腸で増えるのが Clostridioides difficile だ。偏性嫌気性の芽胞形成菌で、芽胞は乾燥や胃酸、アルコール消毒薬に強く、病室の環境表面に長く残る。そのためケア後の手指衛生は流水と石けんが基本になる。急性期病院の入院患者では無症候性の保菌が2割前後に及ぶので、検査は下痢のある患者の新鮮便に行うのが原則だ。本問の出題当時は Clostridium difficile と呼ばれた菌名も、2016年の分類再編で改められている。名前が変わっても、抗菌薬のあとの下痢でまず疑うという臨床の型は変わらない。",
+  "tables": [],
+  "eraNote": "本問は第113回（2019年）の出題である。当時の「Clostridium difficile」は、現在はClostridioides difficileと呼ぶ。正答は現在も変わらない。診断では、現在はGDH抗原とトキシンの併用や核酸増幅検査（NAAT）も行われる。",
+  "correctionHistory": []
+}

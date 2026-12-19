@@ -1,0 +1,72 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 119,
+    "block": "D",
+    "number": 39,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/119-D-039",
+    "sourcePdf": "tp250428-01d_01.pdf",
+    "sourcePdfSha256": "e02c2bcf6933971e0ee4273aab1520bca824f37efc52d48c4d44baa603444f8f",
+    "sourcePdfPages": [
+      31,
+      31
+    ]
+  },
+  "kbConceptId": "chronic-kidney-disease-mineral-and-bone-disorder",
+  "kbSha": "7fda44880eeeb9fa1c957201a2d63239ce3303bc",
+  "summary": "血清Ca 12.1 mg/dL（補正後約12.7）の高カルシウム血症があり、活性型ビタミンD製剤が中止すべき薬剤である。",
+  "keyPoints": [
+    "活性型ビタミンDは腸管Ca吸収を高め、高Ca血症では禁忌で減量・中止の対象",
+    "Alb 3.4 g/dLなので補正Caは約12.7 mg/dLとさらに高い",
+    "高Ca血症自体が腎機能を悪化させ、倦怠感やCr上昇の一因になりうる"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "incorrect",
+      "reason": "ループ利尿薬は尿中Ca排泄を増やし、高Ca血症の是正に寄与しうる。両下肢の浮腫もあり、この症例では中止対象ではない。",
+      "sourceIds": [
+        "SRC5"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "incorrect",
+      "reason": "名称に反して血清Ca濃度には影響しない降圧薬である。血圧146/80 mmHgの75歳CKD患者では降圧のため継続でき、高Ca血症の原因ではない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC8"
+      ]
+    },
+    {
+      "label": "c",
+      "verdict": "incorrect",
+      "reason": "代謝性アシドーシスの治療薬で、血清Caを上げる作用はない。HCO3- 21 mEq/Lの軽度低下に対する治療であり、Ca値を理由に中止する薬ではない。",
+      "sourceIds": [
+        "SRC2"
+      ]
+    },
+    {
+      "label": "d",
+      "verdict": "incorrect",
+      "reason": "腎性貧血の治療薬で、血清Caには関与しない。Hb 10.0 g/dLはガイドラインの目標下限にあたり、継続が妥当である。",
+      "sourceIds": [
+        "SRC2"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "correct",
+      "reason": "腸管Ca吸収を強く促進し、過剰で高Ca血症をきたす。Ca 12.1 mg/dLの本例では禁忌にあたり、減量または中止が必要である。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ]
+    }
+  ],
+  "aiAdvice": "薬の名前が並ぶ問題では、まず検査値の異常（今回はCa 12.1）を一つ見つけ、それを動かす薬を探すと迷いません。「カルシウム拮抗薬」のような名前の紛らわしさにも落ち着いて対応しましょう。",
+  "yomimono": "高カルシウム血症というと悪性腫瘍や副甲状腺の病気を思い浮かべがちですが、実際の診療では薬剤が原因のことも少なくありません。活性型ビタミンDは腸管からのカルシウム吸収を強く促すため、過剰になると高カルシウム血症をきたします。添付文書にも、高カルシウム血症の患者には投与せず、出現したら直ちに中止すると記載されています。しかも高カルシウム血症は腎機能そのものを悪化させうるため、骨やミネラル代謝のために続けている薬が、逆にクレアチニン上昇の背景になる場合があります。長く通院する患者ほど薬が積み重なり、開始当時の理由が見直されないまま続きがちです。クレアチニンが急に上がったときは、新しい病気を探すだけでなく、今の薬と検査値が噛み合っているかを点検する習慣が役立ちます。",
+  "tables": [],
+  "eraNote": "",
+  "correctionHistory": []
+}

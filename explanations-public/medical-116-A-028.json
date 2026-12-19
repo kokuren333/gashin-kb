@@ -1,0 +1,110 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 116,
+    "block": "A",
+    "number": 28,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/116-A-028",
+    "sourcePdf": "tp220421-01a_01.pdf",
+    "sourcePdfSha256": "39cdf48012529de10f95e9bcdb8af97bb7d344e10ce856feca1f9485eb931b3f",
+    "sourcePdfPages": [
+      22,
+      22
+    ]
+  },
+  "kbConceptId": "acute-hepatitis-a",
+  "kbSha": "7fda44880eeeb9fa1c957201a2d63239ce3303bc",
+  "summary": "IgM型HA抗体陽性が決め手。HBs抗原・IgM型HBc抗体・HCV抗体・HCV-RNAは陰性で、急性A型肝炎と診断する。",
+  "keyPoints": [
+    "血清IgM型HA抗体陽性が急性A型肝炎の診断の決め手",
+    "臨床像だけでは肝炎の型は区別できず、血清学的検査が必須",
+    "男性同性間性的接触はA型肝炎のリスク因子だが、性交渉歴だけでは型は決まらない"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "correct",
+      "reason": "IgM型HA抗体陽性で急性A型肝炎と確定できる。倦怠感・食欲不振・悪心、黄疸、褐色尿、肝腫大、AST・ALT優位の上昇という経過もよく合う。",
+      "sourceIds": [
+        "SRC2",
+        "SRC6"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "incorrect",
+      "reason": "HBs抗原もIgM型HBc抗体も陰性であり、急性B型肝炎は否定的。同性間性交渉歴があっても血清マーカーが陰性なら選べない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC8"
+      ]
+    },
+    {
+      "label": "c",
+      "verdict": "incorrect",
+      "reason": "HCV抗体もHCV-RNAも陰性で、C型肝炎の現感染を示す所見がない。",
+      "sourceIds": [
+        "SRC6",
+        "SRC8"
+      ]
+    },
+    {
+      "label": "d",
+      "verdict": "incorrect",
+      "reason": "D型肝炎はHBV感染がある場合にのみ成立する。この患者はHBs抗原陰性でHBV感染を示す所見がなく、D型肝炎は考えにくい。",
+      "sourceIds": [
+        "SRC8"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "incorrect",
+      "reason": "IgA型HEV抗体は陰性で、E型肝炎を示す所見がない。一方でIgM型HA抗体が陽性であり、A型肝炎で説明できる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC8"
+      ]
+    }
+  ],
+  "aiAdvice": "急性肝炎の問題では、症状や性交渉歴に引っ張られる前にマーカーを順に確認しましょう。HBs抗原、IgM型HBc抗体、HCV抗体、IgM型HA抗体を見れば型は決まります。TPHAのような目立つ異常値は、設問の主題と無関係な「ひっかけ」のことも多いです。落ち着いて、何を問われているかに戻りましょう。",
+  "yomimono": "A型肝炎は、症状だけでは他の急性ウイルス性肝炎と見分けがつきません。倦怠感、食欲不振、悪心、黄疸、褐色尿は、A型からE型まで共通して現れるからです。だから診断は血清学に頼ります。A型ならIgM型HA抗体、B型ならHBs抗原とIgM型HBc抗体といった具合です。日本では2018年、欧州や台湾で流行した株が男性同性間性的接触者を中心に広がり、届出数は926例に達しました。糞口感染のA型肝炎が、性的接触を介して広がったわけです。A型肝炎は慢性化せず、終生免疫が得られます。一方で、日本では60歳未満の約99%が抗体をもたないと推定されています。安全で有効なワクチンもあり、感染リスクのある成人には接種が勧められています。問題文の「同性間の性交渉歴」は、型を決める根拠ではなく、リスク因子を示すヒントです。最後は必ず血清マーカーで確かめましょう。",
+  "tables": [
+    {
+      "title": "急性ウイルス性肝炎の血清マーカー",
+      "columns": [
+        "型",
+        "現感染・急性感染を示すマーカー",
+        "この症例の結果"
+      ],
+      "rows": [
+        [
+          "A型",
+          "IgM型HA抗体",
+          "陽性"
+        ],
+        [
+          "B型",
+          "HBs抗原、IgM型HBc抗体",
+          "ともに陰性"
+        ],
+        [
+          "C型",
+          "抗HCV抗体陽性に続くHCV RNA陽性",
+          "ともに陰性"
+        ],
+        [
+          "D型",
+          "HBV感染の存在が前提",
+          "HBs抗原陰性"
+        ],
+        [
+          "E型",
+          "IgM型HEV抗体、HEV RNA",
+          "IgA型HEV抗体陰性"
+        ]
+      ]
+    }
+  ],
+  "eraNote": "",
+  "correctionHistory": []
+}

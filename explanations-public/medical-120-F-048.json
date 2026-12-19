@@ -1,0 +1,73 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 120,
+    "block": "F",
+    "number": 48,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/120-F-048",
+    "sourcePdf": "tp260424-01f_01.pdf",
+    "sourcePdfSha256": "dd8bc56975518b7eaa9c44da1005eb6a1550a8b2f9fb41d17d78154e02f89fa7",
+    "sourcePdfPages": [
+      27,
+      27
+    ]
+  },
+  "kbConceptId": "central-diabetes-insipidus",
+  "kbSha": "7fda44880eeeb9fa1c957201a2d63239ce3303bc",
+  "summary": "口渇・多飲・多尿（6〜8 L/日）で尿糖陰性、MRIは下垂体後葉の異常を示唆し、中枢性尿崩症。AVP不足で尿を濃縮できず、尿浸透圧が低下する。",
+  "keyPoints": [
+    "検査所見は尿量3,000 mL/日以上、尿浸透圧300 mOsm/kg以下",
+    "T1強調矢状断で後葉の高信号（bright spot）が明瞭でないことが診断の支持になる",
+    "血清Naは正常上限〜高値。低下はAVP過剰（SIADH）の方向"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "incorrect",
+      "reason": "尿ケトン体陽性はインスリン不足（糖尿病性ケトアシドーシス等）の所見。本症例は尿糖（－）の水代謝異常で、ケトン体は予想されない。",
+      "sourceIds": [
+        "SRC8",
+        "SRC3"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "correct",
+      "reason": "AVP不足で集合管での水再吸収が起こらず、大量の低張尿となる。尿浸透圧300 mOsm/kg以下は診断基準の検査所見で、6〜8 L/日の多尿と一致する。",
+      "sourceIds": [
+        "SRC2",
+        "SRC1"
+      ]
+    },
+    {
+      "label": "c",
+      "verdict": "incorrect",
+      "reason": "血清尿素窒素の低下は診断基準に含まれない。本症例は口腔乾燥があり脱水傾向のため、低下を予想する根拠はない。",
+      "sourceIds": [
+        "SRC2"
+      ]
+    },
+    {
+      "label": "d",
+      "verdict": "incorrect",
+      "reason": "飲水が追いつかなければ高Na血症に傾き、診断基準でも血清Naは正常上限に近づく。低下はSIADHなどAVP過剰側の所見で、本症例とは逆。",
+      "sourceIds": [
+        "SRC2",
+        "SRC6"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "incorrect",
+      "reason": "髄液検査は診断基準の項目ではない。本症例の病態はAVP不足による水再吸収障害であり、髄液細胞数の増加を予想する根拠はない。",
+      "sourceIds": [
+        "SRC2"
+      ]
+    }
+  ],
+  "aiAdvice": "「多尿＋尿糖陰性」と見たら、まず尿が薄いか濃いかを考えましょう。血清が濃いのに尿が薄い、というちぐはぐさが尿崩症の核心です。MRIの後葉bright spotも、T1強調像でぜひ探す癖をつけてください。",
+  "yomimono": "尿崩症は、名前のとおり尿が「崩れる」ほど出てしまう病気です。意外に思われがちですが、下垂体後葉は抗利尿ホルモン（バゾプレシン）の合成の場ではなく、視床下部で作られたものを貯蔵・放出する倉庫です。T1強調MRIでは正常の後葉が高信号の点（bright spot）として見え、中枢性尿崩症ではこの輝度が低下します。ただし多尿が表に出るには、バゾプレシン作動性ニューロンの90%以上が失われる必要があるとされ、後葉には大きな予備能があります。つまり症状が出た時点で、障害はかなり進んでいるわけです。水が出ていく一方でも、飲水できれば血清Naは保たれますが、飲水が追いつかないと高ナトリウム血症と脱水に傾きます。本症例の口腔乾燥は、その入り口のサインと読めます。",
+  "tables": [],
+  "eraNote": "",
+  "correctionHistory": []
+}

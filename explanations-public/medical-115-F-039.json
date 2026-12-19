@@ -1,0 +1,89 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 115,
+    "block": "F",
+    "number": 39,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/115-F-039",
+    "sourcePdf": "tp210416-01f_01.pdf",
+    "sourcePdfSha256": "6c3731e98de073ceb41fe6579c9e09512e5c0939df7edc080cf467aec9cfdb36",
+    "sourcePdfPages": [
+      20,
+      20
+    ]
+  },
+  "kbConceptId": "acute-respiratory-failure-assessment",
+  "kbSha": "7fda44880eeeb9fa1c957201a2d63239ce3303bc",
+  "summary": "SpO2 94%はPaO2約76 Torr、SpO2 88%は約55 Torrに相当する。解離曲線の対応から、安静時76→労作後55 Torrのcが該当する。",
+  "keyPoints": [
+    "SpO2とPaO2はS字状の解離曲線で結ばれ、非線形である",
+    "SpO2 88%はPaO2約55 Torrで、60 Torr未満の領域に入る",
+    "室内気の肺胞気酸素分圧は約100 Torrで、PaO2がこれを大きく超えることはない"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "incorrect",
+      "reason": "安静時SpO2 94%に対しPaO2 96 Torrは高すぎる。SpO2 94%はPaO2約76 Torrに相当し、労作後76 TorrもSpO2 88%とは合わない。",
+      "sourceIds": [
+        "SRC10"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "incorrect",
+      "reason": "安静時PaO2 88 TorrはSpO2 94%に対し高く、労作後PaO2 66 TorrもSpO2 88%（約55 Torr）に対し高すぎる。",
+      "sourceIds": [
+        "SRC10"
+      ]
+    },
+    {
+      "label": "c",
+      "verdict": "correct",
+      "reason": "安静時SpO2 94%はPaO2約76 Torr、労作後SpO2 88%は約55 Torrに相当し、両方の値がこの症例の経過と一致する。",
+      "sourceIds": [
+        "SRC10"
+      ]
+    },
+    {
+      "label": "d",
+      "verdict": "incorrect",
+      "reason": "安静時PaO2 58 TorrはSpO2約89〜90%に相当し、安静時SpO2 94%と合わない。安静時から低酸素になってしまう。",
+      "sourceIds": [
+        "SRC10"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "incorrect",
+      "reason": "室内気での肺胞気酸素分圧は約100 Torrであり、安静時PaO2 116 Torrはあり得ない。SpO2 94%とも対応しない。",
+      "sourceIds": [
+        "SRC7",
+        "SRC10"
+      ]
+    }
+  ],
+  "aiAdvice": "SpO2とPaO2の対応は「94→76、88→55、90→60」くらいを数字で覚えておくと、選択肢を数秒で切れます。解離曲線のS字を思い出し、60 Torr付近から先はPaO2が少し下がるだけでSpO2が急に落ちる、という感覚も一緒に持っておきましょう。",
+  "yomimono": "パルスオキシメータは指先を挟むだけで酸素化を教えてくれますが、測っているのは動脈血酸素分圧そのものではなく、ヘモグロビンの酸素飽和度の推定値です。両者を結ぶ酸素-ヘモグロビン解離曲線はS字を描きます。PaO2が60 Torr付近より高い領域では曲線が平らに近く、PaO2が多少動いてもSpO2はあまり変わりません。ところがそれ以下では曲線が急に立ち下がり、PaO2のわずかな低下でSpO2が大きく落ちます。この問題の数値もその対応を使います。SpO2 94%はPaO2約76 Torr、88%は約55 Torrです。だからSpO2が90%を切ったら、すでに急峻な部分に入っていると考えるべきです。6分間歩行試験の途中でSpO2が下がるのは、この急な坂を下っているところを見ているとも言えます。数字の暗記より曲線の形で覚えると、選択肢の吟味が速くなります。",
+  "tables": [
+    {
+      "title": "SpO2とPaO2の対応（解離曲線）",
+      "columns": [
+        "SpO2",
+        "PaO2の目安"
+      ],
+      "rows": [
+        [
+          "94%",
+          "約76 Torr"
+        ],
+        [
+          "88%",
+          "約55 Torr"
+        ]
+      ]
+    }
+  ],
+  "eraNote": "",
+  "correctionHistory": []
+}

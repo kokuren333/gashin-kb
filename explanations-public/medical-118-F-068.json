@@ -1,0 +1,127 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 118,
+    "block": "F",
+    "number": 68,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/118-F-068",
+    "sourcePdf": "tp240424-01f_01.pdf",
+    "sourcePdfSha256": "c91543c987e805a49694d0bf4f148a2ce66e39411d4edce6be55fba42da23b1b",
+    "sourcePdfPages": [
+      40,
+      43
+    ]
+  },
+  "kbConceptId": "acute-pyelonephritis",
+  "kbSha": "7fda44880eeeb9fa1c957201a2d63239ce3303bc",
+  "summary": "Cockcroft-Gaultで CrCl=(140−80)×72/(72×1.0)=60 mL/min（>50）。アンピシリン耐性でセファゾリン感性のため、狭域のセファゾリンCrCl>50の行（D）を選ぶ。",
+  "keyPoints": [
+    "血清クレアチニンは変更時点の現在値1.0 mg/dLを使う（入院時の1.3ではない）。",
+    "感受性結果が判明したら、感性の狭域薬（セファゾリン）へ標的治療として絞る。"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "incorrect",
+      "reason": "アンピシリンは薬剤感受性試験でRであり、CrCl>50の行でも選べない。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "incorrect",
+      "reason": "アンピシリンは耐性で、CrCl 10〜50の行でもない（本例のCrClは60）。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "label": "c",
+      "verdict": "incorrect",
+      "reason": "アンピシリン耐性であり、CrCl<10でもないため不適切。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "label": "d",
+      "verdict": "correct",
+      "reason": "CrClは60 mL/minで>50の行に該当する。E. coliはセファゾリン感性なので、血液培養・尿培養の結果に基づいてセファゾリンへ標的化できる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "incorrect",
+      "reason": "セファゾリン自体は適切だが、CrCl 10〜50の行は本例（60 mL/min）に合わない。入院時のCr 1.3を使うと誤ってこの行を選ぶ。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "label": "f",
+      "verdict": "incorrect",
+      "reason": "CrCl<10の行であり、本例の腎機能（60 mL/min）と大きく乖離する。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "label": "g",
+      "verdict": "incorrect",
+      "reason": "メロペネムは感性だが、セファゾリンで足りる感性菌に広域薬を使う必要がなく、狭域化の方針に反する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ]
+    },
+    {
+      "label": "h",
+      "verdict": "incorrect",
+      "reason": "メロペネムは広域で不要であり、CrCl 10〜50の行も本例に合わない。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "label": "i",
+      "verdict": "incorrect",
+      "reason": "広域のメロペネムで、CrCl<10の行でもあり、二重に不適切。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    }
+  ],
+  "aiAdvice": "この手の問題は、計算式に入れる数値の選び方で差がつきます。入院時の値ではなく、薬を変える「今」のクレアチニンを使うのがコツです。耐性・感性の表を先に見て選択肢を絞ってから計算すると、手早く確実に解けます。",
+  "yomimono": "この問題の肝は、計算式にどの値を入れるかです。入院時のクレアチニン1.3を使うとCrClは約46、現在値1.0なら60となり、表2で選ぶ行が変わります。腎機能は日々動くため、薬を変える時点の値で見直す姿勢が問われています。\n\n感染症の側面では、男性の腎盂腎炎はJAID/JSC感染症治療ガイドライン2015で複雑性として扱われます。本例も排尿困難を伴い、血流感染を合併しました。経験的治療を始めた後、安定している症例では抗菌薬開始後およそ3日目が再評価の目安で、培養・感受性の結果が出れば狭域の標的治療へ絞ります。血液培養2セットと尿培養を抗菌薬の前に採っていたからこそ、この絞り込みができました。",
+  "tables": [
+    {
+      "title": "どのクレアチニン値を使うかでCrClと選ぶ行が変わる（年齢80歳・体重72 kg）",
+      "columns": [
+        "使うCr値",
+        "計算",
+        "CrCl",
+        "表2の行"
+      ],
+      "rows": [
+        [
+          "入院時 1.3 mg/dL",
+          "(140−80)×72÷(72×1.3)",
+          "約46 mL/min",
+          "10〜50（E）"
+        ],
+        [
+          "現在 1.0 mg/dL",
+          "(140−80)×72÷(72×1.0)",
+          "60 mL/min",
+          "＞50（D）"
+        ]
+      ]
+    }
+  ],
+  "eraNote": "",
+  "correctionHistory": []
+}
