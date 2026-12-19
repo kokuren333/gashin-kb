@@ -1,0 +1,73 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 120,
+    "block": "B",
+    "number": 49,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/120-B-049",
+    "sourcePdf": "tp260424-01b_01.pdf",
+    "sourcePdfSha256": "4bb4e883a5bfbffaec53a5d24452ab98f867c3ef317cf4de99a10b354438f2ec",
+    "sourcePdfPages": [
+      32,
+      32
+    ]
+  },
+  "kbConceptId": "acute-cholangitis",
+  "kbSha": "44a41a1947f0910fd69c9e108f50bcb4969f8e46",
+  "summary": "右上腹部痛・悪寒戦慄・黄疸・炎症反応と胆道系酵素の上昇から急性胆管炎を考える。ワクチン接種歴（⑤）だけが診断の軸（全身炎症・胆汁うっ滞・画像）につながらない。",
+  "keyPoints": [
+    "急性胆管炎の診断は、全身炎症(A)・胆汁うっ滞(B)・画像所見(C)の組み合わせで行う（TG18/TG13）。",
+    "胆石などの胆道疾患歴は補助的な病歴で、胆石発作歴がなくても胆管炎は否定できない。",
+    "ワクチン接種歴はTG18/TG13の診断基準に含まれない。"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "incorrect",
+      "reason": "右上腹部痛と悪寒戦慄を伴う発熱は急性胆管炎を疑う重要な手掛かりであり、症状の確認として診断に寄与する。",
+      "sourceIds": [
+        "acute-cholangitis:S1"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "incorrect",
+      "reason": "痛みと発熱が翌朝も持続しているという経過は、来院時の所見と合わせて急性胆道感染を評価する問診に含まれる。",
+      "sourceIds": [
+        "acute-cholangitis:S1",
+        "acute-cholangitis:S2"
+      ]
+    },
+    {
+      "label": "c",
+      "verdict": "incorrect",
+      "reason": "右上腹部痛の性状を把握するための問診である。急性胆嚢炎では右肩に痛みが放散することがあり、放散の有無は胆道疾患を鑑別する際の参考になる。",
+      "sourceIds": [
+        "acute-cholangitis:S2",
+        "acute-cholangitis:S3"
+      ]
+    },
+    {
+      "label": "d",
+      "verdict": "incorrect",
+      "reason": "胆石などの胆道疾患歴は診断の補助になる。胆石発作歴がないだけでは胆管炎を否定できないため、確認する意義がある。",
+      "sourceIds": [
+        "acute-cholangitis:S1"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "correct",
+      "reason": "インフルエンザ・新型コロナのワクチン接種歴は、全身炎症・胆汁うっ滞・画像のいずれの評価にもつながらず、診断に直接寄与しない。",
+      "sourceIds": [
+        "acute-cholangitis:S1",
+        "acute-cholangitis:S2"
+      ]
+    }
+  ],
+  "aiAdvice": "「下線部のうち寄与しないもの」を探す問題は、各項目が診断基準（全身炎症・胆汁うっ滞・画像）や病歴のどこに結びつくかを一つずつ当てはめていくと迷いにくいです。本問では、ワクチン接種歴（⑤）だけがどの診断根拠にもつながらないので、「どの診断根拠にもつながらないもの」を探す目で各項目を読みましょう。",
+  "yomimono": "急性胆管炎といえば、発熱・黄疸・右上腹部痛の「Charcot三徴」が有名です。ただ、Charcot三徴は急性胆管炎を強く示唆する一方で感度が低く、三徴だけでは診断基準として不十分とされます。そこで現在は、全身炎症・胆汁うっ滞・画像所見を組み合わせて診断するTokyo Guidelinesの考え方が使われています。症状の「型」に頼りすぎず、血液検査と画像で裏づけるという姿勢が基準に表れているわけです。胆管閉塞などで胆道内圧が上昇すると、感染胆汁中の微生物やエンドトキシンが全身循環へ移行し、全身性炎症反応を来し得ます。治療の基本は、重症度に応じた抗菌薬投与、胆道ドレナージ、原因治療です。本問は問診の読み解きですが、診断基準の骨格を押さえておけば、どの情報が診断に結びつくかを落ち着いて仕分けできます。",
+  "tables": [],
+  "eraNote": null,
+  "correctionHistory": []
+}
