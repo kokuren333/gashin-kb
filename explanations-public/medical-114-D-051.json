@@ -1,0 +1,77 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 114,
+    "block": "D",
+    "number": 51,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/114-D-051",
+    "sourcePdf": "tp200421-01d_01.pdf",
+    "sourcePdfSha256": "dbbd41901b75a0385fcf8b83cf7fbdd5d1e16ec43bc891712a73d1915f024abc",
+    "sourcePdfPages": [
+      44,
+      44
+    ]
+  },
+  "kbConceptId": "methotrexate-associated-lymphoproliferative-disorder",
+  "kbSha": "5c8b86a9e8901181f9b74b36677ac7b019d9ea2c",
+  "summary": "関節リウマチでMTX長期投与中の発熱・無痛性多発リンパ節腫大はMTX関連リンパ増殖性疾患を疑い、まずMTXを中止する。",
+  "keyPoints": [
+    "リンパ球減少・LD高値・sIL-2R高値はMTX-LPDを支持する所見",
+    "MTX中止後の自然退縮は報告で約50〜67%、退縮しなければ化学療法を検討",
+    "確定診断にはリンパ節生検による組織診断が必要"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "incorrect",
+      "reason": "NSAIDはRAの対症療法薬で、この症例のリンパ増殖の原因ではない。中止しても発熱やリンパ節腫大は改善しない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "incorrect",
+      "reason": "JAK阻害薬の追加は免疫抑制をさらに強め、リンパ増殖を助長しうる。リンパ増殖性疾患が疑われる場面で加える薬剤ではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC9"
+      ]
+    },
+    {
+      "label": "c",
+      "verdict": "incorrect",
+      "reason": "抗TNF-α抗体の追加も免疫抑制の上乗せで、治療にならない。この症例で優先すべきは原因薬の中止である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "label": "d",
+      "verdict": "incorrect",
+      "reason": "原因薬剤はMTXであり、プレドニゾロンの中止ではリンパ増殖性病変は退縮せず、RAの再燃を招くおそれがある。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "correct",
+      "reason": "8年間のMTX投与中に発熱、無痛性の多発リンパ節腫大、リンパ球減少、LD・sIL-2R上昇があり、MTX-LPDが考えられる。まず原因薬MTXを中止して経過をみる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC4"
+      ]
+    }
+  ],
+  "aiAdvice": "「MTX長期投与中のRA患者に発熱とリンパ節腫大」を見たら、感染症や再燃の評価と並んで必ずMTX-LPDを鑑別に挙げましょう。治療は足し算ではなく、原因薬をやめる引き算から始まります。",
+  "yomimono": "メトトレキサートはRA治療の中心的な薬剤ですが、長く使う中で、まれにリンパ球が腫瘍性に増える病気が生じることがあります。これがMTX関連リンパ増殖性疾患です。発熱や痛みのないリンパ節腫大で見つかり、リンパ球減少やLD、可溶性IL-2受容体の上昇を伴うことがあります。この病気の特徴は、MTXを中止するだけで病変が小さくなる例が約半数以上あることです。報告では約6割でEBウイルスが検出され、EBV陽性は中止後の自然退縮と関連しました。通常のリンパ腫なら診断後すぐ化学療法を考えますが、MTX-LPDでは原因薬をやめて数週間様子をみる選択肢があります。ただし、退縮しない例にはR-CHOPなど化学療法を行い、退縮後も再燃しうるため長期の経過観察が欠かせません。薬が原因になりうるという視点が、治療方針を大きく変えます。",
+  "tables": [],
+  "eraNote": "出題当時（2020年）はWHO分類第4版で他の医原性免疫不全関連リンパ増殖性疾患に分類されていた。2022年の第5版で整理されたが、MTX中止を第一とする方針は変わらない。",
+  "correctionHistory": []
+}

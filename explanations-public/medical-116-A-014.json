@@ -1,0 +1,105 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 116,
+    "block": "A",
+    "number": 14,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/116-A-014",
+    "sourcePdf": "tp220421-01a_01.pdf",
+    "sourcePdfSha256": "39cdf48012529de10f95e9bcdb8af97bb7d344e10ce856feca1f9485eb931b3f",
+    "sourcePdfPages": [
+      11,
+      11
+    ]
+  },
+  "kbConceptId": "infection-associated-malignancies",
+  "kbSha": "5c8b86a9e8901181f9b74b36677ac7b019d9ea2c",
+  "summary": "C型肝炎ウイルスは肝細胞癌、H. pyloriは胃癌の原因。HPVは子宮頸癌、HTLV-1は成人T細胞白血病・リンパ腫と結びつく。",
+  "keyPoints": [
+    "HPVは子宮頸部などが関連部位で、子宮体部は含まれない",
+    "EBVは上咽頭癌・リンパ腫・胃癌と関連し、膵癌は含まれない",
+    "HCVとH. pyloriは慢性炎症を介する間接的な発がんが主体"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "incorrect",
+      "reason": "HPVの関連部位は子宮頸部・外陰・腟・陰茎・肛門・口腔・中咽頭などで、子宮体部は含まれない。子宮頸癌との取り違えを狙った選択肢。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "incorrect",
+      "reason": "HTLV-1が原因となる腫瘍は成人T細胞白血病・リンパ腫であり、肺癌は関連腫瘍に含まれない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC5"
+      ]
+    },
+    {
+      "label": "c",
+      "verdict": "correct",
+      "reason": "HCVの慢性感染は肝硬変を経て肝細胞癌の原因となる。感染から発がんまで数十年かかることがある。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ]
+    },
+    {
+      "label": "d",
+      "verdict": "correct",
+      "reason": "Helicobacter pyloriは非噴門部胃癌の原因であり、胃MALTリンパ腫の原因でもある。組合せとして正しい。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "incorrect",
+      "reason": "EBVは上咽頭癌・Burkittリンパ腫・胃癌などと関連するが、膵癌は十分な証拠のある関連腫瘍に含まれない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ]
+    }
+  ],
+  "aiAdvice": "この手の組合せ問題は、病原体ごとに「代表的な腫瘍を2〜3個」言えるようにしておくと、紛らわしい選択肢を落ち着いて切れます。HPVは子宮頸癌、HTLV-1はATL、EBVは上咽頭癌とリンパ腫、と臓器のずれを意識して覚えましょう。",
+  "yomimono": "世界の新規がんの約12%は感染が原因と推計されており、その多くは既存の手段で予防できると考えられています。HPVやB型肝炎にはワクチンがあり、C型肝炎は直接作用型抗ウイルス薬の内服12〜24週間で95%超が治ります。ピロリ菌は除菌で対応できます。つまり感染関連がんは、がんの中でも「原因に手が届く」部類です。一方で、感染から発がんまでの道のりは長く、HPVから子宮頸癌までは通常15〜20年、HCVから肝細胞癌も数十年を要することがあります。HTLV-1の感染者でも、生涯にATLを発症するのは約5%にとどまります。感染は発がんの入口にすぎず、長い時間と宿主側の条件が重なって初めてがんに至るのです。この時間差こそ、スクリーニングや治療介入が意味を持つ余地になります。国試で病原体と腫瘍の組合せを問うのは、原因が分かればがんを防げる、という医療の原点を確認する意味もあるのでしょう。",
+  "tables": [
+    {
+      "title": "病原体と関連する主な腫瘍",
+      "columns": [
+        "病原体",
+        "関連する主な腫瘍"
+      ],
+      "rows": [
+        [
+          "HPV",
+          "子宮頸癌、肛門癌、中咽頭癌、腟癌、外陰癌、陰茎癌"
+        ],
+        [
+          "HCV",
+          "肝細胞癌、非Hodgkinリンパ腫"
+        ],
+        [
+          "H. pylori",
+          "非噴門部胃癌、胃MALTリンパ腫"
+        ],
+        [
+          "HTLV-1",
+          "成人T細胞白血病・リンパ腫"
+        ],
+        [
+          "EBV",
+          "上咽頭癌、Burkittリンパ腫、Hodgkinリンパ腫、胃癌など"
+        ]
+      ]
+    }
+  ],
+  "eraNote": "",
+  "correctionHistory": []
+}

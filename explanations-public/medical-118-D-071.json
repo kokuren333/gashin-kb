@@ -1,0 +1,105 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 118,
+    "block": "D",
+    "number": 71,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/118-D-071",
+    "sourcePdf": "tp240424-01d_01.pdf",
+    "sourcePdfSha256": "c7461eba2c6f1dec4431f6841cd8bf677d654fdc89060bcda06694e5fe64792c",
+    "sourcePdfPages": [
+      63,
+      63
+    ]
+  },
+  "kbConceptId": "microscopic-polyangiitis",
+  "kbSha": "5c8b86a9e8901181f9b74b36677ac7b019d9ea2c",
+  "summary": "MPO-ANCA高値・間質性肺炎・蛋白尿と血尿・Cr上昇からMPAを考える。MPAでできたしやすいのは肺胞出血とRPGN。",
+  "keyPoints": [
+    "胸部CTは両側下肺の胸膜直下優位に網状影と蜂巣状の嚢胞影を認め、間質性肺炎の所見。fine cracklesと合う。",
+    "MPAの主要症候は、RPGN、肺出血または間質性肺炎、腎・肺以外の臓器症状。本例はMPO-ANCA陽性で、肺と腎の所見がすでにそろっている。",
+    "心筋炎、後腹膜線維症、自己免疫性肝炎は、MPAの代表的な合併症として問われる病態ではない。"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "incorrect",
+      "reason": "MPAでも心病変は起こりうるが、肺・腎病変より頻度は低い。本例の肺と腎の所見を踏まえると、できたしやすい合併症として選ぶ病態ではない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "correct",
+      "reason": "肺胞出血は肺毛細血管炎によるMPAの主要症候で、死亡リスクの高い最重症の肺病変。本例は間質性肺炎とMPO-ANCA高値をすでに有し、咳嗽もあるため、合併しやすい。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ]
+    },
+    {
+      "label": "c",
+      "verdict": "incorrect",
+      "reason": "後腹膜線維症はIgG4関連疾患の代表的な罹患病変である。MPO-ANCA陽性の本例で、MPAに伴ってできたしやすい病態ではない。",
+      "sourceIds": [
+        "SRC12",
+        "SRC2"
+      ]
+    },
+    {
+      "label": "d",
+      "verdict": "incorrect",
+      "reason": "自己免疫性肝炎は抗核抗体または抗平滑筋抗体陽性、IgG高値、interface hepatitisを特徴とする独立した肝疾患で、MPAの合併症ではない。本例もAST・ALTは正常で抗核抗体は陰性である。",
+      "sourceIds": [
+        "SRC11",
+        "SRC2"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "correct",
+      "reason": "腎病変（壊死性糸球体腎炎）はMPAで最も高頻度にみられ、数週〜数か月でRPGNへ進行しうる。本例はすでに蛋白尿2＋、潜血3＋、Cr 1.3 mg/dLを示しており、RPGNへ進行する可能性が高い。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ]
+    }
+  ],
+  "aiAdvice": "MPAの問題は、ANCAの値だけでなく「肺」と「腎」の所見をそれぞれ拾えるかが問われます。本例では、尿検査で蛋白尿と血尿が見られること、胸部CTが間質性肺炎の所見であることが手がかりです。選択肢は「MPAの主要臓器は肺と腎」と覚えておけば、他の3つは迷わず切れます。",
+  "yomimono": "MPAは「腎臓の病気」と思われがちですが、肺も主役です。本例のように、咳や体重減少といった目立たない症状と間質性肺炎の所見だけで受診する人もいます。そこに尿の異常やMPO-ANCA高値が重なれば、血管炎を疑う手がかりになります。難病情報センターの概要では、腎病変と肺病変は約半数の例で同時に出現するとされ、肺病変には間質性肺炎に加えて肺胞出血があります。日本では高齢者に多く、年間発症率は人口100万人あたり約18人と欧米より高く、GPAよりMPAが優位という特徴もあります。「肺と腎を一緒に見る」という習慣が、見逃しを減らす第一歩になります。",
+  "tables": [
+    {
+      "title": "肺胞出血とRPGNを呈しうる疾患の判別点",
+      "columns": [
+        "疾患",
+        "自己抗体",
+        "腎の蛍光抗体法",
+        "その他の特徴"
+      ],
+      "rows": [
+        [
+          "MPA",
+          "MPO-ANCA（通常PR3-ANCA陰性）",
+          "免疫グロブリン・補体沈着なし/乏しい（pauci-immune型）",
+          "肉芽腫を欠く。本邦ではGPAより多い"
+        ],
+        [
+          "GPA",
+          "PR3-ANCA優位",
+          "pauci-immune型が中心",
+          "上気道・耳鼻咽喉領域や肺の壊死性肉芽腫性炎症"
+        ],
+        [
+          "抗GBM抗体病（Goodpasture症候群）",
+          "抗GBM抗体",
+          "糸球体係蹄壁に沿うIgGの線状沈着",
+          "ANCAとの二重陽性例も報告される"
+        ]
+      ]
+    }
+  ],
+  "eraNote": "公式正答は b と e の2つ選択。2つとも選んだ場合のみ正解で、現在の標準でも変わらない。",
+  "correctionHistory": []
+}

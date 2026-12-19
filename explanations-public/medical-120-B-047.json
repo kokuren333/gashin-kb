@@ -1,0 +1,98 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 120,
+    "block": "B",
+    "number": 47,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/120-B-047",
+    "sourcePdf": "tp260424-01b_01.pdf",
+    "sourcePdfSha256": "4bb4e883a5bfbffaec53a5d24452ab98f867c3ef317cf4de99a10b354438f2ec",
+    "sourcePdfPages": [
+      30,
+      31
+    ]
+  },
+  "kbConceptId": "liver-cirrhosis-ascites-portal-hypertension",
+  "kbSha": "5c8b86a9e8901181f9b74b36677ac7b019d9ea2c",
+  "summary": "腹部膨隆に加えて波動とshifting dullnessがあり、圧痛や筋性防御はない。この身体所見から予想されるのは腹水である。",
+  "keyPoints": [
+    "腹水の診察所見は、腹部膨隆・波動・体位変換で濁音界が移動するshifting dullnessである。",
+    "波動とshifting dullnessは腹水の所見であり、脾腫の所見ではない。",
+    "圧痛・筋性防御がなく、排便も保たれているため、腹膜炎やイレウスを示す所見はこの症例にない。"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "incorrect",
+      "reason": "波動とshifting dullnessは脾腫ではなく腹水を示す所見である。この症例には脾腫を示す所見がない。",
+      "sourceIds": [
+        "SRC5"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "correct",
+      "reason": "腹部膨隆、波動、体位変換によるshifting dullnessがそろっている。圧痛もないため、身体診察から予想されるのは腹水である。",
+      "sourceIds": [
+        "SRC5",
+        "SRC3"
+      ]
+    },
+    {
+      "label": "c",
+      "verdict": "incorrect",
+      "reason": "腹膜炎なら圧痛や筋性防御が予想されるが、この症例では腹部に圧痛がなく筋性防御もない。体温も36.8℃で、腹膜炎らしい所見はない。",
+      "sourceIds": [
+        "SRC3",
+        "SRC5"
+      ]
+    },
+    {
+      "label": "d",
+      "verdict": "incorrect",
+      "reason": "排便は1回/日の普通便で変化がなく、嘔吐の記載もない。この症例の波動とshifting dullnessは、腸管閉塞ではなく腹腔内の液体貯留を示す所見である。",
+      "sourceIds": [
+        "SRC5"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "incorrect",
+      "reason": "疼痛の訴えがなく、尿潜血も陰性で、肋骨脊柱角の叩打痛もない。腹部膨隆と体位で移動する濁音界は尿路結石では説明できない。",
+      "sourceIds": [
+        "SRC5"
+      ]
+    }
+  ],
+  "aiAdvice": "腹水の所見は「膨隆・波動・shifting dullness」の3点セットで覚えましょう。波動とshifting dullnessは脾腫ではなく腹水の所見です。長い症例文でも、診察所見の段落だけで答えに届く問題です。",
+  "yomimono": "腹水は、まず視診で腹部膨隆に気づき、次に波動を確かめ、最後に打診で体位変換による濁音界の移動、つまりshifting dullnessを見ることで診察室でもとらえられます。分類では、画像でのみ分かる少量がGrade 1、理学的に明らかな中等量がGrade 2、腹部が膨隆する大量がGrade 3です。この症例では波動とshifting dullnessがあり、腹水の方向を指します。ベルトがきつくなったという訴えも、腹部膨隆を裏づける大事な手がかりです。手を動かして得た所見が、次に行う腹部超音波検査へ話をつないでくれます。",
+  "tables": [
+    {
+      "title": "打診・触診所見の読み分け",
+      "columns": [
+        "所見",
+        "示唆すること",
+        "この症例"
+      ],
+      "rows": [
+        [
+          "shifting dullness（体位変換で濁音界が移動）",
+          "腹水",
+          "あり"
+        ],
+        [
+          "波動",
+          "腹水",
+          "あり"
+        ],
+        [
+          "圧痛・筋性防御",
+          "腹膜刺激（腹膜炎など）",
+          "なし"
+        ]
+      ]
+    }
+  ],
+  "eraNote": "",
+  "correctionHistory": []
+}

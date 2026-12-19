@@ -1,0 +1,97 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 113,
+    "block": "E",
+    "number": 51,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/113-E-051",
+    "sourcePdf": "tp190415-01e_01.pdf",
+    "sourcePdfSha256": "fa543147f784469bcf59a0266107c5d3dda32079013c9f2b73b018605ab09278",
+    "sourcePdfPages": [
+      33,
+      33
+    ]
+  },
+  "kbConceptId": "idiopathic-interstitial-pneumonia-ipf",
+  "kbSha": "5c8b86a9e8901181f9b74b36677ac7b019d9ea2c",
+  "summary": "両側下肺の胸膜直下に蜂巣肺を認め、背側下胸部のfine cracklesとKL-6高値を伴うため、IPF（UIPパターン）として拘束性障害と肺拡散能（DLCO）低下が予想される。",
+  "keyPoints": [
+    "この症例の鍵は、高齢男性・喫煙歴・半年の経過、背側下胸部のfine crackles、下肺優位の蜂巣肺、KL-6高値である。",
+    "線維化で肺が硬く縮むため拘束性障害となる。一秒率は保たれ、DLCOは低下し、A-aDO2は開大する。"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "incorrect",
+      "reason": "IPFのガス交換障害の中心は低酸素血症である。この症例は呼吸数22/分でSpO2 91%であり、高CO2血症は予想される所見ではない。",
+      "sourceIds": [
+        "SRC3"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "incorrect",
+      "reason": "線維化による拘束性障害ではVC・FVCが低下するが、一秒率は低下せず正常〜高値となる。一秒率の低下は、COPDや喘息のような閉塞性障害を示す所見である。",
+      "sourceIds": [
+        "SRC5",
+        "SRC6"
+      ]
+    },
+    {
+      "label": "c",
+      "verdict": "correct",
+      "reason": "肺胞隔壁の肥厚と毛細血管床の減少によってガス交換が障害され、DLCOは低下する。DLCO低下はIPFのほぼすべての患者でみられ、この症例で認められる可能性が高い。",
+      "sourceIds": [
+        "SRC3",
+        "SRC5"
+      ]
+    },
+    {
+      "label": "d",
+      "verdict": "incorrect",
+      "reason": "拡散障害と低酸素血症（SpO2 91%）があるため、A-aDO2は開大する方向である。低下は予想されない。",
+      "sourceIds": [
+        "SRC3"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "incorrect",
+      "reason": "気道過敏性の亢進は喘息・咳喘息の病態であり、IPFの病態ではない。この症例の咳嗽は線維化に伴うもので、喘鳴もなく、気道疾患を示す所見はない。",
+      "sourceIds": [
+        "SRC5"
+      ]
+    }
+  ],
+  "aiAdvice": "選択肢を一つずつ「この病気でその数値は上がるか、下がるか」と向きで考えると迷いません。IPFは肺が硬く縮む病気なので、肺活量とDLCOは下がり、一秒率は保たれ、A-aDO2は開きます。この向きを一組で覚えておくと、他の問題でも使えます。",
+  "yomimono": "画像で診断に近づき、呼吸機能で重症度を測る。IPFはそんな病気です。この症例のCTでは両側下肺の背側、胸膜直下に蜂巣肺が目立ちます。HRCTでUIPパターンがあり、既知の原因が除外できれば、肺生検をしなくてもIPFと診断できる場合があります。肺が硬く縮むため、一秒率は保たれたまま肺活量が下がる拘束性障害になります。DLCOの低下はIPFのほぼすべての患者でみられ、診断だけでなく重症度や予後の評価にも使われます。高齢で喫煙歴のある男性が長引く咳と労作時の息切れを訴え、背中側からパチパチという音が聞こえたら、まずこの病気を思い浮かべましょう。",
+  "tables": [
+    {
+      "title": "拘束性障害（IPF）と閉塞性障害の呼吸機能の向き",
+      "columns": [
+        "項目",
+        "IPF（拘束性）",
+        "COPD・喘息（閉塞性）"
+      ],
+      "rows": [
+        [
+          "VC・FVC",
+          "低下",
+          "—"
+        ],
+        [
+          "一秒率",
+          "低下しない（正常〜高値）",
+          "低下"
+        ],
+        [
+          "気道過敏性",
+          "IPFの病態ではない",
+          "喘息・咳喘息の病態"
+        ]
+      ]
+    }
+  ],
+  "eraNote": "",
+  "correctionHistory": []
+}

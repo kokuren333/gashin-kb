@@ -1,0 +1,106 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 117,
+    "block": "C",
+    "number": 28,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/117-C-028",
+    "sourcePdf": "tp220502-01c_01.pdf",
+    "sourcePdfSha256": "f0a46a574d3a9b2b0132027a8fe93180fdcbd5a4cc527143715cba726d382322",
+    "sourcePdfPages": [
+      17,
+      17
+    ]
+  },
+  "kbConceptId": "icf-framework-and-adl-assessment",
+  "kbSha": "5c8b86a9e8901181f9b74b36677ac7b019d9ea2c",
+  "summary": "ADLの評価法はBarthel Index。JCS・GCSは意識レベル、BPRSは精神症状、MMSEは認知機能の評価で、ADL評価ではない。",
+  "keyPoints": [
+    "BIは食事・移乗・整容・トイレ動作・入浴・平地歩行・階段昇降・更衣・排便/排尿コントロールの10項目でADLを評価する。",
+    "「評価対象は何か」で整理する：意識（JCS・GCS）、精神症状（BPRS）、認知機能（MMSE）、日常生活動作（BI）。",
+    "掃除・洗濯・買い物などはIADLで、基本的ADLの項目ではない。"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "correct",
+      "reason": "BIは食事やトイレ動作など身の回りの基本動作10項目の自立度を測るADL評価法で、リハビリテーション計画書でもADL評価に使われる。本問で唯一ADLを評価する尺度である。",
+      "sourceIds": [
+        "SRC3"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "incorrect",
+      "reason": "JCSは覚醒度による意識障害の分類（3-3-9度方式）で、評価対象は意識レベルである。日常生活動作の自立度は測れない。",
+      "sourceIds": [
+        "SRC5"
+      ]
+    },
+    {
+      "label": "c",
+      "verdict": "incorrect",
+      "reason": "GCSは開眼・言語・運動反応から意識レベルを評価する尺度である。ADLの評価法ではない。",
+      "sourceIds": [
+        "SRC6"
+      ]
+    },
+    {
+      "label": "d",
+      "verdict": "incorrect",
+      "reason": "BPRSは精神症状の有無と重症度を評価する尺度で、動作の自立度を見るものではない。",
+      "sourceIds": [
+        "SRC7"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "incorrect",
+      "reason": "MMSEは見当識・記憶・注意・言語などを調べる認知機能のスクリーニング検査で、ADLの評価法ではない。",
+      "sourceIds": [
+        "SRC8"
+      ]
+    }
+  ],
+  "aiAdvice": "略称が並ぶと焦りますが、「その尺度は何を測るか」を一言で言えれば解ける問題です。意識はJCS・GCS、精神症状はBPRS、認知機能はMMSE、身の回りの動作はBarthel Indexと、対象とセットで覚えておきましょう。",
+  "yomimono": "ADLの尺度は略称が似ていて紛らわしいが、「何を測るか」で整理すると迷わない。Barthel Indexは食事、移乗、整容、トイレ動作、入浴、平地歩行、階段昇降、更衣、排便・排尿コントロールの10項目で、身の回りの動作を見る。一方、JCSは覚醒度による3-3-9度方式、GCSは開眼・言語・運動の3要素で意識レベルを測る。GCSは1974年にTeasdaleとJennettが、急性脳損傷患者の意識状態を伝えるために記述した尺度である。BPRSは精神症状、MMSEは認知機能が対象になる。なお掃除・洗濯・買い物はIADLで、厚労省のリハビリテーション計画書では、IADLの評価にFrenchay Activity Indexが使われる。尺度名は、測る対象とセットで覚えておこう。",
+  "tables": [
+    {
+      "title": "評価尺度と評価対象の対応",
+      "columns": [
+        "尺度",
+        "評価対象",
+        "特徴"
+      ],
+      "rows": [
+        [
+          "Barthel Index〈BI〉",
+          "ADL（日常生活動作）",
+          "食事・移乗・整容・トイレ動作・入浴・平地歩行・階段昇降・更衣・排便/排尿コントロールの10項目"
+        ],
+        [
+          "Japan Coma Scale〈JCS〉",
+          "意識レベル",
+          "覚醒度による3-3-9度方式"
+        ],
+        [
+          "Glasgow Coma Scale〈GCS〉",
+          "意識レベル",
+          "開眼・言語・運動反応の3要素"
+        ],
+        [
+          "Brief Psychiatric Rating Scale〈BPRS〉",
+          "精神症状",
+          "症状の有無と重症度を評価"
+        ],
+        [
+          "Mini-Mental State Examination〈MMSE〉",
+          "認知機能",
+          "見当識・記憶・注意・言語などのスクリーニング"
+        ]
+      ]
+    }
+  ],
+  "eraNote": "",
+  "correctionHistory": []
+}

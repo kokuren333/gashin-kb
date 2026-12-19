@@ -1,0 +1,116 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 112,
+    "block": "C",
+    "number": 36,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/112-C-036",
+    "sourcePdf": "tp180511-01c_01.pdf",
+    "sourcePdfSha256": "235cae8dfad67c989f830fe6c15cd62978e57af7a3bdfd2bfb8cd117272a17bc",
+    "sourcePdfPages": [
+      24,
+      24
+    ]
+  },
+  "kbConceptId": "maintenance-intravenous-fluid-selection",
+  "kbSha": "5c8b86a9e8901181f9b74b36677ac7b019d9ea2c",
+  "summary": "1,500 mLでNa約130 mEq・K約30 mEqを満たすのはB液（Na 126、K 30）。ブドウ糖3.2%で末梢投与も可能。",
+  "keyPoints": [
+    "Na目標は食塩7.5 g未満≒約128 mEq、K目標は平均摂取の半分≒約30 mEq",
+    "1日総量（濃度×1,500 mL）で判断する。1号液・3号液などの番号では選ばない",
+    "ブドウ糖は5%以下なら末梢静脈から投与できる"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "incorrect",
+      "reason": "Naは1,500 mLで45 mEqと目標の約3分の1。ブドウ糖20%は高浸透圧で末梢静脈からは投与できない。",
+      "sourceIds": [
+        "SRC9"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "correct",
+      "reason": "1,500 mLでNa 126 mEq（食塩約7.4 g）、K 30 mEq、ブドウ糖48 gとなり、Na・Kの両条件を満たす。ブドウ糖3.2%で末梢投与も可能。",
+      "sourceIds": [
+        "SRC4",
+        "SRC5",
+        "SRC6"
+      ]
+    },
+    {
+      "label": "c",
+      "verdict": "incorrect",
+      "reason": "Kは30 mEqで条件を満たすが、Naは52.5 mEq（食塩約3.1 g）で目標を大きく下回る。",
+      "sourceIds": [
+        "SRC6"
+      ]
+    },
+    {
+      "label": "d",
+      "verdict": "incorrect",
+      "reason": "Naは195 mEqと過剰で、Kは6 mEqしか入らない。ブドウ糖も含まず、この設定の条件に合わない。",
+      "sourceIds": [
+        "SRC7"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "incorrect",
+      "reason": "Kが全く入らない。Na 154 mEqは目標を上回り、ブドウ糖25 gもケトーシス予防の目安50 g/日に届かない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC8",
+        "SRC10"
+      ]
+    }
+  ],
+  "aiAdvice": "維持輸液の問題は、濃度を見て選ぶのではなく「濃度×投与量」で1日総量を出すのが近道です。食塩1 g≒Na 17 mEqの換算だけ覚えておけば、7.5 gで約128 mEqとすぐ目標が出て、選択肢を数十秒で絞れます。",
+  "yomimono": "「1号液」「3号液」といった番号は、病棟で自然に口にされる呼び名です。ただ、この問題が教えてくれるのは、番号ではなく中身を見よ、ということです。輸液ラベルにはNaとKの濃度、ブドウ糖の割合が書かれていますが、患者に入るのは濃度に投与量を掛けた1日総量です。今回なら1,500 mLの輸液でNaが約130 mEq、Kが約30 mEq入ればよく、そこから逆算すると必要な濃度は約85〜90 mEq/Lと20 mEq/Lになります。日本の維持液の分類では、2号液がNa 84 mEq/L、3号液がNa 35 mEq/Lです。同じ維持液と呼ばれても、Na濃度は倍以上違います。ブドウ糖にも意味があり、絶食中のケトーシスを防ぐ目安は1日50〜100 gとされます。ただしブドウ糖20%など浸透圧900 mOsm/L以上の液は、中心静脈から投与します。数字を掛け算する習慣は、輸液だけでなく薬の用量計算にも通じる臨床の基本動作です。",
+  "tables": [
+    {
+      "title": "1,500 mL投与時の1日総量（Na目標約128 mEq、K目標約30 mEq）",
+      "columns": [
+        "選択肢",
+        "Na(mEq)",
+        "K(mEq)",
+        "ブドウ糖(g)"
+      ],
+      "rows": [
+        [
+          "a. A液",
+          "45",
+          "30",
+          "300"
+        ],
+        [
+          "b. B液",
+          "126",
+          "30",
+          "48"
+        ],
+        [
+          "c. C液",
+          "52.5",
+          "30",
+          "64.5"
+        ],
+        [
+          "d. 乳酸リンゲル液",
+          "195",
+          "6",
+          "0"
+        ],
+        [
+          "e. 5%ブドウ糖液＋生理食塩液",
+          "154",
+          "0",
+          "25"
+        ]
+      ]
+    }
+  ],
+  "eraNote": "",
+  "correctionHistory": []
+}

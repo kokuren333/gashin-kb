@@ -1,0 +1,98 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 111,
+    "block": "H",
+    "number": 14,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/111-H-014",
+    "sourcePdf": "tp170425-01h_01.pdf",
+    "sourcePdfSha256": "4a0b33667e1c08b415ba5d101c3d3702064270f65ead571b852196b1a36c81f1",
+    "sourcePdfPages": [
+      10,
+      10
+    ]
+  },
+  "kbConceptId": "intravenous-fluid-sodium-chloride-calculation",
+  "kbSha": "5c8b86a9e8901181f9b74b36677ac7b019d9ea2c",
+  "summary": "Na⁺ 35 mEq/L×2 L＝70 mEq＝NaCl 70 mmol。58.44 mg/mmol を掛けて約4.1 gなので、最も近いのは4 g。",
+  "keyPoints": [
+    "1価イオンなので 1 mEq＝1 mmol。NaCl 1 mmol は58.44 mg",
+    "K⁺ 20 mEq/L は計算に使わない。輸液量2 Lを掛け忘れると約2 gの誤り"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "incorrect",
+      "reason": "2 gは約34 mEq分で、1 L分だけで計算した値。2,000 mLでは70 mEqなので足りない。Naの原子量23を分子量と取り違えても約1.6 gとなり、ここに寄る。",
+      "sourceIds": [
+        "SRC3",
+        "SRC7"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "correct",
+      "reason": "Na⁺ 70 mEq＝70 mmolで、×58.44 mg/mmol＝約4.09 g。1 gあたり約17.1 mEqで割る検算でも約4.1 gとなり、4 gが最も近い。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3",
+        "SRC7"
+      ]
+    },
+    {
+      "label": "c",
+      "verdict": "incorrect",
+      "reason": "6 gは約103 mEq分に当たり、本問のNa⁺ 70 mEqの約1.5倍で過大。",
+      "sourceIds": [
+        "SRC7"
+      ]
+    },
+    {
+      "label": "d",
+      "verdict": "incorrect",
+      "reason": "8 gは約137 mEq分で、本問の70 mEqのほぼ2倍。0.9%食塩液約890 mL分のNa量に相当する。",
+      "sourceIds": [
+        "SRC2",
+        "SRC7"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "incorrect",
+      "reason": "10 gは約171 mEq分で、0.9%食塩液1 L分の154 mEqをも上回る。本問の70 mEqの2倍以上で最も遠い。",
+      "sourceIds": [
+        "SRC2",
+        "SRC7"
+      ]
+    }
+  ],
+  "aiAdvice": "この手の問題は「mEq→mmol→mg」の順に単位を追うだけで解けます。Na⁺は23、NaClは58.44と、どちらの質量で掛けるかを一呼吸おいて確認しましょう。最後に輸液量2 Lを掛け忘れていないか見直すと、取りこぼしを防げます。",
+  "yomimono": "輸液の電解質組成は「mEq/L」で書かれますが、日々の感覚としては「食塩何gぶんか」のほうが捉えやすいものです。0.9%食塩液は1 Lに食塩9 gを含み、Na⁺は154 mEq/Lです。ここから、食塩1 gはおよそ17 mEqのNa⁺に相当すると見積もれます。本問の2,000 mLの維持液はNa⁺が合計70 mEqで、食塩に直すと約4 g、つまり0.9%食塩液ならわずか450 mL強に当たります。維持液は水分補給が主目的の低ナトリウム液であることが、数字からも実感できます。なお、成人の維持輸液ではNa⁺・K⁺・Cl⁻を各約1 mmol/kg/日とする目安が示されており、体重約70 kgなら本問の量とおおむね釣り合います。mEqとmmolは、Na⁺やCl⁻のような1価のイオンでは同じ値ですが、Ca²⁺やMg²⁺では1 mmolが2 mEqになる点も、あわせて押さえておきましょう。",
+  "tables": [
+    {
+      "title": "Na⁺量の食塩換算（本問と0.9%食塩液の比較）",
+      "columns": [
+        "輸液",
+        "Na⁺濃度",
+        "2,000 mL中のNa⁺",
+        "食塩換算"
+      ],
+      "rows": [
+        [
+          "本問の維持液",
+          "35 mEq/L",
+          "70 mEq",
+          "約4.1 g"
+        ],
+        [
+          "0.9%食塩液",
+          "154 mEq/L",
+          "308 mEq",
+          "約18 g"
+        ]
+      ]
+    }
+  ],
+  "eraNote": "",
+  "correctionHistory": []
+}

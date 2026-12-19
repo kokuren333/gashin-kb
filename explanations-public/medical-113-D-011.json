@@ -1,0 +1,108 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 113,
+    "block": "D",
+    "number": 11,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/113-D-011",
+    "sourcePdf": "tp190415-01d_01.pdf",
+    "sourcePdfSha256": "3f6273773d2bc66ef4f4df1ed72131301e58a72dc0ad117cd2e9c03f2fb074a6",
+    "sourcePdfPages": [
+      10,
+      10
+    ]
+  },
+  "kbConceptId": "neuromyelitis-optica-spectrum",
+  "kbSha": "5c8b86a9e8901181f9b74b36677ac7b019d9ea2c",
+  "summary": "髄液細胞数が顕著に増多(しばしば50/µL超、多核球を含む)する所見は、MSより視神経脊髄炎(NMOSD)を疑わせる。",
+  "keyPoints": [
+    "NMOSDの急性期髄液は細胞増多が顕著で、オリゴクローナルバンドは通常陰性",
+    "MSは側脳室周囲病変(Dawson fingers)が特徴で、NMOSDの脳MRIは正常または非特異的が多い",
+    "視力低下は両疾患に共通するため、鑑別には重症度・両側性・回復の悪さを見る"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "incorrect",
+      "reason": "視力低下は視神経炎の症状で、MSでもNMOSDでも起こる。有無では鑑別できず、重症度や回復の程度が判別点になる。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "incorrect",
+      "reason": "抗核抗体陽性は全身性自己免疫疾患の合併でみられうるが、NMOSDに特異的ではない。鑑別の決め手にならない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC9"
+      ]
+    },
+    {
+      "label": "c",
+      "verdict": "correct",
+      "reason": "髄液細胞数の増多、特に50/µL超で多核球を含む所見はNMOSDに特徴的である。MSでは軽度の増多にとどまるため、NMOSDを疑う所見となる。",
+      "sourceIds": [
+        "SRC10"
+      ]
+    },
+    {
+      "label": "d",
+      "verdict": "incorrect",
+      "reason": "末梢神経伝導速度の低下は末梢神経障害の所見である。NMOSDもMSも中枢神経疾患で、通常は鑑別に使えない。",
+      "sourceIds": [
+        "SRC9"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "incorrect",
+      "reason": "側脳室周囲病変(Dawson fingers)はMSに特徴的な所見で、NMOSDを疑う根拠にならない。NMOSDの脳MRIは正常か非特異的であることが多い。",
+      "sourceIds": [
+        "SRC1",
+        "SRC10"
+      ]
+    }
+  ],
+  "aiAdvice": "「MSっぽい所見」と「NMOっぽい所見」を対にして覚えると、このタイプの鑑別問題は素早く解けます。MSは側脳室周囲病変とOCB陽性、NMOSDは長い脊髄病変と髄液細胞増多、と整理しておきましょう。",
+  "yomimono": "視神経脊髄炎は、かつて多発性硬化症(MS)の一型である「視神経脊髄型MS」と考えられていた時期があります。2004〜2005年に抗アクアポリン4抗体が見つかり、アストロサイトを標的とする別の疾患だと分かりました。MSが一次性の脱髄疾患であるのに対し、こちらはアストロサイト障害が先に起こり、そのあとに脱髄や軸索障害が続くと考えられています。両者を分けることは治療にも直結します。インターフェロンβ、ナタリズマブ、フィンゴリモドといったMS治療薬の一部は、NMOSDを悪化させることがあります。そのため、画像や髄液、抗体検査で鑑別することが重要になります。",
+  "tables": [
+    {
+      "title": "MSとNMOSDの鑑別ポイント",
+      "columns": [
+        "項目",
+        "MS",
+        "NMOSD"
+      ],
+      "rows": [
+        [
+          "髄液細胞数",
+          "軽度の増加にとどまる",
+          "顕著に増多(しばしば50/µL超、多核球を含むことがある)"
+        ],
+        [
+          "オリゴクローナルバンド",
+          "陽性が多い",
+          "通常陰性"
+        ],
+        [
+          "脊髄MRI",
+          "短い病変(2椎体未満)で末梢・背外側優位",
+          "3椎体以上のLETMで中心灰白質優位"
+        ],
+        [
+          "脳MRI",
+          "側脳室周囲病変(Dawson fingers)",
+          "正常または非特異的、AQP4高発現部位周囲の病変"
+        ],
+        [
+          "視神経炎",
+          "通常片側性で回復良好",
+          "両側性・重度で予後不良が多い"
+        ]
+      ]
+    }
+  ],
+  "eraNote": "",
+  "correctionHistory": []
+}

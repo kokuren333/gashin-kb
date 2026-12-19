@@ -1,0 +1,94 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 115,
+    "block": "F",
+    "number": 56,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/115-F-056",
+    "sourcePdf": "tp210416-01f_01.pdf",
+    "sourcePdfSha256": "6c3731e98de073ceb41fe6579c9e09512e5c0939df7edc080cf467aec9cfdb36",
+    "sourcePdfPages": [
+      33,
+      33
+    ]
+  },
+  "kbConceptId": "icf-framework-and-adl-assessment",
+  "kbSha": "5c8b86a9e8901181f9b74b36677ac7b019d9ea2c",
+  "summary": "ADL（基本的日常生活動作）は食事・トイレ動作などの身の回り動作。掃除・洗濯・買い物はIADLで、ADL項目に入らない。",
+  "keyPoints": [
+    "ADLの代表的評価法Barthel Indexは10項目で、食事とトイレ動作を含む。",
+    "掃除・洗濯・買い物は手段的ADL（IADL）で、ヘルパーが担っているのはこの領域。",
+    "右半身不全麻痺があっても、左手で食事ができ、トイレ動作が自立していれば、ADLの項目としては自立を評価する。"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "incorrect",
+      "reason": "掃除はヘルパーに任せている家事の援助で、IADLの項目である。食事やトイレのような身の回りの基本動作ではないため、ADLの評価項目には入らない。",
+      "sourceIds": [
+        "SRC3"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "incorrect",
+      "reason": "洗濯も掃除と同様にIADLの項目で、基本的ADLの評価項目ではない。更衣はADLだが、衣類を洗う家事とは別の動作である。",
+      "sourceIds": [
+        "SRC3"
+      ]
+    },
+    {
+      "label": "c",
+      "verdict": "incorrect",
+      "reason": "買い物は外出を伴う手段的な生活行為で、IADLの項目である。この症例では杖歩行が可能でも、買い物自体はADLの評価項目に含まれない。",
+      "sourceIds": [
+        "SRC3"
+      ]
+    },
+    {
+      "label": "d",
+      "verdict": "correct",
+      "reason": "食事摂取は身の回りの基本動作で、Barthel Indexの食事項目に当たる。右半身不全麻痺があっても左手で摂取できている点は、ADLの評価対象である。",
+      "sourceIds": [
+        "SRC3"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "correct",
+      "reason": "トイレ動作はBarthel Indexの10項目に含まれるADLの評価項目である。この症例では自立しているという評価になる。",
+      "sourceIds": [
+        "SRC3"
+      ]
+    }
+  ],
+  "aiAdvice": "「ヘルパーに頼んでいる＝ADLが低下している」と考えがちですが、掃除・洗濯・買い物はIADLの話です。まず「身の回りの動作か、生活を営む手段的な行為か」で仕分ける習慣をつけると、この手の問題は迷わなくなります。",
+  "yomimono": "ADLとIADLの区別は、国試ではたびたび問われる基本の整理です。ADLは食事、トイレ、入浴、更衣、歩行といった身の回りの基本動作を指し、代表的な評価法のBarthel Indexでは10項目で自立度を見ます。一方、掃除・洗濯・買い物などはIADL（手段的日常生活動作）と呼ばれ、厚生労働省のリハビリテーション計画書の様式では、IADLの評価にFrenchay Activity Indexが活用されています。この症例では右半身不全麻痺があっても、左手で食事ができ、トイレ動作も自立しています。ヘルパーが担う家事の部分はIADLの援助であり、ADLの評価項目ではありません。身体の麻痺という「機能」の問題と、日常の動作という「活動」の問題を分けて眺める視点は、ICFの考え方にもつながります。",
+  "tables": [
+    {
+      "title": "ADLとIADLの比較",
+      "columns": [
+        "区分",
+        "主な項目",
+        "代表的な評価法（厚労省様式）",
+        "この症例での該当"
+      ],
+      "rows": [
+        [
+          "ADL（基本的日常生活動作）",
+          "食事、移乗、整容、トイレ動作、入浴、歩行、階段昇降、更衣、排便・排尿コントロール",
+          "Barthel Index（10項目）",
+          "④食事摂取、⑤トイレ動作"
+        ],
+        [
+          "IADL（手段的日常生活動作）",
+          "掃除、洗濯、買い物、食事の用意・片づけなど",
+          "Frenchay Activity Index",
+          "①掃除、②洗濯、③買い物"
+        ]
+      ]
+    }
+  ],
+  "eraNote": "",
+  "correctionHistory": []
+}
