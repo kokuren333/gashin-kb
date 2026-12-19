@@ -1,0 +1,100 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 112,
+    "block": "B",
+    "number": 27,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/112-B-027",
+    "sourcePdf": "tp180511-01b_01.pdf",
+    "sourcePdfSha256": "f9a179ef4935ca2cb00205ba4eb15798edd34a92f66236ddb7a957fa418b39c6",
+    "sourcePdfPages": [
+      14,
+      14
+    ]
+  },
+  "kbConceptId": "hiv-and-hepatitis-b-coinfection",
+  "kbSha": "833cd8411a7c18345c83d5067a59fdc2f040ba15",
+  "summary": "HIV/HBV重複感染では、ARTにHBVにも活性をもつテノホビル（TAFまたはTDF）と3TCまたはFTCを含めることが最重要。",
+  "keyPoints": [
+    "HBs抗原陽性なら、ART開始・変更前にHBV DNAを定量する。",
+    "3TCまたはFTCのみをHBV活性薬とするのは非推奨で、HBV活性薬の中止は重い肝障害を招く。",
+    "DTG/3TCなどはB型肝炎の合併がない患者にのみ推奨される。"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "incorrect",
+      "reason": "飲酒は肝障害を悪化させ禁酒指導の対象にはなる。しかしこの症例の飲酒歴はレジメンを決める因子ではなく、選択を左右するのはHBV合併の有無である。",
+      "sourceIds": [
+        "SRC4",
+        "SRC1"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "incorrect",
+      "reason": "喫煙は一般的な健康リスクにはなるが、抗HIV薬のレジメン選択の決定因子ではない。ガイドラインが選択の軸に挙げるのはHBVの合併状況である。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "label": "c",
+      "verdict": "correct",
+      "reason": "HBs抗原陽性・HBV-DNA陽性の活動性HBV感染があるため、ARTはTAFまたはTDFに3TCまたはFTCを組み合わせ、HBVにも活性のある骨格にする必要がある。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "label": "d",
+      "verdict": "incorrect",
+      "reason": "年3回の口唇ヘルペスはHSV-1の再活性化で、免疫不全の進行を示唆する。だが管理はアシクロビルなどの抗ウイルス薬で行い、ARTのレジメン選択とは別問題である。",
+      "sourceIds": [
+        "SRC9",
+        "SRC1"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "incorrect",
+      "reason": "パートナー数は曝露リスクの因子だが、HIVとHBVの診断がすでに確定したこの症例では薬剤選択に影響しない。決め手は現在のHBV感染状態である。",
+      "sourceIds": [
+        "SRC3",
+        "SRC1"
+      ]
+    }
+  ],
+  "aiAdvice": "「HIVと診断されたらB型肝炎の有無を必ず確認する」という流れを、治療薬選択とセットで覚えておきましょう。ART選択の問題で肝炎ウイルスの所見が書かれていたら、それが決め手である可能性が高いです。生活歴の選択肢に引っ張られず、検査所見から答えを探す癖をつけてください。",
+  "yomimono": "この症例は、口唇ヘルペスの反復、ニューモシスチス肺炎、CD4 180/mm3と、免疫不全が進んだHIV感染症の典型的な流れを描いています。ここで見落としやすいのが、同時に見つかったHBs抗原陽性・HBV-DNA陽性という所見です。HIVとHBVは性交渉や血液という共通の感染経路をもつため、重複感染は珍しくなく、世界ではHIV感染者の8〜10％が慢性HBV感染を合併すると推定されています。重複感染ではHBV単独より肝疾患の進行が速く、肝関連死亡率はHIV単独の8倍、HBV単独の18倍と報告されました。だからこそARTには、HBVにも効くテノホビルと3TCまたはFTCを組み合わせた骨格が求められます。HIVの治療を考えるときも、肝臓への目配りを同時にもつ。この問題はそんな姿勢を問うています。",
+  "tables": [
+    {
+      "title": "HBV合併時のART選択の目安",
+      "columns": [
+        "レジメンの型",
+        "HBV合併例での扱い"
+      ],
+      "rows": [
+        [
+          "TAFまたはTDF＋3TCまたはFTC を含む骨格",
+          "推奨。HIVとHBVの双方に活性がある"
+        ],
+        [
+          "3TCまたはFTCのみがHBV活性薬",
+          "推奨されない。HBVの耐性が出現しうる"
+        ],
+        [
+          "DTG/3TC、DTG/ABC/3TC などテノホビルを含まない構成",
+          "HBVに十分な治療とならず、B型肝炎の合併がない患者にのみ推奨される"
+        ],
+        [
+          "テノホビルが安全に使えない場合",
+          "エンテカビルを完全抑制ARTへ追加する"
+        ]
+      ]
+    }
+  ],
+  "eraNote": "",
+  "correctionHistory": []
+}

@@ -1,0 +1,72 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 117,
+    "block": "F",
+    "number": 49,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/117-F-049",
+    "sourcePdf": "tp220502-01f_01.pdf",
+    "sourcePdfSha256": "4fbfcc52f6fd44cef7211dca3830f0d5de6817fc8fa1bd438c28470372f6cf36",
+    "sourcePdfPages": [
+      32,
+      32
+    ]
+  },
+  "kbConceptId": "drug-induced-kidney-injury",
+  "kbSha": "833cd8411a7c18345c83d5067a59fdc2f040ba15",
+  "summary": "AKIが疑われる本例では、腎血行動態に影響するACE阻害薬とNSAIDは中止し、腎毒性の乏しいカルシウム拮抗薬のみ継続できる。",
+  "keyPoints": [
+    "Cr 2.1・K 6.0の腎障害では、まず原因薬剤を中止し循環血液量を整える",
+    "腎毒性が乏しく高K血症を起こさない降圧薬は、血圧160/96の本例で継続できる"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "incorrect",
+      "reason": "NSAIDはプロスタグランジン阻害で輸入細動脈の拡張を妨げ、ACE阻害薬との併用でGFR低下が強まる。1年以上の内服歴があり、腎障害の原因として中止対象である。",
+      "sourceIds": [
+        "SRC5",
+        "SRC2"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "correct",
+      "reason": "カルシウム拮抗薬は腎機能への影響が小さく、高K血症も起こさない。本例は血圧160/96 mmHgで降圧が必要なため、入院後も継続できる唯一の薬剤である。",
+      "sourceIds": [
+        "SRC12",
+        "SRC2"
+      ]
+    },
+    {
+      "label": "c",
+      "verdict": "incorrect",
+      "reason": "ビスホスホネート製剤は投与前に腎機能の確認が必要で、腎機能障害では慎重投与となる。Cr 2.1 mg/dLの急性腎障害がある本例では、継続せず見直す対象になる。",
+      "sourceIds": [
+        "SRC8"
+      ]
+    },
+    {
+      "label": "d",
+      "verdict": "incorrect",
+      "reason": "確立した腎毒性薬剤ではないが、1週間前の追加と意識レベル低下の時期が重なる。高齢の本例では鎮静の影響が疑われ、意識障害の精査中は継続しない。",
+      "sourceIds": [
+        "SRC2"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "incorrect",
+      "reason": "ACE阻害薬は輸出細動脈を拡張して腎灌流低下時にGFRを下げ、K 6.0 mEq/Lの高K血症も悪化させる。脱水を伴う急性疾患では一時休薬を検討する。",
+      "sourceIds": [
+        "SRC2",
+        "SRC7"
+      ]
+    }
+  ],
+  "aiAdvice": "この手の問題は「腎機能が悪化しているとき、続けてよい薬は何か」と問い直すと整理しやすくなります。ACE阻害薬とNSAIDは腎血流への作用、カルシウム拮抗薬は腎への影響が小さい点を、セットで覚えておきましょう。",
+  "yomimono": "薬の作用を血管の太さで考えると整理しやすくなります。腎臓は糸球体の入口と出口の血管の太さで濾過圧を保っています。NSAIDは入口を広げる働きを弱め、ACE阻害薬は出口を広げて圧を下げるため、食欲低下や脱水で腎血流が減ると、両者が重なって濾過量が大きく落ちることがあります。利尿薬も加えた3剤併用はtriple whammyと呼ばれ、開始後30日以内のリスクが最も高いと報告されています。脱水を伴う急性疾患では、ACE阻害薬やNSAIDなどの一時休薬を検討し、回復後に再開計画を立てることが勧められます。やめる判断と戻す計画はセットです。",
+  "tables": [],
+  "eraNote": "",
+  "correctionHistory": []
+}

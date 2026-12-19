@@ -1,0 +1,105 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 120,
+    "block": "D",
+    "number": 4,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/120-D-004",
+    "sourcePdf": "tp260424-01d_01.pdf",
+    "sourcePdfSha256": "e4610c0fcbccc3b235ef32e9a11d78749c2e4416c984ab7045dd335614d19575",
+    "sourcePdfPages": [
+      8,
+      8
+    ]
+  },
+  "kbConceptId": "heart-failure-preserved-ejection-fraction",
+  "kbSha": "833cd8411a7c18345c83d5067a59fdc2f040ba15",
+  "summary": "HFpEFは全死亡率がHFrEFと同程度に不良で、死因に占める非心血管疾患死の割合が高い点が特徴。",
+  "keyPoints": [
+    "HFpEFは高齢者（特に高齢女性）に多く、高血圧・肥満・糖尿病・心房細動・CKDなど併存症が背景",
+    "β遮断薬はHFrEFでは確立した治療だが、HFpEFでは予後改善のエビデンスが乏しい",
+    "日本のデータでは非心血管死の主因は肺炎とがん"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "incorrect",
+      "reason": "HFpEFの全死亡率はHFrEFと同程度で、生命予後は不良。再入院率も高く、「予後は良い」とは言えない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC8"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "incorrect",
+      "reason": "人口の高齢化と、高血圧・肥満・糖尿病・心房細動・CKDの増加に伴い、HFpEFの患者数は増加している。",
+      "sourceIds": [
+        "SRC9"
+      ]
+    },
+    {
+      "label": "c",
+      "verdict": "incorrect",
+      "reason": "背景は若年ではなく高齢者、とくに長期の高血圧を背景にもつ高齢女性に多い。",
+      "sourceIds": [
+        "SRC1",
+        "SRC9"
+      ]
+    },
+    {
+      "label": "d",
+      "verdict": "correct",
+      "reason": "HFpEFでは死亡に占める非心血管疾患死の割合がHFrEFより高く、報告では死因の約3〜6割が非心臓死。日本の報告では主因は肺炎とがん。",
+      "sourceIds": [
+        "SRC7",
+        "SRC8"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "incorrect",
+      "reason": "β遮断薬はHFrEFでは予後改善が確立しているが、HFpEFそのものへの有効性を示す根拠は乏しい。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    }
+  ],
+  "aiAdvice": "HFpEFは「高齢・女性・併存症が多い・薬で予後を改善しにくい」とまとめて覚えると、選択肢を落ち着いて消せます。HFrEFとの対比で整理しておくと、治療や予後の問題でも迷いにくくなります。",
+  "yomimono": "心不全というと、収縮力の落ちたポンプを思い浮かべがちです。しかしHFpEFは、駆出率が保たれていても心臓が硬くなり、血液をうまく受け入れられずに起こります。全心不全の約半数を占め、高齢化や高血圧・肥満・糖尿病の増加とともに増えています。\n\n予後はHFrEFと同程度に厳しい一方、死因の内訳には違いがあります。HFpEFでは、心臓以外の病気による死亡の割合が高いのです。日本のJROADHFでも、非心血管死の主因は肺炎とがんでした。心不全の治療だけでなく、併存症を含めて患者さん全体を診る視点が大切になる理由です。\n\n治療でも、HFrEFで確立したβ遮断薬やACE阻害薬は、HFpEFでは同じようには働きません。近年はSGLT2阻害薬が加わり、状況は少しずつ変わっています。",
+  "tables": [
+    {
+      "title": "HFpEFとHFrEFの比較",
+      "columns": [
+        "項目",
+        "HFpEF",
+        "HFrEF"
+      ],
+      "rows": [
+        [
+          "LVEF",
+          "50%以上",
+          "40%以下"
+        ],
+        [
+          "全死亡率",
+          "HFrEFと同程度に不良",
+          "不良"
+        ],
+        [
+          "非心血管疾患死の割合",
+          "高い",
+          "HFpEFより低い"
+        ],
+        [
+          "β遮断薬",
+          "予後改善のエビデンスは乏しい",
+          "予後改善が確立"
+        ]
+      ]
+    }
+  ],
+  "eraNote": "かつて（2021年以前）は、HFpEFに予後を改善する薬物治療は確立していなかった。その後EMPEROR-Preserved（2021年）やDELIVER（2022年）を経て、2023年のESCフォーカスアップデートでSGLT2阻害薬がHFpEFでクラスI推奨となり、本問の出題時点ではすでに標準的な選択肢になっている。ただし本問の正答（d）は時代によらず変わらない。",
+  "correctionHistory": []
+}

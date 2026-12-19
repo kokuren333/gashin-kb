@@ -1,0 +1,71 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 120,
+    "block": "E",
+    "number": 30,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/120-E-030",
+    "sourcePdf": "tp260424-01e_01.pdf",
+    "sourcePdfSha256": "82a70a3353b0c9fd0b897708d291e4e1147248e372461c7fa3cd5bfa2d6b9e0e",
+    "sourcePdfPages": [
+      18,
+      18
+    ]
+  },
+  "kbConceptId": "endotracheal-tube-malposition",
+  "kbSha": "833cd8411a7c18345c83d5067a59fdc2f040ba15",
+  "summary": "突然のSpO2低下、左呼吸音の減弱、固定位置が2cm深いことから右主気管支への深挿入と判断し、チューブを引いて位置を調整する。",
+  "keyPoints": [
+    "胸部X線では左肺の含気が不良で、縦隔は左へ偏位している。",
+    "吸引でチューブ閉塞がなく、血圧が保たれている点が判別点。"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "incorrect",
+      "reason": "胃管は昨日と同じ固定位置で胃液も吸引でき、腹部所見も正常。胃管の位置異常を示す所見はなく、低酸素の原因でもないため抜去は不要。",
+      "sourceIds": [
+        "SRC9"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "incorrect",
+      "reason": "血圧92/50mmHgは保たれ、問題は低酸素血症。ショック体位は循環改善の有効性が示されておらず、チューブ位置の異常は体位では是正できない。",
+      "sourceIds": [
+        "SRC11"
+      ]
+    },
+    {
+      "label": "c",
+      "verdict": "incorrect",
+      "reason": "心停止やアナフィラキシーの状況ではない。原因は片肺換気という機械的な問題であり、アドレナリンでは是正できない。",
+      "sourceIds": [
+        "SRC12"
+      ]
+    },
+    {
+      "label": "d",
+      "verdict": "correct",
+      "reason": "固定が2cm深く、左右差のある胸郭運動と左呼吸音の減弱があり、吸引でも閉塞がない。右主気管支挿管で左肺が換気されていないため、チューブを戻して再固定する。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "incorrect",
+      "reason": "緊張性気胸に典型的な血圧低下や頸静脈怒張、気管偏位の記載がなく、X線でも縦隔は左肺虚脱側へ偏位している。まずチューブ位置を是正する。",
+      "sourceIds": [
+        "SRC5",
+        "SRC6"
+      ]
+    }
+  ],
+  "aiAdvice": "PICUの急変では、DOPEの順に「位置→閉塞→気胸→機器」と落ち着いて確認しましょう。本問は「固定が2cm深い」「吸引で閉塞なし」という手がかりが揃っています。問題文の小さな記載を拾う練習になります。",
+  "yomimono": "急変した挿管患者では、位置異常(Displacement)、閉塞(Obstruction)、気胸(Pneumothorax)、機器(Equipment)の頭文字をとったDOPEで原因を順に確認します。本問は固定テープのゆるみと2cmの深挿入、吸引で閉塞なしという情報が並び、位置異常が原因と読み取れます。右主気管支は左より太く垂直に近いため、深く入ったチューブは右へ入りやすく、左肺が換気されず低酸素になります。頸部の屈曲・伸展でもチューブ先端は最大約2cm動きうるので、体位変換や処置のあとは位置の再確認が大切です。ちなみに4歳の経口挿管深度の目安は年齢÷2＋12で約14cmですが、式の精度は完全ではなく、最終確認は聴診とX線で行います。",
+  "tables": [],
+  "eraNote": "",
+  "correctionHistory": []
+}

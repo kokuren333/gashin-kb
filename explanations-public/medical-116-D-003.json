@@ -1,0 +1,110 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 116,
+    "block": "D",
+    "number": 3,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/116-D-003",
+    "sourcePdf": "tp220421-01d_01.pdf",
+    "sourcePdfSha256": "54f5bb798048d1450e6f71f375618344afee2f547f45980f2be9b104b7b34dc4",
+    "sourcePdfPages": [
+      7,
+      7
+    ]
+  },
+  "kbConceptId": "heart-failure-signs-and-hemodynamics",
+  "kbSha": "833cd8411a7c18345c83d5067a59fdc2f040ba15",
+  "summary": "肺動脈楔入圧（PCWP）と心係数（CI）の2指標で定義される心不全の分類は、Forrester分類である。",
+  "keyPoints": [
+    "Forrester分類の境界はPCWP 18mmHgとCI 2.2L/min/m2で、I〜IV型の4群に分ける。",
+    "Nohria-Stevensonは身体所見（wet/dry・warm/cold）による分類で、実測値では定義しない。"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "incorrect",
+      "reason": "AHAステージ分類は、リスク段階から治療抵抗性への進展をA〜Dで示す分類である。PCWPやCIでは定義されない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "incorrect",
+      "reason": "Child分類は肝硬変の重症度分類で、ビリルビン・アルブミン・PT・腹水・脳症を用いる。心不全の分類ではない。",
+      "sourceIds": [
+        "SRC9"
+      ]
+    },
+    {
+      "label": "c",
+      "verdict": "correct",
+      "reason": "Forrester分類はPCWPとCIの2指標で定義する血行動態分類である。PCWP 18mmHgとCI 2.2L/min/m2を境界に、うっ血の有無と低灌流の有無でI〜IV型に分ける。",
+      "sourceIds": [
+        "SRC1",
+        "SRC4",
+        "SRC5"
+      ]
+    },
+    {
+      "label": "d",
+      "verdict": "incorrect",
+      "reason": "Nohria-Stevenson分類は、身体所見によるうっ血（wet/dry）と末梢灌流（warm/cold）でProfile A・B・C・Lに分ける臨床分類である。PCWPやCIの実測値は使わない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "incorrect",
+      "reason": "NYHA心機能分類は、自覚症状と身体活動の制限の程度でI〜IV度に分ける。血行動態の指標では定義されない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC3"
+      ]
+    }
+  ],
+  "aiAdvice": "心不全の「◯◯分類」は、何で分けているのかを一言で言えるようにしておくと混乱しません。Forrester＝カテーテルで測る数値（PCWPとCI）、Nohria-Stevenson＝診察室で見る所見（wet/dry・warm/cold）、NYHA＝症状と活動制限、AHA＝進展ステージ、と並べて覚えておきましょう。Forresterの境界値（18mmHg、2.2L/min/m2）も、あわせて押さえておくと安心です。",
+  "yomimono": "Forrester分類が生まれたのは1970年代、急性心筋梗塞の患者を対象にした研究です。肺動脈カテーテルで楔入圧と心係数を測り、臨床所見と血行動態がどう対応するかを整理した分類で、PCWP 18mmHgとCI 2.2L/min/m2を境に4つの型に分けます。うっ血の有無と低灌流の有無という、心不全の本質を2本の軸で示した点が今も評価されています。一方で、観血的な測定が前提のため、全例にカテーテルを入れるわけではない現在の初期評価では、診察で分類するNohria-Stevenson分類が併用されます。「wet/dry」「warm/cold」は、Forresterの発想を身体所見で近似したものと理解すると覚えやすいでしょう。名前の似た分類が並ぶ問題では、何を物差しにしているかを問われています。数値か、所見か、症状か、病期か。そう整理すれば迷いにくくなります。",
+  "tables": [
+    {
+      "title": "心不全の主な分類と判断の物差し",
+      "columns": [
+        "分類",
+        "物差し",
+        "区分",
+        "測定・評価の方法"
+      ],
+      "rows": [
+        [
+          "Forrester",
+          "PCWPとCI（境界：18mmHg、2.2L/min/m2）",
+          "I〜IV型",
+          "観血的な血行動態測定"
+        ],
+        [
+          "Nohria-Stevenson",
+          "うっ血（wet/dry）と末梢灌流（warm/cold）",
+          "Profile A・B・C・L",
+          "身体所見"
+        ],
+        [
+          "NYHA心機能分類",
+          "自覚症状と身体活動の制限",
+          "I〜IV度",
+          "問診・症状評価"
+        ],
+        [
+          "AHA（ACC/AHA）ステージ分類",
+          "リスクから治療抵抗性への進展",
+          "ステージA〜D",
+          "病期の評価"
+        ]
+      ]
+    }
+  ],
+  "eraNote": "",
+  "correctionHistory": []
+}

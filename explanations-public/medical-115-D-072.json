@@ -1,0 +1,76 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 115,
+    "block": "D",
+    "number": 72,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/115-D-072",
+    "sourcePdf": "tp210416-01d_01.pdf",
+    "sourcePdfSha256": "a5ef3cd5c4c70c14a1d72af40cf316b063cda188ca03e1ad7a192f9b3c4e9e41",
+    "sourcePdfPages": [
+      56,
+      56
+    ]
+  },
+  "kbConceptId": "hepatitis-b-reactivation",
+  "kbSha": "833cd8411a7c18345c83d5067a59fdc2f040ba15",
+  "summary": "HBs抗原陰性でも、リツキシマブ併用化学療法の前には既往感染を確認するためHBc抗体とHBs抗体を測定する。",
+  "keyPoints": [
+    "HBs抗原陰性の次に測るのはHBc抗体とHBs抗体",
+    "この症例の治療は抗CD20抗体を含み、再活性化の最高リスク群",
+    "HBe系・HBc-IgMは再活性化スクリーニングの項目ではない"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "correct",
+      "reason": "HBs抗原陰性でもHBc抗体陽性なら既往感染でcccDNAが残る。CD20陽性DLBCLの抗CD20抗体併用治療は再活性化の最高リスク群で、治療前に必ず確認する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC5"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "incorrect",
+      "reason": "HBe抗原はウイルス増殖の活発さを見る慢性肝炎の活動性指標。HBs抗原陰性例で既往感染を拾う項目ではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ]
+    },
+    {
+      "label": "c",
+      "verdict": "incorrect",
+      "reason": "HBe抗体はHBe抗原セロコンバージョンの指標で、慢性肝炎の経過評価に使う。治療前の既往感染確認には含まれない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ]
+    },
+    {
+      "label": "d",
+      "verdict": "correct",
+      "reason": "HBs抗原陰性例ではHBc抗体と併せてHBs抗体を測り、既往感染を確認する。HBs抗体陽性でもリスクは残るため、治療前確認が必要。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2",
+        "SRC4"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "incorrect",
+      "reason": "HBc-IgM抗体は6か月以内の最近の感染（急性B型肝炎）を示す。既往感染の確認に使うのは総HBc抗体で、IgMではない。",
+      "sourceIds": [
+        "SRC4"
+      ]
+    }
+  ],
+  "aiAdvice": "HBs抗原陰性と聞くと安心しがちですが、そこが落とし穴です。「陰性ならHBc抗体とHBs抗体」という二段構えを、リンパ腫や抗CD20抗体のキーワードと一緒に覚えておくと確実に取れます。",
+  "yomimono": "B型肝炎ウイルスは、急性期を乗り越えて抗原が陰性になったあとも、肝細胞の核の中にcccDNAという形で残り続けます。普段は免疫が抑えているので何も起こりませんが、化学療法などで免疫が弱まると、この残存分を鋳型にウイルスが再び増え始めます。HBs抗原陰性の既往感染者から起こる肝炎はde novo B型肝炎と呼ばれ、重症化や劇症化することがあります。肝炎が起きると原疾患の治療まで難しくなるため、発症そのものを防ぐことが最も重要です。だからこそ、化学療法を始める前に既往感染を見つけておく検査が欠かせません。HBs抗原が陰性ならHBc抗体とHBs抗体を測ります。抗がん治療は遅らせないのが原則です。抗CD20抗体のような強力な治療では、既往感染者でも予防投与が勧められます。",
+  "tables": [],
+  "eraNote": "",
+  "correctionHistory": []
+}

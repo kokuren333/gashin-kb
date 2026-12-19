@@ -1,0 +1,99 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 116,
+    "block": "C",
+    "number": 19,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/116-C-019",
+    "sourcePdf": "tp220421-01c_01.pdf",
+    "sourcePdfSha256": "457697091e2aabc8728e90b883d72e761a6d52da8aa7511a5c7018ca44eb64b1",
+    "sourcePdfPages": [
+      13,
+      13
+    ]
+  },
+  "kbConceptId": "exposure-limits-adi-and-occupational-tolerance",
+  "kbSha": "833cd8411a7c18345c83d5067a59fdc2f040ba15",
+  "summary": "ADIはNOAEL（無毒性量）を安全係数で割って求める。図で毒性が出始める直前の②がNOAELに当たる。",
+  "keyPoints": [
+    "ADI＝NOAEL÷安全係数（通常100）",
+    "④は毒性発現50%の量で、ADIの算出には使わない",
+    "ADIは体重1kg・1日当たり（mg/kg体重/日）で表す"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "incorrect",
+      "reason": "①は曲線が始まる位置より手前の原点側で、試験で確認された無毒性量の点ではない。ADI計算の出発点にならない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "correct",
+      "reason": "ADIはNOAELを安全係数で割って算出する。図では②が曲線の立ち上がる直前、つまり有害影響のない最大の負荷量（NOAEL）に当たる。",
+      "sourceIds": [
+        "SRC2",
+        "SRC3"
+      ]
+    },
+    {
+      "label": "c",
+      "verdict": "incorrect",
+      "reason": "③は曲線が立ち上がった後の点で、すでに毒性が発現し始めている。有害影響のない最大量ではないのでNOAELではない。",
+      "sourceIds": [
+        "SRC2"
+      ]
+    },
+    {
+      "label": "d",
+      "verdict": "incorrect",
+      "reason": "④は毒性発現確率50%の点で、集団の半数に毒性が出る量を示す。毒性の強さの指標であり、ADIの算出には用いない。",
+      "sourceIds": [
+        "SRC2",
+        "SRC4"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "incorrect",
+      "reason": "⑤は毒性発現確率がほぼ100%に達する負荷量で、無毒性量とは正反対である。ADI計算には使わない。",
+      "sourceIds": [
+        "SRC2"
+      ]
+    }
+  ],
+  "aiAdvice": "この問題は用語の暗記より、図を見て「毒性が出ていない最大の量はどこか」と考えれば解けます。曲線の立ち上がる直前を探しましょう。NOAEL、LOAEL、50%致死量などは、曲線上の位置と一緒に整理すると混同しにくくなります。",
+  "yomimono": "食品添加物や残留農薬には、一生毎日摂っても害がないとされる1日摂取許容量（ADI）が定められます。出発点は動物試験で有害影響が認められなかった最大投与量（NOAEL）で、複数の試験のうち最小のものを安全係数で割ります。通常の安全係数は100で、動物とヒトの種差10と個人差10を掛け合わせたものです。ADIは体重1kg当たり1日当たりのmgで表すため、体重の違う人にも当てはめやすくなります。一方、毒性が半数に出る量は毒性の強さの比較には便利でも、安全側の基準づくりには使いません。なお、意図せず食品に混入する重金属やかび毒には、考え方は同じでも別名の耐容一日摂取量（TDI）が使われます。",
+  "tables": [
+    {
+      "title": "用量-反応曲線上の指標の区別",
+      "columns": [
+        "指標",
+        "意味",
+        "ADI算出への使用"
+      ],
+      "rows": [
+        [
+          "NOAEL",
+          "有害影響が認められなかった最大投与量",
+          "使う（÷安全係数）"
+        ],
+        [
+          "LOAEL",
+          "有害影響が認められた最小投与量（NOAELより大きい）",
+          "原則として用いない（出発点は通常NOAELまたはBMDL）"
+        ],
+        [
+          "50%発現量",
+          "集団の半数に毒性が発現する用量",
+          "使わない"
+        ]
+      ]
+    }
+  ],
+  "eraNote": "",
+  "correctionHistory": []
+}

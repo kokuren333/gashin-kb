@@ -1,0 +1,104 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 114,
+    "block": "F",
+    "number": 61,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/114-F-061",
+    "sourcePdf": "tp200421-01f_01.pdf",
+    "sourcePdfSha256": "d9a8943f8a2fb2744caa41565971b6f48ad2864b3a564598f3009444169ca40d",
+    "sourcePdfPages": [
+      40,
+      41
+    ]
+  },
+  "kbConceptId": "geriatric-assessment-and-dementia-support",
+  "kbSha": "833cd8411a7c18345c83d5067a59fdc2f040ba15",
+  "summary": "認知機能の評価に用いるのはMMSE。Barthel Indexは基本的ADL、GDSは抑うつ、Vitality Indexとやる気スコアは意欲をみる尺度である。",
+  "keyPoints": [
+    "CGAは領域ごとに尺度を使い分ける。基本的ADLはBarthel Index、認知機能はMMSE、気分はGDS、意欲はVitality Index。",
+    "この症例は物忘れに不安・不眠・食欲低下・体重減少が重なっている。認知機能と抑うつ・意欲を別々に評価することが鑑別につながる。"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "incorrect",
+      "reason": "やる気スコアは意欲低下・アパシーをみる尺度である。この症例の物忘れの程度を測る検査ではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC10"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "incorrect",
+      "reason": "Barthel Indexは食事・移乗・入浴・排泄などの基本的ADLを評価する。この症例は日常生活が自立しており、問われているのは認知機能の検査である。",
+      "sourceIds": [
+        "SRC1",
+        "SRC10"
+      ]
+    },
+    {
+      "label": "c",
+      "verdict": "incorrect",
+      "reason": "GDSは老年期の抑うつを評価する尺度である。この症例では不安・不眠・食欲低下があり抑うつの評価も必要だが、認知機能検査ではない。",
+      "sourceIds": [
+        "SRC1"
+      ]
+    },
+    {
+      "label": "d",
+      "verdict": "correct",
+      "reason": "MMSEは見当識・記銘・注意と計算・遅延再生などから認知機能を評価する代表的検査である。この症例の物忘れの評価に用いる。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "incorrect",
+      "reason": "Vitality Indexは介護者などの観察に基づく意欲の指標であり、認知機能そのものを測る検査ではない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC10"
+      ]
+    }
+  ],
+  "aiAdvice": "CGAの尺度は「どの領域を測るか」で覚えると迷いません。基本的ADLはBarthel、認知機能はMMSE、気分はGDS、意欲はVitality Indexと、領域と尺度を1対1で結びつけておきましょう。この症例のように物忘れと抑うつ症状が混在する場面は臨床でも多く、認知機能と気分を分けて評価する視点が鑑別の土台になります。",
+  "yomimono": "高齢者総合機能評価（CGA）は、病名ではなく「その人がどれだけ生活できているか」を捉える手法です。診察室では、ADL、手段的ADL、認知機能、気分・意欲、社会的背景、栄養などを領域ごとに分けて見ていきます。領域ごとに尺度が違うのは、同じ「元気がない」でも原因が異なりうるからです。物忘れの背景に認知症があるのか、抑うつや意欲低下が関わるのかは、別々の尺度で測らないと区別できません。MMSEは見当識、記銘、注意と計算、遅延再生などを問い、認知機能の低下を点数で示します。一方、GDSは気分、Vitality Indexは意欲を測ります。本問の男性は物忘れに不安・不眠・食欲低下・体重減少が重なっており、まさに複数の尺度を組み合わせて全体像を描く場面です。検査はあくまで道具で、病歴や生活の様子と合わせて判断するのが原則です。",
+  "tables": [
+    {
+      "title": "CGAの領域と代表的尺度",
+      "columns": [
+        "評価領域",
+        "代表的な尺度",
+        "この問題での位置づけ"
+      ],
+      "rows": [
+        [
+          "認知機能",
+          "MMSE（HDS-Rなど）",
+          "正答。物忘れの評価に用いる"
+        ],
+        [
+          "基本的ADL",
+          "Barthel Index",
+          "食事・入浴・排泄などをみる"
+        ],
+        [
+          "気分（抑うつ）",
+          "Geriatric Depression Scale",
+          "抑うつの評価であり認知機能検査ではない"
+        ],
+        [
+          "意欲",
+          "Vitality Index／やる気スコア",
+          "意欲・アパシーの評価"
+        ]
+      ]
+    }
+  ],
+  "eraNote": "",
+  "correctionHistory": []
+}

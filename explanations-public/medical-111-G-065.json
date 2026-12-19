@@ -1,0 +1,75 @@
+{
+  "questionRef": {
+    "exam": "医師国家試験",
+    "session": 111,
+    "block": "G",
+    "number": 65,
+    "siteUrl": "https://gashin.slophilia.com/medical/q/111-G-065",
+    "sourcePdf": "tp170425-01g_01.pdf",
+    "sourcePdfSha256": "95610276c70621acf85dce54fca2b8f6e573bb5dc24ee6b14b6d32a2a4d5ee0a",
+    "sourcePdfPages": [
+      34,
+      35
+    ]
+  },
+  "kbConceptId": "digoxin-toxicity-and-renal-clearance",
+  "kbSha": "833cd8411a7c18345c83d5067a59fdc2f040ba15",
+  "summary": "84歳・体重42 kgでCr 1.4。腎排泄が低下したジゴキシンが蓄積し、高度徐脈と失神をきたした。",
+  "keyPoints": [
+    "ジゴキシンは主に腎から未変化体で排泄され、肝代謝の寄与は小さい。",
+    "高齢・低体重ではCr 1.4でもCockcroft-Gault式のCCrは約20 mL/min。",
+    "中毒が疑われたら、まずジゴキシンを中止する。"
+  ],
+  "optionReasons": [
+    {
+      "label": "a",
+      "verdict": "incorrect",
+      "reason": "P糖蛋白阻害薬（アミオダロン、ベラパミルなど）は処方になく、新たに追加された薬の記載もない。相互作用は主因といえない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "label": "b",
+      "verdict": "correct",
+      "reason": "脈拍36/分と失神はジゴキシン中毒に合う。CCr約20 mL/minの腎機能低下で未変化体の排泄が遅れ、蓄積した。中止で改善した経過とも一致する。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ]
+    },
+    {
+      "label": "c",
+      "verdict": "incorrect",
+      "reason": "ジゴキシンは肝代謝の寄与が小さい。代謝が低下しても、血中濃度上昇や中毒の主因にはならない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC6"
+      ]
+    },
+    {
+      "label": "d",
+      "verdict": "incorrect",
+      "reason": "吸収が低下すれば血中濃度は下がる方向に働く。薬剤中止で改善した徐脈・失神の蓄積は説明できない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    },
+    {
+      "label": "e",
+      "verdict": "incorrect",
+      "reason": "アドヒアランスが低下すれば血中濃度は下がり、中毒ではなく効果減弱の方向になる。徐脈と失神を説明できない。",
+      "sourceIds": [
+        "SRC1",
+        "SRC2"
+      ]
+    }
+  ],
+  "aiAdvice": "高齢者の「Cr 1.4」は軽く見えて、実は腎機能がかなり落ちているという落とし穴です。徐脈と失神を見たら、まず腎排泄型の薬が処方されていないかを確認しましょう。体重と年齢からCCrを概算する癖をつけておくと、この種の問題で迷いません。",
+  "yomimono": "ジゴキシンは治療域と中毒域が近く、昔から使いにくい薬といわれてきました。この問題の患者さんは、血清クレアチニン1.4 mg/dLと一見すると軽い上昇にとどまります。しかし84歳・体重42 kgでは筋肉量が少なく、Cockcroft-Gault式で計算するとクレアチニンクリアランスは約20 mL/minまで下がります。数字の見かけに安心せず、年齢と体重を加味して腎機能を評価することが、ジゴキシンのような腎排泄型の薬では欠かせません。半減期は腎機能が正常な成人で36〜48時間、無尿では3.5〜5日に延びるとされ、腎機能が落ちるほど体内に居座ります。徐脈や失神を見たら、薬の中止と、腎機能・電解質の推移の確認が出発点になります。",
+  "tables": [],
+  "eraNote": "",
+  "correctionHistory": []
+}
